@@ -30,6 +30,7 @@ The first public release: a free, open-source, offline vocabulary trainer. Each 
 
 ### Changed
 
+- The support page has a "Follow me" card with the author's LinkedIn, X, Facebook and GitHub links, set in `site/site.config.json` (`social`).
 - Brand: the new Lexivane symbol and wordmark replace the earlier mark in the workspace, the icons and the website header. The brand files are in `public/brand/`.
 - The support page is titled "Support me" and links to the author's support page. The sidebar footer is shorter: Settings, Support me and the website.
 - `README.md` is now a guide for learners, with download steps and screenshots. The technical guide moved to `docs/DEVELOPMENT.md`. The writing rules are `docs/EDITORIAL-RULES.md` and the review guide is `docs/audit/REVIEW-GUIDE.md`.

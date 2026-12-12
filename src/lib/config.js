@@ -13,6 +13,10 @@ export const SUPPORT_LINKS = [
   { id: 'githubSponsors', label: 'GitHub Sponsors', url: clean(sup.githubSponsors) },
   ...(Array.isArray(sup.other) ? sup.other.map((o, i) => ({ id: `other-${i}`, label: String((o && o.label) || '').slice(0, 40), url: clean(o && o.url) })) : []),
 ].filter((l) => l.url && l.label)
+// Places where the owner can be followed. Shown on the support page; empty means nothing is shown.
+export const SOCIAL_LINKS = (Array.isArray(site.social) ? site.social : [])
+  .map((o, i) => ({ id: `social-${i}`, label: String((o && o.label) || '').slice(0, 40), url: clean(o && o.url) }))
+  .filter((l) => l.url && l.label)
 export const CONTACT_EMAIL = typeof site.contactEmail === 'string' ? site.contactEmail.trim() : ''
 // The public website sits one folder above the hosted workspace. The single-file edition,
 // which people download and open offline, links to the website's own address instead.

@@ -1,7 +1,7 @@
 // Voluntary support. Nothing here unlocks anything: every feature is free for everyone.
 // A provider appears only when the project owner has put its address in site/site.config.json.
 import React from 'react'
-import { REPO_URL, SUPPORT_LINKS } from '../lib/config.js'
+import { REPO_URL, SUPPORT_LINKS, SOCIAL_LINKS } from '../lib/config.js'
 import { Icon } from '../components/ui.jsx'
 
 export default function Support() {
@@ -28,6 +28,15 @@ export default function Support() {
           {REPO_URL ? <li>Read the source code, report a bug or suggest an improvement in the <a href={REPO_URL} target="_blank" rel="noopener noreferrer">public repository</a>.</li> : <li>Lexivane's code is released under the MIT licence. The link to the public repository appears here once the project owner publishes it.</li>}
         </ul>
       </div>
+      {SOCIAL_LINKS.length ? (
+        <div className="card stack">
+          <h2>Follow me</h2>
+          <p className="muted small">News about Lexivane and new versions.</p>
+          <div className="row">
+            {SOCIAL_LINKS.map((l) => <a key={l.id} className="btn" href={l.url} target="_blank" rel="noopener noreferrer">{l.label}<Icon name="external" size={14} /></a>)}
+          </div>
+        </div>
+      ) : null}
       <p className="small muted">Supporters receive no extra features, no badge and no priority. Learners who cannot give anything get exactly the same Lexivane.</p>
     </div>
   )

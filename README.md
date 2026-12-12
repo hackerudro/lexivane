@@ -151,6 +151,8 @@ Lexivane is plain React and Vite, with the vocabulary as JSON files in `src/data
 
 Lexivane is built and maintained by **Golam Morshed**.
 
-[Website](https://lexivane.app) · [GitHub](https://github.com/hackerudro) · [LinkedIn](https://www.linkedin.com/in/mordoc/) · [Support me](https://hackerudro.github.io/support/)
+[Website](https://lexivane.app) · [Support me](https://hackerudro.github.io/support/)
+
+**Follow me:** [LinkedIn](https://www.linkedin.com/in/mordoc/) · [X (Twitter)](https://x.com/pr0phet_s) · [Facebook](https://www.facebook.com/MJOLNlR/) · [GitHub](https://github.com/hackerudro)
 
 If Lexivane helps you, a star on this repository helps other learners find it.
