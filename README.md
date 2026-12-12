@@ -21,6 +21,8 @@
   &nbsp;·&nbsp;
   <a href="#how-to-use-it">How to use it</a>
   &nbsp;·&nbsp;
+  <a href="#languages">Languages</a>
+  &nbsp;·&nbsp;
   <a href="https://hackerudro.github.io/support/">Support me</a>
 </p>
 
@@ -41,7 +43,7 @@ Most word lists teach one word at a time. Lexivane teaches a **word family**: on
 - **Works offline.** It is one file that opens in your browser. Nothing is installed.
 - **No account.** Your progress stays in your own browser, on your own device.
 - **Built for IELTS and for real use.** Study plans for target bands 5.0 to 9.0, exam phrases, reading passages, speaking and writing practice.
-- **Bengali meanings** for every entry, which you can switch on or off.
+- **Made for many languages.** Lexivane explains words in the learner's own language. Bengali meanings are included today, and [more languages are planned](#languages).
 
 ## Download and install
 
@@ -96,6 +98,28 @@ Words you have studied come back in **Review** just before you would forget them
   &nbsp;&nbsp;
   <img src="docs/screenshots/phone-family.png" alt="Lexivane on a phone: a word family" width="270">
 </p>
+
+## Languages
+
+Lexivane teaches English, and it is built to explain each word in your own language. A language is one extra field on every entry, so a fluent speaker can add one without changing the app.
+
+| Language | | Status |
+|---|---|---|
+| English | English | App language |
+| বাংলা | Bengali | Meanings included |
+| हिन्दी | Hindi | Planned |
+| العربية | Arabic | Planned |
+| Español | Spanish | Planned |
+| Français | French | Planned |
+| Português | Portuguese | Planned |
+| 中文 | Chinese | Planned |
+| 日本語 | Japanese | Planned |
+| 한국어 | Korean | Planned |
+| Deutsch | German | Planned |
+
+"Planned" means not available yet. A language is added only when a fluent speaker has written and checked it. The Bengali meanings are not yet verified by a human translator.
+
+**Do you speak one of these, or another language?** See [Improving translations](CONTRIBUTING.md#improving-translations) and open an issue to start.
 
 ## Good to know
 
