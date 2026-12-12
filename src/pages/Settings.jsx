@@ -11,7 +11,7 @@ import { useCloud } from '../lib/cloud.jsx'
 import { CONTENT_VERSION } from '../lib/data.js'
 import { UI_LOCALES, NATIVE_LANGUAGES, selectableLocales, translationFor } from '../i18n/index.js'
 import { OBJECTIVE, pathwayFor, deadlineTime } from '../lib/pathway.js'
-import { REPO_URL, SUPPORT_LINKS } from '../lib/config.js'
+import { REPO_URL } from '../lib/config.js'
 import Onboarding from './Onboarding.jsx'
 
 const NO_DEADLINE = { kind: 'none', days: null, date: '' }
@@ -265,9 +265,9 @@ export default function Settings({ stats, param }) {
 
       <div className="card stack">
         <h2>Free and open</h2>
-        <p className="muted small">Lexivane is free, has no advertisements and locks nothing. If it has helped you, you may choose to support the project; support is voluntary and unlocks nothing.</p>
+        <p className="muted small">Lexivane is free, has no advertisements and locks nothing. If it has helped you, you may choose to support me; support is voluntary and unlocks nothing.</p>
         <div className="row">
-          <button className="btn" onClick={() => ui.go('support')}><Icon name="heart" size={15} />Support Lexivane{SUPPORT_LINKS.length ? '' : ' (how to help)'}</button>
+          <button className="btn" onClick={() => ui.go('support')}><Icon name="heart" size={15} />Support me</button>
           {REPO_URL ? <a className="btn" href={REPO_URL} target="_blank" rel="noopener noreferrer"><Icon name="code" size={15} />Source code</a> : null}
         </div>
       </div>

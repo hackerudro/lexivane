@@ -1,6 +1,6 @@
 ---
 title: "Help keep knowledge free."
-metaTitle: "Support Lexivane: help keep knowledge free"
+metaTitle: "Support me: help keep Lexivane free"
 crumb: "Support"
 description: "Lexivane is free, open source and carries no advertisements. Why it is free, how voluntary support helps, and what supporters do and do not get."
 updated: 2026-12-06

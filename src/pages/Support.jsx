@@ -13,12 +13,12 @@ export default function Support() {
         <p>Your support helps cover development and future improvements. It is entirely voluntary and does not unlock extra learning content or special privileges.</p>
         {SUPPORT_LINKS.length ? (
           <div className="row">
-            {SUPPORT_LINKS.map((l) => <a key={l.id} className="btn" href={l.url} target="_blank" rel="noopener noreferrer">{l.label}<Icon name="external" size={14} /></a>)}
+            {SUPPORT_LINKS.map((l) => <a key={l.id} className="btn primary" href={l.url} target="_blank" rel="noopener noreferrer">{l.label}<Icon name="external" size={14} /></a>)}
           </div>
         ) : (
           <div className="note">No support page has been set up for this copy of Lexivane yet, so there is nothing to click here. Everything stays free either way.</div>
         )}
-        {SUPPORT_LINKS.length ? <p className="small muted">These links open the provider's own website. Lexivane never sees or stores your payment details.</p> : null}
+        {SUPPORT_LINKS.length ? <p className="small muted">The button opens my support page in your browser. Lexivane never sees or stores your payment details.</p> : null}
       </div>
       <div className="card stack">
         <h2>Other ways to help</h2>
