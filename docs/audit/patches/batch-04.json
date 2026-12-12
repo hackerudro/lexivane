@@ -1,0 +1,94 @@
+{
+  "batch": "04",
+  "reviewed": [
+    "magnet", "mathematics", "microscope", "radiate", "code", "design", "encrypt",
+    "install", "network", "simulate", "store", "browse", "academy", "study",
+    "teach", "learn", "tutor", "lecture", "graduate", "scholar", "curriculum",
+    "report", "state", "write", "read", "listen", "edit", "print"
+  ],
+  "patches": [
+    {
+      "family": "design",
+      "field": "lookalike:resign",
+      "old": "To leave your job officially. It shares the letters -sign but has no connection.",
+      "new": "To leave your job officially. It shares the letters -sign, but its meaning has nothing to do with design.",
+      "category": "etymology",
+      "reason": "Resign comes from Latin re- + signare, the same root as design, so \"no connection\" is false; only the meaning is unrelated."
+    },
+    {
+      "family": "write",
+      "field": "usage.basic",
+      "old": "We made a promise, but only by speaking.",
+      "new": "We need an agreement on paper, not just a spoken promise.",
+      "category": "other",
+      "reason": "The basic sentence did not say the same thing as the improved sentence (\"We need a written agreement, not just a spoken promise\"), so the pair was not a real before/after."
+    }
+  ],
+  "flags": [
+    {
+      "family": "mathematics", "word": "mathematician", "pos": "noun", "field": "ex.speaking",
+      "category": "example",
+      "issue": "The example names a real person (Ramanujan). If the no-real-people rule applies to existing examples, replace it, e.g. \"I admire a mathematician from my country who taught himself almost everything.\""
+    },
+    {
+      "family": "write", "word": "writer", "pos": "noun", "field": "ex.speaking",
+      "category": "example",
+      "issue": "The example names a real person (Humayun Ahmed). If the no-real-people rule applies to existing examples, replace it, e.g. \"I admire writers whose stories are simple but very moving.\""
+    },
+    {
+      "family": "graduate", "word": "graduate", "pos": "noun", "field": "ex.everyday",
+      "category": "example",
+      "issue": "The example names a real organization (Rajshahi University). If the no-real-organizations rule applies to existing examples, change it to something like \"My brother is a graduate of a public university.\""
+    },
+    {
+      "family": "read", "word": "read", "pos": "verb", "field": "forms",
+      "category": "inflection",
+      "issue": "Forms are \"reads; reading\" with no past form. The past and past participle are \"read\" (same spelling, said RED). Other irregular verbs on the sheet list their past forms, so consider \"reads; read; reading\" unless identical spellings are left out on purpose."
+    },
+    {
+      "family": "radiate", "word": "radiation", "pos": "noun", "field": "affixes",
+      "category": "derivation",
+      "issue": "Affixes says \"-ation\" but the formation line says \"radiate (verb) + -ion\". The same mismatch is in simulate/simulation and graduate/graduation. Either list \"-ion\" (matching the formation, as encryption does) or keep \"-ation\" everywhere as a house convention; decide once for the whole database."
+    },
+    {
+      "family": "curriculum", "word": "curriculum", "pos": "noun", "field": "affixes",
+      "category": "etymology",
+      "issue": "\"-um\" is only the Latin noun ending, not a word-building affix in English (the Latin suffix is -culum on curr-). The formation line already says the word was borrowed whole, so I would leave affixes empty."
+    },
+    {
+      "family": "edit", "word": "edition", "pos": "noun", "field": "formation",
+      "category": "etymology",
+      "issue": "\"edit + -ion\" is historically backwards: edition came from Latin editio long before the verb edit existed (the family itself says edit is a back-formation from editor). Acceptable as a simple learner analysis, but a wording such as \"From Latin editio (a publishing), the same root as editor; the ending -ion makes a noun\" would be accurate."
+    },
+    {
+      "family": "write", "field": "usage.avoid",
+      "category": "grammar",
+      "issue": "\"Do not use write for computer keys in casual speech when you mean type\" is unclear and can be read as saying \"write an email\" is wrong, although the family's own example uses \"write emails\". Suggest dropping that clause and keeping only the \"write an exam / take an exam\" advice."
+    },
+    {
+      "family": "encrypt", "word": "encryption", "pos": "noun", "field": "syn",
+      "category": "other",
+      "issue": "The only synonym is \"coding\", which this database defines as writing computer programs, so it can mislead. \"encoding\" would be the closer word."
+    },
+    {
+      "family": "install", "word": "reinstall", "pos": "verb", "field": "member",
+      "category": "other",
+      "issue": "Level is missing (shown as \"-\"). Content is correct; the level needs an editorial value."
+    },
+    {
+      "family": "install", "word": "uninstall", "pos": "verb", "field": "member",
+      "category": "other",
+      "issue": "Level is missing (shown as \"-\"). Content is correct; the level needs an editorial value."
+    },
+    {
+      "family": "learn", "word": "learned", "pos": "adjective", "field": "member",
+      "category": "other",
+      "issue": "Level is missing (shown as \"-\"). Content is correct; the level needs an editorial value."
+    },
+    {
+      "family": "tutor", "word": "tutoring", "pos": "noun", "field": "member",
+      "category": "other",
+      "issue": "Level is missing (shown as \"-\"). Content is correct; the level needs an editorial value."
+    }
+  ]
+}

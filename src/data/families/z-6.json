@@ -1,0 +1,108 @@
+[
+  {
+    "id": "purchase",
+    "base": "purchase",
+    "lists": ["awl", "oxford3000", "business", "ielts"],
+    "topics": ["economy"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Purchase (verb) is the formal action of buying something. A purchase (noun) is the act of buying, or the thing that was bought. A purchaser is the person or company that buys.",
+    "root": { "form": "pour- + chacier", "origin": "Old French", "meaning": "to chase after something in order to get it" },
+    "usage": {
+      "basic": "The company bought new machines for the factory.",
+      "improved": "The company purchased new machinery for the factory.",
+      "target": "purchased",
+      "why": "\"Purchase\" is the formal partner of \"buy\". It is the normal choice in contracts, business reports and academic writing, and it has a ready noun: \"a purchase\".",
+      "avoid": "Do not use \"purchase\" for small everyday shopping in conversation: \"I purchased some bread\" sounds stiff or funny; say \"I bought some bread\". Keep it for formal writing and for large or official buying."
+    },
+    "related": [
+      { "word": "buy", "note": "The everyday word. Purchase means the same but is formal." },
+      { "word": "acquire", "note": "To get or buy something, especially something valuable such as a company, land or a skill." },
+      { "word": "sale", "note": "The act of selling. One person's purchase is another person's sale." }
+    ],
+    "lookalikes": [
+      { "word": "pursue", "note": "To follow something or try to achieve it: pursue a career. It comes from the same old idea of chasing, but it does not mean buy." },
+      { "word": "purpose", "note": "The reason for doing something. It only shares the first letters." }
+    ],
+    "members": [
+      {
+        "word": "purchase",
+        "pos": "verb",
+        "role": "base",
+        "def": "To buy something (a formal word).",
+        "bn": "ক্রয় করা; কেনা",
+        "ipa": "/ˈpɝːtʃəs/",
+        "say": "PUR-chus",
+        "ex": {
+          "everyday": "Tickets can be purchased online or at the station.",
+          "professional": "The firm purchased new accounting software last year.",
+          "speaking": "I recently purchased a second-hand laptop online, and it works perfectly.",
+          "writing": "Consumers are more likely to purchase products that are advertised by famous people."
+        },
+        "syn": ["buy", "acquire", "obtain", "pay for"],
+        "ant": ["sell"],
+        "col": ["purchase goods", "purchase a ticket", "purchase a property", "purchase online", "purchase from a supplier", "purchasing power"],
+        "grammar": "Transitive verb: purchase something (FROM someone / FOR + price). Formal. Often passive in notices: Tickets may be purchased at the door.",
+        "mistakes": "The second syllable is weak: PUR-chus, not \"pur-CHASE\". Do not say \"purchase to a shop\"; say \"purchase from a shop\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "purCHASE: you CHASE after the thing you want — and then you buy it.",
+        "formation": "From Old French pourchacier (to chase after, to obtain). The base verb of the family.",
+        "affixes": [],
+        "forms": ["purchases", "purchased", "purchasing"]
+      },
+      {
+        "word": "purchase",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of buying something, or a thing that has been bought.",
+        "bn": "ক্রয়; কেনা জিনিস",
+        "ipa": "/ˈpɝːtʃəs/",
+        "say": "PUR-chus",
+        "ex": {
+          "everyday": "Keep your receipt as proof of purchase.",
+          "professional": "The purchase of the new warehouse was completed in June.",
+          "speaking": "My best purchase this year was a good pair of running shoes.",
+          "writing": "Online reviews strongly influence the purchases that young consumers make."
+        },
+        "syn": ["acquisition", "buy", "order"],
+        "ant": ["sale"],
+        "col": ["make a purchase", "proof of purchase", "purchase price", "online purchase", "a major purchase", "date of purchase"],
+        "grammar": "Countable (a purchase, several purchases) or uncountable (the purchase of land). Patterns: the purchase OF something; make a purchase.",
+        "mistakes": "Do not say \"do a purchase\". Say \"make a purchase\". The noun and the verb are pronounced the same: PUR-chus.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "A receipt is your \"proof of PURCHASE\" — learn the noun inside this everyday phrase.",
+        "formation": "The verb purchase used as a noun with no change in spelling.",
+        "affixes": [],
+        "forms": ["purchases"]
+      },
+      {
+        "word": "purchaser",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person or company that buys something (a formal word).",
+        "bn": "ক্রেতা",
+        "ipa": "/ˈpɝːtʃəsər/",
+        "say": "PUR-chuh-ser",
+        "ex": {
+          "everyday": "The purchaser of the house next door plans to turn it into a clinic.",
+          "professional": "The purchaser must pay a ten percent deposit when the contract is signed.",
+          "speaking": "When I sold my old motorbike, the purchaser paid me in cash on the same day.",
+          "writing": "First-time purchasers of property often struggle with rising house prices."
+        },
+        "syn": ["buyer", "customer", "consumer"],
+        "ant": ["seller", "vendor"],
+        "col": ["the purchaser of the property", "potential purchaser", "first-time purchaser", "the original purchaser", "purchaser and seller"],
+        "grammar": "Countable noun. Formal; used mainly in contracts, property deals and business documents. In everyday English, say buyer or customer.",
+        "mistakes": "Do not use it for ordinary shoppers in conversation: not \"The shop was full of purchasers\" but \"The shop was full of customers\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "-er is the doer: a buyER buys, a purchasER purchases.",
+        "formation": "purchase (verb) + -er → purchaser. Only -r is added because the verb ends in e.",
+        "affixes": ["-er"],
+        "forms": ["purchasers"]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1265 @@
+[
+ {
+  "id": "educate",
+  "base": "educate",
+  "lists": [
+   "ielts",
+   "essential",
+   "oxford3000"
+  ],
+  "topics": [
+   "education",
+   "society",
+   "government",
+   "healthcare"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Educate is the action of teaching people. Education is the process or the system of teaching and learning. Educational describes something that teaches you or is connected with education. An educator is a person who teaches. Educated describes a person who has had a good education. Uneducated is the opposite.",
+  "root": {
+   "form": "educare",
+   "origin": "Latin",
+   "meaning": "to bring up, to train a child"
+  },
+  "usage": {
+   "basic": "We should tell people about the dangers of smoking.",
+   "improved": "We should educate people about the dangers of smoking.",
+   "target": "educate",
+   "why": "\"Tell\" happens once. \"Educate\" means giving people real knowledge and understanding over time, so that their behavior can change. It is stronger and more formal.",
+   "avoid": "Do not use \"educate\" for giving one small piece of information. \"Can you educate me where the bank is?\" is wrong — say \"Can you tell me where the bank is?\""
+  },
+  "related": [
+   {
+    "word": "teach",
+    "note": "To help someone learn a subject or skill. Teach is the everyday word; educate is wider and more formal."
+   },
+   {
+    "word": "train",
+    "note": "To teach the practical skills for a job or activity. You train a nurse to give injections; you educate a child."
+   },
+   {
+    "word": "instruct",
+    "note": "To tell someone how to do something step by step. More formal and narrower than educate."
+   }
+  ],
+  "members": [
+   {
+    "word": "educate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To teach someone, especially at a school or college, or to give people knowledge about a subject.",
+    "bn": "শিক্ষা দেওয়া, শিক্ষিত করে তোলা",
+    "ipa": "/ˈɛdʒukeɪt/",
+    "say": "EJ-oo-kayt",
+    "ex": {
+     "everyday": "Parents should educate their children about road safety.",
+     "professional": "Nurses educate patients about how to take their medication correctly.",
+     "speaking": "I was educated at a small school in my hometown before I moved to the city.",
+     "writing": "Governments should educate the public about healthy eating in order to reduce obesity."
+    },
+    "syn": [
+     "teach",
+     "instruct",
+     "train"
+    ],
+    "ant": [],
+    "col": [
+     "educate children",
+     "educate the public",
+     "educate patients",
+     "educate someone about",
+     "be educated at"
+    ],
+    "grammar": "Transitive verb: educate + person. Patterns: educate someone ABOUT / ON a topic; be educated AT a school.",
+    "mistakes": "Do not say \"educate about health to people\". Say \"educate people about health\". The person comes right after the verb.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "EDUCATion is what a school gives; to EDUCATE is to give it.",
+    "formation": "Latin educare (to bring up) → educate (verb). The ending -ate marks the verb.",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "educates",
+     "educated",
+     "educating"
+    ]
+   },
+   {
+    "word": "education",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The process of teaching and learning, especially in schools and universities.",
+    "bn": "শিক্ষা",
+    "ipa": "/ˌɛdʒuˈkeɪʃən/",
+    "say": "ej-oo-KAY-shun",
+    "ex": {
+     "everyday": "My parents worked hard to give me a good education.",
+     "professional": "The clinic offers patient education sessions on managing diabetes.",
+     "speaking": "I believe education is the most valuable thing my parents gave me.",
+     "writing": "Free education for all children is the most effective way to reduce poverty."
+    },
+    "syn": [
+     "schooling",
+     "teaching",
+     "learning"
+    ],
+    "ant": [
+     "ignorance"
+    ],
+    "col": [
+     "higher education",
+     "primary education",
+     "get an education",
+     "quality education",
+     "education system",
+     "access to education"
+    ],
+    "grammar": "Usually uncountable (Education is important). Use \"a/an\" for one person's schooling, usually with an adjective: a good education, get an education. Do not use a plural.",
+    "mistakes": "Do not say \"educations\" or \"an education is important\". Say \"Education is important\" and \"She had a good education\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "The stress moves: EJ-oo-kayt → ej-oo-KAY-shun, like all -ation nouns.",
+    "formation": "educate (verb) − e + -ion → education (noun).",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": []
+   },
+   {
+    "word": "educational",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with education, or helping you learn something.",
+    "bn": "শিক্ষামূলক, শিক্ষা-সংক্রান্ত",
+    "ipa": "/ˌɛdʒuˈkeɪʃənəl/",
+    "say": "ej-oo-KAY-shuh-nul",
+    "ex": {
+     "everyday": "The museum trip was fun and educational for the kids.",
+     "professional": "We give each new patient educational materials about their treatment plan.",
+     "speaking": "I like watching educational videos online because I always learn something new.",
+     "writing": "Educational programs on television can support children's learning when they are used wisely."
+    },
+    "syn": [
+     "instructive",
+     "informative",
+     "academic"
+    ],
+    "ant": [],
+    "col": [
+     "educational program",
+     "educational institution",
+     "educational materials",
+     "educational opportunities",
+     "educational background"
+    ],
+    "grammar": "Adjective. Before a noun (educational toys) or after be (The trip was educational).",
+    "mistakes": "\"Educational\" describes things, not people. Not \"an educational man\" but \"an educated man\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "A thing is educationAL; a person is educatED.",
+    "formation": "education (noun) + -al → educational (adjective).",
+    "affixes": [
+     "-ion",
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "educator",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is to teach or to work in education.",
+    "bn": "শিক্ষাবিদ, শিক্ষাদানকারী",
+    "ipa": "/ˈɛdʒukeɪtər/",
+    "say": "EJ-oo-kay-ter",
+    "ex": {
+     "everyday": "My aunt has been an educator for thirty years and still loves her work.",
+     "professional": "The hospital hired a diabetes educator to guide newly diagnosed patients.",
+     "speaking": "One educator who really inspired me was my high school science teacher.",
+     "writing": "Educators play a central role in shaping the values and skills of the next generation."
+    },
+    "syn": [
+     "teacher",
+     "instructor",
+     "lecturer"
+    ],
+    "ant": [
+     "student",
+     "learner"
+    ],
+    "col": [
+     "experienced educator",
+     "health educator",
+     "nurse educator",
+     "leading educator",
+     "educators and parents"
+    ],
+    "grammar": "Countable noun for a person. More formal than \"teacher\"; common in American English and in job titles.",
+    "mistakes": "In daily talk say \"teacher\". \"My son's educator\" sounds too formal — say \"my son's teacher\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-or is a person: doctor, actor, educator.",
+    "formation": "educate (verb) − e + -or (a person who does it) → educator (noun).",
+    "affixes": [
+     "-or"
+    ],
+    "forms": [
+     "educators"
+    ]
+   },
+   {
+    "word": "educated",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having learned a lot through school, college or study.",
+    "bn": "শিক্ষিত",
+    "ipa": "/ˈɛdʒukeɪtɪd/",
+    "say": "EJ-oo-kay-tid",
+    "ex": {
+     "everyday": "She comes from a well-educated family of doctors and teachers.",
+     "professional": "We need an educated guess about next month's claim volume.",
+     "speaking": "My mother is not highly educated, but she is one of the wisest people I know.",
+     "writing": "A well-educated workforce attracts foreign investment and strengthens the national economy."
+    },
+    "syn": [
+     "learned",
+     "knowledgeable",
+     "literate"
+    ],
+    "ant": [
+     "uneducated",
+     "illiterate"
+    ],
+    "col": [
+     "well-educated",
+     "highly educated",
+     "educated guess",
+     "educated person",
+     "university-educated"
+    ],
+    "grammar": "Adjective. Often with an adverb: well-educated, highly educated. \"An educated guess\" = a guess based on knowledge.",
+    "mistakes": "Do not say \"good educated\". Say \"well-educated\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "An educatED person has finishED a lot of education.",
+    "formation": "educate (verb) + -d → educated (adjective from the past participle).",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "uneducated",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Having had little or no school education.",
+    "bn": "অশিক্ষিত",
+    "ipa": "/ʌnˈɛdʒukeɪtɪd/",
+    "say": "un-EJ-oo-kay-tid",
+    "ex": {
+     "everyday": "My grandfather was uneducated, but he made sure all his children went to school.",
+     "professional": "Health leaflets must be simple enough for uneducated readers to follow.",
+     "speaking": "In the past, many women in my village remained uneducated because there was no school nearby.",
+     "writing": "Uneducated adults often struggle to find stable work, which keeps their families in poverty."
+    },
+    "syn": [
+     "unschooled",
+     "illiterate"
+    ],
+    "ant": [
+     "educated",
+     "well-educated"
+    ],
+    "col": [
+     "uneducated people",
+     "remain uneducated",
+     "poor and uneducated",
+     "largely uneducated",
+     "uneducated workers"
+    ],
+    "grammar": "Adjective. Before a noun or after be / remain. It can sound rude about one person, so use it carefully.",
+    "mistakes": "The prefix is un-, not in- or non-. Not \"ineducated\". A softer phrase is \"with little formal education\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "un- = not. UN + educated = NOT educated.",
+    "formation": "un- (not) + educated → uneducated (adjective).",
+    "affixes": [
+     "un-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "science",
+  "base": "science",
+  "lists": [
+   "ielts",
+   "science",
+   "essential",
+   "oxford3000"
+  ],
+  "topics": [
+   "science",
+   "education",
+   "technology",
+   "healthcare"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Science is the knowledge and the study. A scientist is the person who does this study. Scientific describes something connected with science or done in a careful, tested way. Scientifically describes how something is done or proved. Unscientific describes something that does not follow the careful methods of science.",
+  "root": {
+   "form": "scientia",
+   "origin": "Latin",
+   "meaning": "knowledge"
+  },
+  "usage": {
+   "basic": "There is no real proof that this drink cures a cold.",
+   "improved": "There is no scientific evidence that this drink cures a cold.",
+   "target": "scientific",
+   "why": "\"Scientific evidence\" tells the reader that you mean proof from careful tests and research, not just someone's opinion. It makes an argument sound exact and academic.",
+   "avoid": "Do not add \"scientific\" to an ordinary opinion to make it sound strong. \"My scientific opinion is that tea is better than coffee\" sounds silly unless you really tested it."
+  },
+  "related": [
+   {
+    "word": "research",
+    "note": "Careful study to discover new facts. Research is the work; science is the whole field of knowledge."
+   },
+   {
+    "word": "technology",
+    "note": "The practical use of scientific knowledge to make tools and machines."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "conscience",
+    "note": "The feeling inside you that tells you what is right or wrong. It contains the letters \"science\" but is pronounced KAHN-shuns and has a different meaning."
+   },
+   {
+    "word": "conscious",
+    "note": "Awake and aware. It shares the Latin root for \"know\" but is not part of this family."
+   }
+  ],
+  "members": [
+   {
+    "word": "science",
+    "pos": "noun",
+    "role": "base",
+    "def": "The study of the natural world through watching, measuring and testing; the knowledge we get from this.",
+    "bn": "বিজ্ঞান",
+    "ipa": "/ˈsaɪəns/",
+    "say": "SY-uns",
+    "ex": {
+     "everyday": "My daughter loves science, especially learning about space.",
+     "professional": "Modern medical science has made many serious diseases treatable.",
+     "speaking": "Science was my favorite subject at school because I enjoyed doing experiments.",
+     "writing": "Advances in science have greatly increased human life expectancy over the past century."
+    },
+    "syn": [
+     "knowledge",
+     "research"
+    ],
+    "ant": [],
+    "col": [
+     "science and technology",
+     "medical science",
+     "computer science",
+     "study science",
+     "science teacher",
+     "advances in science"
+    ],
+    "grammar": "Uncountable for the general idea (Science is useful). Countable for a branch: the natural sciences, the social sciences.",
+    "mistakes": "Do not say \"the science is important\" for the general idea. Say \"Science is important\". Spelling: sc-ie-nce; the first c is silent.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Say it in two beats: SY-uns. The letters \"sc\" sound like a simple s, as in \"scissors\".",
+    "formation": "Latin scientia (knowledge) → science (noun).",
+    "affixes": [
+     "-ence"
+    ],
+    "forms": [
+     "sciences"
+    ]
+   },
+   {
+    "word": "scientist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who studies or works in science.",
+    "bn": "বিজ্ঞানী",
+    "ipa": "/ˈsaɪəntɪst/",
+    "say": "SY-un-tist",
+    "ex": {
+     "everyday": "My nephew wants to be a scientist when he grows up.",
+     "professional": "Our data scientist built a model to predict which claims will be denied.",
+     "speaking": "If I could meet any scientist from history, I would choose Marie Curie.",
+     "writing": "Scientists warn that global temperatures will continue to rise unless emissions are reduced."
+    },
+    "syn": [
+     "researcher",
+     "expert"
+    ],
+    "ant": [],
+    "col": [
+     "leading scientist",
+     "data scientist",
+     "research scientist",
+     "scientists believe",
+     "team of scientists",
+     "scientists have discovered"
+    ],
+    "grammar": "Countable noun for a person. Often with a field before it: a computer scientist, a climate scientist.",
+    "mistakes": "Not \"scienceman\" or \"sciencer\". The person is a \"scientist\". Note the t: scien-t-ist.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "-ist is a person: artist, dentist, scientist.",
+    "formation": "science → scient- + -ist (a person) → scientist. The c changes to t.",
+    "affixes": [
+     "-ist"
+    ],
+    "forms": [
+     "scientists"
+    ]
+   },
+   {
+    "word": "scientific",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with science, or done in a careful, organized way using tests and facts.",
+    "bn": "বৈজ্ঞানিক",
+    "ipa": "/ˌsaɪənˈtɪfɪk/",
+    "say": "sy-un-TIF-ik",
+    "ex": {
+     "everyday": "I don't believe that story because there is no scientific proof.",
+     "professional": "Our treatment guidelines are based on the latest scientific research.",
+     "speaking": "I enjoy reading about scientific discoveries, particularly in medicine.",
+     "writing": "Public health policies should be based on scientific evidence rather than on political opinion."
+    },
+    "syn": [
+     "evidence-based",
+     "systematic",
+     "research-based"
+    ],
+    "ant": [
+     "unscientific"
+    ],
+    "col": [
+     "scientific research",
+     "scientific evidence",
+     "scientific method",
+     "scientific discovery",
+     "scientific knowledge",
+     "scientific study"
+    ],
+    "grammar": "Adjective. Mostly before a noun: scientific evidence. After be it means careful and exact: Her approach is very scientific.",
+    "mistakes": "Do not say \"science research\" or \"science evidence\". Use the adjective: scientific research, scientific evidence.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "The stress jumps to TIF: SY-uns → sy-un-TIF-ik.",
+    "formation": "science → scient- + -ific → scientific (adjective). The c changes to t.",
+    "affixes": [
+     "-ific"
+    ],
+    "forms": []
+   },
+   {
+    "word": "scientifically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that uses or follows the methods of science.",
+    "bn": "বৈজ্ঞানিকভাবে",
+    "ipa": "/ˌsaɪənˈtɪfɪkli/",
+    "say": "sy-un-TIF-ik-lee",
+    "ex": {
+     "everyday": "Is it scientifically true that carrots help you see better?",
+     "professional": "The drug has been scientifically tested on more than five thousand patients.",
+     "speaking": "I only trust health advice that has been scientifically proven.",
+     "writing": "It has been scientifically proven that regular exercise lowers the risk of heart disease."
+    },
+    "syn": [
+     "systematically",
+     "methodically"
+    ],
+    "ant": [],
+    "col": [
+     "scientifically proven",
+     "scientifically tested",
+     "scientifically based",
+     "scientifically accurate",
+     "scientifically speaking"
+    ],
+    "grammar": "Adverb. Most often before a past participle or adjective: scientifically proven, scientifically accurate.",
+    "mistakes": "Spelling: scientific + ally = scientifically. Not \"scientificly\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Learn the block \"scientifically proven\" — it is very useful in essays about health.",
+    "formation": "scientific (adjective) + -ally → scientifically (adverb).",
+    "affixes": [
+     "-ific",
+     "-ally"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unscientific",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not using careful tests and facts; not following the methods of science.",
+    "bn": "অবৈজ্ঞানিক",
+    "ipa": "/ˌʌnsaɪənˈtɪfɪk/",
+    "say": "un-sy-un-TIF-ik",
+    "ex": {
+     "everyday": "Asking only five friends is an unscientific way to find out what people think.",
+     "professional": "The report was rejected because its sampling method was unscientific.",
+     "speaking": "I think many diet tips on social media are completely unscientific.",
+     "writing": "Unscientific claims about vaccines spread rapidly online and can put public health at risk."
+    },
+    "syn": [
+     "unproven",
+     "unsystematic"
+    ],
+    "ant": [
+     "scientific"
+    ],
+    "col": [
+     "unscientific claim",
+     "unscientific method",
+     "unscientific approach",
+     "completely unscientific",
+     "unscientific survey"
+    ],
+    "grammar": "Adjective. Before a noun (an unscientific claim) or after be (The method was unscientific).",
+    "mistakes": "The prefix is un-, not non-, when you criticize. \"Non-scientific\" only means \"not about science\" (non-scientific subjects such as history).",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "un- = not. UN-scientific = NOT based on tests and facts.",
+    "formation": "un- (not) + scientific → unscientific (adjective).",
+    "affixes": [
+     "un-",
+     "-ific"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "experiment",
+  "base": "experiment",
+  "lists": [
+   "ielts",
+   "science",
+   "oxford3000"
+  ],
+  "topics": [
+   "science",
+   "education",
+   "healthcare",
+   "technology"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "An experiment (noun) is a test done to learn or prove something. To experiment (verb) is to do such tests or to try new things. Experimental describes something that is new, still being tested, or connected with experiments. Experimentally describes how something was found or tested. Experimentation is the general activity of doing experiments or trying new ideas.",
+  "root": {
+   "form": "experiri",
+   "origin": "Latin",
+   "meaning": "to try, to test (the same root as \"experience\" and \"expert\")"
+  },
+  "usage": {
+   "basic": "The scientists did a test to see how the medicine affects sleep.",
+   "improved": "The scientists conducted an experiment to see how the medicine affects sleep.",
+   "target": "experiment",
+   "why": "A \"test\" can be anything, even a school exam. An \"experiment\" is a planned scientific test with controlled conditions, done to discover something new.",
+   "avoid": "Do not use \"experiment\" for a routine check or an exam. \"The doctor did an experiment on my blood\" is wrong and sounds frightening — say \"The doctor did a blood test\"."
+  },
+  "related": [
+   {
+    "word": "test",
+    "note": "A check to see if something works or is true. Wider and more everyday than experiment."
+   },
+   {
+    "word": "trial",
+    "note": "A test of a new product or medicine on people over time, as in \"clinical trial\"."
+   },
+   {
+    "word": "research",
+    "note": "The whole careful study of a subject. An experiment is one method used in research."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "experience",
+    "note": "Knowledge or skill from doing something, or something that happens to you. Learners often mix them up: you HAVE an experience, but you DO an experiment."
+   },
+   {
+    "word": "expert",
+    "note": "A person with special knowledge. It comes from the same Latin root but is not a member of this family."
+   }
+  ],
+  "members": [
+   {
+    "word": "experiment",
+    "pos": "noun",
+    "role": "base",
+    "def": "A careful scientific test done to discover something or to see if an idea is true.",
+    "bn": "পরীক্ষা, পরীক্ষা-নিরীক্ষা",
+    "ipa": "/ɪkˈspɛrɪmənt/",
+    "say": "ik-SPEH-rih-munt",
+    "ex": {
+     "everyday": "The children did a simple experiment with ice and salt in the kitchen.",
+     "professional": "The lab conducted an experiment to compare the two testing methods.",
+     "speaking": "I still remember a chemistry experiment at school that went wrong and filled the room with smoke.",
+     "writing": "Some people argue that experiments on animals are necessary for the development of new medicines."
+    },
+    "syn": [
+     "test",
+     "trial",
+     "investigation"
+    ],
+    "ant": [],
+    "col": [
+     "conduct an experiment",
+     "carry out an experiment",
+     "do an experiment",
+     "scientific experiment",
+     "laboratory experiment",
+     "experiments on animals"
+    ],
+    "grammar": "Countable noun. Verbs: do / conduct / carry out / perform an experiment. Patterns: an experiment ON something or WITH something.",
+    "mistakes": "Do not say \"make an experiment\". Say \"do\" or \"conduct an experiment\". Do not confuse with \"experience\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "EXPERiment — what an EXPERt does in a lab to test an idea.",
+    "formation": "Latin experimentum (a test) → experiment (noun). The ending -ment marks the noun.",
+    "affixes": [
+     "-ment"
+    ],
+    "forms": [
+     "experiments"
+    ]
+   },
+   {
+    "word": "experiment",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To do scientific tests, or to try new ideas or methods to see what happens.",
+    "bn": "পরীক্ষা-নিরীক্ষা করা, নতুন কিছু চেষ্টা করে দেখা",
+    "ipa": "/ɪkˈspɛrɪmɛnt/",
+    "say": "ik-SPEH-rih-ment",
+    "ex": {
+     "everyday": "I like to experiment with new recipes on weekends.",
+     "professional": "The team is experimenting with a new workflow to speed up payment posting.",
+     "speaking": "When I study, I experiment with different techniques to see which one helps me remember more.",
+     "writing": "Schools should be free to experiment with new teaching methods that suit their own students."
+    },
+    "syn": [
+     "test",
+     "try out",
+     "explore"
+    ],
+    "ant": [],
+    "col": [
+     "experiment with ideas",
+     "experiment with methods",
+     "experiment on animals",
+     "free to experiment",
+     "experiment with different styles"
+    ],
+    "grammar": "Intransitive verb — it needs a preposition. experiment WITH (try something new); experiment ON (use as a test subject).",
+    "mistakes": "Do not say \"experiment a new method\". Say \"experiment WITH a new method\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "You experiment WITH things you try, and ON the subjects you test.",
+    "formation": "experiment (noun) → experiment (verb). The same spelling; the last syllable is said a little more clearly.",
+    "affixes": [
+     "-ment"
+    ],
+    "forms": [
+     "experiments",
+     "experimented",
+     "experimenting"
+    ]
+   },
+   {
+    "word": "experimental",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "New and still being tested; or connected with scientific experiments.",
+    "bn": "পরীক্ষামূলক",
+    "ipa": "/ɪkˌspɛrɪˈmɛntəl/",
+    "say": "ik-speh-rih-MEN-tul",
+    "ex": {
+     "everyday": "The band's new album is quite experimental, and not everyone likes it.",
+     "professional": "Insurance does not usually cover experimental treatments.",
+     "speaking": "My school tried an experimental program in which we studied outdoors once a week.",
+     "writing": "Experimental drugs should be tested thoroughly before they are offered to the public."
+    },
+    "syn": [
+     "trial",
+     "pilot",
+     "untested"
+    ],
+    "ant": [
+     "proven",
+     "established"
+    ],
+    "col": [
+     "experimental treatment",
+     "experimental drug",
+     "experimental stage",
+     "experimental data",
+     "experimental design",
+     "experimental study"
+    ],
+    "grammar": "Adjective. Usually before a noun: an experimental drug. Also after be: The method is still experimental.",
+    "mistakes": "Do not confuse with \"experienced\". An experienced doctor has many years of practice; an experimental drug is still being tested.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "ExperiMENTAL = still in the experiMENT stage, not yet proven.",
+    "formation": "experiment (noun) + -al → experimental (adjective).",
+    "affixes": [
+     "-ment",
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "experimentally",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "By doing experiments; or as a test to see if something works.",
+    "bn": "পরীক্ষামূলকভাবে, পরীক্ষার মাধ্যমে",
+    "ipa": "/ɪkˌspɛrɪˈmɛntəli/",
+    "say": "ik-speh-rih-MEN-tuh-lee",
+    "ex": {
+     "everyday": "The city is experimentally closing the main street to cars on Sundays.",
+     "professional": "The theory has been experimentally confirmed by three independent laboratories.",
+     "speaking": "My company experimentally introduced a four-day week, and I really enjoyed it.",
+     "writing": "A scientific theory is accepted only after it has been experimentally tested many times."
+    },
+    "syn": [
+     "tentatively",
+     "as a trial"
+    ],
+    "ant": [],
+    "col": [
+     "experimentally confirmed",
+     "experimentally tested",
+     "experimentally proven",
+     "determined experimentally",
+     "experimentally introduced"
+    ],
+    "grammar": "Adverb. Often before a past participle (experimentally confirmed) or after a verb (determined experimentally). Mostly academic.",
+    "mistakes": "Spelling: experimental + ly = experimentally, with double l.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "experimental + ly. You meet it most in research papers: \"experimentally confirmed\".",
+    "formation": "experimental (adjective) + -ly → experimentally (adverb).",
+    "affixes": [
+     "-ment",
+     "-al",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "experimentation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The activity of doing experiments or trying new ideas and methods.",
+    "bn": "পরীক্ষা-নিরীক্ষার প্রক্রিয়া",
+    "ipa": "/ɪkˌspɛrɪmɛnˈteɪʃən/",
+    "say": "ik-speh-rih-men-TAY-shun",
+    "ex": {
+     "everyday": "After some experimentation, I finally found a coffee recipe I love.",
+     "professional": "Careful experimentation showed that the new form reduced data-entry errors.",
+     "speaking": "I think learning a language needs a lot of experimentation, because one method doesn't suit everyone.",
+     "writing": "Animal experimentation remains one of the most controversial issues in modern medical research."
+    },
+    "syn": [
+     "testing",
+     "trial and error",
+     "research"
+    ],
+    "ant": [],
+    "col": [
+     "animal experimentation",
+     "scientific experimentation",
+     "through experimentation",
+     "a period of experimentation",
+     "careful experimentation"
+    ],
+    "grammar": "Uncountable noun. Pattern: experimentation WITH something. \"An experiment\" is one test; \"experimentation\" is the activity in general.",
+    "mistakes": "Do not say \"an experimentation\" or \"experimentations\". For one test, say \"an experiment\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "experiment (one test) + -ation (the ongoing activity) = lots of testing.",
+    "formation": "experiment (verb) + -ation → experimentation (noun).",
+    "affixes": [
+     "-ment",
+     "-ation"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "invent",
+  "base": "invent",
+  "lists": [
+   "ielts",
+   "science",
+   "technology",
+   "oxford3000"
+  ],
+  "topics": [
+   "technology",
+   "science",
+   "education",
+   "economy"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Invent is the action of making something completely new. An invention is the new thing that was made, or the act of making it. An inventor is the person who invents. Inventive describes a person or idea that is full of new and clever thinking.",
+  "root": {
+   "form": "in- + venire",
+   "origin": "Latin",
+   "meaning": "to come upon, to find"
+  },
+  "usage": {
+   "basic": "Who was the first person to make the telephone?",
+   "improved": "Who invented the telephone?",
+   "target": "invented",
+   "why": "\"Make\" can mean building any copy of a thing. \"Invent\" means creating it for the very first time in history, which is exactly the meaning here.",
+   "avoid": "Do not use \"invent\" for something that already existed in nature. \"Scientists invented a new planet\" is wrong — say \"discovered a new planet\". Invent = make something new; discover = find something that was already there."
+  },
+  "related": [
+   {
+    "word": "discover",
+    "note": "To find something that already existed but was unknown. Edison invented the light bulb; Columbus did not invent America."
+   },
+   {
+    "word": "innovate",
+    "note": "To bring in new ideas or improve existing things. Innovating does not always mean making a completely new object."
+   },
+   {
+    "word": "design",
+    "note": "To plan how something will look and work. You can design a new version of something without inventing it."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "inventory",
+    "note": "A full list of goods or supplies in a place (medical inventory). It looks like \"inventor\" but has nothing to do with inventing."
+   },
+   {
+    "word": "invest",
+    "note": "To put money or time into something to get a benefit later. Only the ending is different."
+   }
+  ],
+  "members": [
+   {
+    "word": "invent",
+    "pos": "verb",
+    "role": "base",
+    "def": "To make or think of something completely new that did not exist before.",
+    "bn": "উদ্ভাবন করা, নতুন কিছু আবিষ্কার করে তৈরি করা",
+    "ipa": "/ɪnˈvɛnt/",
+    "say": "in-VENT",
+    "ex": {
+     "everyday": "My son invented a game that the whole family now plays.",
+     "professional": "The company invented a device that measures blood sugar without a needle.",
+     "speaking": "I often wonder who invented the internet, because I can't imagine my life without it.",
+     "writing": "Since the wheel was invented, humans have continued to search for faster ways to travel."
+    },
+    "syn": [
+     "create",
+     "devise",
+     "design",
+     "come up with"
+    ],
+    "ant": [],
+    "col": [
+     "invent a machine",
+     "invent a device",
+     "invent a method",
+     "newly invented",
+     "invent an excuse",
+     "invent a story"
+    ],
+    "grammar": "Transitive verb: invent + noun. Often passive: The telephone was invented in 1876. It can also mean to make up a false story or excuse.",
+    "mistakes": "Do not say \"Newton invented gravity\". Gravity already existed, so say \"Newton discovered gravity\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "INVENT = bring something new INto the world. DISCOVER = take the COVER off something already there.",
+    "formation": "Latin invenire (to come upon, find) → invent (verb).",
+    "affixes": [
+     "in-"
+    ],
+    "forms": [
+     "invents",
+     "invented",
+     "inventing"
+    ]
+   },
+   {
+    "word": "invention",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A new thing that someone has made for the first time, or the act of making it.",
+    "bn": "উদ্ভাবন, নতুন আবিষ্কৃত জিনিস",
+    "ipa": "/ɪnˈvɛnʃən/",
+    "say": "in-VEN-shun",
+    "ex": {
+     "everyday": "The washing machine is an invention that saves families hours of work.",
+     "professional": "The firm applied for a patent to protect its latest invention.",
+     "speaking": "In my opinion, the most useful invention of the last century is the mobile phone.",
+     "writing": "The invention of the printing press made books cheaper and helped to spread education."
+    },
+    "syn": [
+     "creation",
+     "innovation",
+     "design"
+    ],
+    "ant": [],
+    "col": [
+     "the invention of",
+     "a new invention",
+     "a useful invention",
+     "the greatest invention",
+     "modern inventions",
+     "patent an invention"
+    ],
+    "grammar": "Countable for a thing (a useful invention). Uncountable for the act (the invention of the telephone).",
+    "mistakes": "Do not confuse with \"discovery\". Electricity was a discovery; the light bulb was an invention.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "invent + -ion = the thing or the act, like collect → collection.",
+    "formation": "invent (verb) + -ion → invention (noun).",
+    "affixes": [
+     "in-",
+     "-ion"
+    ],
+    "forms": [
+     "inventions"
+    ]
+   },
+   {
+    "word": "inventor",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who makes or thinks of something completely new.",
+    "bn": "উদ্ভাবক",
+    "ipa": "/ɪnˈvɛntər/",
+    "say": "in-VEN-ter",
+    "ex": {
+     "everyday": "The inventor of the zipper probably never knew how popular it would become.",
+     "professional": "The inventor licensed her medical device to a large manufacturer.",
+     "speaking": "As a child, I dreamed of becoming an inventor and building my own robot.",
+     "writing": "Inventors should be rewarded by law so that they are encouraged to develop new ideas."
+    },
+    "syn": [
+     "creator",
+     "designer",
+     "innovator"
+    ],
+    "ant": [],
+    "col": [
+     "the inventor of",
+     "famous inventor",
+     "young inventor",
+     "brilliant inventor",
+     "inventors and scientists"
+    ],
+    "grammar": "Countable noun for a person. Pattern: the inventor OF something.",
+    "mistakes": "Spelling: inventor ends in -or, not -er. Not \"inventer\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-or is a person: actor, doctor, inventor.",
+    "formation": "invent (verb) + -or (a person who does it) → inventor (noun).",
+    "affixes": [
+     "in-",
+     "-or"
+    ],
+    "forms": [
+     "inventors"
+    ]
+   },
+   {
+    "word": "inventive",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Good at thinking of new and clever ideas; showing new and clever thinking.",
+    "bn": "উদ্ভাবনী ক্ষমতাসম্পন্ন, নতুন চিন্তায় পারদর্শী",
+    "ipa": "/ɪnˈvɛntɪv/",
+    "say": "in-VEN-tiv",
+    "ex": {
+     "everyday": "She is very inventive in the kitchen and never follows a recipe.",
+     "professional": "The team found an inventive solution to the staffing shortage.",
+     "speaking": "My father is an inventive person who can fix almost anything with simple tools.",
+     "writing": "An education system that rewards inventive thinking will produce more successful entrepreneurs."
+    },
+    "syn": [
+     "creative",
+     "innovative",
+     "imaginative",
+     "resourceful"
+    ],
+    "ant": [
+     "unimaginative",
+     "uninventive"
+    ],
+    "col": [
+     "inventive mind",
+     "inventive solution",
+     "inventive thinking",
+     "highly inventive",
+     "inventive use of"
+    ],
+    "grammar": "Adjective. Before a noun (an inventive solution) or after be (She is very inventive).",
+    "mistakes": "\"Inventive\" describes a person's ability or an idea, not the product. Not \"an inventive phone\" but \"an innovative phone\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ive = tending to do: an inventIVE person keeps inventing.",
+    "formation": "invent (verb) + -ive → inventive (adjective).",
+    "affixes": [
+     "in-",
+     "-ive"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "discover",
+  "base": "discover",
+  "lists": [
+   "ielts",
+   "science",
+   "essential",
+   "oxford3000"
+  ],
+  "topics": [
+   "science",
+   "education",
+   "healthcare",
+   "technology"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Discover is the action of finding something or learning a fact for the first time. A discovery is the thing found or the act of finding it. Rediscover is to find or enjoy something again after losing or forgetting it. Undiscovered describes something that nobody has found yet.",
+  "root": {
+   "form": "dis- + cover",
+   "origin": "Latin, through Old French",
+   "meaning": "to take the cover off, to uncover"
+  },
+  "usage": {
+   "basic": "Doctors found out that the illness is caused by a virus.",
+   "improved": "Doctors discovered that the illness is caused by a virus.",
+   "target": "discovered",
+   "why": "\"Find out\" is fine in speech. \"Discover\" is one formal word and suggests an important fact that nobody knew before, so it suits science and academic writing.",
+   "avoid": "Do not use \"discover\" for a new product that somebody created. \"Bell discovered the telephone\" is wrong — he \"invented\" it. Also, for small daily things, \"find\" is more natural: \"I found my keys\", not \"I discovered my keys\"."
+  },
+  "related": [
+   {
+    "word": "invent",
+    "note": "To make something new that did not exist before. Discover is for things that already existed."
+   },
+   {
+    "word": "find",
+    "note": "The simple everyday word. Use it for lost keys; use discover for facts, places and important new knowledge."
+   },
+   {
+    "word": "detect",
+    "note": "To notice something that is hard to see, often with a tool or test (detect cancer early)."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "recover",
+    "note": "To get better after an illness, or to get something back. It also contains \"cover\" but is not in this family."
+   }
+  ],
+  "members": [
+   {
+    "word": "discover",
+    "pos": "verb",
+    "role": "base",
+    "def": "To find something, or learn a fact, for the first time.",
+    "bn": "আবিষ্কার করা, প্রথমবারের মতো খুঁজে পাওয়া বা জানতে পারা",
+    "ipa": "/dɪˈskʌvər/",
+    "say": "dih-SKUV-er",
+    "ex": {
+     "everyday": "I discovered a lovely little café near my office.",
+     "professional": "During the audit, we discovered several claims with incorrect codes.",
+     "speaking": "While I was traveling, I discovered that I really enjoy trying food from other cultures.",
+     "writing": "Researchers have discovered that children who read regularly perform better in all school subjects."
+    },
+    "syn": [
+     "find",
+     "find out",
+     "uncover",
+     "detect"
+    ],
+    "ant": [
+     "hide",
+     "overlook"
+    ],
+    "col": [
+     "discover a cure",
+     "discover the truth",
+     "discover a way",
+     "scientists discovered",
+     "discover that",
+     "newly discovered"
+    ],
+    "grammar": "Transitive verb: discover + noun; discover + that clause; discover + how / why / what. Often passive: Penicillin was discovered in 1928.",
+    "mistakes": "Do not say \"discover about the problem\". Say \"discover the problem\" or \"find out about the problem\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "DIS + COVER = take the cover off. The thing was already there, hidden.",
+    "formation": "dis- (remove) + cover → discover (verb).",
+    "affixes": [
+     "dis-"
+    ],
+    "forms": [
+     "discovers",
+     "discovered",
+     "discovering"
+    ]
+   },
+   {
+    "word": "discovery",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of finding something for the first time, or the thing that is found.",
+    "bn": "আবিষ্কার",
+    "ipa": "/dɪˈskʌvəri/",
+    "say": "dih-SKUV-uh-ree",
+    "ex": {
+     "everyday": "This bakery was a great discovery; their bread is wonderful.",
+     "professional": "The discovery of the billing error saved the practice thousands of dollars.",
+     "speaking": "I think the discovery of antibiotics was one of the most important moments in history.",
+     "writing": "Scientific discoveries often take decades of patient research before they benefit ordinary people."
+    },
+    "syn": [
+     "finding",
+     "breakthrough",
+     "detection"
+    ],
+    "ant": [],
+    "col": [
+     "make a discovery",
+     "scientific discovery",
+     "the discovery of",
+     "an important discovery",
+     "a new discovery",
+     "voyage of discovery"
+    ],
+    "grammar": "Countable or uncountable noun. Verb: MAKE a discovery. Pattern: the discovery OF something; the discovery THAT + clause.",
+    "mistakes": "Do not say \"do a discovery\" or \"find a discovery\". Say \"make a discovery\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "discover + y = discovery. Remember the partner verb: scientists MAKE discoveries.",
+    "formation": "discover (verb) + -y → discovery (noun).",
+    "affixes": [
+     "dis-",
+     "-y"
+    ],
+    "forms": [
+     "discoveries"
+    ]
+   },
+   {
+    "word": "rediscover",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To find, notice or enjoy something again after it was lost or forgotten.",
+    "bn": "নতুন করে খুঁজে পাওয়া, পুনরায় আবিষ্কার করা",
+    "ipa": "/ˌriːdɪˈskʌvər/",
+    "say": "ree-dih-SKUV-er",
+    "ex": {
+     "everyday": "During the holidays, I rediscovered my love of painting.",
+     "professional": "The retreat helped the team rediscover its sense of purpose.",
+     "speaking": "Last year I rediscovered reading, and now I finish about two books a month.",
+     "writing": "Many city residents are rediscovering the benefits of traditional, locally grown food."
+    },
+    "syn": [
+     "find again",
+     "revive",
+     "reconnect with"
+    ],
+    "ant": [
+     "forget",
+     "abandon"
+    ],
+    "col": [
+     "rediscover a love of",
+     "rediscover the joy of",
+     "rediscover your roots",
+     "rediscover an interest",
+     "rediscover old traditions"
+    ],
+    "grammar": "Transitive verb: rediscover + noun. Usually about feelings, interests, places or traditions.",
+    "mistakes": "Write it as one word with no hyphen: rediscover, not \"re-discover\" or \"discover again back\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "re- = again: redo, rewrite, rediscover.",
+    "formation": "re- (again) + discover → rediscover (verb).",
+    "affixes": [
+     "re-",
+     "dis-"
+    ],
+    "forms": [
+     "rediscovers",
+     "rediscovered",
+     "rediscovering"
+    ]
+   },
+   {
+    "word": "undiscovered",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not yet found, noticed or known by anyone.",
+    "bn": "অনাবিষ্কৃত",
+    "ipa": "/ˌʌndɪˈskʌvərd/",
+    "say": "un-dih-SKUV-erd",
+    "ex": {
+     "everyday": "We spent our vacation on a quiet, undiscovered beach.",
+     "professional": "The coding error remained undiscovered for almost a year.",
+     "speaking": "I believe my hometown is an undiscovered treasure that more tourists should visit.",
+     "writing": "Scientists estimate that millions of species in the oceans are still undiscovered."
+    },
+    "syn": [
+     "unknown",
+     "hidden",
+     "unexplored"
+    ],
+    "ant": [
+     "discovered",
+     "known"
+    ],
+    "col": [
+     "remain undiscovered",
+     "undiscovered talent",
+     "undiscovered species",
+     "still undiscovered",
+     "lie undiscovered"
+    ],
+    "grammar": "Adjective. Before a noun (undiscovered talent) or after remain / lie / be (It remained undiscovered).",
+    "mistakes": "The prefix is un-, not in- or non-. Not \"indiscovered\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "un- = not. UN-discovered = the cover is still on.",
+    "formation": "un- (not) + discovered (past participle of discover) → undiscovered (adjective).",
+    "affixes": [
+     "un-",
+     "dis-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

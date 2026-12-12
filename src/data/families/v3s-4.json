@@ -1,0 +1,1004 @@
+[
+ {
+  "id": "example",
+  "base": "example",
+  "lists": [
+   "oxford3000",
+   "essential",
+   "ielts"
+  ],
+  "topics": [
+   "education",
+   "research"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Example is the noun: one thing that shows what a whole group is like, or a person whose behavior others can copy. Exemplify is the verb: to be a typical example of something. Exemplary is the adjective: so good that it can serve as an example for others. The spelling changes from -am- to -em- because exemplify and exemplary were taken straight from Latin exemplum, while example came through French.",
+  "root": {
+   "form": "exemplum",
+   "origin": "Latin",
+   "meaning": "a sample or pattern: one thing taken out to show what the rest is like"
+  },
+  "usage": {
+   "basic": "This small town is a very good example of the problems of rural areas.",
+   "improved": "This small town exemplifies the problems of rural areas.",
+   "target": "exemplifies",
+   "why": "One exact verb replaces \"is a very good example of\". The sentence becomes shorter and more academic, which suits formal writing.",
+   "avoid": "Do not use \"exemplify\" in casual talk; \"is a good example of\" sounds more natural with friends. And do not use \"exemplary\" to mean \"used as an example\": \"an exemplary sentence\" means an excellent sentence, not an example sentence."
+  },
+  "related": [
+   {
+    "word": "instance",
+    "note": "One case of something happening. \"For instance\" means the same as \"for example\" and is a useful change in essays."
+   },
+   {
+    "word": "illustrate",
+    "note": "To make an idea clear with an example, a story or a picture. A writer illustrates a point; a case exemplifies a trend."
+   },
+   {
+    "word": "model",
+    "note": "Something or someone good enough to copy. A model student is close in meaning to an exemplary student."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "exempt",
+    "note": "Free from a duty, a rule or a payment: exempt from tax. It looks like the start of exemplary, but the meaning is quite different."
+   }
+  ],
+  "members": [
+   {
+    "word": "example",
+    "pos": "noun",
+    "role": "base",
+    "def": "One thing that shows what other things of the same kind are like, or that makes a general idea clear.",
+    "bn": "উদাহরণ; দৃষ্টান্ত",
+    "ipa": "/ɪɡˈzæmpəl/",
+    "say": "ig-ZAM-pul",
+    "ex": {
+     "everyday": "Can you give me an example of a healthy snack?",
+     "professional": "The report includes several examples of good customer service.",
+     "speaking": "I enjoy outdoor hobbies; for example, I go cycling with my cousins most weekends.",
+     "writing": "Congestion charges are a clear example of a policy that changes behavior through price."
+    },
+    "syn": [
+     "instance",
+     "illustration",
+     "case",
+     "sample"
+    ],
+    "ant": [],
+    "col": [
+     "for example",
+     "give an example",
+     "a good example of",
+     "a typical example",
+     "set an example",
+     "follow someone's example"
+    ],
+    "grammar": "Countable noun. Patterns: an example of something; for example (to introduce one); set an example (behave well so that others copy you); follow someone's example. In notes, \"e.g.\" is the short form of \"for example\".",
+    "mistakes": "Say \"for example\", not \"for an example\", to introduce a case. Say \"give an example\", not \"say an example\" or \"tell an example\". When you name the kind of thing, use of: \"an example of pollution\", not \"an example for pollution\".",
+    "cefr": "A1",
+    "senses": [
+     {
+      "id": "example|noun#2",
+      "def": "A person or a way of behaving that is good enough for other people to copy.",
+      "bn": "আদর্শ; অনুকরণীয় দৃষ্টান্ত",
+      "ex": "Her honesty is an example to all of us."
+     }
+    ],
+    "freq": "high",
+    "memory": "An example is a SAMPLE of an idea. The two words are cousins: \"sample\" began as a shortened form of an old spelling of \"example\".",
+    "formation": "A base word. It came through French from Latin exemplum (a sample, a pattern).",
+    "affixes": [],
+    "forms": [
+     "examples"
+    ]
+   },
+   {
+    "word": "exemplify",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To be a typical example of something, or to make something clear by giving an example.",
+    "bn": "দৃষ্টান্ত হওয়া; উদাহরণ দিয়ে দেখানো",
+    "ipa": "/ɪɡˈzempləfaɪ/",
+    "say": "ig-ZEM-pluh-fy",
+    "ex": {
+     "everyday": "For my family, my grandmother exemplifies patience and kindness.",
+     "professional": "The project exemplifies what a small team can achieve with clear goals.",
+     "speaking": "I think my hometown exemplifies the change from farming to factory work in my country.",
+     "writing": "The growth of online shopping exemplifies the way technology has changed consumer habits."
+    },
+    "syn": [
+     "illustrate",
+     "represent",
+     "typify",
+     "demonstrate"
+    ],
+    "ant": [],
+    "col": [
+     "exemplify a trend",
+     "exemplify the problem",
+     "exemplify the spirit of",
+     "best exemplified by",
+     "clearly exemplify"
+    ],
+    "grammar": "Transitive verb, formal: something exemplifies a quality, a problem or a trend. Often passive with \"by\" or \"in\": this attitude is best exemplified by her early work.",
+    "mistakes": "Spelling: exemplify has -em-, not -am-: not \"examplify\". Do not add \"of\": say \"This exemplifies the problem\", not \"This exemplifies of the problem\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ify means \"to make\" (simplify = make simple). Exemplify = to make an example: to be a living example of something.",
+    "formation": "exempl- (from Latin exemplum, the source of example) + -ify → exemplify (verb). The stem keeps the Latin e, so the spelling is -em-, not -am-.",
+    "affixes": [
+     "-ify"
+    ],
+    "forms": [
+     "exemplifies",
+     "exemplified",
+     "exemplifying"
+    ]
+   },
+   {
+    "word": "exemplary",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "So good that other people should copy it.",
+    "bn": "আদর্শ; দৃষ্টান্তমূলক; অনুকরণীয়",
+    "ipa": "/ɪɡˈzempləri/",
+    "say": "ig-ZEM-pluh-ree",
+    "ex": {
+     "everyday": "The children's behavior at the wedding was exemplary.",
+     "professional": "She received an award for her exemplary service to the hospital.",
+     "speaking": "My first manager was exemplary: she was fair, calm and always ready to help.",
+     "writing": "Public officials are expected to show exemplary honesty in their use of public money."
+    },
+    "syn": [
+     "model",
+     "outstanding",
+     "admirable",
+     "excellent"
+    ],
+    "ant": [
+     "disgraceful"
+    ],
+    "col": [
+     "exemplary behavior",
+     "exemplary service",
+     "an exemplary record",
+     "an exemplary student",
+     "exemplary conduct",
+     "exemplary punishment"
+    ],
+    "grammar": "Adjective, formal. Before a noun (exemplary conduct) or after \"be\" (her record is exemplary). It already means \"extremely good\", so it is not normally used with \"very\". In law and in the news, an \"exemplary punishment\" is a severe punishment meant as a warning to others.",
+    "mistakes": "Exemplary does not mean \"for example\" or \"used as an example\". Say \"an example sentence\", not \"an exemplary sentence\", unless you mean that the sentence is excellent. Spelling: -em-, not \"examplary\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Exemplary behavior is behavior you could hold up as an EXAMPLE and say: \"Do it like this.\"",
+    "formation": "exempl- (from Latin exemplum, the source of example) + -ary → exemplary (adjective). The stem keeps the Latin e, so the spelling is -em-, not -am-.",
+    "affixes": [
+     "-ary"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "excel",
+  "base": "excel",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "education",
+   "employment"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Excel is the verb: to be very good at something, better than most people. Excellent is the adjective: extremely good. Excellence is the noun: the quality of being extremely good. Excellently is the adverb: in an extremely good way.",
+  "root": {
+   "form": "excellere",
+   "origin": "Latin",
+   "meaning": "to rise above others, to be higher"
+  },
+  "usage": {
+   "basic": "She is very, very good at math and science.",
+   "improved": "She excels at math and science.",
+   "target": "excels",
+   "why": "\"Excels at\" means \"is much better than most people at\". One strong verb replaces \"is very, very good at\" and sounds more confident and more formal.",
+   "avoid": "Do not say \"very excellent\": excellent already means \"extremely good\", so use \"absolutely excellent\" or just \"excellent\". And do not use \"excel\" for one small success: \"I excelled in yesterday's quiz\" sounds too grand; say \"I did very well in yesterday's quiz\"."
+  },
+  "related": [
+   {
+    "word": "outstanding",
+    "note": "Clearly better than the rest. It is as strong as excellent and common in reports: an outstanding result."
+   },
+   {
+    "word": "superb",
+    "note": "Of the very highest quality. It is a little stronger and less common than excellent."
+   },
+   {
+    "word": "surpass",
+    "note": "To do better than someone or something else. You excel at a skill; you surpass a person, a record or an expectation."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "expel",
+    "note": "To force someone to leave a school or an organization. One letter is different from excel, and the meaning is almost the opposite of success."
+   }
+  ],
+  "members": [
+   {
+    "word": "excel",
+    "pos": "verb",
+    "role": "base",
+    "def": "To be very good at something; to do something much better than most people.",
+    "bn": "পারদর্শী হওয়া; উৎকর্ষ দেখানো; খুব ভালো করা",
+    "ipa": "/ɪkˈsel/",
+    "say": "ik-SEL",
+    "ex": {
+     "everyday": "My cousin excels at chess and wins most of his games.",
+     "professional": "She excels in roles where she has to solve problems quickly.",
+     "speaking": "I never excelled at sports, but I was always good at languages.",
+     "writing": "Students are more likely to excel when teachers give them regular and specific feedback."
+    },
+    "syn": [
+     "shine",
+     "stand out",
+     "do very well"
+    ],
+    "ant": [
+     "fail",
+     "struggle"
+    ],
+    "col": [
+     "excel at sports",
+     "excel in a subject",
+     "excel academically",
+     "excel at school",
+     "excel in your career",
+     "excel yourself"
+    ],
+    "grammar": "Intransitive verb: excel at or in something; excel at + -ing (excel at solving problems). \"At\" is common for activities and skills, \"in\" for subjects and fields. \"Excel yourself\" (mainly British) means to do even better than usual.",
+    "mistakes": "Excel does not take the subject or skill as a direct object. Say \"He excels at math\", not \"He excels math\". Spelling: the l doubles in excelled and excelling, and also in excellent and excellence.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Excel is the first part of EXCELlent. A person who excels at something is excellent at it.",
+    "formation": "A base word, from Latin excellere (to rise above).",
+    "affixes": [],
+    "forms": [
+     "excels",
+     "excelled",
+     "excelling"
+    ]
+   },
+   {
+    "word": "excellent",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Extremely good; of very high quality.",
+    "bn": "চমৎকার; অতি উত্তম; উৎকৃষ্ট",
+    "ipa": "/ˈeksələnt/",
+    "say": "EK-suh-lunt",
+    "ex": {
+     "everyday": "The food at the wedding was excellent.",
+     "professional": "Thank you for your excellent work on the annual report.",
+     "speaking": "My hometown has an excellent bus system, so I don't really need a car.",
+     "writing": "Regular reading is an excellent way to build vocabulary."
+    },
+    "syn": [
+     "outstanding",
+     "superb",
+     "first-rate",
+     "very good"
+    ],
+    "ant": [
+     "poor",
+     "terrible"
+    ],
+    "col": [
+     "an excellent idea",
+     "excellent service",
+     "excellent quality",
+     "an excellent example",
+     "in excellent condition",
+     "an excellent opportunity"
+    ],
+    "grammar": "Adjective. Before a noun (an excellent teacher) or after \"be\" (the results were excellent). It is already very strong, so use \"absolutely\" or \"really\" with it, not \"very\". \"Excellent!\" alone shows that you are pleased.",
+    "mistakes": "Do not say \"very excellent\" or \"more excellent\". Say \"excellent\", \"really excellent\" or \"even better\". Use \"an\" before it: \"an excellent idea\", not \"a excellent idea\". Spelling: double l.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "A person who excels does excellent work. Both words double the l before an ending: excelled, excellent.",
+    "formation": "excel (verb) + -ent → excellent (adjective). The l is doubled.",
+    "affixes": [
+     "-ent"
+    ],
+    "forms": []
+   },
+   {
+    "word": "excellence",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being extremely good.",
+    "bn": "উৎকর্ষ; শ্রেষ্ঠত্ব",
+    "ipa": "/ˈeksələns/",
+    "say": "EK-suh-luns",
+    "ex": {
+     "everyday": "The café is known for the excellence of its coffee.",
+     "professional": "The award recognizes excellence in nursing care.",
+     "speaking": "My school pushed us toward academic excellence, but it also valued kindness.",
+     "writing": "Universities should reward excellence in teaching as well as excellence in research."
+    },
+    "syn": [
+     "quality",
+     "greatness",
+     "distinction",
+     "merit"
+    ],
+    "ant": [
+     "mediocrity"
+    ],
+    "col": [
+     "academic excellence",
+     "excellence in teaching",
+     "a center of excellence",
+     "strive for excellence",
+     "a standard of excellence",
+     "pursue excellence"
+    ],
+    "grammar": "Uncountable noun: no \"an\" and no plural in normal use. Patterns: excellence in a field (excellence in design); the excellence of something. \"A center of excellence\" is a place known for very high standards in one field.",
+    "mistakes": "Use \"in\" for the field: \"excellence in science\", not \"excellence at science\". Do not confuse the noun excellence with the adjective excellent: \"Her work is excellent\", not \"Her work is excellence\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ent adjectives often have -ence nouns: different → difference, patient → patience, excellent → excellence.",
+    "formation": "excellent (adjective), with -ent changed to -ence → excellence (noun).",
+    "affixes": [
+     "-ence"
+    ],
+    "forms": []
+   },
+   {
+    "word": "excellently",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In an extremely good way; very well.",
+    "bn": "চমৎকারভাবে; অত্যন্ত ভালোভাবে",
+    "ipa": "/ˈeksələntli/",
+    "say": "EK-suh-lunt-lee",
+    "ex": {
+     "everyday": "The whole team played excellently in the final match.",
+     "professional": "The conference was excellently organized, and every session started on time.",
+     "speaking": "My sister cooks excellently, so I always look forward to eating at her house.",
+     "writing": "Even an excellently designed policy will fail if the people who must carry it out do not support it."
+    },
+    "syn": [
+     "superbly",
+     "brilliantly",
+     "very well"
+    ],
+    "ant": [
+     "badly",
+     "poorly"
+    ],
+    "col": [
+     "perform excellently",
+     "work excellently",
+     "excellently organized",
+     "excellently written",
+     "excellently prepared"
+    ],
+    "grammar": "Adverb. After a verb (she performed excellently) or before a past participle (excellently written). It is correct but not very common; in everyday speech people more often say \"really well\" or \"extremely well\".",
+    "mistakes": "Do not use the adjective in place of the adverb. Say \"She sings excellently\" or \"She sings really well\", not \"She sings excellent\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "excellent + ly: do a job excellently, and people will call the result excellent.",
+    "formation": "excellent (adjective) + -ly → excellently (adverb).",
+    "affixes": [
+     "-ent",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "exception",
+  "base": "exception",
+  "lists": [
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "education",
+   "government"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "An exception is a person or thing that does not follow the general rule. The noun is built on the small linking word \"except\" (meaning \"but not\": everyone except me), which is far more common than the formal verb \"to except\". Exceptional is the adjective: far better than usual, or very unusual. Exceptionally is the adverb: to an unusual degree.",
+  "root": {
+   "form": "ex- + capere",
+   "origin": "Latin",
+   "meaning": "out + to take: to take one thing out of the group"
+  },
+  "usage": {
+   "basic": "All the shops in my street close at eight. Only the pharmacy stays open.",
+   "improved": "All the shops in my street close at eight, with the exception of the pharmacy.",
+   "target": "exception",
+   "why": "\"With the exception of\" joins the rule and the one case that breaks it in a single sentence. It is a more formal partner of \"except\" and is useful in essays and reports.",
+   "avoid": "Do not use \"exceptional\" when you only mean \"different from the rule\"; it usually praises. \"An exceptional student\" is a brilliant student, not a student who is treated as an exception. In casual speech \"with the exception of\" is heavy; say \"except\" or \"apart from\"."
+  },
+  "related": [
+   {
+    "word": "except",
+    "note": "The everyday linking word meaning \"but not\": the shop is open every day except Sunday. Exception is its noun."
+   },
+   {
+    "word": "exclude",
+    "note": "To keep someone or something out on purpose. Exclude is the common verb; the verb except is formal and rare."
+   },
+   {
+    "word": "apart from",
+    "note": "An everyday phrase with the same meaning as the preposition except: apart from Friday, I am free all week."
+   },
+   {
+    "word": "extraordinary",
+    "note": "Very unusual or surprisingly good. It is close to exceptional and a little stronger."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "accept",
+    "note": "To say yes to something or to take what is offered. It sounds almost the same as except, but the meaning is close to the opposite."
+   },
+   {
+    "word": "expect",
+    "note": "To think that something will happen. The letters are the same as in except, in a different order."
+   }
+  ],
+  "members": [
+   {
+    "word": "exception",
+    "pos": "noun",
+    "role": "base",
+    "def": "A person or thing that is different from the others and does not follow the general rule.",
+    "bn": "ব্যতিক্রম",
+    "ipa": "/ɪkˈsepʃən/",
+    "say": "ik-SEP-shun",
+    "ex": {
+     "everyday": "I usually go to bed early, but last night was an exception.",
+     "professional": "We cannot make an exception to the refund policy for one customer.",
+     "speaking": "Most of my friends love cricket, and I'm no exception.",
+     "writing": "With the exception of a few wealthy districts, the city lacks reliable public transport."
+    },
+    "syn": [
+     "special case",
+     "exclusion"
+    ],
+    "ant": [
+     "rule",
+     "norm"
+    ],
+    "col": [
+     "make an exception",
+     "with the exception of",
+     "no exception",
+     "an exception to the rule",
+     "without exception",
+     "a rare exception"
+    ],
+    "grammar": "Countable noun. Patterns: an exception to a rule; make an exception (for someone); with the exception of + noun; without exception (= all of them). \"Take exception to something\" is a formal idiom meaning to be offended by it.",
+    "mistakes": "After exception, the rule takes \"to\": \"an exception to the rule\", not \"an exception of the rule\". The longer phrase is \"with the exception of\". Say \"make an exception\", not \"do an exception\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "If you call something an exception, there must be a rule that it does not follow. No rule, no exception.",
+    "formation": "The base word of this family. It comes from \"except\" + -ion; \"except\" goes back to Latin exceptus (taken out), from ex- (out) + capere (to take).",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "exceptions"
+    ]
+   },
+   {
+    "word": "exceptional",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Much better than usual; unusually good.",
+    "bn": "অসাধারণ; ব্যতিক্রমী",
+    "ipa": "/ɪkˈsepʃənəl/",
+    "say": "ik-SEP-shuh-nul",
+    "ex": {
+     "everyday": "The view from the top of the hill was exceptional.",
+     "professional": "The bonus is paid only to staff whose performance has been exceptional.",
+     "speaking": "I had an exceptional English teacher at school who made every lesson fun.",
+     "writing": "Scholarships should support students of exceptional ability who cannot afford the fees."
+    },
+    "syn": [
+     "outstanding",
+     "extraordinary",
+     "remarkable"
+    ],
+    "ant": [
+     "ordinary",
+     "average"
+    ],
+    "col": [
+     "exceptional talent",
+     "exceptional ability",
+     "exceptional circumstances",
+     "an exceptional student",
+     "exceptional quality",
+     "in exceptional cases"
+    ],
+    "grammar": "Adjective. Before a noun (exceptional talent) or after \"be\" (her results were exceptional). Usually it praises. In formal rules it can also mean \"very unusual\": \"in exceptional circumstances\" = only in rare, special cases.",
+    "mistakes": "Do not say \"very exceptional\"; the word is already strong. Say \"truly exceptional\" or \"quite exceptional\". Notice the two meanings: an exceptional student is brilliant, but exceptional circumstances are simply very unusual, not good.",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "exceptional|adjective#2",
+      "def": "Very unusual; not what normally happens.",
+      "bn": "অস্বাভাবিক; বিরল",
+      "ex": "Leave is extended only in exceptional circumstances, such as serious illness."
+     }
+    ],
+    "freq": "medium",
+    "memory": "An exceptional player is an EXCEPTION to the normal level: far above the rest.",
+    "formation": "exception (noun) + -al → exceptional (adjective).",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "exceptionally",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "To a much greater degree than usual; extremely.",
+    "bn": "অসাধারণভাবে; অত্যন্ত; ব্যতিক্রমীভাবে",
+    "ipa": "/ɪkˈsepʃənəli/",
+    "say": "ik-SEP-shuh-nuh-lee",
+    "ex": {
+     "everyday": "It has been an exceptionally hot summer, and the fans run all day.",
+     "professional": "The new assistant is exceptionally well organized.",
+     "speaking": "My grandmother is exceptionally good at telling stories, so we all loved visiting her.",
+     "writing": "Exceptionally high rents are forcing many young workers to leave the capital."
+    },
+    "syn": [
+     "extremely",
+     "unusually",
+     "remarkably"
+    ],
+    "ant": [
+     "slightly"
+    ],
+    "col": [
+     "exceptionally well",
+     "exceptionally high",
+     "exceptionally talented",
+     "exceptionally good",
+     "exceptionally difficult",
+     "exceptionally bright"
+    ],
+    "grammar": "Adverb, mostly before an adjective or adverb: exceptionally clever, exceptionally well. At the start of a sentence in formal rules it means \"as a special case\": \"Exceptionally, students may hand in work late.\"",
+    "mistakes": "Spelling: exceptional + -ly keeps both l's: exceptionally, not \"exceptionaly\". It is stronger than \"very\", so keep it for things that are truly unusual.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "exceptional + ly. Exceptionally hot = so hot that the day is an exception to normal weather.",
+    "formation": "exceptional (adjective) + -ly → exceptionally (adverb).",
+    "affixes": [
+     "-al",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "excuse",
+  "base": "excuse",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday",
+   "essential"
+  ],
+  "topics": [
+   "society",
+   "education",
+   "employment"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Excuse is the verb (said with a z sound at the end): to forgive a small fault, or to let someone leave or not do a duty. Excuse is also the noun (said with an s sound): a reason you give to explain a mistake or to avoid doing something. Excusable describes a mistake that can be forgiven. Inexcusable is the negative: too bad to be forgiven.",
+  "root": {
+   "form": "ex- + causa",
+   "origin": "Latin",
+   "meaning": "out of + a charge or accusation: to free someone from blame"
+  },
+  "usage": {
+   "basic": "It was very bad that the company told customers about the problem so late, and nothing can explain it.",
+   "improved": "The company's delay in telling customers about the problem was inexcusable.",
+   "target": "inexcusable",
+   "why": "\"Inexcusable\" says in one word that the behavior was wrong and that no reason can make it acceptable. It is strong and formal, which suits complaints and essays.",
+   "avoid": "Do not call a small or honest mistake \"inexcusable\"; the word is very strong and can sound aggressive. For a spelling slip, say \"careless\". Be careful with the noun too: \"She gave an excuse for her absence\" suggests that you do not quite believe her, while \"she gave a reason\" is neutral."
+  },
+  "related": [
+   {
+    "word": "forgive",
+    "note": "To stop being angry with someone for something they did. Forgive is used for serious things; excuse is for small faults."
+   },
+   {
+    "word": "pardon",
+    "note": "A more formal word for forgive. \"Pardon?\" is also a polite way to ask someone to repeat what they said."
+   },
+   {
+    "word": "justify",
+    "note": "To show that something is right or reasonable. A good reason justifies an action; an excuse only tries to."
+   },
+   {
+    "word": "apology",
+    "note": "Words that say you are sorry. An apology accepts the blame; an excuse tries to push it away."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "accuse",
+    "note": "To say that someone has done something wrong. It is close to the opposite of excuse: you accuse a person of a fault, or you excuse the fault."
+   }
+  ],
+  "members": [
+   {
+    "word": "excuse",
+    "pos": "verb",
+    "role": "base",
+    "def": "To forgive someone for a small fault, or to allow someone to leave or not to do a duty.",
+    "bn": "ক্ষমা করা; মাফ করা; অব্যাহতি দেওয়া",
+    "ipa": "/ɪkˈskjuz/",
+    "say": "ik-SKYOOZ",
+    "ex": {
+     "everyday": "Please excuse the mess; we have just moved in.",
+     "professional": "The manager excused her from the meeting because she had a doctor's appointment.",
+     "speaking": "If I arrive late, I always say \"Please excuse me\" before I sit down.",
+     "writing": "Poverty may explain why some people steal, but it does not excuse the crime."
+    },
+    "syn": [
+     "forgive",
+     "pardon",
+     "overlook",
+     "let off"
+    ],
+    "ant": [
+     "blame",
+     "punish"
+    ],
+    "col": [
+     "excuse me",
+     "excuse the mess",
+     "excuse someone from a duty",
+     "excuse someone's behavior",
+     "be excused from class",
+     "excuse yourself"
+    ],
+    "grammar": "Transitive verb. Patterns: excuse someone for (doing) something (forgive); excuse someone from something (allow them not to do it); excuse yourself (politely say that you must leave). \"Excuse me\" is used to get attention, to pass someone or to leave the table. The verb ends in a z sound.",
+    "mistakes": "\"Excuse me\" and \"sorry\" are different. Say \"Excuse me\" before you disturb someone (\"Excuse me, where is the station?\") and \"Sorry\" after you have done something wrong. Say the verb with z: ik-SKYOOZ, not with s.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Verb with a buzzing z, noun with a soft s, just like \"use\": to use (z) a thing, a use (s) for a thing; to excuse (z) a person, an excuse (s) for being late.",
+    "formation": "A base word. It came through French from Latin excusare: ex- (out of) + causa (a charge, blame).",
+    "affixes": [],
+    "forms": [
+     "excuses",
+     "excused",
+     "excusing"
+    ]
+   },
+   {
+    "word": "excuse",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A reason, true or false, that you give to explain a mistake or to avoid doing something.",
+    "bn": "অজুহাত; ওজর; ছুতো",
+    "ipa": "/ɪkˈskjus/",
+    "say": "ik-SKYOOS",
+    "ex": {
+     "everyday": "He always has an excuse for being late.",
+     "professional": "A heavy workload is no excuse for ignoring safety rules.",
+     "speaking": "To be honest, I sometimes use the rain as an excuse to stay at home and read.",
+     "writing": "A lack of funds is often used as an excuse for failing to protect the environment."
+    },
+    "syn": [
+     "reason",
+     "explanation",
+     "pretext",
+     "justification"
+    ],
+    "ant": [],
+    "col": [
+     "make an excuse",
+     "a good excuse",
+     "a poor excuse",
+     "no excuse for",
+     "an excuse to leave",
+     "look for an excuse"
+    ],
+    "grammar": "Countable noun. Patterns: an excuse for (doing) something; an excuse to do something; make excuses; there is no excuse for + noun. The noun ends in an s sound, unlike the verb.",
+    "mistakes": "Say \"make excuses\", not \"do excuses\" or \"tell excuses\". Do not say the noun with z: an excuse ends in s (ik-SKYOOS).",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "An excuSe (noun) ends with a Soft S. The best-known one in any classroom: \"The dog ate my homework.\"",
+    "formation": "excuse (verb) → excuse (noun). The spelling is the same, but the last sound changes from z to s.",
+    "affixes": [],
+    "forms": [
+     "excuses"
+    ]
+   },
+   {
+    "word": "excusable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Able to be forgiven, because there is a good reason or the fault is small.",
+    "bn": "ক্ষমাযোগ্য; মার্জনীয়",
+    "ipa": "/ɪkˈskjuzəbəl/",
+    "say": "ik-SKYOO-zuh-bul",
+    "ex": {
+     "everyday": "Forgetting a name is excusable when you meet twenty new people in one day.",
+     "professional": "One late report is excusable, but three in a month is a problem.",
+     "speaking": "I think small mistakes are excusable when someone is new to a job.",
+     "writing": "Ignorance of a complex regulation may be excusable in a new business, but not in a large and experienced one."
+    },
+    "syn": [
+     "forgivable",
+     "understandable",
+     "pardonable"
+    ],
+    "ant": [
+     "inexcusable",
+     "unforgivable"
+    ],
+    "col": [
+     "an excusable mistake",
+     "an excusable error",
+     "perfectly excusable",
+     "hardly excusable",
+     "excusable in the circumstances"
+    ],
+    "grammar": "Adjective, rather formal. Mostly after \"be\" or a similar verb: the mistake is excusable. Often with perfectly, quite, hardly. It is much less common than its negative, inexcusable.",
+    "mistakes": "Spelling: drop the e of excuse before -able: excusable, not \"excuseable\". It normally describes a fault or a mistake, not a person: say \"His mistake is excusable\", not \"He is excusable\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "excuse + able = able to be excused. If you can find a fair excuse for it, it is excusable.",
+    "formation": "excuse (verb) + -able → excusable (adjective). The final e is dropped.",
+    "affixes": [
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "inexcusable",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Too bad to be forgiven or explained away.",
+    "bn": "অমার্জনীয়; ক্ষমার অযোগ্য",
+    "ipa": "/ˌɪnɪkˈskjuzəbəl/",
+    "say": "in-ik-SKYOO-zuh-bul",
+    "ex": {
+     "everyday": "It was inexcusable of him to read his sister's private messages.",
+     "professional": "Losing a customer's medical records is an inexcusable failure.",
+     "speaking": "In my opinion, being rude to waiters is inexcusable, however bad your day has been.",
+     "writing": "It is inexcusable for a wealthy society to leave elderly people without basic care."
+    },
+    "syn": [
+     "unforgivable",
+     "unacceptable",
+     "unjustifiable"
+    ],
+    "ant": [
+     "excusable",
+     "forgivable",
+     "understandable"
+    ],
+    "col": [
+     "inexcusable behavior",
+     "an inexcusable delay",
+     "an inexcusable mistake",
+     "simply inexcusable",
+     "an inexcusable failure",
+     "it is inexcusable that"
+    ],
+    "grammar": "Adjective, strong and rather formal. Before a noun (inexcusable behavior) or after \"be\". Patterns: it is inexcusable that + clause; it is inexcusable of someone to do something; it is inexcusable for someone to do something.",
+    "mistakes": "The negative prefix is in-, not un-: write \"inexcusable\", not \"unexcusable\". The word is already absolute, so avoid \"very inexcusable\"; say \"completely inexcusable\" or \"simply inexcusable\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "in (not) + excuse + able: no excuse is able to cover it. If your only honest answer is silence, the act was inexcusable.",
+    "formation": "in- (not) + excusable (adjective) → inexcusable (adjective).",
+    "affixes": [
+     "in-",
+     "-able"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "expire",
+  "base": "expire",
+  "lists": [
+   "ielts",
+   "business",
+   "everyday"
+  ],
+  "topics": [
+   "government",
+   "employment",
+   "economy"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Expire is the verb: to come to the end of the time when something can be used or is valid. Expiration is the noun for this ending, and it is the usual word in American English. Expiry is a noun with the same meaning that is usual in British English.",
+  "root": {
+   "form": "ex- + spirare",
+   "origin": "Latin",
+   "meaning": "out + to breathe: to breathe out, and so to breathe a last breath, to come to an end"
+  },
+  "usage": {
+   "basic": "My passport stops being good next month, so I need a new one.",
+   "improved": "My passport expires next month, so I need to renew it.",
+   "target": "expires",
+   "why": "\"Expires\" is the exact verb for a document, ticket or agreement that reaches the end of its valid time. \"Stops being good\" is unclear and sounds childish.",
+   "avoid": "Do not use \"expire\" for things that simply finish or stop working. \"The meeting expired at five\" and \"my phone battery expired\" are wrong; say \"the meeting ended\" and \"my battery died\". Using \"expire\" to say that a person died is old-fashioned and literary."
+  },
+  "related": [
+   {
+    "word": "run out",
+    "note": "The everyday phrase: my visa runs out in May. Expire is the more formal word, used on documents and in contracts."
+   },
+   {
+    "word": "renew",
+    "note": "To make a document or agreement valid for a further period. You renew a passport before or after it expires."
+   },
+   {
+    "word": "valid",
+    "note": "Officially acceptable and able to be used. A ticket is valid until it expires."
+   },
+   {
+    "word": "lapse",
+    "note": "To end because nobody renewed it or paid for it: his membership lapsed. It suggests carelessness more than expire does."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "inspire",
+    "note": "To fill someone with the wish or the ideas to do something. It shares the old root for \"breathe\", but in- (in) gives it a very different meaning from ex- (out)."
+   }
+  ],
+  "members": [
+   {
+    "word": "expire",
+    "pos": "verb",
+    "role": "base",
+    "def": "To come to the end of the time when something can be used or is officially accepted.",
+    "bn": "মেয়াদ শেষ হওয়া; মেয়াদোত্তীর্ণ হওয়া",
+    "ipa": "/ɪkˈspaɪər/",
+    "say": "ik-SPYRE",
+    "ex": {
+     "everyday": "This milk expired three days ago, so don't drink it.",
+     "professional": "Our contract with the supplier expires at the end of June.",
+     "speaking": "I had to renew my driving license last year because it was about to expire.",
+     "writing": "When a patent expires, other companies are free to make cheaper versions of the product."
+    },
+    "syn": [
+     "run out",
+     "end",
+     "lapse"
+    ],
+    "ant": [
+     "begin"
+    ],
+    "col": [
+     "a passport expires",
+     "a contract expires",
+     "a visa expires",
+     "expire at the end of the month",
+     "be about to expire",
+     "an expired license"
+    ],
+    "grammar": "Intransitive verb: it has no object. The thing that ends is the subject: my visa expires in May. Use \"on\" with a date and \"in\" or \"at the end of\" with a month. The past participle is very common as an adjective: an expired passport, expired medicine.",
+    "mistakes": "Expire has no object, so a person cannot \"expire\" a document. Say \"My visa expired last week\", not \"They expired my visa\"; if someone ends it on purpose, say \"They canceled my visa\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Ex = out, spire = breathe (as in respiration). When a ticket expires, it has breathed its last breath: its life is over.",
+    "formation": "A base word, from Latin exspirare: ex- (out) + spirare (to breathe).",
+    "affixes": [],
+    "forms": [
+     "expires",
+     "expired",
+     "expiring"
+    ]
+   },
+   {
+    "word": "expiration",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The end of the period of time when something can be used or is officially accepted.",
+    "bn": "মেয়াদ শেষ হওয়া; মেয়াদ সমাপ্তি",
+    "ipa": "/ˌekspəˈreɪʃən/",
+    "say": "ek-spuh-RAY-shun",
+    "ex": {
+     "everyday": "Always check the expiration date before you buy yogurt.",
+     "professional": "Please renew the software license before its expiration on March 31.",
+     "speaking": "I once missed a trip because I hadn't noticed the expiration date on my passport.",
+     "writing": "After the expiration of the agreement, both countries were free to set their own prices."
+    },
+    "syn": [
+     "expiry",
+     "end",
+     "termination"
+    ],
+    "ant": [
+     "renewal"
+    ],
+    "col": [
+     "expiration date",
+     "the expiration of a contract",
+     "the expiration of a visa",
+     "before expiration",
+     "upon expiration",
+     "past its expiration date"
+    ],
+    "grammar": "Noun, usually uncountable. Patterns: the expiration of something; on or upon expiration; expiration date (the last day on which something can be used). This is the usual American word; British English prefers expiry.",
+    "mistakes": "Do not say \"expire date\". A noun is needed before \"date\": \"expiration date\" (American) or \"expiry date\" (British).",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "On many packets you see \"EXP\" and a date. EXP is short for EXPiration (or expiry): the day the product's time ends.",
+    "formation": "expire (verb) + -ation → expiration (noun). The final e is dropped, and the stress moves to -ra-.",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": []
+   },
+   {
+    "word": "expiry",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The end of the period of time when a document, ticket or agreement can be used.",
+    "bn": "মেয়াদ শেষ; মেয়াদ উত্তীর্ণ হওয়া",
+    "ipa": "/ɪkˈspaɪəri/",
+    "say": "ik-SPY-uh-ree",
+    "ex": {
+     "everyday": "The expiry date on this bus pass is the last day of the month.",
+     "professional": "Tenants must be told in writing three months before the expiry of the lease.",
+     "speaking": "I always write the expiry date of my visa on the calendar so that I don't forget it.",
+     "writing": "Workers on short contracts often face uncertainty as the expiry of their agreement approaches."
+    },
+    "syn": [
+     "expiration",
+     "end",
+     "lapse"
+    ],
+    "ant": [
+     "renewal"
+    ],
+    "col": [
+     "expiry date",
+     "date of expiry",
+     "the expiry of a contract",
+     "the expiry of a visa",
+     "on expiry",
+     "before expiry"
+    ],
+    "grammar": "Uncountable noun. Patterns: the expiry of something; on expiry; expiry date; date of expiry (common on travel documents and forms). This is the usual British word and is also common in South Asia; American English prefers expiration.",
+    "mistakes": "Expiry is a noun, not a verb or an adjective. Say \"My card has expired\", not \"My card has expiry\" or \"My card is expiry\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-y makes a noun from a verb (deliver → delivery, recover → recovery). Expire → expiry: the moment when the time runs out.",
+    "formation": "expire (verb) + -y → expiry (noun). The final e is dropped.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

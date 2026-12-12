@@ -1,0 +1,875 @@
+[
+ {
+  "id": "season",
+  "base": "season",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday",
+   "essential"
+  ],
+  "topics": [
+   "environment",
+   "employment",
+   "economy",
+   "culture"
+  ],
+  "level": "A2",
+  "priority": 2,
+  "relation": "A season is one of the main periods of the year, or the time of year when something usually happens. Seasonal describes things that happen or change with the seasons. Seasonally describes how something changes from season to season.",
+  "root": {
+   "form": "satio",
+   "origin": "Latin (through French saison)",
+   "meaning": "the time for sowing seeds"
+  },
+  "usage": {
+   "basic": "Many farm workers only have a job during some months of the year.",
+   "improved": "Many farm workers depend on seasonal employment.",
+   "target": "seasonal",
+   "why": "\"Seasonal\" says in one word that the work comes and goes with the time of year. It is the standard term in writing about jobs, tourism and farming.",
+   "avoid": "Do not use \"seasonal\" to mean \"experienced\". An experienced person is \"seasoned\" (a seasoned traveler). And \"seasoning\" is salt and spices, not something about the time of year."
+  },
+  "related": [
+   {
+    "word": "monsoon",
+    "note": "The season of heavy rain in South Asia, and the wind that brings it."
+   },
+   {
+    "word": "annual",
+    "note": "Happening once every year. Seasonal = at a certain time of year; annual = every year."
+   },
+   {
+    "word": "temporary",
+    "note": "Lasting only a short time. Seasonal jobs are one kind of temporary job."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "seasoning",
+    "note": "Salt, pepper and spices added to food. It comes from the verb \"season\" (to add flavor), not from the time-of-year meaning."
+   },
+   {
+    "word": "seasoned",
+    "note": "Having a lot of experience: a seasoned politician. It also means \"with spices added\". It does not mean \"seasonal\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "season",
+    "pos": "noun",
+    "role": "base",
+    "def": "One of the main periods of the year with its own weather; also the time of year when something usually happens.",
+    "bn": "ঋতু; মৌসুম",
+    "ipa": "/ˈsiːzən/",
+    "say": "SEE-zun",
+    "ex": {
+     "everyday": "Mangoes are in season now, so they are cheap and sweet.",
+     "professional": "Hotel prices rise sharply during the tourist season.",
+     "speaking": "My favorite season is winter because the weather is cool and dry, and we eat traditional rice cakes.",
+     "writing": "Climate change is making the rainy season less predictable, which creates serious problems for farmers."
+    },
+    "syn": [
+     "period",
+     "time of year"
+    ],
+    "ant": [],
+    "col": [
+     "the rainy season",
+     "the dry season",
+     "the tourist season",
+     "in season",
+     "out of season",
+     "the holiday season"
+    ],
+    "grammar": "Countable noun. Prepositions: IN the rainy season, DURING the season. \"In season\" = available and fresh now (fruit); \"out of season\" = not available, or when few tourists come. The verb \"season\" means to add salt or spices to food.",
+    "mistakes": "Do not say \"at winter season\". Say \"in winter\" or \"in the winter season\". Say \"the rainy season\", not \"the rain season\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "You SEE the SUN change with each SEA-SON: hot sun in summer, weak sun in winter.",
+    "formation": "Base noun. It first meant \"the time for planting seeds\".",
+    "affixes": [],
+    "forms": [
+     "seasons"
+    ]
+   },
+   {
+    "word": "seasonal",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Happening, needed or available only at a certain time of year.",
+    "bn": "মৌসুমি",
+    "ipa": "/ˈsiːzənəl/",
+    "say": "SEE-zuh-nul",
+    "ex": {
+     "everyday": "I like to cook with seasonal vegetables because they taste fresher.",
+     "professional": "We hire seasonal staff every December to deal with the extra orders.",
+     "speaking": "In my hometown, seasonal fruits such as lychees are only sold for a few weeks, so everyone waits for them.",
+     "writing": "Regions that rely on tourism often suffer from seasonal unemployment during the quiet months."
+    },
+    "syn": [
+     "periodic",
+     "temporary"
+    ],
+    "ant": [
+     "year-round",
+     "permanent"
+    ],
+    "col": [
+     "seasonal work",
+     "seasonal workers",
+     "seasonal fruit",
+     "seasonal changes",
+     "seasonal unemployment",
+     "seasonal demand"
+    ],
+    "grammar": "Adjective. Mostly used before a noun: seasonal jobs. It can follow be: The work is seasonal.",
+    "mistakes": "Do not confuse it with \"seasoned\" (experienced). \"A seasonal worker\" works only part of the year; \"a seasoned worker\" has many years of experience.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "season + al = belonging to a season, like nation → national.",
+    "formation": "season (noun) + -al → seasonal (adjective).",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "seasonally",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that depends on or changes with the time of year.",
+    "bn": "মৌসুমভেদে",
+    "ipa": "/ˈsiːzənəli/",
+    "say": "SEE-zuh-nuh-lee",
+    "ex": {
+     "everyday": "The restaurant changes its menu seasonally, so there is always something new.",
+     "professional": "Seasonally adjusted figures show that unemployment fell slightly last month.",
+     "speaking": "Vegetable prices in my city vary seasonally, so we eat different dishes in winter and summer.",
+     "writing": "Many rural workers migrate seasonally to cities in search of temporary jobs."
+    },
+    "syn": [
+     "periodically"
+    ],
+    "ant": [
+     "year-round",
+     "permanently"
+    ],
+    "col": [
+     "seasonally adjusted",
+     "vary seasonally",
+     "change seasonally",
+     "migrate seasonally",
+     "seasonally available"
+    ],
+    "grammar": "Adverb. Comes after the verb (prices vary seasonally) or before an adjective or participle (seasonally adjusted figures). \"Seasonally adjusted\" is a fixed phrase in economics.",
+    "mistakes": "Spelling: seasonal + ly = seasonally, with double l. Not \"seasonaly\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "seasonal + ly: simply add -ly and keep both l letters.",
+    "formation": "seasonal (adjective) + -ly → seasonally (adverb).",
+    "affixes": [
+     "-al",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "tropical",
+  "base": "tropical",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "environment",
+   "science",
+   "healthcare"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "The tropics are the hottest part of the world, on both sides of the equator. Tropical describes the weather, plants, places and diseases of that region. Subtropical describes regions next to the tropics that are a little less hot.",
+  "root": {
+   "form": "tropikos",
+   "origin": "Greek",
+   "meaning": "of the turning (the place where the sun seems to turn back)"
+  },
+  "usage": {
+   "basic": "My country is in the hot part of the world, so it is hot and wet for most of the year.",
+   "improved": "My country has a tropical climate, so it is hot and humid for most of the year.",
+   "target": "tropical",
+   "why": "\"Tropical\" tells the listener exactly which kind of hot weather you mean: hot, wet and near the equator. It is a precise geography word and sounds natural in IELTS Speaking.",
+   "avoid": "Do not use \"tropical\" for any hot day or hot place. A desert is hot but not tropical. \"Today is tropical\" is only a joke in English; say \"Today is very hot and humid\"."
+  },
+  "related": [
+   {
+    "word": "humid",
+    "note": "Warm and wet air. Tropical weather is usually hot and humid."
+   },
+   {
+    "word": "equator",
+    "note": "The imaginary line around the middle of the earth. The tropics lie on both sides of it."
+   },
+   {
+    "word": "temperate",
+    "note": "Having mild weather that is never very hot or very cold. Temperate regions are the opposite of tropical ones."
+   },
+   {
+    "word": "monsoon",
+    "note": "The season of heavy rain in many tropical parts of Asia."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "topical",
+    "note": "Connected with something that is in the news now: a topical issue. One letter different from tropical."
+   },
+   {
+    "word": "topic",
+    "note": "A subject that you talk or write about. Do not confuse it with tropic."
+   }
+  ],
+  "members": [
+   {
+    "word": "tropical",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Coming from or typical of the hottest parts of the world, where it is hot and wet.",
+    "bn": "গ্রীষ্মমণ্ডলীয়",
+    "ipa": "/ˈtrɑːpɪkəl/",
+    "say": "TRAH-pih-kul",
+    "ex": {
+     "everyday": "Mango and pineapple are my favorite tropical fruits.",
+     "professional": "The clinic specializes in tropical diseases such as malaria and dengue.",
+     "speaking": "I come from a tropical country, so I find European winters extremely hard to bear.",
+     "writing": "Tropical rainforests contain more than half of the world's plant and animal species."
+    },
+    "syn": [
+     "hot and humid",
+     "equatorial"
+    ],
+    "ant": [
+     "temperate",
+     "polar",
+     "arctic"
+    ],
+    "col": [
+     "tropical climate",
+     "tropical fruit",
+     "tropical rainforest",
+     "tropical storm",
+     "tropical diseases",
+     "tropical countries",
+     "a tropical island"
+    ],
+    "grammar": "Adjective. Mostly used before a noun: tropical regions. It can follow be: The climate is tropical.",
+    "mistakes": "Do not write \"topical\" (about current news) when you mean \"tropical\". Do not use tropical for dry heat.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Think of a TROPICAL island: palm trees, coconuts and warm rain.",
+    "formation": "tropic (noun) + -al → tropical (adjective).",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "tropics",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The hottest part of the world, between two imaginary lines north and south of the equator.",
+    "bn": "গ্রীষ্মমণ্ডল (ক্রান্তীয় অঞ্চল)",
+    "ipa": "/ˈtrɑːpɪks/",
+    "say": "TRAH-piks",
+    "ex": {
+     "everyday": "This plant comes from the tropics, so keep it warm and give it plenty of water.",
+     "professional": "Our company designs cooling systems for buildings in the tropics.",
+     "speaking": "Living in the tropics means I have never seen snow, which is something I would love to experience.",
+     "writing": "Farmers in the tropics are likely to suffer the greatest losses as global temperatures rise."
+    },
+    "syn": [
+     "tropical regions",
+     "equatorial zone"
+    ],
+    "ant": [
+     "polar regions"
+    ],
+    "col": [
+     "in the tropics",
+     "life in the tropics",
+     "countries in the tropics",
+     "across the tropics",
+     "the Tropic of Cancer"
+    ],
+    "grammar": "Plural noun, always with \"the\": the tropics. Preposition: IN the tropics. The singular \"tropic\" is used only in two names: the Tropic of Cancer (which crosses Bangladesh) and the Tropic of Capricorn.",
+    "mistakes": "Do not say \"in tropics\" or \"in the tropic\". Say \"in the tropics\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The tropics are the belt between two lines: the Tropic of Cancer and the Tropic of Capricorn. Two lines, so the word is plural.",
+    "formation": "tropic (one of the two lines on the map) + -s → the tropics (the region between the lines).",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "subtropical",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Belonging to the regions next to the tropics, which are warm but a little less hot.",
+    "bn": "উপক্রান্তীয়",
+    "ipa": "/ˌsʌbˈtrɑːpɪkəl/",
+    "say": "sub-TRAH-pih-kul",
+    "ex": {
+     "everyday": "Oranges grow well in a subtropical climate.",
+     "professional": "The tea company owns several estates in subtropical hill regions.",
+     "speaking": "The north of my country is almost subtropical, so winter mornings there can be quite cold and foggy.",
+     "writing": "Subtropical regions are expected to become drier as rainfall patterns shift."
+    },
+    "syn": [
+     "semitropical",
+     "warm"
+    ],
+    "ant": [
+     "polar",
+     "arctic"
+    ],
+    "col": [
+     "subtropical climate",
+     "subtropical regions",
+     "subtropical forests",
+     "subtropical plants",
+     "tropical and subtropical"
+    ],
+    "grammar": "Adjective, almost always before a noun. Often paired with tropical: tropical and subtropical regions.",
+    "mistakes": "\"Sub\" here does not mean \"worse\". It means \"just below / next to\" the tropics. Write it as one word, without a hyphen.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "sub = under or near (subway, suburb). Subtropical = near the tropics.",
+    "formation": "sub- (near, under) + tropical → subtropical.",
+    "affixes": [
+     "sub-",
+     "-al"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "volcano",
+  "base": "volcano",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "environment",
+   "science"
+  ],
+  "level": "B1",
+  "priority": 3,
+  "relation": "A volcano is a mountain with an opening through which hot melted rock, gas and ash can come out. Volcanic describes things that come from a volcano or are connected with one.",
+  "root": {
+   "form": "Vulcanus",
+   "origin": "Latin",
+   "meaning": "Vulcan, the Roman god of fire"
+  },
+  "usage": {
+   "basic": "The ash that came out of the fire mountain stopped flights across Europe.",
+   "improved": "The volcanic ash stopped flights across Europe.",
+   "target": "volcanic",
+   "why": "\"Volcanic ash\" is the correct, compact term. One adjective replaces the whole clause \"that came out of the fire mountain\".",
+   "avoid": "Do not say a volcano \"explodes\" or \"blasts\" in careful English — the usual verb is \"erupt\". Do not use \"volcanic\" for ordinary heat; it is only for things connected with volcanoes (or, in stories, a very sudden, violent temper)."
+  },
+  "related": [
+   {
+    "word": "erupt",
+    "note": "The verb for what a volcano does when it throws out fire, ash and melted rock. Noun: eruption."
+   },
+   {
+    "word": "lava",
+    "note": "The hot liquid rock that flows out of a volcano."
+   },
+   {
+    "word": "earthquake",
+    "note": "A sudden strong shaking of the ground. Earthquakes and volcanoes often occur in the same regions."
+   }
+  ],
+  "members": [
+   {
+    "word": "volcano",
+    "pos": "noun",
+    "role": "base",
+    "def": "A mountain with a hole at the top through which hot liquid rock, gas and ash sometimes come out.",
+    "bn": "আগ্নেয়গিরি",
+    "ipa": "/vɑːlˈkeɪnoʊ/",
+    "say": "vahl-KAY-noh",
+    "ex": {
+     "everyday": "We watched a video of a volcano throwing red fire into the night sky.",
+     "professional": "The airline canceled all flights near the volcano for safety reasons.",
+     "speaking": "There are no volcanoes in my country, so I would be very curious to see one on a trip abroad.",
+     "writing": "People continue to live near active volcanoes because the surrounding soil is extremely fertile."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "an active volcano",
+     "a dormant volcano",
+     "an extinct volcano",
+     "the volcano erupted",
+     "the slopes of a volcano"
+    ],
+    "grammar": "Countable noun. Plural: volcanoes (volcanos is also accepted). The usual verb is erupt: The volcano erupted. Active = may erupt; dormant = sleeping; extinct = dead.",
+    "mistakes": "Stress the second syllable: vahl-KAY-noh, not \"VOL-ca-no\". Say \"The volcano erupted\", not \"The volcano exploded out\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "VOLCANO comes from VULCAN, the Roman god of fire. A volcano is the fire god's mountain.",
+    "formation": "Base noun, from the name of the Roman god Vulcan (through Italian).",
+    "affixes": [],
+    "forms": [
+     "volcanoes",
+     "volcanos"
+    ]
+   },
+   {
+    "word": "volcanic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Coming from or connected with a volcano.",
+    "bn": "আগ্নেয়গিরি-সংক্রান্ত",
+    "ipa": "/vɑːlˈkænɪk/",
+    "say": "vahl-KAN-ik",
+    "ex": {
+     "everyday": "The beach has black sand because the island is volcanic.",
+     "professional": "Volcanic activity in the region has forced us to delay the shipment.",
+     "speaking": "I once saw a documentary about volcanic islands, and I was amazed that plants can grow on cooled lava.",
+     "writing": "Volcanic eruptions can lower global temperatures for a short time by blocking sunlight with ash."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "volcanic eruption",
+     "volcanic ash",
+     "volcanic rock",
+     "volcanic activity",
+     "volcanic soil",
+     "a volcanic island"
+    ],
+    "grammar": "Adjective. Usually before a noun (volcanic ash). It can follow be when describing a place: The islands are volcanic.",
+    "mistakes": "The vowel changes: vol-KAY-no (noun) but vol-KAN-ik (adjective). Spelling: volcanic, not \"volcanoic\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Take away the final O and add -IC: volcanO → volcanIC. Remember the news phrase: volcanIC ash stopped air traffIC.",
+    "formation": "volcano (noun) − o + -ic → volcanic (adjective). The vowel sound changes from AY to A.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "wild",
+  "base": "wild",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "science",
+   "everyday"
+  ],
+  "topics": [
+   "environment",
+   "science"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Wild describes animals, plants and places that are natural and not controlled by people. Wildlife is all the animals (and plants) that live in natural conditions. A wilderness is a large natural area where no people live. Wildly describes an action that is not controlled, and it also means \"extremely\".",
+  "usage": {
+   "basic": "The government should protect the animals and birds that live freely in nature.",
+   "improved": "The government should protect the country's wildlife.",
+   "target": "wildlife",
+   "why": "\"Wildlife\" is one noun that covers all animals, birds and plants living naturally. It is the standard word in environmental writing and saves a whole clause.",
+   "avoid": "Do not say \"wild animals\" for pets or farm animals that are simply angry — a wild animal is one that is not kept by people. Do not use \"wildly\" in formal writing to mean \"very\"; \"wildly expensive\" is informal, so write \"extremely expensive\"."
+  },
+  "related": [
+   {
+    "word": "nature",
+    "note": "All the plants, animals and things in the world that are not made by people."
+   },
+   {
+    "word": "species",
+    "note": "A group of animals or plants of the same kind. Many wild species are in danger."
+   },
+   {
+    "word": "tame",
+    "note": "The opposite of wild for animals: not afraid of people and trained to live with them."
+   },
+   {
+    "word": "domestic",
+    "note": "Kept by people on a farm or as a pet: domestic animals such as cows and cats."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "wide",
+    "note": "Measuring a lot from one side to the other. Wide = broad; wild = not controlled."
+   },
+   {
+    "word": "bewildered",
+    "note": "Very confused. It contains \"wild\" but today it is a separate word."
+   }
+  ],
+  "members": [
+   {
+    "word": "wild",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Living or growing in natural conditions, not kept or controlled by people; also not controlled or calm.",
+    "bn": "বন্য; বুনো",
+    "ipa": "/waɪld/",
+    "say": "WYLD",
+    "ex": {
+     "everyday": "We saw wild deer near the river early in the morning.",
+     "professional": "The tour company offers trips to see wild elephants without disturbing them.",
+     "speaking": "I love watching documentaries about wild animals, especially big cats like tigers.",
+     "writing": "Wild animals should live in protected reserves rather than in small cages for human entertainment."
+    },
+    "syn": [
+     "untamed",
+     "natural",
+     "uncontrolled"
+    ],
+    "ant": [
+     "tame",
+     "domestic",
+     "calm"
+    ],
+    "col": [
+     "wild animals",
+     "wild flowers",
+     "wild birds",
+     "in the wild",
+     "go wild",
+     "a wild guess"
+    ],
+    "grammar": "Adjective: wild animals; The crowd went wild. Comparative: wilder, wildest. Also a noun in the phrase \"in the wild\" = in natural conditions: Few tigers survive in the wild.",
+    "mistakes": "Say \"animals living in the wild\", not \"in the wild life\" or \"in wild\". Pronunciation: WYLD (one syllable, long i), not \"wilt\" or \"will-d\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "WILD rhymes with CHILD: a child running free in a field is a little wild.",
+    "formation": "Base adjective, an old English word.",
+    "affixes": [],
+    "forms": [
+     "wilder",
+     "wildest"
+    ]
+   },
+   {
+    "word": "wildlife",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Animals, birds and plants that live in natural conditions.",
+    "bn": "বন্যপ্রাণী",
+    "ipa": "/ˈwaɪldlaɪf/",
+    "say": "WYLD-lyfe",
+    "ex": {
+     "everyday": "The park is full of wildlife, including monkeys and many kinds of birds.",
+     "professional": "The new highway includes tunnels that allow wildlife to cross safely.",
+     "speaking": "I would love to visit a national park because I am very interested in wildlife photography.",
+     "writing": "The expansion of cities into the countryside is a growing threat to local wildlife."
+    },
+    "syn": [
+     "wild animals",
+     "fauna"
+    ],
+    "ant": [],
+    "col": [
+     "protect wildlife",
+     "wildlife conservation",
+     "wildlife habitat",
+     "a wildlife sanctuary",
+     "local wildlife",
+     "endangered wildlife"
+    ],
+    "grammar": "Uncountable noun: no plural and a singular verb (Wildlife is in danger). Written as one word. Often used before a noun: wildlife park, wildlife photographer.",
+    "mistakes": "Do not say \"wildlifes\" or \"a wildlife\". Do not write \"wild life\" as two words when you mean animals.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "wild + life = the life that is wild: every animal and bird that lives freely.",
+    "formation": "Compound noun: wild + life → wildlife.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "wilderness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A large area of natural land where no people live and nothing has been built.",
+    "bn": "জনমানবহীন বুনো প্রান্তর",
+    "ipa": "/ˈwɪldərnəs/",
+    "say": "WIL-dur-nus",
+    "ex": {
+     "everyday": "They spent a week camping in the wilderness with no phone signal.",
+     "professional": "The government refused permission to drill for oil in the protected wilderness.",
+     "speaking": "I am a city person, so honestly the idea of sleeping in the wilderness scares me a little.",
+     "writing": "The last areas of true wilderness should be protected from mining and road construction."
+    },
+    "syn": [
+     "wilds",
+     "wasteland",
+     "backcountry"
+    ],
+    "ant": [
+     "city",
+     "civilization"
+    ],
+    "col": [
+     "wilderness area",
+     "in the wilderness",
+     "a vast wilderness",
+     "unspoiled wilderness",
+     "protect the wilderness"
+    ],
+    "grammar": "Countable or uncountable noun, usually singular: a wilderness, the wilderness. Preposition: IN the wilderness.",
+    "mistakes": "Pronunciation changes: wild is WYLD, but wilderness is WIL-dur-nus (short i, like \"will\"). Do not say \"WYLD-er-ness\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "wild + deer + ness: the place of wild \"deer\". In old English \"deer\" meant any animal, so a wilderness was the land of wild animals.",
+    "formation": "wild + an old word for \"animal\" (deer) + -ness → wilderness. The vowel becomes short.",
+    "affixes": [
+     "-ness"
+    ],
+    "forms": [
+     "wildernesses"
+    ]
+   },
+   {
+    "word": "wildly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is not controlled; also (informal) extremely.",
+    "bn": "উন্মত্তভাবে; অত্যন্ত",
+    "ipa": "/ˈwaɪldli/",
+    "say": "WYLD-lee",
+    "ex": {
+     "everyday": "The fans cheered wildly when the team scored in the last minute.",
+     "professional": "The first sales forecast was wildly optimistic, so we have corrected it.",
+     "speaking": "That singer is wildly popular in my country; almost every young person knows her songs.",
+     "writing": "Estimates of the cost of the new airport vary wildly, from two to ten billion dollars."
+    },
+    "syn": [
+     "madly",
+     "uncontrollably",
+     "extremely"
+    ],
+    "ant": [
+     "calmly",
+     "slightly"
+    ],
+    "col": [
+     "vary wildly",
+     "wildly popular",
+     "wildly different",
+     "wildly optimistic",
+     "cheer wildly",
+     "wildly inaccurate"
+    ],
+    "grammar": "Adverb. After a verb (vary wildly, cheer wildly) or before an adjective to mean \"extremely\" (wildly popular). The \"extremely\" meaning is slightly informal.",
+    "mistakes": "Do not use \"wildly\" with every adjective. It goes with words like popular, different, inaccurate, optimistic. \"Wildly tired\" is wrong.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "wild + ly: in a wild way. Prices that \"vary wildly\" jump around like a wild animal.",
+    "formation": "wild (adjective) + -ly → wildly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "commute",
+  "base": "commute",
+  "lists": [
+   "oxford5000",
+   "ielts",
+   "business",
+   "everyday"
+  ],
+  "topics": [
+   "transportation",
+   "urbanization",
+   "employment"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "To commute is to travel regularly between home and work or school. The commute (noun) is that regular trip. A commuter is a person who makes it.",
+  "root": {
+   "form": "com- + mutare",
+   "origin": "Latin",
+   "meaning": "to change completely, to exchange"
+  },
+  "usage": {
+   "basic": "I travel from my home to my office and back every day by train.",
+   "improved": "I commute to the office by train every day.",
+   "target": "commute",
+   "why": "\"Commute\" already means \"travel regularly between home and work\", so you do not need to say \"from my home ... and back\". It is the exact word for IELTS answers about work and transportation.",
+   "avoid": "Do not use \"commute\" for a single trip, a holiday or a business trip. \"I commuted to Thailand last year\" is wrong — say \"I traveled to Thailand\". Commute is only for regular travel to work or study."
+  },
+  "related": [
+   {
+    "word": "travel",
+    "note": "To go from one place to another. General word; commute is only regular travel to work or school."
+   },
+   {
+    "word": "rush hour",
+    "note": "The busy time when most people are traveling to or from work."
+   },
+   {
+    "word": "public transportation",
+    "note": "Buses, trains and metros that everyone can use. Many commuters depend on it."
+   },
+   {
+    "word": "telecommute",
+    "note": "To work from home using the internet. More common today: work remotely / work from home."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "communicate",
+    "note": "To share information with someone. Starts with the same letters but is a different word."
+   },
+   {
+    "word": "compute",
+    "note": "To calculate. Compute and commute differ by one letter."
+   },
+   {
+    "word": "commit",
+    "note": "To do something wrong (commit a crime) or to promise your time to something."
+   }
+  ],
+  "members": [
+   {
+    "word": "commute",
+    "pos": "verb",
+    "role": "base",
+    "def": "To travel regularly between your home and your place of work or study.",
+    "bn": "কর্মস্থলে বা শিক্ষাপ্রতিষ্ঠানে নিয়মিত যাতায়াত করা",
+    "ipa": "/kəˈmjuːt/",
+    "say": "kuh-MYOOT",
+    "ex": {
+     "everyday": "My sister commutes to college by bus.",
+     "professional": "Several of our staff commute more than two hours a day, so we now allow remote work on Fridays.",
+     "speaking": "I commute to work by metro, which is much quicker than sitting in traffic on the road.",
+     "writing": "People who commute long distances by car contribute significantly to urban air pollution."
+    },
+    "syn": [
+     "travel to work",
+     "go back and forth"
+    ],
+    "ant": [],
+    "col": [
+     "commute to work",
+     "commute by train",
+     "commute daily",
+     "commute into the city",
+     "commute long distances",
+     "commute between two cities"
+    ],
+    "grammar": "Intransitive verb. Patterns: commute TO work / FROM the suburbs / BETWEEN home and the city / BY bus. A second, formal meaning: to commute a punishment = to make it less severe (a legal word).",
+    "mistakes": "Do not say \"commute my office\". Say \"commute to my office\". Do not use it for a one-time trip.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "COMMUTE = COMe and go on the same roUTE every day.",
+    "formation": "From Latin com- (completely) + mutare (to change). The travel meaning came from \"commutation tickets\", old season tickets for trains.",
+    "affixes": [
+     "com-"
+    ],
+    "forms": [
+     "commutes",
+     "commuted",
+     "commuting"
+    ]
+   },
+   {
+    "word": "commute",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The regular trip that a person makes between home and work or school.",
+    "bn": "কর্মস্থলে যাওয়া-আসার পথ বা সময়",
+    "ipa": "/kəˈmjuːt/",
+    "say": "kuh-MYOOT",
+    "ex": {
+     "everyday": "My commute takes about forty minutes each way.",
+     "professional": "A shorter commute is one of the main reasons employees give for changing jobs.",
+     "speaking": "I usually listen to podcasts during my commute, so the time does not feel wasted.",
+     "writing": "Long daily commutes reduce the time workers can spend with their families and harm their health."
+    },
+    "syn": [
+     "journey to work",
+     "trip"
+    ],
+    "ant": [],
+    "col": [
+     "a long commute",
+     "a short commute",
+     "my daily commute",
+     "the morning commute",
+     "a two-hour commute",
+     "an easy commute"
+    ],
+    "grammar": "Countable noun, usually singular. Common patterns: my commute TO work; a 30-minute commute; during the commute. As a noun it is used mainly in American English, and now everywhere.",
+    "mistakes": "Do not say \"my commuting is long\". Say \"my commute is long\" or \"I have a long commute\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Same word, two jobs: I commute (verb) and my commute (noun) is long.",
+    "formation": "The verb commute used as a noun, with no change of form.",
+    "affixes": [],
+    "forms": [
+     "commutes"
+    ]
+   },
+   {
+    "word": "commuter",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who travels regularly between home and work, especially into a city.",
+    "bn": "নিত্যযাত্রী",
+    "ipa": "/kəˈmjuːtər/",
+    "say": "kuh-MYOO-tur",
+    "ex": {
+     "everyday": "The station is full of commuters at eight in the morning.",
+     "professional": "The app sends live traffic updates to more than a million commuters.",
+     "speaking": "As a daily commuter, I think the biggest problem in my city is the lack of reliable buses.",
+     "writing": "Affordable and punctual trains would encourage commuters to leave their cars at home."
+    },
+    "syn": [
+     "passenger",
+     "traveler"
+    ],
+    "ant": [],
+    "col": [
+     "daily commuters",
+     "rail commuters",
+     "a commuter train",
+     "commuter traffic",
+     "a commuter town",
+     "commuter belt"
+    ],
+    "grammar": "Countable noun. Very often used before another noun: commuter trains, commuter services. A \"commuter town\" is a town where people live but travel to a bigger city for work.",
+    "mistakes": "Not every passenger is a commuter. A tourist on a train is a passenger; a commuter makes the same trip to work regularly.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "-er is the person: teach → teacher, commute → commuter.",
+    "formation": "commute (verb) + -r / -er (a person who does it) → commuter.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "commuters"
+    ]
+   }
+  ]
+ }
+]

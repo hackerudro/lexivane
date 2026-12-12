@@ -1,0 +1,539 @@
+[
+ {
+  "id": "hold",
+  "base": "hold",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Hold (verb) means to have something in your hand or arms and keep it there; it also means to contain, to organize an event, or to have a position or an opinion. Hold (noun) is the act of holding something: you take hold of a rope, and a phone call or a plan can be on hold. A holder is a person who has something, such as a ticket or a record, or a thing that keeps an object in place. Uphold means to support a law, a decision or a principle so that it continues. Withhold means to refuse to give something, or to keep it back.",
+  "root": {
+   "form": "healdan",
+   "origin": "Old English",
+   "meaning": "to keep, to guard, to hold"
+  },
+  "usage": {
+   "basic": "The school will have a meeting for parents on Thursday evening.",
+   "improved": "The school will hold a meeting for parents on Thursday evening.",
+   "target": "hold",
+   "why": "For meetings, elections, competitions and other organized events, \"hold\" is the exact verb. \"Have a meeting\" is fine in conversation, but \"hold\" is the natural choice in notices, reports and essays.",
+   "avoid": "Do not use \"hold\" when you mean \"own\" or \"have had for a long time\": \"I hold this watch for ten years\" is wrong; say \"I have had this watch for ten years\". And \"uphold\" is formal and is for laws, decisions, rights and standards, not for objects: you hold up a picture, but a court upholds a decision."
+  },
+  "related": [
+   {
+    "word": "grip",
+    "note": "To hold something very tightly so that it cannot slip. It is stronger than hold."
+   },
+   {
+    "word": "keep",
+    "note": "To continue to have something. You hold a pen in your hand for a moment; you keep a pen for years."
+   },
+   {
+    "word": "contain",
+    "note": "To have something inside. \"The box contains ten eggs\" is close to \"The box holds ten eggs\", but hold also tells you how much there is room for."
+   },
+   {
+    "word": "maintain",
+    "note": "To keep something at the same level or in good condition. Close to uphold: you maintain standards and you uphold them."
+   }
+  ],
+  "members": [
+   {
+    "word": "hold",
+    "pos": "verb",
+    "role": "base",
+    "def": "To have something in your hand or arms and keep it there.",
+    "bn": "ধরা; ধরে রাখা",
+    "ipa": "/hoʊld/",
+    "say": "HOHLD",
+    "ex": {
+     "everyday": "Can you hold my bag while I open the door?",
+     "professional": "The nurse held the patient's arm while the doctor cleaned the cut.",
+     "speaking": "I remember holding my father's hand tightly on my first day at school.",
+     "writing": "Parents should teach small children to hold an adult's hand whenever they cross a busy road."
+    },
+    "syn": [
+     "grip",
+     "carry",
+     "grasp"
+    ],
+    "ant": [
+     "drop",
+     "release",
+     "let go"
+    ],
+    "col": [
+     "hold hands",
+     "hold the door open",
+     "hold your breath",
+     "hold a meeting",
+     "hold a position",
+     "hold on"
+    ],
+    "grammar": "Irregular verb: hold, held, held. Transitive: hold a cup, hold somebody's hand. Hold something open / still / up. Hold on = wait, or keep holding. Hold a meeting / an election / a party = organize it. The passive is very common for events: \"The festival is held every spring.\"",
+    "mistakes": "The past form is held, not \"holded\". And in standard English an event does not hold by itself: do not say \"The meeting will hold on Monday\". Say \"The meeting will be held on Monday\" or \"We will hold the meeting on Monday\".",
+    "cefr": "A2",
+    "senses": [
+     {
+      "id": "hold|verb#2",
+      "def": "To have enough space for something; to contain.",
+      "bn": "ধারণ করা; ধরা",
+      "ex": "This bottle holds one liter of water."
+     },
+     {
+      "id": "hold|verb#3",
+      "def": "To organize an event such as a meeting, a party or an election.",
+      "bn": "আয়োজন করা; অনুষ্ঠিত করা",
+      "ex": "The club holds a meeting on the first Monday of every month."
+     },
+     {
+      "id": "hold|verb#4",
+      "def": "To have a job, a qualification, a record or an opinion.",
+      "bn": "অধিকারী হওয়া; পোষণ করা",
+      "ex": "She holds a degree in chemistry."
+     }
+    ],
+    "freq": "high",
+    "memory": "hOLD has OLD inside it: hold on to your old friends and do not let them go. Past form: I hold today, I held yesterday.",
+    "formation": "A base word from Old English healdan (to keep, to guard). It is the base of holder and the second part of uphold and withhold.",
+    "affixes": [],
+    "forms": [
+     "holds",
+     "held",
+     "holding"
+    ]
+   },
+   {
+    "word": "hold",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of holding something or somebody with your hands; the way you are holding it.",
+    "bn": "মুঠো; ধরে রাখা",
+    "ipa": "/hoʊld/",
+    "say": "HOHLD",
+    "ex": {
+     "everyday": "Take hold of the rope and pull as hard as you can.",
+     "professional": "The trainer showed us the correct hold for lifting a heavy box safely.",
+     "speaking": "When my little nephew crosses the road, he keeps a tight hold on my hand.",
+     "writing": "When money is short, many families put their plans for a bigger home on hold."
+    },
+    "syn": [
+     "grip",
+     "grasp"
+    ],
+    "ant": [],
+    "col": [
+     "take hold of",
+     "keep hold of",
+     "get hold of",
+     "a firm hold",
+     "lose your hold",
+     "on hold"
+    ],
+    "grammar": "Usually singular or uncountable. Take / catch / keep hold of something (no \"a\"); have a firm hold on something. \"Get hold of\" also means to find or to contact: \"I couldn't get hold of the manager.\" \"On hold\" = waiting on the phone, or delayed until later.",
+    "mistakes": "Do not say \"take hold the rope\" or \"take a hold on the rope\". The fixed pattern is \"take hold of the rope\". Also say \"put a plan on hold\", not \"in hold\".",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "hold|noun#2",
+      "def": "(on hold) Waiting on the telephone to speak to somebody; or delayed until a later time.",
+      "bn": "অপেক্ষমাণ; স্থগিত",
+      "ex": "The building work is on hold until the spring."
+     },
+     {
+      "id": "hold|noun#3",
+      "def": "Power or control over somebody or something.",
+      "bn": "নিয়ন্ত্রণ; প্রভাব",
+      "ex": "The team has a strong hold on first place."
+     }
+    ],
+    "freq": "medium",
+    "memory": "The verb is the action; the noun is the grip itself. You hold (verb) the rope, so you have a hold (noun) on it.",
+    "formation": "hold (verb) → hold (noun): the same form used as a noun, with no ending added.",
+    "affixes": [],
+    "forms": [
+     "holds"
+    ]
+   },
+   {
+    "word": "holder",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who has or owns something, such as a ticket, a passport, an account or a record.",
+    "bn": "ধারক; অধিকারী",
+    "ipa": "/ˈhoʊldər/",
+    "say": "HOHL-der",
+    "ex": {
+     "everyday": "Only ticket holders can enter the stadium after six o'clock.",
+     "professional": "Account holders will receive a message whenever money leaves their account.",
+     "speaking": "My cousin was the school record holder in the 100 meters for three years, and we were all proud of him.",
+     "writing": "Holders of a foreign degree may have to pass an extra examination before they are allowed to work."
+    },
+    "syn": [
+     "owner",
+     "bearer"
+    ],
+    "ant": [],
+    "col": [
+     "a ticket holder",
+     "a record holder",
+     "an account holder",
+     "a passport holder",
+     "a license holder",
+     "a pen holder"
+    ],
+    "grammar": "Countable noun. It usually comes after another noun that says what the person has: ticket holder, license holder, record holder. Formal pattern: the holder of + noun (the holder of a valid visa).",
+    "mistakes": "English normally says ticket holder and record holder, not \"ticket owner\" or \"record owner\". And put the thing first: \"passport holder\", not \"holder passport\".",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "holder|noun#2",
+      "def": "A thing that keeps an object in place, or that you put an object in.",
+      "bn": "রাখার পাত্র; ধারক",
+      "ex": "Put your toothbrush back in the holder."
+     }
+    ],
+    "freq": "medium",
+    "memory": "-er = the one that does it. A holder holds: a person holds a ticket, and a cup holder holds your cup.",
+    "formation": "hold (verb) + -er (a person or thing that does the action) → holder (noun).",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "holders"
+    ]
+   },
+   {
+    "word": "uphold",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To support a law, a decision, a right or a principle and make sure that it continues.",
+    "bn": "সমুন্নত রাখা; বহাল রাখা",
+    "ipa": "/ʌpˈhoʊld/",
+    "say": "up-HOHLD",
+    "ex": {
+     "everyday": "Our coach upholds one simple rule: everyone on the team gets a chance to play.",
+     "professional": "The appeals panel upheld the manager's decision after reading all the documents.",
+     "speaking": "I respect teachers who uphold the same rules for every student, without favorites.",
+     "writing": "Judges must uphold the law even when their decisions are unpopular."
+    },
+    "syn": [
+     "support",
+     "defend",
+     "maintain"
+    ],
+    "ant": [
+     "overturn",
+     "break",
+     "violate"
+    ],
+    "col": [
+     "uphold the law",
+     "uphold a decision",
+     "uphold a principle",
+     "uphold standards",
+     "uphold human rights",
+     "uphold a tradition"
+    ],
+    "grammar": "Irregular transitive verb: uphold, upheld, upheld. It always has an object, usually a law, a decision, a right, a value or a standard. It is formal and common in legal and official writing. A court upholds a decision (= agrees that it was right) or overturns it.",
+    "mistakes": "Do not confuse uphold and hold up. Hold up means to lift, to delay or to rob: \"The traffic held us up.\" Uphold means to support a law or a decision: \"The court upheld the ruling.\" The past form is upheld, not \"upholded\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "up + hold: you hold a rule up high so that it does not fall. People who uphold the law keep it standing.",
+    "formation": "up (adverb) + hold (verb) → uphold (verb). Past form: upheld.",
+    "affixes": [
+     "up-"
+    ],
+    "forms": [
+     "upholds",
+     "upheld",
+     "upholding"
+    ]
+   },
+   {
+    "word": "withhold",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To refuse to give something to somebody, or to keep it back on purpose.",
+    "bn": "আটকে রাখা; দিতে অস্বীকার করা",
+    "ipa": "/wɪθˈhoʊld/",
+    "say": "with-HOHLD",
+    "ex": {
+     "everyday": "The landlord withheld part of the deposit because one window was broken.",
+     "professional": "The company withholds tax from each employee's monthly pay.",
+     "speaking": "I don't think parents should withhold the truth from a child for too long.",
+     "writing": "A doctor should not withhold information that a patient needs in order to make a decision."
+    },
+    "syn": [
+     "keep back",
+     "hold back",
+     "refuse"
+    ],
+    "ant": [
+     "give",
+     "provide",
+     "release"
+    ],
+    "col": [
+     "withhold information",
+     "withhold payment",
+     "withhold tax",
+     "withhold consent",
+     "withhold the truth",
+     "withhold a name"
+    ],
+    "grammar": "Irregular transitive verb: withhold, withheld, withheld. Withhold something from somebody. It is formal; in conversation people say keep back or hold back.",
+    "mistakes": "Spelling: with + hold keeps both h's, so write withhold, not \"withold\". The past form is withheld, not \"withholded\". The preposition is from: \"withhold information from the police\", not \"to the police\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "In this word \"with\" has its old meaning, \"back\" or \"away\", as in withdraw (to draw back). To withhold is to hold something back.",
+    "formation": "with- (an old prefix meaning back or away) + hold (verb) → withhold (verb). Past form: withheld.",
+    "affixes": [
+     "with-"
+    ],
+    "forms": [
+     "withholds",
+     "withheld",
+     "withholding"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wear",
+  "base": "wear",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Wear (verb) means to have clothes, shoes, glasses or jewelry on your body; things also wear when long use slowly makes them thin or damaged. Wear (noun) is the damage that comes from long use, as in \"wear and tear\", and also clothes of a certain kind, as in \"evening wear\" or \"sportswear\". Wearable describes clothes that are comfortable and suitable to wear, and small electronic devices made to be worn on the body. Worn is the adjective for something that looks old and damaged because it has been used a lot.",
+  "root": {
+   "form": "werian",
+   "origin": "Old English",
+   "meaning": "to clothe, to put on"
+  },
+  "usage": {
+   "basic": "The carpet on the stairs looks old and thin because so many people have walked on it.",
+   "improved": "The carpet on the stairs is badly worn because so many people have walked on it.",
+   "target": "worn",
+   "why": "\"Worn\" says in one word that something has become thin or damaged through long use. It gives the cause as well as the look.",
+   "avoid": "Do not use \"wear\" for the action of getting dressed: \"I wore my coat and went out\" does not describe that moment; say \"I put on my coat and went out\". Wear is the state of having it on. And a tired person is \"worn out\", not just \"worn\"."
+  },
+  "related": [
+   {
+    "word": "put on",
+    "note": "The action of placing clothes on your body. First you put on a jacket; after that you are wearing it."
+   },
+   {
+    "word": "dress",
+    "note": "To put clothes on yourself or on somebody else: \"get dressed\", \"dress the baby\". It does not take the clothes as its object, but wear does."
+   },
+   {
+    "word": "clothing",
+    "note": "The general, more formal word for clothes. Stores use both: \"children's clothing\" and \"children's wear\"."
+   },
+   {
+    "word": "shabby",
+    "note": "In poor condition because of long use or little care. Close to worn, but it also suggests that the thing looks poor or untidy."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "where",
+    "note": "The question word for a place. For most speakers it sounds the same as wear, but the spelling and the meaning are different."
+   },
+   {
+    "word": "ware",
+    "note": "Things made of a certain material or for a certain use, as in kitchenware and software. It sounds the same as wear. Clothes take wear (sportswear); goods take ware (kitchenware)."
+   },
+   {
+    "word": "warn",
+    "note": "To tell somebody about a danger. In American English it sounds the same as worn, so check the spelling: a worn carpet, but \"I warn you\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "wear",
+    "pos": "verb",
+    "role": "base",
+    "def": "To have clothes, shoes, glasses or jewelry on your body.",
+    "bn": "পরা; পরিধান করা",
+    "ipa": "/wer/",
+    "say": "WAIR",
+    "ex": {
+     "everyday": "She is wearing a red scarf and black boots today.",
+     "professional": "All visitors to the factory must wear a helmet and safety glasses.",
+     "speaking": "I usually wear jeans and a T-shirt on weekends because they are comfortable.",
+     "writing": "Some schools require students to wear a uniform so that differences in family income are less visible."
+    },
+    "syn": [
+     "have on",
+     "be dressed in"
+    ],
+    "ant": [],
+    "col": [
+     "wear a uniform",
+     "wear glasses",
+     "wear a seat belt",
+     "wear makeup",
+     "wear a smile",
+     "wear out"
+    ],
+    "grammar": "Irregular verb: wear, wore, worn. Transitive: wear a shirt, wear perfume, wear your hair long. Use the continuous for now (\"He is wearing a tie\") and the simple form for habits (\"He wears a tie to work\"). Wear out = use something until it is useless, or make somebody very tired.",
+    "mistakes": "Do not confuse wear and put on. Put on is the action: \"I put on my shoes at the door.\" Wear is the state: \"I wore those shoes all day.\" The past form is wore, not \"weared\". And you carry a bag or an umbrella; you do not wear it.",
+    "cefr": "A1",
+    "senses": [
+     {
+      "id": "wear|verb#2",
+      "def": "To become thin, smooth or damaged because of long use or rubbing.",
+      "bn": "ক্ষয়ে যাওয়া; ঘষে পাতলা হওয়া",
+      "ex": "The heels of my shoes have worn down on one side."
+     }
+    ],
+    "freq": "high",
+    "memory": "You wEAR an EARring on your EAR: the word \"ear\" is inside \"wear\".",
+    "formation": "A base word from Old English werian (to clothe). It is the base of wearable, and its past participle gives the adjective worn.",
+    "affixes": [],
+    "forms": [
+     "wears",
+     "wore",
+     "worn",
+     "wearing"
+    ]
+   },
+   {
+    "word": "wear",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The damage or change that happens to something because it has been used for a long time.",
+    "bn": "ব্যবহারজনিত ক্ষয়; জীর্ণতা",
+    "ipa": "/wer/",
+    "say": "WAIR",
+    "ex": {
+     "everyday": "The sofa is ten years old, but it shows very little wear.",
+     "professional": "The rental agreement says that normal wear and tear is not the tenant's responsibility.",
+     "speaking": "My phone case is showing signs of wear, so I think I'll replace it soon.",
+     "writing": "Roads that carry heavy trucks suffer far more wear than quiet residential streets."
+    },
+    "syn": [
+     "damage",
+     "use"
+    ],
+    "ant": [],
+    "col": [
+     "wear and tear",
+     "signs of wear",
+     "show wear",
+     "casual wear",
+     "evening wear",
+     "everyday wear"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Fixed phrase: wear and tear (always in this order). In the meaning \"clothes\" it follows another word: casual wear, evening wear; it is written as one word in sportswear, menswear, footwear and underwear.",
+    "mistakes": "Do not say \"tear and wear\" or \"wears and tears\"; the phrase is always \"wear and tear\". And in standard English wear is not used alone, or in the plural, for clothes: say \"I need new clothes\", not \"I need new wears\".",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "wear|noun#2",
+      "def": "Clothes of a particular kind or for a particular purpose (used after another word).",
+      "bn": "(বিশেষ ধরনের) পোশাক",
+      "ex": "The store sells casual wear for men and women."
+     }
+    ],
+    "freq": "medium",
+    "memory": "The more you wear (verb) your shoes, the more wear (noun) they show.",
+    "formation": "wear (verb) → wear (noun): the same form used as a noun, with no ending added.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "wearable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Comfortable and suitable to wear; or made to be worn on the body.",
+    "bn": "পরার উপযোগী; পরিধানযোগ্য",
+    "ipa": "/ˈwerəbəl/",
+    "say": "WAIR-uh-bul",
+    "ex": {
+     "everyday": "The dress is pretty, but it is not very wearable in cold weather.",
+     "professional": "The clinic uses wearable devices to check patients' heart rates at home.",
+     "speaking": "I prefer simple, wearable clothes to fashionable ones that I can only use once.",
+     "writing": "Wearable technology allows people to follow their own sleep and exercise habits from day to day."
+    },
+    "syn": [
+     "comfortable",
+     "practical"
+    ],
+    "ant": [
+     "unwearable"
+    ],
+    "col": [
+     "wearable technology",
+     "a wearable device",
+     "a wearable camera",
+     "wearable clothes",
+     "easily wearable"
+    ],
+    "grammar": "Adjective. Before a noun (wearable technology) or after be (the jacket is very wearable). As a countable noun, usually plural, wearables are small electronic devices worn on the body, such as smart watches.",
+    "mistakes": "Wearable does not mean \"worn\" or \"old\". A wearable jacket is one that you can comfortably wear; a worn jacket is one damaged by long use. Spelling: wear + able, not \"wearible\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "wear + able = able to be worn. A smart watch is wearable; a laptop is not.",
+    "formation": "wear (verb) + -able (can be done) → wearable (adjective).",
+    "affixes": [
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "worn",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Thin, weak or damaged because it has been used a lot or for a long time.",
+    "bn": "জীর্ণ; ক্ষয়ে যাওয়া",
+    "ipa": "/wɔːrn/",
+    "say": "WORN",
+    "ex": {
+     "everyday": "The knees of his jeans are worn, and one pocket has a hole.",
+     "professional": "The mechanic replaced the worn brake pads before the inspection.",
+     "speaking": "I still keep a worn copy of my favorite childhood storybook on my shelf.",
+     "writing": "Worn equipment in public playgrounds should be replaced before it causes injuries."
+    },
+    "syn": [
+     "shabby",
+     "threadbare",
+     "frayed"
+    ],
+    "ant": [
+     "new",
+     "unused"
+    ],
+    "col": [
+     "worn shoes",
+     "a worn carpet",
+     "worn tires",
+     "badly worn",
+     "worn at the edges",
+     "worn out"
+    ],
+    "grammar": "Adjective, before a noun (worn steps) or after be / look (the cover looks worn). Worn out is stronger: a worn-out thing cannot be used anymore, and a worn-out person is extremely tired. Write the hyphen before a noun (worn-out shoes) and no hyphen after a verb (my shoes are worn out).",
+    "mistakes": "For a tired person, \"I am worn\" is unusual; say \"I am worn out\" or \"I am exhausted\". And do not confuse the adjective with the verb form: \"She has worn that coat for years\" (verb) but \"a worn coat\" (adjective: damaged by use).",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "What is worn (on the body) again and again becomes worn (thin and old). One word, two steps of the same story.",
+    "formation": "wear (verb) → worn (its past participle), used as an adjective: damaged by being used a lot.",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ }
+]

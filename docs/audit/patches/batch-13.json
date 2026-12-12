@@ -1,0 +1,169 @@
+{
+  "batch": "13",
+  "reviewed": [
+    "maintain",
+    "participate",
+    "proceed",
+    "relevant",
+    "select",
+    "similar",
+    "sufficient",
+    "valid",
+    "know",
+    "understand",
+    "believe",
+    "imagine",
+    "memory",
+    "recognize",
+    "realize",
+    "intend",
+    "attend",
+    "describe",
+    "discuss",
+    "suggest",
+    "recommend",
+    "advise",
+    "instruct",
+    "qualify",
+    "comprehend",
+    "express",
+    "impress",
+    "interact"
+  ],
+  "patches": [
+    {
+      "family": "sufficient",
+      "word": "suffice",
+      "pos": "verb",
+      "field": "forms",
+      "old": "suffices; sufficed",
+      "new": "suffices; sufficed; sufficing",
+      "category": "inflection",
+      "reason": "The -ing form is missing; every other verb in the sheet lists it, including other state verbs such as know and believe."
+    },
+    {
+      "family": "understand",
+      "word": "understanding",
+      "pos": "noun",
+      "field": "def",
+      "old": "The knowledge you have about something, or a kind and patient attitude toward other people.",
+      "new": "The knowledge you have about something; a kind and patient attitude toward other people; also, an informal agreement.",
+      "category": "definition",
+      "reason": "The professional example (\"reached an understanding\"), the synonym \"agreement\" and the Bengali gloss all use the agreement sense, which the definition leaves out."
+    },
+    {
+      "family": "understand",
+      "word": "understanding",
+      "pos": "noun",
+      "field": "bn",
+      "old": "বোধ, উপলব্ধি; সমঝোতা",
+      "new": "বোধ, উপলব্ধি; সহমর্মিতা; সমঝোতা",
+      "category": "translation",
+      "reason": "The Bengali gloss had no equivalent for the defined sense \"a kind and patient attitude\"."
+    },
+    {
+      "family": "comprehend",
+      "word": "comprehension",
+      "pos": "noun",
+      "field": "bn",
+      "old": "বোধগম্যতা, অনুধাবন",
+      "new": "অনুধাবন, উপলব্ধি; বোধশক্তি",
+      "category": "translation",
+      "reason": "বোধগম্যতা means comprehensibility (the quality of being understandable), not the ability to understand."
+    },
+    {
+      "family": "attend",
+      "word": "attend",
+      "pos": "verb",
+      "field": "memory",
+      "old": "Bengali needs a preposition (সভায় যোগ দেওয়া), but English does not: attend + the event, directly.",
+      "new": "Bengali adds an ending to the noun (সভায় যোগ দেওয়া), but English adds nothing: attend + the event, directly.",
+      "category": "grammar",
+      "reason": "Bengali has no prepositions; the -য় in সভায় is a case ending on the noun."
+    },
+    {
+      "family": "attend",
+      "word": "attendee",
+      "pos": "noun",
+      "field": "memory",
+      "old": "-ee words are people: employEE, traineE, attendEE.",
+      "new": "-ee words are people: employEE, trainEE, attendEE.",
+      "category": "spelling",
+      "reason": "The capitals that highlight the -ee ending are wrong in \"traineE\"."
+    },
+    {
+      "family": "recommend",
+      "word": "recommended",
+      "pos": "adjective",
+      "field": "ex.writing",
+      "old": "Most adults sleep less than the recommended seven to eight hours a night.",
+      "new": "Many adults sleep less than the recommended seven to eight hours a night.",
+      "category": "example",
+      "reason": "\"Most adults\" states an unverified statistic as fact; \"Many\" keeps the example without inventing a figure."
+    }
+  ],
+  "flags": [
+    {
+      "family": "select",
+      "word": "selectively",
+      "pos": "adverb",
+      "field": "member",
+      "category": "other",
+      "issue": "The level is empty (shown as \"-\") while every other member has a CEFR level. An editor should assign one (C1 would match selective); not patched because levels are out of scope."
+    },
+    {
+      "family": "imagine",
+      "word": "imagine",
+      "pos": "verb",
+      "field": "grammar",
+      "category": "grammar",
+      "issue": "\"Not normally used in the -ing tenses\" is true only for the sense \"suppose / think probably true\". In the main sense (form a picture) the progressive is normal: \"I was imagining a much bigger house\", \"You're imagining things\". I would narrow the note to the \"suppose\" sense or delete it."
+    },
+    {
+      "family": "suggest",
+      "word": "suggestion",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "collocation",
+      "issue": "The note calls \"give a suggestion\" an error. It is less common than \"make / offer a suggestion\" but is used by native speakers (\"Can you give me some suggestions?\"). I would keep only \"tell a suggestion\" as the error."
+    },
+    {
+      "family": "impress",
+      "word": "impression",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "collocation",
+      "issue": "The note rejects \"give a good impression to someone\", yet \"give a good / bad impression\" is a standard collocation and the entry's own collocation list has \"give the impression that\". I would keep only the preposition point (make an impression ON someone) and the \"do an impression\" warning."
+    },
+    {
+      "family": "understand",
+      "field": "usage.improved",
+      "category": "grammar",
+      "issue": "\"Her anger was understandable after waiting for two hours\" has a dangling modifier (the anger did not wait). As a model sentence for high-band writing I would use \"Her anger was understandable after she had waited for two hours\" (and adjust usage.basic to match)."
+    },
+    {
+      "family": "attend",
+      "word": "inattentive",
+      "pos": "adjective",
+      "field": "ex.professional",
+      "category": "example",
+      "issue": "\"Inattentive drivers cause a large share of workplace vehicle accidents\" reads as an unsourced statistic. Consider \"Inattentive drivers cause many workplace vehicle accidents\"."
+    },
+    {
+      "family": "realize",
+      "word": "real",
+      "pos": "adjective",
+      "field": "member",
+      "category": "derivation",
+      "issue": "Real is labelled role \"derived\" under the base realize, but it is the root that realize is built on (its own formation and memory notes say so). The membership is correct; only the role label is misleading. Consider a root/source role or making real the base."
+    },
+    {
+      "family": "sufficient",
+      "word": "suffice",
+      "pos": "verb",
+      "field": "member",
+      "category": "derivation",
+      "issue": "Suffice is labelled role \"derived\" under sufficient, although its formation note correctly says sufficient was formed from this verb. Membership is correct; only the role label contradicts the note."
+    }
+  ]
+}

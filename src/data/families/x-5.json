@@ -1,0 +1,530 @@
+[
+  {
+    "id": "debate",
+    "base": "debate",
+    "lists": ["awl", "oxford3000", "ielts"],
+    "topics": ["government", "society", "education"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "A debate is a serious discussion in which people give different opinions. To debate is to take part in such a discussion. Debatable describes something that is not certain, because people can reasonably disagree about it.",
+    "root": { "form": "de + battuere → debatre", "origin": "Latin, through Old French", "meaning": "to beat down, to fight" },
+    "usage": {
+      "basic": "People have different opinions about whether zoos are good for animals, and they often discuss it.",
+      "improved": "There is an ongoing debate about whether zoos are good for animals.",
+      "target": "debate",
+      "why": "\"An ongoing debate\" tells the reader that serious people disagree and that the question is still open. It is a classic way to begin an IELTS Task 2 essay.",
+      "avoid": "A debate is organized, with reasons on both sides. Do not use it for an angry personal fight: \"I had a debate with the taxi driver about the fare\" should be \"an argument\". And \"debatable\" does not mean \"good to discuss\"; it means \"not certain — I have doubts\"."
+    },
+    "related": [
+      { "word": "argument", "note": "An angry disagreement between people; or a reason given to support an opinion. More personal and emotional than a debate." },
+      { "word": "discussion", "note": "A talk in which people exchange ideas. People in a discussion may all agree; in a debate there are opposing sides." },
+      { "word": "controversy", "note": "Strong public disagreement about something, often lasting a long time." }
+    ],
+    "lookalikes": [
+      { "word": "rebate", "note": "Money that is paid back to you, for example from tax. One letter different from debate, and nothing to do with discussion." }
+    ],
+    "members": [
+      {
+        "word": "debate",
+        "pos": "noun",
+        "role": "base",
+        "def": "A serious discussion of a subject in which people give different opinions; or a formal contest in which two sides argue for and against an idea.",
+        "bn": "বিতর্ক",
+        "ipa": "/dɪˈbeɪt/",
+        "say": "dih-BAYT",
+        "ex": {
+          "everyday": "There was a lively debate at dinner about which cricket team is the best.",
+          "professional": "After a long debate, the board approved the new budget.",
+          "speaking": "I took part in a school debate about mobile phones, and my team won.",
+          "writing": "There is an ongoing debate about whether university education should be free."
+        },
+        "syn": ["discussion", "argument", "dispute"],
+        "ant": ["agreement"],
+        "col": ["heated debate", "public debate", "ongoing debate", "a debate about something", "take part in a debate", "open to debate"],
+        "grammar": "Countable or uncountable noun. a debate ABOUT / ON / OVER something. Fixed phrases: open to debate (not certain), a matter of debate, under debate.",
+        "mistakes": "Do not say \"do a debate\". Say \"have a debate\", \"hold a debate\" or \"take part in a debate\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "The root means \"to beat\": in a debate you fight with words and reasons, not with fists.",
+        "formation": "Base word, from Old French debatre (to fight). The same spelling is used for the noun and the verb.",
+        "affixes": [],
+        "forms": ["debates"]
+      },
+      {
+        "word": "debate",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To discuss a subject seriously, giving different opinions; or to think carefully before deciding what to do.",
+        "bn": "বিতর্ক করা; ভালোভাবে আলোচনা বা বিবেচনা করা",
+        "ipa": "/dɪˈbeɪt/",
+        "say": "dih-BAYT",
+        "ex": {
+          "everyday": "We debated for an hour whether to travel by bus or by train.",
+          "professional": "Parliament will debate the new education bill next week.",
+          "speaking": "My friends and I often debate which city is the best place to live.",
+          "writing": "Experts continue to debate whether artificial intelligence will create or destroy jobs."
+        },
+        "syn": ["discuss", "argue", "consider"],
+        "ant": [],
+        "col": ["debate an issue", "debate whether", "debate a question", "hotly debated", "widely debated", "debate the merits of something"],
+        "grammar": "Transitive verb: debate + noun, with no preposition (debate the issue); debate + whether / how / what clause. Common in the passive: a hotly debated topic.",
+        "mistakes": "With the verb, no \"about\": not \"debate about the issue\" but \"debate the issue\". (The noun does take about: a debate about the issue.)",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Like DISCUSS: you discuss a topic, you debate a topic — no \"about\" after either verb.",
+        "formation": "The same word as the noun, used as a verb with no change.",
+        "affixes": [],
+        "forms": ["debates", "debated", "debating"]
+      },
+      {
+        "word": "debatable",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Not certain or not clearly true, because people can have different opinions about it.",
+        "bn": "বিতর্কসাপেক্ষ; প্রশ্নসাপেক্ষ",
+        "ipa": "/dɪˈbeɪtəbəl/",
+        "say": "dih-BAY-tuh-bul",
+        "ex": {
+          "everyday": "Whether this is the best restaurant in town is debatable.",
+          "professional": "It is debatable whether the new software will actually save us time.",
+          "speaking": "Some people say money brings happiness, but I think that is highly debatable.",
+          "writing": "It is debatable whether longer prison sentences actually reduce crime."
+        },
+        "syn": ["questionable", "arguable", "uncertain"],
+        "ant": ["certain", "undeniable", "clear"],
+        "col": ["highly debatable", "it is debatable whether", "a debatable point", "a debatable claim", "a debatable question"],
+        "grammar": "Adjective, usually after be. Key pattern: It is debatable WHETHER + clause.",
+        "mistakes": "Spelling: the -e of debate is dropped — debatable, not \"debateable\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "debate + able = \"able to be debated\". A polite, academic way of saying \"I am not sure that is true\".",
+        "formation": "debate (verb) − e + -able → debatable (adjective).",
+        "affixes": ["-able"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "declare",
+    "base": "declare",
+    "lists": ["oxford3000", "ielts", "business"],
+    "topics": ["government", "economy"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "To declare is to say something firmly and officially, or to tell the authorities about your income or goods. A declaration is the official statement or document. Undeclared describes something that has not been officially stated or reported.",
+    "root": { "form": "de + clarare (from clarus)", "origin": "Latin", "meaning": "to make completely clear" },
+    "usage": {
+      "basic": "The government said officially that there was a very serious situation in the flooded districts.",
+      "improved": "The government declared a state of emergency in the flooded districts.",
+      "target": "declared",
+      "why": "\"Declared\" shows that this was a formal, official act with legal force, not just a statement. \"Declare a state of emergency\" is the fixed phrase used in the news.",
+      "avoid": "\"Declare\" is strong and official. For ordinary speech use \"say\": \"He declared that he wanted tea\" sounds like a joke. For news about plans and results, \"announce\" is more usual; \"declare\" is for an official position or status (declare war, declare independence, declare someone the winner)."
+    },
+    "related": [
+      { "word": "announce", "note": "To tell people news publicly. Lighter than declare: you announce a plan, but you declare war." },
+      { "word": "state", "note": "To say or write something clearly and formally." },
+      { "word": "claim", "note": "To say that something is true without proving it. A claim may be doubted; a declaration is official." }
+    ],
+    "lookalikes": [
+      { "word": "clarify", "note": "To make something easier to understand. It shares the Latin root clarus (clear), but it belongs to a different family." },
+      { "word": "decline", "note": "To become less, or to refuse politely. It begins with decl- like declare, but the meaning is unrelated." }
+    ],
+    "members": [
+      {
+        "word": "declare",
+        "pos": "verb",
+        "role": "base",
+        "def": "To say something firmly and officially; also, to tell the authorities about money you have earned or goods you are bringing into a country.",
+        "bn": "আনুষ্ঠানিকভাবে ঘোষণা করা; (আয় বা মালপত্রের) ঘোষণা দেওয়া",
+        "ipa": "/dɪˈkler/",
+        "say": "dih-KLAIR",
+        "ex": {
+          "everyday": "At the airport, you must declare any food you are carrying.",
+          "professional": "All employees must declare any gifts they receive from suppliers.",
+          "speaking": "When the referee declared our team the winner, everyone in the room started cheering.",
+          "writing": "Several governments have declared their intention to stop using coal within twenty years."
+        },
+        "syn": ["announce", "state", "proclaim"],
+        "ant": ["deny", "conceal", "hide"],
+        "col": ["declare war", "declare independence", "declare a state of emergency", "declare someone the winner", "declare your income", "declare that"],
+        "grammar": "declare + noun; declare THAT + clause; declare + object + noun or adjective (declare him the winner, declare the meeting open). At customs: \"Do you have anything to declare?\"",
+        "mistakes": "Do not say \"declare about the result\" or \"They declared to stop\". Say \"declare the result\" and \"They declared that they would stop\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "de-CLARE makes things CLEAR — officially clear, in front of everyone.",
+        "formation": "From Latin de- (completely) + clarare (to make clear). Base verb of the family.",
+        "affixes": ["de-"],
+        "forms": ["declares", "declared", "declaring"]
+      },
+      {
+        "word": "declaration",
+        "pos": "noun",
+        "role": "derived",
+        "def": "An official statement, spoken or written; also, an official form that gives information about income or goods.",
+        "bn": "ঘোষণা; ঘোষণাপত্র",
+        "ipa": "/ˌdekləˈreɪʃən/",
+        "say": "dek-luh-RAY-shun",
+        "ex": {
+          "everyday": "I had to fill in a customs declaration when I landed in Dubai.",
+          "professional": "Please sign the declaration at the bottom of the application form.",
+          "speaking": "In my country, the declaration of independence in 1971 is remembered with great pride.",
+          "writing": "The Universal Declaration of Human Rights states that everyone has the right to education."
+        },
+        "syn": ["statement", "announcement", "proclamation"],
+        "ant": ["denial"],
+        "col": ["make a declaration", "declaration of independence", "declaration of war", "customs declaration", "sign a declaration", "tax declaration"],
+        "grammar": "Countable noun. Patterns: a declaration OF something; a declaration THAT + clause; make / sign a declaration.",
+        "mistakes": "Spelling: the -e of declare is dropped — declaration, not \"declareation\". The first vowel sound changes too: dih-KLAIR but dek-luh-RAY-shun.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Think of the famous documents: the Declaration of Independence, the Universal Declaration of Human Rights.",
+        "formation": "declare (verb) − e + -ation → declaration (noun).",
+        "affixes": ["de-", "-ation"],
+        "forms": ["declarations"]
+      },
+      {
+        "word": "undeclared",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not officially stated, reported or announced.",
+        "bn": "অঘোষিত",
+        "ipa": "/ˌʌndɪˈklerd/",
+        "say": "un-dih-KLAIRD",
+        "ex": {
+          "everyday": "He was fined for carrying undeclared cash through the airport.",
+          "professional": "The audit found undeclared income of more than two million taka.",
+          "speaking": "I think undeclared work is common in my city because many small shops pay only in cash.",
+          "writing": "Undeclared income reduces the tax revenue that governments need for schools and hospitals."
+        },
+        "syn": ["unreported", "hidden", "unofficial"],
+        "ant": ["declared", "official", "reported"],
+        "col": ["undeclared income", "undeclared goods", "undeclared work", "undeclared cash", "undeclared war"],
+        "grammar": "Adjective, usually before a noun. Most common in tax, customs and legal English.",
+        "mistakes": "The prefix is un-: not \"nondeclared\" or \"indeclared\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "un- + declared = nobody told the authorities. Undeclared income is money the tax office does not know about.",
+        "formation": "un- (not) + declared (past participle of declare) → undeclared.",
+        "affixes": ["un-", "-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "exaggerate",
+    "base": "exaggerate",
+    "lists": ["oxford5000", "ielts", "everyday"],
+    "topics": ["society", "culture"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "To exaggerate is to make something seem bigger, better or worse than it really is. An exaggeration is a statement that does this. Exaggerated describes a claim, a fear or a movement that is larger than what is true or normal.",
+    "root": { "form": "ex + aggerare (from agger, a heap)", "origin": "Latin", "meaning": "to heap up, to pile high" },
+    "usage": {
+      "basic": "He always makes his problems sound much bigger than they really are.",
+      "improved": "He always exaggerates his problems.",
+      "target": "exaggerates",
+      "why": "\"Exaggerates\" replaces the whole phrase \"makes ... sound much bigger than they really are\". One exact verb, and the sentence is half as long.",
+      "avoid": "Exaggerating is not the same as lying: the fact is real, only made bigger. If the thing never happened at all, say \"lie\" or \"make up\". And do not say \"exaggerate too much\" — the idea of \"too much\" is already inside the word."
+    },
+    "related": [
+      { "word": "overstate", "note": "A more formal word with the same meaning: to say something is bigger or more important than it is." },
+      { "word": "boast", "note": "To talk too proudly about yourself or your things. People who boast often exaggerate." },
+      { "word": "understate", "note": "The opposite: to make something seem smaller or less important than it is." }
+    ],
+    "lookalikes": [
+      { "word": "exacerbate", "note": "To make a bad situation worse (The drought exacerbated the food shortage). Another long ex- verb that learners often confuse with exaggerate." }
+    ],
+    "members": [
+      {
+        "word": "exaggerate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To make something seem bigger, better, worse or more important than it really is.",
+        "bn": "বাড়িয়ে বলা; অতিরঞ্জিত করা",
+        "ipa": "/ɪɡˈzædʒəreɪt/",
+        "say": "ig-ZAJ-uh-rayt",
+        "ex": {
+          "everyday": "My brother always exaggerates the size of the fish he catches.",
+          "professional": "The report exaggerates the benefits of the new system and ignores its costs.",
+          "speaking": "I'm not exaggerating when I say it was the best meal of my life.",
+          "writing": "The media sometimes exaggerate the risks of new technologies in order to attract attention."
+        },
+        "syn": ["overstate", "inflate", "magnify", "blow up"],
+        "ant": ["understate", "play down", "minimize"],
+        "col": ["exaggerate the problem", "exaggerate the importance of something", "greatly exaggerate", "tend to exaggerate", "exaggerate the risks"],
+        "grammar": "Transitive (exaggerate the danger) or intransitive (Don't exaggerate!). Useful frame: It is difficult to exaggerate the importance of X = X is extremely important.",
+        "mistakes": "Spelling: double g, single r — exaggerate. Do not say \"exaggerate about the problem\"; say \"exaggerate the problem\".",
+        "cefr": "C1",
+        "freq": "high",
+        "memory": "The root means \"to heap up\": when you exaggerate, you pile extra size onto the truth. Two g's — even the spelling has one more than you expect.",
+        "formation": "From Latin exaggerare (ex- + aggerare, to heap up). Base verb of the family.",
+        "affixes": ["ex-", "-ate"],
+        "forms": ["exaggerates", "exaggerated", "exaggerating"]
+      },
+      {
+        "word": "exaggeration",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A statement or description that makes something seem bigger, better or worse than it really is.",
+        "bn": "অতিরঞ্জন; অতিশয়োক্তি",
+        "ipa": "/ɪɡˌzædʒəˈreɪʃən/",
+        "say": "ig-zaj-uh-RAY-shun",
+        "ex": {
+          "everyday": "It's an exaggeration to say that I never cook — I make breakfast every day.",
+          "professional": "The sales figures in the brochure are a slight exaggeration.",
+          "speaking": "It is no exaggeration to say that my grandmother raised the whole family.",
+          "writing": "It would be an exaggeration to claim that technology alone can solve the problem of climate change."
+        },
+        "syn": ["overstatement"],
+        "ant": ["understatement"],
+        "col": ["a slight exaggeration", "a gross exaggeration", "it is no exaggeration to say", "without exaggeration", "a bit of an exaggeration"],
+        "grammar": "Countable or uncountable noun. Two very useful frames: It is no exaggeration to say that ... (= this is really true) and It would be an exaggeration to say that ... (= this goes too far).",
+        "mistakes": "Do not say \"It is not exaggeration to say\". Say \"It is no exaggeration to say\" or \"It is not an exaggeration to say\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Learn it inside the phrase \"It is no exaggeration to say that ...\" — a ready-made sentence opener for speaking and writing.",
+        "formation": "exaggerate (verb) − e + -ion → exaggeration (noun).",
+        "affixes": ["ex-", "-ion"],
+        "forms": ["exaggerations"]
+      },
+      {
+        "word": "exaggerated",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Made to seem bigger, better or worse than it really is; or larger and more noticeable than normal.",
+        "bn": "অতিরঞ্জিত; বাড়াবাড়ি রকমের",
+        "ipa": "/ɪɡˈzædʒəreɪtɪd/",
+        "say": "ig-ZAJ-uh-ray-tid",
+        "ex": {
+          "everyday": "The story about a snake in the school was wildly exaggerated.",
+          "professional": "Investors lost money because of exaggerated claims about the company's profits.",
+          "speaking": "I think the fear of flying is exaggerated, because planes are actually very safe.",
+          "writing": "Advertisements often make exaggerated claims that mislead consumers."
+        },
+        "syn": ["overstated", "inflated", "excessive"],
+        "ant": ["understated", "accurate", "modest"],
+        "col": ["exaggerated claims", "greatly exaggerated", "wildly exaggerated", "exaggerated fears", "an exaggerated sense of something"],
+        "grammar": "A true adjective: it takes greatly, wildly and highly, and stands before a noun or after be. The same spelling is also the past form of the verb: He exaggerated the story (verb) / an exaggerated story (adjective).",
+        "mistakes": "Do not say \"an exaggerating claim\". The adjective is the -ed form: \"an exaggerated claim\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "Picture an actor's huge, slow movements on stage — those are exaggerated gestures.",
+        "formation": "exaggerate (verb) + -d → exaggerated (past participle used as an adjective).",
+        "affixes": ["ex-", "-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "interrupt",
+    "base": "interrupt",
+    "lists": ["oxford3000", "ielts", "everyday"],
+    "topics": ["society", "employment"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "To interrupt is to stop someone who is speaking, or to stop an activity for a short time. An interruption is the act of stopping, or the thing that stops you. Uninterrupted describes something that continues with no breaks.",
+    "root": { "form": "inter + rumpere (ruptus)", "origin": "Latin", "meaning": "to break in between" },
+    "usage": {
+      "basic": "I need two hours of study with nobody stopping me and no breaks.",
+      "improved": "I need two hours of uninterrupted study.",
+      "target": "uninterrupted",
+      "why": "\"Uninterrupted\" says \"with nobody stopping me and no breaks\" in a single adjective. It sounds precise and professional.",
+      "avoid": "\"Interrupt\" means a short stop, after which the thing continues. If something stops completely, use \"stop\" or \"end\". It is also different from \"disturb\": a noise disturbs your sleep; a person interrupts your sentence."
+    },
+    "related": [
+      { "word": "disturb", "note": "To bother someone who is working, resting or sleeping. You can disturb a person without stopping what they are doing." },
+      { "word": "disrupt", "note": "To stop a system, an event or a service from working normally. Bigger and more serious than interrupt (The strike disrupted train services)." },
+      { "word": "pause", "note": "A short stop that you choose yourself. An interruption comes from outside." }
+    ],
+    "lookalikes": [
+      { "word": "interpret", "note": "To explain the meaning of something, or to translate speech. Inter-pret and inter-rupt look alike, and learners mix them up very often." },
+      { "word": "erupt", "note": "To explode suddenly, like a volcano. It shares -rupt (break) but is a different word." }
+    ],
+    "members": [
+      {
+        "word": "interrupt",
+        "pos": "verb",
+        "role": "base",
+        "def": "To say something while another person is speaking, so that they have to stop; or to stop an activity for a short time.",
+        "bn": "কথার মাঝখানে বাধা দেওয়া; সাময়িকভাবে থামিয়ে দেওয়া",
+        "ipa": "/ˌɪntəˈrʌpt/",
+        "say": "in-tuh-RUPT",
+        "ex": {
+          "everyday": "Please don't interrupt me while I'm talking on the phone.",
+          "professional": "Sorry to interrupt, but there is an urgent call for you.",
+          "speaking": "I get annoyed when people interrupt me before I have finished my point.",
+          "writing": "Frequent notifications interrupt students' concentration and reduce the quality of their work."
+        },
+        "syn": ["cut in", "break in", "disturb", "butt in"],
+        "ant": [],
+        "col": ["interrupt someone", "interrupt a conversation", "interrupt a meeting", "sorry to interrupt", "constantly interrupt", "rudely interrupt"],
+        "grammar": "Transitive (interrupt someone, interrupt a meeting) or intransitive (Sorry to interrupt). Polite phrases: \"Sorry to interrupt, but ...\"; \"May I interrupt for a moment?\"",
+        "mistakes": "Spelling: double r — interrupt. No preposition: not \"interrupt to him\" but \"interrupt him\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "inter (between) + rupt (break): you BREAK INTO the middle of someone's sentence.",
+        "formation": "From Latin inter- (between) + rumpere (to break). Base verb of the family.",
+        "affixes": ["inter-"],
+        "forms": ["interrupts", "interrupted", "interrupting"]
+      },
+      {
+        "word": "interruption",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Something that stops an activity for a short time; or the act of stopping someone who is speaking.",
+        "bn": "বাধা; ব্যাঘাত; বিঘ্ন",
+        "ipa": "/ˌɪntəˈrʌpʃən/",
+        "say": "in-tuh-RUP-shun",
+        "ex": {
+          "everyday": "I finally finished the book after many interruptions from the children.",
+          "professional": "We apologize for the interruption to the internet service this morning.",
+          "speaking": "I study best late at night because there are no interruptions.",
+          "writing": "Constant interruptions from mobile phones make it difficult for employees to concentrate on complex tasks."
+        },
+        "syn": ["break", "disturbance", "disruption", "pause"],
+        "ant": [],
+        "col": ["without interruption", "constant interruptions", "a brief interruption", "an interruption to the service", "frequent interruptions", "avoid interruptions"],
+        "grammar": "Countable (many interruptions) or uncountable (work without interruption). Pattern: an interruption TO / IN something.",
+        "mistakes": "\"Interrupt\" is not a noun: not \"without any interrupt\" but \"without any interruption\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "interrupt + ion — the t and the i together make the \"sh\" sound: in-tuh-RUP-shun.",
+        "formation": "interrupt (verb) + -ion → interruption (noun).",
+        "affixes": ["inter-", "-ion"],
+        "forms": ["interruptions"]
+      },
+      {
+        "word": "uninterrupted",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Continuing without stopping and without anything getting in the way.",
+        "bn": "নিরবচ্ছিন্ন; বিরতিহীন",
+        "ipa": "/ˌʌnɪntəˈrʌptɪd/",
+        "say": "un-in-tuh-RUP-tid",
+        "ex": {
+          "everyday": "After the baby was born, eight hours of uninterrupted sleep became a dream.",
+          "professional": "Hospitals need an uninterrupted supply of electricity.",
+          "speaking": "On weekends I love having a few hours of uninterrupted time to read.",
+          "writing": "Reliable infrastructure, such as an uninterrupted power supply, is essential for economic growth."
+        },
+        "syn": ["continuous", "unbroken", "nonstop", "constant"],
+        "ant": ["interrupted", "broken"],
+        "col": ["uninterrupted sleep", "uninterrupted power supply", "uninterrupted time", "uninterrupted view", "uninterrupted service", "uninterrupted growth"],
+        "grammar": "Adjective, usually before a noun. It can also follow a verb: She worked uninterrupted for three hours.",
+        "mistakes": "The prefix is un-: not \"disinterrupted\" or \"non-interrupted\". Build it in pieces to spell it: un + inter + rupt + ed.",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "Think of a UPS, the box that keeps a computer running during a power cut: its job is to give an uninterrupted supply of power.",
+        "formation": "un- (not) + interrupted (past participle of interrupt) → uninterrupted.",
+        "affixes": ["un-", "inter-", "-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "promise",
+    "base": "promise",
+    "lists": ["oxford3000", "ielts", "essential", "everyday"],
+    "topics": ["society", "government"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "To promise is to tell someone that you will certainly do something. A promise is the statement you make. Promising describes a person or thing that shows signs of future success.",
+    "root": { "form": "pro + mittere → promissum", "origin": "Latin", "meaning": "to send forward; something said in advance" },
+    "usage": {
+      "basic": "She is a young scientist who will probably be very successful in the future.",
+      "improved": "She is a promising young scientist.",
+      "target": "promising",
+      "why": "\"Promising\" packs \"will probably be very successful in the future\" into one adjective. It is a favorite word in references, reports and news.",
+      "avoid": "\"Promising\" is about signs of FUTURE success, so do not use it for someone who is already at the top: a world champion is not \"a promising player\". And \"I promise\" is strong — for a plan that may change, say \"I'll try to come\"."
+    },
+    "related": [
+      { "word": "guarantee", "note": "A firm promise that something will happen or that a product will work, often in writing." },
+      { "word": "pledge", "note": "A serious, formal promise, often made in public (a pledge to cut pollution)." },
+      { "word": "potential", "note": "The qualities that could make someone successful later. A promising student has great potential." }
+    ],
+    "lookalikes": [
+      { "word": "premise", "note": "An idea that an argument is based on; \"premises\" also means a building and its land. One vowel different from promise." },
+      { "word": "compromise", "note": "An agreement in which each side gives up something. It contains the letters of promise, but it is a separate word with its own meaning." }
+    ],
+    "members": [
+      {
+        "word": "promise",
+        "pos": "verb",
+        "role": "base",
+        "def": "To tell someone that you will certainly do or not do something.",
+        "bn": "প্রতিশ্রুতি দেওয়া; কথা দেওয়া",
+        "ipa": "/ˈprɑːmɪs/",
+        "say": "PROM-is",
+        "ex": {
+          "everyday": "I promised to help my sister move to her new apartment.",
+          "professional": "The supplier promised that the goods would arrive by Friday.",
+          "speaking": "I promised my parents that I would call them every weekend, and I always do.",
+          "writing": "Politicians often promise lower taxes before elections but fail to deliver them afterwards."
+        },
+        "syn": ["pledge", "guarantee", "vow", "give your word"],
+        "ant": [],
+        "col": ["promise to do something", "promise someone something", "promise that", "I promise", "promise not to tell"],
+        "grammar": "promise TO do something; promise (someone) THAT + clause; promise someone something. Never promise + -ing.",
+        "mistakes": "Do not say \"I promise helping you\" or \"I give you promise\". Say \"I promise to help you\" or \"I promise that I will help you\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "PRO = forward: a promise sends your word forward into the future.",
+        "formation": "Base word, from Latin promissum. The same spelling is used for the verb and the noun.",
+        "affixes": [],
+        "forms": ["promises", "promised", "promising"]
+      },
+      {
+        "word": "promise",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A statement that you will certainly do something; also, signs that someone or something will be successful.",
+        "bn": "প্রতিশ্রুতি; অঙ্গীকার; কথা",
+        "ipa": "/ˈprɑːmɪs/",
+        "say": "PROM-is",
+        "ex": {
+          "everyday": "He made a promise to quit smoking, and he kept it.",
+          "professional": "The company broke its promise to raise salaries this year.",
+          "speaking": "I always try to keep my promises, because trust is hard to rebuild.",
+          "writing": "Governments that fail to keep their election promises quickly lose public trust."
+        },
+        "syn": ["pledge", "word", "guarantee", "commitment"],
+        "ant": [],
+        "col": ["make a promise", "keep a promise", "break a promise", "election promise", "empty promise", "show promise"],
+        "grammar": "Countable: make / keep / break a promise; a promise TO do something or THAT + clause. Uncountable when it means signs of future success: The young player shows great promise.",
+        "mistakes": "Do not say \"give a promise\" or \"do a promise\". Say \"make a promise\". The opposite of \"keep a promise\" is \"break a promise\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Three verbs tell the life story of a promise: you MAKE it, then you KEEP it or BREAK it.",
+        "formation": "The same word as the verb, used as a noun with no change.",
+        "affixes": [],
+        "forms": ["promises"]
+      },
+      {
+        "word": "promising",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Showing signs of being good or successful in the future.",
+        "bn": "সম্ভাবনাময়; আশাব্যঞ্জক",
+        "ipa": "/ˈprɑːmɪsɪŋ/",
+        "say": "PROM-ih-sing",
+        "ex": {
+          "everyday": "The weather looks promising for our picnic tomorrow.",
+          "professional": "We interviewed several promising candidates for the position.",
+          "speaking": "My cousin is a promising young cricketer, and he hopes to play for the national team.",
+          "writing": "Solar energy is one of the most promising solutions to the problem of rising carbon emissions."
+        },
+        "syn": ["hopeful", "encouraging", "talented", "up-and-coming"],
+        "ant": ["unpromising", "hopeless", "discouraging"],
+        "col": ["promising start", "promising career", "promising young player", "promising results", "look promising", "promising candidate"],
+        "grammar": "A true adjective: it takes very, more and most, and stands before a noun or after be / look / seem. In \"He is promising to help\" the same spelling is the -ing form of the verb.",
+        "mistakes": "\"A promising politician\" is one who will probably succeed — NOT one who makes many promises.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "A promising student is like a promise from the future: \"I will be great one day.\"",
+        "formation": "promise (verb) − e + -ing → promising (adjective).",
+        "affixes": ["-ing"],
+        "forms": []
+      }
+    ]
+  }
+]

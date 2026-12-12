@@ -1,0 +1,977 @@
+[
+ {
+  "id": "speculate",
+  "base": "speculate",
+  "lists": [
+   "ielts",
+   "science",
+   "business",
+   "oxford5000"
+  ],
+  "topics": [
+   "research",
+   "science",
+   "economy"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Speculate is the action: to form ideas about something without having all the facts; in business it also means to buy things in the hope that the price will rise. Speculation is this guessing, or this risky buying. Speculative describes an idea that is only a guess, or an investment that is risky. A speculator is a person who buys and sells in the hope of a quick profit.",
+  "root": {
+   "form": "specere, speculari",
+   "origin": "Latin",
+   "meaning": "to look; to watch from a high place"
+  },
+  "usage": {
+   "basic": "The report does not give the cause, and the writers do not want to guess about it without facts.",
+   "improved": "The report does not give the cause, and the writers refuse to speculate about it.",
+   "target": "speculate",
+   "why": "\"Speculate\" means exactly \"to guess without enough facts\", so it replaces five words and sounds suitably careful in a report.",
+   "avoid": "Do not use \"speculate\" when you have good evidence; then say \"conclude\" or \"infer\". In casual talk about small things, \"guess\" is more natural: \"Guess what I bought\", not \"Speculate what I bought\"."
+  },
+  "related": [
+   {
+    "word": "guess",
+    "note": "The everyday word for giving an answer without being sure. Speculate is more formal and usually about causes or the future."
+   },
+   {
+    "word": "hypothesize",
+    "note": "To suggest an explanation that you plan to test. A hypothesis is tested; speculation is often not."
+   },
+   {
+    "word": "predict",
+    "note": "To say what will happen in the future, often on the basis of evidence."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "spectator",
+    "note": "A person who watches an event such as a match. It shares the Latin root (to look) but is not in this family."
+   },
+   {
+    "word": "specify",
+    "note": "To state something exactly and clearly. Almost the opposite of speculating."
+   }
+  ],
+  "members": [
+   {
+    "word": "speculate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To form ideas about why something happened or what will happen, without knowing all the facts.",
+    "bn": "(পূর্ণ তথ্য ছাড়া) জল্পনা করা; অনুমান করা",
+    "ipa": "/ˈspekjəleɪt/",
+    "say": "SPEK-yuh-layt",
+    "ex": {
+     "everyday": "We can only speculate about why the shop closed so suddenly.",
+     "professional": "I would rather not speculate on next year's budget until we see the figures.",
+     "speaking": "My friends and I often speculate about what our city will look like in twenty years.",
+     "writing": "Without reliable data, researchers can only speculate about the reasons for the change."
+    },
+    "syn": [
+     "guess",
+     "suppose",
+     "hypothesize"
+    ],
+    "ant": [],
+    "col": [
+     "speculate about",
+     "speculate on",
+     "speculate that",
+     "can only speculate",
+     "refuse to speculate",
+     "speculate in shares"
+    ],
+    "grammar": "Usually intransitive: speculate ABOUT or ON something; or speculate + that clause. In finance: speculate IN shares or property (to buy in the hope that the price will rise).",
+    "mistakes": "Do not put a noun directly after it: not \"speculate the reason\" but \"speculate about the reason\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "SPECulate has the same root as SPECtacles: you look into the distance and try to see what is not yet clear.",
+    "formation": "From Latin speculari (to watch, to look out), from specere (to look). The ending -ate marks the verb.",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "speculates",
+     "speculated",
+     "speculating"
+    ]
+   },
+   {
+    "word": "speculation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Ideas or talk about what may be true or may happen, without enough facts to be sure; in business, buying things in the hope that the price will rise.",
+    "bn": "জল্পনা-কল্পনা; অনুমান; (ব্যবসায়) ফাটকা",
+    "ipa": "/ˌspekjəˈleɪʃən/",
+    "say": "spek-yuh-LAY-shun",
+    "ex": {
+     "everyday": "There was a lot of speculation in the neighborhood about who had bought the old house.",
+     "professional": "The director's statement ended weeks of speculation about the merger.",
+     "speaking": "I try not to trust speculation on social media until I see a reliable source.",
+     "writing": "The final section of a paper should separate what the data show from the author's speculation."
+    },
+    "syn": [
+     "guesswork",
+     "conjecture",
+     "rumor"
+    ],
+    "ant": [
+     "fact",
+     "certainty"
+    ],
+    "col": [
+     "pure speculation",
+     "widespread speculation",
+     "speculation about",
+     "fuel speculation",
+     "end the speculation",
+     "property speculation"
+    ],
+    "grammar": "Usually uncountable (a lot of speculation); sometimes countable (several speculations). Patterns: speculation ABOUT or OVER something; speculation THAT + clause.",
+    "mistakes": "For general talk and guessing, the uncountable form is usual: say \"a lot of speculation\" or \"much speculation\", not \"many speculations\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "speculate + ion. Speculation is a guess in a suit: it sounds serious, but it has no proof.",
+    "formation": "speculate (verb) → drop -e + -ion → speculation (noun).",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": [
+     "speculations"
+    ]
+   },
+   {
+    "word": "speculative",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Based on guessing, not on facts; also, in business, done in the hope of a profit but with a risk of losing money.",
+    "bn": "অনুমাননির্ভর; জল্পনামূলক; (বিনিয়োগ) ঝুঁকিপূর্ণ",
+    "ipa": "/ˈspekjələtɪv/",
+    "say": "SPEK-yuh-luh-tiv",
+    "ex": {
+     "everyday": "His explanation was interesting, but it was only speculative.",
+     "professional": "The bank refused to lend money for such a speculative project.",
+     "speaking": "I don't like speculative news stories, because they are written before anyone knows the facts.",
+     "writing": "The link between the two events remains speculative and needs further study."
+    },
+    "syn": [
+     "unproven",
+     "theoretical",
+     "risky"
+    ],
+    "ant": [
+     "proven",
+     "certain"
+    ],
+    "col": [
+     "highly speculative",
+     "purely speculative",
+     "speculative investment",
+     "remain speculative",
+     "a speculative claim"
+    ],
+    "grammar": "Adjective. Before a noun (a speculative claim) or after a linking verb (The idea is speculative). Common adverbs: highly, purely, largely speculative.",
+    "mistakes": "Do not use the noun as an adjective: \"The idea is speculation\" is possible, but before a noun say \"a speculative idea\", not \"a speculation idea\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "specul(ate) + ative: a speculative idea is one that somebody has only speculated about.",
+    "formation": "speculate (verb) → speculat- + -ive → speculative (adjective).",
+    "affixes": [
+     "-ive"
+    ],
+    "forms": []
+   },
+   {
+    "word": "speculator",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who buys things such as land, shares or currency, hoping to sell them soon at a higher price.",
+    "bn": "ফাটকাবাজ; ফাটকা ব্যবসায়ী",
+    "ipa": "/ˈspekjəleɪtər/",
+    "say": "SPEK-yuh-lay-ter",
+    "ex": {
+     "everyday": "A speculator bought the empty land next to our house and sold it a year later.",
+     "professional": "Property speculators were active in the area before the new road was announced.",
+     "speaking": "I would never be a good speculator, because I hate taking risks with money.",
+     "writing": "When speculators buy large amounts of land, housing may become too expensive for local families."
+    },
+    "syn": [
+     "trader"
+    ],
+    "ant": [],
+    "col": [
+     "property speculator",
+     "land speculator",
+     "currency speculator",
+     "stock market speculators"
+    ],
+    "grammar": "Countable noun for a person. Often with a noun before it: a property speculator, a currency speculator.",
+    "mistakes": "Do not use speculator for a person who simply guesses. \"He is a speculator about football results\" is wrong; a speculator takes financial risks.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-or is the ending for the doer: actor, investor, speculator.",
+    "formation": "speculate (verb) → speculat- + -or (a person who does the action) → speculator.",
+    "affixes": [
+     "-or"
+    ],
+    "forms": [
+     "speculators"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "plausible",
+  "base": "plausible",
+  "lists": [
+   "science",
+   "ielts",
+   "oxford5000",
+   "everyday"
+  ],
+  "topics": [
+   "research",
+   "science",
+   "education"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Plausible is the adjective: an explanation is plausible when it seems reasonable and could be true. Plausibly is the adverb. Plausibility is the noun: the quality of seeming reasonable. Implausible is the negative: hard to believe.",
+  "root": {
+   "form": "plaudere, plausibilis",
+   "origin": "Latin",
+   "meaning": "to clap; deserving applause, acceptable"
+  },
+  "usage": {
+   "basic": "Her explanation seems reasonable and could be true, but we have not checked it yet.",
+   "improved": "Her explanation is plausible, but we have not checked it yet.",
+   "target": "plausible",
+   "why": "\"Plausible\" says \"reasonable and possibly true\" in one word, and it also reminds the reader that the idea is not yet proved.",
+   "avoid": "\"Plausible\" does not mean true, proved or reliable. Do not write \"the study gave plausible results\" when you mean reliable results. And it is not used for things that can be done: a plan is feasible, not plausible."
+  },
+  "related": [
+   {
+    "word": "credible",
+    "note": "Able to be believed or trusted. Often used for people and sources (a credible witness); plausible is more for explanations and stories."
+   },
+   {
+    "word": "reasonable",
+    "note": "Fair and sensible. A plausible explanation is one that sounds reasonable."
+   },
+   {
+    "word": "likely",
+    "note": "Probably true or probably going to happen. Likely is about probability; plausible is about whether an idea can be believed."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "possible",
+    "note": "Able to happen or exist. Many things are possible but not plausible: plausible means there is good reason to believe it."
+   },
+   {
+    "word": "feasible",
+    "note": "Possible to do in practice. Use feasible for plans and projects, plausible for explanations and claims."
+   }
+  ],
+  "members": [
+   {
+    "word": "plausible",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Seeming reasonable and likely to be true, although it has not been proved.",
+    "bn": "বিশ্বাসযোগ্য; যুক্তিসংগত বলে মনে হয় এমন",
+    "ipa": "/ˈplɔːzəbəl/",
+    "say": "PLAW-zuh-bul",
+    "ex": {
+     "everyday": "Traffic is a plausible excuse for being ten minutes late, but not for two hours.",
+     "professional": "We need a plausible explanation for the delay before we call the client.",
+     "speaking": "I thought his story was plausible at first, but then I noticed that some details did not match.",
+     "writing": "A plausible explanation is not the same as a proven one, so further testing is necessary."
+    },
+    "syn": [
+     "believable",
+     "reasonable",
+     "credible"
+    ],
+    "ant": [
+     "implausible",
+     "unlikely"
+    ],
+    "col": [
+     "plausible explanation",
+     "plausible excuse",
+     "plausible theory",
+     "sound plausible",
+     "seem plausible",
+     "perfectly plausible"
+    ],
+    "grammar": "Adjective. Before a noun (a plausible reason) or after be, seem, sound (It sounds plausible). Pattern: It is plausible THAT + clause.",
+    "mistakes": "Do not use plausible to mean \"possible to do\". \"The plan is plausible in two weeks\" is wrong; say \"The plan is feasible\" or \"possible\". Plausible is about whether something can be believed.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "PLAUSible shares a root with apPLAUSe: a plausible idea is one that the audience could accept and clap for.",
+    "formation": "From Latin plausibilis (deserving applause), from plaudere (to clap). The ending -ible means \"can be\".",
+    "affixes": [
+     "-ible"
+    ],
+    "forms": []
+   },
+   {
+    "word": "plausibly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that seems reasonable and could be true.",
+    "bn": "বিশ্বাসযোগ্যভাবে; যুক্তিসংগতভাবে",
+    "ipa": "/ˈplɔːzəbli/",
+    "say": "PLAW-zuh-blee",
+    "ex": {
+     "everyday": "He explained plausibly why he had missed the wedding, so nobody was angry.",
+     "professional": "The drop in sales could plausibly be explained by the bad weather.",
+     "speaking": "I can't plausibly claim that I had no time, because I watched two films last weekend.",
+     "writing": "The difference could plausibly result from the way the questions were worded."
+    },
+    "syn": [
+     "believably",
+     "reasonably",
+     "credibly"
+    ],
+    "ant": [
+     "implausibly"
+    ],
+    "col": [
+     "could plausibly",
+     "might plausibly",
+     "plausibly explain",
+     "plausibly argue",
+     "plausibly claim"
+    ],
+    "grammar": "Adverb. Usually between a modal verb and the main verb: could plausibly be, might plausibly explain.",
+    "mistakes": "Spelling: plausible → plausibly. Drop the final e and add y; do not write \"plausiblely\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "possible → possibly, terrible → terribly, plausible → plausibly: -le becomes -ly.",
+    "formation": "plausible (adjective) → drop -e + -y → plausibly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "plausibility",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of seeming reasonable and likely to be true.",
+    "bn": "বিশ্বাসযোগ্যতা; যুক্তিসংগত মনে হওয়ার গুণ",
+    "ipa": "/ˌplɔːzəˈbɪləti/",
+    "say": "plaw-zuh-BIL-uh-tee",
+    "ex": {
+     "everyday": "The small details gave her story more plausibility.",
+     "professional": "Before investing, we tested the plausibility of the sales forecast.",
+     "speaking": "What I like about that film is the plausibility of the characters; they behave like real people.",
+     "writing": "The plausibility of a theory depends on how well it fits the available evidence."
+    },
+    "syn": [
+     "credibility",
+     "believability"
+    ],
+    "ant": [
+     "implausibility"
+    ],
+    "col": [
+     "the plausibility of",
+     "lack plausibility",
+     "give plausibility to",
+     "test the plausibility",
+     "question the plausibility"
+    ],
+    "grammar": "Uncountable noun. Pattern: the plausibility OF an idea, a claim, a story or a theory.",
+    "mistakes": "Do not write \"plausability\". The noun is plausibility: -ible changes to -ibility.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "possible → possibility, visible → visibility, plausible → plausibility.",
+    "formation": "plausible (adjective) → plausib- + -ility → plausibility (noun), like possible → possibility.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": []
+   },
+   {
+    "word": "implausible",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not seeming reasonable; hard to believe.",
+    "bn": "অবিশ্বাস্য; বিশ্বাস করা কঠিন এমন",
+    "ipa": "/ɪmˈplɔːzəbəl/",
+    "say": "im-PLAW-zuh-bul",
+    "ex": {
+     "everyday": "His excuse was so implausible that even his little sister laughed.",
+     "professional": "The business plan rests on an implausible level of growth.",
+     "speaking": "I stopped watching the series because the story became more and more implausible.",
+     "writing": "It is implausible that a single policy could solve a problem with so many causes."
+    },
+    "syn": [
+     "unlikely",
+     "unbelievable",
+     "far-fetched"
+    ],
+    "ant": [
+     "plausible",
+     "believable"
+    ],
+    "col": [
+     "highly implausible",
+     "implausible story",
+     "implausible claim",
+     "seem implausible",
+     "an implausible excuse"
+    ],
+    "grammar": "Adjective. Before a noun (an implausible story) or after be, seem, sound. Pattern: It is implausible THAT + clause.",
+    "mistakes": "The negative prefix is im-, not un-: implausible, not \"unplausible\". Before p, the prefix in- becomes im- (impossible, impolite).",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "im + plausible = not plausible, exactly like im + possible.",
+    "formation": "im- (not; the form of in- used before p) + plausible → implausible.",
+    "affixes": [
+     "im-",
+     "-ible"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "rigor",
+  "base": "rigor",
+  "lists": [
+   "science",
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "research",
+   "science",
+   "education"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Rigor is the noun: great care and exactness in work or thinking. Rigorous is the adjective: very careful, exact and strict. Rigorously is the adverb.",
+  "root": {
+   "form": "rigor, rigere",
+   "origin": "Latin",
+   "meaning": "stiffness; to be stiff"
+  },
+  "usage": {
+   "basic": "The new medicine was tested in a very careful and strict way before doctors could use it.",
+   "improved": "The new medicine went through rigorous testing before doctors could use it.",
+   "target": "rigorous",
+   "why": "\"Rigorous testing\" is the natural phrase for testing that is strict, exact and complete. One adjective replaces \"very careful and strict\".",
+   "avoid": "\"Rigorous\" describes methods, standards, checks and training. For a person who is hard on others, say \"strict\": \"a strict father\", not \"a rigorous father\"."
+  },
+  "related": [
+   {
+    "word": "thorough",
+    "note": "Done completely, with attention to every part. Close to rigorous, but less formal and less strict."
+   },
+   {
+    "word": "strict",
+    "note": "Demanding that rules are obeyed. Used for people and rules; rigorous is used for methods and standards."
+   },
+   {
+    "word": "meticulous",
+    "note": "Very careful about small details."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "rigid",
+    "note": "Stiff; not able to bend or change. It has the same Latin root, but it is usually negative: rigid rules, a rigid attitude."
+   },
+   {
+    "word": "vigorous",
+    "note": "Strong, active and full of energy (vigorous exercise). One letter different, another meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "rigor",
+    "alt": [
+     "rigour"
+    ],
+    "pos": "noun",
+    "role": "base",
+    "def": "Great care and exactness in the way work, thinking or testing is done.",
+    "bn": "কঠোর নিয়মনিষ্ঠা; সূক্ষ্মতা ও নিখুঁত যত্ন",
+    "ipa": "/ˈrɪɡər/",
+    "say": "RIG-er",
+    "ex": {
+     "everyday": "She checks every household bill with the same rigor she uses at work.",
+     "professional": "The audit was carried out with great rigor and found three small errors.",
+     "speaking": "What I respect most about my supervisor is the rigor of her thinking; she never accepts a weak argument.",
+     "writing": "Without rigor in the collection of data, even a well-designed study can reach false conclusions."
+    },
+    "syn": [
+     "thoroughness",
+     "precision",
+     "strictness"
+    ],
+    "ant": [
+     "carelessness"
+    ],
+    "col": [
+     "academic rigor",
+     "scientific rigor",
+     "intellectual rigor",
+     "with great rigor",
+     "lack rigor",
+     "the rigors of winter"
+    ],
+    "grammar": "Uncountable in this meaning: academic rigor, with great rigor. The plural pattern \"the rigors OF something\" means its hard conditions (the rigors of winter). British spelling: rigour.",
+    "mistakes": "Do not use rigor for a person's hard behavior toward others; say strictness (\"my father's strictness\"). Rigor is about careful, exact work and thinking.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "RIGor is RIGid care: no bending the rules and no skipping a step.",
+    "formation": "From Latin rigor (stiffness), from rigere (to be stiff). American spelling rigor, British spelling rigour.",
+    "affixes": [],
+    "forms": [
+     "rigors"
+    ]
+   },
+   {
+    "word": "rigorous",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very careful, exact and strict, with attention to every detail.",
+    "bn": "কঠোর ও পুঙ্খানুপুঙ্খ; নিখুঁত",
+    "ipa": "/ˈrɪɡərəs/",
+    "say": "RIG-er-us",
+    "ex": {
+     "everyday": "The swimming coach follows a rigorous training plan, six mornings a week.",
+     "professional": "All new suppliers must pass a rigorous quality check.",
+     "speaking": "My university course was rigorous, so I had to study every evening to keep up.",
+     "writing": "Claims about new medicines should be accepted only after rigorous testing."
+    },
+    "syn": [
+     "thorough",
+     "strict",
+     "exact",
+     "careful"
+    ],
+    "ant": [
+     "careless",
+     "lax",
+     "sloppy"
+    ],
+    "col": [
+     "rigorous testing",
+     "rigorous analysis",
+     "rigorous standards",
+     "rigorous training",
+     "a rigorous approach",
+     "academically rigorous"
+    ],
+    "grammar": "Adjective. Before a noun (rigorous testing) or after be (The selection process is rigorous). It can be graded: more rigorous, very rigorous.",
+    "mistakes": "Spelling: rigorous, never \"rigourous\", even in British English. And rigorous describes methods, checks, standards and training; for an unkind person, use strict or harsh.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "rigor + ous = full of rigor, as danger + ous = full of danger.",
+    "formation": "rigor (noun) + -ous (full of) → rigorous (adjective).",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "rigorously",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a very careful, exact and strict way.",
+    "bn": "কঠোরভাবে; পুঙ্খানুপুঙ্খভাবে",
+    "ipa": "/ˈrɪɡərəsli/",
+    "say": "RIG-er-us-lee",
+    "ex": {
+     "everyday": "The rules about quiet hours are rigorously followed in our building.",
+     "professional": "Every product is rigorously tested before it leaves the factory.",
+     "speaking": "Before my exam I rigorously followed a timetable, and it really helped me.",
+     "writing": "Safety standards must be rigorously enforced if accidents are to be reduced."
+    },
+    "syn": [
+     "strictly",
+     "thoroughly",
+     "carefully"
+    ],
+    "ant": [
+     "carelessly",
+     "loosely"
+    ],
+    "col": [
+     "rigorously tested",
+     "rigorously enforced",
+     "rigorously applied",
+     "rigorously checked",
+     "rigorously controlled"
+    ],
+    "grammar": "Adverb of manner. Most often before a past participle: rigorously tested, rigorously enforced.",
+    "mistakes": "Do not use the adjective in place of the adverb. \"The data were checked rigorous\" is wrong; say \"checked rigorously\" or \"rigorously checked\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "rigorous + ly. Think of the common pair: rigorously tested.",
+    "formation": "rigorous (adjective) + -ly → rigorously (adverb).",
+    "affixes": [
+     "-ous",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "objective",
+  "base": "objective",
+  "lists": [
+   "awl",
+   "science",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "research",
+   "science",
+   "education"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Objective is the adjective: based on facts, not on personal feelings. Objectively is the adverb. Objectivity is the noun: the quality of judging by facts and being fair.",
+  "root": {
+   "form": "ob- + jacere (objectum)",
+   "origin": "Latin",
+   "meaning": "in front of + to throw: a thing placed in front of the mind, outside the person"
+  },
+  "usage": {
+   "basic": "A judge must decide by looking only at the facts, not at her own feelings.",
+   "improved": "A judge must remain objective.",
+   "target": "objective",
+   "why": "\"Objective\" names the quality exactly: judging by facts and not by personal feelings. The sentence becomes short and exact.",
+   "avoid": "Do not say \"my objective opinion\" about a personal taste such as food or music; tastes are subjective. And do not confuse the adjective with the noun \"objective\", which means a goal."
+  },
+  "related": [
+   {
+    "word": "impartial",
+    "note": "Not supporting one side more than another. Used especially for judges, referees and advice."
+   },
+   {
+    "word": "unbiased",
+    "note": "Not influenced by personal preference; fair to all sides."
+   },
+   {
+    "word": "factual",
+    "note": "Based on facts. A factual report gives facts; an objective writer also keeps personal feelings out."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "objection",
+    "note": "A reason for disagreeing with something (\"I have no objection\"). It is not the noun of objective."
+   },
+   {
+    "word": "object",
+    "note": "As a noun, a thing you can see or touch; as a verb, to say that you disagree."
+   }
+  ],
+  "members": [
+   {
+    "word": "objective",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Based on facts and not influenced by personal feelings or opinions.",
+    "bn": "বস্তুনিষ্ঠ; ব্যক্তিগত মত বা আবেগমুক্ত",
+    "ipa": "/əbˈdʒektɪv/",
+    "say": "ub-JEK-tiv",
+    "ex": {
+     "everyday": "It is hard to be objective about your own children.",
+     "professional": "We use a written test to make the hiring process more objective.",
+     "speaking": "I asked my sister for an objective opinion on my essay, because my friends are always too kind.",
+     "writing": "News reports should give an objective account of events and leave judgment to the reader."
+    },
+    "syn": [
+     "impartial",
+     "unbiased",
+     "neutral",
+     "fair"
+    ],
+    "ant": [
+     "subjective",
+     "biased"
+    ],
+    "col": [
+     "objective view",
+     "objective assessment",
+     "objective evidence",
+     "objective criteria",
+     "remain objective",
+     "purely objective"
+    ],
+    "grammar": "Adjective. Before a noun (objective criteria) or after be, remain, stay (try to be objective). Pattern: be objective ABOUT something. The same spelling is also a noun meaning a goal (the main objective).",
+    "mistakes": "Do not confuse the adjective with the noun. \"My objective is to pass\" (noun: a goal) is different from \"My view is objective\" (adjective: based on facts). The preposition is about: \"objective about the result\", not \"objective for the result\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "OBJECTive: look at the OBJECT itself, not at your feelings about it.",
+    "formation": "object (a thing outside the mind) + -ive → objective. From Latin objectum, \"a thing placed in front\".",
+    "affixes": [
+     "-ive"
+    ],
+    "forms": []
+   },
+   {
+    "word": "objectively",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is based on facts, not on personal feelings.",
+    "bn": "বস্তুনিষ্ঠভাবে; নিরপেক্ষ দৃষ্টিতে",
+    "ipa": "/əbˈdʒektɪvli/",
+    "say": "ub-JEK-tiv-lee",
+    "ex": {
+     "everyday": "Try to look at the problem objectively before you blame your brother.",
+     "professional": "Performance should be measured objectively, with the same targets for everyone.",
+     "speaking": "Objectively, I know my old phone still works fine, but I really want a new one.",
+     "writing": "It is difficult to assess the quality of art objectively, since taste varies between cultures."
+    },
+    "syn": [
+     "impartially",
+     "fairly",
+     "neutrally"
+    ],
+    "ant": [
+     "subjectively"
+    ],
+    "col": [
+     "assess objectively",
+     "judge objectively",
+     "measure objectively",
+     "objectively speaking",
+     "look at something objectively"
+    ],
+    "grammar": "Adverb. After the verb or its object (judge it objectively), or at the start of a sentence with a comma (Objectively, the plan is sound).",
+    "mistakes": "Do not write \"in an objectively way\". Say \"in an objective way\" or simply \"objectively\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "objective + ly: step back, look at the facts, and judge objectively.",
+    "formation": "objective (adjective) + -ly → objectively (adverb).",
+    "affixes": [
+     "-ive",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "objectivity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of judging by facts, without being influenced by personal feelings.",
+    "bn": "বস্তুনিষ্ঠতা",
+    "ipa": "/ˌɑːbdʒekˈtɪvəti/",
+    "say": "ahb-jek-TIV-uh-tee",
+    "ex": {
+     "everyday": "Parents often lose their objectivity when their own child is in a competition.",
+     "professional": "An outside consultant can bring objectivity to a difficult decision.",
+     "speaking": "I think objectivity is the most important quality in a referee.",
+     "writing": "Complete objectivity may be impossible, but researchers can reduce the influence of their own opinions."
+    },
+    "syn": [
+     "impartiality",
+     "neutrality",
+     "fairness"
+    ],
+    "ant": [
+     "subjectivity",
+     "bias"
+    ],
+    "col": [
+     "scientific objectivity",
+     "maintain objectivity",
+     "lose objectivity",
+     "lack objectivity",
+     "complete objectivity"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"an\". Verbs: maintain, keep, lose, lack objectivity.",
+    "mistakes": "Do not confuse objectivity (being fair and factual) with objection (a reason for disagreeing). \"I have an objectivity to this plan\" is wrong; say \"I have an objection to this plan\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "active → activity, objective → objectivity: drop the e, add -ity, and move the stress to TIV.",
+    "formation": "objective (adjective) → drop -e + -ity → objectivity (noun). The stress moves: ahb-jek-TIV-uh-tee.",
+    "affixes": [
+     "-ive",
+     "-ity"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "subjective",
+  "base": "subjective",
+  "lists": [
+   "science",
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "research",
+   "science",
+   "culture",
+   "education"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Subjective is the adjective: based on a person's own feelings, tastes or opinions, not only on facts. Subjectively is the adverb. Subjectivity is the noun: the quality of depending on personal feelings and opinions.",
+  "usage": {
+   "basic": "Whether a painting is beautiful depends on each person's own feelings and taste.",
+   "improved": "Whether a painting is beautiful is a subjective question.",
+   "target": "subjective",
+   "why": "\"Subjective\" names this idea exactly: the answer changes from person to person because it depends on feeling and taste.",
+   "avoid": "\"Subjective\" is not an insult and does not mean wrong. Do not say \"Your answer is subjective\" when you mean \"Your answer is incorrect\". And do not use it for things that can simply be measured, such as height or price."
+  },
+  "related": [
+   {
+    "word": "personal",
+    "note": "Belonging to one person. A personal opinion is a subjective one."
+   },
+   {
+    "word": "biased",
+    "note": "Unfairly preferring one side. Stronger and more negative than subjective."
+   },
+   {
+    "word": "opinion",
+    "note": "What a person thinks or feels about something. Opinions are subjective; measurements are objective."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "subject",
+    "note": "A topic, or an area of study at school. \"A subjective book\" is not a book on a subject; it is a book full of personal opinion."
+   },
+   {
+    "word": "subjunctive",
+    "note": "A grammar term for verb forms such as \"If I were you\". Similar spelling, no connection in meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "subjective",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Based on a person's own feelings, tastes or opinions, not only on facts.",
+    "bn": "ব্যক্তিনিষ্ঠ; ব্যক্তিগত মত বা অনুভূতিনির্ভর",
+    "ipa": "/səbˈdʒektɪv/",
+    "say": "sub-JEK-tiv",
+    "ex": {
+     "everyday": "Which tea tastes best is completely subjective.",
+     "professional": "Interview scores can be subjective, so two managers assess each candidate.",
+     "speaking": "I know my view is subjective, but I think my hometown has the best street food in the country.",
+     "writing": "Because judgments of beauty are subjective, they are difficult to measure in a survey."
+    },
+    "syn": [
+     "personal",
+     "individual"
+    ],
+    "ant": [
+     "objective",
+     "impartial"
+    ],
+    "col": [
+     "subjective opinion",
+     "subjective judgment",
+     "subjective experience",
+     "subjective view",
+     "highly subjective",
+     "purely subjective"
+    ],
+    "grammar": "Adjective. Before a noun (a subjective judgment) or after be (Taste is subjective). Common adverbs: highly, purely, largely subjective.",
+    "mistakes": "Do not use subjective to mean \"about the subject\" or \"wrong\". \"A subjective book about physics\" does not mean a book on the subject of physics; it means a book that is full of personal opinion.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "SUBJECTive: it depends on the SUBJECT, the person who is doing the feeling and thinking.",
+    "formation": "subject (the person who thinks and feels) + -ive → subjective (adjective).",
+    "affixes": [
+     "-ive"
+    ],
+    "forms": []
+   },
+   {
+    "word": "subjectively",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that depends on personal feelings or opinions.",
+    "bn": "ব্যক্তিগত দৃষ্টিকোণ থেকে; ব্যক্তিনিষ্ঠভাবে",
+    "ipa": "/səbˈdʒektɪvli/",
+    "say": "sub-JEK-tiv-lee",
+    "ex": {
+     "everyday": "Subjectively, the journey felt much longer than two hours.",
+     "professional": "Without clear criteria, managers tend to rate staff subjectively.",
+     "speaking": "Subjectively, I feel more productive at night, although I have never measured it.",
+     "writing": "Pain is experienced subjectively, which makes it hard to compare between patients."
+    },
+    "syn": [
+     "personally"
+    ],
+    "ant": [
+     "objectively"
+    ],
+    "col": [
+     "judge subjectively",
+     "rate subjectively",
+     "assess subjectively",
+     "experience subjectively",
+     "subjectively speaking"
+    ],
+    "grammar": "Adverb. After the verb (judge subjectively) or at the start of a sentence with a comma (Subjectively, it felt longer).",
+    "mistakes": "Do not write \"in a subjectively way\". Say \"in a subjective way\" or simply \"subjectively\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "subjective + ly: judged through one person's own eyes.",
+    "formation": "subjective (adjective) + -ly → subjectively (adverb).",
+    "affixes": [
+     "-ive",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "subjectivity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being based on personal feelings, tastes or opinions.",
+    "bn": "ব্যক্তিনিষ্ঠতা; ব্যক্তিগত মতনির্ভরতা",
+    "ipa": "/ˌsʌbdʒekˈtɪvəti/",
+    "say": "sub-jek-TIV-uh-tee",
+    "ex": {
+     "everyday": "There is always some subjectivity in choosing the best photo.",
+     "professional": "A clear scoring guide reduces subjectivity in job interviews.",
+     "speaking": "I enjoy talking about films because of the subjectivity; everyone sees something different.",
+     "writing": "Researchers who conduct interviews must acknowledge the subjectivity of their own interpretations."
+    },
+    "syn": [],
+    "ant": [
+     "objectivity"
+    ],
+    "col": [
+     "reduce subjectivity",
+     "an element of subjectivity",
+     "the subjectivity of",
+     "avoid subjectivity",
+     "human subjectivity"
+    ],
+    "grammar": "Uncountable noun. Pattern: the subjectivity OF a judgment, a method or an opinion. Verbs: reduce, limit, avoid, acknowledge subjectivity.",
+    "mistakes": "Do not use subjectivity to mean a school subject or a topic. It is only the noun of subjective: \"the subjectivity of the marking\", not \"my favorite subjectivity is history\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "objective → objectivity, subjective → subjectivity: the same pattern with the opposite meaning.",
+    "formation": "subjective (adjective) → drop -e + -ity → subjectivity (noun). The stress moves: sub-jek-TIV-uh-tee.",
+    "affixes": [
+     "-ive",
+     "-ity"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

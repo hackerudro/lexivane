@@ -1,0 +1,620 @@
+[
+  {
+    "id": "neighbor",
+    "base": "neighbor",
+    "lists": ["essential", "oxford3000", "ielts", "everyday"],
+    "topics": ["society", "urbanization", "culture"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "A neighbor is a person who lives next to you or near you. A neighborhood is the area where you and your neighbors live. Neighboring describes a place that is next to another place. Neighborly describes friendly, helpful behavior, the way a good neighbor acts.",
+    "root": { "form": "neah + gebur", "origin": "Old English", "meaning": "near + dweller: a person who lives near" },
+    "usage": {
+      "basic": "Many workers come here from the countries next to ours.",
+      "improved": "Many workers come here from neighboring countries.",
+      "target": "neighboring",
+      "why": "\"Neighboring\" is the exact adjective for places that are next to each other. It is shorter and more formal than \"the countries next to ours\" and is common in essays about migration and trade.",
+      "avoid": "Do not use \"neighbor\" as an adjective: \"neighbor country\" is wrong; say \"neighboring country\". Do not use \"neighborhood\" for the people: \"My neighborhood are friendly\" is wrong; say \"My neighbors are friendly\". \"Neighborly\" is only for behavior, not for places."
+    },
+    "related": [
+      { "word": "community", "note": "The people who live in an area, seen as a group. A neighborhood is the place; a community is the people." },
+      { "word": "nearby", "note": "Not far away (a nearby shop). It is about distance; neighboring means directly next to." },
+      { "word": "adjacent", "note": "A formal word for next to (the adjacent building)." }
+    ],
+    "members": [
+      {
+        "word": "neighbor", "alt": ["neighbour"], "pos": "noun", "role": "base",
+        "def": "A person who lives next to you or near you; also a country that is next to another country.",
+        "bn": "প্রতিবেশী",
+        "ipa": "/ˈneɪbər/", "say": "NAY-ber",
+        "ex": {
+          "everyday": "Our neighbor looks after our plants when we travel.",
+          "professional": "The country exports most of its electricity to its northern neighbor.",
+          "speaking": "I have a very friendly neighbor who often sends us food during festivals.",
+          "writing": "In large cities, many people hardly know their neighbors."
+        },
+        "syn": ["person next door"], "ant": [],
+        "col": ["next-door neighbor", "a good neighbor", "friendly neighbors", "noisy neighbors", "our nearest neighbor", "neighbors and relatives"],
+        "grammar": "Countable noun. \"Next-door neighbor\" = the person in the house or flat directly beside yours. Also used for countries: India and its neighbors.",
+        "mistakes": "The gh is silent: NAY-ber. Do not write \"neighbor country\"; use the adjective \"neighboring\". British spelling: neighbour.",
+        "cefr": "A2", "freq": "high",
+        "memory": "NEIGHbor sounds like NAY-ber, and a neighbor is the one who lives NEAr-by.",
+        "formation": "Old English neah (near) + gebur (dweller) → neighbor.",
+        "affixes": [], "forms": ["neighbors"]
+      },
+      {
+        "word": "neighborhood", "alt": ["neighbourhood"], "pos": "noun", "role": "derived",
+        "def": "A part of a town or city where people live; the area around your home.",
+        "bn": "পাড়া, মহল্লা",
+        "ipa": "/ˈneɪbərhʊd/", "say": "NAY-ber-hood",
+        "ex": {
+          "everyday": "There is a good bakery in our neighborhood.",
+          "professional": "The agency helps families find housing in safe neighborhoods near good schools.",
+          "speaking": "I grew up in a quiet neighborhood where all the children played together in the street.",
+          "writing": "Green spaces make urban neighborhoods healthier and more pleasant to live in."
+        },
+        "syn": ["area", "district", "locality"], "ant": [],
+        "col": ["a quiet neighborhood", "a safe neighborhood", "a poor neighborhood", "in the neighborhood", "residential neighborhood", "neighborhood school"],
+        "grammar": "Countable noun. Preposition: IN a neighborhood. \"In the neighborhood of\" + number also means approximately.",
+        "mistakes": "A neighborhood is a place, not people. Do not say \"my neighborhoods are kind\"; say \"my neighbors are kind\". In South Asia people often say \"locality\" or \"area\"; \"neighborhood\" is the international word.",
+        "cefr": "B1", "freq": "high",
+        "memory": "-hood is a state or a group: childhood, brotherhood, neighborHOOD = the area all the neighbors share.",
+        "formation": "neighbor (noun) + -hood (state, group) → neighborhood.",
+        "affixes": ["-hood"], "forms": ["neighborhoods"]
+      },
+      {
+        "word": "neighboring", "alt": ["neighbouring"], "pos": "adjective", "role": "derived",
+        "def": "Located next to or very near another place.",
+        "bn": "পার্শ্ববর্তী, প্রতিবেশী",
+        "ipa": "/ˈneɪbərɪŋ/", "say": "NAY-ber-ing",
+        "ex": {
+          "everyday": "My aunt lives in a neighboring village, just two kilometers away.",
+          "professional": "We plan to open new branches in three neighboring districts.",
+          "speaking": "Many people from neighboring towns come to my city for medical treatment.",
+          "writing": "Trade agreements with neighboring countries can create jobs and reduce prices."
+        },
+        "syn": ["nearby", "adjacent", "bordering"], "ant": ["distant", "remote"],
+        "col": ["neighboring country", "neighboring village", "neighboring town", "neighboring state", "neighboring district", "neighboring areas"],
+        "grammar": "Adjective, used only before a noun: neighboring countries. You cannot say \"The country is neighboring\" in this sense.",
+        "mistakes": "Do not say \"neighbor countries\" or \"neighborhood countries\". Say \"neighboring countries\".",
+        "cefr": "B2", "freq": "medium",
+        "memory": "neighbor + ing: a village that is \"being a neighbor\" to yours.",
+        "formation": "neighbor + -ing → neighboring (adjective).",
+        "affixes": ["-ing"], "forms": []
+      },
+      {
+        "word": "neighborly", "alt": ["neighbourly"], "pos": "adjective", "role": "derived",
+        "def": "Friendly and helpful, in the way good neighbors are.",
+        "bn": "প্রতিবেশীসুলভ, সৌহার্দ্যপূর্ণ",
+        "ipa": "/ˈneɪbərli/", "say": "NAY-ber-lee",
+        "ex": {
+          "everyday": "It was very neighborly of her to bring us dinner when my mother was sick.",
+          "professional": "The two firms share a car park and have a neighborly relationship.",
+          "speaking": "People in my village are very neighborly; they help each other without being asked.",
+          "writing": "Neighborly relations between states reduce the risk of conflict."
+        },
+        "syn": ["friendly", "helpful", "kind"], "ant": ["unfriendly", "hostile"],
+        "col": ["neighborly help", "neighborly relations", "a neighborly gesture", "neighborly spirit", "good-neighborly"],
+        "grammar": "Adjective, although it ends in -ly (like friendly and lovely). Pattern: it is neighborly OF someone TO do something.",
+        "mistakes": "It is not an adverb. Do not say \"He behaved neighborly\"; say \"He behaved in a neighborly way\".",
+        "cefr": "C1", "freq": "low",
+        "memory": "Like friendLY: an adjective that ends in -ly. Neighborly = friendly like a good neighbor.",
+        "formation": "neighbor (noun) + -ly (like, having the quality of) → neighborly.",
+        "affixes": ["-ly"], "forms": []
+      }
+    ]
+  },
+  {
+    "id": "parent",
+    "base": "parent",
+    "lists": ["essential", "oxford3000", "ielts", "everyday"],
+    "topics": ["society", "education", "culture"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "A parent is a mother or a father. Parental describes things that belong to or come from parents (parental care). Parenting is the work of raising a child. Parenthood is the state of being a parent.",
+    "root": { "form": "parens / parere", "origin": "Latin", "meaning": "one who gives birth; to bring forth" },
+    "usage": {
+      "basic": "Children do better at school when their mothers and fathers take part in their education.",
+      "improved": "Children do better at school when there is strong parental involvement in their education.",
+      "target": "parental",
+      "why": "\"Parental involvement\" is a compact academic phrase. It turns a long clause about mothers and fathers into one clear noun phrase, which is ideal for IELTS Task 2.",
+      "avoid": "In English, \"parents\" means only your mother and father. Do not use it for grandparents, uncles or other relatives; say \"relatives\" or \"family\". And \"parental\" is formal: in conversation say \"my parents' advice\", not \"parental advice\"."
+    },
+    "related": [
+      { "word": "guardian", "note": "A person who is legally responsible for a child but is not the parent. School forms say \"parent or guardian\"." },
+      { "word": "upbringing", "note": "The way a child is cared for and taught while growing up. The result of parenting." },
+      { "word": "relative", "note": "Any member of your family. Parents are your closest relatives, but \"relatives\" usually means uncles, aunts, cousins and so on." }
+    ],
+    "lookalikes": [
+      { "word": "apparent", "note": "Easy to see or understand; obvious. It contains the letters \"parent\" but has no connection." },
+      { "word": "transparent", "note": "Clear, able to be seen through. Also not related to parents." }
+    ],
+    "members": [
+      {
+        "word": "parent", "pos": "noun", "role": "base",
+        "def": "A mother or a father.",
+        "bn": "বাবা অথবা মা; অভিভাবক",
+        "ipa": "/ˈperənt/", "say": "PAIR-unt",
+        "ex": {
+          "everyday": "My parents live in the village, and I visit them every month.",
+          "professional": "The school sends a progress report to every parent twice a year.",
+          "speaking": "My parents have always supported my decisions, even when they did not fully agree.",
+          "writing": "Working parents often struggle to balance their careers with the needs of their children."
+        },
+        "syn": ["mother", "father", "guardian"], "ant": ["child"],
+        "col": ["my parents", "working parents", "single parent", "a good parent", "parents and children", "become a parent", "parent company"],
+        "grammar": "Countable noun. One mother or father = a parent; both = parents. \"Parent company\" = a company that owns another company.",
+        "mistakes": "Do not say \"my parent are\" for both; say \"my parents are\". Do not use \"parents\" for other relatives. \"Guardian\" is the word for a non-parent who is responsible for a child.",
+        "cefr": "A1", "freq": "high",
+        "memory": "PArent: PA and ma are your parents.",
+        "formation": "Base noun, from Latin parens (one who gives birth).",
+        "affixes": [], "forms": ["parents"]
+      },
+      {
+        "word": "parental", "pos": "adjective", "role": "derived",
+        "def": "Connected with a parent or with being a parent.",
+        "bn": "পিতামাতার, অভিভাবকীয়",
+        "ipa": "/pəˈrentəl/", "say": "puh-REN-tul",
+        "ex": {
+          "everyday": "This game needs parental permission for children under twelve.",
+          "professional": "The company offers six months of paid parental leave.",
+          "speaking": "I think parental guidance is very important when children start using the internet.",
+          "writing": "A lack of parental supervision is often linked to poor school results and youth crime."
+        },
+        "syn": ["motherly", "fatherly"], "ant": [],
+        "col": ["parental leave", "parental control", "parental guidance", "parental involvement", "parental responsibility", "parental supervision", "parental consent"],
+        "grammar": "Adjective, used only before a noun: parental leave. Formal.",
+        "mistakes": "The stress moves: PAIR-unt (parent) but puh-REN-tul (parental). Do not say \"parent control\"; say \"parental control\".",
+        "cefr": "B2", "freq": "high",
+        "memory": "parent + al: -al means \"connected with\". Think of the \"parental controls\" on a phone or TV.",
+        "formation": "parent (noun) + -al → parental (adjective).",
+        "affixes": ["-al"], "forms": []
+      },
+      {
+        "word": "parenting", "pos": "noun", "role": "derived",
+        "def": "The work and skill of caring for a child and helping the child grow up.",
+        "bn": "সন্তান লালন-পালন",
+        "ipa": "/ˈperəntɪŋ/", "say": "PAIR-un-ting",
+        "ex": {
+          "everyday": "My sister reads a lot of books about parenting.",
+          "professional": "The clinic runs free parenting classes for new mothers and fathers.",
+          "speaking": "I believe good parenting is more about time and attention than about money.",
+          "writing": "Poor parenting is sometimes blamed for the bad behavior of teenagers, but social factors also play a part."
+        },
+        "syn": ["child-rearing", "upbringing", "raising children"], "ant": [],
+        "col": ["good parenting", "parenting skills", "parenting style", "strict parenting", "parenting classes", "poor parenting"],
+        "grammar": "Uncountable noun. Often used before another noun: parenting skills, parenting style.",
+        "mistakes": "Do not say \"a parenting\" or \"parentings\". Do not confuse with parenthood: parenting is what you DO; parenthood is the state you are IN.",
+        "cefr": "C1", "freq": "medium",
+        "memory": "parentING is an activity, like cookING and teachING: something you do every day.",
+        "formation": "parent + -ing → parenting (noun for an activity).",
+        "affixes": ["-ing"], "forms": []
+      },
+      {
+        "word": "parenthood", "pos": "noun", "role": "derived",
+        "def": "The state of being a parent.",
+        "bn": "পিতৃত্ব বা মাতৃত্ব",
+        "ipa": "/ˈperənthʊd/", "say": "PAIR-unt-hood",
+        "ex": {
+          "everyday": "Parenthood has completely changed the way they spend their weekends.",
+          "professional": "The seminar helps employees prepare for the financial costs of parenthood.",
+          "speaking": "Several of my friends say that parenthood is tiring but the best thing in their lives.",
+          "writing": "Many young couples now delay parenthood until they have a stable income."
+        },
+        "syn": ["motherhood", "fatherhood"], "ant": ["childlessness"],
+        "col": ["delay parenthood", "the joys of parenthood", "prepare for parenthood", "single parenthood", "the responsibilities of parenthood"],
+        "grammar": "Uncountable noun, no article: Parenthood brings new responsibilities.",
+        "mistakes": "Do not say \"the parenthood\" in general statements. Do not use it for the activity of raising children; that is \"parenting\".",
+        "cefr": "C1", "freq": "low",
+        "memory": "-hood is a state of life: childhood, adulthood, parenthood.",
+        "formation": "parent (noun) + -hood (state) → parenthood.",
+        "affixes": ["-hood"], "forms": []
+      }
+    ]
+  },
+  {
+    "id": "peace",
+    "base": "peace",
+    "lists": ["essential", "oxford3000", "ielts", "everyday"],
+    "topics": ["government", "society", "globalization", "culture"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Peace is a situation with no war or fighting, and also a calm, quiet state. Peaceful describes a place, time or action that is calm or without violence. Peacefully describes how something is done. Peacekeeping is the work of soldiers sent to stop fighting between two sides.",
+    "root": { "form": "pax / pac-", "origin": "Latin, through Old French", "meaning": "peace, an agreement to stop fighting" },
+    "usage": {
+      "basic": "Thousands of people protested, and there was no violence at all.",
+      "improved": "Thousands of people protested peacefully.",
+      "target": "peacefully",
+      "why": "\"Peacefully\" adds the idea \"with no violence at all\" to the verb in a single word. \"Protest peacefully\" and \"live together peacefully\" are natural, high-level collocations.",
+      "avoid": "Do not use \"peace\" as an adjective: \"a peace place\" is wrong; say \"a peaceful place\". And do not say \"I want to live in peacefully\"; say \"live in peace\" or \"live peacefully\"."
+    },
+    "related": [
+      { "word": "calm", "note": "Quiet and not excited or worried. Used for people, the sea, a voice. Peaceful is more about places and situations." },
+      { "word": "harmony", "note": "A state in which people live or work together without disagreement." },
+      { "word": "ceasefire", "note": "An agreement to stop fighting for a time. A ceasefire is a first step toward peace." },
+      { "word": "pacific", "note": "A formal word meaning peaceful, from the same Latin root (the Pacific Ocean = the peaceful ocean)." }
+    ],
+    "lookalikes": [
+      { "word": "piece", "note": "A part of something (a piece of cake). Same sound as peace, different spelling. \"Peace of mind\" but \"a piece of advice\"." }
+    ],
+    "members": [
+      {
+        "word": "peace", "pos": "noun", "role": "base",
+        "def": "A time or situation with no war or fighting; also a state of calm and quiet.",
+        "bn": "শান্তি",
+        "ipa": "/piːs/", "say": "PEES",
+        "ex": {
+          "everyday": "After the guests left, I finally had some peace and quiet.",
+          "professional": "Good insurance gives business owners peace of mind.",
+          "speaking": "I go to the riverside when I need peace, because the city is too noisy for me.",
+          "writing": "Lasting peace is impossible without justice and economic opportunity for all groups."
+        },
+        "syn": ["calm", "quiet", "harmony", "truce"], "ant": ["war", "conflict", "violence"],
+        "col": ["peace and quiet", "peace of mind", "live in peace", "world peace", "peace talks", "make peace", "keep the peace", "peace agreement"],
+        "grammar": "Uncountable noun, usually with no article (live in peace). \"A peace\" is used only for a particular period or agreement: a lasting peace. Pattern: be AT peace WITH someone.",
+        "mistakes": "Spelling: peace (no war) and piece (a part) sound the same. Do not say \"peaces\". Say \"rest in peace\", not \"rest in piece\".",
+        "cefr": "A2", "freq": "high",
+        "memory": "PEAce: imagine a quiet garden of green PEAs. PIEce: a piece of PIE.",
+        "formation": "Base noun, from Old French pais, from Latin pax.",
+        "affixes": [], "forms": []
+      },
+      {
+        "word": "peaceful", "pos": "adjective", "role": "derived",
+        "def": "Quiet and calm; not involving war or violence.",
+        "bn": "শান্তিপূর্ণ; শান্ত",
+        "ipa": "/ˈpiːsfəl/", "say": "PEES-ful",
+        "ex": {
+          "everyday": "The village is so peaceful in the early morning.",
+          "professional": "Both parties are looking for a peaceful solution to the dispute.",
+          "speaking": "I would love to live in a peaceful place near the hills when I retire.",
+          "writing": "Citizens must have the right to take part in peaceful protest."
+        },
+        "syn": ["calm", "quiet", "tranquil", "non-violent"], "ant": ["violent", "noisy", "aggressive"],
+        "col": ["peaceful place", "peaceful protest", "peaceful solution", "peaceful life", "peaceful demonstration", "peaceful means", "peaceful atmosphere"],
+        "grammar": "Adjective. Before a noun (a peaceful protest) or after be / feel / look (It is very peaceful here).",
+        "mistakes": "Spelling: one l at the end (peaceful, not \"peacefull\"). For a person's feeling, \"calm\" or \"relaxed\" is usually better: \"I feel calm\", though \"I feel peaceful\" is possible.",
+        "cefr": "B1", "freq": "high",
+        "memory": "peace + ful = FULL of peace.",
+        "formation": "peace (noun) + -ful (full of) → peaceful.",
+        "affixes": ["-ful"], "forms": []
+      },
+      {
+        "word": "peacefully", "pos": "adverb", "role": "derived",
+        "def": "In a calm way, or without violence.",
+        "bn": "শান্তিপূর্ণভাবে; শান্তিতে",
+        "ipa": "/ˈpiːsfəli/", "say": "PEES-fuh-lee",
+        "ex": {
+          "everyday": "The baby is sleeping peacefully in the next room.",
+          "professional": "The dispute between the two departments was settled peacefully.",
+          "speaking": "In my neighborhood, people of different religions have lived together peacefully for generations.",
+          "writing": "International disagreements should be resolved peacefully through negotiation."
+        },
+        "syn": ["calmly", "quietly", "non-violently"], "ant": ["violently"],
+        "col": ["sleep peacefully", "live together peacefully", "protest peacefully", "resolve peacefully", "die peacefully", "end peacefully"],
+        "grammar": "Adverb of manner. Usually after the verb or at the end of the clause: The march ended peacefully.",
+        "mistakes": "Spelling: peaceful + ly = peacefully (double l). Do not say \"live in peacefully\"; say \"live peacefully\" or \"live in peace\".",
+        "cefr": "B2", "freq": "medium",
+        "memory": "peaceful + ly: the adjective ends in one l, the adverb has two.",
+        "formation": "peaceful (adjective) + -ly → peacefully (adverb).",
+        "affixes": ["-ful", "-ly"], "forms": []
+      },
+      {
+        "word": "peacekeeping", "pos": "noun", "role": "derived",
+        "def": "The work of stopping people from fighting in a place where a war has just ended or may start, usually done by international soldiers.",
+        "bn": "শান্তিরক্ষা",
+        "ipa": "/ˈpiːskiːpɪŋ/", "say": "PEES-kee-ping",
+        "ex": {
+          "everyday": "My uncle spent a year abroad on a peacekeeping mission.",
+          "professional": "The budget includes the cost of training soldiers for peacekeeping.",
+          "speaking": "I am proud that soldiers from Bangladesh take part in United Nations peacekeeping around the world.",
+          "writing": "International peacekeeping can protect civilians, but it cannot replace a political solution."
+        },
+        "syn": ["peace enforcement"], "ant": [],
+        "col": ["peacekeeping mission", "peacekeeping force", "UN peacekeeping", "peacekeeping troops", "peacekeeping operation", "peacekeeping role"],
+        "grammar": "Uncountable noun, used mostly before another noun: a peacekeeping force, a peacekeeping mission. The person is a \"peacekeeper\".",
+        "mistakes": "Write it as one word: peacekeeping, not \"peace keeping\". Do not say \"a peacekeeping\"; say \"a peacekeeping mission\".",
+        "cefr": "C1", "freq": "medium",
+        "memory": "peace + keeping = KEEPING the PEACE. The compound says exactly what it means.",
+        "formation": "peace (noun) + keeping (from keep) → peacekeeping, from the phrase \"keep the peace\".",
+        "affixes": ["-ing"], "forms": []
+      }
+    ]
+  },
+  {
+    "id": "philosophy",
+    "base": "philosophy",
+    "lists": ["awl", "oxford3000", "ielts"],
+    "topics": ["education", "culture", "society"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Philosophy is the study of big questions about life, knowledge and right and wrong; it also means a person's or a company's basic set of beliefs. A philosopher is a person who studies or writes about these questions. Philosophical describes things connected with philosophy, and also a calm attitude toward problems. Philosophically describes how something is said or done.",
+    "root": { "form": "philo- + sophia", "origin": "Greek", "meaning": "love of wisdom" },
+    "usage": {
+      "basic": "The main idea that our company always follows is that the customer comes first.",
+      "improved": "Our company's philosophy is that the customer comes first.",
+      "target": "philosophy",
+      "why": "\"Philosophy\" here means a guiding set of beliefs. It sounds professional and replaces \"the main idea that we always follow\".",
+      "avoid": "Do not use \"philosophy\" for a small opinion or a simple plan. \"My philosophy about lunch is to eat rice\" sounds funny; say \"I usually eat rice for lunch\". Keep it for a serious, general principle of life or work."
+    },
+    "related": [
+      { "word": "ethics", "note": "The part of philosophy that deals with right and wrong; also the moral rules of a profession." },
+      { "word": "logic", "note": "The science of correct reasoning. A tool that philosophers use." },
+      { "word": "principle", "note": "A basic rule or belief that guides behavior. A philosophy is made of principles." },
+      { "word": "wisdom", "note": "Good judgment that comes from experience. Philosophy literally means \"love of wisdom\"." }
+    ],
+    "lookalikes": [
+      { "word": "psychology", "note": "The scientific study of the mind and behavior. Learners sometimes mix the two; philosophy asks what is true and right, psychology studies how people actually think and act." },
+      { "word": "philanthropy", "note": "Giving money to help people (love of humanity). It shares philo- (love) but is about charity." }
+    ],
+    "members": [
+      {
+        "word": "philosophy", "pos": "noun", "role": "base",
+        "def": "The study of the meaning of life, knowledge and right and wrong; also a set of beliefs that guides how someone lives or works.",
+        "bn": "দর্শন; জীবনদর্শন",
+        "ipa": "/fəˈlɑːsəfi/", "say": "fuh-LAH-suh-fee",
+        "ex": {
+          "everyday": "My philosophy is simple: work hard and be kind.",
+          "professional": "The management philosophy of the firm is to trust employees with responsibility.",
+          "speaking": "I took a philosophy course at university, and it taught me to question my own opinions.",
+          "writing": "The study of philosophy trains students to think critically and argue logically."
+        },
+        "syn": ["thinking", "beliefs", "outlook", "principles"], "ant": [],
+        "col": ["study philosophy", "philosophy of life", "Western philosophy", "moral philosophy", "management philosophy", "a simple philosophy", "the philosophy behind"],
+        "grammar": "Uncountable for the subject (study philosophy); countable for a set of beliefs (different philosophies of education). Pattern: the philosophy OF something.",
+        "mistakes": "Stress the second syllable: fuh-LAH-suh-fee, not FI-lo-so-fee. Spelling: ph twice (PHilosoPHy).",
+        "cefr": "B2", "freq": "high",
+        "memory": "PHILO = love, SOPHY = wisdom. A philosopher loves wisdom.",
+        "formation": "Greek philo- (loving) + sophia (wisdom) → philosophy.",
+        "affixes": ["philo-"], "forms": ["philosophies"]
+      },
+      {
+        "word": "philosopher", "pos": "noun", "role": "derived",
+        "def": "A person who studies or writes about philosophy; also a person who thinks deeply about life.",
+        "bn": "দার্শনিক",
+        "ipa": "/fəˈlɑːsəfər/", "say": "fuh-LAH-suh-fer",
+        "ex": {
+          "everyday": "My grandfather was the philosopher of our family; he had a wise answer for everything.",
+          "professional": "The speaker quoted a Greek philosopher in her talk on leadership.",
+          "speaking": "I admire philosophers like Socrates, who kept asking questions that nobody else dared to ask.",
+          "writing": "Philosophers have debated the nature of justice for more than two thousand years."
+        },
+        "syn": ["thinker", "scholar", "sage"], "ant": [],
+        "col": ["Greek philosopher", "a great philosopher", "ancient philosophers", "political philosopher", "philosophers and scientists"],
+        "grammar": "Countable noun for a person.",
+        "mistakes": "Do not say \"philosophist\" or \"philosophian\". The person is a \"philosopher\". The stress stays on -LAH-.",
+        "cefr": "B2", "freq": "medium",
+        "memory": "-er is a person who does something: teacher, writer, philosopher.",
+        "formation": "philosophy → philosoph- + -er (a person) → philosopher. The y is dropped.",
+        "affixes": ["philo-", "-er"], "forms": ["philosophers"]
+      },
+      {
+        "word": "philosophical", "pos": "adjective", "role": "derived",
+        "def": "Connected with philosophy; also calm and accepting when something bad happens.",
+        "bn": "দার্শনিক, দর্শন-সংক্রান্ত; ধীরস্থির",
+        "ipa": "/ˌfɪləˈsɑːfɪkəl/", "say": "fil-uh-SAH-fih-kul",
+        "ex": {
+          "everyday": "He was philosophical about losing the match and said he would try again next year.",
+          "professional": "Whether machines can think is a philosophical question as well as a technical one.",
+          "speaking": "I enjoy late-night philosophical discussions with my friends about the purpose of life.",
+          "writing": "The use of animals in research raises serious philosophical and ethical questions."
+        },
+        "syn": ["thoughtful", "theoretical", "calm", "accepting"], "ant": ["practical", "emotional"],
+        "col": ["philosophical question", "philosophical discussion", "philosophical debate", "philosophical about", "philosophical ideas", "philosophical view"],
+        "grammar": "Adjective. Before a noun (a philosophical question). In the meaning \"calm\": be philosophical ABOUT something bad.",
+        "mistakes": "The stress moves to -SAH-: fil-uh-SAH-fih-kul. \"He was philosophical about it\" does not mean he studied it; it means he accepted it calmly.",
+        "cefr": "C1", "freq": "medium",
+        "memory": "A PHILOSOPHICAL person says \"that is life\" and stays calm, like a philosopher.",
+        "formation": "philosophy → philosoph- + -ical → philosophical (adjective). The y is dropped.",
+        "affixes": ["philo-", "-ical"], "forms": []
+      },
+      {
+        "word": "philosophically", "pos": "adverb", "role": "derived",
+        "def": "In a way that is connected with philosophy; also in a calm, accepting way.",
+        "bn": "দার্শনিকভাবে; ধীরস্থিরভাবে",
+        "ipa": "/ˌfɪləˈsɑːfɪkli/", "say": "fil-uh-SAH-fik-lee",
+        "ex": {
+          "everyday": "\"We cannot win every time,\" she said philosophically.",
+          "professional": "Philosophically, the two founders agree, but they differ on the details of the plan.",
+          "speaking": "When my flight was cancelled, I tried to take it philosophically and read a book instead.",
+          "writing": "Philosophically, it is difficult to justify a system in which birth decides a person's opportunities."
+        },
+        "syn": ["calmly", "thoughtfully", "in principle"], "ant": [],
+        "col": ["say philosophically", "take it philosophically", "philosophically speaking", "philosophically opposed", "think philosophically"],
+        "grammar": "Adverb. After a verb (say / take something philosophically) or at the start of a sentence as a viewpoint (Philosophically, ...).",
+        "mistakes": "Spelling: philosophical + ly = philosophically. Not \"philosophicly\".",
+        "cefr": "C1", "freq": "low",
+        "memory": "philosophical + ly: simply add -ly to the adjective.",
+        "formation": "philosophical (adjective) + -ly → philosophically (adverb).",
+        "affixes": ["philo-", "-ical", "-ly"], "forms": []
+      }
+    ]
+  },
+  {
+    "id": "public",
+    "base": "public",
+    "lists": ["essential", "oxford3000", "ielts", "business", "everyday"],
+    "topics": ["government", "society", "transportation", "education", "culture"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Everything here is about \"the people\" and making things known to them. Public (adjective) means for everyone or belonging to the government; the public (noun) means ordinary people. Publicly describes doing something so that everyone can see or hear it. Publicity is the attention that newspapers, TV and the internet give to someone or something; to publicize is to create that attention. To publish is to print or post writing so that people can read it; a publisher is the person or company that does this; a publication is the thing published, or the act of publishing it.",
+    "root": { "form": "publicus / publicare", "origin": "Latin", "meaning": "of the people; to make public" },
+    "usage": {
+      "basic": "The minister said sorry in front of everyone, on television.",
+      "improved": "The minister apologized publicly.",
+      "target": "publicly",
+      "why": "\"Publicly\" means openly, where everyone can see or hear. \"Apologize publicly\" and \"publicly available\" are short, natural phrases for both speaking and writing.",
+      "avoid": "Do not use \"public\" as a countable noun for people: \"many publics came\" or \"a public asked me\" is wrong (a common South Asian habit). Say \"many people came\" or \"a member of the public asked me\". Also, \"publicity\" is attention from the media, not \"the public\"."
+    },
+    "related": [
+      { "word": "private", "note": "The opposite of public: for one person or group only, or not owned by the government." },
+      { "word": "advertise", "note": "To pay to tell people about a product. Publicity is often free attention; advertising is paid." },
+      { "word": "author", "note": "The person who writes a book. The author writes; the publisher publishes." },
+      { "word": "media", "note": "Newspapers, television, radio and the internet together: the channels that give publicity." }
+    ],
+    "lookalikes": [
+      { "word": "republic", "note": "A country without a king or queen, governed by elected leaders. It does contain \"public\" (Latin res publica, the public matter), but it is a separate word." },
+      { "word": "pubic", "note": "A medical word for a part of the lower body. Be careful not to drop the l when you write \"public\"; it is a very embarrassing spelling mistake." }
+    ],
+    "members": [
+      {
+        "word": "public", "pos": "adjective", "role": "base",
+        "def": "For everyone to use or see; connected with ordinary people in general; provided or owned by the government.",
+        "bn": "সর্বসাধারণের, জনসাধারণের; সরকারি",
+        "ipa": "/ˈpʌblɪk/", "say": "PUB-lik",
+        "ex": {
+          "everyday": "Smoking is not allowed in public places.",
+          "professional": "The company must make its accounts public every year.",
+          "speaking": "I usually take public transport to work because parking in the city is expensive.",
+          "writing": "Governments should invest more in public services such as health care and education."
+        },
+        "syn": ["open", "communal", "state", "government"], "ant": ["private"],
+        "col": ["public transport", "public health", "public opinion", "public services", "public places", "public sector", "public school", "make something public"],
+        "grammar": "Adjective, usually before a noun. \"Make something public\" = tell everyone. Note: a \"public school\" is a free government school in the US but an expensive private school in England.",
+        "mistakes": "Do not say \"publics transport\" or \"public's place\". The adjective never changes: public transport, public places.",
+        "cefr": "A2", "freq": "high",
+        "memory": "PUBLIC and PEOPLE both start with P: public = for all the people.",
+        "formation": "From Latin publicus (of the people).",
+        "affixes": [], "forms": []
+      },
+      {
+        "word": "public", "pos": "noun", "role": "derived",
+        "def": "Ordinary people in general, not those in the government or a special group.",
+        "bn": "জনসাধারণ, জনগণ",
+        "ipa": "/ˈpʌblɪk/", "say": "PUB-lik",
+        "ex": {
+          "everyday": "The museum is open to the public every day except Monday.",
+          "professional": "We must inform the public about the product recall immediately.",
+          "speaking": "I get nervous when I have to speak in public, so I practice a lot beforehand.",
+          "writing": "The public has a right to know how tax money is spent."
+        },
+        "syn": ["people", "citizens", "society", "community"], "ant": [],
+        "col": ["the general public", "open to the public", "in public", "members of the public", "inform the public", "the public interest"],
+        "grammar": "Always \"the public\" (singular form, singular or plural verb). \"In public\" (no article) = where other people can see. For one person say \"a member of the public\".",
+        "mistakes": "Do not say \"publics\" or \"a public\". Say \"the public\", \"people\" or \"a member of the public\". Do not say \"in the public\" for \"in public\".",
+        "cefr": "B1", "freq": "high",
+        "memory": "THE public = all THE people. It always wears \"the\".",
+        "formation": "The adjective public used as a noun with \"the\".",
+        "affixes": [], "forms": []
+      },
+      {
+        "word": "publicly", "pos": "adverb", "role": "derived",
+        "def": "In a way that everyone can see, hear or know about; by the government or the people.",
+        "bn": "প্রকাশ্যে; সরকারিভাবে",
+        "ipa": "/ˈpʌblɪkli/", "say": "PUB-lik-lee",
+        "ex": {
+          "everyday": "He publicly thanked his teachers at the prize ceremony.",
+          "professional": "The report is publicly available on the ministry's website.",
+          "speaking": "I do not like to criticize anyone publicly; I prefer to talk to the person in private.",
+          "writing": "Publicly funded universities should be open to students from all income groups."
+        },
+        "syn": ["openly", "in public"], "ant": ["privately", "secretly"],
+        "col": ["publicly available", "publicly funded", "publicly owned", "apologize publicly", "publicly announce", "publicly criticize"],
+        "grammar": "Adverb. Before a past participle (publicly funded) or before / after a verb (publicly admitted, admitted publicly).",
+        "mistakes": "Spelling: public + ly = publicly. This is an exception; do NOT write \"publically\" (compare basically, automatically).",
+        "cefr": "B2", "freq": "medium",
+        "memory": "Most -ic words take -ally, but PUBLIC is special: publicLY, short and open.",
+        "formation": "public (adjective) + -ly → publicly (adverb). Not -ally.",
+        "affixes": ["-ly"], "forms": []
+      },
+      {
+        "word": "publicity", "pos": "noun", "role": "derived",
+        "def": "The attention that newspapers, television or the internet give to someone or something; also the work of getting this attention.",
+        "bn": "প্রচার, প্রচারণা",
+        "ipa": "/pʌˈblɪsəti/", "say": "pub-LIS-uh-tee",
+        "ex": {
+          "everyday": "The new restaurant got a lot of publicity after a famous actor ate there.",
+          "professional": "Bad publicity after the accident reduced our sales by a third.",
+          "speaking": "I think some celebrities share their private lives just to get publicity.",
+          "writing": "Wide publicity about the dangers of smoking has changed the habits of many young people."
+        },
+        "syn": ["media attention", "promotion", "exposure"], "ant": ["secrecy"],
+        "col": ["bad publicity", "free publicity", "get publicity", "attract publicity", "publicity campaign", "publicity stunt", "avoid publicity"],
+        "grammar": "Uncountable noun: a lot of publicity, not \"many publicities\". Verbs: get / receive / attract / avoid publicity.",
+        "mistakes": "Do not confuse publicity (attention) with the public (people). \"The publicity liked the film\" is wrong; say \"The public liked the film\". Do not say \"a publicity\".",
+        "cefr": "B2", "freq": "medium",
+        "memory": "publiCITY: the news about you travels through the whole CITY.",
+        "formation": "public (adjective) + -ity → publicity (noun). The c now sounds like s and the stress moves to -LIS-.",
+        "affixes": ["-ity"], "forms": []
+      },
+      {
+        "word": "publicize", "alt": ["publicise"], "pos": "verb", "role": "derived",
+        "def": "To tell many people about something so that it gets attention.",
+        "bn": "প্রচার করা, জনসমক্ষে তুলে ধরা",
+        "ipa": "/ˈpʌblɪsaɪz/", "say": "PUB-lih-syze",
+        "ex": {
+          "everyday": "The students used posters to publicize the school fair.",
+          "professional": "We hired an agency to publicize the launch of our new app.",
+          "speaking": "Small shops in my town publicize their offers on social media because it costs nothing.",
+          "writing": "Health authorities should widely publicize the benefits of vaccination."
+        },
+        "syn": ["promote", "advertise", "announce"], "ant": ["hide", "conceal"],
+        "col": ["publicize an event", "widely publicized", "publicize a campaign", "well publicized", "publicize the issue", "highly publicized"],
+        "grammar": "Transitive verb: publicize + event / product / problem. Very common in the passive and as an adjective: a widely publicized case.",
+        "mistakes": "Do not confuse publicize (make people aware of something) with publish (print or post a text). You publish a book and then publicize it. British spelling: publicise.",
+        "cefr": "C1", "freq": "medium",
+        "memory": "public + ize = to MAKE it public knowledge.",
+        "formation": "public (adjective) + -ize (to make) → publicize. The c sounds like s.",
+        "affixes": ["-ize"], "forms": ["publicizes", "publicized", "publicizing"]
+      },
+      {
+        "word": "publish", "pos": "verb", "role": "derived",
+        "def": "To print a book, newspaper or article and offer it to people, or to put information online for people to read.",
+        "bn": "প্রকাশ করা",
+        "ipa": "/ˈpʌblɪʃ/", "say": "PUB-lish",
+        "ex": {
+          "everyday": "My uncle published a small book of poems last year.",
+          "professional": "The company publishes its financial results every three months.",
+          "speaking": "I sometimes publish short travel posts on my blog, mostly for friends and family.",
+          "writing": "Newspapers should not publish personal details of crime victims without their consent."
+        },
+        "syn": ["print", "issue", "release", "post"], "ant": ["withhold", "suppress"],
+        "col": ["publish a book", "publish an article", "publish the results", "publish a report", "publish online", "recently published"],
+        "grammar": "Transitive verb: publish + book / report / results. Often passive: The study was published IN a journal / IN 2020.",
+        "mistakes": "Do not say \"the result was published on the newspaper\". Say \"published in the newspaper\". Exam results are \"published\" or \"announced\", not \"given out\" in formal English.",
+        "cefr": "B1", "freq": "high",
+        "memory": "PUBLish = make PUBLic. When you publish something, the public can read it.",
+        "formation": "From Latin publicare (to make public), through Old French. public → publ- + -ish (verb ending).",
+        "affixes": ["-ish"], "forms": ["publishes", "published", "publishing"]
+      },
+      {
+        "word": "publisher", "pos": "noun", "role": "derived",
+        "def": "A person or company that prepares and sells books, newspapers, magazines or software.",
+        "bn": "প্রকাশক, প্রকাশনা সংস্থা",
+        "ipa": "/ˈpʌblɪʃər/", "say": "PUB-lih-sher",
+        "ex": {
+          "everyday": "She sent her first novel to five publishers before one accepted it.",
+          "professional": "Our publisher wants the final version of the textbook by March.",
+          "speaking": "A friend of mine works for a publisher of children's books, and she loves her job.",
+          "writing": "Digital technology allows writers to reach readers directly, without a traditional publisher."
+        },
+        "syn": ["publishing house", "press"], "ant": [],
+        "col": ["a book publisher", "a leading publisher", "find a publisher", "newspaper publisher", "an academic publisher", "publisher and author"],
+        "grammar": "Countable noun for a person or a company. The business is called \"publishing\" (She works in publishing).",
+        "mistakes": "The publisher is not the writer. The writer is the \"author\"; the publisher prints and sells the work.",
+        "cefr": "B2", "freq": "medium",
+        "memory": "-er is the doer: teach → teacher, publish → publisher.",
+        "formation": "publish (verb) + -er (a person or thing that does) → publisher.",
+        "affixes": ["-ish", "-er"], "forms": ["publishers"]
+      },
+      {
+        "word": "publication", "pos": "noun", "role": "derived",
+        "def": "The act of printing or posting something for people to read; also a book, magazine or article that has been published.",
+        "bn": "প্রকাশনা; প্রকাশ",
+        "ipa": "/ˌpʌblɪˈkeɪʃən/", "say": "pub-lih-KAY-shun",
+        "ex": {
+          "everyday": "The library has many old publications about the history of our town.",
+          "professional": "Please check all the figures again before the publication of the annual report.",
+          "speaking": "I read a weekly publication about technology to keep up with new gadgets.",
+          "writing": "The publication of false information online can damage public trust in science."
+        },
+        "syn": ["printing", "release", "journal", "magazine"], "ant": [],
+        "col": ["the publication of a book", "date of publication", "a weekly publication", "government publication", "academic publications", "ready for publication"],
+        "grammar": "Uncountable for the act (the publication of the results); countable for a thing (several publications). Pattern: the publication OF something.",
+        "mistakes": "Do not say \"the publishment of the book\". The noun is \"publication\". Note the k sound: publish (sh) but publication (k).",
+        "cefr": "B2", "freq": "medium",
+        "memory": "publish → publiCATION, like apply → application: the ending changes and -cation appears.",
+        "formation": "Latin publicare (make public) + -ation → publication (noun). Related to publish, with c instead of sh.",
+        "affixes": ["-ation"], "forms": ["publications"]
+      }
+    ]
+  }
+]

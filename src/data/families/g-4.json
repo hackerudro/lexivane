@@ -1,0 +1,584 @@
+[
+  {
+    "id": "initiate",
+    "base": "initiate",
+    "lists": ["awl", "oxford3000", "ielts", "business", "leadership"],
+    "topics": ["government", "employment", "economy"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Initiate is the action: to make something begin. Initial describes what comes at the very beginning. Initially means \"at the beginning\". An initiative is a new plan that someone starts in order to solve a problem; it is also the ability to act without being told what to do.",
+    "root": { "form": "initium", "origin": "Latin", "meaning": "a beginning, a going in" },
+    "usage": {
+      "basic": "The city has started a new plan to reduce traffic.",
+      "improved": "The city has launched a new initiative to reduce traffic.",
+      "target": "initiative",
+      "why": "\"Initiative\" tells the reader that this is an organized, official effort with a clear goal, not just an idea. It is one of the most useful nouns for IELTS essays about governments and companies.",
+      "avoid": "Do not use the verb \"initiate\" for small everyday beginnings: \"I initiated my homework\" or \"The film initiates at 8\" sounds wrong — say \"I started my homework\" and \"The film starts at 8\"."
+    },
+    "related": [
+      { "word": "start", "note": "The everyday word. Initiate is formal and is used for official processes, talks, projects and changes." },
+      { "word": "launch", "note": "To start something big and public, such as a product, a campaign or a program." },
+      { "word": "scheme", "note": "An official plan or program. Close in meaning to initiative when it means a plan." }
+    ],
+    "lookalikes": [
+      { "word": "imitate", "note": "To copy someone or something. Only a few letters are different from initiate, so read carefully." }
+    ],
+    "members": [
+      {
+        "word": "initiate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To make something begin, especially an official process or an important change.",
+        "bn": "সূচনা করা, চালু করা",
+        "ipa": "/ɪˈnɪʃieɪt/",
+        "say": "ih-NISH-ee-ayt",
+        "ex": {
+          "everyday": "I'm shy, so I rarely initiate a conversation with strangers.",
+          "professional": "The company has initiated a review of its safety procedures.",
+          "speaking": "In group projects I'm usually the one who initiates the discussion and sets up the first meeting.",
+          "writing": "Governments should initiate programs that encourage citizens to recycle household waste."
+        },
+        "syn": ["begin", "start", "launch", "set up"],
+        "ant": ["end", "conclude", "terminate"],
+        "col": ["initiate a conversation", "initiate a discussion", "initiate a program", "initiate change", "initiate talks", "initiate legal proceedings"],
+        "grammar": "Formal transitive verb: initiate + noun (a process, talks, a project, changes). It always needs an object.",
+        "mistakes": "It cannot be used without an object. Do not say \"The meeting initiated at 9\". Say \"The meeting started at 9\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Your INITIALS are the first letters of your name; to INITIATE is to take the first step.",
+        "formation": "From Latin initium (a beginning) + -ate (verb ending).",
+        "affixes": ["-ate"],
+        "forms": ["initiates", "initiated", "initiating"]
+      },
+      {
+        "word": "initial",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Happening or existing at the beginning; first.",
+        "bn": "প্রাথমিক, প্রারম্ভিক",
+        "ipa": "/ɪˈnɪʃəl/",
+        "say": "ih-NISH-ul",
+        "ex": {
+          "everyday": "My initial reaction was surprise, but later I felt happy.",
+          "professional": "The initial cost of the equipment is high, but it saves money over time.",
+          "speaking": "After the initial excitement of moving to a new city, I started to miss my family.",
+          "writing": "Although the initial investment in solar power is expensive, the long-term benefits are considerable."
+        },
+        "syn": ["first", "early", "opening", "preliminary"],
+        "ant": ["final", "last"],
+        "col": ["initial stage", "initial reaction", "initial response", "initial cost", "initial investment", "initial period"],
+        "grammar": "Adjective, used only before a noun (the initial plan). As a noun, an initial is the first letter of a name: Please write your initials here.",
+        "mistakes": "It is not used after be. Do not say \"The problem was initial\". Say \"It was an initial problem\" or \"The problem appeared at the beginning\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Your initials are the FIRST letters of your name — initial = first.",
+        "formation": "From Latin initialis: initium (a beginning) + -al.",
+        "affixes": ["-al"],
+        "forms": []
+      },
+      {
+        "word": "initially",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "At the beginning; at first.",
+        "bn": "প্রথমদিকে, শুরুতে",
+        "ipa": "/ɪˈnɪʃəli/",
+        "say": "ih-NISH-uh-lee",
+        "ex": {
+          "everyday": "Initially I didn't like coffee, but now I drink it every morning.",
+          "professional": "The service will initially be offered in three cities.",
+          "speaking": "Initially, I found English pronunciation very hard, but practice made it easier.",
+          "writing": "New technologies are initially expensive, but they become cheaper as more people adopt them."
+        },
+        "syn": ["at first", "originally", "to begin with"],
+        "ant": ["finally", "eventually", "ultimately"],
+        "col": ["initially planned", "initially thought", "initially reluctant", "initially successful", "as initially expected"],
+        "grammar": "Adverb. At the start of a sentence (often with a comma) or before the main verb. It usually suggests that things changed later, so it is often followed by \"but\" or \"however\".",
+        "mistakes": "Do not use it for the first point in a list of arguments. Do not say \"Initially, I will discuss ...\". Say \"Firstly, I will discuss ...\". Spelling: double l.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Initially ... but later: use it when the story changes afterwards.",
+        "formation": "initial (adjective) + -ly → initially (adverb).",
+        "affixes": ["-ly"],
+        "forms": []
+      },
+      {
+        "word": "initiative",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A new plan or action to solve a problem or improve a situation; also, the ability to decide and act by yourself without being told what to do.",
+        "bn": "উদ্যোগ; নিজে থেকে কাজ শুরু করার ক্ষমতা",
+        "ipa": "/ɪˈnɪʃətɪv/",
+        "say": "ih-NISH-uh-tiv",
+        "ex": {
+          "everyday": "Nobody asked him to clean the kitchen; he did it on his own initiative.",
+          "professional": "The company has launched a new initiative to reduce paper waste.",
+          "speaking": "I took the initiative and organized a small English club at my workplace.",
+          "writing": "Government initiatives to promote public transport can significantly reduce traffic congestion."
+        },
+        "syn": ["plan", "scheme", "program", "enterprise"],
+        "ant": [],
+        "col": ["take the initiative", "a new initiative", "government initiative", "launch an initiative", "show initiative", "on your own initiative"],
+        "grammar": "Countable when it means a plan (a government initiative). Uncountable when it means the personal quality (She shows initiative). Fixed phrase: take THE initiative (in doing something).",
+        "mistakes": "For acting first, say \"take the initiative\", not \"take an initiative\". Say \"an initiative to reduce waste\", not \"an initiative for reduce waste\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "The person who takes the initiative is the one who INITIATES — who moves first.",
+        "formation": "initiate (verb) → initiat- + -ive → initiative. Most -ive words are adjectives, but this one is a noun.",
+        "affixes": ["-ive"],
+        "forms": ["initiatives"]
+      }
+    ]
+  },
+  {
+    "id": "integrate",
+    "base": "integrate",
+    "lists": ["awl", "oxford5000", "ielts", "technology", "business"],
+    "topics": ["society", "technology", "globalization", "education"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Integrate is the action: to join things so that they work as one whole, or to become a full member of a group. Integration is the process or the result. Integrated describes something whose parts work together well. Integral describes a part that is necessary for the whole to be complete.",
+    "root": { "form": "integer → integrare", "origin": "Latin", "meaning": "whole, complete → to make whole" },
+    "usage": {
+      "basic": "The new app puts the calendar, email and notes together so that they work as one.",
+      "improved": "The new app integrates the calendar, email and notes.",
+      "target": "integrates",
+      "why": "\"Integrate\" means more than putting things next to each other: the parts are joined so that they work as one system.",
+      "avoid": "Do not use \"integrate\" for simply adding or mixing things. \"Integrate sugar into the tea\" is wrong — say \"add sugar to the tea\"."
+    },
+    "related": [
+      { "word": "combine", "note": "To put things together. Combined things may still be separate; integrated things work as one." },
+      { "word": "merge", "note": "To join two things so that they become one, especially companies or files." },
+      { "word": "incorporate", "note": "To include something as a part of something larger." },
+      { "word": "assimilate", "note": "To become part of a group or society and accept its way of life." }
+    ],
+    "lookalikes": [
+      { "word": "integrity", "note": "Honesty and strong moral principles. It comes from the same Latin root (whole), but it is about character, not about joining things." },
+      { "word": "disintegrate", "note": "To break into very small pieces. It is not the normal opposite of \"integrate\" for people or systems — use \"separate\" or \"segregate\"." },
+      { "word": "interrogate", "note": "To ask someone many questions for a long time, as the police do." }
+    ],
+    "members": [
+      {
+        "word": "integrate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To join two or more things so that they work together as one; also, to become, or help someone become, a full part of a group or society.",
+        "bn": "একীভূত করা, সমন্বিত করা; (সমাজে বা দলে) মিশে যাওয়া",
+        "ipa": "/ˈɪntəɡreɪt/",
+        "say": "IN-tuh-grayt",
+        "ex": {
+          "everyday": "It took my cousin about a year to integrate into his new school.",
+          "professional": "We plan to integrate the payment system with our mobile app.",
+          "speaking": "When I moved to the capital, joining a sports club helped me integrate quickly.",
+          "writing": "Schools should integrate technology into everyday teaching rather than treating it as a separate subject."
+        },
+        "syn": ["combine", "merge", "unite", "incorporate"],
+        "ant": ["separate", "segregate", "isolate"],
+        "col": ["integrate into society", "integrate technology into", "integrate with existing systems", "fully integrate", "successfully integrate"],
+        "grammar": "Transitive: integrate A INTO B; integrate A WITH B. Intransitive for people: integrate INTO a community. Often passive: be fully integrated into.",
+        "mistakes": "Do not say \"integrate to the system\". Say \"integrate into the system\" or \"integrate with the system\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "An INTEGER is a WHOLE number (1, 2, 3). To integrate is to make separate parts into one WHOLE.",
+        "formation": "From Latin integer (whole) → integrare (to make whole) + -ate (verb ending).",
+        "affixes": ["-ate"],
+        "forms": ["integrates", "integrated", "integrating"]
+      },
+      {
+        "word": "integration",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The process of joining things so that they work as one, or of people becoming full members of a group or society.",
+        "bn": "একীকরণ, সমন্বয়; (সমাজে) একাত্ম হওয়া",
+        "ipa": "/ˌɪntəˈɡreɪʃən/",
+        "say": "in-tuh-GRAY-shun",
+        "ex": {
+          "everyday": "Learning the local language is the first step toward integration in a new country.",
+          "professional": "The integration of the two teams will be completed by June.",
+          "speaking": "I think sport is a great tool for the integration of people from different backgrounds.",
+          "writing": "The successful integration of immigrants depends on access to education and employment."
+        },
+        "syn": ["combination", "merger", "unification", "assimilation"],
+        "ant": ["separation", "segregation"],
+        "col": ["social integration", "economic integration", "regional integration", "system integration", "integration into society", "the integration of technology"],
+        "grammar": "Mostly uncountable. Patterns: the integration OF A INTO / WITH B; integration INTO society.",
+        "mistakes": "Do not confuse it with \"integrity\" (honesty). Do not say \"He is a man of integration\". Say \"He is a man of integrity\".",
+        "cefr": "C1",
+        "freq": "high",
+        "memory": "-ion makes the process: educate → education, integrate → integration.",
+        "formation": "integrate (verb) + -ion → integration. The final e is dropped.",
+        "affixes": ["-ion"],
+        "forms": []
+      },
+      {
+        "word": "integrated",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Having different parts or groups that are joined and work well together.",
+        "bn": "সমন্বিত, একীভূত",
+        "ipa": "/ˈɪntəɡreɪtɪd/",
+        "say": "IN-tuh-gray-tid",
+        "ex": {
+          "everyday": "Our kitchen has an integrated oven and dishwasher.",
+          "professional": "We offer an integrated service that covers design, printing and delivery.",
+          "speaking": "My city needs an integrated transport system so that one ticket works for buses, trains and the metro.",
+          "writing": "An integrated approach to healthcare treats both physical and mental illness."
+        },
+        "syn": ["combined", "unified", "coordinated"],
+        "ant": ["separate", "fragmented", "segregated"],
+        "col": ["an integrated system", "an integrated approach", "fully integrated", "well integrated", "integrated transport network", "integrated circuit"],
+        "grammar": "Adjective. Before a noun (an integrated system) or after be (The two systems are fully integrated). For people: well integrated INTO the community.",
+        "mistakes": "Spelling: integrated, not \"intergrated\" — there is no r after inte-.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "An integrated kitchen: the fridge and oven are built INTO the cupboards, so everything is one unit.",
+        "formation": "integrate (verb) + -ed → integrated (past participle used as an adjective).",
+        "affixes": ["-ed"],
+        "forms": []
+      },
+      {
+        "word": "integral",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Necessary and important as a part of a whole.",
+        "bn": "অবিচ্ছেদ্য, অপরিহার্য (অংশ)",
+        "ipa": "/ˈɪntəɡrəl/",
+        "say": "IN-tuh-grul",
+        "ex": {
+          "everyday": "Rice is an integral part of almost every meal in my family.",
+          "professional": "Customer feedback is integral to our product development.",
+          "speaking": "Music is an integral part of my daily routine; I listen to it whenever I travel.",
+          "writing": "Physical education should be an integral part of the school curriculum."
+        },
+        "syn": ["essential", "fundamental", "vital", "built-in"],
+        "ant": ["optional", "unnecessary", "peripheral"],
+        "col": ["an integral part of", "integral to success", "an integral role", "an integral element", "an integral component"],
+        "grammar": "Adjective. Most common pattern: an integral part OF something. Also: integral TO something. It is not used with \"very\".",
+        "mistakes": "Do not confuse it with \"integrated\" (joined together). Do not say \"an integrated part of our culture\". Say \"an integral part of our culture\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "INTEGRal: take it away and the thing is no longer whole (integer = whole).",
+        "formation": "From Latin integer (whole) + -al. It shares its root with integrate and keeps the idea \"needed for the whole\".",
+        "affixes": ["-al"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "maintain",
+    "base": "maintain",
+    "lists": ["awl", "oxford3000", "ielts", "business", "technology"],
+    "topics": ["transportation", "healthcare", "urbanization", "economy"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Maintain is the action: to keep something at the same level or in good condition, or to keep saying that something is true. Maintenance is the noun: the regular work that keeps something in good condition.",
+    "root": { "form": "manu tenere", "origin": "Latin (through Old French maintenir)", "meaning": "to hold in the hand" },
+    "usage": {
+      "basic": "It is hard to keep a good balance between work and family.",
+      "improved": "It is hard to maintain a good balance between work and family.",
+      "target": "maintain",
+      "why": "\"Maintain\" shows that you must make a continuous effort to keep something at the same good level. It is more formal and more exact than \"keep\".",
+      "avoid": "Do not use \"maintain\" for simply keeping an object somewhere: \"I maintain my passport in a drawer\" is wrong — say \"I keep my passport in a drawer\". And rules are followed, not maintained: say \"follow the rules\", not \"maintain the rules\"."
+    },
+    "related": [
+      { "word": "keep", "note": "The simple everyday word. Maintain is more formal and suggests continuous effort." },
+      { "word": "preserve", "note": "To keep something safe from harm or change, especially old or natural things." },
+      { "word": "sustain", "note": "To make something continue for a long time: sustain economic growth." },
+      { "word": "repair", "note": "To fix something that is already broken. Maintenance is done before things break." }
+    ],
+    "lookalikes": [
+      { "word": "retain", "note": "To keep or continue to have something: retain staff, retain heat. It has the same -tain root (to hold), but the meaning is not the same." }
+    ],
+    "members": [
+      {
+        "word": "maintain",
+        "pos": "verb",
+        "role": "base",
+        "def": "To keep something at the same level or in good condition; also, to continue to say firmly that something is true.",
+        "bn": "বজায় রাখা; রক্ষণাবেক্ষণ করা; (জোর দিয়ে) দাবি করা",
+        "ipa": "/meɪnˈteɪn/",
+        "say": "mayn-TAYN",
+        "ex": {
+          "everyday": "I go to the gym three times a week to maintain my weight.",
+          "professional": "We must maintain high standards of customer service.",
+          "speaking": "I try to maintain close contact with my school friends, even though we live in different cities.",
+          "writing": "Critics maintain that building more roads only increases the number of cars."
+        },
+        "syn": ["keep", "preserve", "sustain", "look after", "insist"],
+        "ant": ["neglect", "abandon"],
+        "col": ["maintain a balance", "maintain standards", "maintain contact", "maintain a healthy lifestyle", "maintain order", "well maintained"],
+        "grammar": "Transitive verb. maintain + noun (maintain quality). maintain + that clause = say firmly that something is true (He maintains that he is innocent). The passive is common for buildings and machines: The roads are poorly maintained.",
+        "mistakes": "Do not say \"maintain the rules\". Say \"follow the rules\". Do not say \"maintain time\". Say \"be punctual\" or \"be on time\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "MAIN-TAIN comes from \"hand\" + \"hold\": keep holding it in your hand so that it does not fall.",
+        "formation": "From Old French maintenir, from Latin manu (by hand) + tenere (to hold).",
+        "affixes": [],
+        "forms": ["maintains", "maintained", "maintaining"]
+      },
+      {
+        "word": "maintenance",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The regular work of keeping something in good condition; also, the act of keeping something at the same level.",
+        "bn": "রক্ষণাবেক্ষণ",
+        "ipa": "/ˈmeɪntənəns/",
+        "say": "MAYN-tuh-nuns",
+        "ex": {
+          "everyday": "Old cars need a lot of maintenance.",
+          "professional": "The website will be closed for maintenance on Sunday night.",
+          "speaking": "I live in an old building, so maintenance is a constant problem; something always needs fixing.",
+          "writing": "Governments should spend more on the maintenance of existing roads before building new ones."
+        },
+        "syn": ["upkeep", "repairs", "servicing", "care"],
+        "ant": ["neglect"],
+        "col": ["regular maintenance", "maintenance costs", "maintenance work", "road maintenance", "low maintenance", "carry out maintenance"],
+        "grammar": "Uncountable noun. Patterns: the maintenance OF something; carry out / do maintenance; be closed FOR maintenance. As a modifier: maintenance staff, maintenance costs.",
+        "mistakes": "Spelling: maintain → maintenance (-ten-, not -tain-). Do not write \"maintainance\". There is no plural \"maintenances\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Spelling trick: mainTENance — there is a TEN in the middle, not a TAIN.",
+        "formation": "maintain (verb) + -ance → maintenance. The spelling changes from -tain- to -ten-.",
+        "affixes": ["-ance"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "participate",
+    "base": "participate",
+    "lists": ["awl", "oxford3000", "essential", "ielts", "leadership"],
+    "topics": ["education", "society", "government", "culture"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Participate is the action: to take part in an activity. Participation is the noun: the act of taking part. A participant is a person who takes part.",
+    "root": { "form": "pars + capere → participare", "origin": "Latin", "meaning": "to take a part" },
+    "usage": {
+      "basic": "All the students were part of the class discussion.",
+      "improved": "All the students participated in the class discussion.",
+      "target": "participated",
+      "why": "\"Participate in\" shows that the students were actively involved, not just present. It is the usual formal word in essays and reports.",
+      "avoid": "Do not use \"participate\" for simply being present or watching. \"I participated in the concert\" means you performed in it; if you only watched, say \"I went to the concert\" or \"I attended the concert\"."
+    },
+    "related": [
+      { "word": "take part", "note": "The everyday phrase with the same meaning: take part in a game." },
+      { "word": "join", "note": "To become a member of something or to come together with others: join a club. No \"in\" is needed." },
+      { "word": "attend", "note": "To be present at an event. You can attend without participating." }
+    ],
+    "lookalikes": [
+      { "word": "participle", "note": "A grammar term for verb forms such as \"broken\" or \"running\". It looks similar, but it is not about taking part." },
+      { "word": "anticipate", "note": "To expect something and prepare for it. The endings sound alike, but the meaning is different." }
+    ],
+    "members": [
+      {
+        "word": "participate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To take part in an activity or event together with other people.",
+        "bn": "অংশগ্রহণ করা, অংশ নেওয়া",
+        "ipa": "/pɑːrˈtɪsəpeɪt/",
+        "say": "par-TIS-uh-payt",
+        "ex": {
+          "everyday": "More than fifty children participated in the drawing competition.",
+          "professional": "All staff are encouraged to participate in the training program.",
+          "speaking": "At school I participated in debates, which really improved my confidence.",
+          "writing": "Citizens should be encouraged to participate actively in local decision-making."
+        },
+        "syn": ["take part", "join in", "engage", "be involved"],
+        "ant": ["withdraw", "opt out"],
+        "col": ["participate in", "actively participate", "participate fully", "participate in a discussion", "refuse to participate", "be invited to participate"],
+        "grammar": "Intransitive verb + IN: participate in something. It cannot take a direct object.",
+        "mistakes": "Do not say \"participate the event\" or \"participate to / at / on the event\". Say \"participate in the event\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "PART-icipate: you take a PART in it. Always follow it with IN.",
+        "formation": "From Latin pars (part) + capere (to take) + -ate (verb ending).",
+        "affixes": ["-ate"],
+        "forms": ["participates", "participated", "participating"]
+      },
+      {
+        "word": "participation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of taking part in an activity or event.",
+        "bn": "অংশগ্রহণ",
+        "ipa": "/pɑːrˌtɪsəˈpeɪʃən/",
+        "say": "par-tis-uh-PAY-shun",
+        "ex": {
+          "everyday": "Thank you all for your participation in today's cleanup.",
+          "professional": "Employee participation in decision-making improves motivation.",
+          "speaking": "My teacher always encouraged class participation, so I learned to speak up.",
+          "writing": "The participation of women in the workforce has risen sharply in recent decades."
+        },
+        "syn": ["involvement", "engagement", "contribution"],
+        "ant": ["absence", "withdrawal"],
+        "col": ["active participation", "public participation", "full participation", "encourage participation", "participation in sport", "participation rate"],
+        "grammar": "Uncountable noun. Patterns: participation IN something; the participation OF someone. Adjectives: active / full / public / voter participation.",
+        "mistakes": "Do not say \"participation to the event\". Say \"participation in the event\". There is no plural \"participations\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Certificates say \"Certificate of Participation\" — proof that you took part.",
+        "formation": "participate (verb) + -ion → participation. The final e is dropped.",
+        "affixes": ["-ion"],
+        "forms": []
+      },
+      {
+        "word": "participant",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who takes part in an activity or event.",
+        "bn": "অংশগ্রহণকারী",
+        "ipa": "/pɑːrˈtɪsəpənt/",
+        "say": "par-TIS-uh-punt",
+        "ex": {
+          "everyday": "Each participant received a T-shirt and a bottle of water.",
+          "professional": "The workshop is limited to twenty participants.",
+          "speaking": "I was the youngest participant in the marathon, so everyone cheered for me.",
+          "writing": "Participants in the study reported lower stress after reducing their screen time."
+        },
+        "syn": ["member", "contestant", "contributor"],
+        "ant": ["spectator", "observer"],
+        "col": ["an active participant", "participants in the study", "workshop participants", "a willing participant", "all participants"],
+        "grammar": "Countable noun for a person. Pattern: a participant IN something.",
+        "mistakes": "The person is a \"participant\", not a \"participator\". Say \"participants in the course\" rather than \"participants of the course\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "-ant is a person who does something: assistant, applicant, participant.",
+        "formation": "participate (verb) → particip- + -ant (a person who does something) → participant.",
+        "affixes": ["-ant"],
+        "forms": ["participants"]
+      }
+    ]
+  },
+  {
+    "id": "proceed",
+    "base": "proceed",
+    "lists": ["awl", "oxford5000", "ielts", "business", "healthcare"],
+    "topics": ["government", "healthcare", "crime", "employment"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Proceed is the action: to go forward or to continue. A procedure is the correct, fixed series of steps for doing something. Proceedings are a series of official events, especially legal action in a court. Proceeds are the money that \"comes forward\" from a sale or an event.",
+    "root": { "form": "pro- + cedere", "origin": "Latin", "meaning": "to go forward" },
+    "usage": {
+      "basic": "What is the right way to apply for a visa?",
+      "improved": "What is the procedure for applying for a visa?",
+      "target": "procedure",
+      "why": "\"Procedure\" means an official, fixed series of steps. It tells the listener that you want the correct order of actions, not just any way.",
+      "avoid": "Do not use \"proceed\" in casual talk where \"go\" or \"continue\" is natural: \"Let's proceed to the canteen\" sounds like an airport announcement. And do not use \"procedure\" for a personal habit — \"my procedure for making tea\" should be \"the way I make tea\"."
+    },
+    "related": [
+      { "word": "continue", "note": "The everyday word. Proceed is more formal and often means continuing after a stop or after getting permission." },
+      { "word": "process", "note": "A series of actions or natural changes that leads to a result. It comes from the same Latin verb, but it has its own family (process, processing, processor). A procedure is the official steps; a process is the whole activity." },
+      { "word": "method", "note": "A particular way of doing something." }
+    ],
+    "lookalikes": [
+      { "word": "precede", "note": "To come or happen BEFORE something. Pro- = forward, pre- = before. Compare: A short talk preceded the dinner; please proceed to the dining room." }
+    ],
+    "members": [
+      {
+        "word": "proceed",
+        "pos": "verb",
+        "role": "base",
+        "def": "To continue doing something, especially after a pause or after getting permission; also, to move forward in a particular direction.",
+        "bn": "এগিয়ে যাওয়া, অগ্রসর হওয়া; চালিয়ে যাওয়া",
+        "ipa": "/prəˈsiːd/",
+        "say": "pruh-SEED",
+        "ex": {
+          "everyday": "After a short tea break, we proceeded with the meeting.",
+          "professional": "We cannot proceed with the order until we receive payment.",
+          "speaking": "I wasn't sure how to proceed with my visa application, so I asked a friend who had already done it.",
+          "writing": "Before proceeding with large construction projects, governments should consult local residents."
+        },
+        "syn": ["continue", "go ahead", "carry on", "advance"],
+        "ant": ["stop", "halt", "retreat"],
+        "col": ["proceed with caution", "proceed with the plan", "proceed to the next step", "proceed to the gate", "how to proceed", "proceed as planned"],
+        "grammar": "Intransitive verb. proceed WITH something = continue it; proceed TO a place / the next stage = move on; proceed TO do something = do it next. It cannot take a direct object.",
+        "mistakes": "Do not say \"proceed the work\". Say \"proceed with the work\". Spelling: proceed has -ceed, but procedure has only one e in the middle.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "PRO = forward (progress, promote). Pro-ceed = go forward.",
+        "formation": "From Latin pro- (forward) + cedere (to go).",
+        "affixes": ["pro-"],
+        "forms": ["proceeds", "proceeded", "proceeding"]
+      },
+      {
+        "word": "procedure",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The usual or correct way of doing something, as a series of steps; also, a medical operation or treatment.",
+        "bn": "কার্যপ্রণালী, নির্ধারিত পদ্ধতি; চিকিৎসা-প্রক্রিয়া",
+        "ipa": "/prəˈsiːdʒər/",
+        "say": "pruh-SEE-jer",
+        "ex": {
+          "everyday": "The procedure for renewing a passport is quite simple now.",
+          "professional": "All employees must follow the safety procedures.",
+          "speaking": "The admission procedure at my university was complicated, with lots of forms to fill in.",
+          "writing": "Clear procedures for reporting corruption would increase public trust in government."
+        },
+        "syn": ["process", "method", "system", "routine", "protocol"],
+        "ant": [],
+        "col": ["follow a procedure", "standard procedure", "the correct procedure", "safety procedures", "medical procedure", "complaints procedure"],
+        "grammar": "Countable or uncountable noun. Pattern: the procedure FOR (doing) something. Verbs: follow, establish, simplify a procedure.",
+        "mistakes": "Spelling: write \"procedure\", not \"proceedure\" (one e in the middle). Preposition: say \"the procedure for applying\", not \"the procedure of applying\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "SOP = Standard Operating PROCEDURE: the fixed steps that everyone must follow.",
+        "formation": "proceed (verb) → proced- + -ure → procedure (noun). One e is dropped.",
+        "affixes": ["-ure"],
+        "forms": ["procedures"]
+      },
+      {
+        "word": "proceedings",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Legal action taken against someone in a court; also, a series of official or organized events, or the written record of them.",
+        "bn": "আইনি কার্যধারা, মামলার কার্যক্রম; (সভা বা অনুষ্ঠানের) কার্যক্রম",
+        "ipa": "/prəˈsiːdɪŋz/",
+        "say": "pruh-SEE-dingz",
+        "ex": {
+          "everyday": "The rain stopped for a while, and the wedding proceedings continued in the garden.",
+          "professional": "The company has started legal proceedings against its former supplier.",
+          "speaking": "I once watched court proceedings as part of a school visit, and it was fascinating.",
+          "writing": "Lengthy court proceedings discourage many victims from reporting crimes."
+        },
+        "syn": ["legal action", "lawsuit", "case", "events"],
+        "ant": [],
+        "col": ["legal proceedings", "court proceedings", "criminal proceedings", "divorce proceedings", "start proceedings against", "conference proceedings"],
+        "grammar": "Plural noun; it takes a plural verb (The proceedings were delayed). Patterns: proceedings AGAINST someone; proceedings FOR divorce; bring / start / begin proceedings.",
+        "mistakes": "Keep it plural: say \"Legal proceedings were started\", not \"A legal proceedings was started\". Do not confuse it with \"proceeds\" (money).",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "In court, the case \"proceeds\" step by step — all those steps together are the proceedings.",
+        "formation": "proceed (verb) + -ing + -s → proceedings (a noun that is normally plural).",
+        "affixes": ["-ing"],
+        "forms": []
+      },
+      {
+        "word": "proceeds",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The money that you get from selling something or from organizing an event.",
+        "bn": "(বিক্রি বা অনুষ্ঠান থেকে) প্রাপ্ত অর্থ, আয়",
+        "ipa": "/ˈproʊsiːdz/",
+        "say": "PROH-seedz",
+        "ex": {
+          "everyday": "All the proceeds from the school fair will go to the children's hospital.",
+          "professional": "The proceeds of the sale were used to pay off the company's debts.",
+          "speaking": "Last year my friends and I sold old books and gave the proceeds to a flood relief fund.",
+          "writing": "The proceeds from tourism should be invested in protecting local heritage sites."
+        },
+        "syn": ["income", "earnings", "revenue", "takings"],
+        "ant": [],
+        "col": ["proceeds from the sale", "the proceeds of crime", "donate the proceeds", "net proceeds", "the proceeds go to charity"],
+        "grammar": "Plural noun; it takes a plural verb (The proceeds go to charity). Patterns: the proceeds FROM / OF something.",
+        "mistakes": "The stress is on the first syllable: PROH-seedz (the verb form \"proceeds\" is pruh-SEEDZ). It has no singular: do not say \"a proceed\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "After a charity sale, money \"comes forward\" — that money is the proceeds.",
+        "formation": "From the verb proceed (to come forth), used as a plural noun: what comes forth from a sale.",
+        "affixes": [],
+        "forms": []
+      }
+    ]
+  }
+]

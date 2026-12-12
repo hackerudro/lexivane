@@ -1,0 +1,126 @@
+{
+  "batch": "03",
+  "reviewed": [
+    "nerve", "nurse", "pain", "poison", "pregnant", "sick", "symptom", "vaccine", "virus",
+    "breathe", "sleep", "tire", "hunger", "thirst", "weigh", "die", "live", "age", "abuse",
+    "alcohol", "smoke", "taste", "absorb", "atom", "cell", "explode", "freeze", "heat"
+  ],
+  "patches": [
+    {
+      "family": "poison",
+      "field": "lookalike:prison",
+      "old": "A building where criminals are kept. Only two letters are different, so check your spelling.",
+      "new": "A building where criminals are kept. Only one letter is different (r instead of the first o), so check your spelling.",
+      "category": "spelling",
+      "reason": "poison and prison differ in one letter only (o / r), not two."
+    },
+    {
+      "family": "sick",
+      "field": "lookalike:sink",
+      "old": "To go down under water, or the bowl in a kitchen. One extra letter.",
+      "new": "To go down under water, or the bowl in a kitchen. Only one letter is different: n instead of c.",
+      "category": "spelling",
+      "reason": "sick and sink both have four letters; one letter is replaced, none is added."
+    },
+    {
+      "family": "sick",
+      "word": "sickness",
+      "pos": "noun",
+      "field": "memory",
+      "old": "Think of the three travel problems: motion SICKNESS, sea SICKNESS, altitude SICKNESS.",
+      "new": "Think of the three travel problems: motion SICKNESS, seaSICKNESS (written as one word), altitude SICKNESS.",
+      "category": "spelling",
+      "reason": "The standard spelling is the single word seasickness, unlike the two-word phrases beside it."
+    },
+    {
+      "family": "vaccine",
+      "word": "vaccine",
+      "pos": "noun",
+      "field": "mistakes",
+      "old": "Do not say \"take a vaccine\" as you would say for tablets; say \"get\" or \"receive\" a vaccine. The stress is on the second part: vak-SEEN, not VAK-seen.",
+      "new": "Do not say \"take a vaccine\" as you would say for tablets; say \"get\" or \"receive\" a vaccine. Stress: American English says vak-SEEN; British English usually says VAK-seen. Both are correct.",
+      "category": "pronunciation",
+      "reason": "First-syllable stress (VAK-seen) is the standard British pronunciation, so calling it a mistake is wrong."
+    },
+    {
+      "family": "live",
+      "word": "alive",
+      "pos": "adjective",
+      "field": "formation",
+      "old": "a- (in the state of) + live → alive. Pronounced with the long i of life.",
+      "new": "a- (in the state of) + life → alive. The f became v, but the word keeps the long i of life.",
+      "category": "etymology",
+      "reason": "Alive was formed from the noun life (older 'on life'), not from the verb live, which is why it has the vowel of life."
+    },
+    {
+      "family": "smoke",
+      "field": "usage.why",
+      "old": "\"Non-smokers\" names a whole group of people in one word, where the basic sentence needs seven. Health writing uses it all the time.",
+      "new": "\"Non-smokers\" names a whole group of people in one word, where the basic sentence needs six. Health writing uses it all the time.",
+      "category": "other",
+      "reason": "The replaced phrase 'People who do not use cigarettes' has six words, not seven."
+    },
+    {
+      "family": "smoke",
+      "word": "smoking",
+      "pos": "noun",
+      "field": "def",
+      "old": "The habit or activity of smoking cigarettes.",
+      "new": "The habit or activity of breathing in smoke from cigarettes.",
+      "category": "definition",
+      "reason": "The definition was circular: it explained smoking with the word smoking itself."
+    }
+  ],
+  "flags": [
+    {
+      "family": "tire",
+      "word": "tiredness",
+      "pos": "noun",
+      "field": "ex.professional",
+      "category": "example",
+      "issue": "\"Driver tiredness is a factor in about one in five road accidents\" states an unverified statistic as fact. I would replace the figure with a neutral wording such as \"Driver tiredness is a factor in many serious road accidents.\""
+    },
+    {
+      "family": "heat",
+      "field": "usage.target",
+      "category": "other",
+      "issue": "The target \"heated\" is the past form of the verb heat in the improved sentence, but it is spelled the same as the family member heated (adjective, mainly 'angry'). If the app links the target to a member it will open the wrong entry; consider setting the target to \"heat\"."
+    },
+    {
+      "family": "smoke",
+      "field": "usage.avoid",
+      "category": "other",
+      "issue": "The note says the dirty gas from cars and factories is usually called \"fumes\" or \"exhaust\", but the noun's own ex.writing says \"Smoke from factories and vehicles is a major cause of air pollution\" and ex.speaking speaks of smoke from brick factories. Factory smoke is normal English; I would limit the note to car engines (\"exhaust fumes\") and change \"vehicles\" in ex.writing to something that burns fuel visibly, e.g. \"brick kilns\"."
+    },
+    {
+      "family": "vaccine",
+      "word": "vaccine",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "collocation",
+      "issue": "The note forbids \"take a vaccine\", but \"take the vaccine\" is widely used by native speakers. I would soften it to \"get or receive is more usual than take\" rather than call it an error."
+    },
+    {
+      "family": "nerve",
+      "field": "related:courage",
+      "category": "other",
+      "issue": "This note gives \"have the nerve to do something\" as the courage sense, while the mistakes note of nerve (noun) says \"He had the nerve to ask for money\" is a criticism meaning rude. Both senses exist, but the two notes read as a contradiction; I would illustrate the courage sense with \"It takes nerve to...\" or \"lose your nerve\" instead."
+    },
+    {
+      "family": "poison",
+      "word": "poisoning",
+      "pos": "noun",
+      "field": "syn",
+      "category": "other",
+      "issue": "\"contamination\" is not a real synonym of poisoning (the illness or the act); it names making something impure. I would remove it or replace it with \"intoxication\" (medical) and leave the list short."
+    },
+    {
+      "family": "thirst",
+      "word": "thirst",
+      "pos": "noun",
+      "field": "syn",
+      "category": "other",
+      "issue": "\"dryness\" is a weak synonym for thirst (it describes the mouth or the land, not the need to drink) and could mislead a learner; consider removing it and keeping \"craving; desire\" for the figurative sense."
+    }
+  ]
+}

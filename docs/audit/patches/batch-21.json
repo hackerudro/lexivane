@@ -1,0 +1,145 @@
+{
+  "batch": "21",
+  "reviewed": [
+    "confine",
+    "conflict",
+    "conform",
+    "consent",
+    "constant",
+    "constrain",
+    "contradict",
+    "controversy",
+    "convince",
+    "deviate",
+    "diminish",
+    "place",
+    "dispose",
+    "distort",
+    "accept",
+    "act",
+    "add",
+    "agree",
+    "allow",
+    "arrange",
+    "arrive",
+    "attract",
+    "avoid",
+    "behave",
+    "belong",
+    "care",
+    "celebrate",
+    "choose"
+  ],
+  "patches": [
+    {
+      "family": "conflict",
+      "word": "conflict",
+      "pos": "noun",
+      "field": "ex.everyday",
+      "old": "There is always some conflict between my brothers over the TV remote.",
+      "new": "The conflict between the two families began with an argument over land.",
+      "category": "example",
+      "reason": "The example uses conflict for a trivial family squabble, which the family's own usage.avoid note and the definition (a serious disagreement) say is too strong."
+    },
+    {
+      "family": "convince",
+      "word": "unconvincing",
+      "pos": "adjective",
+      "field": "bn",
+      "old": "অবিশ্বাস্য; দুর্বল যুক্তির",
+      "new": "অবিশ্বাসযোগ্য; দুর্বল যুক্তির",
+      "category": "translation",
+      "reason": "অবিশ্বাস্য normally means unbelievable or incredible (often as praise); the sense here is not credible, which is অবিশ্বাসযোগ্য."
+    },
+    {
+      "family": "dispose",
+      "word": "disposal",
+      "pos": "noun",
+      "field": "def",
+      "old": "The act of getting rid of something.",
+      "new": "The act of getting rid of something; also, in the phrase \"at your disposal\", the state of being available for you to use.",
+      "category": "definition",
+      "reason": "The professional example, a collocation and the grammar note all use \"at your disposal\", a sense the definition did not cover, so the example contradicted the definition."
+    },
+    {
+      "family": "attract",
+      "word": "attraction",
+      "pos": "noun",
+      "field": "ex.speaking",
+      "old": "The biggest tourist attraction in my country is its very long sea beach.",
+      "new": "The biggest tourist attraction in my country is its very long beach.",
+      "category": "example",
+      "reason": "\"Sea beach\" is a regional usage and not natural in standard English; the normal word is simply \"beach\"."
+    },
+    {
+      "family": "avoid",
+      "word": "avoidable",
+      "pos": "adjective",
+      "field": "def",
+      "old": "Able to be prevented; not necessary to suffer.",
+      "new": "Able to be prevented; not something that has to happen.",
+      "category": "definition",
+      "reason": "\"Not necessary to suffer\" is ungrammatical as a definition phrase and unclear to a learner."
+    },
+    {
+      "family": "care",
+      "field": "lookalike:career",
+      "old": "The jobs a person has during their working life. Say kuh-REER. One extra e, completely different word.",
+      "new": "The jobs a person has during their working life. Say kuh-REER. It looks like care + er, but it is a completely different word.",
+      "category": "spelling",
+      "reason": "Career is care plus the two letters \"er\", not care plus one extra e, so the spelling note was wrong."
+    },
+    {
+      "family": "celebrate",
+      "word": "celebrity",
+      "pos": "noun",
+      "field": "ex.everyday",
+      "old": "We saw a famous celebrity at the airport yesterday.",
+      "new": "We saw a celebrity at the airport yesterday.",
+      "category": "example",
+      "reason": "\"Famous celebrity\" is a tautology: the definition and the mistakes note already say a celebrity is a famous person."
+    }
+  ],
+  "flags": [
+    {
+      "family": "avoid",
+      "word": "avoidable",
+      "pos": "adjective",
+      "field": "member",
+      "category": "other",
+      "issue": "The level value is missing (shown as \"-\"). Every other member in the family has a CEFR level; I would assign one (B2 would match unavoidable) but level values are outside the scope of a patch."
+    },
+    {
+      "family": "add",
+      "word": "additionally",
+      "pos": "adverb",
+      "field": "col",
+      "category": "collocation",
+      "issue": "The list \"Additionally, + sentence; and, additionally,; additionally require\" contains sentence patterns rather than real collocations, and one item ends in a comma right before the list separator. I would move the patterns into the grammar note and either leave the list empty or keep only genuine partnerships, but I am not confident enough of frequent collocations for this linking adverb to write a replacement list."
+    },
+    {
+      "family": "convince",
+      "word": "convinced",
+      "pos": "adjective",
+      "field": "mistakes",
+      "category": "grammar",
+      "issue": "The note says \"convinced about\" is not correct. \"Convinced of\" and \"convinced that\" are the standard patterns, but \"not convinced about something\" is common in informal British English, so calling it a mistake is too strong. I would soften it to \"prefer convinced of or convinced that\"."
+    },
+    {
+      "family": "constant",
+      "word": "constant",
+      "pos": "adjective",
+      "field": "grammar",
+      "category": "grammar",
+      "issue": "The grammar note places meaning 1 (all the time) only before a noun, while the mistakes note of the same member gives \"The noise is constant\" as the correct form. Not strictly wrong, but the two notes read as inconsistent; I would add \"usually\" before \"before a noun\"."
+    },
+    {
+      "family": "avoid",
+      "word": "avoidance",
+      "pos": "noun",
+      "field": "syn",
+      "category": "other",
+      "issue": "\"evasion\" is listed as a synonym while the mistakes note of the same member stresses that tax avoidance is not the same as tax evasion. Acceptable as a general synonym, but a learner may find it contradictory; consider replacing it with \"shunning\" or removing it."
+    }
+  ]
+}

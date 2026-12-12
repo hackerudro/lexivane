@@ -1,0 +1,109 @@
+{
+  "batch": "15",
+  "reviewed": [
+    "compensate",
+    "estimate",
+    "agriculture",
+    "ecology",
+    "energy",
+    "nature",
+    "extinct",
+    "threat",
+    "danger",
+    "survive",
+    "renew",
+    "waste",
+    "contaminate",
+    "preserve",
+    "legal",
+    "justice",
+    "punish",
+    "offend",
+    "violent",
+    "secure",
+    "nation",
+    "citizen",
+    "poor",
+    "discriminate",
+    "free",
+    "elect",
+    "authority",
+    "infect"
+  ],
+  "patches": [
+    {
+      "family": "punish",
+      "field": "lookalike:publish",
+      "old": "To print a book or put information where the public can read it. One letter different, a completely different meaning.",
+      "new": "To print a book or put information where the public can read it. It looks and sounds similar, but the meaning is completely different.",
+      "category": "other",
+      "reason": "\"Punish\" (6 letters) and \"publish\" (7 letters) do not differ by one letter, so the claim is false."
+    },
+    {
+      "family": "nation",
+      "word": "nationalism",
+      "pos": "noun",
+      "field": "memory",
+      "old": "-ism is a belief or movement: socialism, tourism, nationalism.",
+      "new": "-ism is a belief or movement: socialism, capitalism, nationalism.",
+      "category": "other",
+      "reason": "Tourism is an activity or industry, not a belief or movement, so it is a wrong example of this meaning of -ism."
+    }
+  ],
+  "flags": [
+    {
+      "family": "nation",
+      "word": "nationality",
+      "pos": "noun",
+      "field": "ex.speaking",
+      "category": "example",
+      "issue": "\"My classmates come from many different nationalities\" is a weak collocation (people come from countries; they are OF a nationality). Suggest: \"My classmates are of many different nationalities, so I learn a lot about other cultures.\""
+    },
+    {
+      "family": "violent",
+      "word": "nonviolent",
+      "pos": "adjective",
+      "field": "ex.speaking",
+      "category": "example",
+      "issue": "The example names a real person (\"leaders like Gandhi\"), and the memory note does too. If the house style forbids named real people in examples, use: \"I admire leaders who chose nonviolent protest to change society.\""
+    },
+    {
+      "family": "legal",
+      "word": "legalize",
+      "pos": "verb",
+      "field": "mistakes",
+      "category": "definition",
+      "issue": "The note says a document is never \"legalized\", only \"certified\" or \"approved\". In official English, documents ARE legalized (legalization/attestation by a ministry or embassy for use abroad), which is very relevant to learners applying overseas. Suggest rewording: a person cannot legalize a document themselves; they have it legalized (or attested) by the authorities."
+    },
+    {
+      "family": "waste",
+      "word": "waste",
+      "pos": "verb",
+      "field": "ex.writing",
+      "category": "example",
+      "issue": "\"Rich countries waste almost a third of the food they produce\" states an unverified statistic as fact. Safer: \"Rich countries waste a large share of the food they produce.\""
+    },
+    {
+      "family": "waste",
+      "field": "lookalike:vast",
+      "category": "etymology",
+      "issue": "\"Vast\" is listed as a mere lookalike, but it comes from the same Latin vastus that the family gives as its root. Other notes in the sheet say so in such cases (esteem, extinguish, author); consider adding \"It comes from the same Latin word, but today it means very large.\""
+    },
+    {
+      "family": "justice",
+      "word": "just",
+      "pos": "adjective",
+      "field": "member",
+      "category": "derivation",
+      "issue": "\"just\" is labelled role=derived, but morphologically it is the base of the family (justice = just + -ice, as the entry's own formation note says). It is a genuine member; only the role label is questionable."
+    },
+    {
+      "family": "infect",
+      "word": "disinfectant",
+      "pos": "noun",
+      "field": "def",
+      "category": "definition",
+      "issue": "Minor internal inconsistency: the definition says it kills germs on \"surfaces, tools or skin\", while the mistakes note says disinfectant is for things and surfaces and the skin product is \"antiseptic\" (which is also listed as a synonym). Consider dropping \"or skin\" from the definition or softening the note."
+    }
+  ]
+}

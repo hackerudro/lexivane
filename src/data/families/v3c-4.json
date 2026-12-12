@@ -1,0 +1,1054 @@
+[
+ {
+  "id": "story",
+  "base": "story",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday"
+  ],
+  "topics": [
+   "literature",
+   "culture",
+   "education"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "A story is a description of events, real or imagined, that someone tells or writes. A storyteller is a person who tells or writes stories. Storytelling is the activity or skill of telling stories.",
+  "root": {
+   "form": "historia",
+   "origin": "Latin, from Greek",
+   "meaning": "an account of events: the same old word also gave English \"history\""
+  },
+  "usage": {
+   "basic": "My grandfather is very good at telling us about things that happened, and we love to listen.",
+   "improved": "My grandfather is a wonderful storyteller.",
+   "target": "storyteller",
+   "why": "\"Storyteller\" puts the whole idea into one noun: a person who can turn events into something people enjoy hearing. The sentence becomes shorter and warmer.",
+   "avoid": "Do not use \"story\" for a serious report that you believe. \"The witness told a story about the accident\" can suggest that you doubt it, because \"a story\" may also mean something invented. Say \"gave an account of the accident\"."
+  },
+  "related": [
+   {
+    "word": "tale",
+    "note": "A story, usually an old or imaginative one: a fairy tale, a folk tale. It sounds more literary than story."
+   },
+   {
+    "word": "narrative",
+    "note": "A formal word for a story or for the way a story is told. Common in essays about books and films."
+   },
+   {
+    "word": "plot",
+    "note": "The chain of events in a story. The story is the whole thing; the plot is what happens in it."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "history",
+    "note": "The study or record of real events in the past. A story may be invented; history should be true."
+   },
+   {
+    "word": "storey",
+    "note": "The British spelling for one level of a building (a three-storey house). American English writes this word as story too, so the meaning comes from the sentence."
+   }
+  ],
+  "members": [
+   {
+    "word": "story",
+    "pos": "noun",
+    "role": "base",
+    "def": "A description of events and people, real or imagined, that is told or written to interest or entertain others.",
+    "bn": "গল্প; কাহিনি",
+    "ipa": "/ˈstɔri/",
+    "say": "STOR-ee",
+    "ex": {
+     "everyday": "My little sister wants a bedtime story every night.",
+     "professional": "Our manager opened the meeting with a short story about a customer who came back after ten years.",
+     "speaking": "When I was a child, my grandmother told me stories about village life, and I still remember them.",
+     "writing": "Traditional stories often carry the values of a community from one generation to the next."
+    },
+    "syn": [
+     "tale",
+     "narrative",
+     "account"
+    ],
+    "ant": [],
+    "col": [
+     "tell a story",
+     "a short story",
+     "a true story",
+     "a bedtime story",
+     "a love story",
+     "the story of her life"
+    ],
+    "grammar": "Countable noun: a story, two stories. The verb is tell: tell a story, tell somebody a story. A story about something (a story about a lost dog) or the story of something (the story of his life).",
+    "mistakes": "Say \"tell a story\", not \"say a story\" or \"speak a story\". The plural changes y to ies: stories, not \"storys\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "hiSTORY has STORY inside it. History is the true story of the past, and both words come from the same old word.",
+    "formation": "From Latin historia, through Old French. It is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "stories"
+    ],
+    "senses": [
+     {
+      "id": "story|noun#2",
+      "def": "A report of an event in a newspaper, on television or online.",
+      "bn": "সংবাদ প্রতিবেদন; খবর",
+      "ex": "The story about the flood was on the front page."
+     }
+    ]
+   },
+   {
+    "word": "storyteller",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who tells or writes stories, especially someone who does it well.",
+    "bn": "গল্পকথক; গল্প বলিয়ে",
+    "ipa": "/ˈstɔriˌtɛlər/",
+    "say": "STOR-ee-tel-er",
+    "ex": {
+     "everyday": "My uncle is the best storyteller in our family; nobody leaves the table while he is talking.",
+     "professional": "A good presenter is also a storyteller who turns numbers into something people remember.",
+     "speaking": "I'm not a natural storyteller, so I usually keep my anecdotes short.",
+     "writing": "In communities without a written language, storytellers often served as the keepers of local history."
+    },
+    "syn": [
+     "narrator"
+    ],
+    "ant": [],
+    "col": [
+     "a gifted storyteller",
+     "a natural storyteller",
+     "a born storyteller",
+     "a great storyteller",
+     "a master storyteller"
+    ],
+    "grammar": "Countable noun for a person: a storyteller, two storytellers. It usually comes with an adjective that says how good the person is: a wonderful storyteller.",
+    "mistakes": "Write it as one word: storyteller. \"Story teller\" as two words is not the normal spelling. Do not make up \"story sayer\"; the verb with story is tell, so the person is a storyteller.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "story + teller: the person who TELLS the STORY.",
+    "formation": "story (noun) + teller (a person who tells) → storyteller (noun, a person). A compound written as one word.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "storytellers"
+    ]
+   },
+   {
+    "word": "storytelling",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The activity or skill of telling stories.",
+    "bn": "গল্প বলা; গল্পকথন",
+    "ipa": "/ˈstɔriˌtɛlɪŋ/",
+    "say": "STOR-ee-tel-ing",
+    "ex": {
+     "everyday": "Storytelling was our main evening entertainment whenever the electricity went out.",
+     "professional": "The marketing team uses storytelling to show what the product does for real customers.",
+     "speaking": "I think storytelling is a great way to teach children, because they remember a story longer than a rule.",
+     "writing": "Oral storytelling remains an important means of preserving cultural memory in many rural communities."
+    },
+    "syn": [
+     "narration"
+    ],
+    "ant": [],
+    "col": [
+     "the art of storytelling",
+     "oral storytelling",
+     "a storytelling tradition",
+     "storytelling skills",
+     "visual storytelling",
+     "a storytelling session"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". It is often used before another noun: storytelling skills, a storytelling session.",
+    "mistakes": "Storytelling is uncountable. Say \"Storytelling is an old art\", not \"A storytelling is an old art\". For one event, say \"a storytelling session\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A storyteller does storytelling: the person ends in -er, the activity ends in -ing.",
+    "formation": "story (noun) + telling (the act of telling) → storytelling (noun). A compound written as one word.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "novel",
+  "base": "novel",
+  "lists": [
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "literature",
+   "culture"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A novel is a long written story about imagined people and events, usually a whole book. A novelist is a person who writes novels. A novella is a story that is longer than a short story but shorter than a novel.",
+  "root": {
+   "form": "novella",
+   "origin": "Italian, from Latin novus (new)",
+   "meaning": "a new story"
+  },
+  "usage": {
+   "basic": "I am reading a long story book about a family in a small town.",
+   "improved": "I am reading a novel about a family in a small town.",
+   "target": "novel",
+   "why": "\"Novel\" is the exact word for a long, book-length story about imagined people. \"Story book\" makes people think of a picture book for small children.",
+   "avoid": "Do not call every book a novel. A novel is an invented story, so a textbook, a biography, a travel guide or a collection of poems is not a novel. Say \"book\" when you are not sure."
+  },
+  "related": [
+   {
+    "word": "fiction",
+    "note": "Stories about imagined people and events, as a kind of writing. A novel is one form of fiction."
+   },
+   {
+    "word": "biography",
+    "note": "The true story of a real person's life, written by someone else. It is not a novel, because it is not invented."
+   },
+   {
+    "word": "plot",
+    "note": "The chain of events in a novel, film or play."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "novelty",
+    "note": "The quality of being new and unusual, or a small new and amusing object. It belongs with the adjective novel (new and different: a novel idea), which is a different sense from the noun novel (a book)."
+   }
+  ],
+  "members": [
+   {
+    "word": "novel",
+    "pos": "noun",
+    "role": "base",
+    "def": "A long written story about imagined people and events, usually published as a book.",
+    "bn": "উপন্যাস",
+    "ipa": "/ˈnɑvəl/",
+    "say": "NAH-vul",
+    "ex": {
+     "everyday": "I bought a detective novel to read on the train.",
+     "professional": "The publisher plans to release her second novel in the spring.",
+     "speaking": "I usually read novels before bed because they help me forget about work.",
+     "writing": "Historical novels can give readers a vivid sense of how ordinary people lived in the past."
+    },
+    "syn": [
+     "work of fiction"
+    ],
+    "ant": [],
+    "col": [
+     "read a novel",
+     "write a novel",
+     "a historical novel",
+     "a detective novel",
+     "a best-selling novel",
+     "a novel about family life"
+    ],
+    "grammar": "Countable noun: a novel, two novels. A novel by a writer, a novel about a subject. The same spelling is also an adjective with a different meaning, \"new and unusual\" (a novel idea); that sense is not part of this family.",
+    "mistakes": "A novel is invented. Do not call a textbook or a true life story a novel: say \"a book\", \"a textbook\" or \"a biography\". A short invented story is \"a short story\", not \"a short novel\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "The word first meant a NEW story (Latin novus = new). Every novel takes you into a new world.",
+    "formation": "From Italian novella (a new story), which comes from Latin novus (new). It is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "novels"
+    ]
+   },
+   {
+    "word": "novelist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who writes novels.",
+    "bn": "ঔপন্যাসিক",
+    "ipa": "/ˈnɑvəlɪst/",
+    "say": "NAH-vuh-list",
+    "ex": {
+     "everyday": "My cousin dreams of becoming a novelist, so she writes for an hour every morning.",
+     "professional": "The book festival has invited three novelists to talk about their latest work.",
+     "speaking": "If I could meet any novelist, I'd ask how they keep track of so many characters.",
+     "writing": "A skilled novelist can make readers care deeply about people who never existed."
+    },
+    "syn": [
+     "writer",
+     "author"
+    ],
+    "ant": [],
+    "col": [
+     "a best-selling novelist",
+     "a first-time novelist",
+     "a crime novelist",
+     "a famous novelist",
+     "an aspiring novelist"
+    ],
+    "grammar": "Countable noun for a person: a novelist, two novelists. Often with a word for the kind of novel: a crime novelist, a historical novelist.",
+    "mistakes": "A novelist writes novels. A person who writes poems is a poet and a person who writes plays is a playwright, so do not use novelist for every kind of writer. Spelling: one l, novelist.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ist is a person who does or makes something: artist, pianist, novelist.",
+    "formation": "novel (noun) + -ist (a person who does or makes something) → novelist (noun, a person).",
+    "affixes": [
+     "-ist"
+    ],
+    "forms": [
+     "novelists"
+    ]
+   },
+   {
+    "word": "novella",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A written story that is longer than a short story but shorter than a novel.",
+    "bn": "উপন্যাসিকা; বড়গল্প",
+    "ipa": "/noʊˈvɛlə/",
+    "say": "noh-VEL-uh",
+    "ex": {
+     "everyday": "The novella was so short that I finished it in one afternoon.",
+     "professional": "The editor suggested publishing the three novellas together in one book.",
+     "speaking": "I prefer novellas when I'm busy, because I can finish one over a weekend.",
+     "writing": "The novella allows a writer to develop a single idea in more depth than a short story permits."
+    },
+    "syn": [
+     "short novel"
+    ],
+    "ant": [],
+    "col": [
+     "write a novella",
+     "a short novella",
+     "a collection of novellas",
+     "a novella about a journey"
+    ],
+    "grammar": "Countable noun: a novella, two novellas. It is a word from the study of literature; in everyday talk many people simply say \"a short novel\".",
+    "mistakes": "The stress is not the same as in novel. Say noh-VEL-uh, with the stress on the second syllable, not \"NAH-vel-uh\". Also, a novella is an invented story, so do not use the word for any thin book.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "A novella is a little novel. The Italian ending -a makes the word look and sound lighter than novel.",
+    "formation": "novella (noun) is the Italian word that novel (noun) comes from. English borrowed it again later, unchanged, as the name for a short novel.",
+    "affixes": [],
+    "forms": [
+     "novellas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hero",
+  "base": "hero",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "literature",
+   "culture",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A hero is a person who is admired for doing something very brave or good, or the main character in a story. A heroine is a female hero. Heroic describes very brave people and actions. Heroism is the quality of great courage. Heroically is the adverb: in a very brave way.",
+  "root": {
+   "form": "heros",
+   "origin": "Greek",
+   "meaning": "a man of great strength and courage, often half god in the old stories"
+  },
+  "usage": {
+   "basic": "The neighbors tried very hard and very bravely to put out the fire.",
+   "improved": "The neighbors made a heroic effort to put out the fire.",
+   "target": "heroic",
+   "why": "\"Heroic\" says in one word that the effort was both very brave and very great, and that people admire it. \"A heroic effort\" is a natural word pair.",
+   "avoid": "Do not use \"heroic\" for small, ordinary help. \"It was heroic of you to lend me a pen\" sounds like a joke; say \"kind\". Keep the word for real danger or very great effort."
+  },
+  "related": [
+   {
+    "word": "courage",
+    "note": "The ability to do something dangerous or difficult without letting fear stop you. A hero shows courage."
+   },
+   {
+    "word": "protagonist",
+    "note": "The main character in a story. It is the neutral word used in the study of literature; the protagonist does not have to be brave or good."
+   },
+   {
+    "word": "villain",
+    "note": "The bad character in a story, the enemy of the hero."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "heroin",
+    "note": "A very dangerous illegal drug. It sounds the same as heroine (a female hero), so the final e matters a great deal."
+   }
+  ],
+  "members": [
+   {
+    "word": "hero",
+    "pos": "noun",
+    "role": "base",
+    "def": "A person who is admired for doing something very brave or good; in a story, the main character.",
+    "bn": "বীর; নায়ক",
+    "ipa": "/ˈhɪroʊ/",
+    "say": "HEER-oh",
+    "ex": {
+     "everyday": "The boy who pulled his friend out of the river became a local hero.",
+     "professional": "The nurses who worked through the flood were treated as heroes by the whole hospital.",
+     "speaking": "My childhood hero was my elder brother, because he seemed to be afraid of nothing.",
+     "writing": "The hero of a traditional tale usually faces a series of tests before reaching his goal."
+    },
+    "syn": [
+     "champion",
+     "idol",
+     "protagonist"
+    ],
+    "ant": [
+     "villain",
+     "coward"
+    ],
+    "col": [
+     "a national hero",
+     "a local hero",
+     "a war hero",
+     "a childhood hero",
+     "the hero of the story",
+     "an unsung hero"
+    ],
+    "grammar": "Countable noun. The plural adds -es: heroes. The hero of a story, film or novel. Today hero is used for both men and women; heroine is only for a woman or girl.",
+    "mistakes": "The plural is heroes, not \"heros\". Remember also that the hero of a story is simply its main character, who is not always brave or good.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "H-E-R-O: He Rescues Others.",
+    "formation": "From Greek heros, through Latin. It is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "heroes"
+    ]
+   },
+   {
+    "word": "heroine",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A woman or girl who is admired for doing something very brave or good; in a story, the main female character.",
+    "bn": "বীর নারী; নায়িকা",
+    "ipa": "/ˈhɛroʊɪn/",
+    "say": "HEH-roh-in",
+    "ex": {
+     "everyday": "My grandmother is the heroine of our family; she raised five children alone.",
+     "professional": "The film's heroine is a young engineer who refuses to give up on her design.",
+     "speaking": "As a girl, I loved books with a strong heroine who solved her own problems.",
+     "writing": "In many older novels, the heroine must choose between love and financial security."
+    },
+    "syn": [
+     "female hero",
+     "protagonist"
+    ],
+    "ant": [
+     "villain"
+    ],
+    "col": [
+     "the heroine of the novel",
+     "a tragic heroine",
+     "a romantic heroine",
+     "a national heroine",
+     "a strong heroine"
+    ],
+    "grammar": "Countable noun, only for a woman or girl. Many people now call a brave woman a hero; heroine stays common for the main female character of a book or film.",
+    "mistakes": "Never drop the final e. Heroin, without e, is a dangerous illegal drug. Notice the sound too: heroine begins with HEH, not with HEER as in hero.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "hero + ine. The final E is for \"shE\".",
+    "formation": "hero (noun) + -ine (an ending for a female) → heroine (noun). The first vowel sound changes: HEER-oh but HEH-roh-in.",
+    "affixes": [
+     "-ine"
+    ],
+    "forms": [
+     "heroines"
+    ]
+   },
+   {
+    "word": "heroic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very brave, or showing very great effort, in a way that people admire.",
+    "bn": "বীরোচিত; বীরত্বপূর্ণ",
+    "ipa": "/hɪˈroʊɪk/",
+    "say": "hih-ROH-ik",
+    "ex": {
+     "everyday": "It was heroic of the bus driver to run back into the smoke for the last passenger.",
+     "professional": "The support team made a heroic effort to restore the system before the morning shift.",
+     "speaking": "I don't think I'm a heroic person, but I'd like to believe I would help in an emergency.",
+     "writing": "Societies tend to remember heroic acts in wartime while forgetting the quiet courage of everyday life."
+    },
+    "syn": [
+     "brave",
+     "courageous",
+     "bold"
+    ],
+    "ant": [
+     "cowardly"
+    ],
+    "col": [
+     "a heroic effort",
+     "a heroic act",
+     "a heroic rescue",
+     "a heroic figure",
+     "a heroic struggle",
+     "heroic deeds"
+    ],
+    "grammar": "Adjective, before a noun (a heroic rescue) or after be (She was heroic). Pattern: it was heroic of somebody to do something.",
+    "mistakes": "The stress moves: HEER-oh, but hih-ROH-ik. Hero is a noun, so say \"a heroic act\", not \"a hero act\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "hero + ic = like a hero. A heroic act is what a hero would do.",
+    "formation": "hero (noun) + -ic → heroic (adjective). The stress moves to the second syllable.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "heroism",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Very great courage.",
+    "bn": "বীরত্ব",
+    "ipa": "/ˈhɛroʊˌɪzəm/",
+    "say": "HEH-roh-iz-um",
+    "ex": {
+     "everyday": "Everyone in the village still talks about the heroism of the fisherman who saved four children.",
+     "professional": "The award recognizes the heroism of staff who stayed to help patients during the storm.",
+     "speaking": "For me, real heroism is doing the right thing when nobody is watching.",
+     "writing": "Acts of heroism by ordinary citizens often receive less attention than those of soldiers."
+    },
+    "syn": [
+     "courage",
+     "bravery",
+     "valor"
+    ],
+    "ant": [
+     "cowardice"
+    ],
+    "col": [
+     "an act of heroism",
+     "great heroism",
+     "quiet heroism",
+     "everyday heroism",
+     "show heroism"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". The heroism of somebody. For one brave action, say \"an act of heroism\".",
+    "mistakes": "Heroism is uncountable. Say \"an act of heroism\", not \"a heroism\" or \"heroisms\". It begins with HEH, like heroine, not with HEER.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ism can name a quality as well as a belief. Heroism is the quality a hero has.",
+    "formation": "hero (noun) + -ism → heroism (noun).",
+    "affixes": [
+     "-ism"
+    ],
+    "forms": []
+   },
+   {
+    "word": "heroically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a very brave way, or with very great effort.",
+    "bn": "বীরের মতো; বীরত্বের সঙ্গে",
+    "ipa": "/hɪˈroʊɪkli/",
+    "say": "hih-ROH-ik-lee",
+    "ex": {
+     "everyday": "The dog heroically barked until the family woke up and saw the smoke.",
+     "professional": "The engineers worked heroically through the night to reopen the bridge.",
+     "speaking": "My mother heroically managed a full-time job and three children, and I never heard her complain.",
+     "writing": "Volunteers struggled heroically to protect the village, yet the flood defenses were simply inadequate."
+    },
+    "syn": [
+     "bravely",
+     "courageously"
+    ],
+    "ant": [],
+    "col": [
+     "fight heroically",
+     "struggle heroically",
+     "work heroically",
+     "try heroically",
+     "battle heroically"
+    ],
+    "grammar": "Adverb. It comes before the main verb (she heroically managed) or after the verb (they fought heroically).",
+    "mistakes": "Spelling: heroic + -ally = heroically. Do not write \"heroicly\". The ending is said -ik-lee.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "heroic + ally. A hero's ally fights heroically at the hero's side.",
+    "formation": "heroic (adjective) + -ally → heroically (adverb). Adjectives that end in -ic take -ally.",
+    "affixes": [
+     "-ic",
+     "-ally"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "magic",
+  "base": "magic",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "literature",
+   "culture"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Magic is the noun: a secret power that makes impossible things happen in stories, or the tricks a performer does. Magical is the adjective: connected with magic, or wonderful in a special way. Magically is the adverb: by magic or as if by magic. A magician is a person who performs magic tricks, or a person with magic powers in a story.",
+  "root": {
+   "form": "magike",
+   "origin": "Greek, through Latin and Old French",
+   "meaning": "the art of the magi, wise men of old Persia who were believed to have secret powers"
+  },
+  "usage": {
+   "basic": "The evening by the river was very, very nice and special.",
+   "improved": "The evening by the river was magical.",
+   "target": "magical",
+   "why": "\"Magical\" replaces a weak chain of words with one strong adjective. It says the evening felt wonderful in a way that was almost unreal, like something from a story.",
+   "avoid": "Do not use \"magical\" in a formal report for something that is simply good. \"The new software gave magical results\" sounds like an advertisement; write \"excellent results\"."
+  },
+  "related": [
+   {
+    "word": "spell",
+    "note": "Words that are believed to have magic power: to cast a spell on somebody."
+   },
+   {
+    "word": "wizard",
+    "note": "A man with magic powers in stories. A magician may be a real performer; a wizard belongs to stories."
+   },
+   {
+    "word": "illusion",
+    "note": "Something that seems real but is not. A stage magician creates illusions."
+   }
+  ],
+  "members": [
+   {
+    "word": "magic",
+    "pos": "noun",
+    "role": "base",
+    "def": "A secret power that seems to make impossible things happen, as in stories; also clever tricks done to entertain people.",
+    "bn": "জাদু; ইন্দ্রজাল",
+    "ipa": "/ˈmædʒɪk/",
+    "say": "MAJ-ik",
+    "ex": {
+     "everyday": "The children watched with open mouths as their uncle did magic with a coin.",
+     "professional": "There is no magic in good customer service; it comes from training and patience.",
+     "speaking": "I loved stories about magic when I was young, especially ones with talking animals.",
+     "writing": "Tales of magic appear in the folklore of almost every culture."
+    },
+    "syn": [
+     "sorcery",
+     "wizardry",
+     "enchantment"
+    ],
+    "ant": [],
+    "col": [
+     "do magic",
+     "a magic trick",
+     "a magic wand",
+     "as if by magic",
+     "work like magic",
+     "black magic"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Do magic, perform magic, believe in magic. It is very often used before another noun: a magic trick, a magic wand, a magic carpet. For \"wonderful\", the usual adjective is magical: a magical evening.",
+    "mistakes": "Do not say \"a magic\" or \"magics\". Say \"He showed us a magic trick\" or \"He did some magic\", not \"He showed us a magic\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "The Magi were wise men of old Persia, and people believed they had secret powers. MAGI + C = MAGIC.",
+    "formation": "From Greek magike (the art of the magi), through Latin and Old French. It is the base word of the family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "magical",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with magic or seeming to use magic; also wonderful and exciting in a special way.",
+    "bn": "জাদুকরি; জাদুময়; মায়াবী",
+    "ipa": "/ˈmædʒɪkəl/",
+    "say": "MAJ-ih-kul",
+    "ex": {
+     "everyday": "The garden looked magical with hundreds of small lights in the trees.",
+     "professional": "The hotel promises its guests a magical view of the mountains at sunrise.",
+     "speaking": "My first trip to the sea was a magical experience, and I can still picture the waves.",
+     "writing": "Children's literature often places ordinary characters in a magical world in order to explore real fears."
+    },
+    "syn": [
+     "enchanting",
+     "wonderful",
+     "supernatural"
+    ],
+    "ant": [
+     "ordinary"
+    ],
+    "col": [
+     "a magical world",
+     "magical powers",
+     "a magical experience",
+     "a magical moment",
+     "a magical place",
+     "a magical evening"
+    ],
+    "grammar": "Adjective, before a noun (a magical place) or after be (The night was magical). Fixed pairs for objects that do magic keep the short form: a magic wand, a magic trick. Magical is the usual choice for a wonderful feeling.",
+    "mistakes": "For a wonderful feeling, careful writers choose magical: \"a magical evening\". The fixed pairs keep magic: \"a magic trick\", \"a magic wand\"; \"a magical trick\" is unusual.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "magic + al. A magicAL moment feels unreAL, as if magic made it.",
+    "formation": "magic (noun) + -al → magical (adjective).",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "magically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "By magic or as if by magic; in a surprising way that seems to need no effort.",
+    "bn": "জাদুর মতো; জাদুবলে",
+    "ipa": "/ˈmædʒɪkli/",
+    "say": "MAJ-ik-lee",
+    "ex": {
+     "everyday": "I cleaned the kitchen, and an hour later the dirty plates had magically returned.",
+     "professional": "Problems with the schedule will not magically disappear; someone has to fix them.",
+     "speaking": "I used to hope my English would magically improve, but in the end only daily practice worked.",
+     "writing": "Poverty will not magically vanish as a result of economic growth alone."
+    },
+    "syn": [
+     "miraculously",
+     "mysteriously"
+    ],
+    "ant": [],
+    "col": [
+     "magically appear",
+     "magically disappear",
+     "magically transform",
+     "magically vanish",
+     "magically solve a problem"
+    ],
+    "grammar": "Adverb, usually before the main verb. Very common in the negative (will not magically disappear) to say that something needs real work.",
+    "mistakes": "Spelling: magical + -ly = magically, with -ally at the end. Do not write \"magicly\". It is said in three syllables: MAJ-ik-lee.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "\"Homework does not magically do itself.\" Remember the word in a negative sentence, where it is used most.",
+    "formation": "magical (adjective) + -ly → magically (adverb).",
+    "affixes": [
+     "-al",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "magician",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who performs magic tricks to entertain people; in stories, a person who has magic powers.",
+    "bn": "জাদুকর",
+    "ipa": "/məˈdʒɪʃən/",
+    "say": "muh-JISH-un",
+    "ex": {
+     "everyday": "We hired a magician for my nephew's birthday party.",
+     "professional": "The event organizer booked a magician to entertain the guests during dinner.",
+     "speaking": "I once saw a street magician make a coin disappear right in front of me, and I still don't know how he did it.",
+     "writing": "In folk tales, the magician is frequently a figure who tests the hero's courage and honesty."
+    },
+    "syn": [
+     "conjurer",
+     "illusionist",
+     "wizard"
+    ],
+    "ant": [],
+    "col": [
+     "a stage magician",
+     "a street magician",
+     "a famous magician",
+     "a skilled magician",
+     "hire a magician"
+    ],
+    "grammar": "Countable noun for a person: a magician, two magicians. It is used both for a real performer and for a figure with magic powers in stories.",
+    "mistakes": "The stress and the sound of c both change: MAJ-ik, but muh-JISH-un. Do not say \"MAJ-ik-an\". The person is a magician, not a \"magic man\" or \"magicer\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "music → musician, magic → magician. Both people perform, and both words are said with \"shun\" at the end.",
+    "formation": "magic (noun) + -ian (a person who does something) → magician (noun, a person). The stress moves to the second syllable and c is said as \"sh\".",
+    "affixes": [
+     "-ian"
+    ],
+    "forms": [
+     "magicians"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "humor",
+  "base": "humor",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "literature",
+   "culture",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Humor is the noun: the quality that makes something funny, or the ability to see what is funny. Humorous is the adjective: funny and entertaining. Humorously is the adverb: in a funny way. Humorless is the negative adjective: with no humor at all, too serious. A humorist is a person whose work is funny writing or speaking.",
+  "root": {
+   "form": "humor (umor)",
+   "origin": "Latin",
+   "meaning": "liquid. Old medicine taught that four liquids in the body controlled a person's mood, so the word came to mean mood, and later a funny mood"
+  },
+  "usage": {
+   "basic": "The writer uses a funny style to talk about a serious problem.",
+   "improved": "The writer uses a humorous style to talk about a serious problem.",
+   "target": "humorous",
+   "why": "\"Funny\" can also mean strange, and it is a little informal. \"Humorous\" only means meant to make people smile, and it fits written English about books and speeches.",
+   "avoid": "In relaxed conversation \"humorous\" can sound stiff. With friends, say \"That film was really funny\", not \"That film was really humorous\"."
+  },
+  "related": [
+   {
+    "word": "funny",
+    "note": "The everyday word for something that makes you laugh. Humorous is its more formal partner."
+   },
+   {
+    "word": "wit",
+    "note": "The ability to say clever and funny things quickly. Wit is quick and clever; humor can be gentle and slow."
+   },
+   {
+    "word": "comedy",
+    "note": "A film, play or show that is meant to make people laugh."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "humid",
+    "note": "Describes air that is warm and damp. It has nothing to do with being funny."
+   },
+   {
+    "word": "humerus",
+    "note": "The long bone in the upper arm. It sounds almost the same as humorous, so check the spelling."
+   }
+  ],
+  "members": [
+   {
+    "word": "humor",
+    "alt": [
+     "humour"
+    ],
+    "pos": "noun",
+    "role": "base",
+    "def": "The quality that makes something funny; also the ability to enjoy and understand funny things.",
+    "bn": "হাস্যরস; রসবোধ; কৌতুক",
+    "ipa": "/ˈhjumər/",
+    "say": "HYOO-mer",
+    "ex": {
+     "everyday": "My father's sense of humor makes even long car trips fun.",
+     "professional": "A little humor at the start of a presentation can help the audience relax.",
+     "speaking": "I like people with a good sense of humor, because I feel comfortable around them.",
+     "writing": "Humor can allow writers to criticize those in power without attacking them directly."
+    },
+    "syn": [
+     "wit",
+     "comedy"
+    ],
+    "ant": [
+     "seriousness"
+    ],
+    "col": [
+     "a sense of humor",
+     "a good sense of humor",
+     "dry humor",
+     "dark humor",
+     "a touch of humor",
+     "see the humor in something"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\" on its own. The key phrase is \"a sense of humor\": have, lack or lose a sense of humor. British spelling: humour. There is also a less common verb, to humor somebody (to do what a person wants so that they stay happy).",
+    "mistakes": "Say \"He has a good sense of humor\", not \"He has a good humor\" or \"He is a good humor\". Humor is the quality; a person has a sense of it.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "HUMor is what makes HUMans laugh.",
+    "formation": "From Latin humor (liquid). It is the base word of the family. British English spells it humour.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "humorous",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Funny and entertaining; meant to make people smile or laugh.",
+    "bn": "হাস্যরসাত্মক; রসাত্মক; মজার",
+    "ipa": "/ˈhjumərəs/",
+    "say": "HYOO-mer-us",
+    "ex": {
+     "everyday": "She sent me a humorous card that made me laugh out loud.",
+     "professional": "The trainer used humorous examples to make the safety rules easier to remember.",
+     "speaking": "I enjoy humorous books when I'm tired, because I don't want anything too heavy.",
+     "writing": "A humorous tone can make a serious message more acceptable to a wide audience."
+    },
+    "syn": [
+     "funny",
+     "amusing",
+     "witty",
+     "comic"
+    ],
+    "ant": [
+     "serious",
+     "solemn"
+    ],
+    "col": [
+     "a humorous story",
+     "a humorous remark",
+     "a humorous tone",
+     "a humorous speech",
+     "a humorous look at something",
+     "mildly humorous"
+    ],
+    "grammar": "Adjective, before a noun (a humorous story) or after be (The speech was humorous). It is more formal than funny and is used mostly for stories, remarks, writing and speeches.",
+    "mistakes": "The spelling is humorous in both American and British English. Even where the noun is written humour, do not write \"humourous\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ous means \"full of\": dangerous is full of danger, humorous is full of humor.",
+    "formation": "humor (noun) + -ous → humorous (adjective). British humour drops its second u before -ous, so the spelling is the same everywhere.",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "humorously",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a funny way that makes people smile or laugh.",
+    "bn": "রসিকতার সঙ্গে; মজা করে",
+    "ipa": "/ˈhjumərəsli/",
+    "say": "HYOO-mer-us-lee",
+    "ex": {
+     "everyday": "My brother humorously described how he got lost in his own neighborhood.",
+     "professional": "The speaker humorously admitted that her first business plan had been a disaster.",
+     "speaking": "My teacher humorously corrected our mistakes, so nobody felt embarrassed.",
+     "writing": "The essay humorously exposes the gap between what people say and what they do."
+    },
+    "syn": [
+     "amusingly",
+     "wittily",
+     "comically"
+    ],
+    "ant": [
+     "seriously"
+    ],
+    "col": [
+     "humorously describe",
+     "humorously called",
+     "humorously written",
+     "humorously point out",
+     "humorously admit"
+    ],
+    "grammar": "Adverb. It comes before the main verb (she humorously admitted) or before a past participle (a humorously written guide).",
+    "mistakes": "Humorously means \"in a funny way\", not \"in a happy mood\". \"He humorously agreed\" means he agreed with a joke, not that he agreed cheerfully. The spelling has no second u, even in British English.",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "humorous + ly: the humorous speaker speaks humorously.",
+    "formation": "humorous (adjective) + -ly → humorously (adverb).",
+    "affixes": [
+     "-ous",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "humorless",
+    "alt": [
+     "humourless"
+    ],
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Having no humor; too serious and unable to see when something is funny.",
+    "bn": "রসকষহীন; রসবোধহীন; নীরস",
+    "ipa": "/ˈhjumərləs/",
+    "say": "HYOO-mer-lus",
+    "ex": {
+     "everyday": "Our old landlord was a humorless man who never smiled at anyone.",
+     "professional": "The memo was written in such a humorless style that few people read to the end.",
+     "speaking": "I try not to be humorless at work, because a small joke can make a hard day easier.",
+     "writing": "A humorless approach to teaching may discourage young children from taking part."
+    },
+    "syn": [
+     "solemn",
+     "grim",
+     "unsmiling"
+    ],
+    "ant": [
+     "humorous",
+     "witty",
+     "funny"
+    ],
+    "col": [
+     "a humorless man",
+     "a humorless smile",
+     "a humorless laugh",
+     "a humorless tone",
+     "grim and humorless"
+    ],
+    "grammar": "Adjective, before a noun or after be. It is a word of criticism. \"A humorless smile\" or \"a humorless laugh\" is one that shows no real amusement.",
+    "mistakes": "Humorless is not the same as serious. A serious person may still enjoy a joke; a humorless person cannot. Because it criticizes, do not use it as a polite word for \"serious\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-less means \"without\": homeless is without a home, humorless is without humor.",
+    "formation": "humor (noun) + -less (without) → humorless (adjective). British English spells it humourless.",
+    "affixes": [
+     "-less"
+    ],
+    "forms": []
+   },
+   {
+    "word": "humorist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who writes or tells funny stories, especially as a job.",
+    "bn": "রম্যলেখক; রসসাহিত্যিক",
+    "ipa": "/ˈhjumərɪst/",
+    "say": "HYOO-mer-ist",
+    "ex": {
+     "everyday": "My aunt cuts out the weekly column by her favorite humorist and sticks it on the fridge.",
+     "professional": "The magazine has hired a humorist to write a light piece for the back page.",
+     "speaking": "I admire humorists, because making people laugh on paper seems much harder than doing it in person.",
+     "writing": "The humorist often reveals uncomfortable truths that a serious commentator would hesitate to state."
+    },
+    "syn": [
+     "comic writer"
+    ],
+    "ant": [],
+    "col": [
+     "a popular humorist",
+     "a newspaper humorist",
+     "a well-known humorist",
+     "a gifted humorist"
+    ],
+    "grammar": "Countable noun for a person, mainly a writer or speaker. A performer who tells jokes on stage is usually called a comedian.",
+    "mistakes": "Do not use humorist for any funny person. A friend who makes you laugh \"is funny\" or \"has a great sense of humor\"; a humorist is someone whose work is funny writing or speaking.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ist is a person who works with something: novelist with novels, humorist with humor.",
+    "formation": "humor (noun) + -ist (a person who does something) → humorist (noun, a person). The spelling is the same in British English.",
+    "affixes": [
+     "-ist"
+    ],
+    "forms": [
+     "humorists"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,885 @@
+[
+ {
+  "id": "guarantee",
+  "base": "guarantee",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "government",
+   "employment"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Guarantee (verb) is the action of promising that something is certain. Guarantee (noun) is the promise itself, often a written one from a company. Guaranteed describes something that is certain to happen or be given.",
+  "root": {
+   "form": "garant",
+   "origin": "Old French",
+   "meaning": "a person who gives a promise or protection"
+  },
+  "usage": {
+   "basic": "The shop says it will surely deliver the sofa within three days.",
+   "improved": "The shop guarantees delivery of the sofa within three days.",
+   "target": "guarantees",
+   "why": "\"Guarantee\" is stronger than \"say\" or \"promise\": it means the shop takes responsibility if the delivery is late. It sounds firm and professional.",
+   "avoid": "Do not use \"guarantee\" for small personal promises between friends. \"I guarantee I will call you tonight\" sounds like an advertisement; say \"I promise I'll call you tonight\"."
+  },
+  "related": [
+   {
+    "word": "promise",
+    "note": "The everyday word. A promise is personal; a guarantee is firmer and often official or written."
+   },
+   {
+    "word": "ensure",
+    "note": "To make certain that something happens. You ensure a result by your actions; you guarantee it with a promise."
+   },
+   {
+    "word": "warranty",
+    "note": "A written promise from a company to repair a product for a fixed time. In shops, \"warranty\" and \"guarantee\" are used in almost the same way."
+   }
+  ],
+  "members": [
+   {
+    "word": "guarantee",
+    "pos": "verb",
+    "role": "base",
+    "def": "To promise that something will certainly happen or is certainly true.",
+    "bn": "নিশ্চয়তা দেওয়া",
+    "ipa": "/ˌɡærənˈtiː/",
+    "say": "gair-un-TEE",
+    "ex": {
+     "everyday": "I can't guarantee that the bus will arrive on time.",
+     "professional": "We guarantee a full refund if the customer is not satisfied.",
+     "speaking": "A good degree does not guarantee a good job in my country, so I am also building practical skills.",
+     "writing": "Higher spending on education does not automatically guarantee better results for students."
+    },
+    "syn": [
+     "promise",
+     "assure",
+     "ensure"
+    ],
+    "ant": [],
+    "col": [
+     "guarantee success",
+     "guarantee a refund",
+     "guarantee safety",
+     "guarantee the right to",
+     "cannot guarantee"
+    ],
+    "grammar": "Transitive verb. Patterns: guarantee + noun (guarantee a refund); guarantee + that clause (guarantee that it will work); guarantee + to do (guarantee to deliver); guarantee + person + thing (guarantee you a seat).",
+    "mistakes": "Spelling is difficult: g-u-a-r-a-n-t-e-e (\"ua\" first, double \"e\" at the end). Not \"garantee\" or \"guarentee\". Also do not say \"guarantee for success\"; say \"guarantee success\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "A guarANTEE ends like employEE and has the stress at the end: gair-un-TEE. Think: \"TEE = certainTY\".",
+    "formation": "The verb comes from the noun guarantee, which came into English from Old French garantie. Noun and verb have the same spelling and the same stress.",
+    "affixes": [],
+    "forms": [
+     "guarantees",
+     "guaranteed",
+     "guaranteeing"
+    ]
+   },
+   {
+    "word": "guarantee",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A firm promise that something will happen; also a written promise from a company to repair or replace a product.",
+    "bn": "নিশ্চয়তা; (পণ্যের) গ্যারান্টি",
+    "ipa": "/ˌɡærənˈtiː/",
+    "say": "gair-un-TEE",
+    "ex": {
+     "everyday": "The washing machine comes with a two-year guarantee.",
+     "professional": "The bank asked for a guarantee before it approved the loan.",
+     "speaking": "There is no guarantee that I will pass the exam the first time, but I am working hard.",
+     "writing": "Economic growth alone offers no guarantee of a fairer society."
+    },
+    "syn": [
+     "promise",
+     "assurance",
+     "warranty"
+    ],
+    "ant": [],
+    "col": [
+     "a two-year guarantee",
+     "money-back guarantee",
+     "no guarantee",
+     "under guarantee",
+     "give a guarantee"
+    ],
+    "grammar": "Countable noun. Patterns: a guarantee OF something (a guarantee of quality); a guarantee THAT + clause; \"There is no guarantee that...\"; a product is UNDER guarantee.",
+    "mistakes": "Say \"There is no guarantee that it will work\", not \"There is no guarantee to work\". Say \"under guarantee\", not \"in guarantee\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Picture the small card inside a new phone box: that card is the guarantee.",
+    "formation": "From Old French garantie (a promise of protection). The same word is used as a verb.",
+    "affixes": [],
+    "forms": [
+     "guarantees"
+    ]
+   },
+   {
+    "word": "guaranteed",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Certain to happen or to be given, because it has been promised.",
+    "bn": "নিশ্চিত, সুনিশ্চিত",
+    "ipa": "/ˌɡærənˈtiːd/",
+    "say": "gair-un-TEED",
+    "ex": {
+     "everyday": "If you arrive before six, you get a guaranteed seat.",
+     "professional": "The contract offers a guaranteed minimum of 30 hours of work a week.",
+     "speaking": "In my field, success is never guaranteed, so I keep learning new things.",
+     "writing": "Without guaranteed access to clean water, poor communities cannot stay healthy."
+    },
+    "syn": [
+     "certain",
+     "assured",
+     "secured"
+    ],
+    "ant": [
+     "uncertain"
+    ],
+    "col": [
+     "guaranteed income",
+     "guaranteed price",
+     "guaranteed delivery",
+     "guaranteed to work",
+     "not guaranteed"
+    ],
+    "grammar": "Adjective made from the past participle. Before a noun (a guaranteed place) or after be (Success is not guaranteed). Pattern: be guaranteed to + verb = will certainly do it (This film is guaranteed to make you laugh).",
+    "mistakes": "This is the adjective, not just the past tense. \"They guaranteed the price\" (verb) is different from \"a guaranteed price\" (adjective before a noun). Keep the double \"e\": guaranteed, not \"guaranted\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Shop signs: \"Satisfaction GUARANTEED\" = you will certainly be happy, or you get your money back.",
+    "formation": "guarantee (verb) + -d → guaranteed (past participle used as an adjective).",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "ignore",
+  "base": "ignore",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "society",
+   "environment",
+   "education"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Be careful: the meaning changes inside this family. Ignore means to pay no attention to something you DO know about. Ignorance and ignorant are about NOT knowing: ignorance is the lack of knowledge, and ignorant describes a person who lacks knowledge. All three come from a Latin word meaning \"not to know\", but modern \"ignore\" is a choice, while \"ignorance\" is a gap in knowledge.",
+  "root": {
+   "form": "ignorare",
+   "origin": "Latin",
+   "meaning": "not to know"
+  },
+  "usage": {
+   "basic": "The driver saw the red light but did not pay any attention to it.",
+   "improved": "The driver ignored the red light.",
+   "target": "ignored",
+   "why": "\"Ignore\" shows in one word that the person noticed something and chose not to react. It is shorter and clearer than \"did not pay any attention to\".",
+   "avoid": "Do not use \"ignore\" to mean \"not know\". \"I ignore his address\" is wrong; say \"I don't know his address\". Also be careful with \"ignorant\": calling a person ignorant is rude. To be polite, say \"unaware of\" or \"not familiar with\"."
+  },
+  "related": [
+   {
+    "word": "neglect",
+    "note": "To fail to take care of something or someone. You ignore a message; you neglect a child, a garden or a duty."
+   },
+   {
+    "word": "overlook",
+    "note": "To miss something by accident, or to choose to forgive it. Ignore is deliberate; overlook is often a mistake."
+   },
+   {
+    "word": "unaware",
+    "note": "Not knowing about something. A polite, neutral word to use instead of \"ignorant\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "ignore",
+    "pos": "verb",
+    "role": "base",
+    "def": "To pay no attention to someone or something on purpose.",
+    "bn": "উপেক্ষা করা",
+    "ipa": "/ɪɡˈnɔːr/",
+    "say": "ig-NOR",
+    "ex": {
+     "everyday": "I said hello, but she ignored me and kept walking.",
+     "professional": "We cannot ignore the complaints we received from customers this month.",
+     "speaking": "When I study, I try to ignore my phone, although it is not always easy.",
+     "writing": "Governments can no longer ignore the damage caused by plastic waste."
+    },
+    "syn": [
+     "disregard",
+     "overlook",
+     "pay no attention to"
+    ],
+    "ant": [
+     "notice",
+     "pay attention to",
+     "acknowledge"
+    ],
+    "col": [
+     "ignore the problem",
+     "ignore advice",
+     "ignore a warning",
+     "completely ignore",
+     "ignore the fact that"
+    ],
+    "grammar": "Transitive verb: ignore + noun or person (ignore the noise, ignore him). Also \"ignore the fact that + clause\". No preposition after it.",
+    "mistakes": "Do not say \"ignore about the problem\" or \"ignore to the problem\"; say \"ignore the problem\". And \"ignore\" never means \"not know\": for that, say \"I don't know\" or \"I am unaware of\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "ig-NO-re: you say NO to something. You see it, but you say no to it.",
+    "formation": "From Latin ignorare (not to know). In modern English the meaning has moved to \"refuse to notice\".",
+    "affixes": [],
+    "forms": [
+     "ignores",
+     "ignored",
+     "ignoring"
+    ]
+   },
+   {
+    "word": "ignorance",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The state of not knowing something; a lack of knowledge or information.",
+    "bn": "অজ্ঞতা",
+    "ipa": "/ˈɪɡnərəns/",
+    "say": "IG-nuh-runs",
+    "ex": {
+     "everyday": "I made the mistake out of ignorance; nobody had told me the rule.",
+     "professional": "Ignorance of the safety procedures is not an acceptable excuse.",
+     "speaking": "I think many health problems in villages come from ignorance about clean water.",
+     "writing": "Public ignorance of basic nutrition is a major cause of childhood obesity."
+    },
+    "syn": [
+     "lack of knowledge",
+     "unawareness"
+    ],
+    "ant": [
+     "knowledge",
+     "awareness"
+    ],
+    "col": [
+     "ignorance of the law",
+     "ignorance about health",
+     "out of ignorance",
+     "widespread ignorance",
+     "show your ignorance"
+    ],
+    "grammar": "Uncountable noun (no \"an\", no plural). Patterns: ignorance OF / ABOUT something; do something OUT OF ignorance.",
+    "mistakes": "Ignorance is NOT the noun for the action \"to ignore\". \"His ignorance of my email\" means he did not know about the email, not that he chose not to answer it. For that meaning say \"He ignored my email\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Ignorance = I-know-not. The stress jumps to the front: ig-NOR (verb) but IG-nuh-runs (noun).",
+    "formation": "ignorant (adjective) → ignorance (noun): -ant changes to -ance. The meaning stays close to the Latin \"not knowing\".",
+    "affixes": [
+     "-ance"
+    ],
+    "forms": []
+   },
+   {
+    "word": "ignorant",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Not knowing facts or information that you should know; lacking knowledge about something.",
+    "bn": "অজ্ঞ",
+    "ipa": "/ˈɪɡnərənt/",
+    "say": "IG-nuh-runt",
+    "ex": {
+     "everyday": "I am quite ignorant about cars, so I always ask my brother for help.",
+     "professional": "Many new employees are ignorant of the company's data protection rules.",
+     "speaking": "Before I visited Japan, I was completely ignorant of its history and customs.",
+     "writing": "People who are ignorant of their legal rights are easily exploited by dishonest employers."
+    },
+    "syn": [
+     "unaware",
+     "uninformed",
+     "uneducated"
+    ],
+    "ant": [
+     "knowledgeable",
+     "informed",
+     "aware"
+    ],
+    "col": [
+     "ignorant of the facts",
+     "ignorant about politics",
+     "completely ignorant",
+     "remain ignorant",
+     "an ignorant comment"
+    ],
+    "grammar": "Adjective. Patterns: be ignorant OF / ABOUT something. Before a noun it is often negative and insulting (an ignorant man).",
+    "mistakes": "\"Ignorant\" does not mean \"ignoring someone\". \"He was ignorant to me\" is wrong for \"He ignored me\". Also, \"You are ignorant\" is an insult; it is safer to say \"I am ignorant about...\" (about yourself) or \"They are unaware of...\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "An ignorANT person is like an ANT that knows nothing outside its own small hill.",
+    "formation": "From Latin ignorant- (not knowing). The ending -ant makes an adjective, like important and distant.",
+    "affixes": [
+     "-ant"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "impose",
+  "base": "impose",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "government",
+   "crime",
+   "economy"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Impose is the action of officially forcing a rule, tax or punishment on people. Imposition is the act of doing this, or an unfair demand on someone. Imposing looks like the -ing form but has its own meaning as an adjective: large and impressive to look at.",
+  "root": {
+   "form": "in- + ponere",
+   "origin": "Latin",
+   "meaning": "to put on, to place upon"
+  },
+  "usage": {
+   "basic": "The government put a new tax on sugary drinks.",
+   "improved": "The government imposed a new tax on sugary drinks.",
+   "target": "imposed",
+   "why": "\"Impose\" shows that the tax was introduced by an authority and that people must accept it. It is the standard verb for taxes, bans, fines, limits and sanctions in formal writing.",
+   "avoid": "Do not use \"impose\" for friendly suggestions or things people accept happily. \"My friend imposed a nice restaurant on me\" sounds strange; say \"My friend suggested a nice restaurant\"."
+  },
+  "related": [
+   {
+    "word": "enforce",
+    "note": "To make people obey a rule that already exists. First a government imposes a law; then the police enforce it."
+   },
+   {
+    "word": "introduce",
+    "note": "A softer, neutral word. \"Introduce a tax\" does not carry the feeling of force that \"impose a tax\" has."
+   },
+   {
+    "word": "force",
+    "note": "The simple everyday word. Impose is used mainly for rules, taxes, limits and opinions."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "impostor",
+    "note": "A person who pretends to be someone else to trick people. It looks similar but is not used as a member of this family."
+   },
+   {
+    "word": "expose",
+    "note": "To show something that was hidden. Same ending -pose, different meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "impose",
+    "pos": "verb",
+    "role": "base",
+    "def": "To officially force people to accept a rule, tax or punishment; to make someone accept something they do not want.",
+    "bn": "আরোপ করা, চাপিয়ে দেওয়া",
+    "ipa": "/ɪmˈpoʊz/",
+    "say": "im-POHZ",
+    "ex": {
+     "everyday": "My parents never imposed their opinions on me when I chose my subject.",
+     "professional": "The regulator imposed a heavy fine on the company for breaking safety rules.",
+     "speaking": "I think schools should not impose too many rules, because students need some freedom.",
+     "writing": "Many cities have imposed strict limits on car use in order to reduce air pollution."
+    },
+    "syn": [
+     "enforce",
+     "introduce",
+     "force"
+    ],
+    "ant": [
+     "lift",
+     "remove"
+    ],
+    "col": [
+     "impose a tax",
+     "impose a ban",
+     "impose a fine",
+     "impose restrictions",
+     "impose sanctions",
+     "impose your views on"
+    ],
+    "grammar": "Transitive verb: impose something ON someone / something (impose a tax on fuel). Also intransitive and polite: impose on someone = cause them trouble (I don't want to impose on you).",
+    "mistakes": "The preposition is ON, not \"to\" or \"for\": \"impose a ban on smoking\", not \"impose a ban to smoking\". The opposite of \"impose a ban\" is \"lift a ban\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "im + pose: someone PUTS a rule ON you. IMpose = put ON; both words point down onto a person.",
+    "formation": "Latin in- (on) + ponere (to put) → impose. The n becomes m before p.",
+    "affixes": [
+     "im-"
+    ],
+    "forms": [
+     "imposes",
+     "imposed",
+     "imposing"
+    ]
+   },
+   {
+    "word": "imposition",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of officially introducing a rule, tax or punishment; also an unfair request that causes someone trouble.",
+    "bn": "আরোপ; অন্যায্য বোঝা",
+    "ipa": "/ˌɪmpəˈzɪʃən/",
+    "say": "im-puh-ZISH-un",
+    "ex": {
+     "everyday": "I hope it is not an imposition, but could I stay at your place for one night?",
+     "professional": "The imposition of new import duties has increased our costs.",
+     "speaking": "I did not want to be an imposition on my relatives, so I booked a small hotel.",
+     "writing": "The imposition of higher taxes on tobacco has reduced smoking in several countries."
+    },
+    "syn": [
+     "introduction",
+     "enforcement",
+     "burden"
+    ],
+    "ant": [
+     "removal"
+    ],
+    "col": [
+     "the imposition of a tax",
+     "the imposition of sanctions",
+     "the imposition of a ban",
+     "an unfair imposition",
+     "be an imposition"
+    ],
+    "grammar": "Uncountable for the act: the imposition OF something (ON someone). Countable for an unfair demand: an imposition.",
+    "mistakes": "Do not say \"the impose of taxes\". The noun is \"imposition\": \"the imposition of taxes\". The s is pronounced like z: im-puh-ZISH-un.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "It rhymes with position: a rule is put into POSITION on top of people → imPOSITION.",
+    "formation": "impose (verb) → imposit- + -ion → imposition (noun). The e is dropped and -it- is added.",
+    "affixes": [
+     "im-",
+     "-ion"
+    ],
+    "forms": [
+     "impositions"
+    ]
+   },
+   {
+    "word": "imposing",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Large and impressive to look at, so that people notice and respect it.",
+    "bn": "জমকালো, সম্ভ্রম-জাগানো",
+    "ipa": "/ɪmˈpoʊzɪŋ/",
+    "say": "im-POH-zing",
+    "ex": {
+     "everyday": "The old court building is really imposing when you stand in front of it.",
+     "professional": "The bank's imposing head office was designed to show strength and stability.",
+     "speaking": "My grandfather was a tall, imposing man, but he was actually very gentle.",
+     "writing": "Imposing government buildings are often intended to express the power of the state."
+    },
+    "syn": [
+     "impressive",
+     "grand",
+     "striking"
+    ],
+    "ant": [
+     "modest",
+     "unimpressive"
+    ],
+    "col": [
+     "an imposing building",
+     "an imposing figure",
+     "an imposing presence",
+     "physically imposing",
+     "imposing entrance"
+    ],
+    "grammar": "Adjective. Usually before a noun (an imposing building) or after be / look. Used for buildings, mountains and people's appearance.",
+    "mistakes": "As an adjective, \"imposing\" does not mean \"forcing rules\". \"An imposing teacher\" is a teacher who looks big and impressive, not a teacher who imposes many rules. For that meaning say \"a strict teacher\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "An imposing building IMPOSES itself on your eyes: you cannot ignore it.",
+    "formation": "impose (verb) + -ing → imposing. The e is dropped. The adjective has taken its own meaning: \"impressive\".",
+    "affixes": [
+     "im-",
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "incline",
+  "base": "incline",
+  "lists": [
+   "awl",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Incline is the verb: to lean, or to tend toward an opinion or action. Inclined is the adjective you will meet most often: \"be inclined to\" means to feel like doing something or to tend to do it. Inclination is the noun for that feeling or tendency.",
+  "root": {
+   "form": "in- + clinare",
+   "origin": "Latin",
+   "meaning": "to bend or lean toward"
+  },
+  "usage": {
+   "basic": "I think I will probably agree with the second proposal.",
+   "improved": "I am inclined to agree with the second proposal.",
+   "target": "inclined",
+   "why": "\"I am inclined to agree\" is a polite, careful way to give an opinion. It shows that you lean toward one side but are still open to discussion, which is very useful in meetings and in essays.",
+   "avoid": "Do not use the verb \"incline\" for simple everyday wishes. \"I incline to pizza tonight\" sounds old-fashioned and odd; say \"I feel like pizza tonight\"."
+  },
+  "related": [
+   {
+    "word": "tend",
+    "note": "To usually do something. \"I tend to wake up early\" is a habit; \"I am inclined to wake up early\" is more formal and also suggests a natural preference."
+   },
+   {
+    "word": "prone",
+    "note": "Likely to suffer from or do something bad (prone to accidents). Inclined is neutral; prone is usually negative."
+   },
+   {
+    "word": "willing",
+    "note": "Ready to do something if asked. Inclined means you already lean toward doing it yourself."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "decline",
+    "note": "To refuse politely, or to go down. It shares the old root -cline (to bend) but has a different meaning and belongs to a different family."
+   },
+   {
+    "word": "recline",
+    "note": "To lean or lie back (a reclining seat). Same root, different word."
+   }
+  ],
+  "members": [
+   {
+    "word": "incline",
+    "pos": "verb",
+    "role": "base",
+    "def": "To tend to think or behave in a certain way, or to make someone do so; also to lean or bend something slightly.",
+    "bn": "ঝোঁকা; (কোনো দিকে) প্রবণ হওয়া বা করা",
+    "ipa": "/ɪnˈklaɪn/",
+    "say": "in-KLYNE",
+    "ex": {
+     "everyday": "She inclined her head slightly to show that she agreed.",
+     "professional": "The latest figures incline me to support the cheaper option.",
+     "speaking": "I incline toward quiet holidays in the countryside rather than busy city trips.",
+     "writing": "Early experiences of success incline children to see learning as enjoyable."
+    },
+    "syn": [
+     "tend",
+     "lean",
+     "bend"
+    ],
+    "ant": [],
+    "col": [
+     "incline toward a view",
+     "incline your head",
+     "incline someone to do something",
+     "incline to the view that"
+    ],
+    "grammar": "Formal verb. Patterns: incline TO / TOWARD something (I incline toward the first plan); incline someone TO DO something (The evidence inclines me to agree); incline your head. The passive adjective form \"be inclined to\" is far more common.",
+    "mistakes": "In daily speech learners overuse the active verb. Instead of \"I incline to stay home\", say \"I am inclined to stay home\" or simply \"I feel like staying home\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Think of an INCLINE on a treadmill: the floor leans upward. Your mind can lean toward an idea in the same way.",
+    "formation": "Latin in- (toward) + clinare (to bend) → incline. The noun \"an incline\" (a slope) has the stress on the first part: IN-klyne.",
+    "affixes": [
+     "in-"
+    ],
+    "forms": [
+     "inclines",
+     "inclined",
+     "inclining"
+    ]
+   },
+   {
+    "word": "inclined",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Likely to do something, or wanting to do it; having a natural tendency or talent in some direction.",
+    "bn": "আগ্রহী; প্রবণ",
+    "ipa": "/ɪnˈklaɪnd/",
+    "say": "in-KLYND",
+    "ex": {
+     "everyday": "I'm inclined to stay home tonight because it is raining heavily.",
+     "professional": "The board is inclined to accept the offer, but it wants more details first.",
+     "speaking": "I have never been very artistically inclined, but I enjoy visiting galleries.",
+     "writing": "Young people are more inclined to change jobs frequently than previous generations were."
+    },
+    "syn": [
+     "likely",
+     "disposed",
+     "willing"
+    ],
+    "ant": [
+     "unwilling",
+     "reluctant"
+    ],
+    "col": [
+     "inclined to agree",
+     "inclined to think",
+     "inclined to believe",
+     "less inclined to",
+     "naturally inclined",
+     "musically inclined"
+    ],
+    "grammar": "Adjective, used after be / feel, not before a noun. Patterns: be inclined TO + verb; adverb + inclined (technically inclined, musically inclined). The negative \"disinclined\" exists but is formal and much less common.",
+    "mistakes": "It needs \"to + verb\", not -ing: \"I am inclined to agree\", not \"I am inclined agreeing\" or \"I am inclined for agreeing\".",
+    "cefr": "C1",
+    "freq": "high",
+    "memory": "\"I'm inclINed to\" = \"I'm leanINg toward\". If your body leans toward the door, you are inclined to leave.",
+    "formation": "incline (verb) + -d → inclined (past participle used as an adjective).",
+    "affixes": [
+     "in-",
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "inclination",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A feeling that makes you want to do something; a natural tendency to behave in a certain way.",
+    "bn": "ঝোঁক, প্রবণতা",
+    "ipa": "/ˌɪnklɪˈneɪʃən/",
+    "say": "in-klih-NAY-shun",
+    "ex": {
+     "everyday": "I have no inclination to go out in this cold weather.",
+     "professional": "Hire people who show a natural inclination to help customers.",
+     "speaking": "My first inclination was to say no, but then I decided to give it a try.",
+     "writing": "Children should be free to follow their own inclinations when they choose a career."
+    },
+    "syn": [
+     "tendency",
+     "preference",
+     "desire"
+    ],
+    "ant": [
+     "reluctance",
+     "dislike"
+    ],
+    "col": [
+     "natural inclination",
+     "first inclination",
+     "have no inclination to",
+     "follow your inclinations",
+     "an inclination toward"
+    ],
+    "grammar": "Countable or uncountable noun. Patterns: an inclination TO DO something; an inclination TOWARD / FOR something; \"have neither the time nor the inclination to...\".",
+    "mistakes": "Say \"I have no inclination to argue\", not \"I have no inclination of arguing\". Do not confuse it with \"intention\" (a plan): an inclination is only a feeling or tendency.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A useful fixed phrase: \"I have neither the time nor the INCLINATION\" = I can't, and I don't want to.",
+    "formation": "incline (verb) → inclin- + -ation → inclination (noun). The final e is dropped.",
+    "affixes": [
+     "in-",
+     "-ation"
+    ],
+    "forms": [
+     "inclinations"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "inspect",
+  "base": "inspect",
+  "lists": [
+   "awl",
+   "oxford5000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "government",
+   "employment",
+   "transportation"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Inspect is the action of checking something carefully and officially. Inspection is the check itself. An inspector is the person whose job is to do the checking.",
+  "root": {
+   "form": "in- + specere",
+   "origin": "Latin",
+   "meaning": "to look into"
+  },
+  "usage": {
+   "basic": "An officer comes every year to look carefully at the restaurant kitchen and check that it is clean.",
+   "improved": "An officer inspects the restaurant kitchen every year.",
+   "target": "inspects",
+   "why": "\"Inspect\" already includes the ideas of looking carefully, checking against rules, and doing it officially. One word replaces a long explanation.",
+   "avoid": "Do not use \"inspect\" for a quick, casual look. \"I inspected my messages\" sounds too serious; say \"I checked my messages\"."
+  },
+  "related": [
+   {
+    "word": "examine",
+    "note": "To look at something closely to learn about it. A doctor examines a patient; an official inspects a factory to see if it follows the rules."
+   },
+   {
+    "word": "check",
+    "note": "The everyday word. A check can take five seconds; an inspection is careful and usually official."
+   },
+   {
+    "word": "audit",
+    "note": "An official check of financial accounts or of a system. Used mainly in business."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "expect",
+    "note": "To think that something will happen. Learners sometimes mix up \"inspect\" and \"expect\" because they sound similar."
+   },
+   {
+    "word": "aspect",
+    "note": "One part or side of a situation. It shares the root -spect (look) but is a different word."
+   }
+  ],
+  "members": [
+   {
+    "word": "inspect",
+    "pos": "verb",
+    "role": "base",
+    "def": "To look at something carefully to check that it is safe, correct or of good quality.",
+    "bn": "পরিদর্শন করা, খুঁটিয়ে পরীক্ষা করা",
+    "ipa": "/ɪnˈspekt/",
+    "say": "in-SPEKT",
+    "ex": {
+     "everyday": "Always inspect a used car carefully before you pay for it.",
+     "professional": "Our engineers inspect every machine before it leaves the factory.",
+     "speaking": "Before I rented my apartment, I inspected every room for damp and damage.",
+     "writing": "Authorities should regularly inspect factories to make sure that safety laws are followed."
+    },
+    "syn": [
+     "examine",
+     "check",
+     "review"
+    ],
+    "ant": [],
+    "col": [
+     "inspect the damage",
+     "inspect a building",
+     "inspect the goods",
+     "carefully inspect",
+     "regularly inspect",
+     "inspect something for faults"
+    ],
+    "grammar": "Transitive verb: inspect + noun (inspect the site). Pattern: inspect something FOR something (inspect the fruit for insects). No preposition directly after the verb.",
+    "mistakes": "Do not say \"inspect about the building\" or \"inspect on the building\"; say \"inspect the building\". Do not confuse with \"expect\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "in + SPECT: SPECTacles help you look. To inspect is to look INto something with your spectacles on.",
+    "formation": "Latin in- (into) + specere (to look) → inspect. The same root gives respect, expect and spectator.",
+    "affixes": [
+     "in-"
+    ],
+    "forms": [
+     "inspects",
+     "inspected",
+     "inspecting"
+    ]
+   },
+   {
+    "word": "inspection",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A careful, often official, check of something to make sure it is safe or correct.",
+    "bn": "পরিদর্শন",
+    "ipa": "/ɪnˈspekʃən/",
+    "say": "in-SPEK-shun",
+    "ex": {
+     "everyday": "The landlord does an inspection of the apartment every six months.",
+     "professional": "The factory passed its safety inspection without any problems.",
+     "speaking": "On closer inspection, I realized that the cheap phone I wanted was a fake.",
+     "writing": "Regular inspections of public transport vehicles would significantly reduce the number of accidents."
+    },
+    "syn": [
+     "check",
+     "examination",
+     "review"
+    ],
+    "ant": [],
+    "col": [
+     "safety inspection",
+     "carry out an inspection",
+     "pass an inspection",
+     "on closer inspection",
+     "regular inspections",
+     "health inspection"
+    ],
+    "grammar": "Countable or uncountable noun. Patterns: an inspection OF something; carry out / conduct an inspection; \"on closer inspection\" = when you look more carefully.",
+    "mistakes": "Say \"an inspection of the building\", not \"an inspection on the building\". The usual verbs are carry out, conduct or do: \"carry out an inspection\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "The phrase \"on closer inspection\" is a ready-made way to say \"when I looked more carefully\".",
+    "formation": "inspect (verb) + -ion → inspection (noun).",
+    "affixes": [
+     "in-",
+     "-ion"
+    ],
+    "forms": [
+     "inspections"
+    ]
+   },
+   {
+    "word": "inspector",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is to check that rules are followed and that things are safe; also a rank of police officer.",
+    "bn": "পরিদর্শক",
+    "ipa": "/ɪnˈspektər/",
+    "say": "in-SPEK-ter",
+    "ex": {
+     "everyday": "The ticket inspector asked to see my train ticket.",
+     "professional": "A health inspector visited the kitchen and wrote a detailed report.",
+     "speaking": "My uncle works as a building inspector, so he notices every crack in a wall.",
+     "writing": "Without enough trained inspectors, food safety laws cannot be enforced effectively."
+    },
+    "syn": [
+     "examiner",
+     "auditor",
+     "checker"
+    ],
+    "ant": [],
+    "col": [
+     "health inspector",
+     "safety inspector",
+     "ticket inspector",
+     "police inspector",
+     "school inspector",
+     "tax inspector"
+    ],
+    "grammar": "Countable noun for a person. Usually has a word before it showing the field (a safety inspector). Also used as a police title: Inspector Rahman.",
+    "mistakes": "The ending is -or, not -er: inspector, not \"inspecter\". Do not confuse inspector (the person) with inspection (the check).",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-or is a person who does a job: actor, doctor, inspector.",
+    "formation": "inspect (verb) + -or (a person who does something) → inspector.",
+    "affixes": [
+     "in-",
+     "-or"
+    ],
+    "forms": [
+     "inspectors"
+    ]
+   }
+  ]
+ }
+]

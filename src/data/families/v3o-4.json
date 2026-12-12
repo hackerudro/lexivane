@@ -1,0 +1,966 @@
+[
+ {
+  "id": "swim",
+  "base": "swim",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday"
+  ],
+  "topics": [
+   "healthcare"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Swim is the verb: to move through water by moving your arms and legs. A swim is the noun for one period of swimming, as in \"go for a swim\". A swimmer is a person who swims. A swimsuit is the piece of clothing that you wear in the water. The activity or sport itself is called swimming.",
+  "root": {
+   "form": "swimman",
+   "origin": "Old English",
+   "meaning": "to move in or on water"
+  },
+  "usage": {
+   "basic": "She can move through water very well.",
+   "improved": "She is a strong swimmer.",
+   "target": "swimmer",
+   "why": "English often describes an ability with an adjective and a person noun: a strong swimmer, a good cook, a fast runner. It is shorter and sounds more natural than a long description.",
+   "avoid": "Swim means moving through water, not washing or playing in it. For washing your body say \"take a bath\" or \"take a shower\", not \"swim\". If children only walk and play in shallow water, say \"play in the water\" or \"paddle\"."
+  },
+  "related": [
+   {
+    "word": "dive",
+    "note": "To jump into water with your head and arms first, or to swim under the water."
+   },
+   {
+    "word": "float",
+    "note": "To stay on the top of the water without sinking. You can float without moving; to swim you must move."
+   },
+   {
+    "word": "bathe",
+    "note": "To wash your body, or (in British English) to go into the sea or a river for pleasure."
+   }
+  ],
+  "members": [
+   {
+    "word": "swim",
+    "pos": "verb",
+    "role": "base",
+    "def": "To move through water by using your arms and legs, or (of a fish) by using its tail and fins.",
+    "bn": "সাঁতার কাটা; সাঁতরানো",
+    "ipa": "/swɪm/",
+    "say": "SWIM",
+    "ex": {
+     "everyday": "Can you swim across the pool without stopping?",
+     "professional": "All new lifeguards at the center must show that they can swim long distances.",
+     "speaking": "I learned to swim in the pond behind my grandfather's house when I was about six.",
+     "writing": "Every child should learn to swim at school, as this skill can save lives."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "learn to swim",
+     "swim in the sea",
+     "swim across the river",
+     "go swimming",
+     "swim a length",
+     "swim well"
+    ],
+    "grammar": "Usually intransitive: swim in a lake, swim across a river. Irregular: swim, swam, swum. For the activity say \"go swimming\". The name of the sport is swimming, an uncountable noun: Swimming is good exercise.",
+    "mistakes": "The past simple is swam and the past participle is swum: \"I swam yesterday\"; \"I have never swum in the sea\". Do not say \"swimmed\". Say \"go swimming\", not \"go to swimming\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "swim, swam, swum follows sing, sang, sung and drink, drank, drunk: i, a, u.",
+    "formation": "Base word, from Old English swimman. The m is doubled before -ing and -er: swimming, swimmer.",
+    "affixes": [],
+    "forms": [
+     "swims",
+     "swam",
+     "swum",
+     "swimming"
+    ]
+   },
+   {
+    "word": "swim",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A period of time that you spend swimming.",
+    "bn": "সাঁতার; একদফা সাঁতার কাটা",
+    "ipa": "/swɪm/",
+    "say": "SWIM",
+    "ex": {
+     "everyday": "Let's go for a swim before breakfast.",
+     "professional": "The hotel offers guests a free morning swim in the rooftop pool.",
+     "speaking": "After a long week, a quick swim in the evening helps me relax more than anything else.",
+     "writing": "For office workers who sit all day, a regular swim is a gentle way to stay active."
+    },
+    "syn": [
+     "dip"
+    ],
+    "ant": [],
+    "col": [
+     "go for a swim",
+     "have a swim",
+     "a quick swim",
+     "a morning swim",
+     "a long swim"
+    ],
+    "grammar": "Countable noun, usually singular with \"a\": go for a swim; have a swim (British); take a swim (American).",
+    "mistakes": "For the sport or the activity in general, use swimming, not swim: \"Swimming is my hobby\", not \"Swim is my hobby\".",
+    "cefr": "A2",
+    "freq": "medium",
+    "memory": "A swim is one visit to the water, just as a walk is one trip on foot and a ride is one trip on a bike.",
+    "formation": "swim (verb) → swim (noun): the same form, with no ending added.",
+    "affixes": [],
+    "forms": [
+     "swims"
+    ]
+   },
+   {
+    "word": "swimmer",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who swims, or a person who can swim.",
+    "bn": "সাঁতারু",
+    "ipa": "/ˈswɪmər/",
+    "say": "SWIM-er",
+    "ex": {
+     "everyday": "My little brother is not a strong swimmer, so he stays in the shallow end.",
+     "professional": "The pool employs two lifeguards to watch the swimmers at all times.",
+     "speaking": "I am not a fast swimmer, but I can keep going for a long time.",
+     "writing": "Even a confident swimmer can get into difficulty in a river with a strong current."
+    },
+    "syn": [],
+    "ant": [
+     "non-swimmer"
+    ],
+    "col": [
+     "a strong swimmer",
+     "a good swimmer",
+     "a weak swimmer",
+     "a competitive swimmer",
+     "a confident swimmer"
+    ],
+    "grammar": "Countable noun. Use an adjective + swimmer to describe ability: \"I'm a good swimmer\" means \"I swim well\".",
+    "mistakes": "Spelling: the m is doubled. Write swimmer, not \"swimer\".",
+    "cefr": "A2",
+    "freq": "medium",
+    "memory": "swim + m + er: two m's, like two arms pulling through the water.",
+    "formation": "swim (verb) + -er → swimmer (noun, a person). The m is doubled.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "swimmers"
+    ]
+   },
+   {
+    "word": "swimsuit",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A piece of clothing worn for swimming, especially the one-piece kind worn by women and girls.",
+    "bn": "সাঁতারের পোশাক",
+    "ipa": "/ˈswɪmsuːt/",
+    "say": "SWIM-soot",
+    "ex": {
+     "everyday": "Don't forget to pack your swimsuit and a towel.",
+     "professional": "The sports shop sells more swimsuits just before the summer break than at any other time.",
+     "speaking": "I bought a new swimsuit last summer because my old one had lost its shape.",
+     "writing": "Some pools require a proper swimsuit for reasons of hygiene and do not allow ordinary clothes in the water."
+    },
+    "syn": [
+     "bathing suit",
+     "swimming costume"
+    ],
+    "ant": [],
+    "col": [
+     "a one-piece swimsuit",
+     "wear a swimsuit",
+     "pack a swimsuit",
+     "change into a swimsuit",
+     "a new swimsuit"
+    ],
+    "grammar": "Countable noun, written as one word. British English also says swimming costume. Shorts for swimming are swim trunks or swimming trunks.",
+    "mistakes": "The usual words are swimsuit or (British) swimming costume, not \"swimming dress\". Write swimsuit as one word.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "swim + suit: the suit you wear to swim, in the same way that a tracksuit is the suit for the running track.",
+    "formation": "swim (verb) + suit (noun) → swimsuit (noun): a compound, written as one word.",
+    "affixes": [],
+    "forms": [
+     "swimsuits"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "take",
+  "base": "take",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "healthcare"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Take is the verb: to get something into your hands, to carry it somewhere, or to need an amount of time. The three nouns are each built from take and a small word. Intake is the amount of something that is taken in, such as food, or the group of people who join at one time. A takeover is the act of taking control of a company or a country. A takeaway is a meal that you buy and take away to eat somewhere else, or the main point that you take away from a talk.",
+  "root": {
+   "form": "taka",
+   "origin": "Old Norse",
+   "meaning": "to take hold of, to grasp"
+  },
+  "usage": {
+   "basic": "People should eat less salt every day.",
+   "improved": "People should reduce their daily salt intake.",
+   "target": "intake",
+   "why": "\"Salt intake\" names the total amount that a person takes in over a period of time. It is the usual expression in writing about health and diet.",
+   "avoid": "Intake is for an amount measured over time (food, water, air) or for a group that joins in one year. Do not use it for a single meal or action: \"my intake of lunch\" is wrong; say \"I ate lunch\"."
+  },
+  "related": [
+   {
+    "word": "bring",
+    "note": "To carry something toward the speaker or listener. Take goes away from here; bring comes to here."
+   },
+   {
+    "word": "consumption",
+    "note": "The act of eating, drinking or using something, or the amount used. It is close to intake but is also used for fuel and goods."
+   },
+   {
+    "word": "acquisition",
+    "note": "The act of buying a company or getting something. A friendly takeover is often called an acquisition."
+   }
+  ],
+  "members": [
+   {
+    "word": "take",
+    "pos": "verb",
+    "role": "base",
+    "def": "To get something into your hands, or to carry or lead something or someone to another place.",
+    "bn": "নেওয়া; নিয়ে যাওয়া",
+    "ipa": "/teɪk/",
+    "say": "TAYK",
+    "ex": {
+     "everyday": "Take an umbrella with you; it looks like rain.",
+     "professional": "Could you take these documents to the manager's office before noon?",
+     "speaking": "I usually take my nephew to the park on Friday afternoons.",
+     "writing": "Parents who take their children to libraries and museums help them to develop a habit of learning."
+    },
+    "syn": [
+     "carry",
+     "grab",
+     "accept"
+    ],
+    "ant": [
+     "give",
+     "leave"
+    ],
+    "col": [
+     "take a break",
+     "take notes",
+     "take a photo",
+     "take medicine",
+     "take part in",
+     "take time"
+    ],
+    "grammar": "Transitive and irregular: take, took, taken. Patterns: take something to a place or person; take someone something; it takes + time + to do something. It forms many phrasal verbs: take off, take over, take in, take up.",
+    "mistakes": "In international English a student takes (or sits) an exam, and the teacher gives it. \"I gave an exam\" is common in South Asia, but many other listeners will think you were the teacher. Also keep take and bring apart: take it there, bring it here.",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "Take goes away, bring comes back: \"Take this to your teacher and bring me her answer.\"",
+    "formation": "Base word, from Old Norse taka. The past form and past participle are irregular: took, taken.",
+    "affixes": [],
+    "forms": [
+     "takes",
+     "took",
+     "taken",
+     "taking"
+    ],
+    "senses": [
+     {
+      "id": "take|verb#2",
+      "def": "To need an amount of time.",
+      "bn": "(সময়) লাগা",
+      "ex": "The journey takes about two hours by train."
+     },
+     {
+      "id": "take|verb#3",
+      "def": "To use a kind of transport, to swallow a medicine, or to do a test or a course.",
+      "bn": "(যানবাহনে) চড়া; (ওষুধ) খাওয়া; (পরীক্ষা) দেওয়া",
+      "ex": "She took the bus to college and took her final exam in the afternoon."
+     }
+    ]
+   },
+   {
+    "word": "intake",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The amount of food, drink or another substance that you take into your body. Also: the number of people who enter a school or an organization at one time.",
+    "bn": "গ্রহণের পরিমাণ; গ্রহণ; নতুন ভর্তির সংখ্যা",
+    "ipa": "/ˈɪnteɪk/",
+    "say": "IN-tayk",
+    "ex": {
+     "everyday": "I am trying to cut down my sugar intake, so no dessert for me.",
+     "professional": "The college plans to increase its yearly intake of nursing students.",
+     "speaking": "I have reduced my caffeine intake because I was sleeping badly.",
+     "writing": "Schools can encourage a healthy intake of fruit and vegetables by offering them at lunch."
+    },
+    "syn": [
+     "consumption"
+    ],
+    "ant": [],
+    "col": [
+     "daily intake",
+     "calorie intake",
+     "salt intake",
+     "fluid intake",
+     "reduce your intake",
+     "the annual intake of students"
+    ],
+    "grammar": "Usually uncountable or singular for food and drink (your intake of fat; salt intake). Countable for a group of people who join together (this year's intake). The preposition is of: intake of sugar.",
+    "mistakes": "The noun is one word, but the verb is two words in the opposite order: \"reduce your intake of sugar\", but \"take in less sugar\". There is no everyday verb \"to intake\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Turn the word around: intake is what you take in.",
+    "formation": "in (adverb) + take (verb) → intake (noun), from the phrasal verb take in. The two parts change places.",
+    "affixes": [],
+    "forms": [
+     "intakes"
+    ]
+   },
+   {
+    "word": "takeover",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of getting control of a company by buying most of it, or of taking control of a country or an organization.",
+    "bn": "অধিগ্রহণ; নিয়ন্ত্রণ গ্রহণ; দখল",
+    "ipa": "/ˈteɪkoʊvər/",
+    "say": "TAYK-oh-ver",
+    "ex": {
+     "everyday": "Did you hear about the takeover of the local bakery by a big chain?",
+     "professional": "The board rejected the takeover bid because the price was too low.",
+     "speaking": "My uncle lost his job after a takeover, when the new owners closed his branch.",
+     "writing": "A takeover may make a company more efficient, but it often leads to job losses in the short term."
+    },
+    "syn": [
+     "acquisition",
+     "buyout"
+    ],
+    "ant": [],
+    "col": [
+     "a takeover bid",
+     "a hostile takeover",
+     "a military takeover",
+     "a takeover offer",
+     "a company takeover",
+     "the takeover of a rival"
+    ],
+    "grammar": "Countable noun, written as one word. Pattern: the takeover of X by Y. The verb is two words: take over.",
+    "mistakes": "Do not write the verb as one word. \"They plan to take over the firm\" is correct; \"They plan to takeover the firm\" is not.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "When one company takes over another, the event is a takeover: two words for the action, one word for the event.",
+    "formation": "take (verb) + over (adverb) → takeover (noun), from the phrasal verb take over. The noun is written as one word.",
+    "affixes": [],
+    "forms": [
+     "takeovers"
+    ]
+   },
+   {
+    "word": "takeaway",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A meal that you buy at a restaurant or shop and take away to eat somewhere else. This use is British; American English says takeout.",
+    "bn": "কিনে নিয়ে যাওয়ার খাবার; পার্সেল খাবার",
+    "ipa": "/ˈteɪkəweɪ/",
+    "say": "TAYK-uh-way",
+    "ex": {
+     "everyday": "Nobody wanted to cook, so we ordered a takeaway.",
+     "professional": "The restaurant earns almost as much from takeaway orders as from customers who eat in.",
+     "speaking": "On Friday nights my family usually gets a takeaway and watches a film together.",
+     "writing": "The growing popularity of takeaway food has changed eating habits, and home cooking has become less common in some households."
+    },
+    "syn": [
+     "takeout",
+     "carryout"
+    ],
+    "ant": [],
+    "col": [
+     "order a takeaway",
+     "a takeaway meal",
+     "takeaway food",
+     "a takeaway coffee",
+     "a takeaway menu",
+     "the key takeaway"
+    ],
+    "grammar": "Countable noun; it is also used before another noun (takeaway food). The food sense is British; American English uses takeout. In both varieties takeaway also means the main point of a talk (the key takeaway). The verb is two words: take away.",
+    "mistakes": "Shops in South Asia often say \"parcel\" for food that you carry home. In Britain ask for a takeaway, and in North America ask for takeout or say \"to go\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "You take the food away, so it is a takeaway. You take one idea away from a meeting, so that idea is also a takeaway.",
+    "formation": "take (verb) + away (adverb) → takeaway (noun), from the phrasal verb take away. The noun is written as one word.",
+    "affixes": [],
+    "forms": [
+     "takeaways"
+    ],
+    "senses": [
+     {
+      "id": "takeaway|noun#2",
+      "def": "The main point or lesson that you remember from a talk, a meeting or a text.",
+      "bn": "মূল শিক্ষা; মূল বার্তা",
+      "ex": "The key takeaway from the workshop was that small daily habits matter."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tame",
+  "base": "tame",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "environment"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "Tame is the adjective: a tame animal is not afraid of people and is not dangerous; tame can also describe something that is not exciting. Tame is also the verb: to make a wild animal tame, or to bring something powerful under control. Untamed is the opposite adjective: still wild, not controlled by people.",
+  "root": {
+   "form": "tam",
+   "origin": "Old English",
+   "meaning": "not wild; used to people"
+  },
+  "usage": {
+   "basic": "The deer in the park are not afraid of people.",
+   "improved": "The deer in the park are quite tame.",
+   "target": "tame",
+   "why": "\"Tame\" gives the whole idea in one word: an animal of a wild kind that has become used to people and will not run away or attack.",
+   "avoid": "Do not use tame for a quiet or polite person: \"a tame boy\" sounds strange or insulting; say \"a calm boy\" or \"a well-behaved boy\". For animals that always live with people, such as cows and house cats, the usual words are \"domestic\" and \"pet\"."
+  },
+  "related": [
+   {
+    "word": "domesticated",
+    "note": "Used for a kind of animal that people have kept for a very long time, such as cows and dogs. One wild bird can become tame; a whole species is domesticated."
+   },
+   {
+    "word": "wild",
+    "note": "Living in nature, not controlled by people. It is the everyday opposite of tame."
+   },
+   {
+    "word": "docile",
+    "note": "Quiet and easy to control. It can describe an animal or, less kindly, a person."
+   }
+  ],
+  "members": [
+   {
+    "word": "tame",
+    "pos": "adjective",
+    "role": "base",
+    "def": "(Of an animal) not afraid of people and used to living near them; not wild or dangerous.",
+    "bn": "পোষ মানা; পোষা; বশ মানা",
+    "ipa": "/teɪm/",
+    "say": "TAYM",
+    "ex": {
+     "everyday": "The squirrels in the park are so tame that they eat from your hand.",
+     "professional": "Visitors to the farm may touch the tame rabbits, but they must stay away from the horses.",
+     "speaking": "When I was young, we had a tame parrot that sat on my father's shoulder.",
+     "writing": "An animal that appears tame may still behave unpredictably, so wild species should not be kept as pets."
+    },
+    "syn": [
+     "docile",
+     "gentle",
+     "domesticated"
+    ],
+    "ant": [
+     "wild",
+     "fierce"
+    ],
+    "col": [
+     "a tame animal",
+     "a tame bird",
+     "quite tame",
+     "become tame",
+     "tame enough to touch",
+     "rather tame"
+    ],
+    "grammar": "Adjective. Before a noun (a tame bird) or after be and become (The fox became tame). Comparative: tamer, tamest.",
+    "mistakes": "Tame describes animals, not people's character. \"He is a tame child\" is not natural; say \"He is a calm child\" or \"He is well-behaved\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Tame rhymes with name. A tame animal is one that comes when you call its name.",
+    "formation": "Base word, from Old English tam.",
+    "affixes": [],
+    "forms": [
+     "tamer",
+     "tamest"
+    ],
+    "senses": [
+     {
+      "id": "tame|adjective#2",
+      "def": "Not exciting, strong or shocking; a little dull.",
+      "bn": "নিরুত্তাপ; সাদামাটা",
+      "ex": "The ending of the film was rather tame after such an exciting start."
+     }
+    ]
+   },
+   {
+    "word": "tame",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To train a wild animal so that it is not afraid of people and obeys them. Also: to bring something powerful or difficult under control.",
+    "bn": "পোষ মানানো; বশে আনা",
+    "ipa": "/teɪm/",
+    "say": "TAYM",
+    "ex": {
+     "everyday": "It took months to tame the wild horse.",
+     "professional": "The central bank raised interest rates in an effort to tame inflation.",
+     "speaking": "I have tried every product to tame my curly hair, but nothing works on a rainy day.",
+     "writing": "Humans have tamed rivers with dams and canals, but floods remind us that this control is never complete."
+    },
+    "syn": [
+     "domesticate",
+     "train",
+     "control",
+     "subdue"
+    ],
+    "ant": [],
+    "col": [
+     "tame a wild animal",
+     "tame a horse",
+     "tame inflation",
+     "tame a river",
+     "tame your temper",
+     "hard to tame"
+    ],
+    "grammar": "Transitive verb: tame + object. Often passive: The horse was tamed in a few weeks. It is also used for things that are hard to control: tame inflation, tame your hair.",
+    "mistakes": "Tame is not the same as teach or train. You tame a wild animal (it stops being afraid), and then you train it or teach it to do something. For a pet dog say \"train\": \"I trained my dog to sit\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "To tame a lion is to make it tame: one word for the action and for the result.",
+    "formation": "tame (adjective) → tame (verb): the same form, with no ending added. To tame something is to make it tame.",
+    "affixes": [],
+    "forms": [
+     "tames",
+     "tamed",
+     "taming"
+    ]
+   },
+   {
+    "word": "untamed",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Wild; not trained, changed or controlled by people.",
+    "bn": "বুনো; পোষ না-মানা; অদম্য",
+    "ipa": "/ʌnˈteɪmd/",
+    "say": "un-TAYMD",
+    "ex": {
+     "everyday": "Her untamed curls flew in every direction in the wind.",
+     "professional": "The tour company takes small groups into untamed forest far from any road.",
+     "speaking": "I would love to visit a place where nature is still untamed, with no hotels or crowds.",
+     "writing": "As cities expand, areas of untamed land are disappearing, and the animals that depend on them are losing their homes."
+    },
+    "syn": [
+     "wild",
+     "uncontrolled"
+    ],
+    "ant": [
+     "tame",
+     "domesticated"
+    ],
+    "col": [
+     "untamed wilderness",
+     "untamed nature",
+     "untamed land",
+     "an untamed animal",
+     "untamed hair",
+     "wild and untamed"
+    ],
+    "grammar": "Adjective, usually before a noun. It is a rather literary word, used for nature, animals, hair and strong feelings.",
+    "mistakes": "The word is untamed, with -ed; \"untame\" is not used. In everyday speech the normal opposite of tame is wild: \"a wild animal\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "un + tamed: nobody has tamed it yet. Think of a forest with no roads and no fences.",
+    "formation": "un- (not) + tamed (the -ed form of the verb tame) → untamed (adjective).",
+    "affixes": [
+     "un-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "tear",
+  "base": "tear",
+  "lists": [
+   "oxford3000",
+   "everyday"
+  ],
+  "topics": [
+   "psychology",
+   "literature"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A tear is a drop of water that comes from your eye when you cry. Tearful describes a person who is crying or almost crying, or a moment when people cry. Tearfully is the adverb: while crying. A teardrop is a single tear, or the shape of one.",
+  "root": {
+   "form": "tēar",
+   "origin": "Old English",
+   "meaning": "a drop of water from the eye"
+  },
+  "usage": {
+   "basic": "She was crying when she said goodbye to her family at the airport.",
+   "improved": "She said a tearful goodbye to her family at the airport.",
+   "target": "tearful",
+   "why": "\"A tearful goodbye\" is a natural pair of words. The adjective puts the crying and the emotion into the goodbye itself, so the sentence is shorter and stronger.",
+   "avoid": "Tearful is for quiet crying from sadness or strong feeling. Do not use it for a baby that is screaming, or for eyes that are wet because of smoke or onions; say \"My eyes are watering\"."
+  },
+  "related": [
+   {
+    "word": "cry",
+    "note": "The everyday verb: to produce tears because you are sad, hurt or very happy."
+   },
+   {
+    "word": "weep",
+    "note": "A more formal or literary word for cry, usually quiet and for a long time."
+   },
+   {
+    "word": "sob",
+    "note": "To cry noisily, taking short, sudden breaths."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "tier",
+    "note": "One of several levels or rows, as in \"a cake with three tiers\". It sounds the same as tear (from the eye) but is spelled differently."
+   }
+  ],
+  "members": [
+   {
+    "word": "tear",
+    "pos": "noun",
+    "role": "base",
+    "def": "A drop of salty water that comes from your eye when you cry or when your eye hurts.",
+    "bn": "অশ্রু; চোখের জল; চোখের পানি",
+    "ipa": "/tɪr/",
+    "say": "TEER",
+    "ex": {
+     "everyday": "A tear rolled down her cheek as she read the letter.",
+     "professional": "Several employees were in tears when the closure of the factory was announced.",
+     "speaking": "I'm not ashamed to say that I had tears in my eyes at my sister's wedding.",
+     "writing": "Tears are not a sign of weakness; in many cultures they are accepted as a natural response to grief."
+    },
+    "syn": [
+     "teardrop"
+    ],
+    "ant": [],
+    "col": [
+     "burst into tears",
+     "in tears",
+     "tears of joy",
+     "wipe away a tear",
+     "hold back tears",
+     "tears in your eyes"
+    ],
+    "grammar": "Countable noun, usually plural. Fixed phrases: in tears (crying), burst into tears (suddenly start crying), close to tears, bring tears to someone's eyes.",
+    "mistakes": "Use the plural in the fixed phrases: \"She burst into tears\" and \"He was in tears\", not \"burst into tear\" or \"in tear\". Sound: this word rhymes with \"here\". The verb tear (to pull paper or cloth apart) has the same spelling but rhymes with \"hair\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "When you lie down and cry, a tEAR runs toward your EAR. The two words also rhyme.",
+    "formation": "Base word, from Old English tēar.",
+    "affixes": [],
+    "forms": [
+     "tears"
+    ]
+   },
+   {
+    "word": "tearful",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Crying or almost crying. Also: describing a moment when people cry.",
+    "bn": "অশ্রুসজল; অশ্রুসিক্ত; কাঁদো-কাঁদো",
+    "ipa": "/ˈtɪrfəl/",
+    "say": "TEER-ful",
+    "ex": {
+     "everyday": "The little boy gave me a tearful look when his ice cream fell on the ground.",
+     "professional": "After twenty years with the firm, she made a tearful speech at her farewell party.",
+     "speaking": "I get tearful very easily when I watch films about families being separated.",
+     "writing": "The tearful reunions of relatives at airports show how deeply migration affects family life."
+    },
+    "syn": [
+     "weepy",
+     "emotional",
+     "crying"
+    ],
+    "ant": [
+     "cheerful"
+    ],
+    "col": [
+     "a tearful goodbye",
+     "a tearful farewell",
+     "a tearful reunion",
+     "tearful eyes",
+     "become tearful",
+     "a tearful apology"
+    ],
+    "grammar": "Adjective. Before a noun (a tearful goodbye) or after be, become, feel and get (She became tearful).",
+    "mistakes": "Spelling: the ending -ful has one l. Write tearful, not \"tearfull\". Tearful describes people, faces, voices and moments, not wet objects: say \"a wet handkerchief\", not \"a tearful handkerchief\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "tear + ful: eyes full of tears.",
+    "formation": "tear (noun) + -ful → tearful (adjective): full of tears.",
+    "affixes": [
+     "-ful"
+    ],
+    "forms": []
+   },
+   {
+    "word": "tearfully",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "While crying or almost crying.",
+    "bn": "অশ্রুসিক্ত চোখে; কাঁদতে কাঁদতে",
+    "ipa": "/ˈtɪrfəli/",
+    "say": "TEER-fuh-lee",
+    "ex": {
+     "everyday": "\"I lost my bag,\" the girl said tearfully.",
+     "professional": "The witness tearfully described what she had seen that night.",
+     "speaking": "My mother tearfully hugged me at the station when I left for university.",
+     "writing": "Survivors of the flood tearfully thanked the volunteers who had brought them food and blankets."
+    },
+    "syn": [
+     "in tears"
+    ],
+    "ant": [
+     "cheerfully"
+    ],
+    "col": [
+     "say tearfully",
+     "tearfully admit",
+     "tearfully thank",
+     "tearfully hug",
+     "tearfully apologize"
+    ],
+    "grammar": "Adverb. Mostly with verbs of speaking and of showing feeling, before or after the verb: she said tearfully; he tearfully apologized.",
+    "mistakes": "Spelling: tearful + ly gives a double l: tearfully, not \"tearfuly\". In everyday speech \"in tears\" is more common: \"She told me the news in tears\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "tearful + ly: doing something with tears in your eyes.",
+    "formation": "tearful (adjective) + -ly → tearfully (adverb).",
+    "affixes": [
+     "-ful",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "teardrop",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A single drop of water from the eye. Also: the shape of this drop, round at the bottom and pointed at the top.",
+    "bn": "অশ্রুবিন্দু; চোখের জলের ফোঁটা",
+    "ipa": "/ˈtɪrdrɑːp/",
+    "say": "TEER-drop",
+    "ex": {
+     "everyday": "A single teardrop fell onto the photograph in her hand.",
+     "professional": "The jeweler showed us a pair of earrings in the shape of a teardrop.",
+     "speaking": "I noticed a teardrop on my father's cheek, and it was the first time I had seen him cry.",
+     "writing": "The poet uses the image of a teardrop on a window to connect the rain outside with the sadness inside the house."
+    },
+    "syn": [
+     "tear"
+    ],
+    "ant": [],
+    "col": [
+     "a single teardrop",
+     "a teardrop falls",
+     "a teardrop shape",
+     "in the shape of a teardrop",
+     "teardrop earrings"
+    ],
+    "grammar": "Countable noun, written as one word. It is a descriptive, often literary word; in ordinary speech people say \"a tear\". It is common before another noun to describe a shape: a teardrop shape, teardrop earrings.",
+    "mistakes": "Do not put teardrops into the fixed phrases with tears: say \"burst into tears\" and \"in tears\", not \"burst into teardrops\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "tear + drop: one drop, like a raindrop, but from the eye.",
+    "formation": "tear (noun) + drop (noun) → teardrop (noun): a compound, written as one word.",
+    "affixes": [],
+    "forms": [
+     "teardrops"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "teen",
+  "base": "teen",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "education",
+   "psychology"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Teen is a short, informal noun for a young person aged from thirteen to nineteen; its plural, teens, also names those years of life. Teenage is the adjective: of that age, or connected with people of that age. Teenager is the usual, neutral noun for a person of that age.",
+  "root": {
+   "form": "-teen",
+   "origin": "Old English",
+   "meaning": "ten more: the ending of the numbers thirteen to nineteen"
+  },
+  "usage": {
+   "basic": "Many young people between thirteen and nineteen feel pressure from their friends.",
+   "improved": "Many teenagers feel pressure from their friends.",
+   "target": "teenagers",
+   "why": "One exact word replaces a long phrase, and it is the normal word for this age group in both speech and writing.",
+   "avoid": "The short form \"teen\" is informal and belongs mostly to headlines and American speech. In a formal essay write \"teenagers\", \"adolescents\" or \"young people\". Do not call a person of twenty or more a teenager; say \"young adult\"."
+  },
+  "related": [
+   {
+    "word": "adolescent",
+    "note": "A formal word, common in medicine and psychology, for a young person who is changing from a child into an adult."
+   },
+   {
+    "word": "youth",
+    "note": "The time of life when a person is young, or young people as a group."
+   },
+   {
+    "word": "juvenile",
+    "note": "A formal and legal word for a young person who is not yet an adult, as in \"juvenile crime\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "teen",
+    "pos": "noun",
+    "role": "base",
+    "def": "A young person between thirteen and nineteen years old. It is a short, informal word for teenager.",
+    "bn": "কিশোর বা কিশোরী; তেরো থেকে উনিশ বছর বয়সী",
+    "ipa": "/tiːn/",
+    "say": "TEEN",
+    "ex": {
+     "everyday": "The mall was full of teens on the first day of the school break.",
+     "professional": "The library runs a weekly club where any teen can get help with homework.",
+     "speaking": "When I was in my teens, I spent every evening playing cricket with my cousins.",
+     "writing": "In their teens, young people begin to form opinions that are independent of their parents' views."
+    },
+    "syn": [
+     "teenager",
+     "adolescent",
+     "youth"
+    ],
+    "ant": [
+     "adult"
+    ],
+    "col": [
+     "in your teens",
+     "early teens",
+     "late teens",
+     "a teen magazine",
+     "teens and young adults"
+    ],
+    "grammar": "Countable noun. Informal, mainly American, and common in news headlines. The plural with a possessive names the years from thirteen to nineteen: in my teens, in her early teens, in his late teens. It is also used before another noun: a teen magazine.",
+    "mistakes": "For the period of life, use the plural: \"in my teens\", not \"in my teen\". A child of twelve is not yet a teen, because the number twelve does not end in -teen.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "Look at the numbers: thirTEEN, fourTEEN, up to nineTEEN. A teen is anyone whose age ends in -teen.",
+    "formation": "Base word. It comes from -teen, the ending of the numbers thirteen to nineteen.",
+    "affixes": [],
+    "forms": [
+     "teens"
+    ]
+   },
+   {
+    "word": "teenage",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Between thirteen and nineteen years old, or connected with people of that age.",
+    "bn": "কিশোর বয়সী; কৈশোরের; কিশোর-কিশোরীদের",
+    "ipa": "/ˈtiːneɪdʒ/",
+    "say": "TEEN-ayj",
+    "ex": {
+     "everyday": "They have two teenage daughters who are always on their phones.",
+     "professional": "The clinic offers a free advice service for teenage patients.",
+     "speaking": "My teenage years were quite happy, although I argued a lot with my older brother.",
+     "writing": "Teenage drivers have less experience on the road, which is why some countries set special rules for them."
+    },
+    "syn": [
+     "adolescent",
+     "young"
+    ],
+    "ant": [
+     "adult",
+     "grown-up"
+    ],
+    "col": [
+     "teenage years",
+     "a teenage boy",
+     "a teenage girl",
+     "teenage children",
+     "teenage drivers",
+     "a teenage son"
+    ],
+    "grammar": "Adjective, used only before a noun: a teenage son, teenage fashion. After be, use the noun: \"My son is a teenager\".",
+    "mistakes": "Teenage is not a noun. Do not say \"in my teenage\"; say \"in my teenage years\" or \"in my teens\". And do not say \"He is teenage\"; say \"He is a teenager\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "teen + age: of the age that ends in -teen.",
+    "formation": "teen (noun) + age (noun) → teenage (adjective): of the age of the teens.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "teenager",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who is between thirteen and nineteen years old.",
+    "bn": "কিশোর; কিশোরী",
+    "ipa": "/ˈtiːneɪdʒər/",
+    "say": "TEEN-ay-jer",
+    "ex": {
+     "everyday": "Our neighbor's son is a polite teenager who always says hello.",
+     "professional": "The store hires teenagers for weekend work during the holiday season.",
+     "speaking": "As a teenager, I was very shy and hardly spoke in class.",
+     "writing": "Many teenagers feel that adults do not listen to them, so schools should create opportunities for students to express their views."
+    },
+    "syn": [
+     "adolescent",
+     "teen",
+     "youth"
+    ],
+    "ant": [
+     "adult"
+    ],
+    "col": [
+     "as a teenager",
+     "a typical teenager",
+     "a group of teenagers",
+     "a young teenager",
+     "aimed at teenagers",
+     "teenagers and their parents"
+    ],
+    "grammar": "Countable noun. It is a neutral word, correct in both speech and formal writing. Useful pattern: As a teenager, I + past verb.",
+    "mistakes": "A teenager is thirteen to nineteen. Do not use the word for a child of ten or for a person of twenty-two; say \"child\" or \"young adult\". Write it as one word, with no hyphen.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "teenage + r: a teenager is a person of teenage years.",
+    "formation": "teenage (adjective) + -er → teenager (noun, a person). Only r is added, because teenage already ends in e.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "teenagers"
+    ]
+   }
+  ]
+ }
+]

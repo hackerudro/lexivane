@@ -1,0 +1,69 @@
+name: Wrong or unclear vocabulary entry
+description: A definition, example, pronunciation, part of speech, level or note that is wrong or hard to understand.
+title: "Entry: "
+labels: ["content"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. No entry has been reviewed by a human editor yet, so reports like this matter.
+        One entry per issue, please. For a Bengali meaning, use the "Translation improvement" form instead.
+  - type: input
+    id: word
+    attributes:
+      label: Word and part of speech
+      description: As shown in the app.
+      placeholder: "analysis (noun)"
+    validations:
+      required: true
+  - type: input
+    id: family
+    attributes:
+      label: Word family
+      description: The base word of the family, if you know it.
+      placeholder: "analyze"
+  - type: dropdown
+    id: part
+    attributes:
+      label: What is wrong
+      multiple: true
+      options:
+        - Definition
+        - Example sentence
+        - Pronunciation (IPA or the respelling)
+        - Part of speech
+        - Inflected forms
+        - It does not belong in this family
+        - Collocations, synonyms or antonyms
+        - Grammar note or common-mistake note
+        - Word-formation or origin note
+        - Level or frequency label
+        - Spelling
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What the entry says now
+      description: Copy the text exactly.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Why it is wrong or unclear
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What it should say
+      description: Your own words, please. Do not paste text from a dictionary.
+  - type: checkboxes
+    id: original
+    attributes:
+      label: Before you submit
+      options:
+        - label: Any text I suggested is my own wording, not copied from a dictionary or another source.
+          required: true

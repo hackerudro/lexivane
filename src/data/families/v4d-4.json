@@ -1,0 +1,910 @@
+[
+ {
+  "id": "soap",
+  "base": "soap",
+  "lists": [
+   "essential",
+   "everyday"
+  ],
+  "topics": [
+   "healthcare",
+   "culture"
+  ],
+  "level": "A2",
+  "priority": 2,
+  "relation": "Soap is the thing you use with water to wash your hands and body. Soapy describes something that is covered with soap or full of it, such as soapy water. A soap opera is something quite different: a television or radio story about the daily lives of the same group of people, shown in many parts over months or years. It got its name because early programs of this kind were paid for by soap makers.",
+  "root": {
+   "form": "sāpe",
+   "origin": "Old English",
+   "meaning": "soap"
+  },
+  "usage": {
+   "basic": "The floor was wet and had soap on it, so I nearly fell.",
+   "improved": "The floor was wet and soapy, so I nearly fell.",
+   "target": "soapy",
+   "why": "\"Soapy\" packs \"had soap on it\" into one adjective, and it sits naturally next to \"wet\".",
+   "avoid": "Soap is the solid bar or the liquid for washing your hands and body. For hair the usual word is shampoo, for clothes it is detergent or laundry powder, and for plates it is dish soap or dishwashing liquid. \"I washed my hair with soap\" is correct only if you really used soap."
+  },
+  "related": [
+   {
+    "word": "shampoo",
+    "note": "The liquid soap made for washing hair."
+   },
+   {
+    "word": "detergent",
+    "note": "A powder or liquid for washing clothes or dishes. It is stronger than hand soap."
+   },
+   {
+    "word": "lather",
+    "note": "The white mass of small bubbles that soap makes when you rub it with water."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "soup",
+    "note": "A hot liquid food, said /suːp/ with the vowel of \"food\". Soap has the vowel of \"go\". One letter decides whether you wash with it or eat it."
+   }
+  ],
+  "members": [
+   {
+    "word": "soap",
+    "pos": "noun",
+    "role": "base",
+    "def": "A solid bar or a liquid that you use with water to wash your hands, your body or other things.",
+    "bn": "সাবান",
+    "ipa": "/soʊp/",
+    "say": "SOHP",
+    "ex": {
+     "everyday": "There is no soap in the bathroom; can you bring a new bar?",
+     "professional": "All kitchen staff must wash their hands with soap before touching food.",
+     "speaking": "I prefer a simple bar of soap to shower gel, because it lasts longer and has less packaging.",
+     "writing": "Public health campaigns often remind people that washing hands with soap helps to stop illness from spreading."
+    },
+    "senses": [
+     {
+      "id": "soap|noun#2",
+      "def": "A soap opera (informal).",
+      "bn": "টিভি ধারাবাহিক",
+      "ex": "My grandmother never misses her favorite soap."
+     }
+    ],
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a bar of soap",
+     "soap and water",
+     "liquid soap",
+     "hand soap",
+     "wash with soap",
+     "a piece of soap"
+    ],
+    "grammar": "Usually uncountable: some soap, a lot of soap. For one piece, say a bar of soap or a piece of soap, not \"a soap\". The plural soaps is used for different kinds (scented soaps) and, informally, for soap operas. The verb \"soap\" (to rub soap on something) exists but is not common; people usually say \"wash with soap\".",
+    "mistakes": "Not \"I bought two soaps\" for two pieces; say \"two bars of soap\". And do not confuse soap /soʊp/ with soup /suːp/, the hot liquid food.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "sOAp is spelled and said like bOAt and cOAt: a long \"oh\". Picture a small bar of soap floating like a boat in the bath.",
+    "formation": "A simple noun from Old English, with no prefix or suffix.",
+    "affixes": [],
+    "forms": [
+     "soaps"
+    ]
+   },
+   {
+    "word": "soapy",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Covered with soap, full of soap, or feeling or tasting like soap.",
+    "bn": "সাবান-মাখা; সাবানের ফেনাভরা",
+    "ipa": "/ˈsoʊpi/",
+    "say": "SOH-pee",
+    "ex": {
+     "everyday": "Wash the cups in hot soapy water and leave them to dry.",
+     "professional": "The cleaner put up a warning sign because the floor was still soapy.",
+     "speaking": "When I was little, I hated getting soapy water in my eyes during a bath.",
+     "writing": "The surface should be cleaned with warm soapy water before the first coat of paint is applied."
+    },
+    "syn": [
+     "foamy"
+    ],
+    "ant": [],
+    "col": [
+     "soapy water",
+     "warm soapy water",
+     "soapy hands",
+     "a soapy cloth",
+     "a soapy taste"
+    ],
+    "grammar": "Adjective, before a noun (soapy water) or after \"be\", \"feel\" and \"taste\" (My hands are still soapy). The forms soapier and soapiest exist but are not common.",
+    "mistakes": "Do not use the noun as the adjective after \"be\": say \"My hands are soapy\", not \"My hands are soap\". Spelling: soap + y with no e: soapy, not \"soapey\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "Add -y to a material to say \"full of it or covered with it\": salt → salty, dust → dusty, soap → soapy.",
+    "formation": "soap (noun) + -y (full of, covered with) → soapy (adjective).",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "soapier",
+     "soapiest"
+    ]
+   },
+   {
+    "word": "soap opera",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A television or radio story about the daily lives and problems of the same group of people, shown in many parts over a long time.",
+    "bn": "টিভি ধারাবাহিক; ধারাবাহিক নাটক",
+    "ipa": "/ˈsoʊp ˌɑːprə/",
+    "say": "SOHP ah-pruh",
+    "ex": {
+     "everyday": "My mother watches the same soap opera every evening at eight.",
+     "professional": "The actor became well known after ten years in a popular soap opera.",
+     "speaking": "I do not usually watch soap operas, but I got hooked on one while I was staying with my aunt.",
+     "writing": "Some people argue that soap operas can open public discussion of social problems such as debt and family conflict."
+    },
+    "syn": [
+     "soap",
+     "serial"
+    ],
+    "ant": [],
+    "col": [
+     "watch a soap opera",
+     "a daily soap opera",
+     "a popular soap opera",
+     "a long-running soap opera",
+     "a soap opera star"
+    ],
+    "grammar": "Countable noun, written as two words: a soap opera, two soap operas. The main stress is on \"soap\". In conversation people often shorten it to \"a soap\". It can stand before another noun: a soap opera star.",
+    "mistakes": "A soap opera has nothing to do with opera music, and nobody sings in it. Do not use the word for a film, or for a short series with a planned ending; a soap opera goes on for months or years. Remember the article: \"She acts in a soap opera\", not \"She acts in soap opera\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "The first radio stories of this kind were paid for by soap companies, whose advertisements played in the breaks. The soap is gone, but the name stayed.",
+    "formation": "soap (noun) + opera (noun) → soap opera (noun). A compound that began as a joke name: these daily dramas were paid for by soap makers, and \"opera\" made fun of their strong emotions. The meaning cannot be guessed from the two parts.",
+    "affixes": [],
+    "forms": [
+     "soap operas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "shower",
+  "base": "shower",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday"
+  ],
+  "topics": [],
+  "level": "A2",
+  "priority": 1,
+  "relation": "A shower is the thing in a bathroom that sends water down on you, and also the wash you have under it. To shower is to wash yourself in this way. A shower is also a short fall of rain, and showery describes weather with many short falls of rain. The word has nothing to do with \"show\".",
+  "root": {
+   "form": "scūr",
+   "origin": "Old English",
+   "meaning": "a short fall of rain; the bathroom meaning came much later"
+  },
+  "usage": {
+   "basic": "It rained for a short time in the afternoon, and then the sun came out again.",
+   "improved": "There was a shower in the afternoon, and then the sun came out again.",
+   "target": "shower",
+   "why": "A shower is exactly a short fall of rain that soon stops. One noun replaces \"rained for a short time\".",
+   "avoid": "Do not call long, steady rain a shower; a shower is short. In a bathroom, a shower is not a bath: in a bath you sit or lie in water, but in a shower you stand under falling water. American English says \"take a shower\" and British English usually says \"have a shower\"; both are correct."
+  },
+  "related": [
+   {
+    "word": "bath",
+    "note": "A wash in which you sit or lie in a long container of water; also the container itself."
+   },
+   {
+    "word": "drizzle",
+    "note": "Very light rain with tiny drops. Drizzle can last for hours; a shower is heavier and shorter."
+   },
+   {
+    "word": "downpour",
+    "note": "A sudden, very heavy fall of rain."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "show",
+    "note": "To let someone see something. Shower is not \"show\" + -er: it is a separate word with a different vowel, the sound of \"now\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "shower",
+    "pos": "noun",
+    "role": "base",
+    "def": "A place or a piece of equipment in a bathroom where you stand under falling water to wash; also the act of washing in this way.",
+    "bn": "শাওয়ার; শাওয়ারে গোসল (স্নান)",
+    "ipa": "/ˈʃaʊər/",
+    "say": "SHOU-er",
+    "ex": {
+     "everyday": "I take a quick shower every morning before breakfast.",
+     "professional": "Every room in the guesthouse has its own shower and toilet.",
+     "speaking": "After a long day I love a hot shower, because it helps me relax and sleep well.",
+     "writing": "A short shower generally uses less water than a full bath, so it is the better choice in dry regions."
+    },
+    "senses": [
+     {
+      "id": "shower|noun#2",
+      "def": "A short period of rain.",
+      "bn": "এক পশলা বৃষ্টি",
+      "ex": "We waited under a tree until the shower passed."
+     }
+    ],
+    "syn": [],
+    "ant": [],
+    "col": [
+     "take a shower",
+     "a hot shower",
+     "a quick shower",
+     "in the shower",
+     "a heavy shower",
+     "scattered showers"
+    ],
+    "grammar": "Countable noun: a shower, two showers. American English: take a shower; British English: have a shower. \"She is in the shower\" means she is washing now. For rain it is often plural in forecasts: showers in the afternoon. A baby shower or a bridal shower is a party where friends give presents to a woman who is going to have a baby or get married.",
+    "mistakes": "Say \"take a shower\" or \"have a shower\", not \"make a shower\" or \"do a shower\". And do not say \"take a bath\" when you stood under running water; that is a shower.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Both meanings are water falling from above: rain from a cloud, or water from the shower head. A shower in the bathroom is your own small rain.",
+    "formation": "A simple noun from Old English scūr, a short fall of rain. It is not made from \"show\" + -er. The bathroom meaning is much newer and copies the picture of falling rain.",
+    "affixes": [],
+    "forms": [
+     "showers"
+    ]
+   },
+   {
+    "word": "shower",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To wash yourself by standing under a shower.",
+    "bn": "শাওয়ারে গোসল করা",
+    "ipa": "/ˈʃaʊər/",
+    "say": "SHOU-er",
+    "ex": {
+     "everyday": "I usually shower at night, so I can sleep a little longer in the morning.",
+     "professional": "Workers must shower and change their clothes before leaving the factory.",
+     "speaking": "I shower as soon as I get home from soccer practice, because I cannot stand feeling sweaty.",
+     "writing": "Visitors are asked to shower before entering the public swimming pool."
+    },
+    "senses": [
+     {
+      "id": "shower|verb#2",
+      "def": "To give someone a lot of something, such as presents or praise.",
+      "bn": "(উপহার, প্রশংসা) ঢেলে দেওয়া; বর্ষণ করা",
+      "ex": "The children showered their teacher with flowers on her last day."
+     }
+    ],
+    "syn": [
+     "wash",
+     "bathe"
+    ],
+    "ant": [],
+    "col": [
+     "shower and change",
+     "shower every day",
+     "shower quickly",
+     "shower someone with gifts",
+     "shower someone with praise"
+    ],
+    "grammar": "Verb, usually with no object: I shower every morning. Regular: showers, showered, showering. With an object it means to give a lot of something: shower someone with gifts, shower praise on someone. In everyday speech \"take a shower\" is at least as common as the verb alone.",
+    "mistakes": "Do not add \"myself\": say \"I showered\", not \"I showered myself\". And do not mix the two washes: not \"I showered a bath\", but \"I showered\" or \"I took a bath\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "\"Shower someone with gifts\" keeps the rain picture: the presents fall on the person like rain.",
+    "formation": "shower (noun) → shower (verb): the same form used as a verb, with no ending added.",
+    "affixes": [],
+    "forms": [
+     "showers",
+     "showered",
+     "showering"
+    ]
+   },
+   {
+    "word": "showery",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "With many short periods of rain. It describes the weather or a day.",
+    "bn": "থেমে থেমে বৃষ্টি হয় এমন; পশলা বৃষ্টির",
+    "ipa": "/ˈʃaʊəri/",
+    "say": "SHOU-uh-ree",
+    "ex": {
+     "everyday": "Take an umbrella; the forecast says it will be showery all afternoon.",
+     "professional": "Because of the showery weather, the builders could work on the roof for only a few hours.",
+     "speaking": "The weather in my hometown is quite showery in June, so I never leave home without a raincoat.",
+     "writing": "Showery conditions in the harvest season can make it difficult for farmers to dry their crops."
+    },
+    "syn": [
+     "rainy",
+     "wet"
+    ],
+    "ant": [
+     "dry"
+    ],
+    "col": [
+     "showery weather",
+     "a showery day",
+     "showery rain",
+     "showery conditions",
+     "a showery afternoon"
+    ],
+    "grammar": "Adjective, before a noun (showery weather) or after \"be\" (Tomorrow will be showery). It is used only about weather and periods of time, not about people or bathrooms. It is most common in weather forecasts, especially British ones.",
+    "mistakes": "Showery does not mean \"clean after a shower\" or \"having a shower\". \"A showery bathroom\" is wrong; say \"a bathroom with a shower\". Also, showery rain comes and goes; for rain that falls all day, say rainy or wet.",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "Add -y to a kind of weather to describe the day: rain → rainy, wind → windy, shower → showery.",
+    "formation": "shower (noun, a short fall of rain) + -y (having, full of) → showery (adjective).",
+    "affixes": [
+     "-y"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "button",
+  "base": "button",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday"
+  ],
+  "topics": [
+   "technology"
+  ],
+  "level": "A2",
+  "priority": 2,
+  "relation": "A button is the small round object that fastens a shirt or a coat, and also the small part of a machine or screen that you press. To button is to fasten clothes with buttons. To unbutton is the opposite: to open them by pushing the buttons back out of their holes.",
+  "root": {
+   "form": "bouton",
+   "origin": "Old French",
+   "meaning": "a bud; a small round knob"
+  },
+  "usage": {
+   "basic": "It was hot in the room, so he opened the top of his shirt.",
+   "improved": "It was hot in the room, so he unbuttoned his collar.",
+   "target": "unbuttoned",
+   "why": "\"Unbuttoned\" tells the reader exactly how the shirt was opened. \"Opened\" is vague: it could describe a zipper, a box or a door.",
+   "avoid": "Use button and unbutton only for clothes that have buttons. A jacket with a zipper is zipped up and unzipped; shoes are tied and untied. For a machine, button is only a noun: say \"press the button\", not \"button the machine\"."
+  },
+  "related": [
+   {
+    "word": "zipper",
+    "note": "The fastener with two rows of small teeth that you pull open and closed (British: zip). Clothes with a zipper are zipped, not buttoned."
+   },
+   {
+    "word": "fasten",
+    "note": "The general verb for closing clothes, belts and bags, whatever they close with."
+   },
+   {
+    "word": "switch",
+    "note": "A small control that you move up or down, or press, to turn a light or a machine on and off."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "bottom",
+    "note": "The lowest part of something: the bottom of the page. It ends in -om and has a different first vowel from button."
+   }
+  ],
+  "members": [
+   {
+    "word": "button",
+    "pos": "noun",
+    "role": "base",
+    "def": "A small, usually round object sewn on clothes, which you push through a hole to fasten them.",
+    "bn": "বোতাম",
+    "ipa": "/ˈbʌtn/",
+    "say": "BUT-n",
+    "ex": {
+     "everyday": "A button came off my shirt, so I had to sew it back on before work.",
+     "professional": "The tailor replaced the plastic buttons on the jacket with metal ones.",
+     "speaking": "I lost a button from my favorite coat last winter, and I still have not found one that matches.",
+     "writing": "Before the zipper became common, most clothes were fastened with buttons, hooks or ties."
+    },
+    "senses": [
+     {
+      "id": "button|noun#2",
+      "def": "A small part of a machine, or a small area on a screen, that you press to make something happen.",
+      "bn": "বোতাম; বাটন",
+      "ex": "Press the green button to start the machine."
+     }
+    ],
+    "syn": [],
+    "ant": [],
+    "col": [
+     "sew on a button",
+     "the top button",
+     "undo a button",
+     "a missing button",
+     "press a button",
+     "push a button"
+    ],
+    "grammar": "Countable noun: a button, two buttons. On clothes you fasten or undo a button, and you sew a button on. On a machine or a screen you press, push or click a button; use \"on\" for where it is: the red button on the remote control.",
+    "mistakes": "Do not confuse button with bottom. The bottom is the lowest part of something: \"the bottom of the page\". A button fastens a shirt or starts a machine. Spelling: two t's and -on: button, not \"buton\" or \"botton\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "The word once meant a flower bud. A round button on a shirt looks like a small bud waiting to open.",
+    "formation": "A simple noun from Old French bouton (a bud, a small round thing), with no prefix or suffix.",
+    "affixes": [],
+    "forms": [
+     "buttons"
+    ]
+   },
+   {
+    "word": "button",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To fasten a piece of clothing by pushing its buttons through the holes.",
+    "bn": "বোতাম লাগানো; বোতাম আটকানো",
+    "ipa": "/ˈbʌtn/",
+    "say": "BUT-n",
+    "ex": {
+     "everyday": "Button your coat; it is freezing outside.",
+     "professional": "The uniform rules say that staff must button their jackets when they greet guests.",
+     "speaking": "My little nephew is learning to button his own shirt, and it takes him about five minutes.",
+     "writing": "Small children gain confidence when they learn to button their clothes without help."
+    },
+    "syn": [
+     "fasten",
+     "do up"
+    ],
+    "ant": [
+     "unbutton",
+     "undo"
+    ],
+    "col": [
+     "button your shirt",
+     "button your coat",
+     "button a jacket",
+     "button the cuffs",
+     "button up"
+    ],
+    "grammar": "Verb with an object: button your shirt. Regular: buttons, buttoned, buttoning. Often with \"up\": button up your coat, button it up. It can also say where a piece of clothing closes: This dress buttons at the back.",
+    "mistakes": "Spelling: do not double the n: buttoned and buttoning, not \"buttonned\". And do not use the verb for machines: you press a button; you do not \"button\" a machine.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "Button up before you go out in the cold: the verb is just the noun put to work.",
+    "formation": "button (noun) → button (verb): the same form used as a verb, with no ending added.",
+    "affixes": [],
+    "forms": [
+     "buttons",
+     "buttoned",
+     "buttoning"
+    ]
+   },
+   {
+    "word": "unbutton",
+    "pos": "verb",
+    "role": "negative",
+    "def": "To open a piece of clothing by pushing its buttons back out of the holes.",
+    "bn": "বোতাম খোলা",
+    "ipa": "/ˌʌnˈbʌtn/",
+    "say": "un-BUT-n",
+    "ex": {
+     "everyday": "He unbuttoned his jacket and sat down at the table.",
+     "professional": "The nurse asked the patient to unbutton his cuff and roll up his sleeve so that she could check his blood pressure.",
+     "speaking": "The first thing I do when I get home from the office is unbutton my collar and take off my tie.",
+     "writing": "Clothing for older people should be easy to fasten and unbutton, even for stiff fingers."
+    },
+    "syn": [
+     "undo",
+     "unfasten",
+     "open"
+    ],
+    "ant": [
+     "button",
+     "fasten",
+     "do up"
+    ],
+    "col": [
+     "unbutton your shirt",
+     "unbutton your coat",
+     "unbutton your collar",
+     "unbutton the cuffs",
+     "unbutton a jacket"
+    ],
+    "grammar": "Verb with an object: unbutton your shirt. Regular: unbuttons, unbuttoned, unbuttoning. You can also unbutton one button: He unbuttoned the top button. In British English \"undo\" is very common with the same meaning.",
+    "mistakes": "Un- here means \"do the opposite action\", not \"not\". \"He unbuttoned his coat\" means he opened it; it does not mean that he did not button it. Unbutton is only for buttons: for a zipper say unzip, and for shoelaces say untie.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "un- turns an action around: lock → unlock, pack → unpack, button → unbutton.",
+    "formation": "un- (do the opposite action) + button (verb) → unbutton (verb).",
+    "affixes": [
+     "un-"
+    ],
+    "forms": [
+     "unbuttons",
+     "unbuttoned",
+     "unbuttoning"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "plug",
+  "base": "plug",
+  "lists": [
+   "everyday",
+   "technology"
+  ],
+  "topics": [
+   "technology"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A plug is the part at the end of a wire that you push into the wall to get electricity; it is also the round piece that closes the hole in a sink or a bath. To plug is to fill or close a hole, and to plug something in is to connect it to the electricity. To unplug is to take the plug out. A plug-in is a small extra program that adds a new feature to a larger computer program.",
+  "usage": {
+   "basic": "Please take the iron's wire out of the wall before you leave.",
+   "improved": "Please unplug the iron before you leave.",
+   "target": "unplug",
+   "why": "\"Unplug\" says the whole action in one word, and it is the normal verb for disconnecting something from the electricity.",
+   "avoid": "Unplug is not the same as turn off. A television that is turned off may still be plugged in, so say unplug only when the plug really comes out of the wall. Also, in careful English the holes in the wall are an outlet (British: a socket), not a plug, although people sometimes call them a plug in casual speech."
+  },
+  "related": [
+   {
+    "word": "outlet",
+    "note": "The American word for the place in a wall where you connect a plug to the electricity."
+   },
+   {
+    "word": "socket",
+    "note": "The British word for the same thing: the holes in the wall that the plug goes into."
+   },
+   {
+    "word": "disconnect",
+    "note": "A more general and more formal verb: to break the link between two things, with or without a plug."
+   }
+  ],
+  "members": [
+   {
+    "word": "plug",
+    "pos": "noun",
+    "role": "base",
+    "def": "The part at the end of a wire, with metal pins, that you push into the wall to connect a machine to the electricity.",
+    "bn": "প্লাগ",
+    "ipa": "/plʌɡ/",
+    "say": "PLUG",
+    "ex": {
+     "everyday": "The plug on this lamp is broken, so do not use it.",
+     "professional": "The technician checked every plug and cable in the office before the inspection.",
+     "speaking": "When I travel abroad, I always take an adapter, because the plugs are different in other countries.",
+     "writing": "Countries use different types of plug, which is inconvenient for international travelers."
+    },
+    "senses": [
+     {
+      "id": "plug|noun#2",
+      "def": "A round piece of rubber or plastic that closes the hole in a sink or a bath so that the water stays in.",
+      "bn": "সিঙ্ক বা বাথটাবের ছিপি",
+      "ex": "Put the plug in and fill the sink with warm water."
+     }
+    ],
+    "syn": [],
+    "ant": [],
+    "col": [
+     "an electric plug",
+     "pull out the plug",
+     "put the plug in",
+     "a plug and socket",
+     "pull the plug on something"
+    ],
+    "grammar": "Countable noun: a plug, two plugs. You put a plug in or into an outlet (British: a socket) and pull it out. \"Pull the plug on something\" is an idiom: to stop a plan or project, usually by ending the money for it.",
+    "mistakes": "The plug is on the wire; the outlet (British: socket) is in the wall. Learners often call both \"plug\". In careful English say \"Put the plug into the outlet\", not \"Put the wire into the plug\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "PLUG is a short, hard word, like the short push that puts the plug into the wall.",
+    "formation": "A simple noun with no prefix or suffix. Its first meaning was a piece of wood or other material used to fill a hole; the electrical plug got the same name because it also fits into holes.",
+    "affixes": [],
+    "forms": [
+     "plugs"
+    ]
+   },
+   {
+    "word": "plug",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To fill or close a hole with something; with \"in\", to connect a machine to the electricity by pushing its plug into the wall.",
+    "bn": "ছিদ্র বন্ধ করা; প্লাগ লাগানো",
+    "ipa": "/plʌɡ/",
+    "say": "PLUG",
+    "ex": {
+     "everyday": "Can you plug in my phone? The battery is almost dead.",
+     "professional": "The workers plugged the leak in the pipe with a temporary seal until the new part arrived.",
+     "speaking": "I always forget to plug in my laptop at night, so the battery is usually low in the morning.",
+     "writing": "The new rule was written to plug a gap that had allowed some companies to avoid paying the tax."
+    },
+    "syn": [
+     "block",
+     "fill",
+     "connect"
+    ],
+    "ant": [
+     "unplug"
+    ],
+    "col": [
+     "plug in a phone",
+     "plug it in",
+     "plug something into the wall",
+     "plug a hole",
+     "plug a leak",
+     "plug a gap"
+    ],
+    "grammar": "Verb with an object. It doubles the g: plugs, plugged, plugging. The phrasal verb \"plug in\" can be separated: plug in the charger, plug the charger in, plug it in. Use \"into\" for the place: plug the printer into the laptop. Without \"in\", plug means to fill a hole: plug a leak, plug a gap.",
+    "mistakes": "With a pronoun, the pronoun goes in the middle: \"plug it in\", not \"plug in it\". And remember the double g in plugged and plugging.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "A plug fills a hole. To plug in a phone is to fill the holes of the outlet with the pins of the plug.",
+    "formation": "plug (noun) → plug (verb): the same form used as a verb, with no ending added. With \"in\" it makes the phrasal verb plug in.",
+    "affixes": [],
+    "forms": [
+     "plugs",
+     "plugged",
+     "plugging"
+    ]
+   },
+   {
+    "word": "unplug",
+    "pos": "verb",
+    "role": "negative",
+    "def": "To disconnect a machine from the electricity by pulling its plug out of the wall.",
+    "bn": "প্লাগ খোলা; প্লাগ খুলে ফেলা",
+    "ipa": "/ˌʌnˈplʌɡ/",
+    "say": "un-PLUG",
+    "ex": {
+     "everyday": "Unplug the toaster before you try to get the bread out.",
+     "professional": "Please unplug all heaters and kettles before the office closes for the holiday.",
+     "speaking": "I unplug my charger when I am not using it, mostly out of habit.",
+     "writing": "Households can lower their electricity bills if they unplug devices that are not in use."
+    },
+    "senses": [
+     {
+      "id": "unplug|verb#2",
+      "def": "To spend time away from phones, computers and the internet in order to rest (informal).",
+      "bn": "ফোন-ইন্টারনেট থেকে দূরে থেকে বিশ্রাম নেওয়া",
+      "ex": "We go to the village for a week every year to unplug."
+     }
+    ],
+    "syn": [
+     "disconnect"
+    ],
+    "ant": [
+     "plug in",
+     "connect"
+    ],
+    "col": [
+     "unplug the iron",
+     "unplug the charger",
+     "unplug a device",
+     "unplug something from the wall",
+     "unplug and relax"
+    ],
+    "grammar": "Verb with an object: unplug the iron. It doubles the g: unplugs, unplugged, unplugging. Use \"from\" for the place: unplug the lamp from the wall. Without an object it has an informal meaning: to stay away from screens and the internet for a rest.",
+    "mistakes": "The opposite of \"plug in\" is unplug, with no \"in\" or \"out\": say \"Unplug the iron\", not \"Unplug in the iron\". \"Plug out\" is heard in some varieties of English, but it is not the usual form in American or British English.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "un- turns the action around: plug in, then unplug. The plug goes in; the plug comes out.",
+    "formation": "un- (do the opposite action) + plug (verb) → unplug (verb). The g is doubled in unplugged and unplugging.",
+    "affixes": [
+     "un-"
+    ],
+    "forms": [
+     "unplugs",
+     "unplugged",
+     "unplugging"
+    ]
+   },
+   {
+    "word": "plug-in",
+    "alt": [
+     "plugin"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "A small extra program that you add to a larger computer program to give it a new feature.",
+    "bn": "প্লাগ-ইন; বাড়তি সুবিধা যোগ করার ছোট সফটওয়্যার",
+    "ipa": "/ˈplʌɡ ɪn/",
+    "say": "PLUG-in",
+    "ex": {
+     "everyday": "I installed a plug-in that blocks advertisements in my browser.",
+     "professional": "The design team uses a plug-in that checks the colors on every page automatically.",
+     "speaking": "I use a free plug-in that corrects my spelling when I write emails in English.",
+     "writing": "A badly written plug-in can slow down a website and put the data of its users at risk."
+    },
+    "syn": [
+     "add-on",
+     "extension"
+    ],
+    "ant": [],
+    "col": [
+     "install a plug-in",
+     "a browser plug-in",
+     "a free plug-in",
+     "update a plug-in",
+     "remove a plug-in",
+     "a plug-in for the browser"
+    ],
+    "grammar": "Countable noun: a plug-in, two plug-ins. Use \"for\" to name the main program: a plug-in for the browser. It is written with a hyphen or as one word (plugin). Before a noun it can also describe something that works when it is plugged in: a plug-in heater, a plug-in hybrid car.",
+    "mistakes": "Do not confuse the noun with the phrasal verb. The verb is two words with no hyphen: \"Plug in the printer\". The noun has a hyphen or is one word: \"Install the plug-in\". The plural adds -s at the end: plug-ins, not \"plugs-in\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Just as you plug a lamp into the wall to add light, you \"plug\" this small program into a big one to add a feature.",
+    "formation": "plug in (phrasal verb: plug + in) → plug-in (noun): the verb and its particle joined with a hyphen to make a noun, in the same way as log in → login.",
+    "affixes": [],
+    "forms": [
+     "plug-ins"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "monument",
+  "base": "monument",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "culture",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A monument is a statue, building or other structure that reminds people of an important person or event. Monumental is the adjective: very large, very important, or built like a monument. Monumentally is the adverb: to a very great degree.",
+  "root": {
+   "form": "monumentum",
+   "origin": "Latin",
+   "meaning": "something that reminds, from monere (to remind)"
+  },
+  "usage": {
+   "basic": "Building the bridge in two years was a very, very big job.",
+   "improved": "Building the bridge in two years was a monumental task.",
+   "target": "monumental",
+   "why": "\"Monumental\" says in one word that the job was huge and also impressive, like a great monument. It is stronger and more exact than \"very big\".",
+   "avoid": "Do not use \"monumental\" for ordinary things that are only large in size. \"A monumental suitcase\" sounds like a joke; say \"a huge suitcase\". Keep monumental for great tasks, efforts, mistakes and achievements."
+  },
+  "related": [
+   {
+    "word": "memorial",
+    "note": "Something made to remember a dead person or a sad event. A memorial is one kind of monument; a monument can also celebrate a victory or a great leader."
+   },
+   {
+    "word": "statue",
+    "note": "A figure of a person or animal made of stone or metal. Many monuments are statues, but a monument can also be a tower, an arch or a whole building."
+   },
+   {
+    "word": "landmark",
+    "note": "A building or place that is easy to see and helps you know where you are. A famous monument is often a landmark too."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "momentous",
+    "note": "Very important because of its results: a momentous decision. It comes from moment, not from monument. Monumental stresses great size or effort."
+   }
+  ],
+  "members": [
+   {
+    "word": "monument",
+    "pos": "noun",
+    "role": "base",
+    "def": "A statue, building or other structure made to help people remember an important person or event; also a very old building or place that is important in history.",
+    "bn": "স্মৃতিস্তম্ভ; স্মৃতিসৌধ; ঐতিহাসিক স্থাপনা",
+    "ipa": "/ˈmɑːnjəmənt/",
+    "say": "MON-yuh-munt",
+    "ex": {
+     "everyday": "We agreed to meet in front of the war monument in the middle of the park.",
+     "professional": "The city council has set aside money to repair two historic monuments this year.",
+     "speaking": "When I visit a new city, I like to see its famous monuments before anything else.",
+     "writing": "Governments have a duty to protect ancient monuments, because they belong to future generations as well."
+    },
+    "syn": [
+     "memorial",
+     "landmark"
+    ],
+    "ant": [],
+    "col": [
+     "an ancient monument",
+     "a national monument",
+     "a historic monument",
+     "build a monument",
+     "a monument to somebody",
+     "a war monument"
+    ],
+    "grammar": "Countable noun. Pattern: a monument to somebody or something (a monument to the soldiers who died). It can also mean a lasting example of a quality: The bridge is a monument to the skill of its builders.",
+    "mistakes": "The usual preposition is \"to\" for the person or event that is remembered: \"a monument to the victims\". \"A monument of the victims\" is not natural.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A MONUment keeps a MOment of history in people's memory. It is built so that nobody forgets.",
+    "formation": "From Latin monumentum (something that reminds), from monere (to remind). It is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "monuments"
+    ]
+   },
+   {
+    "word": "monumental",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very large, very important or very impressive; so great that it is hard to believe.",
+    "bn": "বিশাল; অত্যন্ত গুরুত্বপূর্ণ; যুগান্তকারী",
+    "ipa": "/ˌmɑːnjəˈmentl/",
+    "say": "mon-yuh-MEN-tul",
+    "ex": {
+     "everyday": "Cleaning the whole house after the flood was a monumental job.",
+     "professional": "Moving all our customer records to the new system was a monumental task for such a small team.",
+     "speaking": "For me, passing the driving test at the fifth attempt felt like a monumental achievement.",
+     "writing": "Ending extreme poverty is a monumental challenge that no single country can meet alone."
+    },
+    "syn": [
+     "enormous",
+     "massive",
+     "historic"
+    ],
+    "ant": [
+     "minor",
+     "trivial"
+    ],
+    "col": [
+     "a monumental task",
+     "a monumental achievement",
+     "a monumental mistake",
+     "a monumental effort",
+     "a monumental challenge",
+     "of monumental importance"
+    ],
+    "grammar": "Adjective, usually before a noun: a monumental task, a monumental mistake. It is already very strong, so it goes with \"truly\" or \"absolutely\" more naturally than with \"very\": a truly monumental effort. It can also describe art or buildings made on a very large scale: monumental sculpture.",
+    "mistakes": "Do not confuse monumental with momentous. A momentous day or decision is very important because of what follows from it. Monumental stresses great size, effort or degree: say \"a monumental task\", not \"a momentous task\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Think of the size of a great monument. A monumental task is as big as that.",
+    "formation": "monument (noun) + -al → monumental (adjective).",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "monumentally",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "To a very great degree; extremely.",
+    "bn": "অত্যন্ত; প্রচণ্ডভাবে; বিশাল মাত্রায়",
+    "ipa": "/ˌmɑːnjəˈmentəli/",
+    "say": "mon-yuh-MEN-tuh-lee",
+    "ex": {
+     "everyday": "It was a monumentally bad idea to start painting the kitchen an hour before the guests arrived.",
+     "professional": "The project turned out to be monumentally expensive, so the board stopped it.",
+     "speaking": "To be honest, I find long meetings without a clear plan monumentally boring.",
+     "writing": "Rebuilding a city after an earthquake is monumentally difficult, even with international help."
+    },
+    "syn": [
+     "extremely",
+     "enormously",
+     "hugely"
+    ],
+    "ant": [
+     "slightly"
+    ],
+    "col": [
+     "monumentally difficult",
+     "monumentally stupid",
+     "monumentally important",
+     "monumentally expensive",
+     "monumentally boring"
+    ],
+    "grammar": "Adverb of degree, almost always before an adjective: monumentally difficult. It is often used with negative ideas (monumentally stupid, monumentally boring), and it sounds strong and a little dramatic.",
+    "mistakes": "Spelling: monumental + -ly = monumentally, with -ally at the end, not \"monumentaly\". It is a very strong word, so keep it for things that really are extreme; for ordinary cases \"very\" or \"extremely\" is enough.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "monumental + ly. If a mistake is as big as a monument, it is monumentally bad.",
+    "formation": "monumental (adjective) + -ly → monumentally (adverb).",
+    "affixes": [
+     "-al",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

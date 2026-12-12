@@ -1,0 +1,71 @@
+{
+  "batch": "25",
+  "reviewed": [
+    "luck", "mature", "modest", "moral", "normal", "official", "origin",
+    "perfect", "polite", "popular", "practice", "private", "pride", "pure",
+    "quiet", "rare", "reason", "regular", "sad", "safe", "sense", "serious",
+    "short", "silent", "sincere", "special", "suit", "superior"
+  ],
+  "patches": [
+    {
+      "family": "moral", "word": "immoral", "pos": "adjective", "field": "memory",
+      "old": "im + moral: double m, like immature and impossible.",
+      "new": "im + moral: double m, like immature and immortal.",
+      "category": "spelling",
+      "reason": "\"Impossible\" has only one m, so it is a false example of the double-m pattern; \"immortal\" fits."
+    },
+    {
+      "family": "private", "word": "privacy", "pos": "noun", "field": "formation",
+      "old": "private → privac- + -y → privacy (noun). The -te changes to -c.",
+      "new": "private (adjective) + -cy → privacy (noun). The final -te is dropped.",
+      "category": "derivation",
+      "reason": "The suffix is -cy (as the affixes field already says), not -y; the old note contradicted the affix list."
+    },
+    {
+      "family": "quiet", "word": "quietness", "pos": "noun", "field": "col",
+      "old": "the quietness of; unusual quietness; peace and quietness",
+      "new": "the quietness of; unusual quietness",
+      "category": "collocation",
+      "reason": "The fixed phrase is \"peace and quiet\", as this member's own mistakes note and the quiet (noun) entry teach; \"peace and quietness\" is not a common partnership and misleads learners."
+    },
+    {
+      "family": "superior", "word": "superiority", "pos": "noun", "field": "mistakes",
+      "old": "Do not say \"superiority than\" or \"superiority to\" for the noun. Say \"superiority over\": \"their superiority over their rivals\".",
+      "new": "Do not say \"superiority than\". The usual pattern for the noun is \"superiority over\": \"their superiority over their rivals\".",
+      "category": "grammar",
+      "reason": "\"Superiority to\" is accepted standard English alongside \"superiority over\", so it should not be listed as an error; only \"than\" is wrong."
+    }
+  ],
+  "flags": [
+    {
+      "family": "mature", "word": "mature", "pos": "adjective", "field": "forms",
+      "category": "inflection",
+      "issue": "The adjective lists \"matures; matured; maturing\", which are verb inflections. The adjective has no inflected forms in normal use (comparative is \"more mature\", as the grammar note says). Either empty the forms list or add a separate verb member for mature and move these forms there."
+    },
+    {
+      "family": "moral", "word": "moral", "pos": "adjective", "field": "forms",
+      "category": "inflection",
+      "issue": "The adjective lists \"morals\", which is the plural of the noun moral, not a form of the adjective. Empty the forms list, or add a noun member (the moral of a story; morals) and move the plural there."
+    },
+    {
+      "family": "popular", "word": "popularity", "pos": "noun", "field": "syn",
+      "category": "other",
+      "issue": "\"fame\" is listed as a synonym, but the family's own usage.avoid and related notes teach that famous (known by many) is not the same as popular (liked by many). I would drop \"fame\" and keep \"appeal; approval\"."
+    },
+    {
+      "family": "origin", "field": "usage.avoid",
+      "category": "other",
+      "issue": "The note names a real company (\"a genuine Samsung phone\", \"an original Samsung phone\"). If the no-real-organizations rule applies to existing text, reword to a generic product, for example \"a genuine leather bag\" as the original (adjective) mistakes note already does."
+    },
+    {
+      "family": "sense", "word": "nonsense", "pos": "noun", "field": "mistakes",
+      "category": "grammar",
+      "issue": "The note says never to say \"a nonsense\", but the collocation list of the same member includes \"make a nonsense of\" (standard British English), and British English also says \"It is a nonsense to ...\". Either soften the note (for example: normally no \"a\", except in the British phrase \"make a nonsense of\") or remove that collocation."
+    },
+    {
+      "family": "superior", "word": "superior", "pos": "adjective", "field": "affixes",
+      "category": "derivation",
+      "issue": "All three members list the affix \"super-\", but superior is not an English prefix formation: it is the Latin comparative of superus, as the formation note correctly says. Consider removing \"super-\" from the affixes of superior (adjective and noun) and superiority (keeping \"-ity\")."
+    }
+  ]
+}

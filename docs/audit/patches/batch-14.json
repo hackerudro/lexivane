@@ -1,0 +1,93 @@
+{
+  "batch": "14",
+  "reviewed": [
+    "refer",
+    "succeed",
+    "encourage",
+    "curious",
+    "intelligent",
+    "account",
+    "administer",
+    "advertise",
+    "commerce",
+    "commit",
+    "construct",
+    "consult",
+    "cooperate",
+    "corporate",
+    "direct",
+    "dominate",
+    "entrepreneur",
+    "execute",
+    "industry",
+    "innovate",
+    "perform",
+    "profession",
+    "promote",
+    "recruit",
+    "retire",
+    "supervise",
+    "value",
+    "wealth"
+  ],
+  "patches": [
+    {
+      "family": "commerce",
+      "field": "lookalike:commence",
+      "old": "A formal word for \"begin\". Only two letters are different from commerce, so read carefully.",
+      "new": "A formal word for \"begin\". Only one letter is different from commerce (n in place of r), so read carefully.",
+      "category": "spelling",
+      "reason": "Commence and commerce differ by one letter (n/r), not two."
+    },
+    {
+      "family": "retire",
+      "word": "retiree",
+      "pos": "noun",
+      "field": "formation",
+      "old": "retire (verb) + -ee (a person) → retiree. The final e of retire joins the ending, so there are only two e's.",
+      "new": "retire (verb) + -ee (a person) → retiree. The final e of retire joins the ending, so the word ends in two e's, not three.",
+      "category": "spelling",
+      "reason": "Retiree has three e's in total; the note only means the ending is -ee, not -eee, so the count as written is wrong."
+    }
+  ],
+  "flags": [
+    {
+      "family": "dominate",
+      "field": "lookalike:domestic",
+      "category": "etymology",
+      "issue": "The note says domestic comes from 'a different Latin word (domus, house)', which suggests the two are unrelated. In fact dominus (master) is itself built on domus (master of the house). I would reword to say that domestic comes from domus (house), a related word, but that the meanings are now far apart."
+    },
+    {
+      "family": "commit",
+      "word": "commit",
+      "pos": "verb",
+      "field": "mistakes",
+      "category": "grammar",
+      "issue": "The note calls 'We commit to reduce waste' wrong. 'Commit to doing' is the safer pattern, but 'commit (yourself) to do something' is recorded in learner dictionaries, especially in British English. I would soften 'not' to 'is safer than'."
+    },
+    {
+      "family": "retire",
+      "word": "retired",
+      "pos": "adjective",
+      "field": "syn",
+      "category": "other",
+      "issue": "The only synonym given is 'pensioned', which is rare and unnatural as a standalone adjective (the usual phrase is 'pensioned off', with a different tone). I would replace it with a plain phrase such as 'no longer working' or leave the list empty."
+    },
+    {
+      "family": "administer",
+      "word": "administer",
+      "pos": "verb",
+      "field": "grammar",
+      "category": "other",
+      "issue": "The model sentence names a real organization ('The exam is administered by the British Council'). If the house rule is no real organizations in example text, change it to something like 'The exam is administered by an independent board'."
+    },
+    {
+      "family": "advertise",
+      "word": "advertise",
+      "pos": "verb",
+      "field": "ex.speaking",
+      "category": "example",
+      "issue": "The example names a real company ('advertise on Facebook'). If real organizations are not allowed in examples, change it to 'advertise on social media'."
+    }
+  ]
+}

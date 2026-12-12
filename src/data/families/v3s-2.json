@@ -1,0 +1,1046 @@
+[
+ {
+  "id": "enforce",
+  "base": "enforce",
+  "lists": [
+   "awl",
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "crime",
+   "government"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Enforce is the action: to make sure that people obey a law, rule or decision. Enforcement is the work of making people obey it. Enforceable describes a rule or agreement that can really be enforced. Unenforceable is the negative: it describes a rule or agreement that nobody can make people obey.",
+  "root": {
+   "form": "en- + force",
+   "origin": "Old French enforcier, from Latin fortis",
+   "meaning": "to put strength into something (fortis = strong)"
+  },
+  "usage": {
+   "basic": "The city has a rule against dropping litter, but nobody makes people follow it.",
+   "improved": "The city has a rule against dropping litter, but nobody enforces it.",
+   "target": "enforces",
+   "why": "\"Enforce\" is the exact verb for making people obey a rule or law. One word replaces \"makes people follow\".",
+   "avoid": "Enforce is for laws, rules, bans and official decisions. For a personal habit it sounds too heavy: \"I enforce my diet\" is strange; say \"I stick to my diet\"."
+  },
+  "related": [
+   {
+    "word": "impose",
+    "note": "To introduce a rule, tax or punishment and make people accept it. First a government imposes a ban; then the police enforce it."
+   },
+   {
+    "word": "implement",
+    "note": "To put a plan or decision into action. It is about starting to use something, not about making people obey."
+   },
+   {
+    "word": "comply",
+    "note": "To obey a rule or request. It is the other side of enforce: the authorities enforce the rules and people comply with them."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "reinforce",
+    "note": "To make something stronger: reinforce a wall, reinforce an idea. It does not mean to enforce something again."
+   }
+  ],
+  "members": [
+   {
+    "word": "enforce",
+    "pos": "verb",
+    "role": "base",
+    "def": "To make sure that people obey a law, rule or decision.",
+    "bn": "বলবৎ করা; কার্যকর করা; প্রয়োগ করা",
+    "ipa": "/ɪnˈfɔrs/",
+    "say": "in-FORS",
+    "ex": {
+     "everyday": "Our building has a no-noise rule after ten at night, but nobody enforces it.",
+     "professional": "Managers must enforce the safety rules on every shift, not only during inspections.",
+     "speaking": "In my city the police have started to enforce the speed limit near schools, and I think it's working.",
+     "writing": "A law that the state cannot enforce does little to change people's behavior."
+    },
+    "syn": [
+     "apply",
+     "impose",
+     "carry out",
+     "implement"
+    ],
+    "ant": [
+     "ignore",
+     "relax"
+    ],
+    "col": [
+     "enforce the law",
+     "enforce a rule",
+     "enforce a ban",
+     "strictly enforce",
+     "enforce the speed limit",
+     "enforce a contract"
+    ],
+    "grammar": "Transitive verb. The object is a law, rule, ban, right or contract, not a person. It is often passive: The ban is strictly enforced. Pattern: enforce something on / against somebody.",
+    "mistakes": "Do not use enforce with a person and \"to\". \"My parents enforced me to study medicine\" is wrong; say \"My parents forced me to study medicine\". You force a person, but you enforce a rule.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "en + FORCE: to enforce a rule is to put force behind it, so that it is more than words on paper.",
+    "formation": "en- (to put into) + force (noun) → enforce (verb): to put force behind a rule.",
+    "affixes": [
+     "en-"
+    ],
+    "forms": [
+     "enforces",
+     "enforced",
+     "enforcing"
+    ]
+   },
+   {
+    "word": "enforcement",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of making sure that people obey a law or rule.",
+    "bn": "বলবৎকরণ; (আইনের) প্রয়োগ",
+    "ipa": "/ɪnˈfɔrsmənt/",
+    "say": "in-FORS-munt",
+    "ex": {
+     "everyday": "Parking rules mean little on our street because there is almost no enforcement.",
+     "professional": "He worked in law enforcement for ten years before he joined our security team.",
+     "speaking": "I think stricter enforcement of traffic rules would make the roads in my city much safer.",
+     "writing": "Environmental laws are only as strong as their enforcement."
+    },
+    "syn": [
+     "application",
+     "implementation",
+     "policing"
+    ],
+    "ant": [],
+    "col": [
+     "law enforcement",
+     "strict enforcement",
+     "enforcement of the law",
+     "enforcement agency",
+     "enforcement action",
+     "lack of enforcement"
+    ],
+    "grammar": "Uncountable noun. \"Enforcement of + law / rule\": the enforcement of safety standards. \"Law enforcement\" (no article) means the police and similar services; a person who works there is a law enforcement officer.",
+    "mistakes": "The preposition is \"of\", not \"on\" or \"for\": \"the enforcement of the rules\". Because it is uncountable, do not say \"an enforcement\" or \"enforcements\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "enforce + ment. A rule on paper is only the first half; enforcement is the half that happens on the street.",
+    "formation": "enforce (verb) + -ment → enforcement (noun).",
+    "affixes": [
+     "en-",
+     "-ment"
+    ],
+    "forms": []
+   },
+   {
+    "word": "enforceable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "(Of a law, rule or agreement) able to be enforced, so that people can really be made to obey it.",
+    "bn": "বলবৎযোগ্য; প্রয়োগযোগ্য",
+    "ipa": "/ɪnˈfɔrsəbəl/",
+    "say": "in-FORS-uh-bul",
+    "ex": {
+     "everyday": "A promise between friends is not enforceable, but most people keep their word anyway.",
+     "professional": "Our lawyer checked that the agreement is enforceable in both countries.",
+     "speaking": "I support a ban on plastic bags, but only if it is actually enforceable.",
+     "writing": "International agreements on pollution need clear and enforceable targets."
+    },
+    "syn": [
+     "binding",
+     "valid"
+    ],
+    "ant": [
+     "unenforceable"
+    ],
+    "col": [
+     "legally enforceable",
+     "enforceable contract",
+     "enforceable agreement",
+     "enforceable right",
+     "enforceable by law"
+    ],
+    "grammar": "Adjective, after \"be\" (the contract is enforceable) or before a noun (an enforceable right). Patterns: enforceable by law, enforceable against somebody. It is mostly used in legal and official language.",
+    "mistakes": "Keep the e before -able: enforceable, not \"enforcable\". The e stays so that c keeps its /s/ sound, as in noticeable and replaceable.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "enforce + able = able to be enforced. If a judge can make people follow it, it is enforceable.",
+    "formation": "enforce (verb) + -able → enforceable (adjective). The final e of enforce stays, so that c keeps its /s/ sound.",
+    "affixes": [
+     "en-",
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unenforceable",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "(Of a law, rule or agreement) impossible to enforce, so that nobody can be made to obey it.",
+    "bn": "অপ্রয়োগযোগ্য; যা বলবৎ করা যায় না",
+    "ipa": "/ˌʌnɪnˈfɔrsəbəl/",
+    "say": "un-in-FORS-uh-bul",
+    "ex": {
+     "everyday": "A rule of \"no phones at dinner\" is unenforceable in a house full of teenagers.",
+     "professional": "The court decided that the clause was unenforceable because its wording was too vague.",
+     "speaking": "To be honest, I think a total ban on street food would be unenforceable in my city.",
+     "writing": "Laws that most citizens regard as unfair often prove unenforceable in practice."
+    },
+    "syn": [
+     "unworkable",
+     "void"
+    ],
+    "ant": [
+     "enforceable",
+     "binding"
+    ],
+    "col": [
+     "legally unenforceable",
+     "unenforceable contract",
+     "unenforceable law",
+     "unenforceable in practice",
+     "prove unenforceable"
+    ],
+    "grammar": "Adjective, mostly after \"be\", \"prove\" or \"become\" (the rule proved unenforceable), and sometimes before a noun (an unenforceable promise).",
+    "mistakes": "The negative takes un-, not in-: write \"unenforceable\", not \"inenforceable\". Remember the two prefixes in a row: un + en + force + able.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "un + enforceable. Picture a \"keep off the grass\" sign in a park with no guards: the rule is there, but it is unenforceable.",
+    "formation": "un- (not) + enforceable (adjective) → unenforceable (adjective).",
+    "affixes": [
+     "un-",
+     "en-",
+     "-able"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "engage",
+  "base": "engage",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "education",
+   "employment",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Engage is the action: to take part in something, or to catch and hold someone's interest. Engagement is the state of being involved, or a promise to marry. Engaged describes a person who is busy with and interested in something, or who has promised to marry. Engaging describes a person or thing that is pleasant and holds your attention. Disengage is the opposite action: to pull away and stop being involved.",
+  "root": {
+   "form": "engager (en- + gage)",
+   "origin": "French",
+   "meaning": "to put under a pledge: to bind by a promise (gage = a pledge)"
+  },
+  "usage": {
+   "basic": "Good teachers make students interested and get them to take part in the lesson.",
+   "improved": "Good teachers engage students in the lesson.",
+   "target": "engage",
+   "why": "\"Engage\" joins two ideas in one verb: catching the students' interest and getting them to take part.",
+   "avoid": "Do not use \"engage in\" for simple everyday actions. \"Last night I engaged in watching television\" sounds stiff; say \"I watched television\". \"Engage in\" suits more formal talk about activities such as debate, trade or sport."
+  },
+  "related": [
+   {
+    "word": "involve",
+    "note": "To include someone in an activity. You can be involved without being interested; engaged suggests real attention and interest."
+   },
+   {
+    "word": "participate",
+    "note": "To take part in an activity. It is close to \"engage in\", but says nothing about how interested the person is."
+   },
+   {
+    "word": "attract",
+    "note": "To make someone interested or make them come. Attracting attention is the first step; engaging people means keeping it."
+   }
+  ],
+  "members": [
+   {
+    "word": "engage",
+    "pos": "verb",
+    "role": "base",
+    "def": "To take part in an activity; to attract and keep someone's interest or attention.",
+    "bn": "অংশ নেওয়া; যুক্ত করা; মনোযোগ ধরে রাখা",
+    "ipa": "/ɪnˈɡeɪdʒ/",
+    "say": "in-GAYJ",
+    "ex": {
+     "everyday": "It is hard to engage a tired child in homework after a long school day.",
+     "professional": "We need to engage with our customers before we redesign the product.",
+     "speaking": "I try to engage in some kind of exercise every day, even if it's only a short walk.",
+     "writing": "Schools should encourage students to engage in debate rather than simply memorize facts."
+    },
+    "syn": [
+     "take part",
+     "participate",
+     "involve",
+     "attract",
+     "occupy"
+    ],
+    "ant": [
+     "disengage",
+     "withdraw"
+    ],
+    "col": [
+     "engage in conversation",
+     "engage in an activity",
+     "engage with customers",
+     "engage students",
+     "engage someone's attention",
+     "actively engage"
+    ],
+    "grammar": "Three main patterns. \"Engage in + noun / -ing\": take part in an activity. \"Engage with + person / idea\": get involved with them and try to understand them. \"Engage + person\": hold their interest. In formal English, \"engage somebody as / to do\" means to hire them.",
+    "mistakes": "Do not leave out the preposition or use \"to\". \"Children should engage sports\" and \"engage to sports\" are wrong; say \"engage in sports\". Use \"in\" for activities and \"with\" for people and ideas.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "When the gears of a machine engage, they lock together and start to work. When you engage in something, you lock in and take part.",
+    "formation": "The base word of the family, from French engager (to bind by a promise).",
+    "affixes": [],
+    "forms": [
+     "engages",
+     "engaged",
+     "engaging"
+    ]
+   },
+   {
+    "word": "engagement",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The state of being involved in and interested in something; also, an agreement to marry someone.",
+    "bn": "সম্পৃক্ততা; অংশগ্রহণ; বাগদান",
+    "ipa": "/ɪnˈɡeɪdʒmənt/",
+    "say": "in-GAYJ-munt",
+    "ex": {
+     "everyday": "They announced their engagement at a family dinner last weekend.",
+     "professional": "Employee engagement improved after the company introduced flexible hours.",
+     "speaking": "My cousin's engagement party was the biggest family event I went to last year.",
+     "writing": "Greater public engagement in local decisions can strengthen trust in government."
+    },
+    "syn": [
+     "involvement",
+     "participation",
+     "commitment"
+    ],
+    "ant": [
+     "disengagement"
+    ],
+    "col": [
+     "employee engagement",
+     "student engagement",
+     "community engagement",
+     "public engagement",
+     "engagement ring",
+     "a prior engagement"
+    ],
+    "grammar": "Uncountable for involvement: engagement with the community, engagement in politics. Countable for an agreement to marry (their engagement) and, in formal English, for an arrangement to be somewhere (a prior engagement).",
+    "mistakes": "An engagement is not a wedding. The engagement is the promise to marry; the wedding comes later. Say \"her engagement to a doctor\", not \"her engagement with a doctor\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "An engagement ring shows a promise. In the same way, engagement at work or in class means you have given your attention and mean to stay.",
+    "formation": "engage (verb) + -ment → engagement (noun).",
+    "affixes": [
+     "-ment"
+    ],
+    "forms": [
+     "engagements"
+    ]
+   },
+   {
+    "word": "engaged",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Busy with something and interested in it; also, having promised to marry someone.",
+    "bn": "নিয়োজিত; সম্পৃক্ত; বাগদত্ত",
+    "ipa": "/ɪnˈɡeɪdʒd/",
+    "say": "in-GAYJD",
+    "ex": {
+     "everyday": "My sister got engaged in June, and the wedding is next spring.",
+     "professional": "We want every new employee to feel engaged from the first week.",
+     "speaking": "I feel most engaged in class when the teacher asks us to solve real problems.",
+     "writing": "Lessons should be designed so that every student is actively engaged, not only the most confident ones."
+    },
+    "syn": [
+     "involved",
+     "busy",
+     "occupied",
+     "committed"
+    ],
+    "ant": [
+     "disengaged",
+     "uninterested"
+    ],
+    "col": [
+     "get engaged",
+     "engaged to someone",
+     "engaged in a task",
+     "actively engaged",
+     "fully engaged",
+     "an engaged couple"
+    ],
+    "grammar": "Adjective, usually after \"be\", \"get\", \"feel\" or \"stay\". \"Engaged in + activity\"; \"engaged with + topic or people\"; \"engaged to + person\" for a promise to marry. In British English a phone line that is busy is \"engaged\".",
+    "mistakes": "For marriage the preposition is \"to\": \"She is engaged to a teacher\", not \"engaged with a teacher\". Do not confuse engaged (how a person feels) with engaging (what an interesting thing is like).",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Engaged students lean forward and ask questions; an engaged couple is planning a wedding. In both cases there is a real commitment.",
+    "formation": "engage (verb) + -d → engaged (adjective). It began as the past participle of engage.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "engaging",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Pleasant and interesting in a way that holds your attention.",
+    "bn": "আকর্ষণীয়; মনোগ্রাহী; চিত্তাকর্ষক",
+    "ipa": "/ɪnˈɡeɪdʒɪŋ/",
+    "say": "in-GAY-jing",
+    "ex": {
+     "everyday": "Our new neighbor has an engaging smile and a kind word for everyone.",
+     "professional": "Her presentation was clear, short and engaging, so nobody looked at their phone.",
+     "speaking": "My history teacher was so engaging that I looked forward to every lesson.",
+     "writing": "Museums need engaging displays if they hope to attract younger visitors."
+    },
+    "syn": [
+     "charming",
+     "appealing",
+     "interesting",
+     "attractive"
+    ],
+    "ant": [
+     "boring",
+     "dull"
+    ],
+    "col": [
+     "engaging personality",
+     "engaging smile",
+     "engaging manner",
+     "engaging story",
+     "engaging content",
+     "highly engaging"
+    ],
+    "grammar": "Adjective, before a noun (an engaging speaker) or after \"be\" (the book is engaging). Comparative and superlative: more engaging, most engaging. It describes the person or thing that causes the interest.",
+    "mistakes": "Do not mix up engaging and engaged. \"The lesson was very engaged\" is wrong; say \"The lesson was very engaging\" and \"The students were engaged\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "An engaging story engages you: it takes hold of your attention and does not let go.",
+    "formation": "engage (verb) + -ing → engaging (adjective). The final e of engage is dropped.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "disengage",
+    "pos": "verb",
+    "role": "negative",
+    "def": "To stop being involved in or interested in something; to separate one thing from another thing that it was joined to.",
+    "bn": "সরে আসা; নিজেকে বিচ্ছিন্ন করা; ছাড়িয়ে নেওয়া",
+    "ipa": "/ˌdɪsɪnˈɡeɪdʒ/",
+    "say": "dis-in-GAYJ",
+    "ex": {
+     "everyday": "After an hour of arguing, I decided to disengage and go for a walk.",
+     "professional": "When staff feel ignored, they disengage from their work and do only the minimum.",
+     "speaking": "I disengage from social media on weekends because it helps me relax.",
+     "writing": "Young people may disengage from politics if they believe that their votes change nothing."
+    },
+    "syn": [
+     "withdraw",
+     "detach",
+     "pull away",
+     "release"
+    ],
+    "ant": [
+     "engage",
+     "connect",
+     "involve"
+    ],
+    "col": [
+     "disengage from politics",
+     "disengage from work",
+     "disengage from a conversation",
+     "disengage the clutch",
+     "emotionally disengage"
+    ],
+    "grammar": "Usually \"disengage from + noun\" (no object): disengage from the debate. With an object it means to free or separate something: disengage the clutch, disengage yourself from an argument. It is rather formal. Related words: disengaged (adjective) and disengagement (noun).",
+    "mistakes": "Do not use disengage for ending a promise to marry. \"They disengaged last month\" is wrong; say \"They broke off their engagement last month\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "dis- turns the action around: engage is to lock in, disengage is to unlock and step back.",
+    "formation": "dis- (the opposite action) + engage (verb) → disengage (verb).",
+    "affixes": [
+     "dis-"
+    ],
+    "forms": [
+     "disengages",
+     "disengaged",
+     "disengaging"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "enormous",
+  "base": "enormous",
+  "lists": [
+   "oxford3000",
+   "awl",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Enormous is the adjective: extremely large in size, amount or degree. Enormously is the adverb: very much, to a very great degree. Enormity is the noun for the very great size or seriousness of something, usually something bad or difficult.",
+  "root": {
+   "form": "enormis (e- + norma)",
+   "origin": "Latin",
+   "meaning": "out of + the normal rule or pattern: far outside the usual size"
+  },
+  "usage": {
+   "basic": "The new airport cost a very, very big amount of money.",
+   "improved": "The new airport cost an enormous amount of money.",
+   "target": "enormous",
+   "why": "One strong adjective replaces \"very, very big\". \"An enormous amount of\" is a natural phrase in both speaking and writing.",
+   "avoid": "Do not use \"enormous\" for something that is only rather big, or next to a small exact figure. \"An enormous rise of 2 percent\" sounds silly. Keep it for things that are truly very large."
+  },
+  "related": [
+   {
+    "word": "huge",
+    "note": "The most common everyday word for \"extremely big\". Enormous is a little stronger and a little more formal."
+   },
+   {
+    "word": "vast",
+    "note": "Extremely large, especially for areas, distances and amounts: a vast desert, the vast majority."
+   },
+   {
+    "word": "immense",
+    "note": "Extremely large or great, often for things that cannot be measured: immense pressure, immense pride."
+   },
+   {
+    "word": "tiny",
+    "note": "Extremely small. It is the opposite idea."
+   }
+  ],
+  "members": [
+   {
+    "word": "enormous",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Extremely large in size, amount or degree.",
+    "bn": "বিশাল; প্রকাণ্ড; বিপুল",
+    "ipa": "/ɪˈnɔrməs/",
+    "say": "ih-NOR-mus",
+    "ex": {
+     "everyday": "They live in an enormous house with a yard as big as a park.",
+     "professional": "The project put enormous pressure on a very small team.",
+     "speaking": "Moving to the capital made an enormous difference to my career.",
+     "writing": "The internet has had an enormous impact on the way people find and share information."
+    },
+    "syn": [
+     "huge",
+     "vast",
+     "immense",
+     "massive",
+     "gigantic"
+    ],
+    "ant": [
+     "tiny",
+     "small",
+     "minor"
+    ],
+    "col": [
+     "enormous amount",
+     "enormous pressure",
+     "enormous impact",
+     "enormous difference",
+     "enormous potential",
+     "enormous success"
+    ],
+    "grammar": "Adjective, before a noun (an enormous task) or after \"be\" (the cost was enormous). It already means \"extremely large\", so it is made stronger with \"absolutely\", not \"very\". It starts with a vowel sound, so the article is \"an\".",
+    "mistakes": "Learners say \"very enormous\". Because the word is already extreme, say \"absolutely enormous\" or just \"enormous\". Also write \"an enormous house\", not \"a enormous house\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "e- (out of) + norm: something enormous is far outside the normal size.",
+    "formation": "The base word of the family, from Latin enormis (outside the normal pattern). The ending -ous is common in adjectives (famous, dangerous).",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "enormously",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Very much; to a very great degree.",
+    "bn": "অত্যন্ত; ভীষণভাবে; বিপুলভাবে",
+    "ipa": "/ɪˈnɔrməsli/",
+    "say": "ih-NOR-mus-lee",
+    "ex": {
+     "everyday": "The children enjoyed the trip to the zoo enormously.",
+     "professional": "Our costs have risen enormously since we signed the first contract.",
+     "speaking": "My parents helped me enormously when I was preparing for my exams.",
+     "writing": "Living conditions can vary enormously between rural and urban areas of the same country."
+    },
+    "syn": [
+     "hugely",
+     "greatly",
+     "immensely",
+     "tremendously",
+     "vastly"
+    ],
+    "ant": [
+     "slightly",
+     "hardly"
+    ],
+    "col": [
+     "vary enormously",
+     "benefit enormously",
+     "help enormously",
+     "enormously popular",
+     "enormously successful",
+     "enormously important"
+    ],
+    "grammar": "Adverb of degree. After a verb or its object (vary enormously, enjoyed the trip enormously) or before an adjective (enormously popular). It tells you how much, not how big.",
+    "mistakes": "Do not put it between the verb and its object. \"I enjoyed enormously the film\" is wrong; say \"I enjoyed the film enormously\". For physical size, use the adjective: \"The dog is enormous\", not \"The dog is enormously\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "enormous + ly. If something helps you enormously, the help is enormous.",
+    "formation": "enormous (adjective) + -ly → enormously (adverb).",
+    "affixes": [
+     "-ous",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "enormity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The very great size, seriousness or difficulty of something, especially something bad.",
+    "bn": "বিশালতা; ব্যাপকতা; ভয়াবহতা",
+    "ipa": "/ɪˈnɔrməti/",
+    "say": "ih-NOR-muh-tee",
+    "ex": {
+     "everyday": "Only when we saw the flooded street did we understand the enormity of the damage.",
+     "professional": "The new manager soon realized the enormity of the task in front of her.",
+     "speaking": "It took me a few days to grasp the enormity of my decision to leave home and study abroad.",
+     "writing": "Few governments have fully recognized the enormity of the challenge that climate change presents."
+    },
+    "syn": [
+     "scale",
+     "magnitude",
+     "seriousness",
+     "immensity"
+    ],
+    "ant": [
+     "insignificance"
+    ],
+    "col": [
+     "the enormity of the task",
+     "the enormity of the problem",
+     "the enormity of the crime",
+     "the enormity of the situation",
+     "grasp the enormity of",
+     "the sheer enormity"
+    ],
+    "grammar": "Usually singular with \"the\" and \"of\": the enormity of + noun. It is formal. It is used mostly for serious or difficult things (a crime, a loss, a task); some careful writers avoid it for size alone and prefer \"immensity\" or \"the enormous size\".",
+    "mistakes": "Enormity sounds odd for something pleasant and simply big. Instead of \"the enormity of the birthday cake\", say \"the enormous size of the birthday cake\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Think of enormity as great size together with great seriousness: the enormity of a disaster, the enormity of a hard task.",
+    "formation": "enorm- (the stem of enormous) + -ity → enormity (noun). The ending -ous is dropped.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "enthusiasm",
+  "base": "enthusiasm",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "education",
+   "employment",
+   "psychology"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Enthusiasm is the feeling: strong interest in something and excitement about it. Enthusiastic describes a person who has this feeling or shows it. Enthusiastically is the adverb: in an excited, interested way. An enthusiast is a person who is very interested in one activity or subject.",
+  "root": {
+   "form": "enthousiasmos (en + theos)",
+   "origin": "Greek",
+   "meaning": "in + god: the state of being filled or inspired by a god"
+  },
+  "usage": {
+   "basic": "The new teacher is very interested in her subject and excited about it, and the students can feel it.",
+   "improved": "The new teacher is enthusiastic about her subject, and the students can feel it.",
+   "target": "enthusiastic",
+   "why": "\"Enthusiastic\" joins interest and excitement in one word, and \"enthusiastic about\" is the natural pattern.",
+   "avoid": "Do not use \"enthusiastic\" when you only agree or accept something. \"I am enthusiastic to pay the fee\" sounds strange; say \"I am willing to pay the fee\". Keep the word for real excitement."
+  },
+  "related": [
+   {
+    "word": "passion",
+    "note": "A very strong love for an activity or subject. It is deeper and stronger than enthusiasm."
+   },
+   {
+    "word": "eager",
+    "note": "Wanting very much to do something soon: eager to start. Enthusiastic is about excitement in general; eager looks forward to an action."
+   },
+   {
+    "word": "keen",
+    "note": "Interested and wanting to do something: keen on sports, keen to learn. It is especially common in British English."
+   }
+  ],
+  "members": [
+   {
+    "word": "enthusiasm",
+    "pos": "noun",
+    "role": "base",
+    "def": "A strong feeling of interest in something and excitement about it, with a wish to be part of it.",
+    "bn": "উৎসাহ; উদ্দীপনা; আগ্রহ",
+    "ipa": "/ɪnˈθuziæzəm/",
+    "say": "in-THOO-zee-az-um",
+    "ex": {
+     "everyday": "The children painted the fence with great enthusiasm and very little skill.",
+     "professional": "We are looking for someone with experience, energy and enthusiasm for customer service.",
+     "speaking": "I've never lost my enthusiasm for cricket, even though I rarely have time to play now.",
+     "writing": "A teacher's enthusiasm for a subject can do more to motivate students than any textbook."
+    },
+    "syn": [
+     "eagerness",
+     "excitement",
+     "passion",
+     "keenness"
+    ],
+    "ant": [
+     "indifference",
+     "boredom",
+     "apathy"
+    ],
+    "col": [
+     "great enthusiasm",
+     "enthusiasm for learning",
+     "show enthusiasm",
+     "lose enthusiasm",
+     "full of enthusiasm",
+     "lack of enthusiasm"
+    ],
+    "grammar": "Usually uncountable: a lot of enthusiasm, with great enthusiasm. The most common pattern is \"enthusiasm for + noun / -ing\". A countable use exists for a hobby or interest (gardening is one of his enthusiasms), but it is less common. The verb enthuse exists too and is much less common.",
+    "mistakes": "Spelling: enthusiasm ends in -asm, not \"-asim\" or \"-ism\". And people do something \"with enthusiasm\", not \"by enthusiasm\" or \"in enthusiasm\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Picture sports fans jumping and shouting when their team scores: that burst of energy and interest is enthusiasm.",
+    "formation": "The base word of the family, from Greek enthousiasmos. The ending -asm belongs to the original word.",
+    "affixes": [],
+    "forms": [
+     "enthusiasms"
+    ]
+   },
+   {
+    "word": "enthusiastic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Feeling or showing a lot of interest in something and excitement about it.",
+    "bn": "উৎসাহী; উদ্দীপ্ত; আগ্রহী",
+    "ipa": "/ɪnˌθuziˈæstɪk/",
+    "say": "in-thoo-zee-AS-tik",
+    "ex": {
+     "everyday": "My dog is enthusiastic about every walk, even in the rain.",
+     "professional": "The team gave an enthusiastic welcome to the new project manager.",
+     "speaking": "I'm really enthusiastic about learning to cook, so I try a new recipe every weekend.",
+     "writing": "Schools need enthusiastic teachers who can make even difficult subjects seem interesting."
+    },
+    "syn": [
+     "eager",
+     "keen",
+     "excited",
+     "passionate"
+    ],
+    "ant": [
+     "unenthusiastic",
+     "indifferent"
+    ],
+    "col": [
+     "enthusiastic about",
+     "enthusiastic supporter",
+     "enthusiastic response",
+     "enthusiastic welcome",
+     "enthusiastic audience",
+     "wildly enthusiastic"
+    ],
+    "grammar": "Adjective, before a noun (an enthusiastic supporter) or after \"be\", \"feel\" or \"seem\". The usual pattern is \"enthusiastic about + noun / -ing\". The negative is unenthusiastic.",
+    "mistakes": "The usual preposition is \"about\": \"She is enthusiastic about the plan\", not \"enthusiastic to the plan\" or \"enthusiastic in the plan\". The adjective is enthusiastic, not \"enthusiasmic\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "An enthusiastic person is full of enthusiasm: bright eyes, quick answers, a hand in the air.",
+    "formation": "enthusiasm (noun) + -ic → enthusiastic (adjective). The ending -asm changes to -ast- before -ic, and the stress moves to AS.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "enthusiastically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that shows a lot of interest and excitement.",
+    "bn": "উৎসাহের সঙ্গে; সোৎসাহে",
+    "ipa": "/ɪnˌθuziˈæstɪkli/",
+    "say": "in-thoo-zee-AS-tik-lee",
+    "ex": {
+     "everyday": "The crowd clapped enthusiastically when the band came back on stage.",
+     "professional": "The staff responded enthusiastically to the idea of a four-day week.",
+     "speaking": "When my friends suggested a trip to the mountains, I agreed enthusiastically.",
+     "writing": "New technologies are often welcomed enthusiastically before their risks are fully understood."
+    },
+    "syn": [
+     "eagerly",
+     "keenly",
+     "excitedly",
+     "warmly"
+    ],
+    "ant": [
+     "reluctantly",
+     "half-heartedly"
+    ],
+    "col": [
+     "respond enthusiastically",
+     "clap enthusiastically",
+     "agree enthusiastically",
+     "enthusiastically support",
+     "enthusiastically received",
+     "talk enthusiastically about"
+    ],
+    "grammar": "Adverb of manner. After the verb (she nodded enthusiastically) or before a verb or past participle (enthusiastically supported, enthusiastically received).",
+    "mistakes": "Spelling: adjectives in -ic take -ally, so write \"enthusiastically\", not \"enthusiasticly\". The ending is said as two syllables: -tik-lee.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "enthusiastic + ally. Think of an audience clapping enthusiastically: loudly, happily and for a long time.",
+    "formation": "enthusiastic (adjective) + -ally → enthusiastically (adverb).",
+    "affixes": [
+     "-ic",
+     "-ally"
+    ],
+    "forms": []
+   },
+   {
+    "word": "enthusiast",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who is very interested in a particular activity or subject and spends a lot of time on it.",
+    "bn": "অনুরাগী; উৎসাহী ব্যক্তি; ভক্ত",
+    "ipa": "/ɪnˈθuziæst/",
+    "say": "in-THOO-zee-ast",
+    "ex": {
+     "everyday": "My uncle is a gardening enthusiast and spends every weekend among his roses.",
+     "professional": "The magazine is written for photography enthusiasts, not for professionals.",
+     "speaking": "I wouldn't call myself a fitness enthusiast, but I do go running twice a week.",
+     "writing": "Online forums allow enthusiasts from different countries to share their knowledge freely."
+    },
+    "syn": [
+     "fan",
+     "lover",
+     "devotee",
+     "buff"
+    ],
+    "ant": [],
+    "col": [
+     "sports enthusiast",
+     "car enthusiast",
+     "fitness enthusiast",
+     "cycling enthusiast",
+     "keen enthusiast",
+     "an enthusiast for"
+    ],
+    "grammar": "Countable noun for a person. The usual pattern is noun + enthusiast: a film enthusiast, a railway enthusiast. \"An enthusiast for + noun\" is also possible.",
+    "mistakes": "Enthusiast is a noun, not an adjective. \"I am very enthusiast about music\" is wrong; say \"I am very enthusiastic about music\" or \"I am a music enthusiast\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "An enthusiast is a person with enthusiasm for one thing: the car enthusiast who can name every model on the street.",
+    "formation": "enthusiasm (noun), with -asm changed to -ast → enthusiast (noun, a person).",
+    "affixes": [
+     "-ast"
+    ],
+    "forms": [
+     "enthusiasts"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "entire",
+  "base": "entire",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "essential"
+  ],
+  "topics": [],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Entire is the adjective: whole, with no part left out. Entirely is the adverb: completely, in every way. Entirety is the formal noun for the whole of something, used mostly in the phrase \"in its entirety\".",
+  "root": {
+   "form": "integer",
+   "origin": "Latin",
+   "meaning": "whole, untouched; the word reached English through French entier"
+  },
+  "usage": {
+   "basic": "I am not completely sure that the plan will work.",
+   "improved": "I am not entirely sure that the plan will work.",
+   "target": "entirely",
+   "why": "\"Not entirely\" is a polite, careful way to say \"not completely\". It shows a small doubt without sounding negative, which is useful in discussions and essays.",
+   "avoid": "Do not use \"entire\" to mean \"all\" before a group of separate people or things. \"Entire students passed\" is wrong; say \"all the students passed\" or \"the entire class passed\". Entire describes one whole thing."
+  },
+  "related": [
+   {
+    "word": "whole",
+    "note": "The everyday word with the same meaning: the whole day. Entire is a little stronger and more formal."
+   },
+   {
+    "word": "complete",
+    "note": "Having all its parts, or finished. A complete set has nothing missing; the entire set means all of it."
+   },
+   {
+    "word": "total",
+    "note": "Used for numbers and amounts added together: the total cost. Entire is used for one whole thing: the entire building."
+   }
+  ],
+  "members": [
+   {
+    "word": "entire",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Whole; including every part of something, with nothing left out.",
+    "bn": "সম্পূর্ণ; পুরো; গোটা",
+    "ipa": "/ɪnˈtaɪər/",
+    "say": "in-TYRE",
+    "ex": {
+     "everyday": "We spent the entire weekend cleaning the house.",
+     "professional": "The entire team met the client on Monday morning.",
+     "speaking": "I read the entire book in two days because I could not put it down.",
+     "writing": "The closure of a single factory can affect the entire economy of a small town."
+    },
+    "syn": [
+     "whole",
+     "complete",
+     "full"
+    ],
+    "ant": [
+     "partial"
+    ],
+    "col": [
+     "the entire day",
+     "the entire family",
+     "the entire population",
+     "an entire year",
+     "the entire world",
+     "my entire life"
+    ],
+    "grammar": "Adjective, only before a noun, and usually after the, a/an, my, this: the entire building, an entire week, my entire life. It is a little stronger and more formal than \"whole\". It is not used after \"be\": say \"the whole cake was eaten\", not \"the cake was entire\".",
+    "mistakes": "Do not leave out the article. Say \"the entire day\" or \"an entire day\", not \"entire day\". The order is \"the entire city\", not \"entire the city\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Think of \"the entire pizza\": every slice, with none left in the box. Entire = the whole thing, from one edge to the other.",
+    "formation": "A base word. It came through French from Latin integer (whole), which is also the origin of integer and integrity.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "entirely",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Completely; in every way or in every part.",
+    "bn": "সম্পূর্ণভাবে; পুরোপুরি",
+    "ipa": "/ɪnˈtaɪərli/",
+    "say": "in-TYRE-lee",
+    "ex": {
+     "everyday": "The two sisters look alike, but their characters are entirely different.",
+     "professional": "The delay was entirely our fault, and we have apologized to the customer.",
+     "speaking": "I'm not entirely sure, but I think my hometown has grown a lot in the last ten years.",
+     "writing": "It is not entirely clear whether stricter punishment reduces crime."
+    },
+    "syn": [
+     "completely",
+     "totally",
+     "wholly",
+     "fully"
+    ],
+    "ant": [
+     "partly",
+     "partially"
+    ],
+    "col": [
+     "entirely different",
+     "not entirely sure",
+     "entirely new",
+     "depend entirely on",
+     "entirely possible",
+     "not entirely clear"
+    ],
+    "grammar": "Adverb. Before an adjective (entirely new), before or after a verb (I entirely agree; it depends entirely on you). \"Not entirely\" is a soft way to say \"not completely\": I am not entirely happy with it.",
+    "mistakes": "Spelling: keep the e of entire: entire + -ly = entirely, not \"entirly\". Entirely goes with ideas that can be complete, such as different, new, wrong or free; for size or price say \"very expensive\", not \"entirely expensive\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "entire + ly. If something is entirely your choice, the entire choice belongs to you.",
+    "formation": "entire (adjective) + -ly → entirely (adverb). The final e stays.",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "entirety",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The whole of something; all of it together.",
+    "bn": "সমগ্রতা; পুরোটা",
+    "ipa": "/ɪnˈtaɪərti/",
+    "say": "in-TYRE-tee",
+    "ex": {
+     "everyday": "The film is long, but it is worth watching in its entirety.",
+     "professional": "Please read the contract in its entirety before you sign it.",
+     "speaking": "I rarely watch a series in its entirety, because I usually lose interest after a few episodes.",
+     "writing": "The report should be published in its entirety so that the public can judge the evidence."
+    },
+    "syn": [
+     "whole",
+     "totality"
+    ],
+    "ant": [
+     "part"
+    ],
+    "col": [
+     "in its entirety",
+     "in their entirety",
+     "the entirety of",
+     "read something in its entirety",
+     "almost the entirety of"
+    ],
+    "grammar": "Noun, formal, singular only. Almost always in the phrase \"in its entirety\" (or \"in their entirety\"), meaning as a whole, with nothing cut. Also \"the entirety of\" + noun: the entirety of the budget.",
+    "mistakes": "The fixed phrase is \"in its entirety\", not \"in its entire\" or \"in entirety\". In everyday speech \"the whole thing\" is more natural: \"I read the whole thing\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ty makes a noun from an adjective (safe → safety, certain → certainty). Entire → entirety: the state of being whole.",
+    "formation": "entire (adjective) + -ty → entirety (noun).",
+    "affixes": [
+     "-ty"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

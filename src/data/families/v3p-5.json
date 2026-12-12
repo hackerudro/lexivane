@@ -1,0 +1,900 @@
+[
+ {
+  "id": "year",
+  "base": "year",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A year is a period of twelve months. Yearly describes something that happens once every year: a yearly visit. Yearlong describes something that lasts for a whole year: a yearlong course. A yearbook is a book that is made every year, especially one that a school makes with photos of its students.",
+  "root": {
+   "form": "gear",
+   "origin": "Old English",
+   "meaning": "year"
+  },
+  "usage": {
+   "basic": "The company has a meeting for all staff that happens one time every year.",
+   "improved": "The company holds a yearly meeting for all staff.",
+   "target": "yearly",
+   "why": "One adjective replaces \"that happens one time every year\", so the sentence is shorter and easier to read.",
+   "avoid": "Do not use \"yearly\" for something that lasts a year; that is \"yearlong\". In business and official names the more formal word \"annual\" is usual: people say \"the annual report\", and \"the yearly report\" is much less common."
+  },
+  "related": [
+   {
+    "word": "annual",
+    "note": "Happening once a year. It means the same as yearly but is more formal: an annual report, annual leave."
+   },
+   {
+    "word": "decade",
+    "note": "A period of ten years."
+   },
+   {
+    "word": "anniversary",
+    "note": "The date that is exactly one year, or a number of years, after an event: a wedding anniversary."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "yearn",
+    "note": "To want something very much. It looks like year with an n, but it is not connected with time and it is said YURN."
+   }
+  ],
+  "members": [
+   {
+    "word": "year",
+    "pos": "noun",
+    "role": "base",
+    "def": "A period of twelve months, especially the period from January 1 to December 31.",
+    "bn": "বছর; বর্ষ; সাল",
+    "ipa": "/jɪr/",
+    "say": "YEER",
+    "ex": {
+     "everyday": "We moved to this town three years ago.",
+     "professional": "Sales were higher this year than in any earlier year.",
+     "speaking": "I've been learning English for about six years, but I only started speaking it every day last year.",
+     "writing": "In recent years, more people have chosen to work from home for part of the week."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "last year",
+     "next year",
+     "every year",
+     "a year ago",
+     "in recent years",
+     "the school year"
+    ],
+    "grammar": "Countable noun: a year, years. No preposition before last, next, this or every: I went last year. Before a noun, use a hyphen and no -s: a five-year plan, a ten-year-old boy. After \"be\", use the plural: The boy is ten years old.",
+    "mistakes": "Before a noun, year stays singular: \"a five-year plan\", not \"a five-years plan\". Do not add \"in\" before last or next: \"I started last year\", not \"I started in last year\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "One YEAR: the earth goes once around the sun, and your age goes up by one.",
+    "formation": "From Old English gear. It is the base word; yearly, yearlong and yearbook are made from it.",
+    "affixes": [],
+    "forms": [
+     "years"
+    ]
+   },
+   {
+    "word": "yearly",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Happening or made once every year, or counted for one year.",
+    "bn": "বার্ষিক; বাৎসরিক",
+    "ipa": "/ˈjɪrli/",
+    "say": "YEER-lee",
+    "ex": {
+     "everyday": "Our village holds a yearly fair at the end of the harvest.",
+     "professional": "Every employee has a yearly review with their manager.",
+     "speaking": "I go for a yearly eye test, because I spend so many hours in front of a screen.",
+     "writing": "A yearly health check allows doctors to find some problems before they become serious."
+    },
+    "syn": [
+     "annual"
+    ],
+    "ant": [],
+    "col": [
+     "a yearly visit",
+     "a yearly fee",
+     "a yearly event",
+     "a yearly checkup",
+     "yearly income",
+     "on a yearly basis"
+    ],
+    "grammar": "Adjective, used before a noun: a yearly fee. The same form is also an adverb: The fee is paid yearly; the magazine comes out twice yearly. It has no comparative.",
+    "mistakes": "Do not confuse yearly and yearlong. A yearly course takes place once every year; a yearlong course lasts for twelve months.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "Daily, weekly, monthly, yearly: a time word + ly tells you how often.",
+    "formation": "year (noun) + -ly → yearly (adjective, also used as an adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "yearlong",
+    "alt": [
+     "year-long"
+    ],
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Lasting for one whole year.",
+    "bn": "বছরব্যাপী; এক বছর ধরে চলা",
+    "ipa": "/ˈjɪrˌlɔŋ/",
+    "say": "YEER-long",
+    "ex": {
+     "everyday": "My cousin is on a yearlong trip around Asia.",
+     "professional": "The company offers a yearlong training program for new graduates.",
+     "speaking": "I did a yearlong course in web design, and it was the most useful thing I have ever studied.",
+     "writing": "A yearlong break between school and university can give young people useful experience of work."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a yearlong course",
+     "a yearlong program",
+     "a yearlong project",
+     "a yearlong study",
+     "a yearlong break"
+    ],
+    "grammar": "Adjective, used before a noun: a yearlong project. After \"be\", people usually say \"lasts a year\": The course lasts a year. It is one word in American English and is often written with a hyphen in British English. Similar words: daylong, weeklong, monthlong.",
+    "mistakes": "Do not confuse yearlong and year-round. Yearlong means lasting one year (a yearlong contract). Year-round means in every season, all through the year (The pool is open year-round).",
+    "cefr": null,
+    "freq": "low",
+    "memory": "year + long = one year long. A yearlong trip is as long as a year.",
+    "formation": "year (noun) + long (adjective) → yearlong (adjective).",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "yearbook",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A book that a school makes every year, with photos of the students and the events of that year; also a book of facts about the past year that is published every year.",
+    "bn": "বার্ষিকী; বর্ষপঞ্জি",
+    "ipa": "/ˈjɪrbʊk/",
+    "say": "YEER-buuk",
+    "ex": {
+     "everyday": "I found my old high school yearbook and laughed at everyone's haircuts.",
+     "professional": "The association publishes a yearbook that lists all its members and their contact details.",
+     "speaking": "My friends all wrote little messages in my yearbook on the last day of school, and I still read them sometimes.",
+     "writing": "A school yearbook is a simple record of a community, and it becomes more valuable to its owners as time passes."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a school yearbook",
+     "a high school yearbook",
+     "a yearbook photo",
+     "sign somebody's yearbook",
+     "the yearbook committee"
+    ],
+    "grammar": "Countable noun, written as one word: a yearbook, yearbooks. The school meaning is mainly American.",
+    "mistakes": "A yearbook is not a book for your own plans. The book in which you write what you will do each day is a planner or a diary, not a yearbook.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "year + book: the book of the year. Each school year closes, and its yearbook keeps the faces.",
+    "formation": "year (noun) + book (noun) → yearbook (noun).",
+    "affixes": [],
+    "forms": [
+     "yearbooks"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "abandon",
+  "base": "abandon",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "urbanization"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Abandon is the action: to leave a person, a place or a thing for good, or to stop doing something before it is finished. Abandoned is the adjective for something that has been left and is no longer used or cared for. Abandonment is the noun for the act of leaving or giving up.",
+  "root": {
+   "form": "a bandon",
+   "origin": "Old French",
+   "meaning": "under someone's control: to abandon a thing was to hand it over to another person's power"
+  },
+  "usage": {
+   "basic": "The company had to stop the project because it cost too much.",
+   "improved": "The company had to abandon the project because it cost too much.",
+   "target": "abandon",
+   "why": "\"Abandon\" shows that the project was given up completely before it was finished and will not start again. \"Stop\" could mean only a short pause.",
+   "avoid": "Do not use \"abandon\" for ordinary leaving. \"I abandoned the office at five o'clock\" sounds strange; say \"I left the office\". Abandon means leaving something that needs you, or giving something up for good."
+  },
+  "related": [
+   {
+    "word": "desert",
+    "note": "As a verb (stress on the second part: de-SERT), to leave a person or a place that depends on you. It is very close to abandon and is often used about soldiers and families."
+   },
+   {
+    "word": "give up",
+    "note": "The everyday phrase for stopping an attempt or a habit. \"Abandon a plan\" is the more formal way to say \"give up a plan\"."
+   },
+   {
+    "word": "neglect",
+    "note": "To fail to take care of someone or something. A neglected garden still has an owner; an abandoned garden has been left completely."
+   }
+  ],
+  "members": [
+   {
+    "word": "abandon",
+    "pos": "verb",
+    "role": "base",
+    "def": "To leave a person, a place or a thing for good, especially when you should stay; or to stop doing something before it is finished.",
+    "bn": "পরিত্যাগ করা; ছেড়ে চলে যাওয়া; মাঝপথে ছেড়ে দেওয়া",
+    "ipa": "/əˈbændən/",
+    "say": "uh-BAN-dun",
+    "ex": {
+     "everyday": "The driver had to abandon his car in the flood and walk home.",
+     "professional": "We decided to abandon the plan when two key suppliers pulled out.",
+     "speaking": "I almost abandoned my English course last year, but my teacher encouraged me to continue.",
+     "writing": "Governments should not abandon rural communities when factories close and jobs disappear."
+    },
+    "syn": [
+     "leave",
+     "desert",
+     "give up"
+    ],
+    "ant": [
+     "keep",
+     "continue",
+     "support"
+    ],
+    "col": [
+     "abandon a plan",
+     "abandon a project",
+     "abandon an idea",
+     "abandon hope",
+     "abandon a child",
+     "abandon ship"
+    ],
+    "grammar": "Transitive verb: abandon something or someone, with no preposition. The passive is common: The village was abandoned after the flood. With plans and ideas it means to give up: abandon an attempt, abandon a search.",
+    "mistakes": "Do not add \"from\". Not \"He abandoned from the course\" but \"He abandoned the course\" (or, more informally, \"He dropped out of the course\").",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Think of the order \"Abandon ship!\": everyone leaves the sinking boat and nobody goes back. To abandon is to leave for good.",
+    "formation": "From Old French abandoner, from the phrase a bandon (under someone's control). It is the base word of the family: abandoned and abandonment are made from it.",
+    "affixes": [],
+    "forms": [
+     "abandons",
+     "abandoned",
+     "abandoning"
+    ]
+   },
+   {
+    "word": "abandoned",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Left by the people who owned or used it, and no longer used or cared for.",
+    "bn": "পরিত্যক্ত",
+    "ipa": "/əˈbændənd/",
+    "say": "uh-BAN-dund",
+    "ex": {
+     "everyday": "The children were told not to play in the abandoned house at the end of the street.",
+     "professional": "The council plans to turn the abandoned factory into small offices.",
+     "speaking": "Near my home there is an abandoned railway station, and I find it a little sad.",
+     "writing": "Abandoned buildings in city centers could be converted into affordable housing."
+    },
+    "syn": [
+     "deserted",
+     "empty",
+     "disused"
+    ],
+    "ant": [
+     "occupied",
+     "inhabited"
+    ],
+    "col": [
+     "an abandoned building",
+     "an abandoned house",
+     "an abandoned car",
+     "an abandoned factory",
+     "an abandoned village",
+     "an abandoned child"
+    ],
+    "grammar": "Adjective, usually before a noun (an abandoned car). It can also follow verbs such as be, lie and stand: The house stood abandoned for years. Compare the verb form, which shows an action: \"He abandoned the car\"; the adjective shows the state: \"an abandoned car\".",
+    "mistakes": "Spelling: only one n before -ed. Write \"abandoned\", not \"abandonned\". The stress is on -ban-, so the last letter is not doubled.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "An abandoned house has broken windows and a garden full of weeds: somebody abandoned it long ago, and nobody came back.",
+    "formation": "abandon (verb) + -ed → abandoned (adjective). It is the past participle used as an adjective.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "abandonment",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of leaving someone or something for good, or of giving up a plan, an idea or a belief.",
+    "bn": "পরিত্যাগ; বর্জন",
+    "ipa": "/əˈbændənmənt/",
+    "say": "uh-BAN-dun-munt",
+    "ex": {
+     "everyday": "After his father left, the boy carried a feeling of abandonment for years.",
+     "professional": "The abandonment of the old software saved the firm a lot of money on repairs.",
+     "speaking": "I think the abandonment of pets after the holidays is a serious problem in my city.",
+     "writing": "The abandonment of farmland becomes more likely when young people move to cities for work."
+    },
+    "syn": [
+     "desertion",
+     "giving up"
+    ],
+    "ant": [],
+    "col": [
+     "the abandonment of a plan",
+     "the abandonment of a policy",
+     "a feeling of abandonment",
+     "fear of abandonment",
+     "child abandonment"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"an\". The usual pattern is \"the abandonment of + noun\". It is formal; in conversation people more often use the verb (\"they abandoned the plan\").",
+    "mistakes": "The noun is abandonment. Do not make \"abandonation\", and do not use the verb as a noun: not \"the abandon of the village\" but \"the abandonment of the village\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ment turns an action into a noun (move → movement, pay → payment). Abandon → abandonment: the act of leaving something behind.",
+    "formation": "abandon (verb) + -ment → abandonment (noun).",
+    "affixes": [
+     "-ment"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "abolish",
+  "base": "abolish",
+  "lists": [
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "government",
+   "politics",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Abolish is the action: to end a law, a system or a custom officially. Abolition is the noun for this act. An abolitionist is a person who wants a particular law or practice to be ended; in history the word is used most for people who worked to end slavery.",
+  "root": {
+   "form": "abolere",
+   "origin": "Latin",
+   "meaning": "to destroy, to put an end to"
+  },
+  "usage": {
+   "basic": "Some parents want schools to get rid of homework completely.",
+   "improved": "Some parents want schools to abolish homework completely.",
+   "target": "abolish",
+   "why": "\"Abolish\" means to end a rule or a system officially and for good. It is more exact and more formal than \"get rid of\", so it suits an essay.",
+   "avoid": "Use \"abolish\" only for laws, rules, systems, taxes and customs. \"I abolished my old phone\" and \"He abolished smoking\" are wrong; say \"I got rid of my old phone\" and \"He gave up smoking\"."
+  },
+  "related": [
+   {
+    "word": "ban",
+    "note": "To say officially that people must not do or use something. A ban forbids an activity (ban smoking in restaurants); abolish ends a law or a system (abolish a tax)."
+   },
+   {
+    "word": "repeal",
+    "note": "To cancel a law officially. It is used only for laws, while abolish is also used for systems, taxes and customs."
+   },
+   {
+    "word": "scrap",
+    "note": "An informal word for getting rid of a plan or a system: \"The city scrapped the scheme.\" Newspapers like it; essays prefer abolish."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "demolish",
+    "note": "To pull down a building. The ending is the same, but you demolish a wall and abolish a law."
+   }
+  ],
+  "members": [
+   {
+    "word": "abolish",
+    "pos": "verb",
+    "role": "base",
+    "def": "To end a law, a system or a custom officially, so that it no longer exists.",
+    "bn": "বিলুপ্ত করা; রহিত করা; উঠিয়ে দেওয়া",
+    "ipa": "/əˈbɑːlɪʃ/",
+    "say": "uh-BAH-lish",
+    "ex": {
+     "everyday": "My old school abolished its strict uniform rule a few years ago.",
+     "professional": "The new director wants to abolish the old bonus system and replace it with a simpler one.",
+     "speaking": "If I could change one thing, I would abolish exams for very young children.",
+     "writing": "Some people argue that tuition fees should be abolished so that every student has an equal chance."
+    },
+    "syn": [
+     "end",
+     "scrap",
+     "do away with"
+    ],
+    "ant": [
+     "establish",
+     "introduce",
+     "keep"
+    ],
+    "col": [
+     "abolish a law",
+     "abolish a tax",
+     "abolish slavery",
+     "abolish the death penalty",
+     "abolish a system",
+     "abolish fees"
+    ],
+    "grammar": "Transitive verb. The object is a law, a tax, a system, a rule or a custom. The passive is very common: The tax was abolished last year.",
+    "mistakes": "Do not use abolish for buildings or objects. Not \"They abolished the old bridge\" but \"They demolished the old bridge\" or \"They removed the old bridge\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Abolish ends in -ish, like finish. When a law is abolished, it is finished for good.",
+    "formation": "From Latin abolere (to destroy), through French. It is the base word of the family; abolition and abolitionist come from the same root.",
+    "affixes": [],
+    "forms": [
+     "abolishes",
+     "abolished",
+     "abolishing"
+    ]
+   },
+   {
+    "word": "abolition",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The official ending of a law, a system or a custom.",
+    "bn": "বিলোপ; বিলুপ্তি; রহিতকরণ",
+    "ipa": "/ˌæbəˈlɪʃən/",
+    "say": "ab-uh-LISH-un",
+    "ex": {
+     "everyday": "My grandfather still talks about the abolition of the old market tax in his village.",
+     "professional": "The union is asking for the abolition of unpaid overtime.",
+     "speaking": "I support the abolition of entrance fees for public museums, because culture should be open to everyone.",
+     "writing": "The abolition of school fees can give children from poor families a fair chance at education."
+    },
+    "syn": [
+     "ending",
+     "scrapping"
+    ],
+    "ant": [
+     "introduction",
+     "establishment"
+    ],
+    "col": [
+     "the abolition of slavery",
+     "the abolition of the death penalty",
+     "the abolition of fees",
+     "call for the abolition of",
+     "complete abolition"
+    ],
+    "grammar": "Uncountable noun: no plural. The usual pattern is \"the abolition of + noun\". Verbs that go with it: call for, demand, support, oppose the abolition of something.",
+    "mistakes": "Learners often write \"abolishment\". That word exists but is rare; the usual noun is abolition. Notice the spelling: there is no \"sh\" in abolition.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The stress moves: a-BOL-ish, but ab-o-LI-tion. Say them as a pair, the way you say com-PETE and com-pe-TI-tion.",
+    "formation": "abolish (verb) + -ition → abolition (noun). The ending -ish is dropped: abol- + -ition.",
+    "affixes": [
+     "-ition"
+    ],
+    "forms": []
+   },
+   {
+    "word": "abolitionist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who wants a particular law or practice to be ended; in history, a person who worked to end slavery.",
+    "bn": "বিলোপবাদী; (দাসপ্রথা) বিলোপের সমর্থক",
+    "ipa": "/ˌæbəˈlɪʃənɪst/",
+    "say": "ab-uh-LISH-uh-nist",
+    "ex": {
+     "everyday": "The film tells the story of an abolitionist who helped enslaved people escape to freedom.",
+     "professional": "The charity was founded by abolitionists who believed the death penalty could never be fair.",
+     "speaking": "In history class I gave a short talk about the abolitionists, and I found their courage inspiring.",
+     "writing": "Abolitionists argue that no court is free from error, so the death penalty can never be safe."
+    },
+    "syn": [
+     "campaigner",
+     "reformer"
+    ],
+    "ant": [],
+    "col": [
+     "a leading abolitionist",
+     "the abolitionist movement",
+     "a committed abolitionist",
+     "abolitionist ideas",
+     "a death penalty abolitionist"
+    ],
+    "grammar": "Countable noun for a person. It is also used before another noun, like an adjective: the abolitionist movement, abolitionist writers.",
+    "mistakes": "An abolitionist is a person, not the act. Say \"the abolition of slavery\", not \"the abolitionist of slavery\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-ist names a person with a belief or a cause (artist, scientist, activist). An abolitionist is a person whose cause is abolition.",
+    "formation": "abolition (noun) + -ist → abolitionist (noun, a person).",
+    "affixes": [
+     "-ist"
+    ],
+    "forms": [
+     "abolitionists"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "abundant",
+  "base": "abundant",
+  "lists": [
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "environment",
+   "economy",
+   "science"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Abundant is the adjective: existing in large amounts, more than enough. Abundance is the noun: a very large amount of something. Abundantly is the adverb: in large amounts, or, in phrases like \"abundantly clear\", very.",
+  "root": {
+   "form": "abundare",
+   "origin": "Latin",
+   "meaning": "to overflow (from unda, a wave): to be so full that it runs over"
+  },
+  "usage": {
+   "basic": "The region has a lot of fresh water and good soil.",
+   "improved": "The region has abundant fresh water and good soil.",
+   "target": "abundant",
+   "why": "\"Abundant\" says \"more than enough\" in one formal word. \"A lot of\" is correct but too conversational for an academic description.",
+   "avoid": "Do not use \"abundant\" for ordinary everyday amounts. \"I have abundant homework\" and \"She has abundant friends\" sound odd; say \"a lot of homework\" and \"many friends\". Abundant suits resources, supplies, evidence and opportunities."
+  },
+  "related": [
+   {
+    "word": "plentiful",
+    "note": "Almost the same meaning and a little less formal: \"Fish are plentiful in this river.\""
+   },
+   {
+    "word": "ample",
+    "note": "Enough, with some extra: ample time, ample space. It is about having enough for a need, not about a huge amount."
+   },
+   {
+    "word": "scarce",
+    "note": "The opposite: hard to find because there is very little of it. Water is abundant in one region and scarce in another."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "abandon",
+    "note": "To leave something for good. The spelling is close (abandon, abundant), but the meanings have nothing in common."
+   },
+   {
+    "word": "redundant",
+    "note": "Not needed, because there is already enough. It also ends in -undant, but it describes something extra and useless, not something rich and plentiful."
+   }
+  ],
+  "members": [
+   {
+    "word": "abundant",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Existing in large amounts; more than enough.",
+    "bn": "প্রচুর; অঢেল; বিপুল",
+    "ipa": "/əˈbʌndənt/",
+    "say": "uh-BUN-dunt",
+    "ex": {
+     "everyday": "Mangoes are cheap and abundant in the markets every summer.",
+     "professional": "The site was chosen because skilled workers are abundant in the area.",
+     "speaking": "My hometown has abundant green space, so people often walk or cycle after work.",
+     "writing": "Countries with abundant sunshine are well placed to invest in solar power."
+    },
+    "syn": [
+     "plentiful",
+     "ample",
+     "rich"
+    ],
+    "ant": [
+     "scarce",
+     "rare",
+     "limited"
+    ],
+    "col": [
+     "abundant supply",
+     "abundant evidence",
+     "abundant resources",
+     "abundant rainfall",
+     "abundant opportunities",
+     "abundant in"
+    ],
+    "grammar": "Adjective, before a noun (abundant rainfall) or after be (Fish are abundant here). It goes with uncountable or plural nouns. \"Abundant in + noun\" means having a lot of something: The area is abundant in wildlife. The related verb is abound, which is formal: Fish abound in the lake.",
+    "mistakes": "Do not write \"abundant of\". Not \"The lake is abundant of fish\" but \"The lake is abundant in fish\" or \"Fish are abundant in the lake\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A-BUN-dant: picture a bakery with buns on every shelf, far more buns than anyone can eat.",
+    "formation": "From Latin abundare (to overflow). The ending -ant makes the adjective. It is the base word of the family.",
+    "affixes": [
+     "-ant"
+    ],
+    "forms": []
+   },
+   {
+    "word": "abundance",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A very large amount of something, more than enough.",
+    "bn": "প্রাচুর্য; প্রচুর পরিমাণ",
+    "ipa": "/əˈbʌndəns/",
+    "say": "uh-BUN-duns",
+    "ex": {
+     "everyday": "There was an abundance of food at the wedding, and the guests took some home.",
+     "professional": "The market offers an abundance of choice, so customers compare prices carefully.",
+     "speaking": "In my country fruit grows in abundance during the rainy season, so it is very cheap.",
+     "writing": "An abundance of cheap fast food makes it harder for people to follow a healthy diet."
+    },
+    "syn": [
+     "plenty",
+     "wealth"
+    ],
+    "ant": [
+     "scarcity",
+     "shortage",
+     "lack"
+    ],
+    "col": [
+     "an abundance of",
+     "in abundance",
+     "an abundance of food",
+     "an abundance of evidence",
+     "great abundance",
+     "relative abundance"
+    ],
+    "grammar": "Usually singular, with \"an\": an abundance of + plural or uncountable noun (an abundance of jobs, an abundance of water). \"In abundance\" comes after the noun or the verb: There were flowers in abundance.",
+    "mistakes": "After \"in\" use the noun, not the adjective. Not \"Fish are found in abundant\" but \"Fish are found in abundance\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Abundant → abundance, like important → importance and distant → distance: the adjective ends in -ant, the noun in -ance.",
+    "formation": "abundant (adjective) + -ance → abundance (noun). The ending -ant changes to -ance.",
+    "affixes": [
+     "-ance"
+    ],
+    "forms": []
+   },
+   {
+    "word": "abundantly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In large amounts; also used before \"clear\" and similar words to mean \"very\".",
+    "bn": "প্রচুর পরিমাণে; অত্যন্ত (স্পষ্ট)",
+    "ipa": "/əˈbʌndəntli/",
+    "say": "uh-BUN-dunt-lee",
+    "ex": {
+     "everyday": "Wild flowers grow abundantly along the river in spring.",
+     "professional": "The manager made it abundantly clear that the deadline would not move.",
+     "speaking": "My parents made it abundantly clear that education came first in our house.",
+     "writing": "It is abundantly clear that large cities cannot work well without reliable public transport."
+    },
+    "syn": [
+     "plentifully",
+     "richly",
+     "extremely"
+    ],
+    "ant": [
+     "sparsely"
+    ],
+    "col": [
+     "abundantly clear",
+     "make it abundantly clear",
+     "grow abundantly",
+     "abundantly available",
+     "abundantly obvious"
+    ],
+    "grammar": "Adverb. After a verb it means \"in large amounts\" (grow abundantly). Before the adjectives clear, obvious and evident it means \"very\": It is abundantly clear that...",
+    "mistakes": "Abundantly does not replace \"very\" everywhere. \"Abundantly tired\" and \"abundantly happy\" sound unnatural; say \"very tired\", \"very happy\". Keep it for clear, obvious and evident.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Learn it inside one useful phrase: \"abundantly clear\" means so clear that the meaning overflows; nobody can miss it.",
+    "formation": "abundant (adjective) + -ly → abundantly (adverb).",
+    "affixes": [
+     "-ant",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "accent",
+  "base": "accent",
+  "lists": [
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "culture",
+   "education",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Accent is the noun: the way people from a particular place or group pronounce a language. It also means the extra force on one part of a word, and a mark over a letter. Accented is the adjective: spoken with a noticeable accent, or carrying the stress or a mark. Accentuate is a verb: to make something easier to notice.",
+  "root": {
+   "form": "accentus",
+   "origin": "Latin",
+   "meaning": "ad- (to) + cantus (song): the \"song\" added to speech, its rise and fall"
+  },
+  "usage": {
+   "basic": "She speaks English well, but you can hear which part of the country she comes from.",
+   "improved": "She speaks English well, with a slight northern accent.",
+   "target": "accent",
+   "why": "\"Accent\" names exactly what the listener hears: the way of pronouncing. The sentence becomes shorter and more precise.",
+   "avoid": "Accent is only about pronunciation. Do not say \"His accent is bad because he uses the wrong tenses\"; that is a grammar problem. A form of a language with its own words and grammar is a dialect, not an accent."
+  },
+  "related": [
+   {
+    "word": "pronunciation",
+    "note": "The way a sound or a word is said. Pronunciation can be right or wrong; an accent is a whole pattern of pronunciation and is not a mistake."
+   },
+   {
+    "word": "dialect",
+    "note": "A form of a language used in one region, with its own words and grammar as well as its own sounds. An accent is the sound only."
+   },
+   {
+    "word": "stress",
+    "note": "The extra force you put on one part of a word or on one word in a sentence. In talk about pronunciation, stress and accent often mean the same thing."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "ascent",
+    "note": "A climb, or the act of going up. It looks similar, but it begins with as- and is stressed on the second part (uh-SENT); it is about moving upward."
+   },
+   {
+    "word": "assent",
+    "note": "A formal word for agreement. It is spelled with double s and has nothing to do with pronunciation."
+   }
+  ],
+  "members": [
+   {
+    "word": "accent",
+    "pos": "noun",
+    "role": "base",
+    "def": "The way a person pronounces a language, which shows the country, the region or the group that they come from.",
+    "bn": "উচ্চারণভঙ্গি; কথার টান",
+    "ipa": "/ˈæksent/",
+    "say": "AK-sent",
+    "ex": {
+     "everyday": "The taxi driver noticed my accent and asked where I was from.",
+     "professional": "Our call center staff are trained to understand many different accents.",
+     "speaking": "I don't mind having an accent when I speak English, as long as people understand me clearly.",
+     "writing": "A strong regional accent should never be a barrier to employment."
+    },
+    "syn": [
+     "pronunciation"
+    ],
+    "ant": [],
+    "col": [
+     "a strong accent",
+     "a slight accent",
+     "a foreign accent",
+     "a regional accent",
+     "speak with an accent",
+     "put the accent on"
+    ],
+    "grammar": "Countable noun: have an accent, speak with a strong accent, speak in a local accent. \"The accent is on + noun\" means that something is treated as the most important part: In this course the accent is on speaking. Accent can also be a verb (to accent a syllable), but that use is much less common.",
+    "mistakes": "Do not forget the article. Not \"He speaks with British accent\" but \"He speaks with a British accent\".",
+    "cefr": "B1",
+    "senses": [
+     {
+      "id": "accent|noun#2",
+      "def": "The extra force that you give to one part of a word when you say it.",
+      "bn": "শ্বাসাঘাত; ঝোঁক",
+      "ex": "In the word \"hotel\" the accent is on the second syllable."
+     },
+     {
+      "id": "accent|noun#3",
+      "def": "A small mark written over a letter to show how it is pronounced.",
+      "bn": "অক্ষরের উপরের উচ্চারণচিহ্ন",
+      "ex": "The word \"café\" is often written with an accent on the e."
+     }
+    ],
+    "freq": "high",
+    "memory": "In Latin, accentus meant the song that is added to speech. Your accent is the music of your speech: the same words, sung to a different tune.",
+    "formation": "From Latin accentus: ad- (to) + cantus (song). It is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "accents"
+    ]
+   },
+   {
+    "word": "accented",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Spoken with a noticeable accent; or (of a part of a word or a letter) carrying the stress or a written mark.",
+    "bn": "টানযুক্ত (উচ্চারণ); শ্বাসাঘাতযুক্ত",
+    "ipa": "/ˈæksentɪd/",
+    "say": "AK-sen-tid",
+    "ex": {
+     "everyday": "The guide welcomed us in softly accented English.",
+     "professional": "The voice software still has trouble understanding heavily accented speech.",
+     "speaking": "My English is still accented, but I don't see that as a problem.",
+     "writing": "Listeners sometimes judge accented speech unfairly, even when it is perfectly clear."
+    },
+    "syn": [],
+    "ant": [
+     "unaccented"
+    ],
+    "col": [
+     "heavily accented",
+     "lightly accented",
+     "accented English",
+     "accented speech",
+     "an accented syllable",
+     "an accented letter"
+    ],
+    "grammar": "Adjective, usually before a noun and often after an adverb: heavily accented English, a strongly accented voice. In grammar and music it describes the part that carries the stress: the accented syllable.",
+    "mistakes": "Accented describes speech, not a person. Not \"He is very accented\" but \"He has a strong accent\" or \"He speaks heavily accented English\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Accented English is English with an accent in it, just as salted butter is butter with salt in it.",
+    "formation": "accent (noun) + -ed → accented (adjective): having an accent.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "accentuate",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make something easier to notice, or to make a difference or a feature stronger.",
+    "bn": "আরও স্পষ্ট করে তোলা; প্রকট করা; জোরালো করা",
+    "ipa": "/ækˈsentʃueɪt/",
+    "say": "ak-SEN-choo-ayt",
+    "ex": {
+     "everyday": "She wore a plain black dress that accentuated her bright scarf.",
+     "professional": "The new lighting accentuates the products at the front of the store.",
+     "speaking": "I try to accentuate the positive when I talk about my hometown, although it has its problems too.",
+     "writing": "Rising housing costs tend to accentuate the gap between rich and poor."
+    },
+    "syn": [
+     "emphasize",
+     "highlight",
+     "stress"
+    ],
+    "ant": [
+     "play down",
+     "hide"
+    ],
+    "col": [
+     "accentuate the positive",
+     "accentuate the difference",
+     "accentuate a feature",
+     "accentuate the gap",
+     "further accentuate"
+    ],
+    "grammar": "Transitive verb: accentuate + noun. It is fairly formal. The subject is often a thing (a color, a change, a policy) that makes another thing stand out.",
+    "mistakes": "Accentuate does not mean \"to speak with an accent\". Not \"He accentuates when he speaks English\" but \"He has an accent when he speaks English\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "When you put an accent on a syllable, it stands out. When you accentuate something, you make it stand out in the same way.",
+    "formation": "accent (noun) + -uate → accentuate (verb). It comes from Medieval Latin accentuare, a verb made from accentus.",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "accentuates",
+     "accentuated",
+     "accentuating"
+    ]
+   }
+  ]
+ }
+]

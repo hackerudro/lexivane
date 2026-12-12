@@ -1,0 +1,890 @@
+[
+ {
+  "id": "religion",
+  "base": "religion",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "essential"
+  ],
+  "topics": [
+   "culture",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Religion is the system of belief. Religious describes people, places and things connected with a religion, or a person who believes strongly. Religiously means in a religious way — and, very often in daily speech, very regularly and carefully.",
+  "root": {
+   "form": "religio",
+   "origin": "Latin",
+   "meaning": "respect for what is holy; a duty that ties a person"
+  },
+  "usage": {
+   "basic": "People in my country believe in different gods and follow different holy rules.",
+   "improved": "People in my country follow several different religions.",
+   "target": "religions",
+   "why": "\"Religions\" names the whole system — beliefs, rules, prayers and customs — in one word. The sentence becomes shorter and sounds more educated.",
+   "avoid": "Do not use \"religion\" for a person's private feeling of belief — that is \"faith\". \"He has a strong religion\" sounds wrong; say \"He has strong faith\" or \"He is very religious\"."
+  },
+  "related": [
+   {
+    "word": "faith",
+    "note": "Strong personal belief and trust in God. Religion is the organized system; faith is what a person feels inside."
+   },
+   {
+    "word": "belief",
+    "note": "Something you think is true. Wider than religion: you can have political or personal beliefs too."
+   },
+   {
+    "word": "spiritual",
+    "note": "Connected with the human spirit rather than the body or money. A person can be spiritual without following a religion."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "region",
+    "note": "A large area of a country or of the world. Only a few letters different from religion, but the meaning is completely different."
+   }
+  ],
+  "members": [
+   {
+    "word": "religion",
+    "pos": "noun",
+    "role": "base",
+    "def": "A set of beliefs about a god or gods, with its own rules, prayers and ways of living.",
+    "bn": "ধর্ম",
+    "ipa": "/rɪˈlɪdʒən/",
+    "say": "rih-LIJ-un",
+    "ex": {
+     "everyday": "Religion is an important part of my grandmother's daily life.",
+     "professional": "Our company never asks job applicants about their religion.",
+     "speaking": "In my country, religion plays a big role in festivals and family events.",
+     "writing": "Some people argue that religion should be taught in schools so that children learn to respect different beliefs."
+    },
+    "syn": [
+     "faith",
+     "belief"
+    ],
+    "ant": [],
+    "col": [
+     "practice a religion",
+     "freedom of religion",
+     "the world's major religions",
+     "organized religion",
+     "religion and politics"
+    ],
+    "grammar": "Uncountable for the general idea (Religion is important to him). Countable for one particular system (Islam and Hinduism are two of the world's major religions).",
+    "mistakes": "Do not say \"He is a religion person\". The adjective is \"religious\": \"He is a religious person\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "The Latin root means \"to tie\": a religion ties people together with shared beliefs and rules.",
+    "formation": "Base noun, from Latin religio. Change -on to -ous to make the adjective: religion → religious.",
+    "affixes": [],
+    "forms": [
+     "religions"
+    ]
+   },
+   {
+    "word": "religious",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with religion; or believing strongly in a religion and following its rules.",
+    "bn": "ধর্মীয়; ধার্মিক",
+    "ipa": "/rɪˈlɪdʒəs/",
+    "say": "rih-LIJ-us",
+    "ex": {
+     "everyday": "My parents are quite religious and pray every day.",
+     "professional": "Employees may take leave for important religious holidays.",
+     "speaking": "Eid is the biggest religious festival in my hometown, and I love the atmosphere.",
+     "writing": "Governments should protect the rights of all religious groups equally."
+    },
+    "syn": [
+     "devout",
+     "spiritual",
+     "faithful"
+    ],
+    "ant": [
+     "secular",
+     "non-religious"
+    ],
+    "col": [
+     "religious beliefs",
+     "religious festival",
+     "religious freedom",
+     "deeply religious",
+     "religious leader",
+     "religious education"
+    ],
+    "grammar": "Adjective with two meanings. Before a noun it usually means \"about religion\" (a religious ceremony = ধর্মীয় অনুষ্ঠান). After be it usually means \"believing strongly\" (She is very religious = ধার্মিক).",
+    "mistakes": "Spelling: religious ends in -ious. Do not write \"religous\" or \"religius\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "religiOUS — the -ous ending means \"full of\", as in famous and dangerous: full of religion.",
+    "formation": "religion (noun) → religi- + -ous → religious (adjective). The -on disappears.",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "religiously",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Very regularly and carefully, never missing a time; or in a way that is connected with religion.",
+    "bn": "নিষ্ঠার সঙ্গে, নিয়ম করে; ধর্মীয়ভাবে",
+    "ipa": "/rɪˈlɪdʒəsli/",
+    "say": "rih-LIJ-us-lee",
+    "ex": {
+     "everyday": "He religiously drinks eight glasses of water every day.",
+     "professional": "She religiously backs up her files at the end of every week.",
+     "speaking": "I religiously follow my study plan because my exam is very close.",
+     "writing": "In religiously diverse societies, schools must teach respect for every belief."
+    },
+    "syn": [
+     "faithfully",
+     "regularly",
+     "strictly"
+    ],
+    "ant": [
+     "occasionally",
+     "carelessly"
+    ],
+    "col": [
+     "follow something religiously",
+     "religiously diverse",
+     "religiously motivated",
+     "check something religiously",
+     "attend religiously"
+    ],
+    "grammar": "Adverb. With a verb it usually means \"very regularly\" (She exercises religiously). Before an adjective it means \"in terms of religion\" (a religiously mixed area).",
+    "mistakes": "\"He goes to the gym religiously\" has nothing to do with prayer. It only means he never misses a day.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Think of someone who prays five times a day without fail — doing anything with that regularity is doing it religiously.",
+    "formation": "religious (adjective) + -ly → religiously (adverb).",
+    "affixes": [
+     "-ous",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "revolution",
+  "base": "revolution",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "government",
+   "society",
+   "technology"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A revolution is a complete change — of a government, or of the way people live and work. Revolutionary describes something that brings such a change. To revolutionize something is to change it completely. To revolt is to fight against the people in power.",
+  "root": {
+   "form": "revolvere",
+   "origin": "Latin",
+   "meaning": "to roll back, to turn around"
+  },
+  "usage": {
+   "basic": "The internet has changed the way we shop very, very much.",
+   "improved": "The internet has revolutionized the way we shop.",
+   "target": "revolutionized",
+   "why": "\"Revolutionized\" says in one word that the change was complete and that the old way has almost disappeared. \"Changed very much\" is weak and vague.",
+   "avoid": "Do not use these words for small or normal changes. \"The new menu revolutionized our canteen\" is too strong — say \"improved\". Keep them for changes that are complete and lasting."
+  },
+  "related": [
+   {
+    "word": "reform",
+    "note": "To improve a system step by step without destroying it. A reform repairs the system; a revolution replaces it."
+   },
+   {
+    "word": "rebellion",
+    "note": "An organized fight against a government. A rebellion may fail; we usually say revolution when the system really changed."
+   },
+   {
+    "word": "transformation",
+    "note": "A complete change in form or character. More neutral, and it can be slow; a revolution is usually fast and dramatic."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "evolution",
+    "note": "Slow, gradual development over a long time. One letter less than revolution, but almost the opposite idea: evolution is slow, revolution is sudden."
+   },
+   {
+    "word": "revolve",
+    "note": "To turn in a circle around a central point (The earth revolves around the sun). It shares the old Latin root, but today it is a separate word about turning, not about political change."
+   }
+  ],
+  "members": [
+   {
+    "word": "revolution",
+    "pos": "noun",
+    "role": "base",
+    "def": "A complete change in the way a country is governed, often by force; or a very big change in how people live, work or think.",
+    "bn": "বিপ্লব",
+    "ipa": "/ˌrevəˈluːʃən/",
+    "say": "rev-uh-LOO-shun",
+    "ex": {
+     "everyday": "Smartphones started a revolution in how we talk to our friends.",
+     "professional": "The digital revolution has forced banks to redesign their services.",
+     "speaking": "I think online learning is a real revolution in education.",
+     "writing": "The Industrial Revolution brought economic growth, but it also created serious social problems."
+    },
+    "syn": [
+     "uprising",
+     "transformation",
+     "radical change"
+    ],
+    "ant": [],
+    "col": [
+     "industrial revolution",
+     "digital revolution",
+     "a revolution in medicine",
+     "political revolution",
+     "technological revolution",
+     "start a revolution"
+    ],
+    "grammar": "Countable or uncountable noun. Pattern: a revolution IN something (a revolution in farming). Names of historical events take capital letters: the French Revolution.",
+    "mistakes": "Do not say \"a revolution of technology\". Say \"a revolution in technology\" or \"a technological revolution\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "A wheel makes one full turn — one revolution. When a society turns completely around, that is a revolution too.",
+    "formation": "From Latin revolvere (to turn around) + the noun ending -tion.",
+    "affixes": [
+     "-tion"
+    ],
+    "forms": [
+     "revolutions"
+    ]
+   },
+   {
+    "word": "revolutionary",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Completely new and different, so that it causes a very big change; or connected with a political revolution.",
+    "bn": "বৈপ্লবিক; বিপ্লবী",
+    "ipa": "/ˌrevəˈluːʃəneri/",
+    "say": "rev-uh-LOO-shuh-nair-ee",
+    "ex": {
+     "everyday": "This revolutionary app lets you pay for everything with your phone.",
+     "professional": "The company launched a revolutionary battery that charges in five minutes.",
+     "speaking": "For me, the internet was a truly revolutionary invention.",
+     "writing": "Revolutionary advances in medicine have greatly increased life expectancy."
+    },
+    "syn": [
+     "groundbreaking",
+     "innovative",
+     "radical"
+    ],
+    "ant": [
+     "traditional",
+     "conventional"
+    ],
+    "col": [
+     "revolutionary idea",
+     "revolutionary change",
+     "revolutionary technology",
+     "revolutionary leader",
+     "truly revolutionary"
+    ],
+    "grammar": "Adjective, usually before a noun. It is also a countable noun for a person who takes part in a revolution: a revolutionary, two revolutionaries.",
+    "mistakes": "Do not call every new product \"revolutionary\". A slightly faster phone is \"improved\", not \"revolutionary\". Spelling: -ary, not \"revolutionery\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "In Bengali: বৈপ্লবিক for ideas and changes, বিপ্লবী for people. English uses one word, revolutionary, for both.",
+    "formation": "revolution (noun) + -ary → revolutionary (adjective).",
+    "affixes": [
+     "-tion",
+     "-ary"
+    ],
+    "forms": []
+   },
+   {
+    "word": "revolutionize",
+    "alt": [
+     "revolutionise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To completely change the way something is done.",
+    "bn": "আমূল বদলে দেওয়া; বৈপ্লবিক পরিবর্তন আনা",
+    "ipa": "/ˌrevəˈluːʃənaɪz/",
+    "say": "rev-uh-LOO-shuh-nyze",
+    "ex": {
+     "everyday": "Online maps have revolutionized the way we travel in new cities.",
+     "professional": "Automation will revolutionize our production process.",
+     "speaking": "Mobile banking has revolutionized life in the villages of my country.",
+     "writing": "Artificial intelligence is expected to revolutionize healthcare in the coming decades."
+    },
+    "syn": [
+     "transform",
+     "reshape",
+     "change completely"
+    ],
+    "ant": [
+     "preserve",
+     "maintain"
+    ],
+    "col": [
+     "revolutionize the industry",
+     "revolutionize the way we work",
+     "revolutionize healthcare",
+     "revolutionize communication",
+     "completely revolutionize"
+    ],
+    "grammar": "Transitive verb: revolutionize + noun. Very common in the present perfect: Technology has revolutionized education.",
+    "mistakes": "It needs an object. Not \"Technology has revolutionized\" alone — say what was changed: \"Technology has revolutionized education\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "revolution + -ize = \"make a revolution in\". Like modern → modernize.",
+    "formation": "revolution (noun) + -ize → revolutionize (verb). British spelling: revolutionise.",
+    "affixes": [
+     "-tion",
+     "-ize"
+    ],
+    "forms": [
+     "revolutionizes",
+     "revolutionized",
+     "revolutionizing"
+    ]
+   },
+   {
+    "word": "revolt",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To fight against the people in power, or to refuse to obey them.",
+    "bn": "বিদ্রোহ করা",
+    "ipa": "/rɪˈvoʊlt/",
+    "say": "rih-VOHLT",
+    "ex": {
+     "everyday": "The students revolted when the school banned mobile phones completely.",
+     "professional": "Shareholders revolted against the plan to raise the directors' pay.",
+     "speaking": "In history class I learned how farmers revolted against unfair taxes.",
+     "writing": "When citizens feel ignored for too long, they may revolt against their government."
+    },
+    "syn": [
+     "rebel",
+     "rise up",
+     "protest"
+    ],
+    "ant": [
+     "obey",
+     "submit"
+    ],
+    "col": [
+     "revolt against the government",
+     "revolt against a rule",
+     "revolt against authority",
+     "threaten to revolt",
+     "openly revolt"
+    ],
+    "grammar": "Intransitive verb: revolt AGAINST someone or something. It is also a noun: a revolt against the king, an armed revolt.",
+    "mistakes": "Do not say \"revolt the government\". Say \"revolt against the government\". Careful: the adjective \"revolting\" usually means disgusting (a revolting smell).",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "REVOLT is the short, angry action; REVOLUTION is the big result when the revolt succeeds.",
+    "formation": "From French révolter, which goes back to the same Latin root as revolution (revolvere, to turn around).",
+    "affixes": [],
+    "forms": [
+     "revolts",
+     "revolted",
+     "revolting"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tribe",
+  "base": "tribe",
+  "lists": [
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "A tribe is a group of people who share the same ancestors, language and customs. Tribal describes anything connected with a tribe.",
+  "root": {
+   "form": "tribus",
+   "origin": "Latin",
+   "meaning": "one of the groups into which the people of ancient Rome were divided"
+  },
+  "usage": {
+   "basic": "This group of people, who share one language and the same old customs, has lived in the forest for centuries.",
+   "improved": "This tribe has lived in the forest for centuries.",
+   "target": "tribe",
+   "why": "\"Tribe\" already includes the ideas of shared language, customs and history, so the long explanation is not needed.",
+   "avoid": "Be careful with real communities today: some people find \"tribe\" and \"tribal\" disrespectful. In formal writing, \"indigenous people\", \"ethnic group\" or \"community\" is often the safer choice. Never use \"tribe\" for a whole nation."
+  },
+  "related": [
+   {
+    "word": "clan",
+    "note": "A large group of families who are related to each other. A tribe may contain several clans."
+   },
+   {
+    "word": "indigenous",
+    "note": "Belonging to a place from the earliest times. \"Indigenous people\" is the respectful modern phrase in formal writing."
+   },
+   {
+    "word": "ethnic group",
+    "note": "A group of people with the same culture, language or origin. A neutral, academic phrase."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "tribute",
+    "note": "Something you say or do to show respect for a person (pay tribute to a teacher). It looks like tribe + ute, but it is not in this family."
+   },
+   {
+    "word": "bribe",
+    "note": "Money given illegally to make someone help you. It rhymes with tribe and differs by one letter, but the meaning is unrelated."
+   }
+  ],
+  "members": [
+   {
+    "word": "tribe",
+    "pos": "noun",
+    "role": "base",
+    "def": "A group of people, often living in one area, who share the same language, customs and history, and usually have their own leader.",
+    "bn": "উপজাতি; গোত্র",
+    "ipa": "/traɪb/",
+    "say": "TRYB",
+    "ex": {
+     "everyday": "We watched a documentary about a tribe that lives deep in the Amazon forest.",
+     "professional": "The mining company must consult the local tribes before starting any project.",
+     "speaking": "In the hill areas of my country, several tribes still keep their own languages and festivals.",
+     "writing": "Governments have a duty to protect the land and culture of indigenous tribes."
+    },
+    "syn": [
+     "clan",
+     "people",
+     "ethnic group"
+    ],
+    "ant": [],
+    "col": [
+     "indigenous tribe",
+     "native tribe",
+     "local tribe",
+     "a member of a tribe",
+     "nomadic tribe"
+    ],
+    "grammar": "Countable noun. In American English a singular verb follows it (The tribe lives near the river). Informal and humorous: \"a tribe of children\" means a large, noisy group.",
+    "mistakes": "Do not say \"tribe leader\" or \"tribe people\". Use the adjective: \"tribal leader\", or say \"members of the tribe\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "TRIBE rhymes with VIBE: people of one tribe share the same vibe — the same language, customs and history.",
+    "formation": "Base noun, from Latin tribus. Drop the final -e and add -al to make the adjective: tribe → tribal.",
+    "affixes": [],
+    "forms": [
+     "tribes"
+    ]
+   },
+   {
+    "word": "tribal",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with a tribe or tribes.",
+    "bn": "উপজাতীয়; গোত্রীয়",
+    "ipa": "/ˈtraɪbəl/",
+    "say": "TRY-bul",
+    "ex": {
+     "everyday": "She bought a scarf with a beautiful tribal pattern at the market.",
+     "professional": "The organization works with tribal leaders to improve access to clean water.",
+     "speaking": "I once visited a tribal village in the hills, and the people were very welcoming.",
+     "writing": "Modern development should not be allowed to destroy tribal cultures and languages."
+    },
+    "syn": [
+     "ethnic",
+     "indigenous"
+    ],
+    "ant": [],
+    "col": [
+     "tribal leader",
+     "tribal community",
+     "tribal culture",
+     "tribal area",
+     "tribal land",
+     "tribal conflict"
+    ],
+    "grammar": "Adjective, almost always used before a noun (tribal customs). It is not normally used with \"very\" or \"more\".",
+    "mistakes": "Spelling: the -e of tribe is dropped — tribal, not \"tribeal\". In formal writing about real people, \"indigenous communities\" is often more respectful than \"tribal people\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "tribe → tribal, like nature → natural and culture → cultural: drop -e, add -al.",
+    "formation": "tribe (noun) − e + -al → tribal (adjective).",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "victim",
+  "base": "victim",
+  "lists": [
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "crime",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A victim is a person who is hurt, killed or treated badly. To victimize someone is to treat them unfairly on purpose. Victimization is that unfair treatment, or the experience of becoming a victim.",
+  "root": {
+   "form": "victima",
+   "origin": "Latin",
+   "meaning": "a living thing killed and offered to the gods"
+  },
+  "usage": {
+   "basic": "The police talked to the person who was robbed.",
+   "improved": "The police talked to the victim of the robbery.",
+   "target": "victim",
+   "why": "\"Victim\" is the exact word for the person who suffered because of a crime, accident or disaster. News reports and essays about crime use it all the time.",
+   "avoid": "Do not use \"victim\" for small everyday problems: \"I was a victim of slow internet\" only works as a joke. Also, many people who lived through a serious crime or illness prefer \"survivor\" (a cancer survivor)."
+  },
+  "related": [
+   {
+    "word": "survivor",
+    "note": "A person who stays alive after a dangerous event or illness. It sounds stronger and more positive than victim."
+   },
+   {
+    "word": "casualty",
+    "note": "A person who is hurt or killed in a war or an accident. Used mostly in news reports and official numbers."
+   },
+   {
+    "word": "offender",
+    "note": "The person who commits a crime — the opposite side from the victim."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "victory",
+    "note": "Winning a game, a fight or a war. Victory and victor look like victim, but they come from a different Latin word and mean almost the opposite."
+   }
+  ],
+  "members": [
+   {
+    "word": "victim",
+    "pos": "noun",
+    "role": "base",
+    "def": "A person who is hurt, killed, cheated or made to suffer by a crime, an accident, an illness or a bad situation.",
+    "bn": "ভুক্তভোগী; শিকার",
+    "ipa": "/ˈvɪktɪm/",
+    "say": "VIK-tim",
+    "ex": {
+     "everyday": "My neighbor was the victim of an online scam last month.",
+     "professional": "The charity provides free legal advice to victims of domestic violence.",
+     "speaking": "I was once a victim of pickpocketing on a crowded bus, so now I am very careful.",
+     "writing": "The justice system should focus not only on punishing criminals but also on supporting victims."
+    },
+    "syn": [
+     "sufferer",
+     "casualty",
+     "target"
+    ],
+    "ant": [
+     "attacker",
+     "offender"
+    ],
+    "col": [
+     "victim of crime",
+     "flood victims",
+     "innocent victim",
+     "fall victim to",
+     "accident victim",
+     "support for victims"
+    ],
+    "grammar": "Countable noun. Pattern: a victim OF something (a victim of fraud). Fixed phrase with no article: fall victim to something (Many people fell victim to the scam).",
+    "mistakes": "Do not say \"victim by the flood\" or \"victim from the flood\". Say \"a victim of the flood\" or \"a flood victim\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "VICTIM and VICTOR start the same but end very differently: the victor wins, the victim suffers.",
+    "formation": "Base noun, from Latin victima. Add -ize to make the verb: victim → victimize.",
+    "affixes": [],
+    "forms": [
+     "victims"
+    ]
+   },
+   {
+    "word": "victimize",
+    "alt": [
+     "victimise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To treat one person or group unfairly or cruelly on purpose, often again and again.",
+    "bn": "অন্যায়ভাবে হয়রানি করা; নিপীড়নের শিকার বানানো",
+    "ipa": "/ˈvɪktɪmaɪz/",
+    "say": "VIK-tih-myze",
+    "ex": {
+     "everyday": "Bullies often victimize children who are quiet or different.",
+     "professional": "It is illegal to victimize an employee who has reported a safety problem.",
+     "speaking": "I believe nobody should be victimized because of their religion or skin color.",
+     "writing": "Strong laws are needed to ensure that minority groups are not victimized by those in power."
+    },
+    "syn": [
+     "bully",
+     "mistreat",
+     "pick on",
+     "persecute"
+    ],
+    "ant": [
+     "protect",
+     "defend"
+    ],
+    "col": [
+     "victimize an employee",
+     "be victimized by someone",
+     "unfairly victimized",
+     "feel victimized",
+     "victimize the weak"
+    ],
+    "grammar": "Transitive verb, very often passive: be victimized BY someone; be victimized FOR doing something or BECAUSE OF something.",
+    "mistakes": "\"Victim\" is not a verb: not \"They victim him\" but \"They victimize him\". Use it for unfair treatment on purpose, not for an accident.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "victim + -ize = \"make someone a victim\".",
+    "formation": "victim (noun) + -ize → victimize (verb). British spelling: victimise.",
+    "affixes": [
+     "-ize"
+    ],
+    "forms": [
+     "victimizes",
+     "victimized",
+     "victimizing"
+    ]
+   },
+   {
+    "word": "victimization",
+    "alt": [
+     "victimisation"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "Unfair or cruel treatment of a person or group; or the fact of becoming a victim of crime.",
+    "bn": "অন্যায় হয়রানি বা নিপীড়ন; অপরাধের শিকার হওয়া",
+    "ipa": "/ˌvɪktɪməˈzeɪʃən/",
+    "say": "vik-tih-muh-ZAY-shun",
+    "ex": {
+     "everyday": "She left her job because of constant victimization by her manager.",
+     "professional": "Our policy protects staff from victimization after they make a complaint.",
+     "speaking": "I think victimization at school can damage a child's confidence for years.",
+     "writing": "Surveys of criminal victimization show that many offenses are never reported to the police."
+    },
+    "syn": [
+     "harassment",
+     "bullying",
+     "mistreatment",
+     "persecution"
+    ],
+    "ant": [
+     "protection"
+    ],
+    "col": [
+     "victimization of minorities",
+     "fear of victimization",
+     "protect someone from victimization",
+     "criminal victimization",
+     "victimization at work"
+    ],
+    "grammar": "Uncountable noun. Pattern: the victimization OF someone BY someone. Mostly used in formal, legal and academic writing.",
+    "mistakes": "It is a formal word. In conversation people usually say \"bullying\" or \"unfair treatment\" instead.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Three steps: victim (person) → victimize (action) → victimization (the noun for the action).",
+    "formation": "victimize (verb) − e + -ation → victimization (noun). British spelling: victimisation.",
+    "affixes": [
+     "-ize",
+     "-ation"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "vote",
+  "base": "vote",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "essential"
+  ],
+  "topics": [
+   "government",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "To vote is to show your choice in an election or a meeting. A vote is that choice, or the whole act of choosing. A voter is a person who votes.",
+  "root": {
+   "form": "votum",
+   "origin": "Latin",
+   "meaning": "a wish, a solemn promise"
+  },
+  "usage": {
+   "basic": "Every adult should go and choose their leaders on election day.",
+   "improved": "Every adult should vote on election day.",
+   "target": "vote",
+   "why": "\"Vote\" is the exact word for making a formal choice in an election. It is shorter and it is the word used in every news report and essay about politics.",
+   "avoid": "\"Vote\" is for formal group choices — elections, meetings, competitions. Do not use it for an ordinary personal choice: \"I voted the blue shirt\" is wrong. Say \"I chose the blue shirt\"."
+  },
+  "related": [
+   {
+    "word": "elect",
+    "note": "To choose someone for an official position by voting. People vote; the winner is elected."
+   },
+   {
+    "word": "ballot",
+    "note": "The paper or the secret system used for voting. \"Cast a ballot\" is a formal way to say \"vote\"."
+   },
+   {
+    "word": "poll",
+    "note": "A survey of what people think; \"the polls\" also means the place or time of an election."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "veto",
+    "note": "The official power to stop a decision. Similar letters, opposite effect: a vote chooses, a veto blocks."
+   },
+   {
+    "word": "devote",
+    "note": "To give your time or energy to something (devote time to study). It contains the letters of vote, but today it is a separate word with a different meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "vote",
+    "pos": "verb",
+    "role": "base",
+    "def": "To show which person or plan you choose, by marking a paper, raising your hand or pressing a button.",
+    "bn": "ভোট দেওয়া",
+    "ipa": "/voʊt/",
+    "say": "VOHT",
+    "ex": {
+     "everyday": "We voted to go to the beach instead of the mountains.",
+     "professional": "The board voted against the merger after a long discussion.",
+     "speaking": "I voted for the first time when I was eighteen, and I felt very proud.",
+     "writing": "Some countries require all citizens to vote, while others leave the decision to the individual."
+    },
+    "syn": [
+     "cast a ballot",
+     "choose"
+    ],
+    "ant": [
+     "abstain"
+    ],
+    "col": [
+     "vote for a candidate",
+     "vote against a proposal",
+     "vote in an election",
+     "vote on an issue",
+     "the right to vote",
+     "vote to do something"
+    ],
+    "grammar": "Usually intransitive. vote FOR / AGAINST a person or plan; vote ON a question; vote IN an election; vote TO do something (They voted to strike).",
+    "mistakes": "Do not say \"vote a candidate\" or \"give vote to him\" (from Bengali ভোট দেওয়া). Say \"vote for a candidate\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "The Latin root means \"a wish\": when you vote, you officially say what you wish for your country.",
+    "formation": "Base word, from Latin votum. The same spelling is used for the verb and the noun.",
+    "affixes": [],
+    "forms": [
+     "votes",
+     "voted",
+     "voting"
+    ]
+   },
+   {
+    "word": "vote",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A formal choice that you make in an election or a meeting; or the occasion when a group chooses in this way.",
+    "bn": "ভোট",
+    "ipa": "/voʊt/",
+    "say": "VOHT",
+    "ex": {
+     "everyday": "Let's take a vote to decide which movie to watch.",
+     "professional": "The proposal was approved by twelve votes to three.",
+     "speaking": "I believe every vote matters, even in a country with millions of people.",
+     "writing": "Giving sixteen-year-olds the vote could encourage young people to take an interest in politics."
+    },
+    "syn": [
+     "ballot",
+     "poll"
+    ],
+    "ant": [],
+    "col": [
+     "cast a vote",
+     "take a vote",
+     "count the votes",
+     "a majority of votes",
+     "win votes",
+     "put something to a vote"
+    ],
+    "grammar": "Countable noun: a vote FOR / AGAINST something; take or have a vote ON something. \"The vote\" can also mean the right to vote (Women in the United States won the vote in 1920).",
+    "mistakes": "The natural verbs are \"cast a vote\" and \"take a vote\". Do not say \"give a vote\" or \"do a vote\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "You CAST a vote like you cast a fishing line: you drop it in the box and wait for the result.",
+    "formation": "The verb vote used as a noun, with no change in spelling.",
+    "affixes": [],
+    "forms": [
+     "votes"
+    ]
+   },
+   {
+    "word": "voter",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who votes, or who has the legal right to vote, in an election.",
+    "bn": "ভোটার; ভোটদাতা",
+    "ipa": "/ˈvoʊtər/",
+    "say": "VOH-ter",
+    "ex": {
+     "everyday": "My brother became a registered voter this year.",
+     "professional": "The campaign uses social media to reach younger voters.",
+     "speaking": "As a first-time voter, I read about every candidate carefully.",
+     "writing": "Politicians often make attractive promises in order to win over undecided voters."
+    },
+    "syn": [
+     "elector"
+    ],
+    "ant": [],
+    "col": [
+     "registered voter",
+     "young voters",
+     "voter turnout",
+     "first-time voter",
+     "undecided voters",
+     "voter registration"
+    ],
+    "grammar": "Countable noun for a person. Often used before another noun in the singular form: voter turnout, voter list, voter registration.",
+    "mistakes": "Say \"voter turnout\", not \"voters turnout\". Spelling: one t — voter, not \"votter\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "-er is the doer: teach → teacher, vote → voter.",
+    "formation": "vote (verb) + -r → voter (noun, a person). The verb already ends in -e, so only -r is added.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "voters"
+    ]
+   }
+  ]
+ }
+]

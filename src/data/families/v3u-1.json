@@ -1,0 +1,974 @@
+[
+ {
+  "id": "metal",
+  "base": "metal",
+  "lists": [
+   "oxford3000",
+   "science",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "science",
+   "technology",
+   "environment"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Metal is the noun: a hard, usually shiny material such as iron, gold or copper. Metallic is the adjective: made of metal, or looking, sounding or tasting like metal. Metallurgy is the science of metals: how people get them out of rock and make useful materials from them.",
+  "root": {
+   "form": "metallon",
+   "origin": "Greek",
+   "meaning": "a mine, and later the metal that is dug out of it"
+  },
+  "usage": {
+   "basic": "The paint on the new car is gray and shines like metal.",
+   "improved": "The new car has metallic gray paint.",
+   "target": "metallic",
+   "why": "\"Metallic\" says \"shiny like metal\" in one word. It is the normal word for colors, sounds and tastes that remind you of metal.",
+   "avoid": "Do not use \"metallic\" for an ordinary object that is simply made of metal. \"A metallic spoon\" sounds strange in daily speech; say \"a metal spoon\"."
+  },
+  "related": [
+   {
+    "word": "steel",
+    "note": "A very strong metal made mostly from iron. Steel is one kind of metal; metal is the general word."
+   },
+   {
+    "word": "alloy",
+    "note": "A metal made by mixing two or more metals, for example brass. It is a more technical word than metal."
+   },
+   {
+    "word": "mineral",
+    "note": "A natural substance found in the ground, such as salt or coal. Many metals are taken from minerals."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "medal",
+    "note": "A small flat piece of metal given as a prize. It sounds almost the same in American English, but it is spelled with d."
+   },
+   {
+    "word": "mettle",
+    "note": "Courage and the ability to keep going. It sounds exactly like metal, but it is used only in phrases such as \"show your mettle\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "metal",
+    "pos": "noun",
+    "role": "base",
+    "def": "A hard, usually shiny material such as iron, gold or copper. Heat and electricity pass through it easily.",
+    "bn": "ধাতু",
+    "ipa": "/ˈmɛtəl/",
+    "say": "MET-ul",
+    "ex": {
+     "everyday": "The gate is made of metal, so it gets very hot in the summer sun.",
+     "professional": "The factory buys scrap metal from old cars and machines and melts it down.",
+     "speaking": "I prefer a metal water bottle because it keeps my drinks cold for hours.",
+     "writing": "Recycling metals such as aluminum and copper reduces the need to open new mines."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "scrap metal",
+     "precious metal",
+     "sheet metal",
+     "made of metal",
+     "a metal detector",
+     "a piece of metal"
+    ],
+    "grammar": "Noun. Uncountable for the material in general (made of metal); countable for kinds of metal (metals such as gold and silver). It is very often used before another noun: a metal door, a metal box.",
+    "mistakes": "For an object made of metal, use the noun before the other noun: \"a metal chair\", not \"a metallic chair\". Also check the spelling: metal (the material) is not medal (a prize).",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Think of the things in a kitchen that ring when you hit them with a spoon: pots, pans, knives. They are all metal.",
+    "formation": "From Greek metallon (a mine, a metal), through Latin metallum and French. It is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "metals"
+    ]
+   },
+   {
+    "word": "metallic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Made of metal, or looking, sounding or tasting like metal.",
+    "bn": "ধাতব; ধাতুর মতো",
+    "ipa": "/məˈtælɪk/",
+    "say": "muh-TAL-ik",
+    "ex": {
+     "everyday": "The water from the old pipe had a strange metallic taste.",
+     "professional": "The designer chose a metallic silver finish for the new phone case.",
+     "speaking": "I heard a loud metallic sound outside, and it turned out that a ladder had fallen over.",
+     "writing": "Metallic elements are generally good conductors of heat and electricity."
+    },
+    "syn": [],
+    "ant": [
+     "non-metallic"
+    ],
+    "col": [
+     "metallic taste",
+     "metallic sound",
+     "metallic paint",
+     "metallic gray",
+     "metallic finish",
+     "metallic elements"
+    ],
+    "grammar": "Adjective, usually before a noun. It is used most for a quality that is like metal: a color, a shine, a sound or a taste. In science it also means \"of metal\" (metallic elements).",
+    "mistakes": "Spelling: metallic has double l, although metal has one. The stress also moves: MET-al, but me-TAL-lic.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Metallic = metal-like. A metallic taste in your mouth is like the taste of a coin.",
+    "formation": "metal (noun) + -ic → metallic (adjective). The l is doubled before the ending.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "metallurgy",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The science and work of getting metals out of rock and making them into useful materials.",
+    "bn": "ধাতুবিদ্যা",
+    "ipa": "/ˈmɛtəlɜːrdʒi/",
+    "say": "MET-ul-ur-jee",
+    "ex": {
+     "everyday": "My cousin studied metallurgy and now works in a steel plant.",
+     "professional": "The engineer's knowledge of metallurgy helped the team choose a stronger material for the cables.",
+     "speaking": "I don't know much about metallurgy, but I find it interesting that people learned to make iron tools so long ago.",
+     "writing": "Advances in metallurgy allowed early societies to produce stronger tools for farming and building."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "study metallurgy",
+     "a degree in metallurgy",
+     "modern metallurgy",
+     "advances in metallurgy",
+     "the science of metallurgy"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". A person who works in this field is a metallurgist, and the adjective is metallurgical.",
+    "mistakes": "Metallurgy is the name of a subject, not of a material. Say \"The bridge is made of metal\", not \"made of metallurgy\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "The ending -urgy means \"working\", as in surgery, which first meant work done with the hands. Metallurgy is working with metals.",
+    "formation": "metal (noun) + -urgy (working, from Greek) → metallurgy (noun). The l is doubled. The whole word goes back to a Greek word for a person who works with metal.",
+    "affixes": [
+     "-urgy"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "miracle",
+  "base": "miracle",
+  "lists": [
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "healthcare",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Miracle is the noun: a wonderful event that seems impossible, or a very lucky thing that nobody expected. Miraculous is the adjective: like a miracle, very surprising and very good. Miraculously is the adverb: in a way that is like a miracle.",
+  "root": {
+   "form": "mirari",
+   "origin": "Latin",
+   "meaning": "to wonder at, to look at with surprise"
+  },
+  "usage": {
+   "basic": "It was very surprising and very lucky that nobody was hurt in the accident.",
+   "improved": "It was a miracle that nobody was hurt in the accident.",
+   "target": "miracle",
+   "why": "\"It was a miracle that ...\" is the natural, strong way to say that a good result seemed almost impossible. One noun does the work of \"very surprising and very lucky\".",
+   "avoid": "Do not use \"miracle\" for small, ordinary luck: \"It was a miracle that I found a pen\" sounds like a joke. In formal writing about medicine, avoid \"miracle cure\", because it sounds like advertising."
+  },
+  "related": [
+   {
+    "word": "wonder",
+    "note": "Something that fills you with surprise and admiration, such as the wonders of nature. It is gentler than miracle and does not suggest that the thing is impossible."
+   },
+   {
+    "word": "marvel",
+    "note": "A wonderful thing that people admire, often something clever that humans have made: a marvel of engineering."
+   },
+   {
+    "word": "phenomenon",
+    "note": "Something that happens or exists and can be studied. It is a neutral, scientific word; a miracle is something people cannot explain."
+   }
+  ],
+  "members": [
+   {
+    "word": "miracle",
+    "pos": "noun",
+    "role": "base",
+    "def": "A wonderful and surprising event that seems impossible, which some people believe is the work of God; also a very lucky thing that nobody expected.",
+    "bn": "অলৌকিক ঘটনা; আশ্চর্য ঘটনা",
+    "ipa": "/ˈmɪrəkəl/",
+    "say": "MEER-uh-kul",
+    "ex": {
+     "everyday": "It's a miracle that you caught the train, because you left the house so late.",
+     "professional": "The new manager cannot work miracles, but she has already made the team more organized.",
+     "speaking": "Honestly, it was a miracle that I passed my driving test the first time, because I was so nervous.",
+     "writing": "Technology alone will not produce an economic miracle; it must be supported by education and good government."
+    },
+    "syn": [
+     "wonder",
+     "marvel"
+    ],
+    "ant": [],
+    "col": [
+     "it's a miracle (that)",
+     "work miracles",
+     "perform a miracle",
+     "an economic miracle",
+     "a miracle cure",
+     "by some miracle"
+    ],
+    "grammar": "Countable noun. Common patterns: \"It is a miracle (that) + clause\" and \"work / perform miracles\". It can stand before another noun: a miracle cure, a miracle drug.",
+    "mistakes": "Do not drop the article: say \"It was a miracle that he survived\", not \"It was miracle that he survived\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Miracle shares its Latin root with admire and mirror: all three are about looking. A miracle makes you stop and stare in wonder.",
+    "formation": "From Latin miraculum (a thing to wonder at), from mirari (to wonder at). It is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "miracles"
+    ]
+   },
+   {
+    "word": "miraculous",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Like a miracle: very surprising, very good and hard to explain.",
+    "bn": "অলৌকিক; বিস্ময়কর",
+    "ipa": "/mɪˈrækjələs/",
+    "say": "mih-RAK-yuh-lus",
+    "ex": {
+     "everyday": "Our old dog made a miraculous recovery after the operation.",
+     "professional": "The doctors described the patient's survival as almost miraculous.",
+     "speaking": "I don't believe there is a miraculous way to learn a language fast; I just practice a little every day.",
+     "writing": "There are no miraculous solutions to poverty, only slow and steady progress."
+    },
+    "syn": [
+     "amazing",
+     "extraordinary",
+     "incredible"
+    ],
+    "ant": [
+     "ordinary"
+    ],
+    "col": [
+     "miraculous recovery",
+     "miraculous escape",
+     "miraculous cure",
+     "almost miraculous",
+     "nothing short of miraculous",
+     "miraculous powers"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\". It is often used with almost, truly or \"nothing short of\". It is not normally used with \"very\".",
+    "mistakes": "Spelling: the ending of miracle changes before -ous. Write miraculous, not \"miraclous\" or \"miracleous\". The stress is on the second syllable: mi-RAC-u-lous.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A miraculous escape is an escape that is like a miracle: nobody can quite explain how the person got out safely.",
+    "formation": "miracle (noun) + -ous → miraculous (adjective). The ending -cle becomes -cul- before -ous, as in muscle → muscular.",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "miraculously",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is like a miracle; very surprisingly and luckily.",
+    "bn": "অলৌকিকভাবে; আশ্চর্যজনকভাবে",
+    "ipa": "/mɪˈrækjələsli/",
+    "say": "mih-RAK-yuh-lus-lee",
+    "ex": {
+     "everyday": "The glass fell off the table but miraculously did not break.",
+     "professional": "Miraculously, the backup files were still safe after the fire in the office.",
+     "speaking": "I forgot my umbrella, but miraculously the rain stopped just as I left the building.",
+     "writing": "Problems such as traffic congestion will not miraculously disappear when a new road is built."
+    },
+    "syn": [
+     "amazingly",
+     "incredibly"
+    ],
+    "ant": [],
+    "col": [
+     "miraculously survive",
+     "miraculously escape",
+     "miraculously unharmed",
+     "miraculously recover",
+     "miraculously disappear"
+    ],
+    "grammar": "Adverb. It can open a sentence, followed by a comma, as a comment on the whole event (Miraculously, no one was hurt), or stand before a verb or adjective (miraculously survived, miraculously unharmed).",
+    "mistakes": "Use the adverb, not the adjective, with a verb: \"He miraculously survived\", not \"He miraculous survived\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "miraculous + ly. When something goes right against all the odds, it happened miraculously.",
+    "formation": "miraculous (adjective) + -ly → miraculously (adverb).",
+    "affixes": [
+     "-ous",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "misery",
+  "base": "misery",
+  "lists": [
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "psychology"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Misery is the noun: great unhappiness or suffering. Miserable is the adjective: very unhappy or uncomfortable, or making people feel that way (miserable weather). Miserably is the adverb: in a very unhappy way, or very badly (fail miserably).",
+  "root": {
+   "form": "miser",
+   "origin": "Latin",
+   "meaning": "unhappy, in a very poor state"
+  },
+  "usage": {
+   "basic": "I felt very sad and uncomfortable all week because I had a bad cold.",
+   "improved": "I felt miserable all week because I had a bad cold.",
+   "target": "miserable",
+   "why": "\"Miserable\" covers both \"very unhappy\" and \"very uncomfortable\" in one natural word, and it is stronger than \"sad\".",
+   "avoid": "Miserable is a strong word. Do not use it for a small disappointment: \"I am miserable because the shop was closed\" sounds too dramatic; say \"I was annoyed\". Calling people \"miserable people\" can also sound insulting, so in an essay write \"people living in poverty\" or \"people who are suffering\"."
+  },
+  "related": [
+   {
+    "word": "suffering",
+    "note": "Pain of the body or mind. It is a more neutral and formal word than misery and is common in writing about war, illness and poverty."
+   },
+   {
+    "word": "distress",
+    "note": "Strong worry, sadness or pain, often for a short time. Misery usually lasts longer."
+   },
+   {
+    "word": "gloomy",
+    "note": "Sad and without hope, or dark and dull (gloomy weather). It is weaker than miserable."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "miser",
+    "note": "A person who has money but hates spending it. It comes from the same Latin word, but today it is about money, not about sadness."
+   },
+   {
+    "word": "mystery",
+    "note": "Something that nobody can explain. The spelling and sound are close to misery, but the meaning is completely different."
+   }
+  ],
+  "members": [
+   {
+    "word": "misery",
+    "pos": "noun",
+    "role": "base",
+    "def": "Great unhappiness or suffering; a very hard and painful way of living.",
+    "bn": "চরম দুঃখ; দুর্দশা; কষ্ট",
+    "ipa": "/ˈmɪzəri/",
+    "say": "MIZ-uh-ree",
+    "ex": {
+     "everyday": "The toothache made my whole weekend a misery.",
+     "professional": "The charity works to reduce the misery of families who lost their homes in the flood.",
+     "speaking": "For me, a long commute in heavy traffic is pure misery, so I chose an apartment near my office.",
+     "writing": "War brings misery to ordinary people long after the fighting has ended."
+    },
+    "syn": [
+     "suffering",
+     "unhappiness",
+     "distress"
+    ],
+    "ant": [
+     "happiness",
+     "joy"
+    ],
+    "col": [
+     "human misery",
+     "pure misery",
+     "live in misery",
+     "cause misery",
+     "bring misery to",
+     "put someone out of their misery"
+    ],
+    "grammar": "Mostly an uncountable noun (live in misery). It is countable when it means one kind or one cause of suffering: the miseries of war, \"the journey was a misery\".",
+    "mistakes": "Misery is a noun, not an adjective. Do not say \"I am misery\"; say \"I am miserable\" or \"I am in misery\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "MISERy is the thing that makes you MISERable. Keep the first five letters and you can build both words.",
+    "formation": "From Latin miseria, from miser (unhappy, in a very poor state). It is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "miseries"
+    ]
+   },
+   {
+    "word": "miserable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very unhappy or uncomfortable; also used for things that make people feel like this, such as cold, wet weather.",
+    "bn": "অত্যন্ত দুঃখী; শোচনীয়; বিষণ্ণ",
+    "ipa": "/ˈmɪzərəbəl/",
+    "say": "MIZ-er-uh-bul",
+    "ex": {
+     "everyday": "It was a cold, miserable day, so we stayed at home and watched films.",
+     "professional": "Staff felt miserable about the long shifts until the company changed its overtime policy.",
+     "speaking": "I felt miserable during my first month abroad because I missed my family so much.",
+     "writing": "Many workers accept miserable conditions simply because they have no other source of income."
+    },
+    "syn": [
+     "unhappy",
+     "wretched",
+     "gloomy"
+    ],
+    "ant": [
+     "cheerful",
+     "happy"
+    ],
+    "col": [
+     "feel miserable",
+     "look miserable",
+     "miserable weather",
+     "miserable conditions",
+     "a miserable life",
+     "a miserable failure"
+    ],
+    "grammar": "Adjective. After feel, look or be (I felt miserable), or before a noun (a miserable day). In fast speech the second syllable is often dropped: MIZ-ruh-bul.",
+    "mistakes": "Use the adjective after \"feel\": \"I feel miserable\", not \"I feel misery\". The ending is -able, not -ible.",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "miserable|adjective#2",
+      "def": "Very small in amount or very poor in quality.",
+      "bn": "নগণ্য; অতি সামান্য",
+      "ex": "He earns a miserable salary for such hard work."
+     }
+    ],
+    "freq": "high",
+    "memory": "Picture a person waiting for a bus in cold rain with no umbrella. The weather is miserable, and so is the person.",
+    "formation": "misery (noun) + -able → miserable (adjective). The y is dropped: miser- + -able.",
+    "affixes": [
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "miserably",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a very unhappy way; also, very badly or completely, when something fails.",
+    "bn": "শোচনীয়ভাবে; করুণভাবে",
+    "ipa": "/ˈmɪzərəbli/",
+    "say": "MIZ-er-uh-blee",
+    "ex": {
+     "everyday": "\"I've lost my phone again,\" he said miserably.",
+     "professional": "The first advertising campaign failed miserably, so the team tried a different idea.",
+     "speaking": "I tried to bake a birthday cake last year and failed miserably, so now I just buy one.",
+     "writing": "A policy that looks sensible on paper may fail miserably if nobody explains it to the public."
+    },
+    "syn": [
+     "unhappily",
+     "badly"
+    ],
+    "ant": [
+     "cheerfully",
+     "happily"
+    ],
+    "col": [
+     "fail miserably",
+     "say miserably",
+     "miserably cold",
+     "miserably poor",
+     "miserably low"
+    ],
+    "grammar": "Adverb. After a verb (fail miserably, he said miserably) or before an adjective (miserably cold). \"Fail miserably\" is by far the most common use.",
+    "mistakes": "Spelling: drop the final e of miserable and add y: miserably, not \"miserablely\". After a verb use the adverb: \"fail miserably\", not \"fail miserable\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Learn it inside its most common phrase: fail miserably. If a plan fails so badly that everyone feels unhappy, it has failed miserably.",
+    "formation": "miserable (adjective) + -ly → miserably (adverb). The ending -le changes to -ly.",
+    "affixes": [
+     "-able",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "mobile",
+  "base": "mobile",
+  "lists": [
+   "oxford3000",
+   "technology",
+   "ielts"
+  ],
+  "topics": [
+   "technology",
+   "society",
+   "employment",
+   "transportation"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Mobile is the adjective: able to move, or to be moved, easily. Mobility is the noun: the ability to move, or to change your job, home or position in society. Immobile is the negative adjective: not moving, or not able to move. Mobilize is the verb: to bring people or resources together and get them ready to act. Mobilization is the noun for that action.",
+  "root": {
+   "form": "mobilis",
+   "origin": "Latin",
+   "meaning": "able to move, from movere (to move)"
+  },
+  "usage": {
+   "basic": "Young workers today can change jobs and cities more easily than their parents could.",
+   "improved": "Young workers today have greater mobility than their parents had.",
+   "target": "mobility",
+   "why": "\"Mobility\" names the ability to move between jobs, places or social levels in one noun. It is a standard word in essays about work and society.",
+   "avoid": "Do not use \"mobility\" for one ordinary trip. \"My mobility to the office takes an hour\" is wrong; say \"My journey to the office takes an hour\"."
+  },
+  "related": [
+   {
+    "word": "portable",
+    "note": "Small and light enough to carry: a portable speaker. Mobile means that something moves or can be moved; portable means that you can carry it."
+   },
+   {
+    "word": "movement",
+    "note": "The act of moving, or a group of people working for a shared aim. Mobility is the ability to move; movement is the moving itself."
+   },
+   {
+    "word": "flexible",
+    "note": "Able to change to suit a new situation. A flexible worker can change tasks; a mobile worker can change places."
+   }
+  ],
+  "members": [
+   {
+    "word": "mobile",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Able to move, or to be moved, easily from place to place.",
+    "bn": "চলনশীল; সচল; ভ্রাম্যমাণ",
+    "ipa": "/ˈmoʊbəl/",
+    "say": "MOH-bul",
+    "ex": {
+     "everyday": "My grandmother is ninety, but she is still mobile and walks to the market every morning.",
+     "professional": "The clinic runs a mobile health unit that visits remote villages twice a month.",
+     "speaking": "I do almost all my banking on a mobile app because it saves me a trip to the branch.",
+     "writing": "A mobile workforce allows companies to send skilled staff to the places where they are needed most."
+    },
+    "syn": [
+     "movable",
+     "portable"
+    ],
+    "ant": [
+     "immobile",
+     "fixed",
+     "stationary"
+    ],
+    "col": [
+     "mobile phone",
+     "mobile app",
+     "mobile device",
+     "mobile library",
+     "mobile workforce",
+     "upwardly mobile"
+    ],
+    "grammar": "Adjective. Before a noun (a mobile clinic, a mobile phone) or after \"be\" for a person who can move around (she is not very mobile now). In British English \"a mobile\" is also a noun for the phone; American English says \"cell phone\".",
+    "mistakes": "Learners often write \"my mobile\" in every situation. That is normal in British and South Asian English, but American English says \"cell phone\" or just \"phone\", and in formal writing \"mobile phone\" is clearer than \"mobile\" alone.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "MOBile and MOVe come from the same Latin word. A mobile phone is a phone that moves with you.",
+    "formation": "From Latin mobilis (able to move), from movere (to move). It is the base word of the family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "mobility",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The ability to move easily, or to change your job, your home or your position in society.",
+    "bn": "চলাচলের ক্ষমতা; গতিশীলতা",
+    "ipa": "/moʊˈbɪləti/",
+    "say": "moh-BIL-uh-tee",
+    "ex": {
+     "everyday": "After the knee operation, my father's mobility improved week by week.",
+     "professional": "The company encourages job mobility, so staff can move between departments every few years.",
+     "speaking": "I think education is the best path to social mobility, because it opened doors for my own family.",
+     "writing": "Affordable public transportation increases the mobility of people who cannot afford a car."
+    },
+    "syn": [],
+    "ant": [
+     "immobility"
+    ],
+    "col": [
+     "social mobility",
+     "upward mobility",
+     "job mobility",
+     "labor mobility",
+     "limited mobility",
+     "mobility problems"
+    ],
+    "grammar": "Uncountable noun. Often with an adjective or noun before it (social mobility, job mobility) or with \"of\" (the mobility of workers).",
+    "mistakes": "\"Social mobility\" does not mean moving to a new house. It means moving to a higher or lower position in society, for example when the child of a poor family becomes a doctor.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "ability → mobility: both end in -ility. Mobility is your ability to move.",
+    "formation": "mobile (adjective) + -ity → mobility (noun). The final e is dropped and the stress moves to the second syllable: mo-BIL-i-ty.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": []
+   },
+   {
+    "word": "immobile",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not moving, or not able to move.",
+    "bn": "অচল; নিশ্চল; স্থির",
+    "ipa": "/ɪˈmoʊbəl/",
+    "say": "ih-MOH-bul",
+    "ex": {
+     "everyday": "The cat sat completely immobile, watching the bird on the fence.",
+     "professional": "The patient must keep the injured arm immobile for at least two weeks.",
+     "speaking": "When I broke my leg, I was almost immobile for a month and had to depend on my brother.",
+     "writing": "Heavy snow can leave elderly residents immobile and cut off from essential services."
+    },
+    "syn": [
+     "motionless",
+     "still",
+     "stationary"
+    ],
+    "ant": [
+     "mobile",
+     "moving"
+    ],
+    "col": [
+     "remain immobile",
+     "completely immobile",
+     "stand immobile",
+     "keep something immobile",
+     "almost immobile"
+    ],
+    "grammar": "Adjective, usually after a verb such as be, remain, stand, sit or lie. It is less common before a noun. The verb is immobilize: to stop something from moving.",
+    "mistakes": "The negative is immobile, with im- and double m. Do not write \"unmobile\" or \"inmobile\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "im- means \"not\", as in impossible. Immobile = not mobile, as still as a statue.",
+    "formation": "im- (not) + mobile (adjective) → immobile (adjective). The prefix in- becomes im- before the letter m.",
+    "affixes": [
+     "im-"
+    ],
+    "forms": []
+   },
+   {
+    "word": "mobilize",
+    "alt": [
+     "mobilise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To bring people or resources together and get them ready to act for a purpose.",
+    "bn": "সংগঠিত করা; সক্রিয় করা; সমাবেশ ঘটানো",
+    "ipa": "/ˈmoʊbəlaɪz/",
+    "say": "MOH-buh-lyze",
+    "ex": {
+     "everyday": "The neighbors mobilized quickly to clean the street after the storm.",
+     "professional": "The charity mobilized hundreds of volunteers within two days of the flood.",
+     "speaking": "When my friend was in the hospital, our whole class mobilized to raise money for his treatment.",
+     "writing": "Governments must mobilize both public and private resources to deal with climate change."
+    },
+    "syn": [
+     "organize",
+     "rally",
+     "assemble"
+    ],
+    "ant": [
+     "demobilize"
+    ],
+    "col": [
+     "mobilize support",
+     "mobilize resources",
+     "mobilize volunteers",
+     "mobilize troops",
+     "mobilize public opinion",
+     "mobilize the community"
+    ],
+    "grammar": "Usually transitive: mobilize + people or resources. It can also be intransitive (the community mobilized). A common pattern is \"mobilize someone to do something\".",
+    "mistakes": "Mobilize does not simply mean \"move\". Do not say \"I mobilized the chair to the corner\"; say \"I moved the chair\". Mobilize is for organizing people, money or support.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "To mobilize people is to make them mobile: they stop sitting and start moving toward one goal.",
+    "formation": "mobile (adjective) + -ize → mobilize (verb). The final e is dropped. The British spelling is mobilise.",
+    "affixes": [
+     "-ize"
+    ],
+    "forms": [
+     "mobilizes",
+     "mobilized",
+     "mobilizing"
+    ]
+   },
+   {
+    "word": "mobilization",
+    "alt": [
+     "mobilisation"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of bringing people or resources together and preparing them to act.",
+    "bn": "সংগঠিতকরণ; সমাবেশ; সৈন্য সমাবেশ",
+    "ipa": "/ˌmoʊbələˈzeɪʃən/",
+    "say": "moh-buh-luh-ZAY-shun",
+    "ex": {
+     "everyday": "The mobilization of parents and teachers saved the village school from closing.",
+     "professional": "The project depends on the rapid mobilization of funds and trained staff.",
+     "speaking": "I was impressed by the mobilization of volunteers in my town after the cyclone.",
+     "writing": "The mobilization of young voters can change the result of a close election."
+    },
+    "syn": [
+     "rallying"
+    ],
+    "ant": [
+     "demobilization"
+    ],
+    "col": [
+     "mass mobilization",
+     "community mobilization",
+     "military mobilization",
+     "rapid mobilization",
+     "the mobilization of resources",
+     "the mobilization of support"
+    ],
+    "grammar": "Mostly uncountable. The usual pattern is \"the mobilization of + noun\". It is a formal word, common in news about politics, aid work and armies.",
+    "mistakes": "Do not confuse mobilization with mobility. Mobility is the ability to move; mobilization is organizing people or resources for action. \"Social mobility\" and \"social mobilization\" mean different things.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "mobilize + -ation: the action of mobilizing. Think of a whole town getting up and moving to help after a flood.",
+    "formation": "mobilize (verb) + -ation → mobilization (noun). The final e is dropped.",
+    "affixes": [
+     "-ize",
+     "-ation"
+    ],
+    "forms": [
+     "mobilizations"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mock",
+  "base": "mock",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "education",
+   "culture"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Mock is the verb: to laugh at someone or something in an unkind way, often by copying them. Mockery is the noun: unkind laughter or comments, or something so bad that it seems like a joke. Mocking is the adjective for a smile, voice or look that shows you are laughing at someone. Mock is also an adjective that means \"not real, made as a copy for practice or for show\": a mock exam. The link between the two meanings is the idea of copying.",
+  "root": {
+   "form": "mocquer",
+   "origin": "Old French",
+   "meaning": "to laugh at, to make fun of"
+  },
+  "usage": {
+   "basic": "The other children laughed at his accent in an unkind way and copied it.",
+   "improved": "The other children mocked his accent.",
+   "target": "mocked",
+   "why": "\"Mock\" already includes the ideas of being unkind and, often, of copying. It is stronger and more exact than \"laugh at\".",
+   "avoid": "Do not use \"mock\" for friendly joking between friends; that is \"tease\" or \"joke with\". \"My best friend mocks my cooking\" sounds as if the friend is being cruel."
+  },
+  "related": [
+   {
+    "word": "tease",
+    "note": "To make jokes about someone, often in a friendly way. Teasing can be kind; mocking is not."
+   },
+   {
+    "word": "ridicule",
+    "note": "To make someone or something look silly; also the noun for this. It is more formal than mock and does not suggest copying."
+   },
+   {
+    "word": "mimic",
+    "note": "To copy the way someone speaks or moves, often to make people laugh. Mimicking can be harmless; mocking is meant to hurt."
+   }
+  ],
+  "members": [
+   {
+    "word": "mock",
+    "pos": "verb",
+    "role": "base",
+    "def": "To laugh at someone or something in an unkind way, often by copying how they speak or behave.",
+    "bn": "বিদ্রূপ করা; উপহাস করা; ব্যঙ্গ করা",
+    "ipa": "/mɑːk/",
+    "say": "MAHK",
+    "ex": {
+     "everyday": "Some boys mocked the new student for the way he spoke.",
+     "professional": "A good manager never mocks an employee's idea in front of the team.",
+     "speaking": "When I started learning English, I was afraid people would mock my pronunciation, but most of them were kind.",
+     "writing": "People who mock others online often forget that their words can cause real harm."
+    },
+    "syn": [
+     "ridicule",
+     "make fun of",
+     "laugh at"
+    ],
+    "ant": [
+     "praise",
+     "respect"
+    ],
+    "col": [
+     "mock someone's accent",
+     "mock the idea",
+     "openly mock",
+     "be mocked for",
+     "mock someone's efforts"
+    ],
+    "grammar": "Transitive verb: mock + a person or thing, with no preposition. It is often passive: be mocked for (doing) something.",
+    "mistakes": "Do not add \"at\". Say \"They mocked him\", not \"They mocked at him\". (Compare \"They laughed at him\", which does need \"at\".)",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A mockingbird is a bird that copies the songs of other birds. To mock a person is to copy them too, but in order to laugh at them.",
+    "formation": "From Old French mocquer (to laugh at, to make fun of). It is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "mocks",
+     "mocked",
+     "mocking"
+    ]
+   },
+   {
+    "word": "mockery",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Unkind laughter or comments that make someone look silly; also something so bad that it seems like a joke.",
+    "bn": "বিদ্রূপ; উপহাস; প্রহসন",
+    "ipa": "/ˈmɑːkəri/",
+    "say": "MAH-kuh-ree",
+    "ex": {
+     "everyday": "She ignored the mockery of her classmates and kept practicing the violin.",
+     "professional": "Allowing some staff to break the rules makes a mockery of the company's safety policy.",
+     "speaking": "I used to be shy about singing because I was afraid of mockery from my cousins.",
+     "writing": "An election in which only one candidate may stand is a mockery of democracy."
+    },
+    "syn": [
+     "ridicule",
+     "scorn"
+    ],
+    "ant": [
+     "respect",
+     "praise"
+    ],
+    "col": [
+     "make a mockery of",
+     "a mockery of justice",
+     "cruel mockery",
+     "an object of mockery",
+     "a tone of mockery"
+    ],
+    "grammar": "Uncountable when it means unkind laughter (the mockery of his classmates). Singular, with \"a\", in \"a mockery of + noun\": something that fails so badly that it insults the real thing. \"Make a mockery of something\" means to make it seem worthless.",
+    "mistakes": "The fixed phrase is \"make a mockery of\" something. Do not say \"do a mockery of\" or \"make a mockery on\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ery makes a noun for a kind of behavior, as in bravery and robbery. Mockery is the behavior of people who mock.",
+    "formation": "mock (verb) + -ery → mockery (noun).",
+    "affixes": [
+     "-ery"
+    ],
+    "forms": []
+   },
+   {
+    "word": "mocking",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Showing that you are laughing at someone and think they are silly.",
+    "bn": "বিদ্রূপাত্মক; উপহাসপূর্ণ; ব্যঙ্গাত্মক",
+    "ipa": "/ˈmɑːkɪŋ/",
+    "say": "MAH-king",
+    "ex": {
+     "everyday": "He gave me a mocking smile when I said I would win the race.",
+     "professional": "The email had a mocking tone, and several colleagues complained about it.",
+     "speaking": "I still remember my brother's mocking laugh when I fell off my bicycle.",
+     "writing": "A mocking reply from a teacher can destroy a shy student's confidence."
+    },
+    "syn": [
+     "scornful",
+     "sarcastic"
+    ],
+    "ant": [
+     "respectful",
+     "kind"
+    ],
+    "col": [
+     "mocking smile",
+     "mocking tone",
+     "mocking laughter",
+     "mocking voice",
+     "a mocking look"
+    ],
+    "grammar": "Adjective, usually before a noun that names a voice, smile, laugh, tone or look. The adverb is mockingly. In \"They were mocking him\", mocking is the -ing form of the verb, not this adjective.",
+    "mistakes": "Mocking describes the smile, voice or words of the person who laughs. The person who is laughed at feels mocked: say \"I felt mocked\", not \"I felt mocking\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "A mocking smile is a smile that mocks: it says \"I am laughing at you\" without any words.",
+    "formation": "mock (verb) + -ing → mocking (adjective).",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "mock",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Not real, but made to be like the real thing, for practice or for show.",
+    "bn": "নকল; মহড়ামূলক; কৃত্রিম",
+    "ipa": "/mɑːk/",
+    "say": "MAHK",
+    "ex": {
+     "everyday": "The children held a mock wedding for their dolls in the garden.",
+     "professional": "Before the real interview, the career adviser gave each student a mock interview.",
+     "speaking": "I took three mock tests before my exam, and they really helped me manage my time.",
+     "writing": "Mock examinations allow students to practice under realistic conditions without the pressure of a final result."
+    },
+    "syn": [
+     "practice",
+     "pretend",
+     "imitation"
+    ],
+    "ant": [
+     "real",
+     "genuine"
+    ],
+    "col": [
+     "mock exam",
+     "mock test",
+     "mock interview",
+     "mock trial",
+     "mock surprise",
+     "mock battle"
+    ],
+    "grammar": "Adjective, used only before a noun: a mock exam, mock surprise. It has no comparative form. In British English \"mocks\" is also an informal noun for practice exams.",
+    "mistakes": "Use it only before a noun: \"a mock test\", not \"the test was mock\". A mock test is honest practice; do not call it a \"fake test\", because \"fake\" suggests that someone is trying to cheat.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A mock test copies the real test, just as a person who mocks you copies the way you speak. Both meanings come from the idea of a copy.",
+    "formation": "mock (verb) → mock (adjective), with no ending added. The meaning moved from \"copy someone in order to laugh at them\" to \"a copy, not the real thing\".",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ }
+]

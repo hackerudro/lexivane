@@ -1,0 +1,630 @@
+[
+  {
+    "id": "progress",
+    "base": "progress",
+    "lists": ["essential", "oxford3000", "ielts", "business", "leadership"],
+    "topics": ["education", "society", "technology"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Progress (noun) is movement forward or improvement. To progress (verb, with the stress on the second syllable) is to move forward or improve. Progression is the process of moving forward step by step, from one stage to the next. Progressive describes people and ideas that support new, modern ways, or something that develops gradually. Progressively means gradually, more and more.",
+    "root": { "form": "pro- + gradi", "origin": "Latin", "meaning": "to step forward" },
+    "usage": {
+      "basic": "My English is slowly getting better.",
+      "improved": "I am making steady progress in English.",
+      "target": "progress",
+      "why": "\"Make progress\" is the natural phrase for improvement over time, and you can measure it with adjectives: slow, steady, rapid or significant progress.",
+      "avoid": "Do not use \"progress\" for one single result: \"I got a progress in my test\" is wrong — say \"I improved my score\". And \"progressive\" does not mean \"improving\": \"a progressive student\" is wrong; say \"a student who is making progress\"."
+    },
+    "related": [
+      { "word": "improvement", "note": "The act of getting better, or one change that makes something better. Countable: an improvement. Progress is uncountable." },
+      { "word": "advance", "note": "A step forward in knowledge or technology: medical advances. More formal than progress." },
+      { "word": "headway", "note": "Used in the phrase \"make headway\" = make progress, especially when it is difficult." }
+    ],
+    "lookalikes": [
+      { "word": "process", "note": "A series of actions done to reach a result. Learners often mix process (the steps) and progress (the movement forward)." },
+      { "word": "congress", "note": "A large formal meeting, or the law-making body of a country. It shares \"-gress\" but is a different word." }
+    ],
+    "members": [
+      {
+        "word": "progress",
+        "pos": "noun",
+        "role": "base",
+        "def": "Movement toward a better or more complete state; improvement.",
+        "bn": "অগ্রগতি; উন্নতি",
+        "ipa": "/ˈprɑːɡres/",
+        "say": "PRAH-gres",
+        "ex": {
+          "everyday": "The builders are making good progress on our new kitchen.",
+          "professional": "Please send me a short report on the progress of the project every Friday.",
+          "speaking": "I have made a lot of progress in English since I started watching films without subtitles.",
+          "writing": "Despite scientific progress, millions of people still lack access to clean water."
+        },
+        "syn": ["advance", "improvement", "development", "headway"],
+        "ant": ["decline", "setback", "regression"],
+        "col": ["make progress", "rapid progress", "steady progress", "progress report", "work in progress", "technological progress"],
+        "grammar": "Uncountable noun: no \"a\", no plural. Patterns: progress IN a subject / ON a task / TOWARD a goal. \"In progress\" means happening now (The meeting is in progress).",
+        "mistakes": "Do not say \"a progress\", \"many progresses\" or \"do progress\". The verb is make: \"I made great progress\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "Noun PRAH-gres, verb pruh-GRES: the noun is stressed first, the verb second (like REcord / reCORD).",
+        "formation": "From Latin progressus: pro- (forward) + gradi (to step). The base noun of the family.",
+        "affixes": ["pro-"],
+        "forms": []
+      },
+      {
+        "word": "progress",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To move forward, develop or improve over time.",
+        "bn": "অগ্রসর হওয়া; এগিয়ে চলা; উন্নতি করা",
+        "ipa": "/prəˈɡres/",
+        "say": "pruh-GRES",
+        "ex": {
+          "everyday": "The game became more exciting as it progressed.",
+          "professional": "Negotiations are progressing well, and we expect to sign next month.",
+          "speaking": "As my career progressed, I realized that communication matters more than technical knowledge.",
+          "writing": "Students progress faster when they receive regular feedback from their teachers."
+        },
+        "syn": ["advance", "move forward", "develop", "improve"],
+        "ant": ["regress", "stall"],
+        "col": ["progress well", "progress slowly", "progress rapidly", "progress to the next stage", "as the day progressed", "progress through the ranks"],
+        "grammar": "Intransitive verb (no object). Patterns: progress TO the next level; progress FROM A TO B; progress THROUGH stages. \"As + time word + progressed\" is a common phrase.",
+        "mistakes": "Stress the second syllable for the verb: pruh-GRES. Do not give it an object: not \"I progressed my English\" but \"My English progressed\" or \"I improved my English\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Many two-syllable verbs are stressed at the end: pro-GRESS, in-CREASE, re-CORD.",
+        "formation": "The noun progress used as a verb; the stress moves to the second syllable.",
+        "affixes": ["pro-"],
+        "forms": ["progresses", "progressed", "progressing"]
+      },
+      {
+        "word": "progressive",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Supporting new, modern ideas and social change; or happening and developing gradually over time.",
+        "bn": "প্রগতিশীল; ক্রমবর্ধমান",
+        "ipa": "/prəˈɡresɪv/",
+        "say": "pruh-GRES-iv",
+        "ex": {
+          "everyday": "My aunt is very progressive; she encouraged all her daughters to study abroad.",
+          "professional": "The firm has a progressive policy on flexible working hours.",
+          "speaking": "I went to a fairly progressive school where students could choose many of their own subjects.",
+          "writing": "A progressive tax system, in which the rich pay a higher rate, can reduce inequality."
+        },
+        "syn": ["forward-looking", "modern", "liberal", "gradual"],
+        "ant": ["conservative", "traditional", "regressive"],
+        "col": ["progressive ideas", "progressive policy", "progressive tax", "progressive education", "progressive disease", "progressive thinking"],
+        "grammar": "Adjective, before a noun or after be. In grammar, \"the progressive\" is the be + -ing form (I am working). In medicine, a progressive illness slowly gets worse.",
+        "mistakes": "It does not mean \"making progress\". Not \"He is a progressive learner\" but \"He is making good progress\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A progressive person wants society to PROGRESS — to step forward, not to stand still.",
+        "formation": "progress (verb) + -ive (adjective ending) → progressive.",
+        "affixes": ["pro-", "-ive"],
+        "forms": []
+      },
+      {
+        "word": "progression",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The process of developing or moving forward step by step, from one stage to the next.",
+        "bn": "ধাপে ধাপে অগ্রগতি; ক্রমোন্নতি",
+        "ipa": "/prəˈɡreʃən/",
+        "say": "pruh-GRESH-un",
+        "ex": {
+          "everyday": "Moving from a bicycle to a motorbike felt like a natural progression.",
+          "professional": "The company offers clear career progression for young engineers.",
+          "speaking": "I left my last job because there was no chance of career progression.",
+          "writing": "Early treatment can slow the progression of many serious diseases."
+        },
+        "syn": ["advancement", "development", "advance"],
+        "ant": ["regression"],
+        "col": ["career progression", "natural progression", "the progression of a disease", "a logical progression", "slow the progression", "progression from one level to the next"],
+        "grammar": "Uncountable, or countable in the singular (a natural progression). Patterns: progression FROM A TO B; the progression OF a disease. It is more formal than progress and stresses the steps.",
+        "mistakes": "Do not use it where \"progress\" is the natural word: not \"I made progression in English\" but \"I made progress in English\". Use progression for movement through stages: career progression.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Progress = how far you have come; progression = the staircase of steps you climb.",
+        "formation": "progress (verb) + -ion (noun ending) → progression.",
+        "affixes": ["pro-", "-ion"],
+        "forms": ["progressions"]
+      },
+      {
+        "word": "progressively",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "Gradually and steadily; more and more as time passes.",
+        "bn": "ক্রমশ; ক্রমান্বয়ে",
+        "ipa": "/prəˈɡresɪvli/",
+        "say": "pruh-GRES-iv-lee",
+        "ex": {
+          "everyday": "The path became progressively steeper as we climbed.",
+          "professional": "Sales have grown progressively stronger over the last three quarters.",
+          "speaking": "The course got progressively harder, but I enjoyed the challenge.",
+          "writing": "As cities expand, traffic congestion becomes progressively worse."
+        },
+        "syn": ["gradually", "steadily", "increasingly", "step by step"],
+        "ant": ["suddenly", "abruptly"],
+        "col": ["progressively worse", "progressively more difficult", "progressively harder", "become progressively", "progressively reduce"],
+        "grammar": "Adverb. Most often before a comparative: progressively worse / better / more difficult. Also with verbs of change: progressively reduce, progressively increase.",
+        "mistakes": "Use a comparative after it: \"progressively worse\", not \"progressively bad\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "progressive + ly: step after step after step — each one a little more.",
+        "formation": "progressive (adjective) + -ly → progressively (adverb).",
+        "affixes": ["pro-", "-ive", "-ly"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "effort",
+    "base": "effort",
+    "lists": ["essential", "oxford3000", "ielts", "everyday", "business"],
+    "topics": ["education", "employment"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Effort is the physical or mental energy you use to do something, or an attempt to do it. Effortless describes something done so well that it seems to need no effort. Effortlessly describes how such an action is done.",
+    "root": { "form": "ex- + fortis", "origin": "Latin, through Old French", "meaning": "to bring out your strength" },
+    "usage": {
+      "basic": "She tried very hard to learn everyone's name.",
+      "improved": "She made a real effort to learn everyone's name.",
+      "target": "effort",
+      "why": "\"Make an effort\" shows that the person used energy and will, and you can add adjectives to show how much: a real, special or huge effort. It is more flexible than \"tried very hard\".",
+      "avoid": "Do not say \"do an effort\" or \"give effort\" — the verb is \"make\" or \"put in\". And do not call a lazy person \"effortless\"; the word is praise for something that LOOKS easy because of great skill."
+    },
+    "related": [
+      { "word": "attempt", "note": "One act of trying to do something, especially something difficult. An attempt may fail; effort is about the energy used." },
+      { "word": "endeavor", "note": "A formal word for a serious attempt or project. British spelling: endeavour." },
+      { "word": "struggle", "note": "A very hard effort against a difficulty. Stronger and more negative than effort." }
+    ],
+    "lookalikes": [
+      { "word": "afford", "note": "To have enough money or time for something. It sounds a little like effort but is a verb with a different meaning." }
+    ],
+    "members": [
+      {
+        "word": "effort",
+        "pos": "noun",
+        "role": "base",
+        "def": "The physical or mental energy needed to do something; also an attempt to do something.",
+        "bn": "প্রচেষ্টা; চেষ্টা; পরিশ্রম",
+        "ipa": "/ˈefərt/",
+        "say": "EF-ert",
+        "ex": {
+          "everyday": "It takes a lot of effort to keep a garden tidy.",
+          "professional": "Thanks to the team's efforts, we finished the project two weeks early.",
+          "speaking": "I make an effort to speak English every day, even if it is only for ten minutes.",
+          "writing": "Governments should make greater efforts to reduce plastic waste."
+        },
+        "syn": ["attempt", "hard work", "energy", "endeavor"],
+        "ant": ["ease", "laziness"],
+        "col": ["make an effort", "put effort into", "a great deal of effort", "a joint effort", "in an effort to", "worth the effort"],
+        "grammar": "Uncountable when it means energy (It takes effort). Countable when it means an attempt (a final effort; relief efforts). Patterns: make an effort TO DO something; put effort INTO something; in an effort TO DO something.",
+        "mistakes": "Do not say \"do an effort\" or \"give an effort\". Say \"make an effort\" or \"put in effort\". After it use to + verb: \"an effort to help\", not \"an effort for helping\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "efFORT contains FORT: a fort is strong, and effort is using your strength.",
+        "formation": "From Old French esforz (strength, force), from Latin fortis (strong). The base noun of the family.",
+        "affixes": [],
+        "forms": ["efforts"]
+      },
+      {
+        "word": "effortless",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Needing little or no effort, or done so well that it seems easy.",
+        "bn": "অনায়াস; সাবলীল",
+        "ipa": "/ˈefərtləs/",
+        "say": "EF-ert-lus",
+        "ex": {
+          "everyday": "She makes cooking for twenty people look effortless.",
+          "professional": "The new app makes online payments almost effortless for customers.",
+          "speaking": "My friend speaks three languages with effortless confidence, and I really admire that.",
+          "writing": "Technology has made communication across continents quick and effortless."
+        },
+        "syn": ["easy", "smooth", "natural", "simple"],
+        "ant": ["difficult", "hard", "laborious"],
+        "col": ["seem effortless", "look effortless", "effortless style", "effortless grace", "almost effortless", "make something look effortless"],
+        "grammar": "Adjective. Before a noun (effortless skill) or after be / look / seem. It is usually a compliment: it suggests skill, not laziness.",
+        "mistakes": "It does not mean \"not trying\". For a lazy person say \"He makes no effort\", not \"He is effortless\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "-less = without: careless, endless, effortless (without visible effort).",
+        "formation": "effort (noun) + -less (without) → effortless.",
+        "affixes": ["-less"],
+        "forms": []
+      },
+      {
+        "word": "effortlessly",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that needs, or seems to need, no effort.",
+        "bn": "অনায়াসে",
+        "ipa": "/ˈefərtləsli/",
+        "say": "EF-ert-lus-lee",
+        "ex": {
+          "everyday": "The cat jumped effortlessly onto the high wall.",
+          "professional": "The new system connects effortlessly with our existing software.",
+          "speaking": "I wish I could speak English as effortlessly as my cousin who grew up in London.",
+          "writing": "Young children seem to learn a second language effortlessly, whereas adults must study hard."
+        },
+        "syn": ["easily", "smoothly", "with ease"],
+        "ant": ["with difficulty", "laboriously"],
+        "col": ["move effortlessly", "switch effortlessly between", "glide effortlessly", "seemingly effortlessly", "do something effortlessly"],
+        "grammar": "Adverb of manner. Usually after the verb or its object: She solved the problem effortlessly. It can also go before the verb for emphasis: He effortlessly lifted the box.",
+        "mistakes": "Spelling: effort + less + ly — keep both s's of -less: effortlessly, not \"effortlesly\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "effort + less + ly: three blocks — the action is done with LESS effort than you would expect.",
+        "formation": "effortless (adjective) + -ly → effortlessly (adverb).",
+        "affixes": ["-less", "-ly"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "skill",
+    "base": "skill",
+    "lists": ["essential", "oxford3000", "ielts", "business", "everyday"],
+    "topics": ["employment", "education", "economy"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "A skill is the ability to do something well, usually learned through practice. Skilled describes a person who has the training and experience to do a job well, or a job that needs such training. Skillful describes a person or an action that shows great skill. Skillfully describes how something is done. Unskilled is the negative: without special training.",
+    "root": { "form": "skil", "origin": "Old Norse", "meaning": "understanding; the power to tell things apart" },
+    "usage": {
+      "basic": "The country needs more workers who have been trained to do special jobs.",
+      "improved": "The country needs more skilled workers.",
+      "target": "skilled",
+      "why": "\"Skilled workers\" is a fixed phrase in economics and IELTS essays. One adjective replaces a long relative clause.",
+      "avoid": "Do not use \"skilled\" for a natural gift you were born with — that is \"talented\" or \"gifted\". And do not say \"I have a skill of cooking\"; say \"I am good at cooking\" or \"cooking is one of my skills\"."
+    },
+    "related": [
+      { "word": "ability", "note": "The power to do something. An ability can be natural; a skill is learned and practiced." },
+      { "word": "talent", "note": "A natural ability you are born with. A separate family in this app." },
+      { "word": "competence", "note": "The ability to do a job to the standard that is needed. More formal than skill." },
+      { "word": "expertise", "note": "Deep special knowledge or skill in one field. Stronger than skill." }
+    ],
+    "members": [
+      {
+        "word": "skill",
+        "pos": "noun",
+        "role": "base",
+        "def": "The ability to do something well, usually because you have learned and practiced it.",
+        "bn": "দক্ষতা",
+        "ipa": "/skɪl/",
+        "say": "SKIL",
+        "ex": {
+          "everyday": "Riding a bicycle is a skill you never forget.",
+          "professional": "This role requires strong communication skills.",
+          "speaking": "I would like to improve my public speaking skills because I get nervous in front of a crowd.",
+          "writing": "Schools should teach practical skills, such as managing money, alongside academic subjects."
+        },
+        "syn": ["ability", "expertise", "competence", "craft"],
+        "ant": ["inability", "incompetence"],
+        "col": ["communication skills", "develop a skill", "learn a new skill", "practical skills", "social skills", "lack the skills"],
+        "grammar": "Countable (a useful skill; computer skills) or uncountable (a task that needs great skill). Patterns: skill IN / AT + noun or -ing; the skills TO DO something. Common verbs: learn, develop, improve, acquire, lack.",
+        "mistakes": "Do not say \"skill of communication\" or \"I have skill to cook\". Say \"communication skills\" and \"I am skilled at cooking\" or \"I have cooking skills\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "sKILL: with enough skill, you KILL the problem quickly.",
+        "formation": "From Old Norse skil (understanding, the power to tell things apart). The base noun of the family.",
+        "affixes": [],
+        "forms": ["skills"]
+      },
+      {
+        "word": "skilled",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Having the training and experience needed to do something well; (of a job) needing special training.",
+        "bn": "দক্ষ; প্রশিক্ষিত",
+        "ipa": "/skɪld/",
+        "say": "SKILD",
+        "ex": {
+          "everyday": "We called a skilled electrician to fix the wiring.",
+          "professional": "There is a shortage of skilled workers in the construction industry.",
+          "speaking": "My grandfather was a skilled carpenter who made all the furniture in our house.",
+          "writing": "Rich countries attract highly skilled professionals from poorer nations, which causes a brain drain."
+        },
+        "syn": ["trained", "experienced", "qualified", "proficient"],
+        "ant": ["unskilled", "untrained"],
+        "col": ["skilled worker", "highly skilled", "skilled labor", "skilled job", "skilled at negotiating", "skilled in several languages"],
+        "grammar": "Adjective. Before a noun (skilled workers, skilled jobs) or after be. Patterns: skilled AT / IN + noun or -ing. \"Skilled\" stresses training and qualification; \"skillful\" stresses how well an action is done.",
+        "mistakes": "For jobs and workers use \"skilled\", not \"skillful\": \"skilled labor\", not \"skillful labor\". Do not say \"a skill worker\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "skillED = already trainED: the training is finished, so the worker is skilled.",
+        "formation": "skill (noun) + -ed (having) → skilled (adjective).",
+        "affixes": ["-ed"],
+        "forms": []
+      },
+      {
+        "word": "skillful",
+        "alt": ["skilful"],
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Good at doing something that needs ability and practice; done with skill.",
+        "bn": "নিপুণ; সুদক্ষ",
+        "ipa": "/ˈskɪlfəl/",
+        "say": "SKIL-ful",
+        "ex": {
+          "everyday": "He is a skillful driver who stays calm in heavy traffic.",
+          "professional": "Her skillful handling of the complaint saved an important client.",
+          "speaking": "My mother is a skillful cook who can make a great meal from almost nothing.",
+          "writing": "Skillful use of language allows politicians to influence public opinion."
+        },
+        "syn": ["expert", "adept", "accomplished", "clever"],
+        "ant": ["clumsy", "inept"],
+        "col": ["skillful player", "skillful use of", "skillful handling", "skillful negotiator", "skillful at managing people"],
+        "grammar": "Adjective. Before a noun or after be. Pattern: skillful AT + -ing. It praises how well a person does something, or how well an action is done. British spelling: skilful (one l in the middle).",
+        "mistakes": "The suffix is -ful with one l: skillful, never \"skillfull\". American English keeps the double l of skill (skillful); British English writes skilful.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "-ful = full of: skillful = full of skill, careful = full of care.",
+        "formation": "skill (noun) + -ful (full of) → skillful (adjective). British English drops one l: skilful.",
+        "affixes": ["-ful"],
+        "forms": []
+      },
+      {
+        "word": "skillfully",
+        "alt": ["skilfully"],
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that shows great skill.",
+        "bn": "নিপুণভাবে; দক্ষতার সঙ্গে",
+        "ipa": "/ˈskɪlfəli/",
+        "say": "SKIL-fuh-lee",
+        "ex": {
+          "everyday": "She skillfully parked the car in a very small space.",
+          "professional": "The manager skillfully guided the discussion back to the main issue.",
+          "speaking": "My teacher skillfully explained difficult grammar with simple, funny examples.",
+          "writing": "A skillfully designed advertisement can persuade people to buy things they do not need."
+        },
+        "syn": ["expertly", "cleverly", "ably"],
+        "ant": ["clumsily", "badly"],
+        "col": ["skillfully handle", "skillfully avoid", "skillfully designed", "skillfully managed", "skillfully use"],
+        "grammar": "Adverb of manner. Before the verb (skillfully avoided the question), after the object, or before a past participle (skillfully designed). British spelling: skilfully.",
+        "mistakes": "Spelling: skillful + ly gives a double l near the end too: skillfully. Do not write \"skillfuly\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "skill + ful + ly: add the blocks one by one.",
+        "formation": "skillful (adjective) + -ly → skillfully (adverb).",
+        "affixes": ["-ful", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "unskilled",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not having, or not needing, special training or skills.",
+        "bn": "অদক্ষ",
+        "ipa": "/ˌʌnˈskɪld/",
+        "say": "un-SKILD",
+        "ex": {
+          "everyday": "He found unskilled work on a building site during the holidays.",
+          "professional": "Machines are replacing unskilled labor in many factories.",
+          "speaking": "When my uncle first went abroad, he did unskilled jobs like cleaning and washing dishes.",
+          "writing": "Unskilled workers are the first to lose their jobs when companies introduce automation."
+        },
+        "syn": ["untrained", "unqualified"],
+        "ant": ["skilled", "trained", "qualified"],
+        "col": ["unskilled worker", "unskilled labor", "unskilled job", "unskilled work", "unskilled workforce"],
+        "grammar": "Adjective, mostly before a noun. It describes workers (unskilled workers) or jobs (unskilled work). It is a neutral economic term, but it can sound unkind when said directly about one person.",
+        "mistakes": "The negative is unskilled, not \"inskilled\" or \"non-skilled\". Do not use \"unskillful\" for workers and jobs.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "un- = not: unskilled = not trained. Skilled and unskilled appear as a pair in every economics text.",
+        "formation": "un- (not) + skilled → unskilled.",
+        "affixes": ["un-", "-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "talent",
+    "base": "talent",
+    "lists": ["oxford3000", "ielts", "everyday", "business"],
+    "topics": ["education", "culture", "employment"],
+    "level": "B1",
+    "priority": 2,
+    "relation": "Talent is a natural ability to do something well. Talented describes a person who has such an ability.",
+    "root": { "form": "talanton", "origin": "Greek", "meaning": "a weight of silver or gold; later, a gift that you are given" },
+    "usage": {
+      "basic": "She was born with the ability to draw very well.",
+      "improved": "She has a natural talent for drawing.",
+      "target": "talent",
+      "why": "\"Talent\" tells us the ability is natural — a gift — and not only the result of training. \"A talent for\" is a neat, exact pattern.",
+      "avoid": "Do not use \"talent\" for abilities gained only by training or study; those are \"skills\". \"He has a talent in Excel\" sounds odd; say \"He has strong Excel skills\". And \"talent\" is not an adjective: not \"She is very talent\" but \"She is very talented\"."
+    },
+    "related": [
+      { "word": "skill", "note": "An ability you learn through practice. Talent is natural; skill is built. A separate family in this app." },
+      { "word": "gift", "note": "A special natural ability: a gift for languages. Very close to talent, a little stronger." },
+      { "word": "aptitude", "note": "A natural ability to learn a certain kind of thing quickly: an aptitude for math. Formal." }
+    ],
+    "members": [
+      {
+        "word": "talent",
+        "pos": "noun",
+        "role": "base",
+        "def": "A natural ability to do something well.",
+        "bn": "প্রতিভা; সহজাত গুণ",
+        "ipa": "/ˈtælənt/",
+        "say": "TAL-unt",
+        "ex": {
+          "everyday": "My little brother has a talent for making people laugh.",
+          "professional": "Our biggest challenge is attracting and keeping young talent.",
+          "speaking": "I do not have much musical talent, but I really enjoy singing with my friends.",
+          "writing": "Schools should help every child discover and develop their individual talents."
+        },
+        "syn": ["gift", "ability", "flair", "aptitude"],
+        "ant": ["inability", "weakness"],
+        "col": ["natural talent", "a talent for music", "hidden talent", "young talent", "talent show", "develop your talent"],
+        "grammar": "Countable (a talent for languages; many talents) or uncountable (She has great talent). Pattern: a talent FOR + noun or -ing. In business, uncountable \"talent\" also means talented people: hire new talent.",
+        "mistakes": "Say \"a talent FOR music\", not \"a talent in music\" or \"a talent of music\". Talent is a noun; the adjective is \"talented\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "In an old story, a master gave his servants coins called TALENTS and wanted them used well — so a talent is a gift you should not waste.",
+        "formation": "From Greek talanton (a weight of money). The meaning \"natural gift\" comes from a Bible story about using what you are given.",
+        "affixes": [],
+        "forms": ["talents"]
+      },
+      {
+        "word": "talented",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Having a natural ability to do something well.",
+        "bn": "প্রতিভাবান; গুণী",
+        "ipa": "/ˈtæləntɪd/",
+        "say": "TAL-un-tid",
+        "ex": {
+          "everyday": "Their daughter is a talented singer who performs at every school event.",
+          "professional": "We have a talented team of young designers.",
+          "speaking": "One of my most talented friends taught herself to paint by watching online videos.",
+          "writing": "Talented students from poor families should receive financial support from the state."
+        },
+        "syn": ["gifted", "able", "brilliant", "skilled"],
+        "ant": ["untalented", "average"],
+        "col": ["highly talented", "talented musician", "talented young player", "exceptionally talented", "talented team", "multi-talented"],
+        "grammar": "Adjective. Before a noun (a talented writer) or after be. Pattern: talented AT + noun or -ing. Make it stronger with highly / extremely / exceptionally.",
+        "mistakes": "Do not say \"She is very talent\" or \"a talent player\". Say \"She is very talented\" and \"a talented player\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "talentED = having talent, just as giftED = having a gift.",
+        "formation": "talent (noun) + -ed (having) → talented (adjective).",
+        "affixes": ["-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "expert",
+    "base": "expert",
+    "lists": ["awl", "oxford3000", "ielts", "business", "science"],
+    "topics": ["employment", "education", "science"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "An expert is a person with great knowledge or skill in one area. Expert (adjective) describes that person, or the things they do or give, such as expert advice. Expertise is the special knowledge or skill itself. Expertly describes an action done with great skill.",
+    "root": { "form": "expertus", "origin": "Latin", "meaning": "tried and tested (from experiri, to try)" },
+    "usage": {
+      "basic": "We need someone who knows a lot about tax law.",
+      "improved": "We need an expert in tax law.",
+      "target": "expert",
+      "why": "\"An expert in\" names the person and the level of knowledge in a short, exact phrase. It shows that the knowledge is deep and trusted, not just general.",
+      "avoid": "Do not call yourself an \"expert\" after a short course — the word claims a very high level, and in a CV or interview it can sound boastful. \"I have good knowledge of\" or \"I am experienced in\" is safer."
+    },
+    "related": [
+      { "word": "specialist", "note": "A person who works in one narrow part of a field, such as a heart specialist." },
+      { "word": "authority", "note": "\"An authority on\" a subject is a person whose knowledge everyone respects. Formal." },
+      { "word": "experience", "note": "Knowledge from doing something. It shares the same Latin root, but it is a separate family in this app." }
+    ],
+    "lookalikes": [
+      { "word": "export", "note": "To sell goods to another country. One letter different from expert." },
+      { "word": "expect", "note": "To think that something will happen. It looks similar at a quick glance but is not related." }
+    ],
+    "members": [
+      {
+        "word": "expert",
+        "pos": "noun",
+        "role": "base",
+        "def": "A person who has great knowledge or skill in a particular subject or activity.",
+        "bn": "বিশেষজ্ঞ",
+        "ipa": "/ˈekspɝːt/",
+        "say": "EK-spurt",
+        "ex": {
+          "everyday": "My neighbor is an expert on roses and helps everyone with their gardens.",
+          "professional": "We hired an outside expert to review our security systems.",
+          "speaking": "I am not an expert in technology, but I can fix most problems on my own phone.",
+          "writing": "Experts warn that sea levels will continue to rise throughout this century."
+        },
+        "syn": ["specialist", "authority", "professional", "master"],
+        "ant": ["beginner", "amateur", "novice"],
+        "col": ["an expert in law", "an expert on climate", "medical expert", "leading expert", "a team of experts", "according to experts"],
+        "grammar": "Countable noun. Patterns: an expert IN a field (in marketing); an expert ON a topic (on Indian history); an expert AT + -ing. \"Experts say / believe / warn that...\" is a very common way to begin a sentence in essays.",
+        "mistakes": "Do not say \"an expert of computers\". Say \"an expert in computers\" or \"a computer expert\". Stress the first syllable: EK-spurt.",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "EXPERt and EXPERience share a root: an expert is a person with deep experience.",
+        "formation": "From Latin expertus (tried, tested), from experiri (to try). The base noun of the family.",
+        "affixes": [],
+        "forms": ["experts"]
+      },
+      {
+        "word": "expert",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Having or showing great knowledge or skill.",
+        "bn": "সুদক্ষ; বিশেষজ্ঞসুলভ",
+        "ipa": "/ˈekspɝːt/",
+        "say": "EK-spurt",
+        "ex": {
+          "everyday": "My aunt is expert at bargaining in the market.",
+          "professional": "You should get expert advice before you sign the contract.",
+          "speaking": "With expert guidance from my coach, I improved my swimming in just a few months.",
+          "writing": "Patients in remote areas often have no access to expert medical care."
+        },
+        "syn": ["skilled", "skillful", "professional", "masterly"],
+        "ant": ["amateur", "unskilled"],
+        "col": ["expert advice", "expert opinion", "expert knowledge", "expert help", "expert witness", "expert at negotiating"],
+        "grammar": "Adjective. Mostly before a noun (expert advice, expert opinion). After be: expert AT / IN + noun or -ing (She is expert at calming angry customers).",
+        "mistakes": "Do not say \"an expertise advice\" or \"experted advice\". The adjective has the same form as the noun: \"expert advice\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Expert ADVICE comes from an EXPERT: the same word works as noun and adjective.",
+        "formation": "The same form as the noun expert, used as an adjective.",
+        "affixes": [],
+        "forms": []
+      },
+      {
+        "word": "expertise",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Special knowledge or skill in a particular subject or job.",
+        "bn": "বিশেষ দক্ষতা; বিশেষজ্ঞ জ্ঞান",
+        "ipa": "/ˌekspərˈtiːz/",
+        "say": "ek-sper-TEEZ",
+        "ex": {
+          "everyday": "I asked my cousin to help because I have no expertise in fixing cars.",
+          "professional": "Her expertise in data security is exactly what this project needs.",
+          "speaking": "My area of expertise is accounting, but I would like to learn more about marketing.",
+          "writing": "Developing countries often lack the technical expertise needed to build modern infrastructure."
+        },
+        "syn": ["skill", "knowledge", "know-how", "mastery", "proficiency"],
+        "ant": ["inexperience", "ignorance"],
+        "col": ["technical expertise", "area of expertise", "expertise in finance", "professional expertise", "lack the expertise", "share your expertise"],
+        "grammar": "Uncountable noun: no \"an\" and no plural. Pattern: expertise IN + field or -ing. Common verbs: have, lack, develop, share, bring expertise.",
+        "mistakes": "Do not say \"an expertise\" or \"expertises\". Do not confuse the person with the knowledge: \"He is an expert\" but \"He has expertise\". The last syllable sounds like TEEZ.",
+        "cefr": "C1",
+        "freq": "high",
+        "memory": "Say it the French way: ek-sper-TEEZ. Expertise is what an expert HAS.",
+        "formation": "expert + -ise (a French noun ending) → expertise. The stress moves to the last syllable.",
+        "affixes": ["-ise"],
+        "forms": []
+      },
+      {
+        "word": "expertly",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "With great skill, in the way an expert would do it.",
+        "bn": "নিপুণভাবে; অত্যন্ত দক্ষতার সঙ্গে",
+        "ipa": "/ˈekspɝːtli/",
+        "say": "EK-spurt-lee",
+        "ex": {
+          "everyday": "The chef expertly sliced the fish in a few seconds.",
+          "professional": "The report was expertly prepared and easy to follow.",
+          "speaking": "My driving instructor expertly guided me through the busiest streets of the city.",
+          "writing": "Expertly designed public spaces can encourage people to walk and socialize more."
+        },
+        "syn": ["skillfully", "professionally", "masterfully", "ably"],
+        "ant": ["badly", "clumsily", "poorly"],
+        "col": ["expertly done", "expertly prepared", "expertly handled", "expertly designed", "expertly guided"],
+        "grammar": "Adverb of manner. Before the verb (expertly sliced), after the object, or before a past participle (expertly designed).",
+        "mistakes": "The adverb needs -ly: not \"He did it expert\" but \"He did it expertly\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "expert + ly: done the way an expert would do it.",
+        "formation": "expert (adjective) + -ly → expertly (adverb).",
+        "affixes": ["-ly"],
+        "forms": []
+      }
+    ]
+  }
+]

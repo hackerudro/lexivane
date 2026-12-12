@@ -1,0 +1,119 @@
+{
+  "batch": "07",
+  "reviewed": [
+    "distance", "fact", "general", "habit", "incident", "limit", "mystery",
+    "option", "order", "part", "period", "person", "power", "purpose",
+    "quantity", "risk", "secret", "system", "time", "end", "begin", "modern",
+    "formal", "center", "argue", "conclude", "emphasize", "justify"
+  ],
+  "patches": [
+    {
+      "family": "fact",
+      "field": "lookalike:faculty",
+      "old": "A department in a university, or a natural ability. Not connected with fact.",
+      "new": "A department in a university, or a natural ability. It also goes back to Latin facere (to do, to make), but it is not about truth.",
+      "category": "etymology",
+      "reason": "Faculty comes from Latin facultas, from facere, so it is historically connected with fact; the old note denied any connection."
+    },
+    {
+      "family": "person",
+      "field": "lookalike:parson",
+      "old": "An old word for a priest. Only the spelling is close.",
+      "new": "An old word for a priest. It grew from the same Latin word (persona), but today it is a separate word with its own meaning.",
+      "category": "etymology",
+      "reason": "Parson is a historical doublet of person (both from Latin persona), so it is not true that only the spelling is close."
+    },
+    {
+      "family": "power",
+      "field": "lookalike:powder",
+      "old": "A dry substance of very small grains, like flour. One letter is different: powDer vs poWer.",
+      "new": "A dry substance of very small grains, like flour. It has one extra letter, d: powDer vs power.",
+      "category": "other",
+      "reason": "Powder does not differ from power by one changed letter; it has an extra d, and the capitals in the old note pointed at the wrong letter."
+    },
+    {
+      "family": "distance",
+      "field": "usage.improved",
+      "old": "Many students now choose distance learning over the internet.",
+      "new": "Many students now take distance learning courses over the internet.",
+      "category": "example",
+      "reason": "\"Choose X over Y\" normally means \"prefer X to Y\", so the old sentence reads as if students prefer distance learning to the internet."
+    },
+    {
+      "family": "justify",
+      "word": "justified",
+      "pos": "adjective",
+      "field": "ex.professional",
+      "old": "The investment was fully justified by the increase in sales.",
+      "new": "The extra spending was fully justified, given the rise in sales.",
+      "category": "pos",
+      "reason": "With a by-agent the old sentence is a passive of the verb justify, not the adjective; the new one uses justified as a predicative adjective."
+    }
+  ],
+  "flags": [
+    {
+      "family": "limit",
+      "word": "unlimited",
+      "pos": "adjective",
+      "field": "bn",
+      "category": "translation",
+      "issue": "The second gloss \"অসীমিত\" is a Hindi-style formation that is uncommon in standard Bengali. I would replace the field with \"সীমাহীন, অবাধ\" (or \"সীমাহীন, অফুরন্ত\"), but it does occur in advertising, so flagged rather than patched."
+    },
+    {
+      "family": "time",
+      "word": "timeless",
+      "pos": "adjective",
+      "field": "ex.speaking",
+      "category": "example",
+      "issue": "The example names a real person (\"Tagore's songs\"). If the house rule against named real people applies to stored examples, change it to something like \"I love old folk songs because they have a timeless quality.\""
+    },
+    {
+      "family": "incident",
+      "field": "lookalike:accident",
+      "category": "other",
+      "issue": "\"accident\" is listed twice in this family, once under related and once under lookalike, with overlapping notes. I would keep the related note and drop the lookalike entry (or merge the \"can be done on purpose\" point into the related note)."
+    },
+    {
+      "family": "argue",
+      "word": "arguably",
+      "pos": "adverb",
+      "field": "syn",
+      "category": "definition",
+      "issue": "The synonyms \"possibly; perhaps\" express doubt, while the member's own mistakes note says arguably does not show doubt. Consider replacing them with \"it could be argued; in many people's view\" or leaving the list empty."
+    },
+    {
+      "family": "conclude",
+      "word": "conclusive",
+      "pos": "adjective",
+      "field": "syn",
+      "category": "definition",
+      "issue": "The synonym \"final\" conflicts with the mistakes note, which says conclusive does not mean \"final / last\". Consider \"definite; decisive; convincing\"."
+    },
+    {
+      "family": "time",
+      "word": "timely",
+      "pos": "adjective",
+      "field": "syn",
+      "category": "definition",
+      "issue": "The synonym \"punctual\" conflicts with the family's related note (\"Punctual is for people; timely is for actions and events\"). Consider \"prompt; well-timed; opportune\"."
+    },
+    {
+      "family": "distance",
+      "field": "lookalike:instance",
+      "category": "etymology",
+      "issue": "\"It only shares the ending -stance\" understates the link: instance (in- + stare) and distance (dis- + stare) share the same Latin root. Suggest \"It shares the Latin root stare (to stand) but is a different family.\""
+    },
+    {
+      "family": "purpose",
+      "field": "lookalike:suppose",
+      "category": "etymology",
+      "issue": "\"Only the ending is similar\" is misleading: purpose, propose and suppose all contain the same Old French element -pose. Suggest \"It shares the ending -pose but is a different family.\""
+    },
+    {
+      "family": "modern",
+      "field": "lookalike:modest",
+      "category": "etymology",
+      "issue": "\"Not connected with modern\" is not strictly true: modest (Latin modestus) and modern (modernus, from modo) both go back to Latin modus (measure). Suggest \"A different family; do not connect it with modern in meaning.\""
+    }
+  ]
+}

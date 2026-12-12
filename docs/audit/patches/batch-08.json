@@ -1,0 +1,121 @@
+{
+  "batch": "08",
+  "reviewed": [
+    "demonstrate",
+    "illustrate",
+    "criticize",
+    "perceive",
+    "predict",
+    "prove",
+    "compare",
+    "relate",
+    "observe",
+    "hypothesis",
+    "clarify",
+    "summarize",
+    "acknowledge",
+    "reflect",
+    "investigate",
+    "verify",
+    "accurate",
+    "logic",
+    "evident",
+    "persuade",
+    "explain",
+    "manage",
+    "lead",
+    "organize",
+    "negotiate",
+    "implement",
+    "efficient",
+    "effective"
+  ],
+  "patches": [
+    {
+      "family": "relate",
+      "word": "relate",
+      "pos": "verb",
+      "field": "formation",
+      "old": "From Latin relatus (brought back). The ending -ate marks the verb.",
+      "new": "From Latin relatus (brought back): re- (back) + latus (carried).",
+      "category": "etymology",
+      "reason": "In relate the letters -ate belong to the Latin stem lat- (latus), not to the verb suffix -ate; the member's own affix list gives only re-."
+    },
+    {
+      "family": "acknowledge",
+      "word": "acknowledge",
+      "pos": "verb",
+      "field": "mistakes",
+      "old": "Do not say \"acknowledge to do\" — use -ing or a that clause. Spelling: do not forget the silent c and k: aCKnowledge.",
+      "new": "Do not say \"acknowledge to do\" — use -ing or a that clause. Spelling: do not forget the c before the k: aCKnowledge.",
+      "category": "pronunciation",
+      "reason": "The c and k are not both silent: the word is pronounced with a /k/ sound (uk-NAH-lij), so calling them silent is wrong."
+    },
+    {
+      "family": "lead",
+      "field": "usage.avoid",
+      "old": "Do not use \"lead to\" for a result that someone planned and wanted. \"Hard work led to my promotion\" is fine, but \"I studied to lead to a good score\" is wrong — say \"I studied to get a good score\".",
+      "new": "Do not use \"lead to\" to say what your purpose is. \"Hard work led to my promotion\" is fine because it describes a result, but \"I studied to lead to a good score\" is wrong — say \"I studied to get a good score\".",
+      "category": "grammar",
+      "reason": "The stated rule is false and contradicts its own example: lead to is normal for wanted results (a promotion); the real error is using it to express purpose."
+    }
+  ],
+  "flags": [
+    {
+      "family": "illustrate",
+      "word": "illustration",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "definition",
+      "issue": "The note says an illustration is a drawing, not a photograph. That is too absolute: photographs printed in a book are commonly called illustrations, and the member's own definition says only 'a picture'. I would replace the note with a preposition point (an illustration OF something, not 'for' or 'about')."
+    },
+    {
+      "family": "illustrate",
+      "word": "illustrative",
+      "pos": "adjective",
+      "field": "memory",
+      "category": "pronunciation",
+      "issue": "The stress-shift note (ih-LUS-truh-tiv) is true for American English only; the usual British pronunciation keeps first-syllable stress (IL-uh-struh-tiv). I would add 'in American English' to the note, since the learner is preparing for IELTS."
+    },
+    {
+      "family": "criticize",
+      "word": "critical",
+      "pos": "adjective",
+      "field": "def",
+      "category": "definition",
+      "issue": "Definition and Bengali do not cover the same senses: bn gives সংকটজনক (very serious, as in 'critical condition', which is also in col and grammar) but the definition has no 'very serious or dangerous' sense; the definition has 'using careful judgment' with no separate Bengali gloss. I would add 'also, very serious or dangerous' to the definition and বিচার-বিশ্লেষণমূলক to bn."
+    },
+    {
+      "family": "prove",
+      "word": "proof",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "grammar",
+      "issue": "The note recommends 'a piece of proof', which is not a natural phrase (the natural one is 'a piece of evidence'), and it bans 'proofs' although forms lists 'proofs' (correct for mathematical or printing proofs). I would change it to: say 'some proof' or 'proof of ...', and note that 'proofs' is used mainly in mathematics."
+    },
+    {
+      "family": "hypothesis",
+      "word": "hypothesis",
+      "pos": "noun",
+      "field": "ex.everyday",
+      "category": "example",
+      "issue": "The everyday example ('My hypothesis is that the plant died ..., so I will test a new one') uses the word for a casual guess, which the family's usage.avoid note tells learners not to do, and 'test a new one' is unclear (a new plant or a new hypothesis?). I would rewrite it with a clear testing context, for example a school science project."
+    },
+    {
+      "family": "explain",
+      "word": "explanatory",
+      "pos": "adjective",
+      "field": "ex.everyday",
+      "category": "example",
+      "issue": "Both ex.everyday and ex.speaking use the compound 'self-explanatory' instead of the member 'explanatory' itself, so only two of the four examples show the headword. I would keep one self-explanatory example and rewrite the other with 'explanatory' (for example, an explanatory note or leaflet)."
+    },
+    {
+      "family": "efficient",
+      "word": "efficiency",
+      "pos": "noun",
+      "field": "syn",
+      "category": "other",
+      "issue": "'effectiveness' is listed as a synonym of efficiency, but this family and the effective family both teach that efficient and effective must not be confused. I would remove 'effectiveness' from the list (leaving productivity; economy)."
+    }
+  ]
+}

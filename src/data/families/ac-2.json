@@ -1,0 +1,655 @@
+[
+  {
+    "id": "heat",
+    "base": "heat",
+    "lists": ["everyday", "science", "oxford3000"],
+    "topics": ["science", "environment"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Heat (noun) is the warmth itself, and to heat (verb) is to make something warm. A heater is a machine that warms a room or water. Heating is the system that warms a whole building. To overheat is to become too hot. Heated describes an angry discussion, or something that has been made warm.",
+    "usage": {
+      "basic": "I made the soup hot in the microwave.",
+      "improved": "I heated the soup in the microwave.",
+      "target": "heated",
+      "why": "\"Heat\" is the exact verb for making something warm or hot. \"Make hot\" is correct but sounds like a beginner.",
+      "avoid": "Do not use \"heat\" as an adjective. \"The tea is heat\" and \"Today is very heat\" are wrong — say \"The tea is hot\" and \"It is very hot today\"."
+    },
+    "related": [
+      { "word": "hot", "note": "The adjective that goes with the noun heat. Hot = having a lot of heat. \"The heat is terrible\" but \"It is terribly hot\"." },
+      { "word": "warm", "note": "Pleasantly hot, not too much. As a verb, \"warm up\" is gentler than \"heat\"." },
+      { "word": "temperature", "note": "The measurement of how hot or cold something is. Heat is the energy; temperature is the number." }
+    ],
+    "lookalikes": [
+      { "word": "hit", "note": "To strike something. Heat has a long \"ee\" sound; hit has a short \"i\". Practice the difference: heat the pan, hit the ball." }
+    ],
+    "members": [
+      {
+        "word": "heat",
+        "pos": "noun",
+        "role": "base",
+        "def": "The quality of being hot; warmth or high temperature.",
+        "bn": "তাপ; গরম; উত্তাপ",
+        "ipa": "/hiːt/",
+        "say": "HEET",
+        "ex": {
+          "everyday": "I can't sleep in this heat without a fan.",
+          "professional": "The new machine turns waste heat into electricity.",
+          "speaking": "I love summer fruit, but I really struggle with the heat in May and June.",
+          "writing": "Cities are often hotter than the countryside because concrete and roads trap heat."
+        },
+        "syn": ["warmth", "hotness"],
+        "ant": ["cold", "chill"],
+        "col": ["intense heat", "a heat wave", "body heat", "the heat of the sun", "turn down the heat", "in the heat of the moment"],
+        "grammar": "Usually an uncountable noun. \"The heat\" often means hot weather: \"I can't stand the heat.\" In cooking: cook on a low / high heat.",
+        "mistakes": "Do not say \"Today is very heat\". Heat is a noun. Say \"It is very hot today\" or \"The heat is terrible today\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "HEAT is the thing you feel; HOT is how it feels. HEAT makes things HOT.",
+        "formation": "An old English noun, from the same origin as the adjective hot.",
+        "affixes": [],
+        "forms": []
+      },
+      {
+        "word": "heat",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To make something warm or hot.",
+        "bn": "গরম করা; উত্তপ্ত করা",
+        "ipa": "/hiːt/",
+        "say": "HEET",
+        "ex": {
+          "everyday": "I heated some milk for the baby.",
+          "professional": "The factory heats its water with solar panels to cut energy costs.",
+          "speaking": "In winter we heat only one room in the evening to save money.",
+          "writing": "Burning coal to heat homes produces a large amount of air pollution."
+        },
+        "syn": ["warm", "warm up"],
+        "ant": ["cool", "chill"],
+        "col": ["heat water", "heat the oven", "heat a room", "heat up the food", "heat gently"],
+        "grammar": "Transitive verb: heat + noun. The phrasal verb \"heat up\" is very common and can be used with or without an object: \"Heat up the rice\" / \"The room heated up quickly.\"",
+        "mistakes": "Do not say \"hot the food\". Hot is an adjective. Say \"heat the food\" or \"heat up the food\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "You HEAT the pan first, and then the pan is HOT.",
+        "formation": "The noun heat used as a verb, with no change in spelling.",
+        "affixes": [],
+        "forms": ["heats", "heated", "heating"]
+      },
+      {
+        "word": "heater",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A machine that makes a room or water warm.",
+        "bn": "হিটার; ঘর বা পানি গরম করার যন্ত্র",
+        "ipa": "/ˈhiːtər/",
+        "say": "HEE-tur",
+        "ex": {
+          "everyday": "Turn on the heater, please. My feet are cold.",
+          "professional": "The office put electric heaters in every meeting room.",
+          "speaking": "We have a small water heater in the bathroom that we use only in winter.",
+          "writing": "Solar water heaters are a cheap way for families to reduce their electricity bills."
+        },
+        "syn": ["radiator"],
+        "ant": ["cooler", "air conditioner"],
+        "col": ["a water heater", "an electric heater", "a gas heater", "turn on the heater", "a room heater"],
+        "grammar": "Countable noun. A noun before it shows the type: a water heater, a gas heater.",
+        "mistakes": "A heater is one machine. Heating is the whole system in a building. \"The heaters of the school\" is possible, but \"the school's heating\" is more natural.",
+        "cefr": "B1",
+        "freq": "medium",
+        "memory": "-er makes a machine: a heatER heats, a coolER cools.",
+        "formation": "heat (verb) + -er (a machine that does something) → heater.",
+        "affixes": ["-er"],
+        "forms": ["heaters"]
+      },
+      {
+        "word": "heating",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The system that keeps a building warm; also the process of making something warm.",
+        "bn": "ঘর গরম রাখার ব্যবস্থা; তাপন",
+        "ipa": "/ˈhiːtɪŋ/",
+        "say": "HEE-ting",
+        "ex": {
+          "everyday": "The heating broke down in the middle of winter.",
+          "professional": "Heating accounts for almost half of the building's energy costs.",
+          "speaking": "When I stayed in London, I was surprised that every home had central heating.",
+          "writing": "Improving home heating systems would lower both energy bills and carbon emissions."
+        },
+        "syn": [],
+        "ant": ["cooling", "air conditioning"],
+        "col": ["central heating", "heating system", "heating bill", "turn on the heating", "heating costs"],
+        "grammar": "Uncountable noun, usually with \"the\": turn the heating on / off / up / down. Americans often say \"the heat\" for the same idea.",
+        "mistakes": "Do not say \"a heating\" or \"heatings\". Say \"the heating\" or \"a heating system\".",
+        "cefr": "B1",
+        "freq": "medium",
+        "memory": "Central HEATING = one system heating the whole house from the center.",
+        "formation": "heat (verb) + -ing → heating (noun for the system or the process).",
+        "affixes": ["-ing"],
+        "forms": []
+      },
+      {
+        "word": "overheat",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To become too hot, or to make something too hot.",
+        "bn": "অতিরিক্ত গরম হয়ে যাওয়া; মাত্রাতিরিক্ত উত্তপ্ত হওয়া",
+        "ipa": "/ˌoʊvərˈhiːt/",
+        "say": "oh-vur-HEET",
+        "ex": {
+          "everyday": "My phone overheats when I play games for too long.",
+          "professional": "The servers overheated because the cooling system failed.",
+          "speaking": "My old laptop used to overheat all the time, so I finally replaced it.",
+          "writing": "If the economy overheats, prices rise quickly and ordinary families suffer."
+        },
+        "syn": [],
+        "ant": ["cool down"],
+        "col": ["the engine overheated", "overheat easily", "an overheated economy", "prevent overheating", "overheat in the sun"],
+        "grammar": "Usually used without an object: \"The engine overheated.\" Written as one word, with no hyphen.",
+        "mistakes": "Do not say \"The engine got overheat\". Say \"The engine overheated\" or \"The engine got overheated\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "over- = too much. Overheat = heat too much, like overeat and oversleep.",
+        "formation": "over- (too much) + heat (verb) → overheat.",
+        "affixes": ["over-"],
+        "forms": ["overheats", "overheated", "overheating"]
+      },
+      {
+        "word": "heated",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Full of anger and strong feelings; also made warm by a heating system.",
+        "bn": "উত্তপ্ত (তর্ক বা আলোচনা); গরম করা",
+        "ipa": "/ˈhiːtɪd/",
+        "say": "HEE-tid",
+        "ex": {
+          "everyday": "They had a heated argument about money.",
+          "professional": "After a heated discussion, the board finally approved the budget.",
+          "speaking": "My friends and I sometimes have heated debates about cricket, but we never really fight.",
+          "writing": "The question of whether to ban private cars from city centers has caused heated debate."
+        },
+        "syn": ["angry", "fierce", "passionate"],
+        "ant": ["calm", "friendly"],
+        "col": ["a heated debate", "a heated argument", "a heated discussion", "a heated pool", "become heated"],
+        "grammar": "Adjective, mostly before a noun. With discussions it means angry and emotional. With objects it means warmed: a heated swimming pool, heated seats.",
+        "mistakes": "Do not say \"I am heated\" when you feel hot. Say \"I am hot\". Also say \"a heated debate\", not \"a hot debate\" (but \"a hot topic\" is correct).",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "In a HEATED argument, faces turn red and tempers get hot.",
+        "formation": "heat (verb) + -ed → heated (adjective). The same spelling is also the past form of the verb.",
+        "affixes": ["-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "magnet",
+    "base": "magnet",
+    "lists": ["science"],
+    "topics": ["science"],
+    "level": "B2",
+    "priority": 3,
+    "relation": "A magnet is the object. Magnetic describes something that works like a magnet, or a person who attracts others strongly. Magnetism is the force itself, or a person's power to attract.",
+    "root": { "form": "Magnes (lithos)", "origin": "Greek", "meaning": "stone from Magnesia, a region where such stones were found" },
+    "usage": {
+      "basic": "The new museum pulls in a lot of tourists.",
+      "improved": "The new museum is a magnet for tourists.",
+      "target": "magnet",
+      "why": "\"A magnet for\" gives a clear picture of people being pulled toward a place without any effort. It is a natural phrase in both speaking and writing.",
+      "avoid": "Do not use \"magnet\" as a verb. \"The city magnets young workers\" is wrong — say \"The city attracts young workers\" or \"The city is a magnet for young workers\"."
+    },
+    "related": [
+      { "word": "attract", "note": "The verb for what a magnet does: a magnet attracts iron; a city attracts visitors." },
+      { "word": "compass", "note": "An instrument with a magnetic needle that always points north." }
+    ],
+    "lookalikes": [
+      { "word": "magnate", "note": "A very rich and powerful business person, such as a media magnate. It sounds almost the same but is a different word." },
+      { "word": "magnify", "note": "To make something look bigger, as a magnifying glass does. Not connected with magnets." }
+    ],
+    "members": [
+      {
+        "word": "magnet",
+        "pos": "noun",
+        "role": "base",
+        "def": "A piece of metal that pulls iron and steel toward it; also a person or place that attracts many people.",
+        "bn": "চুম্বক",
+        "ipa": "/ˈmæɡnət/",
+        "say": "MAG-nit",
+        "ex": {
+          "everyday": "I stuck the shopping list on the fridge with a magnet.",
+          "professional": "The new technology park has become a magnet for foreign investment.",
+          "speaking": "Cox's Bazar is a real magnet for tourists, especially in winter.",
+          "writing": "Large cities act as magnets for young people who are searching for better jobs."
+        },
+        "syn": ["attraction", "draw"],
+        "ant": [],
+        "col": ["a fridge magnet", "a magnet for tourists", "a strong magnet", "act as a magnet", "a magnet for investment"],
+        "grammar": "Countable noun. For the second meaning use the pattern: a magnet FOR someone or something.",
+        "mistakes": "Do not say \"a magnet of tourists\". The preposition is FOR: \"a magnet for tourists\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A fridge MAGNET holds paper; a tourist MAGNET holds visitors.",
+        "formation": "From Greek, \"the stone from Magnesia\". A base noun with no prefix or suffix.",
+        "affixes": [],
+        "forms": ["magnets"]
+      },
+      {
+        "word": "magnetic",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Working like a magnet; also having a strong power to attract people.",
+        "bn": "চৌম্বক; চুম্বকীয়; প্রবল আকর্ষণীয়",
+        "ipa": "/mæɡˈnetɪk/",
+        "say": "mag-NET-ik",
+        "ex": {
+          "everyday": "The cupboard door has a small magnetic lock.",
+          "professional": "Keep the hard drive away from strong magnetic fields.",
+          "speaking": "My favorite teacher had a magnetic personality, so everyone listened to her.",
+          "writing": "Birds are believed to use the Earth's magnetic field to find their way during long journeys."
+        },
+        "syn": ["attractive", "charming", "charismatic"],
+        "ant": [],
+        "col": ["magnetic field", "magnetic force", "magnetic personality", "magnetic strip", "magnetic north"],
+        "grammar": "Adjective. Before a noun (a magnetic field) or after be (Iron is magnetic).",
+        "mistakes": "The stress moves: MAG-nit (magnet) but mag-NET-ik (magnetic). Do not stress the first part.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A person with a MAGNETIC personality pulls people in the way a magnet pulls pins.",
+        "formation": "magnet (noun) + -ic (adjective ending) → magnetic.",
+        "affixes": ["-ic"],
+        "forms": []
+      },
+      {
+        "word": "magnetism",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The force that makes magnets pull things; also a quality that makes a person very attractive to others.",
+        "bn": "চুম্বকত্ব; আকর্ষণশক্তি",
+        "ipa": "/ˈmæɡnətɪzəm/",
+        "say": "MAG-nuh-tiz-um",
+        "ex": {
+          "everyday": "The children did a simple experiment to learn about magnetism.",
+          "professional": "The engineers studied how magnetism affects the new sensors.",
+          "speaking": "I think a good leader needs a kind of personal magnetism that makes people want to follow.",
+          "writing": "The discovery of the link between electricity and magnetism made modern technology possible."
+        },
+        "syn": ["attraction", "charisma", "charm"],
+        "ant": [],
+        "col": ["electricity and magnetism", "personal magnetism", "the Earth's magnetism", "the laws of magnetism"],
+        "grammar": "Uncountable noun. No plural and no \"a\".",
+        "mistakes": "Do not say \"a magnetism\". Say \"He has great personal magnetism\", without an article.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "-ism names a force or idea: magnetISM is the force of the magnet.",
+        "formation": "magnet (noun) + -ism (noun ending for a force or quality) → magnetism.",
+        "affixes": ["-ism"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "mathematics",
+    "base": "mathematics",
+    "lists": ["science", "ielts", "oxford3000"],
+    "topics": ["education", "science"],
+    "level": "B1",
+    "priority": 2,
+    "relation": "Mathematics is the subject. Mathematical describes things connected with it. Mathematically describes how something is done or proved. A mathematician is a person who is an expert in the subject.",
+    "root": { "form": "mathema", "origin": "Greek", "meaning": "something that is learned; knowledge, science" },
+    "usage": {
+      "basic": "She is very good with numbers and shapes.",
+      "improved": "She is very good at mathematics.",
+      "target": "mathematics",
+      "why": "\"Mathematics\" names the whole subject exactly, and \"good at mathematics\" is the natural phrase for school and university ability.",
+      "avoid": "In friendly conversation the full word sounds formal: people say \"math\" (American) or \"maths\" (British). Do not use it for a simple sum either: \"I did the mathematics for the bill\" should be \"I did the math\" or \"I worked out the bill\"."
+    },
+    "related": [
+      { "word": "arithmetic", "note": "The basic part of mathematics: adding, subtracting, multiplying and dividing." },
+      { "word": "calculate", "note": "To find a number or an answer by using mathematics." },
+      { "word": "statistics", "note": "The science of collecting and studying numbers to find information. It is a branch that uses mathematics." }
+    ],
+    "members": [
+      {
+        "word": "mathematics",
+        "alt": ["math", "maths"],
+        "pos": "noun",
+        "role": "base",
+        "def": "The study of numbers, shapes and amounts.",
+        "bn": "গণিত",
+        "ipa": "/ˌmæθəˈmætɪks/",
+        "say": "math-uh-MAT-iks",
+        "ex": {
+          "everyday": "My daughter needs extra help with math this year.",
+          "professional": "A degree in mathematics is useful for careers in finance and data science.",
+          "speaking": "Mathematics was my favorite subject at school because I enjoyed solving problems.",
+          "writing": "Mathematics should remain a compulsory subject because it trains students to think logically."
+        },
+        "syn": [],
+        "ant": [],
+        "col": ["study mathematics", "a mathematics teacher", "good at mathematics", "a degree in mathematics", "pure mathematics", "applied mathematics"],
+        "grammar": "Uncountable noun that takes a singular verb, although it ends in -s: \"Mathematics IS difficult.\" Short forms: math (American), maths (British).",
+        "mistakes": "Do not say \"Mathematics are hard\". Say \"Mathematics is hard\". Say \"good AT mathematics\", not \"good in mathematics\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "Subjects ending in -ics are singular: mathematics is, physics is, economics is.",
+        "formation": "From Greek mathema (something learned) + -ics (the ending for a field of study).",
+        "affixes": ["-ics"],
+        "forms": []
+      },
+      {
+        "word": "mathematical",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with mathematics, or good at it.",
+        "bn": "গাণিতিক",
+        "ipa": "/ˌmæθəˈmætɪkəl/",
+        "say": "math-uh-MAT-ih-kul",
+        "ex": {
+          "everyday": "He has a mathematical mind and can add up prices in his head.",
+          "professional": "We built a mathematical model to predict next year's demand.",
+          "speaking": "I'm not very mathematical, so I prefer subjects like history and literature.",
+          "writing": "Basic mathematical skills are necessary for managing money in adult life."
+        },
+        "syn": ["numerical"],
+        "ant": [],
+        "col": ["mathematical model", "mathematical skills", "mathematical problem", "mathematical formula", "mathematical ability"],
+        "grammar": "Adjective. Usually before a noun (a mathematical problem). After be, it describes a person who is good with numbers (She is very mathematical).",
+        "mistakes": "Do not say \"mathematic skills\" or \"mathematics model\". The adjective is \"mathematical\": mathematical skills, a mathematical model.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "mathematic(s) + al, like music → musical and logic → logical.",
+        "formation": "mathematics → mathematic- + -al (adjective ending) → mathematical. The final s is dropped.",
+        "affixes": ["-al"],
+        "forms": []
+      },
+      {
+        "word": "mathematician",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who studies mathematics deeply or works with it as a job.",
+        "bn": "গণিতবিদ",
+        "ipa": "/ˌmæθəməˈtɪʃən/",
+        "say": "math-uh-muh-TISH-un",
+        "ex": {
+          "everyday": "My uncle is a mathematician who teaches at a university.",
+          "professional": "The bank hired two mathematicians to improve its risk models.",
+          "speaking": "I admire the mathematician Ramanujan because he taught himself almost everything.",
+          "writing": "Mathematicians have played a key role in the development of computers and modern science."
+        },
+        "syn": [],
+        "ant": [],
+        "col": ["a brilliant mathematician", "a famous mathematician", "a gifted mathematician", "a professional mathematician"],
+        "grammar": "Countable noun for a person.",
+        "mistakes": "Do not say \"mathematist\" or \"mathematicer\". The person is a \"mathematician\". The stress falls on TISH.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "-ician is an expert: musician, politician, mathematician.",
+        "formation": "mathematics → mathematic- + -ian (a person who is an expert) → mathematician.",
+        "affixes": ["-ian"],
+        "forms": ["mathematicians"]
+      },
+      {
+        "word": "mathematically",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that uses or follows the rules of mathematics.",
+        "bn": "গাণিতিকভাবে",
+        "ipa": "/ˌmæθəˈmætɪkli/",
+        "say": "math-uh-MAT-ik-lee",
+        "ex": {
+          "everyday": "It is mathematically impossible for both teams to finish first.",
+          "professional": "The results must be mathematically correct before we publish the report.",
+          "speaking": "I'm not mathematically gifted, but I can manage my own budget.",
+          "writing": "Scientists can show mathematically how quickly a disease will spread through a population."
+        },
+        "syn": ["numerically"],
+        "ant": [],
+        "col": ["mathematically possible", "mathematically impossible", "mathematically correct", "prove something mathematically", "mathematically gifted"],
+        "grammar": "Adverb. Comes before an adjective (mathematically correct) or after a verb (prove it mathematically).",
+        "mistakes": "Spelling: mathematical + ly = mathematically. Keep the -al-; do not write \"mathematicly\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "mathematical + ly — just add -ly to the adjective.",
+        "formation": "mathematical (adjective) + -ly → mathematically (adverb).",
+        "affixes": ["-al", "-ly"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "microscope",
+    "base": "microscope",
+    "lists": ["science"],
+    "topics": ["science", "healthcare"],
+    "level": "B2",
+    "priority": 3,
+    "relation": "A microscope is the instrument. Microscopic describes something so small that you need a microscope to see it, or simply something extremely small.",
+    "root": { "form": "mikros + skopein", "origin": "Greek", "meaning": "small + to look at" },
+    "usage": {
+      "basic": "The water contains living things that are too small to see.",
+      "improved": "The water contains microscopic living things.",
+      "target": "microscopic",
+      "why": "\"Microscopic\" says \"too small to see with your eyes\" in a single word, and it sounds scientific and exact.",
+      "avoid": "Do not use \"microscopic\" for things that are only small. A small apartment or a small phone is \"tiny\" or \"compact\". \"Microscopic\" for such things is only a joke."
+    },
+    "related": [
+      { "word": "magnify", "note": "To make something look bigger. A microscope magnifies very small things." },
+      { "word": "tiny", "note": "Very small. The everyday word; microscopic is far smaller and more scientific." }
+    ],
+    "lookalikes": [
+      { "word": "telescope", "note": "An instrument for seeing things that are far away, such as stars. A microscope is for things that are very small and near." },
+      { "word": "microphone", "note": "A device that picks up sound. It shares micro- (small) but has nothing to do with seeing." }
+    ],
+    "members": [
+      {
+        "word": "microscope",
+        "pos": "noun",
+        "role": "base",
+        "def": "An instrument that makes very small things look much bigger so that you can study them.",
+        "bn": "অণুবীক্ষণ যন্ত্র",
+        "ipa": "/ˈmaɪkrəskoʊp/",
+        "say": "MY-kruh-skohp",
+        "ex": {
+          "everyday": "The children looked at a leaf through a microscope.",
+          "professional": "The technician examined the blood sample under a microscope.",
+          "speaking": "I still remember the first time I used a microscope in biology class.",
+          "writing": "The invention of the microscope allowed doctors to discover the causes of many diseases."
+        },
+        "syn": [],
+        "ant": [],
+        "col": ["under a microscope", "look through a microscope", "an electron microscope", "a powerful microscope", "put something under the microscope"],
+        "grammar": "Countable noun. Things are examined UNDER a microscope; a person looks THROUGH a microscope. \"Under the microscope\" can also mean being checked very carefully.",
+        "mistakes": "Do not say \"see it in a microscope\". Say \"see it under a microscope\" or \"through a microscope\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "MICRO = small, SCOPE = look. A microscope lets you look at small things.",
+        "formation": "micro- (small) + -scope (an instrument for looking) → microscope.",
+        "affixes": ["micro-", "-scope"],
+        "forms": ["microscopes"]
+      },
+      {
+        "word": "microscopic",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "So small that it can be seen only with a microscope; extremely small.",
+        "bn": "আণুবীক্ষণিক; অতি ক্ষুদ্র",
+        "ipa": "/ˌmaɪkrəˈskɑːpɪk/",
+        "say": "my-kruh-SKOP-ik",
+        "ex": {
+          "everyday": "The print on the medicine bottle is microscopic; I can't read it.",
+          "professional": "Microscopic cracks in the metal caused the part to fail.",
+          "speaking": "I learned that there are microscopic creatures living on our skin, which is a bit scary.",
+          "writing": "Microscopic pieces of plastic are now found in oceans, rivers and even drinking water."
+        },
+        "syn": ["tiny", "minute"],
+        "ant": ["huge", "enormous"],
+        "col": ["microscopic organisms", "microscopic particles", "microscopic size", "microscopic examination", "in microscopic detail"],
+        "grammar": "Adjective. Usually before a noun. It already means \"extremely small\", so do not add \"very\".",
+        "mistakes": "The stress moves: MY-kruh-skohp (microscope) but my-kruh-SKOP-ik (microscopic).",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Microscopic = microscope-size: you need the instrument to see it.",
+        "formation": "microscope (noun) + -ic (adjective ending) → microscopic. The final e is dropped.",
+        "affixes": ["micro-", "-ic"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "radiate",
+    "base": "radiate",
+    "lists": ["science", "ielts"],
+    "topics": ["science", "environment", "healthcare"],
+    "level": "B2",
+    "priority": 3,
+    "relation": "Radiate is the action of sending out heat, light or energy in all directions. Radiation is the energy that is sent out. A radiator is a device that gives out heat or cools an engine. Radiant describes something that shines, or a very happy face. Radioactive describes a substance that sends out dangerous radiation.",
+    "root": { "form": "radius", "origin": "Latin", "meaning": "a ray of light; a spoke of a wheel" },
+    "usage": {
+      "basic": "The sun sends out heat and light in all directions.",
+      "improved": "The sun radiates heat and light.",
+      "target": "radiates",
+      "why": "\"Radiates\" already contains the idea of \"in all directions from a center\", so the sentence becomes shorter and more scientific.",
+      "avoid": "Do not use \"radiate\" for sending something to one person or place. \"She radiated the file to her manager\" is wrong — say \"sent\". Radiate is only for things that spread out from a center."
+    },
+    "related": [
+      { "word": "emit", "note": "To send out light, heat, gas or sound. More general and more formal: factories emit smoke." },
+      { "word": "glow", "note": "To give out a soft, steady light." },
+      { "word": "nuclear", "note": "Connected with the energy inside atoms. Nuclear accidents release radiation." }
+    ],
+    "lookalikes": [
+      { "word": "radical", "note": "Means extreme or very basic (a radical change). It comes from a different Latin word, radix (root)." },
+      { "word": "radius", "note": "The distance from the center of a circle to its edge. It shares the Latin origin but is a mathematics word, not part of this family." }
+    ],
+    "members": [
+      {
+        "word": "radiate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To send out heat, light or energy in all directions; also to show a strong feeling or quality clearly.",
+        "bn": "বিকিরণ করা; চারদিকে ছড়িয়ে দেওয়া",
+        "ipa": "/ˈreɪdieɪt/",
+        "say": "RAY-dee-ayt",
+        "ex": {
+          "everyday": "Heat radiated from the campfire and warmed our hands.",
+          "professional": "Six main roads radiate from the central business district.",
+          "speaking": "My grandmother radiates kindness, so everyone feels comfortable around her.",
+          "writing": "Dark surfaces absorb sunlight during the day and radiate heat at night, which makes cities warmer."
+        },
+        "syn": ["emit", "give off", "send out"],
+        "ant": ["absorb"],
+        "col": ["radiate heat", "radiate light", "radiate confidence", "radiate warmth", "radiate from the center", "radiate energy"],
+        "grammar": "With an object: radiate heat. Without an object: heat radiates FROM something. Roads or lines radiate FROM / OUT FROM a central point.",
+        "mistakes": "Do not confuse the verb radiate with the noun radiation. \"The sun radiation heat\" is wrong — say \"The sun radiates heat\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Think of the RAYS of the sun: to RADIATE is to send out rays.",
+        "formation": "Latin radius (ray) + -ate (verb ending) → radiate.",
+        "affixes": ["-ate"],
+        "forms": ["radiates", "radiated", "radiating"]
+      },
+      {
+        "word": "radiation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Energy that travels as rays or waves, such as heat and light; often the dangerous kind from nuclear material.",
+        "bn": "বিকিরণ; তেজস্ক্রিয় বিকিরণ",
+        "ipa": "/ˌreɪdiˈeɪʃən/",
+        "say": "ray-dee-AY-shun",
+        "ex": {
+          "everyday": "Sunscreen protects your skin from the sun's radiation.",
+          "professional": "Hospital staff wear badges that measure their exposure to radiation.",
+          "speaking": "I've heard people worry about radiation from mobile phones, but I'm not sure it's a real danger.",
+          "writing": "Radiation from nuclear accidents can make large areas of land unsafe for decades."
+        },
+        "syn": ["rays", "emission"],
+        "ant": [],
+        "col": ["nuclear radiation", "radiation levels", "exposure to radiation", "radiation therapy", "ultraviolet radiation", "solar radiation"],
+        "grammar": "Uncountable noun. Patterns: radiation FROM a source; exposure TO radiation.",
+        "mistakes": "Do not say \"a radiation\" or \"many radiations\". Say \"radiation\", \"a lot of radiation\" or \"high levels of radiation\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Radiate (verb) → radiation (noun), like educate → education.",
+        "formation": "radiate (verb) + -ion → radiation (noun). The final e is dropped.",
+        "affixes": ["-ation"],
+        "forms": []
+      },
+      {
+        "word": "radiator",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A metal device that heats a room with hot water; also the part of a car that keeps the engine cool.",
+        "bn": "রেডিয়েটর (ঘর গরম রাখার বা ইঞ্জিন ঠান্ডা রাখার যন্ত্রাংশ)",
+        "ipa": "/ˈreɪdieɪtər/",
+        "say": "RAY-dee-ay-tur",
+        "ex": {
+          "everyday": "I hung my wet gloves on the radiator to dry.",
+          "professional": "The mechanic found a leak in the car's radiator.",
+          "speaking": "When I stayed in the UK, there was a radiator under every window, which was new to me.",
+          "writing": "Replacing old radiators with modern heating systems can reduce a building's energy use."
+        },
+        "syn": ["heater"],
+        "ant": [],
+        "col": ["a car radiator", "turn on the radiator", "a hot radiator", "a radiator leak", "a radiator under the window"],
+        "grammar": "Countable noun.",
+        "mistakes": "Spelling: the ending is -or, not -er. Write \"radiator\", not \"radiater\".",
+        "cefr": "B2",
+        "freq": "low",
+        "memory": "A radiATOR is a thing that radiATEs heat into the room.",
+        "formation": "radiate (verb) + -or (a thing that does something) → radiator. The final e is dropped.",
+        "affixes": ["-or"],
+        "forms": ["radiators"]
+      },
+      {
+        "word": "radiant",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Shining brightly; also looking very happy and healthy.",
+        "bn": "উজ্জ্বল; দীপ্তিময়; আনন্দে উদ্ভাসিত",
+        "ipa": "/ˈreɪdiənt/",
+        "say": "RAY-dee-unt",
+        "ex": {
+          "everyday": "The bride looked radiant in her red sari.",
+          "professional": "The new building uses radiant heating under the floor.",
+          "speaking": "My sister had a radiant smile when she heard she had passed the exam.",
+          "writing": "Advertisements often show radiant, happy faces to persuade people to buy products."
+        },
+        "syn": ["glowing", "bright", "beaming"],
+        "ant": ["dull", "gloomy"],
+        "col": ["a radiant smile", "look radiant", "radiant with joy", "radiant heat", "radiant skin"],
+        "grammar": "Adjective. Before a noun (a radiant smile) or after a verb like be / look (She looked radiant). Pattern: radiant WITH happiness.",
+        "mistakes": "Do not use \"radiant\" for an electric light that is simply strong. Say \"a bright light\". Radiant is mostly for the sun, faces and smiles.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "A RADIANT bride seems to send out light, like the sun sending out rays.",
+        "formation": "Latin radius (ray) → radi- + -ant (adjective ending) → radiant.",
+        "affixes": ["-ant"],
+        "forms": []
+      },
+      {
+        "word": "radioactive",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Sending out a dangerous kind of energy as the atoms inside it break down.",
+        "bn": "তেজস্ক্রিয়",
+        "ipa": "/ˌreɪdioʊˈæktɪv/",
+        "say": "ray-dee-oh-AK-tiv",
+        "ex": {
+          "everyday": "The sign warns that the area contains radioactive material.",
+          "professional": "The plant stores its radioactive waste in sealed steel containers.",
+          "speaking": "I watched a series about Chernobyl and learned how dangerous radioactive dust can be.",
+          "writing": "The safe storage of radioactive waste remains one of the main arguments against nuclear power."
+        },
+        "syn": [],
+        "ant": [],
+        "col": ["radioactive waste", "radioactive material", "highly radioactive", "radioactive substances", "radioactive dust"],
+        "grammar": "Adjective. Before a noun or after be. The noun is radioactivity (uncountable).",
+        "mistakes": "It is one word with no hyphen: \"radioactive\", not \"radio active\" or \"radio-active\". It has nothing to do with a radio set.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "RADIO (rays) + ACTIVE: a material that is actively sending out rays.",
+        "formation": "radio- (connected with rays and radiation) + active (adjective) → radioactive.",
+        "affixes": ["radio-", "-ive"],
+        "forms": []
+      }
+    ]
+  }
+]

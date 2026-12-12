@@ -1,0 +1,946 @@
+[
+ {
+  "id": "allergy",
+  "base": "allergy",
+  "lists": [
+   "healthcare",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Allergy is the medical problem. Allergic describes the person who has it or the reaction of the body. An allergen is the thing (dust, nuts, pollen) that causes the reaction.",
+  "root": {
+   "form": "allos + ergon",
+   "origin": "Greek",
+   "meaning": "other + work: the body reacts in a different, unusual way"
+  },
+  "usage": {
+   "basic": "My body reacts badly when I eat shrimp.",
+   "improved": "I am allergic to shrimp.",
+   "target": "allergic",
+   "why": "\"Allergic to\" is the exact medical expression. A doctor, a waiter or a flight attendant understands it immediately, so it is clearer and safer than a long explanation.",
+   "avoid": "Do not use \"allergic\" for a simple dislike in formal writing. \"I am allergic to meetings\" is only a joke. Also, if food only gives you a stomach ache, the correct word is \"intolerance\", not \"allergy\"."
+  },
+  "related": [
+   {
+    "word": "intolerance",
+    "note": "The body cannot digest a food well (lactose intolerance). It is uncomfortable but usually less dangerous than an allergy."
+   },
+   {
+    "word": "reaction",
+    "note": "What the body does after contact with something. \"An allergic reaction\" is the most common phrase."
+   },
+   {
+    "word": "sensitive",
+    "note": "Easily affected by something. \"Sensitive skin\" is weaker and more general than \"allergic\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "allergy",
+    "pos": "noun",
+    "role": "base",
+    "def": "A medical condition in which your body reacts badly to something that is harmless for most people, such as a food, dust or a medicine.",
+    "bn": "অ্যালার্জি (নির্দিষ্ট খাবার, ধুলো বা ওষুধে শরীরের অস্বাভাবিক প্রতিক্রিয়া)",
+    "ipa": "/ˈælərdʒi/",
+    "say": "AL-er-jee",
+    "ex": {
+     "everyday": "My brother has a dust allergy, so we clean his room every day.",
+     "professional": "Please tell the event organizer about any food allergies before the conference dinner.",
+     "speaking": "I have had an allergy to cats since I was a child, so I cannot keep one at home.",
+     "writing": "Food allergies among children have become more common in many developed countries."
+    },
+    "syn": [
+     "sensitivity"
+    ],
+    "ant": [],
+    "col": [
+     "food allergy",
+     "dust allergy",
+     "have an allergy",
+     "allergy to nuts",
+     "allergy test",
+     "severe allergy"
+    ],
+    "grammar": "Countable noun. Plural: allergies. Pattern: have an allergy TO something (an allergy to eggs). You can also put the cause before it: a peanut allergy.",
+    "mistakes": "Do not say \"I have allergy with dust\" or \"allergy of dust\". Say \"I have an allergy to dust\" or \"I have a dust allergy\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "ALLergy: your body sounds the ALarm for something that is not really dangerous.",
+    "formation": "A modern medical word made from Greek allos (other) + ergon (work, activity). The ending -y makes the noun.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "allergies"
+    ]
+   },
+   {
+    "word": "allergic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having an allergy, or caused by an allergy.",
+    "bn": "অ্যালার্জি আছে এমন; অ্যালার্জিজনিত",
+    "ipa": "/əˈlɜːrdʒɪk/",
+    "say": "uh-LER-jik",
+    "ex": {
+     "everyday": "I cannot eat this cake because I am allergic to eggs.",
+     "professional": "The patient had an allergic reaction to the new medication.",
+     "speaking": "I am allergic to pollen, so spring is a difficult season for me.",
+     "writing": "Restaurants should label their dishes clearly so that allergic customers can eat safely."
+    },
+    "syn": [
+     "sensitive"
+    ],
+    "ant": [],
+    "col": [
+     "allergic to nuts",
+     "allergic reaction",
+     "highly allergic",
+     "severely allergic",
+     "allergic to penicillin"
+    ],
+    "grammar": "Adjective. Pattern: be allergic TO + noun (I am allergic to milk). Before a noun it usually describes the result: an allergic reaction.",
+    "mistakes": "The preposition is \"to\": say \"allergic to dust\", not \"allergic with dust\" or \"allergic from dust\". Also notice the stress moves: AL-er-jee but uh-LER-jik.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Remember the pair: an allerGY is the thing you have; allerGIC TO is how you say it about yourself.",
+    "formation": "allergy (noun) → allerg- + -ic (adjective ending). The y is dropped.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "allergen",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A substance that causes an allergy in some people.",
+    "bn": "অ্যালার্জি সৃষ্টিকারী পদার্থ",
+    "ipa": "/ˈælərdʒən/",
+    "say": "AL-er-jun",
+    "ex": {
+     "everyday": "Pollen is a common allergen in spring.",
+     "professional": "All allergens must be listed clearly on the product label.",
+     "speaking": "I always read the list of allergens on the menu because I cannot eat peanuts.",
+     "writing": "Food companies should be required by law to show every allergen on their packaging."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "common allergen",
+     "food allergen",
+     "avoid allergens",
+     "list of allergens",
+     "exposure to allergens"
+    ],
+    "grammar": "Countable noun. Often plural. Mostly used on food labels, menus and in medical or scientific texts.",
+    "mistakes": "Do not confuse allergen (the thing that causes the problem) with allergy (the problem itself). Peanuts are an allergen; you have an allergy.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-gen means \"something that produces\": an allerGEN GENerates an allergy.",
+    "formation": "allerg(y) + -gen (something that produces) → allergen.",
+    "affixes": [
+     "-gen"
+    ],
+    "forms": [
+     "allergens"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cure",
+  "base": "cure",
+  "lists": [
+   "oxford3000",
+   "healthcare",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "healthcare",
+   "science"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "To cure is the action of making a disease go away completely. A cure is the medicine or treatment that does this. Curable describes a disease that can be cured, and incurable describes one that cannot.",
+  "root": {
+   "form": "cura",
+   "origin": "Latin",
+   "meaning": "care, attention"
+  },
+  "usage": {
+   "basic": "Doctors still cannot make this disease go away completely.",
+   "improved": "Doctors still cannot cure this disease.",
+   "target": "cure",
+   "why": "\"Cure\" means the illness is completely gone, not just better. It is one exact word, and it shows the difference between treating a disease and ending it.",
+   "avoid": "Do not use \"cure\" for cuts and broken bones: these \"heal\". Do not use it when the illness is only controlled: diabetes can be treated, but it cannot yet be cured."
+  },
+  "related": [
+   {
+    "word": "treat",
+    "note": "To give medical care. Treating does not always succeed; curing means the illness is gone. \"Doctors treated him for months, but they could not cure him.\""
+   },
+   {
+    "word": "heal",
+    "note": "To become healthy again, used for wounds, cuts and broken bones. \"The cut healed quickly.\""
+   },
+   {
+    "word": "remedy",
+    "note": "Something that makes a small health problem or a bad situation better: a home remedy for a cold."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "care",
+    "note": "Care means looking after someone. A nurse gives care; a medicine gives a cure. They look similar, and the Latin root of cure means \"care\", but the two English words are not related."
+   }
+  ],
+  "members": [
+   {
+    "word": "cure",
+    "pos": "verb",
+    "role": "base",
+    "def": "To make a sick person healthy again, or to make an illness go away completely.",
+    "bn": "রোগ সারানো, আরোগ্য করা",
+    "ipa": "/kjʊr/",
+    "say": "KYOOR",
+    "ex": {
+     "everyday": "This medicine will not cure a cold, but it will help you feel better.",
+     "professional": "The new drug cured more than ninety percent of the patients in the trial.",
+     "speaking": "My grandmother believes that ginger tea can cure almost any stomach problem.",
+     "writing": "Many diseases that were once deadly can now be cured with simple antibiotics."
+    },
+    "syn": [
+     "heal",
+     "make well"
+    ],
+    "ant": [
+     "worsen"
+    ],
+    "col": [
+     "cure a disease",
+     "cure a patient",
+     "cure cancer",
+     "cure someone of an illness",
+     "completely cured"
+    ],
+    "grammar": "Transitive verb. Two patterns: cure + disease (cure malaria) or cure + person + OF + disease (The treatment cured her of the infection). Often passive: He was cured.",
+    "mistakes": "Do not say \"The doctor cured me from the fever\". Say \"cured me of the fever\". Do not say \"The wound cured\"; say \"The wound healed\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "A doctor's CARE leads to a CURE. Cure comes from cura, the Latin word for care.",
+    "formation": "From Latin cura (care). The verb and the noun have the same form.",
+    "affixes": [],
+    "forms": [
+     "cures",
+     "cured",
+     "curing"
+    ]
+   },
+   {
+    "word": "cure",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A medicine or treatment that makes an illness go away completely.",
+    "bn": "নিরাময়, প্রতিকার",
+    "ipa": "/kjʊr/",
+    "say": "KYOOR",
+    "ex": {
+     "everyday": "There is still no cure for the common cold.",
+     "professional": "Our research team is working on a cure for a rare blood disease.",
+     "speaking": "I hope scientists will find a cure for cancer in my lifetime.",
+     "writing": "Governments should invest more money in the search for cures for tropical diseases."
+    },
+    "syn": [
+     "remedy",
+     "treatment"
+    ],
+    "ant": [],
+    "col": [
+     "a cure for cancer",
+     "find a cure",
+     "no known cure",
+     "search for a cure",
+     "miracle cure"
+    ],
+    "grammar": "Countable noun. Pattern: a cure FOR a disease. Common verbs: find, discover, develop, search for a cure.",
+    "mistakes": "The preposition is \"for\", not \"of\" or \"to\": \"a cure for diabetes\", not \"a cure of diabetes\". Remember \"Prevention is better than cure\" (no article in this saying).",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Verb + OF, noun + FOR: \"cure him OF it\" but \"a cure FOR it\".",
+    "formation": "Same form as the verb cure. No ending is added.",
+    "affixes": [],
+    "forms": [
+     "cures"
+    ]
+   },
+   {
+    "word": "curable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Able to be cured; describing an illness that doctors can make go away.",
+    "bn": "নিরাময়যোগ্য, সারানো সম্ভব এমন",
+    "ipa": "/ˈkjʊrəbəl/",
+    "say": "KYOOR-uh-bul",
+    "ex": {
+     "everyday": "Don't worry too much; the doctor said the infection is curable.",
+     "professional": "Most cases are curable if the disease is detected at an early stage.",
+     "speaking": "I read that tuberculosis is completely curable if people take their medicine regularly.",
+     "writing": "It is unacceptable that thousands of people still die every year from curable diseases."
+    },
+    "syn": [
+     "treatable"
+    ],
+    "ant": [
+     "incurable"
+    ],
+    "col": [
+     "curable disease",
+     "completely curable",
+     "easily curable",
+     "curable if detected early",
+     "curable condition"
+    ],
+    "grammar": "Adjective. Used before a noun (a curable disease) or after be (The cancer is curable). It describes illnesses, not people.",
+    "mistakes": "\"Treatable\" and \"curable\" are different: a treatable illness can be controlled; a curable illness can be ended completely. Do not say \"a curable patient\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "cure + ABLE = ABLE to be cured.",
+    "formation": "cure (verb) + -able → curable. The final e is dropped.",
+    "affixes": [
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "incurable",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not able to be cured; describing an illness that will never go away.",
+    "bn": "দুরারোগ্য, অনিরাময়যোগ্য",
+    "ipa": "/ɪnˈkjʊrəbəl/",
+    "say": "in-KYOOR-uh-bul",
+    "ex": {
+     "everyday": "My uncle is an incurable optimist; he always expects good news.",
+     "professional": "The hospital offers special support for patients with incurable conditions.",
+     "speaking": "A close friend of my family has an incurable illness, and it changed how I think about health.",
+     "writing": "Patients with incurable diseases deserve care that reduces their pain and protects their dignity."
+    },
+    "syn": [
+     "untreatable",
+     "terminal"
+    ],
+    "ant": [
+     "curable"
+    ],
+    "col": [
+     "incurable disease",
+     "incurable cancer",
+     "incurable illness",
+     "incurable optimist",
+     "incurable romantic"
+    ],
+    "grammar": "Adjective. Mostly before a noun. It also has a friendly, non-medical use for a habit that will never change: an incurable optimist, an incurable romantic.",
+    "mistakes": "The negative is \"incurable\", not \"uncurable\". \"Terminal\" is stronger: a terminal illness will cause death; an incurable illness may only stay for life.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "IN- = not. INcurable = NOT curable, like INcorrect = not correct.",
+    "formation": "in- (not) + curable → incurable.",
+    "affixes": [
+     "in-",
+     "-able"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "diet",
+  "base": "diet",
+  "lists": [
+   "oxford3000",
+   "healthcare",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A diet is the food you normally eat, or a special eating plan. To diet is to eat less in order to lose weight. Dietary describes anything connected with what people eat. A dietitian is the trained person who advises people about food.",
+  "root": {
+   "form": "diaita",
+   "origin": "Greek",
+   "meaning": "a way of living"
+  },
+  "usage": {
+   "basic": "The food that people eat every day in this country has too much sugar.",
+   "improved": "The typical diet in this country contains too much sugar.",
+   "target": "diet",
+   "why": "\"Diet\" means all the food a person or group normally eats. One word replaces a whole clause, and it is the standard word in health writing.",
+   "avoid": "\"Diet\" does not mean one meal or one dish. Do not say \"I had a good diet at lunch\". Also, \"I am in diet\" is wrong: say \"I am on a diet\"."
+  },
+  "related": [
+   {
+    "word": "nutrition",
+    "note": "The science of food and health, or the useful substances in food. Diet = what you eat; nutrition = what your body gets from it."
+   },
+   {
+    "word": "meal",
+    "note": "Food eaten at one time (breakfast, lunch, dinner). A diet is made of many meals."
+   },
+   {
+    "word": "fast",
+    "note": "To eat no food for a period, often for religious reasons. Fasting is not the same as dieting."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "diary",
+    "note": "A book in which you write what happens each day. Similar letters, different word and meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "diet",
+    "pos": "noun",
+    "role": "base",
+    "def": "The food that a person or animal usually eats; also a plan of eating less or eating special food to lose weight or stay healthy.",
+    "bn": "খাদ্যাভ্যাস; (ওজন বা রোগ নিয়ন্ত্রণের) নিয়ন্ত্রিত খাদ্যতালিকা",
+    "ipa": "/ˈdaɪət/",
+    "say": "DY-ut",
+    "ex": {
+     "everyday": "My father is on a diet because the doctor told him to lose ten kilos.",
+     "professional": "The clinic gives every diabetic patient a personal diet and exercise plan.",
+     "speaking": "I try to eat a balanced diet with plenty of vegetables, fish and rice.",
+     "writing": "A poor diet in childhood can cause serious health problems in later life."
+    },
+    "syn": [
+     "eating habits",
+     "food",
+     "eating plan"
+    ],
+    "ant": [],
+    "col": [
+     "balanced diet",
+     "healthy diet",
+     "poor diet",
+     "go on a diet",
+     "be on a diet",
+     "a diet rich in vegetables"
+    ],
+    "grammar": "Countable noun. Meaning 1 (usual food): have / eat a healthy diet; a diet OF rice and fish; a diet rich IN / low IN something. Meaning 2 (eating plan): be ON a diet, go ON a diet.",
+    "mistakes": "Do not say \"I am in diet\" or \"I am doing diet\". Say \"I am on a diet\". Do not say \"take a balanced diet\"; say \"eat / have a balanced diet\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Two meanings, one picture: your plate every day is your DIET; a smaller plate for a month is \"going on a DIET\".",
+    "formation": "From Greek diaita (way of living) through Latin and French. A simple noun with no ending added.",
+    "affixes": [],
+    "forms": [
+     "diets"
+    ]
+   },
+   {
+    "word": "diet",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To eat less food, or only some kinds of food, because you want to lose weight.",
+    "bn": "ওজন কমাতে খাবার নিয়ন্ত্রণ করা",
+    "ipa": "/ˈdaɪət/",
+    "say": "DY-ut",
+    "ex": {
+     "everyday": "No dessert for me, thanks; I am dieting this month.",
+     "professional": "Doctors warn that teenagers who diet too strictly can damage their health.",
+     "speaking": "I dieted for three months before my sister's wedding and lost about five kilos.",
+     "writing": "People who diet without exercising often regain the weight within a year."
+    },
+    "syn": [
+     "slim",
+     "cut down",
+     "lose weight"
+    ],
+    "ant": [
+     "overeat"
+    ],
+    "col": [
+     "diet strictly",
+     "diet and exercise",
+     "start dieting",
+     "diet to lose weight",
+     "constantly dieting"
+    ],
+    "grammar": "Intransitive verb: it has no object. Often used in the -ing form (She is dieting; dieting is hard). In everyday speech \"be on a diet\" is more common than the verb.",
+    "mistakes": "Do not say \"I am dieting my food\". The verb takes no object: \"I am dieting\". To talk about controlling one thing, say \"I am cutting down on sugar\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Noun and verb are the same word: a DIET (plan) → to DIET (follow the plan).",
+    "formation": "The noun diet used as a verb. No ending is added.",
+    "affixes": [],
+    "forms": [
+     "diets",
+     "dieted",
+     "dieting"
+    ]
+   },
+   {
+    "word": "dietary",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with the food that people eat.",
+    "bn": "খাদ্য বা খাদ্যাভ্যাস সংক্রান্ত",
+    "ipa": "/ˈdaɪəteri/",
+    "say": "DY-uh-ter-ee",
+    "ex": {
+     "everyday": "Please tell me if your guests have any dietary needs, and I will cook something special.",
+     "professional": "Please inform us of any dietary requirements when you register for the event.",
+     "speaking": "For religious reasons I follow some dietary rules; for example, I only eat halal meat.",
+     "writing": "Simple dietary changes, such as eating less salt, can greatly reduce the risk of heart disease."
+    },
+    "syn": [
+     "nutritional",
+     "food-related"
+    ],
+    "ant": [],
+    "col": [
+     "dietary requirements",
+     "dietary habits",
+     "dietary changes",
+     "dietary restrictions",
+     "dietary supplement",
+     "dietary fiber"
+    ],
+    "grammar": "Adjective used only before a noun: dietary habits, dietary advice. Do not use it after be (not \"The problem is dietary\" in normal speech).",
+    "mistakes": "Do not write \"diet requirements\" or \"diet habits\" in formal English; the usual forms are \"dietary requirements\" and \"dietary habits\" (or \"eating habits\").",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Every event form asks the same question: \"Any DIETARY requirements?\"",
+    "formation": "diet (noun) + -ary (connected with) → dietary.",
+    "affixes": [
+     "-ary"
+    ],
+    "forms": []
+   },
+   {
+    "word": "dietitian",
+    "alt": [
+     "dietician"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "A trained person whose job is to advise people about what they should eat to be healthy.",
+    "bn": "পথ্যবিদ, খাদ্য ও পুষ্টি বিশেষজ্ঞ",
+    "ipa": "/ˌdaɪəˈtɪʃən/",
+    "say": "dy-uh-TISH-un",
+    "ex": {
+     "everyday": "The dietitian told my mother to eat less rice and more vegetables.",
+     "professional": "Every patient with kidney disease is referred to a hospital dietitian.",
+     "speaking": "After my blood test I visited a dietitian, and she made a meal plan for me.",
+     "writing": "Schools could employ dietitians to make sure that the meals they serve are healthy."
+    },
+    "syn": [
+     "nutritionist"
+    ],
+    "ant": [],
+    "col": [
+     "registered dietitian",
+     "hospital dietitian",
+     "see a dietitian",
+     "consult a dietitian",
+     "a dietitian's advice"
+    ],
+    "grammar": "Countable noun for a person. Common patterns: see / consult a dietitian; be referred TO a dietitian.",
+    "mistakes": "The stress is on the third part: dy-uh-TISH-un, not DY-uh-tish-un. A dietitian has an official qualification; \"nutritionist\" is a more general title.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-ian is a person with special training: musician, physician, dietitian.",
+    "formation": "diet + -itian (a variant of -ician, a trained person) → dietitian. Also spelled dietician.",
+    "affixes": [
+     "-ian"
+    ],
+    "forms": [
+     "dietitians"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "digest",
+  "base": "digest",
+  "lists": [
+   "healthcare",
+   "science",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "science"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "To digest is what your body does to food after you eat it. Digestion is the name of this process. Digestive describes the organs and problems connected with it. Indigestion is the pain you feel when the process does not work well.",
+  "root": {
+   "form": "digerere",
+   "origin": "Latin",
+   "meaning": "to separate, to divide into parts"
+  },
+  "usage": {
+   "basic": "My stomach cannot break down milk properly.",
+   "improved": "I cannot digest milk properly.",
+   "target": "digest",
+   "why": "\"Digest\" names the exact body process of changing food into something the body can use. It is shorter and it is the word doctors use.",
+   "avoid": "Do not use \"digest\" for the act of eating or swallowing: you eat food first and digest it later. For ideas, \"digest\" means to think slowly about difficult news or information, so do not use it for quick reading."
+  },
+  "related": [
+   {
+    "word": "absorb",
+    "note": "To take something in. After food is digested, the body absorbs the useful parts."
+   },
+   {
+    "word": "swallow",
+    "note": "To move food from your mouth down your throat. Swallowing comes before digesting."
+   },
+   {
+    "word": "stomach",
+    "note": "The organ where much of digestion happens. \"Stomach problems\" is the everyday phrase for digestive problems."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "digit",
+    "note": "A number from 0 to 9, or a finger. Digit and digital start with the same letters but have no connection with digest."
+   },
+   {
+    "word": "suggest",
+    "note": "To offer an idea. It ends with the same sound but is a completely different word."
+   }
+  ],
+  "members": [
+   {
+    "word": "digest",
+    "pos": "verb",
+    "role": "base",
+    "def": "To change food in your stomach into substances your body can use; also, to think about information until you understand it.",
+    "bn": "হজম করা; (তথ্য বা খবর) ভালোভাবে বুঝে নেওয়া",
+    "ipa": "/daɪˈdʒest/",
+    "say": "dy-JEST",
+    "ex": {
+     "everyday": "Wait an hour after lunch so your body can digest the food before you swim.",
+     "professional": "Please give the team a few days to digest the report before we discuss it.",
+     "speaking": "I avoid fried food at night because I find it hard to digest.",
+     "writing": "Readers need time to digest complex information, so writers should present it in small sections."
+    },
+    "syn": [
+     "break down",
+     "absorb",
+     "take in"
+    ],
+    "ant": [],
+    "col": [
+     "digest food",
+     "easy to digest",
+     "hard to digest",
+     "digest the news",
+     "digest information"
+    ],
+    "grammar": "Transitive verb: digest + food / information. Common pattern: easy / hard / difficult TO digest. There is also a noun \"digest\" (DY-jest, stress on the first part) meaning a short summary of news, but it is much less common.",
+    "mistakes": "Do not say \"The food is not digesting me\". Say \"I cannot digest this food\" or \"This food is hard to digest\". The stress is on the second part: dy-JEST.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Food and facts follow the same road: first you take them in, then you DIGEST them slowly.",
+    "formation": "From Latin digerere (to separate). A base verb with no ending added.",
+    "affixes": [],
+    "forms": [
+     "digests",
+     "digested",
+     "digesting"
+    ]
+   },
+   {
+    "word": "digestion",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The process in which your body changes food into substances it can use.",
+    "bn": "হজম, পরিপাক",
+    "ipa": "/daɪˈdʒestʃən/",
+    "say": "dy-JES-chun",
+    "ex": {
+     "everyday": "A short walk after dinner is good for your digestion.",
+     "professional": "This medication may slow digestion, so it should be taken with food.",
+     "speaking": "I drink warm water in the morning because I believe it helps my digestion.",
+     "writing": "Foods that are rich in fiber improve digestion and lower the risk of several diseases."
+    },
+    "syn": [],
+    "ant": [
+     "indigestion"
+    ],
+    "col": [
+     "good digestion",
+     "poor digestion",
+     "aid digestion",
+     "improve digestion",
+     "slow digestion",
+     "help digestion"
+    ],
+    "grammar": "Usually uncountable. Used with my / your for a person's ability to digest: \"Spicy food is bad for my digestion.\" Pattern: the digestion OF food.",
+    "mistakes": "Do not use \"a digestion\" or the plural for the general process. Say \"good for digestion\", not \"good for a digestion\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-tion makes a process noun: digest → digesTION, like act → action.",
+    "formation": "digest (verb) + -ion → digestion (noun, the process).",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": []
+   },
+   {
+    "word": "digestive",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with the way the body breaks down food.",
+    "bn": "হজম বা পরিপাক সংক্রান্ত",
+    "ipa": "/daɪˈdʒestɪv/",
+    "say": "dy-JES-tiv",
+    "ex": {
+     "everyday": "Yogurt is good for your digestive health.",
+     "professional": "The patient was admitted with serious digestive problems.",
+     "speaking": "I had some digestive problems when I first moved abroad because the food was so different.",
+     "writing": "A diet low in fiber is closely linked to disorders of the digestive system."
+    },
+    "syn": [
+     "gastric"
+    ],
+    "ant": [],
+    "col": [
+     "digestive system",
+     "digestive problems",
+     "digestive health",
+     "digestive tract",
+     "digestive disorder"
+    ],
+    "grammar": "Adjective used only before a noun: the digestive system, digestive problems. It is not used after be.",
+    "mistakes": "Do not say \"digestion system\"; the fixed phrase is \"digestive system\". Do not say \"My stomach is digestive\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Learn it as one block from biology class: the diGEStive SYStem.",
+    "formation": "digest (verb) + -ive (adjective ending) → digestive.",
+    "affixes": [
+     "-ive"
+    ],
+    "forms": []
+   },
+   {
+    "word": "indigestion",
+    "pos": "noun",
+    "role": "negative",
+    "def": "Pain or an uncomfortable feeling in your stomach after eating, because your body is not digesting the food well.",
+    "bn": "বদহজম",
+    "ipa": "/ˌɪndɪˈdʒestʃən/",
+    "say": "in-dih-JES-chun",
+    "ex": {
+     "everyday": "I ate too fast, and now I have indigestion.",
+     "professional": "Indigestion is one of the most common complaints that pharmacists hear from customers.",
+     "speaking": "Oily street food always gives me indigestion, so I try to cook at home.",
+     "writing": "Irregular meal times and stress at work are frequent causes of indigestion among office workers."
+    },
+    "syn": [
+     "upset stomach",
+     "heartburn"
+    ],
+    "ant": [
+     "digestion"
+    ],
+    "col": [
+     "have indigestion",
+     "suffer from indigestion",
+     "cause indigestion",
+     "give someone indigestion",
+     "indigestion tablets"
+    ],
+    "grammar": "Uncountable noun: no \"an\" and no plural. Patterns: have / get / suffer FROM indigestion; something gives you indigestion.",
+    "mistakes": "Do not say \"I have an indigestion\". Say \"I have indigestion\". It is a mild problem, so do not use it for serious stomach diseases.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "IN- = not. INdigestion = the food is NOT being digested well.",
+    "formation": "in- (not) + digestion → indigestion.",
+    "affixes": [
+     "in-",
+     "-ion"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "hygiene",
+  "base": "hygiene",
+  "lists": [
+   "healthcare",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Hygiene is the practice of keeping yourself and your surroundings clean to stay healthy. Hygienic describes something that is clean enough to be safe. Unhygienic describes something dirty that may spread disease.",
+  "root": {
+   "form": "hygieinos",
+   "origin": "Greek",
+   "meaning": "healthy, good for health"
+  },
+  "usage": {
+   "basic": "The kitchen staff must keep themselves and the kitchen clean so nobody gets sick.",
+   "improved": "The kitchen staff must follow strict hygiene rules.",
+   "target": "hygiene",
+   "why": "\"Hygiene\" means cleanliness for the purpose of health, not just for appearance. It turns a long explanation into one professional word.",
+   "avoid": "Do not use \"hygiene\" for general tidiness. A room with books on the floor is untidy, not unhygienic. Use it only when dirt could harm health."
+  },
+  "related": [
+   {
+    "word": "sanitation",
+    "note": "Public systems for clean water and removing waste (toilets, drains). Hygiene is personal behavior; sanitation is public equipment and services."
+   },
+   {
+    "word": "cleanliness",
+    "note": "The state of being clean. More general: it may be about appearance only."
+   },
+   {
+    "word": "sterile",
+    "note": "Completely free from germs, as in an operating room. Much stronger than hygienic."
+   }
+  ],
+  "members": [
+   {
+    "word": "hygiene",
+    "pos": "noun",
+    "role": "base",
+    "def": "The practice of keeping yourself and the things around you clean so that you do not get ill.",
+    "bn": "স্বাস্থ্যবিধি, স্বাস্থ্যরক্ষার জন্য পরিচ্ছন্নতা",
+    "ipa": "/ˈhaɪdʒiːn/",
+    "say": "HY-jeen",
+    "ex": {
+     "everyday": "Washing your hands before meals is basic hygiene.",
+     "professional": "All employees receive food hygiene training in their first week.",
+     "speaking": "I think personal hygiene is very important, especially when you share a small apartment.",
+     "writing": "Poor hygiene in crowded areas allows infectious diseases to spread quickly."
+    },
+    "syn": [
+     "cleanliness",
+     "sanitation"
+    ],
+    "ant": [
+     "dirtiness"
+    ],
+    "col": [
+     "personal hygiene",
+     "food hygiene",
+     "hand hygiene",
+     "poor hygiene",
+     "good hygiene",
+     "hygiene standards"
+    ],
+    "grammar": "Uncountable noun: no \"a\" and no plural. Often used after another noun or adjective: personal hygiene, dental hygiene, hygiene standards.",
+    "mistakes": "Do not say \"a hygiene\" or \"hygienes\". Spelling: i comes before e (hyg-ie-ne), not \"hygeine\". The g sounds like j: HY-jeen.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Say HI to a clean JEAN: HY-JEEN. Clean hands, clean clothes, good hygiene.",
+    "formation": "From Greek hygieinos (healthy). Hygieia was the Greek goddess of health.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "hygienic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Clean and not likely to cause illness.",
+    "bn": "স্বাস্থ্যসম্মত, পরিচ্ছন্ন",
+    "ipa": "/haɪˈdʒenɪk/",
+    "say": "hy-JEN-ik",
+    "ex": {
+     "everyday": "It is more hygienic to use a clean towel every day.",
+     "professional": "Food must be prepared and stored in hygienic conditions.",
+     "speaking": "I prefer restaurants with an open kitchen because I can see whether it is hygienic.",
+     "writing": "Hospitals in poorer regions often lack the resources to provide a hygienic environment for patients."
+    },
+    "syn": [
+     "clean",
+     "sanitary",
+     "germ-free"
+    ],
+    "ant": [
+     "unhygienic",
+     "dirty"
+    ],
+    "col": [
+     "hygienic conditions",
+     "hygienic environment",
+     "more hygienic",
+     "hygienic practices",
+     "hygienic packaging"
+    ],
+    "grammar": "Adjective. Before a noun (hygienic conditions) or after be (The kitchen is very hygienic). Comparative: more hygienic.",
+    "mistakes": "Do not say \"hygiene conditions\" when you mean clean conditions; say \"hygienic conditions\". In American English the middle sounds like JEN; British speakers often say hy-JEE-nik.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "hygiene is the habit; hygienIC is the result: a clean, safe place.",
+    "formation": "hygiene (noun) → hygien- + -ic (adjective ending). The final e is dropped.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unhygienic",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Dirty in a way that may cause illness.",
+    "bn": "অস্বাস্থ্যকর, নোংরা",
+    "ipa": "/ˌʌnhaɪˈdʒenɪk/",
+    "say": "un-hy-JEN-ik",
+    "ex": {
+     "everyday": "It is unhygienic to put raw chicken next to cooked food.",
+     "professional": "The inspector closed the restaurant because of unhygienic conditions in the kitchen.",
+     "speaking": "I stopped buying snacks from that stall because the way they handled the food looked unhygienic.",
+     "writing": "Millions of people in developing countries are forced to live in crowded and unhygienic conditions."
+    },
+    "syn": [
+     "dirty",
+     "unsanitary",
+     "unclean"
+    ],
+    "ant": [
+     "hygienic",
+     "clean"
+    ],
+    "col": [
+     "unhygienic conditions",
+     "unhygienic practices",
+     "unhygienic environment",
+     "unhygienic food",
+     "dangerously unhygienic"
+    ],
+    "grammar": "Adjective. Before a noun (unhygienic conditions) or after be. Common pattern: It is unhygienic TO + verb.",
+    "mistakes": "The negative uses un-, not in- or non-: \"unhygienic\", not \"inhygienic\". For food that is bad for your body (too much fat or sugar) say \"unhealthy\", not \"unhygienic\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "UN- = not. Flies on food = UNhygienic.",
+    "formation": "un- (not) + hygienic → unhygienic.",
+    "affixes": [
+     "un-",
+     "-ic"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

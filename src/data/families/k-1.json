@@ -1,0 +1,917 @@
+[
+ {
+  "id": "infect",
+  "base": "infect",
+  "lists": [
+   "healthcare",
+   "science",
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "healthcare",
+   "science",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Infect is the action: germs enter a body and make it sick. Infection is the illness or the process. Infectious describes a disease that can spread. Disinfect is the opposite action: to kill germs on something. A disinfectant is the liquid or product that kills them.",
+  "root": {
+   "form": "in- + facere",
+   "origin": "Latin",
+   "meaning": "to put into, to stain or spoil"
+  },
+  "usage": {
+   "basic": "The cut on his hand got germs in it and became bad.",
+   "improved": "The cut on his hand developed an infection.",
+   "target": "infection",
+   "why": "\"Infection\" is the exact medical word for what happens when germs enter the body and start to cause harm. It is short, clear and what doctors and nurses actually say.",
+   "avoid": "Do not use \"infect\" for illnesses that do not come from germs. You cannot be \"infected with diabetes\" or \"infected with cancer\" — say \"He has diabetes\"."
+  },
+  "related": [
+   {
+    "word": "contagious",
+    "note": "Spreading from person to person by touch or closeness. All contagious diseases are infectious, but not every infectious disease passes directly between people."
+   },
+   {
+    "word": "contaminate",
+    "note": "To make food, water or a surface dirty or unsafe. You contaminate things; germs infect living bodies."
+   },
+   {
+    "word": "sterilize",
+    "note": "To kill every germ on something, usually medical tools. Stronger than disinfect."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "affect",
+    "note": "To change or influence something. \"The virus infected 200 people\" (made them sick) is different from \"The virus affected 200 people\" (changed their lives in some way)."
+   },
+   {
+    "word": "infest",
+    "note": "Used for insects or rats living somewhere in large numbers: \"The kitchen was infested with ants.\" Not used for germs."
+   }
+  ],
+  "members": [
+   {
+    "word": "infect",
+    "pos": "verb",
+    "role": "base",
+    "def": "To pass germs or a disease to a person, an animal or a part of the body.",
+    "bn": "সংক্রমিত করা",
+    "ipa": "/ɪnˈfɛkt/",
+    "say": "in-FEKT",
+    "ex": {
+     "everyday": "Stay at home so you do not infect your classmates.",
+     "professional": "Staff must wear gloves so that they do not infect patients with weak immune systems.",
+     "speaking": "Last winter my little brother caught the flu and infected the whole family within a week.",
+     "writing": "A single traveler can infect hundreds of people if a new virus is not controlled quickly."
+    },
+    "syn": [
+     "contaminate",
+     "pass on"
+    ],
+    "ant": [
+     "disinfect",
+     "cure"
+    ],
+    "col": [
+     "infect a person",
+     "infect a wound",
+     "be infected with a virus",
+     "infect a computer",
+     "newly infected"
+    ],
+    "grammar": "Transitive verb: infect + someone / something. Very often passive: be infected WITH a virus, be infected BY a person. Also used for computers: a file infected with a virus.",
+    "mistakes": "Do not say \"infected by flu\" for the disease itself. Say \"infected WITH flu\". Use \"by\" for the source: \"infected by a mosquito\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "IN-fect: germs get IN and start their bad work.",
+    "formation": "From Latin infectus (stained, spoiled). The base verb of the family.",
+    "affixes": [
+     "in-"
+    ],
+    "forms": [
+     "infects",
+     "infected",
+     "infecting"
+    ]
+   },
+   {
+    "word": "infection",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An illness caused by germs that have entered the body, or the process of this happening.",
+    "bn": "সংক্রমণ",
+    "ipa": "/ɪnˈfɛkʃən/",
+    "say": "in-FEK-shun",
+    "ex": {
+     "everyday": "I have an ear infection, so I cannot go swimming this week.",
+     "professional": "The patient developed a chest infection two days after the operation.",
+     "speaking": "When I was a child I often had throat infections, so I missed a lot of school.",
+     "writing": "Washing hands regularly is one of the cheapest ways to reduce the risk of infection in hospitals."
+    },
+    "syn": [
+     "disease",
+     "illness"
+    ],
+    "ant": [],
+    "col": [
+     "risk of infection",
+     "ear infection",
+     "prevent infection",
+     "spread of infection",
+     "fight an infection",
+     "viral infection"
+    ],
+    "grammar": "Countable for one illness (a chest infection, two infections). Uncountable for the general process (risk of infection). Pattern: an infection IN / OF a body part.",
+    "mistakes": "Do not say \"I got infection\". Say \"I got AN infection\" for one illness. Without \"an\" it means the general process: \"to prevent infection\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "infect + ion: the action becomes a thing, like act → action.",
+    "formation": "infect (verb) + -ion (noun ending) → infection.",
+    "affixes": [
+     "in-",
+     "-ion"
+    ],
+    "forms": [
+     "infections"
+    ]
+   },
+   {
+    "word": "infectious",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Able to spread from one person or animal to another; also used for a feeling that spreads easily.",
+    "bn": "সংক্রামক, ছোঁয়াচে",
+    "ipa": "/ɪnˈfɛkʃəs/",
+    "say": "in-FEK-shus",
+    "ex": {
+     "everyday": "Her laugh is so infectious that everyone in the room starts smiling.",
+     "professional": "Patients with infectious diseases are kept in a separate ward.",
+     "speaking": "My teacher's enthusiasm was really infectious, and that is why I started to love science.",
+     "writing": "Crowded cities allow infectious diseases to spread far more quickly than in rural areas."
+    },
+    "syn": [
+     "contagious",
+     "catching"
+    ],
+    "ant": [
+     "non-infectious"
+    ],
+    "col": [
+     "infectious disease",
+     "highly infectious",
+     "infectious laugh",
+     "infectious enthusiasm",
+     "infectious waste"
+    ],
+    "grammar": "Adjective. Before a noun (an infectious disease) or after be (The patient is still infectious). With adverbs: highly / extremely infectious.",
+    "mistakes": "Do not mix up infectious and infected. A disease is infectious (it can spread); a wound or a person is infected (germs are already inside).",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A yawn is infectious: one person does it and soon everybody does.",
+    "formation": "infect (verb) + -ious (adjective ending) → infectious.",
+    "affixes": [
+     "in-",
+     "-ious"
+    ],
+    "forms": []
+   },
+   {
+    "word": "disinfect",
+    "pos": "verb",
+    "role": "negative",
+    "def": "To clean something with a product that kills germs.",
+    "bn": "জীবাণুমুক্ত করা",
+    "ipa": "/ˌdɪsɪnˈfɛkt/",
+    "say": "dis-in-FEKT",
+    "ex": {
+     "everyday": "Always disinfect a cut before you put a bandage on it.",
+     "professional": "Nurses disinfect every bed before a new patient arrives.",
+     "speaking": "During the pandemic I disinfected my phone and door handles almost every day.",
+     "writing": "Hospitals that fail to disinfect their equipment properly put vulnerable patients in danger."
+    },
+    "syn": [
+     "sterilize",
+     "sanitize",
+     "clean"
+    ],
+    "ant": [
+     "infect",
+     "contaminate"
+    ],
+    "col": [
+     "disinfect a wound",
+     "disinfect surfaces",
+     "disinfect your hands",
+     "disinfect equipment",
+     "thoroughly disinfect"
+    ],
+    "grammar": "Transitive verb: disinfect + a thing or a body part (disinfect the table, disinfect a wound). You disinfect things, not illnesses.",
+    "mistakes": "Do not say \"uninfect\" — the opposite verb is \"disinfect\". And you do not \"disinfect a patient\"; you disinfect the wound, the skin or the room.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "dis- undoes the action: connect → disconnect, infect → disinfect.",
+    "formation": "dis- (reverse the action) + infect (verb) → disinfect.",
+    "affixes": [
+     "dis-",
+     "in-"
+    ],
+    "forms": [
+     "disinfects",
+     "disinfected",
+     "disinfecting"
+    ]
+   },
+   {
+    "word": "disinfectant",
+    "pos": "noun",
+    "role": "negative",
+    "def": "A liquid or other product that kills germs on surfaces, tools or skin.",
+    "bn": "জীবাণুনাশক",
+    "ipa": "/ˌdɪsɪnˈfɛktənt/",
+    "say": "dis-in-FEK-tunt",
+    "ex": {
+     "everyday": "We clean the bathroom floor with disinfectant once a week.",
+     "professional": "Please wipe the examination table with disinfectant after each patient.",
+     "speaking": "I always keep a small bottle of disinfectant in my bag when I travel.",
+     "writing": "Simple products such as soap and disinfectant can prevent many diseases in poor communities."
+    },
+    "syn": [
+     "antiseptic",
+     "sanitizer",
+     "germ killer"
+    ],
+    "ant": [],
+    "col": [
+     "strong disinfectant",
+     "a bottle of disinfectant",
+     "spray disinfectant",
+     "disinfectant wipes",
+     "hospital disinfectant"
+    ],
+    "grammar": "Usually uncountable (some disinfectant). Countable when talking about types (different disinfectants). Can stand before another noun: disinfectant spray.",
+    "mistakes": "Disinfectant is for things and surfaces; the gentle product made for skin and wounds is usually called \"antiseptic\". Spelling ends in -ant, not -ent.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ant is often a substance that does a job: pollutant, deodorant, disinfectant.",
+    "formation": "disinfect (verb) + -ant (a thing that does the action) → disinfectant.",
+    "affixes": [
+     "dis-",
+     "in-",
+     "-ant"
+    ],
+    "forms": [
+     "disinfectants"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "surgery",
+  "base": "surgery",
+  "lists": [
+   "healthcare",
+   "science",
+   "ielts",
+   "oxford3000"
+  ],
+  "topics": [
+   "healthcare",
+   "science",
+   "technology"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Surgery is the medical treatment in which a doctor cuts into the body. A surgeon is the doctor who does it. Surgical describes things connected with it (surgical tools). Surgically describes how something is done (removed surgically).",
+  "root": {
+   "form": "kheir + ergon",
+   "origin": "Greek",
+   "meaning": "hand + work: healing done by the hands"
+  },
+  "usage": {
+   "basic": "The doctors had to cut open his knee to fix it.",
+   "improved": "He had surgery on his knee.",
+   "target": "surgery",
+   "why": "\"Surgery\" is the normal, polite and exact word. It tells the listener that trained doctors did a planned medical treatment, without describing the cutting.",
+   "avoid": "Do not say \"a surgery\" for one treatment in careful English, and never \"I did a surgery\" when you were the patient. Say \"I had surgery\" or \"I had an operation\"."
+  },
+  "related": [
+   {
+    "word": "operation",
+    "note": "One single act of surgery. It is countable: \"She had two operations.\" Surgery is the general treatment and is usually uncountable."
+   },
+   {
+    "word": "transplant",
+    "note": "Surgery that moves an organ from one body to another: a kidney transplant."
+   },
+   {
+    "word": "anesthetic",
+    "note": "The drug that stops you feeling pain during surgery."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "surge",
+    "note": "A sudden strong increase or movement (a surge in prices). It has no connection with surgery."
+   },
+   {
+    "word": "sergeant",
+    "note": "A rank in the army or police. It sounds a little like \"surgeon\" but is a completely different word."
+   }
+  ],
+  "members": [
+   {
+    "word": "surgery",
+    "pos": "noun",
+    "role": "base",
+    "def": "Medical treatment in which a doctor cuts into the body to repair or remove something.",
+    "bn": "অস্ত্রোপচার",
+    "ipa": "/ˈsɝːdʒəri/",
+    "say": "SUR-juh-ree",
+    "ex": {
+     "everyday": "My father is having eye surgery next month.",
+     "professional": "The patient is recovering well after heart surgery.",
+     "speaking": "I had minor surgery on my hand two years ago, and I was quite nervous before it.",
+     "writing": "Free access to essential surgery should be a basic right in every country."
+    },
+    "syn": [
+     "operation"
+    ],
+    "ant": [],
+    "col": [
+     "have surgery",
+     "undergo surgery",
+     "heart surgery",
+     "major surgery",
+     "minor surgery",
+     "recover from surgery"
+    ],
+    "grammar": "Usually uncountable: have surgery, need surgery. Pattern: surgery ON a body part, surgery FOR a problem. In British English \"a surgery\" is also a local doctor's office.",
+    "mistakes": "Do not say \"I did a surgery\" when you were the patient. Say \"I had surgery\". The doctor \"performs surgery\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "SURGery is done by a SURGeon — both start with the same five letters.",
+    "formation": "From Greek through French. The ending -ery marks a kind of work or practice, as in cookery or pottery.",
+    "affixes": [
+     "-ery"
+    ],
+    "forms": [
+     "surgeries"
+    ]
+   },
+   {
+    "word": "surgeon",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A doctor who is trained to do operations.",
+    "bn": "শল্যচিকিৎসক, সার্জন",
+    "ipa": "/ˈsɝːdʒən/",
+    "say": "SUR-jun",
+    "ex": {
+     "everyday": "The surgeon told us the operation went well.",
+     "professional": "She is a senior heart surgeon at the city hospital.",
+     "speaking": "My cousin is training to be a surgeon, and she studies almost all the time.",
+     "writing": "Rural hospitals often struggle to attract experienced surgeons, which puts local patients at a disadvantage."
+    },
+    "syn": [
+     "specialist",
+     "doctor"
+    ],
+    "ant": [],
+    "col": [
+     "heart surgeon",
+     "brain surgeon",
+     "orthopedic surgeon",
+     "skilled surgeon",
+     "consultant surgeon"
+    ],
+    "grammar": "Countable noun for a person. Usually has a word before it showing the specialty: a brain surgeon, a dental surgeon.",
+    "mistakes": "Spelling: surgeon has \"eo\" (not \"surgen\" or \"surgion\"). The \"eo\" is said as a weak \"uh\": SUR-jun.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A surgEON works ON you — see the letters O-N at the end.",
+    "formation": "From the same Greek root as surgery, through Old French. Not made with a regular English suffix.",
+    "affixes": [],
+    "forms": [
+     "surgeons"
+    ]
+   },
+   {
+    "word": "surgical",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with surgery or used in surgery.",
+    "bn": "অস্ত্রোপচার-সংক্রান্ত",
+    "ipa": "/ˈsɝːdʒɪkəl/",
+    "say": "SUR-jih-kul",
+    "ex": {
+     "everyday": "Everyone in the clinic was wearing a surgical mask.",
+     "professional": "All surgical instruments must be sterilized before use.",
+     "speaking": "I once watched a documentary about surgical robots, and I found it fascinating.",
+     "writing": "Modern surgical techniques allow patients to leave hospital much sooner than in the past."
+    },
+    "syn": [
+     "operative"
+    ],
+    "ant": [
+     "non-surgical"
+    ],
+    "col": [
+     "surgical mask",
+     "surgical instruments",
+     "surgical procedure",
+     "surgical team",
+     "surgical ward",
+     "surgical treatment"
+    ],
+    "grammar": "Adjective used almost always before a noun: a surgical procedure. We do not normally say \"The treatment was surgical\".",
+    "mistakes": "Do not write \"surgery mask\" or \"surgery instruments\". Use the adjective: \"surgical mask\", \"surgical instruments\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "medicine → medical, surgery → surgical: the same -ical pattern.",
+    "formation": "surgery → surg- + -ical (adjective ending). The -ery is dropped.",
+    "affixes": [
+     "-ical"
+    ],
+    "forms": []
+   },
+   {
+    "word": "surgically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "By means of surgery.",
+    "bn": "অস্ত্রোপচারের মাধ্যমে",
+    "ipa": "/ˈsɝːdʒɪkli/",
+    "say": "SUR-jik-lee",
+    "ex": {
+     "everyday": "The stone in his kidney was removed surgically.",
+     "professional": "If the medication fails, the tumor will have to be surgically removed.",
+     "speaking": "My grandmother's hip was surgically replaced, and now she can walk without pain.",
+     "writing": "Some conditions that once had to be treated surgically can now be managed with medication alone."
+    },
+    "syn": [
+     "by operation"
+    ],
+    "ant": [],
+    "col": [
+     "surgically removed",
+     "surgically repaired",
+     "surgically implanted",
+     "treated surgically"
+    ],
+    "grammar": "Adverb. Usually goes before a past participle (surgically removed) or after the verb (treated surgically).",
+    "mistakes": "Spelling: surgical + ly = surgically, with double l. It is said with three syllables: SUR-jik-lee.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "You will nearly always meet it in one phrase: \"surgically removed\".",
+    "formation": "surgical (adjective) + -ly → surgically (adverb).",
+    "affixes": [
+     "-ical",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "therapy",
+  "base": "therapy",
+  "lists": [
+   "healthcare",
+   "science",
+   "ielts",
+   "oxford3000"
+  ],
+  "topics": [
+   "healthcare",
+   "science",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Therapy is a treatment that helps a person get better over time, for the body or the mind. A therapist is the trained person who gives it. Therapeutic describes something that helps to heal, or something that makes you feel calm.",
+  "root": {
+   "form": "therapeia",
+   "origin": "Greek",
+   "meaning": "healing, taking care of someone"
+  },
+  "usage": {
+   "basic": "After the accident she did special exercises with a trained helper for months.",
+   "improved": "After the accident she had physical therapy for months.",
+   "target": "therapy",
+   "why": "\"Therapy\" names a planned course of treatment given by a trained professional. It is the word hospitals, insurance forms and research papers use.",
+   "avoid": "Do not use \"therapy\" for a single pill or a quick fix. \"I took a therapy for my headache\" is wrong — say \"I took some medicine\"."
+  },
+  "related": [
+   {
+    "word": "treatment",
+    "note": "The general word for anything done to make a sick person better. Therapy is one kind of treatment, usually repeated over a period of time."
+   },
+   {
+    "word": "counseling",
+    "note": "Talking with a trained person about personal problems. It is a kind of therapy for the mind."
+   },
+   {
+    "word": "rehabilitation",
+    "note": "The whole process of helping someone return to normal life after illness or injury. Therapy is often part of it."
+   }
+  ],
+  "members": [
+   {
+    "word": "therapy",
+    "pos": "noun",
+    "role": "base",
+    "def": "Treatment that helps someone get better, especially a series of sessions for the body or the mind.",
+    "bn": "থেরাপি, নিরাময়মূলক চিকিৎসা",
+    "ipa": "/ˈθɛrəpi/",
+    "say": "THER-uh-pee",
+    "ex": {
+     "everyday": "He goes to therapy every Tuesday to talk about his stress.",
+     "professional": "The doctor recommended six weeks of physical therapy after the knee operation.",
+     "speaking": "For me, cooking is a kind of therapy because it takes my mind off work.",
+     "writing": "Talking therapy should be as easy to access as medication for people with mental health problems."
+    },
+    "syn": [
+     "treatment",
+     "healing"
+    ],
+    "ant": [],
+    "col": [
+     "physical therapy",
+     "speech therapy",
+     "be in therapy",
+     "go to therapy",
+     "group therapy",
+     "radiation therapy"
+    ],
+    "grammar": "Usually uncountable: have therapy, be IN therapy. Countable when you mean types: new therapies for cancer. Pattern: therapy FOR a problem.",
+    "mistakes": "Do not say \"take a therapy\". Say \"have therapy\", \"go to therapy\" or \"be in therapy\". British English says \"physiotherapy\" for American \"physical therapy\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "The \"th\" is soft, as in \"think\": THER-uh-pee. Think: THERapy is care that is THERE for you every week.",
+    "formation": "From Greek therapeia (healing). The base noun of the family.",
+    "affixes": [],
+    "forms": [
+     "therapies"
+    ]
+   },
+   {
+    "word": "therapist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person trained to give a particular kind of therapy.",
+    "bn": "থেরাপিস্ট, থেরাপি-বিশেষজ্ঞ",
+    "ipa": "/ˈθɛrəpɪst/",
+    "say": "THER-uh-pist",
+    "ex": {
+     "everyday": "My therapist taught me a simple breathing exercise.",
+     "professional": "The speech therapist will see the child twice a week.",
+     "speaking": "A friend of mine works as a physical therapist, and she really enjoys helping people walk again.",
+     "writing": "Schools in deprived areas would benefit greatly from having a trained therapist on site."
+    },
+    "syn": [
+     "counselor",
+     "specialist"
+    ],
+    "ant": [],
+    "col": [
+     "physical therapist",
+     "speech therapist",
+     "see a therapist",
+     "occupational therapist",
+     "trained therapist"
+    ],
+    "grammar": "Countable noun for a person. \"A therapist\" alone usually means someone who treats the mind. For the body, add the type: a physical therapist.",
+    "mistakes": "Do not confuse therapist (the person) with therapy (the treatment): \"I go to therapy\" but \"I see a therapist\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ist is a person: dentist, scientist, therapist.",
+    "formation": "therapy → therap- + -ist (a person who does something). The y is dropped.",
+    "affixes": [
+     "-ist"
+    ],
+    "forms": [
+     "therapists"
+    ]
+   },
+   {
+    "word": "therapeutic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Helping to treat an illness, or making you feel calmer and happier.",
+    "bn": "নিরাময়ে সহায়ক; মন শান্ত করে এমন",
+    "ipa": "/ˌθɛrəˈpjuːtɪk/",
+    "say": "ther-uh-PYOO-tik",
+    "ex": {
+     "everyday": "I find gardening very therapeutic after a long week.",
+     "professional": "The drug only has a therapeutic effect when the dose is high enough.",
+     "speaking": "Listening to rain is really therapeutic for me; it helps me relax and sleep.",
+     "writing": "Research suggests that contact with animals can have a therapeutic effect on elderly patients."
+    },
+    "syn": [
+     "healing",
+     "calming",
+     "beneficial"
+    ],
+    "ant": [
+     "harmful"
+    ],
+    "col": [
+     "therapeutic effect",
+     "therapeutic benefit",
+     "therapeutic dose",
+     "therapeutic use",
+     "find something therapeutic"
+    ],
+    "grammar": "Adjective. Before a noun in medical English (therapeutic effect). After be / find in everyday English (I find painting therapeutic).",
+    "mistakes": "Spelling and stress are the trap: thera-PEU-tic, with stress on PYOO. There is no word \"therapic\" or \"therapical\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The middle sounds like \"pew\": thera-PEW-tic. Something therapeutic is good for you, body or mind.",
+    "formation": "From Greek therapeutikos. therapy → therapeut- + -ic (adjective ending).",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "recover",
+  "base": "recover",
+  "lists": [
+   "awl",
+   "healthcare",
+   "ielts",
+   "business",
+   "oxford3000"
+  ],
+  "topics": [
+   "healthcare",
+   "economy",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Recover is the action: to get better after an illness or a bad time, or to get something back. Recovery is the process of getting better, or the act of getting something back.",
+  "root": {
+   "form": "recuperare",
+   "origin": "Latin",
+   "meaning": "to get back again"
+  },
+  "usage": {
+   "basic": "It took her three months to get better after the operation.",
+   "improved": "It took her three months to recover from the operation.",
+   "target": "recover",
+   "why": "\"Recover\" is one precise verb for returning to normal health or strength. It works equally well for people, businesses and economies, so it is very useful in IELTS writing.",
+   "avoid": "Do not use \"recover\" as a verb that a doctor does to a patient. \"The doctor recovered him\" is wrong — say \"The doctor cured him\" or \"He recovered\"."
+  },
+  "related": [
+   {
+    "word": "heal",
+    "note": "Used mostly for wounds, cuts and broken bones becoming healthy again. A wound heals; a person recovers."
+   },
+   {
+    "word": "cure",
+    "note": "To make an illness go away completely. A doctor or a medicine cures; a patient recovers."
+   },
+   {
+    "word": "restore",
+    "note": "To bring something back to a good condition. Somebody restores a thing; the thing itself recovers."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "re-cover",
+    "note": "With a hyphen it means to put a new cover on something: \"We re-covered the old sofa.\" It is said ree-KUV-er, with a long \"ee\" at the start."
+   },
+   {
+    "word": "discover",
+    "note": "To find something for the first time. Similar ending, different meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "recover",
+    "pos": "verb",
+    "role": "base",
+    "def": "To become healthy or strong again after an illness or a difficult time; also, to get back something that was lost.",
+    "bn": "সেরে ওঠা; ফিরে পাওয়া",
+    "ipa": "/rɪˈkʌvər/",
+    "say": "rih-KUV-er",
+    "ex": {
+     "everyday": "I am still recovering from a bad cold.",
+     "professional": "The company recovered quickly after two years of falling sales.",
+     "speaking": "I failed my first driving test, but I recovered from the disappointment and passed the second time.",
+     "writing": "Tourism may take several years to recover after a major natural disaster."
+    },
+    "syn": [
+     "get better",
+     "improve",
+     "regain"
+    ],
+    "ant": [
+     "worsen",
+     "decline",
+     "lose"
+    ],
+    "col": [
+     "recover from an illness",
+     "fully recover",
+     "recover quickly",
+     "recover data",
+     "recover the cost",
+     "the economy recovers"
+    ],
+    "grammar": "Intransitive with FROM: recover from surgery. Transitive when it means \"get back\": recover lost files, recover the money. Never \"recover an illness\".",
+    "mistakes": "Do not say \"I recovered my illness\". Say \"I recovered FROM my illness\". For the action, say \"I have recovered\"; \"I am fully recovered\" is also correct and describes your state now.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "re- means \"again\": after an illness you are well AGAIN — you REcover.",
+    "formation": "From Latin recuperare through Old French. re- (back, again) is visible at the start.",
+    "affixes": [
+     "re-"
+    ],
+    "forms": [
+     "recovers",
+     "recovered",
+     "recovering"
+    ]
+   },
+   {
+    "word": "recovery",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The process of getting better after an illness or a bad period; also, the act of getting something back.",
+    "bn": "আরোগ্য, সেরে ওঠা; পুনরুদ্ধার",
+    "ipa": "/rɪˈkʌvəri/",
+    "say": "rih-KUV-uh-ree",
+    "ex": {
+     "everyday": "We all wish you a quick recovery.",
+     "professional": "The patient made a full recovery and went home after ten days.",
+     "speaking": "My recovery from the knee injury was slow, but it taught me to be patient.",
+     "writing": "Investment in small businesses is essential for economic recovery after a recession."
+    },
+    "syn": [
+     "improvement",
+     "healing",
+     "return"
+    ],
+    "ant": [
+     "decline",
+     "relapse",
+     "loss"
+    ],
+    "col": [
+     "make a full recovery",
+     "speedy recovery",
+     "economic recovery",
+     "recovery from surgery",
+     "recovery time",
+     "data recovery"
+    ],
+    "grammar": "Usually uncountable or singular: a slow recovery. Patterns: recovery FROM an illness; the recovery OF stolen goods. Verb partner: MAKE a recovery.",
+    "mistakes": "Do not say \"do a recovery\" or \"get a recovery\". Say \"MAKE a recovery\": \"She made a good recovery.\"",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Get-well cards say it: \"Wishing you a speedy RECOVERY.\"",
+    "formation": "recover (verb) + -y (noun ending) → recovery, like deliver → delivery.",
+    "affixes": [
+     "re-",
+     "-y"
+    ],
+    "forms": [
+     "recoveries"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "obese",
+  "base": "obese",
+  "lists": [
+   "healthcare",
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "healthcare",
+   "society",
+   "government"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Obese is the adjective: it describes a person whose weight is so high that it is dangerous for their health. Obesity is the noun: the condition itself, often discussed as a public health problem.",
+  "root": {
+   "form": "obesus",
+   "origin": "Latin",
+   "meaning": "having eaten oneself fat (ob- + edere, to eat)"
+  },
+  "usage": {
+   "basic": "More and more children are becoming very fat.",
+   "improved": "Childhood obesity is rising.",
+   "target": "obesity",
+   "why": "\"Obesity\" is the neutral medical and academic term. \"Very fat\" sounds rude and childish in an essay, while \"obesity\" lets you discuss the problem seriously and respectfully.",
+   "avoid": "Do not call a person \"obese\" in conversation — it is a medical label and sounds hurtful. And do not use it for someone who is only a little heavy; that is \"overweight\"."
+  },
+  "related": [
+   {
+    "word": "overweight",
+    "note": "Heavier than is healthy. Less serious than obese, and softer in tone. Doctors treat them as two different levels."
+   },
+   {
+    "word": "fat",
+    "note": "The everyday word. As a description of a person it is rude. As a noun (fat in food) it is neutral."
+   },
+   {
+    "word": "malnutrition",
+    "note": "Poor health caused by not eating enough of the right food. Often discussed together with obesity in essays about diet."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "obey",
+    "note": "To do what you are told. It starts with the same letters but has no connection with obese."
+   }
+  ],
+  "members": [
+   {
+    "word": "obese",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Having so much body fat that it is a danger to health.",
+    "bn": "অতিরিক্ত স্থূল",
+    "ipa": "/oʊˈbiːs/",
+    "say": "oh-BEESS",
+    "ex": {
+     "everyday": "The vet said our cat is obese and needs a special diet.",
+     "professional": "Obese patients have a higher risk of complications during surgery.",
+     "speaking": "I read that nearly a third of adults in some countries are obese, which really surprised me.",
+     "writing": "Children who are obese are far more likely to develop diabetes and heart disease later in life."
+    },
+    "syn": [
+     "severely overweight"
+    ],
+    "ant": [
+     "underweight",
+     "slim",
+     "thin"
+    ],
+    "col": [
+     "clinically obese",
+     "obese patients",
+     "obese children",
+     "become obese",
+     "severely obese"
+    ],
+    "grammar": "Adjective. Before a noun (obese adults) or after be / become (He became obese). \"The obese\" can mean obese people as a group, but \"obese people\" is kinder.",
+    "mistakes": "The final sound is \"s\", not \"z\": oh-BEESS. Do not use it as a noun: say \"obese people\" or \"people with obesity\", not \"obeses\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "o-BEESS rhymes with \"increase\": weight keeps on increasing until a person is obese.",
+    "formation": "From Latin obesus (fat from eating). The base adjective of the family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "obesity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The condition of having too much body fat, in a way that harms health.",
+    "bn": "স্থূলতা",
+    "ipa": "/oʊˈbiːsəti/",
+    "say": "oh-BEE-suh-tee",
+    "ex": {
+     "everyday": "Too much fast food and too little exercise can lead to obesity.",
+     "professional": "The clinic runs a program to treat obesity in teenagers.",
+     "speaking": "I think obesity is becoming a serious issue in my city because people sit at desks all day.",
+     "writing": "Governments should tax sugary drinks in order to tackle rising levels of obesity."
+    },
+    "syn": [
+     "excess weight"
+    ],
+    "ant": [],
+    "col": [
+     "childhood obesity",
+     "tackle obesity",
+     "rising obesity",
+     "obesity rates",
+     "obesity epidemic",
+     "risk of obesity"
+    ],
+    "grammar": "Uncountable noun: no \"an\" and no plural. Often used before another noun: obesity rates, the obesity crisis.",
+    "mistakes": "Do not say \"an obesity\" or \"obesities\". Say \"Obesity is increasing\". And do not write \"obese rate\" — the noun goes first: \"obesity rate\".",
+    "cefr": "C1",
+    "freq": "high",
+    "memory": "Learn the IELTS chunk as one piece: \"tackle childhood obesity\".",
+    "formation": "obese (adjective) + -ity (noun ending) → obesity. The final e is dropped.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

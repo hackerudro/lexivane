@@ -1,0 +1,960 @@
+[
+ {
+  "id": "bacteria",
+  "base": "bacteria",
+  "lists": [
+   "oxford3000",
+   "science",
+   "healthcare",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "science"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Bacteria are very small living things; some cause illness and many are useful. Bacterial is the adjective: caused by bacteria or connected with bacteria. Antibacterial describes something, such as a soap or a spray, that kills bacteria or stops them from growing.",
+  "root": {
+   "form": "bakterion",
+   "origin": "Greek",
+   "meaning": "a small stick: under a microscope many bacteria look like tiny rods"
+  },
+  "usage": {
+   "basic": "Wash your hands, because tiny living things on them can make you sick.",
+   "improved": "Wash your hands, because bacteria on them can make you sick.",
+   "target": "bacteria",
+   "why": "\"Bacteria\" is the exact name for these tiny living things. It is more accurate than \"tiny living things\" and sounds more adult than \"germs\".",
+   "avoid": "Do not use \"bacteria\" for every illness. A cold and the flu are caused by viruses, not bacteria, so \"I caught a bacteria\" is wrong in meaning as well as in grammar. With small children, \"germs\" is the friendlier word."
+  },
+  "related": [
+   {
+    "word": "virus",
+    "note": "A different and even smaller thing that causes illnesses such as colds and the flu. Antibiotics work against bacteria, not against viruses."
+   },
+   {
+    "word": "germ",
+    "note": "The informal, everyday word for any tiny living thing that can make you ill, including both bacteria and viruses."
+   },
+   {
+    "word": "infection",
+    "note": "An illness that begins when harmful bacteria or viruses enter the body and grow there."
+   },
+   {
+    "word": "antibiotic",
+    "note": "A medicine that a doctor gives to kill bacteria inside the body."
+   }
+  ],
+  "members": [
+   {
+    "word": "bacteria",
+    "pos": "noun",
+    "role": "base",
+    "def": "Very small living things that can be seen only with a microscope. Some cause illness, but many are harmless or useful.",
+    "bn": "ব্যাকটেরিয়া; জীবাণু",
+    "ipa": "/bækˈtɪriə/",
+    "say": "bak-TEER-ee-uh",
+    "ex": {
+     "everyday": "Cook the chicken well, because heat kills the bacteria in raw meat.",
+     "professional": "The laboratory tested the water and found harmful bacteria in two samples.",
+     "speaking": "I always wash fruit before I eat it, because I worry about bacteria from the market.",
+     "writing": "Not all bacteria are dangerous; many of them help the body to break down food."
+    },
+    "syn": [
+     "germs",
+     "microbes"
+    ],
+    "ant": [],
+    "col": [
+     "harmful bacteria",
+     "kill bacteria",
+     "bacteria grow",
+     "bacteria spread",
+     "good bacteria",
+     "the growth of bacteria"
+    ],
+    "grammar": "Plural noun: bacteria are, these bacteria, many bacteria. The singular is bacterium (one bacterium), used mostly in science. In careful writing use a plural verb: \"The bacteria are spreading.\"",
+    "mistakes": "Do not write \"a bacteria\" or \"bacterias\"; bacteria is already plural. In casual speech you may hear \"this bacteria is\", but in exams and formal writing use \"these bacteria are\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "The ending -a is plural here, as in data and media: one bacterium, many bacteria. Picture a crowd, because bacteria never come alone.",
+    "formation": "From Greek bakterion (a small stick), through scientific Latin. Bacteria is the plural form; the singular is bacterium.",
+    "affixes": [],
+    "forms": [
+     "bacterium"
+    ]
+   },
+   {
+    "word": "bacterial",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Caused by bacteria or connected with bacteria.",
+    "bn": "ব্যাকটেরিয়াঘটিত; ব্যাকটেরিয়াজনিত",
+    "ipa": "/bækˈtɪriəl/",
+    "say": "bak-TEER-ee-ul",
+    "ex": {
+     "everyday": "The doctor said my sore throat was bacterial, so she gave me antibiotics.",
+     "professional": "The patient is being treated for a bacterial infection of the lung.",
+     "speaking": "I learned that antibiotics only help with bacterial illnesses, so I do not ask for them when I have a cold.",
+     "writing": "Clean drinking water greatly reduces the spread of bacterial diseases."
+    },
+    "syn": [],
+    "ant": [
+     "viral"
+    ],
+    "col": [
+     "a bacterial infection",
+     "a bacterial disease",
+     "bacterial growth",
+     "bacterial cells",
+     "bacterial contamination"
+    ],
+    "grammar": "Adjective, almost always before a noun: a bacterial infection. It names a type, so do not use \"very\" or \"more\" with it.",
+    "mistakes": "In formal writing do not use the noun as the adjective: write \"a bacterial infection\", not \"a bacteria infection\". And do not confuse bacterial with viral: a viral illness comes from a virus.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-al means \"connected with\": nation → national, bacteria → bacterial. A bacterial infection is an infection that comes from bacteria.",
+    "formation": "bacteria (noun) + -al → bacterial (adjective). The final a of bacteria joins with the ending, so there is only one a.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "antibacterial",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Able to kill bacteria or to stop them from growing.",
+    "bn": "ব্যাকটেরিয়ানাশক; জীবাণুনাশক",
+    "ipa": "/ˌæntibækˈtɪriəl/",
+    "say": "an-tee-bak-TEER-ee-ul",
+    "ex": {
+     "everyday": "We keep a bottle of antibacterial hand gel by the front door.",
+     "professional": "Staff must clean the tables with an antibacterial spray after every customer.",
+     "speaking": "I carry antibacterial wipes in my bag when I travel, because public toilets are not always clean.",
+     "writing": "Antibacterial products are useful in hospitals, but ordinary soap is enough for most homes."
+    },
+    "syn": [
+     "germ-killing"
+    ],
+    "ant": [],
+    "col": [
+     "antibacterial soap",
+     "antibacterial spray",
+     "antibacterial wipes",
+     "antibacterial hand gel",
+     "antibacterial cream"
+    ],
+    "grammar": "Adjective, usually before a noun: antibacterial soap. It is written as one word, without a hyphen.",
+    "mistakes": "Antibacterial is not the everyday word for a medicine. The medicine that a doctor gives you for an infection is an \"antibiotic\"; antibacterial usually describes soap, sprays and creams. Say \"The doctor gave me antibiotics\", not \"The doctor gave me antibacterial\".",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "anti- means \"against\": antibacterial soap fights against bacteria.",
+    "formation": "anti- (against) + bacterial (adjective) → antibacterial (adjective).",
+    "affixes": [
+     "anti-",
+     "-al"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "ache",
+  "base": "ache",
+  "lists": [
+   "everyday",
+   "healthcare"
+  ],
+  "topics": [
+   "healthcare"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Ache (verb) is what a part of the body does when it hurts with a dull, steady pain. Ache (noun) is that pain. Achy is the informal adjective for a body that hurts a little all over. A stomachache is a pain in the stomach, and a backache is a pain in the back. Headache and toothache are built in the same way.",
+  "root": {
+   "form": "acan",
+   "origin": "Old English",
+   "meaning": "to hurt, to be in pain"
+  },
+  "usage": {
+   "basic": "My legs had pain all night after the long walk.",
+   "improved": "My legs ached all night after the long walk.",
+   "target": "ached",
+   "why": "\"Ache\" tells the listener the kind of pain: dull and steady, not sharp or sudden. It is also more natural than \"have pain\" for tired muscles.",
+   "avoid": "Do not use \"ache\" for a sharp, sudden pain such as a cut, a burn or a broken bone; say \"hurt\" or \"a sharp pain\". \"My finger aches\" just after a knife cut sounds wrong."
+  },
+  "related": [
+   {
+    "word": "pain",
+    "note": "The general word for any feeling of hurting, strong or weak, sharp or dull. An ache is one kind of pain."
+   },
+   {
+    "word": "hurt",
+    "note": "The most common verb: \"My knee hurts.\" It fits any pain; ache is only for a dull pain that continues."
+   },
+   {
+    "word": "sore",
+    "note": "An adjective for a part of the body that is painful when you touch or use it: a sore throat, sore muscles."
+   },
+   {
+    "word": "headache",
+    "note": "A pain in the head. It is built like stomachache and backache: the place + ache."
+   }
+  ],
+  "members": [
+   {
+    "word": "ache",
+    "pos": "verb",
+    "role": "base",
+    "def": "To hurt with a dull, steady pain that continues for some time.",
+    "bn": "ব্যথা করা; টনটন করা",
+    "ipa": "/eɪk/",
+    "say": "AYK",
+    "ex": {
+     "everyday": "My feet ache after standing in the kitchen all day.",
+     "professional": "Tell the nurse if your arm still aches a day after the vaccine.",
+     "speaking": "After my first day at the gym, my whole body ached and I could hardly climb the stairs.",
+     "writing": "Office workers whose backs ache every evening may need better chairs rather than more medicine."
+    },
+    "syn": [
+     "hurt",
+     "throb"
+    ],
+    "ant": [],
+    "col": [
+     "my head aches",
+     "legs ache",
+     "muscles ache",
+     "ache all over",
+     "ache badly"
+    ],
+    "grammar": "Intransitive verb: the part of the body is the subject. My back aches; my legs are aching. Do not put an object after it. \"I ache all over\" means that the whole body hurts.",
+    "mistakes": "Pronunciation: ache rhymes with \"make\"; the ch sounds like k, never like the ch in \"teach\". Grammar: say \"My head aches\" or \"I have a headache\", not \"I am aching my head\".",
+    "cefr": "B1",
+    "senses": [
+     {
+      "id": "ache|verb#2",
+      "def": "To want something very much, with a sad feeling.",
+      "bn": "(কোনো কিছুর জন্য) মন কাঁদা; ব্যাকুল হওয়া",
+      "ex": "After a year abroad, she ached to see her family again."
+     }
+    ],
+    "freq": "medium",
+    "memory": "ACHE rhymes with MAKE and TAKE: long walks MAKE my legs ACHE.",
+    "formation": "A simple base word from Old English acan (to hurt). The same form is used as a noun: an ache.",
+    "affixes": [],
+    "forms": [
+     "aches",
+     "ached",
+     "aching"
+    ]
+   },
+   {
+    "word": "ache",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A dull, steady pain in a part of the body.",
+    "bn": "একটানা মৃদু ব্যথা; ব্যথা",
+    "ipa": "/eɪk/",
+    "say": "AYK",
+    "ex": {
+     "everyday": "I woke up with an ache in my neck after sleeping on the sofa.",
+     "professional": "The patient reports a dull ache in the lower back that gets worse at night.",
+     "speaking": "At my age I have a few aches and pains, but I still walk to the market every morning.",
+     "writing": "Many of the aches that adults complain about are linked to long hours of sitting."
+    },
+    "syn": [
+     "pain",
+     "soreness"
+    ],
+    "ant": [],
+    "col": [
+     "a dull ache",
+     "aches and pains",
+     "an ache in my shoulder",
+     "muscle aches",
+     "a constant ache"
+    ],
+    "grammar": "Countable noun: an ache, aches. An ache in a part of the body. The fixed phrase \"aches and pains\" means many small pains. Ache also forms compounds with the place of the pain: headache, toothache, stomachache, backache.",
+    "mistakes": "Say \"an ache in my leg\", not \"an ache on my leg\". For a sudden or very strong pain use \"pain\", not \"ache\": \"a sharp pain in my chest\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "An ache is a quiet pain that stays: not a shout, but a long, low hum.",
+    "formation": "ache (verb) → ache (noun), with no change in form.",
+    "affixes": [],
+    "forms": [
+     "aches"
+    ]
+   },
+   {
+    "word": "achy",
+    "alt": [
+     "achey"
+    ],
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Feeling a dull pain, often in many parts of the body at once.",
+    "bn": "ব্যথা-ব্যথা; গা ম্যাজম্যাজ করা",
+    "ipa": "/ˈeɪki/",
+    "say": "AY-kee",
+    "ex": {
+     "everyday": "I feel tired and achy today, so I think I am getting a cold.",
+     "professional": "Some people feel achy for a day or two after the vaccine, and this usually passes without treatment.",
+     "speaking": "When I have a fever, my whole body feels achy and I just want to stay in bed.",
+     "writing": "A person who feels achy and feverish should rest at home and not go to work."
+    },
+    "syn": [
+     "sore",
+     "aching"
+    ],
+    "ant": [],
+    "col": [
+     "feel achy",
+     "tired and achy",
+     "achy muscles",
+     "achy joints",
+     "achy all over"
+    ],
+    "grammar": "Adjective, informal. Usually after feel or be: I feel achy. It can also come before a noun: achy legs. In formal writing \"aching\" is more usual: aching muscles.",
+    "mistakes": "Achy is informal, so do not use it in a medical report or an academic essay; write \"aching\" or \"painful\". Spelling: the usual form drops the e of ache (achy); the spelling \"achey\" is also seen.",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "ache + y, like sleep → sleepy. Sleepy means wanting sleep; achy means full of small aches.",
+    "formation": "ache (noun) + -y → achy (adjective). The final e of ache is dropped.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": []
+   },
+   {
+    "word": "stomachache",
+    "alt": [
+     "stomach ache"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "A pain in the stomach or belly.",
+    "bn": "পেটব্যথা; পেটের ব্যথা",
+    "ipa": "/ˈstʌməkeɪk/",
+    "say": "STUM-uk-ayk",
+    "ex": {
+     "everyday": "He ate too many sweets at the party and went home with a stomachache.",
+     "professional": "Parents should call the clinic if a child's stomachache lasts longer than a day.",
+     "speaking": "I get a stomachache before every big exam, even when I have studied well.",
+     "writing": "A stomachache that returns after every meal may be a sign that a person cannot digest certain foods."
+    },
+    "syn": [
+     "tummy ache",
+     "bellyache"
+    ],
+    "ant": [],
+    "col": [
+     "have a stomachache",
+     "get a stomachache",
+     "a bad stomachache",
+     "a terrible stomachache",
+     "complain of a stomachache"
+    ],
+    "grammar": "Countable noun in American English: I have a stomachache. American English writes it as one word; British English usually writes \"stomach ache\" and sometimes leaves out \"a\".",
+    "mistakes": "Use \"have\": \"I have a stomachache\", not \"I am stomachache\" or \"My stomach is aching me\". Pronunciation: the ch in stomach and the ch in ache are both said as k.",
+    "cefr": "A2",
+    "freq": "medium",
+    "memory": "stomach + ache: the place and the pain in one word. Head + ache, tooth + ache and back + ache work in the same way.",
+    "formation": "stomach (noun) + ache (noun) → stomachache (noun). A compound: the first part names the place of the pain.",
+    "affixes": [],
+    "forms": [
+     "stomachaches"
+    ]
+   },
+   {
+    "word": "backache",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A pain in the back, often one that lasts a long time.",
+    "bn": "পিঠব্যথা; কোমরব্যথা",
+    "ipa": "/ˈbækeɪk/",
+    "say": "BAK-ayk",
+    "ex": {
+     "everyday": "Carrying the heavy boxes upstairs gave me a backache.",
+     "professional": "Several drivers complained of backache, so the manager ordered better seats for the trucks.",
+     "speaking": "I get a backache if I sit at my desk for hours without a break, so now I stand up every thirty minutes.",
+     "writing": "Employers can reduce backache among their workers by providing chairs that support the body properly."
+    },
+    "syn": [
+     "back pain"
+    ],
+    "ant": [],
+    "col": [
+     "have a backache",
+     "suffer from backache",
+     "a bad backache",
+     "cause backache",
+     "relieve backache"
+    ],
+    "grammar": "Countable in American English (I have a backache); often uncountable in British English (I have backache). It is written as one word.",
+    "mistakes": "A backache is a pain, not an injury. If you fell and damaged your back, say \"I hurt my back\" or \"I have a back injury\". Pronunciation: the ch is a k sound, BAK-ayk.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "back + ache. Bad chairs and heavy bags bring a backache.",
+    "formation": "back (noun) + ache (noun) → backache (noun). A compound: the first part names the place of the pain.",
+    "affixes": [],
+    "forms": [
+     "backaches"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wound",
+  "base": "wound",
+  "lists": [
+   "oxford3000",
+   "healthcare",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "crime"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A wound (noun) is an injury in which the skin or flesh is cut or broken, especially by a weapon. To wound (verb) is to injure someone in this way. Wounded is the adjective for a person or an animal that has been injured like this, and it can also describe hurt feelings.",
+  "root": {
+   "form": "wund",
+   "origin": "Old English",
+   "meaning": "an injury, a cut in the body"
+  },
+  "usage": {
+   "basic": "The nurse cleaned the cut place on his leg and covered it.",
+   "improved": "The nurse cleaned the wound on his leg and covered it.",
+   "target": "wound",
+   "why": "\"Wound\" is the exact word for a place where the skin or flesh has been cut or broken. Nurses and doctors use it, and it covers cuts, bites and injuries from weapons.",
+   "avoid": "Do not use \"wound\" for an injury where nothing is cut, such as a broken arm or a twisted ankle; say \"injury\". People are \"injured\" in a car crash, but \"wounded\" by a knife, a gun or a bomb."
+  },
+  "related": [
+   {
+    "word": "injury",
+    "note": "The general word for any harm to the body, including broken bones and damage from accidents. Every wound is an injury, but not every injury is a wound."
+   },
+   {
+    "word": "scar",
+    "note": "The mark that stays on the skin after a wound has closed."
+   },
+   {
+    "word": "bandage",
+    "note": "A long piece of cloth that is tied around a wound to protect it."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "wind",
+    "note": "To turn or twist something around. Its past form is also spelled \"wound\", but it is a different word with a different sound: \"She wound the rope around the post\" is said WOWND, to rhyme with \"found\". The injury is said WOOND."
+   }
+  ],
+  "members": [
+   {
+    "word": "wound",
+    "pos": "noun",
+    "role": "base",
+    "def": "An injury to the body in which the skin or flesh is cut, torn or broken.",
+    "bn": "ক্ষত; জখম",
+    "ipa": "/wuːnd/",
+    "say": "WOOND",
+    "ex": {
+     "everyday": "Wash the wound with clean water before you put a bandage on it.",
+     "professional": "The nurse changes the dressing on the wound every morning.",
+     "speaking": "I fell off my bicycle as a child, and the wound on my knee took weeks to close.",
+     "writing": "Even a small wound can become dangerous if it is not kept clean."
+    },
+    "syn": [
+     "injury",
+     "cut"
+    ],
+    "ant": [],
+    "col": [
+     "a deep wound",
+     "clean a wound",
+     "dress a wound",
+     "a wound heals",
+     "a knife wound",
+     "a head wound"
+    ],
+    "grammar": "Countable noun: a wound, wounds. A wound in or on a part of the body; in formal reports, a wound to the head or chest. A noun before it names the cause or the place: a knife wound, a leg wound.",
+    "mistakes": "Pronunciation: this word is WOOND, with the vowel of \"moon\". The same spelling said as WOWND is a different word, the past form of \"wind\" (to turn). Also, do not call a broken bone a wound; it is an injury.",
+    "cefr": "B1",
+    "senses": [
+     {
+      "id": "wound|noun#2",
+      "def": "A feeling of deep hurt that is caused by what someone said or did.",
+      "bn": "মনের ক্ষত; মানসিক আঘাত",
+      "ex": "Her unkind words left a wound that he remembered for years."
+     }
+    ],
+    "freq": "medium",
+    "memory": "WOUND has the OO sound of MOON and SPOON. Picture a nurse saying \"Ooh!\" when she sees the wound.",
+    "formation": "A simple base word from Old English wund (an injury). The same form is used as a verb: to wound.",
+    "affixes": [],
+    "forms": [
+     "wounds"
+    ]
+   },
+   {
+    "word": "wound",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To injure a person or an animal by cutting or breaking the skin, especially with a weapon; also, to hurt someone's feelings deeply.",
+    "bn": "আহত করা; জখম করা",
+    "ipa": "/wuːnd/",
+    "say": "WOOND",
+    "ex": {
+     "everyday": "The hunter only wounded the deer, and it ran back into the forest.",
+     "professional": "Two guards were wounded when armed men broke into the building.",
+     "speaking": "My friend's joke about my cooking really wounded me, although I laughed at the time.",
+     "writing": "Wars kill and wound ordinary people who have no part in the fighting."
+    },
+    "syn": [
+     "injure",
+     "hurt"
+    ],
+    "ant": [
+     "heal"
+    ],
+    "col": [
+     "badly wounded",
+     "seriously wounded",
+     "wounded in the leg",
+     "be wounded in battle",
+     "wound someone's pride"
+    ],
+    "grammar": "Transitive verb, very often passive: He was wounded in the leg. Use \"in\" for the part of the body and \"by\" for the weapon: wounded by a bullet. The past form is the regular wounded.",
+    "mistakes": "Use \"wound\" for weapons and fighting, and \"injure\" for accidents. \"Three people were wounded in the bus crash\" sounds odd; say \"Three people were injured in the bus crash\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Both begin with W: a Weapon Wounds. An accident injures.",
+    "formation": "wound (noun) → wound (verb), with no change in form.",
+    "affixes": [],
+    "forms": [
+     "wounds",
+     "wounded",
+     "wounding"
+    ]
+   },
+   {
+    "word": "wounded",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Injured by a weapon, for example in a fight or a war; also, feeling deeply hurt by what someone said or did.",
+    "bn": "আহত; জখম",
+    "ipa": "/ˈwuːndɪd/",
+    "say": "WOON-did",
+    "ex": {
+     "everyday": "The children found a wounded bird in the garden and looked after it.",
+     "professional": "Helicopters carried the wounded soldiers to a hospital far from the fighting.",
+     "speaking": "I felt a little wounded when my best friend forgot my birthday.",
+     "writing": "After any attack, the first duty of the authorities is to treat the wounded quickly."
+    },
+    "syn": [
+     "injured",
+     "hurt"
+    ],
+    "ant": [
+     "unhurt",
+     "unharmed"
+    ],
+    "col": [
+     "a wounded soldier",
+     "a wounded animal",
+     "badly wounded",
+     "the wounded",
+     "wounded pride"
+    ],
+    "grammar": "Adjective: before a noun (a wounded man) or after be (he is badly wounded). \"The wounded\", with \"the\" and a plural verb, means wounded people as a group: The wounded were taken to hospital.",
+    "mistakes": "\"The wounded\" is already plural, so do not add -s: say \"The wounded were helped\", not \"The woundeds were helped\". For the victims of an accident, say \"the injured\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "wound + ed: a wounded soldier is a soldier with a wound. Wounded pride is pride that has been cut.",
+    "formation": "wound (verb) + -ed → wounded (adjective). It began as the past participle of the verb and is now a common adjective in its own right.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "skin",
+  "base": "skin",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "healthcare"
+  ],
+  "topics": [
+   "healthcare",
+   "science"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Skin is the outer covering of a person, an animal or a fruit. Skinny is an informal adjective for a person who is very thin. Skincare is the care of your skin and the products used for it. Skinless describes meat or fish with the skin taken off.",
+  "root": {
+   "form": "skinn",
+   "origin": "Old Norse",
+   "meaning": "the hide of an animal"
+  },
+  "usage": {
+   "basic": "The summer sun can burn the outside of your body in less than an hour.",
+   "improved": "The summer sun can burn your skin in less than an hour.",
+   "target": "skin",
+   "why": "\"Skin\" is the simple, exact name for the outer covering of the body. Clear body words make health advice easy to follow.",
+   "avoid": "Do not use \"skin\" for the cover of every fruit: an orange and a lemon have \"peel\", and nuts have \"shells\". Be careful with \"skinny\" too: calling a person skinny can sound rude, and \"slim\" is the kind word."
+  },
+  "related": [
+   {
+    "word": "slim",
+    "note": "Thin in an attractive, healthy way. It is the polite word; skinny suggests too thin."
+   },
+   {
+    "word": "thin",
+    "note": "The neutral word for a person or thing that is not thick or fat. Skinny is stronger and less polite."
+   },
+   {
+    "word": "peel",
+    "note": "The thick outer covering of fruit such as oranges and lemons. For apples, bananas and potatoes, both skin and peel are used."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "skim",
+    "note": "To read something quickly, or to take something off the top of a liquid. It ends in m, and it has nothing to do with skin."
+   }
+  ],
+  "members": [
+   {
+    "word": "skin",
+    "pos": "noun",
+    "role": "base",
+    "def": "The outer covering of the body of a person or an animal; also the outer covering of some fruits and vegetables.",
+    "bn": "ত্বক; চামড়া; (ফলের) খোসা",
+    "ipa": "/skɪn/",
+    "say": "SKIN",
+    "ex": {
+     "everyday": "This soap is too strong for me, and it makes my skin dry.",
+     "professional": "The doctor examined the red patch on the patient's skin and asked how long it had been there.",
+     "speaking": "I have quite sensitive skin, so I always use sun cream when I go out in summer.",
+     "writing": "The skin protects the body from heat, cold and infection, so it deserves proper care."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "dry skin",
+     "sensitive skin",
+     "smooth skin",
+     "skin color",
+     "a skin disease",
+     "banana skin"
+    ],
+    "grammar": "Usually uncountable when it means the covering of the human body: dry skin, my skin. Countable for the hides of animals and the coverings of fruit and vegetables: animal skins, potato skins. Often used before another noun: skin cream, skin problems.",
+    "mistakes": "Do not use the plural for one person's body: say \"My skin is dry\", not \"My skins are dry\". For oranges and lemons use \"peel\", not \"skin\"; for bananas, apples and potatoes \"skin\" is fine.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Your SKIN is what you are IN: the thin coat that covers all of you.",
+    "formation": "A simple base word. It came into English from Old Norse skinn.",
+    "affixes": [],
+    "forms": [
+     "skins"
+    ]
+   },
+   {
+    "word": "skinny",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very thin, often in a way that does not look healthy or attractive. Informal.",
+    "bn": "রোগা-পাতলা; হাড্ডিসার",
+    "ipa": "/ˈskɪni/",
+    "say": "SKIN-ee",
+    "ex": {
+     "everyday": "The stray cat was skinny and hungry, so we gave it some fish.",
+     "professional": "The nurse was worried because the boy looked skinny for his age and was not eating well.",
+     "speaking": "I was a skinny child, and my grandmother always tried to make me eat more rice.",
+     "writing": "Magazines that show only skinny models may make young readers unhappy with their own bodies."
+    },
+    "syn": [
+     "thin",
+     "bony",
+     "scrawny"
+    ],
+    "ant": [
+     "fat",
+     "plump"
+    ],
+    "col": [
+     "a skinny child",
+     "skinny legs",
+     "skinny arms",
+     "tall and skinny",
+     "skinny jeans"
+    ],
+    "grammar": "Adjective, informal. Before a noun (a skinny boy) or after be, look and get (He looks skinny). Comparative skinnier, superlative skinniest.",
+    "mistakes": "Skinny is not a polite word for \"thin\". To say something kind, use \"slim\" or \"slender\": \"You look slim in that dress\", not \"You look skinny in that dress\". In formal writing about health, write \"underweight\" or \"very thin\".",
+    "cefr": "B1",
+    "senses": [
+     {
+      "id": "skinny|adjective#2",
+      "def": "(Of clothes) fitting the body very tightly.",
+      "bn": "আঁটসাঁট (পোশাক)",
+      "ex": "She wore skinny jeans and a loose white shirt."
+     }
+    ],
+    "freq": "medium",
+    "memory": "A skinny person seems to be only SKIN and bones, with nothing in between.",
+    "formation": "skin (noun) + -y → skinny (adjective). The n is doubled.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "skinnier",
+     "skinniest"
+    ]
+   },
+   {
+    "word": "skincare",
+    "alt": [
+     "skin care"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "The things you do and the products you use to keep your skin clean and healthy.",
+    "bn": "ত্বকের যত্ন; ত্বক পরিচর্যা",
+    "ipa": "/ˈskɪnker/",
+    "say": "SKIN-kair",
+    "ex": {
+     "everyday": "My sister spends more money on skincare than on clothes.",
+     "professional": "The company plans to sell a new range of skincare products for men.",
+     "speaking": "My skincare is very simple: I wash my face and use sun cream, and that is all.",
+     "writing": "Advertisements for skincare often promise results that no cream can really deliver."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "skincare products",
+     "a skincare routine",
+     "a skincare brand",
+     "skincare advice",
+     "daily skincare"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Very often used before another noun: skincare products, a skincare routine. It is also written as two words: skin care.",
+    "mistakes": "Do not say \"a skincare\" or \"skincares\". When you mean a cream or a lotion, say \"a skincare product\": \"I bought two skincare products\", not \"I bought two skincares\".",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "skin + care = caring for your skin. Hair + care gives haircare, and health + care gives healthcare.",
+    "formation": "skin (noun) + care (noun) → skincare (noun). A compound, written as one word or as two (skin care). It names both the habit of looking after the skin and the products made for it.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "skinless",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "(Of meat or fish) with the skin removed.",
+    "bn": "চামড়া ছাড়ানো; চামড়াবিহীন",
+    "ipa": "/ˈskɪnləs/",
+    "say": "SKIN-lus",
+    "ex": {
+     "everyday": "I bought skinless chicken because it cooks faster in a curry.",
+     "professional": "The restaurant orders skinless fish fillets from a supplier at the port.",
+     "speaking": "I usually cook with skinless chicken, because my family does not like the fat under the skin.",
+     "writing": "People who wish to eat less fat can choose skinless chicken and cook it without much oil."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "skinless chicken",
+     "skinless chicken breast",
+     "skinless fish fillets",
+     "boneless and skinless"
+    ],
+    "grammar": "Adjective, almost always before a noun and almost always about food: skinless chicken. It names a type, so do not use \"very\" with it. It is often paired with boneless: boneless, skinless chicken thighs.",
+    "mistakes": "Skinless is not used for fruit and vegetables: say \"peeled potatoes\", not \"skinless potatoes\". It also does not mean \"thin\": the word for a very thin person is skinny, not skinless.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-less means \"without\": sugarless tea has no sugar, and skinless chicken has no skin.",
+    "formation": "skin (noun) + -less (without) → skinless (adjective).",
+    "affixes": [
+     "-less"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "heal",
+  "base": "heal",
+  "lists": [
+   "oxford3000",
+   "healthcare",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "healthcare",
+   "psychology"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Heal is the action: a wound or a hurt person becomes healthy again, or someone makes them healthy. A healer is a person who heals people, especially by traditional or religious methods, or a thing that heals, such as time. Healing is the adjective for something that helps a person or a wound to get better.",
+  "root": {
+   "form": "hǣlan",
+   "origin": "Old English",
+   "meaning": "to make whole or sound; it is an old relative of the words whole and health"
+  },
+  "usage": {
+   "basic": "The cut on my hand got better in about a week.",
+   "improved": "The cut on my hand healed in about a week.",
+   "target": "healed",
+   "why": "\"Heal\" is the exact verb for a cut, a wound or a broken bone that closes and becomes healthy again. \"Get better\" is more general.",
+   "avoid": "Do not use \"heal\" for an illness or for what a medicine does to a disease. A doctor \"cures\" a disease or \"treats\" a patient, and a person \"recovers from\" the flu. \"The tablets healed my fever\" sounds wrong."
+  },
+  "related": [
+   {
+    "word": "cure",
+    "note": "To make an illness go away completely. You cure a disease or a patient; a wound heals."
+   },
+   {
+    "word": "recover",
+    "note": "To become well again after an illness or an operation: \"She recovered from the flu.\" It is about the whole person, not one wound."
+   },
+   {
+    "word": "health",
+    "note": "The condition of the body and mind. It is an old relative of heal, but it has its own family (healthy, unhealthy)."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "heel",
+    "note": "The back part of the foot, or the raised part under the back of a shoe. It sounds exactly the same as heal, but the spelling and meaning are different."
+   }
+  ],
+  "members": [
+   {
+    "word": "heal",
+    "pos": "verb",
+    "role": "base",
+    "def": "To become healthy again after an injury, or to make a wound or a person healthy again.",
+    "bn": "সেরে ওঠা; (ক্ষত) শুকানো; সারিয়ে তোলা",
+    "ipa": "/hiːl/",
+    "say": "HEEL",
+    "ex": {
+     "everyday": "Keep the cut dry and it will heal in a few days.",
+     "professional": "The surgeon said the bone was healing well and the cast could come off next month.",
+     "speaking": "I broke my wrist last year, and it took almost three months to heal completely.",
+     "writing": "Communities that have lived through violence need time and support to heal."
+    },
+    "syn": [
+     "mend",
+     "recover"
+    ],
+    "ant": [
+     "hurt",
+     "injure"
+    ],
+    "col": [
+     "heal quickly",
+     "heal completely",
+     "heal a wound",
+     "the cut healed",
+     "time heals",
+     "heal slowly"
+    ],
+    "grammar": "Mostly intransitive: The wound heals; the cut healed up. Also transitive: This cream helps to heal burns. The -ing form is used as an uncountable noun for the process: Healing takes time.",
+    "mistakes": "Do not use heal for diseases. Say \"The medicine cured the infection\" and \"I recovered from the flu\", not \"The medicine healed the infection\" or \"I healed from the flu\". Spelling: heal (get better) is not heel (the back of the foot).",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "HEAL and HEALTH begin with the same four letters: when a wound heals, health comes back.",
+    "formation": "A simple base word from Old English hǣlan (to make whole). Heal is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "heals",
+     "healed",
+     "healing"
+    ]
+   },
+   {
+    "word": "healer",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who tries to make sick people well, especially by traditional or religious methods; also a thing that makes pain or sadness go away.",
+    "bn": "নিরাময়কারী; আরোগ্যদাতা",
+    "ipa": "/ˈhiːlər/",
+    "say": "HEE-lur",
+    "ex": {
+     "everyday": "People in the village still visit the old healer when they have a fever.",
+     "professional": "The health project trains local healers to send seriously ill patients to the clinic.",
+     "speaking": "I believe time is a great healer, because sad memories hurt less every year.",
+     "writing": "In some rural areas, traditional healers are easier to reach than trained doctors."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a traditional healer",
+     "a faith healer",
+     "a village healer",
+     "a spiritual healer",
+     "a great healer"
+    ],
+    "grammar": "Countable noun: a healer, healers. Usually with an adjective that tells the kind: a traditional healer, a faith healer. The saying \"Time is a great healer\" means that pain grows smaller as time passes.",
+    "mistakes": "In ordinary English, do not call a doctor or a nurse a healer; say \"doctor\", \"nurse\" or \"health worker\". Healer suggests traditional, religious or natural methods, not hospital medicine.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "heal + er = a person who heals, like teach → teacher. Time is the healer that never sends a bill.",
+    "formation": "heal (verb) + -er → healer (noun, a person or thing that heals).",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "healers"
+    ]
+   },
+   {
+    "word": "healing",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Helping a wound or a person to get better; making someone feel well or calm again.",
+    "bn": "আরোগ্যদায়ক; উপশমকারী",
+    "ipa": "/ˈhiːlɪŋ/",
+    "say": "HEE-ling",
+    "ex": {
+     "everyday": "My grandmother puts a healing cream on small burns and cuts.",
+     "professional": "The hotel advertises the healing waters of its hot springs to visitors.",
+     "speaking": "For me, a quiet walk by the river has a healing effect after a stressful week.",
+     "writing": "Many people believe in the healing power of nature, and parks give city residents a place to rest."
+    },
+    "syn": [
+     "soothing"
+    ],
+    "ant": [
+     "harmful"
+    ],
+    "col": [
+     "healing power",
+     "a healing effect",
+     "healing hands",
+     "a healing cream",
+     "healing herbs",
+     "a healing touch"
+    ],
+    "grammar": "Adjective, almost always before a noun: healing power, a healing touch. Do not confuse it with the verb form (The wound is healing) or with the uncountable noun (Healing takes time; the healing process).",
+    "mistakes": "Healing does not mean \"healthy\". \"Healthy food\" is food that is good for you; \"healing food\" is food that people believe can help a sick person get better. Say \"I try to eat healthy food\", not \"I try to eat healing food\".",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "heal + ing: a healing cream is a cream that is doing the healing.",
+    "formation": "heal (verb) + -ing → healing (adjective). It is the -ing form of the verb, used as an adjective before a noun.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

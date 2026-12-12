@@ -1,0 +1,863 @@
+[
+ {
+  "id": "audit",
+  "base": "audit",
+  "lists": [
+   "business",
+   "ielts"
+  ],
+  "topics": [
+   "economy",
+   "government"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "An audit is an official, careful check of an organization's accounts, or of how well a system is working. To audit is to carry out this check. An auditor is the person whose job is to do it.",
+  "root": {
+   "form": "auditus",
+   "origin": "Latin",
+   "meaning": "a hearing, from audire (to hear): long ago, accounts were read aloud and the person checking them listened"
+  },
+  "usage": {
+   "basic": "Every year, outside experts carefully and officially check the company's accounts.",
+   "improved": "Every year, outside experts carry out an audit of the company's accounts.",
+   "target": "audit",
+   "why": "\"Audit\" is the exact name for an official, complete check of financial records. One word tells the reader that the check is formal, careful and done by someone with authority.",
+   "avoid": "Do not use \"audit\" for a quick, informal look. \"I audited my shopping list\" sounds strange; say \"I checked my shopping list\"."
+  },
+  "related": [
+   {
+    "word": "inspection",
+    "note": "An official visit to look at a place or thing and check that it meets the rules. An audit usually checks records and numbers; an inspection usually checks a place or an object."
+   },
+   {
+    "word": "accountant",
+    "note": "A person who keeps and prepares financial records. An auditor checks records that other people have prepared."
+   },
+   {
+    "word": "scrutiny",
+    "note": "Very careful examination of something. It is a general word; an audit is one formal kind of scrutiny."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "audition",
+    "note": "A short performance that an actor or singer gives to try to get a part. It comes from the same Latin word for hearing, but it has nothing to do with accounts."
+   },
+   {
+    "word": "audience",
+    "note": "The people who watch or listen to a show, a speech or a film. It is a separate word family."
+   }
+  ],
+  "members": [
+   {
+    "word": "audit",
+    "pos": "noun",
+    "role": "base",
+    "def": "An official, careful check of an organization's financial records, or of how well a system or process is working.",
+    "bn": "নিরীক্ষা; হিসাব নিরীক্ষা",
+    "ipa": "/ˈɔːdɪt/",
+    "say": "AW-dit",
+    "ex": {
+     "everyday": "Our sports club does a small audit of its money at the end of every year.",
+     "professional": "The annual audit found no serious problems in the company's accounts.",
+     "speaking": "At my last job we had an audit every March, and everyone was nervous for about a week.",
+     "writing": "Regular independent audits help to ensure that public money is spent honestly."
+    },
+    "syn": [
+     "inspection",
+     "examination",
+     "review"
+    ],
+    "ant": [],
+    "col": [
+     "carry out an audit",
+     "an annual audit",
+     "an internal audit",
+     "an independent audit",
+     "an audit of the accounts",
+     "an audit report"
+    ],
+    "grammar": "Countable noun. The usual verbs are carry out, conduct or do: carry out an audit. Use \"of\" for the thing that is checked: an audit of the accounts. It is also used for checks that are not about money: a safety audit, an energy audit.",
+    "mistakes": "Learners often write \"an audit on the accounts\" or \"make an audit\". The natural patterns are \"an audit of the accounts\" and \"carry out an audit\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "AUDIt and AUDIo both come from the Latin word for \"hear\". Long ago, accounts were read aloud and the checker listened. An audit is a careful \"hearing\" of the numbers.",
+    "formation": "From Latin auditus (a hearing), from audire (to hear). The noun is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "audits"
+    ]
+   },
+   {
+    "word": "audit",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To check an organization's financial records, or a system or process, officially and carefully.",
+    "bn": "নিরীক্ষা করা; হিসাব পরীক্ষা করা",
+    "ipa": "/ˈɔːdɪt/",
+    "say": "AW-dit",
+    "ex": {
+     "everyday": "My aunt audits the accounts of our village school without taking any payment.",
+     "professional": "An outside firm audits our accounts every year.",
+     "speaking": "I once audited how I spend my time, and I found that I was wasting two hours a day on my phone.",
+     "writing": "Governments should ensure that large public projects are audited by independent bodies."
+    },
+    "syn": [
+     "inspect",
+     "examine",
+     "check"
+    ],
+    "ant": [],
+    "col": [
+     "audit the accounts",
+     "audit a company",
+     "be independently audited",
+     "be audited every year",
+     "audited accounts"
+    ],
+    "grammar": "Transitive verb: audit something. It is very often passive: The accounts are audited every year. The past participle is used before a noun: audited accounts.",
+    "mistakes": "Audit takes a direct object with no preposition. Say \"They audited the accounts\", not \"They audited on the accounts\". Spelling: audited and auditing have one t.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "One word, two jobs, like \"test\": the firm carries out an audit (noun) when it audits (verb) the accounts.",
+    "formation": "audit (noun) → audit (verb), with no change in spelling or pronunciation.",
+    "affixes": [],
+    "forms": [
+     "audits",
+     "audited",
+     "auditing"
+    ],
+    "senses": [
+     {
+      "id": "audit|verb#2",
+      "def": "In American universities: to attend a class for interest, without taking the exams or getting credit for it.",
+      "bn": "পরীক্ষা না দিয়ে শুধু ক্লাসে উপস্থিত থাকা",
+      "ex": "She audited a history class simply because the topic interested her."
+     }
+    ]
+   },
+   {
+    "word": "auditor",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is to check an organization's financial records officially.",
+    "bn": "নিরীক্ষক; হিসাব নিরীক্ষক",
+    "ipa": "/ˈɔːdɪtər/",
+    "say": "AW-dih-tur",
+    "ex": {
+     "everyday": "The auditor asked to see every receipt from the school fair.",
+     "professional": "The auditors raised two concerns about how the stock had been counted.",
+     "speaking": "My sister is an auditor, and she says the job is really about asking good questions, not only about numbers.",
+     "writing": "An independent auditor gives investors confidence that a company's accounts are accurate."
+    },
+    "syn": [
+     "inspector",
+     "examiner"
+    ],
+    "ant": [],
+    "col": [
+     "an external auditor",
+     "an internal auditor",
+     "an independent auditor",
+     "appoint an auditor",
+     "the auditor's report"
+    ],
+    "grammar": "Countable noun for a person. An internal auditor works inside the organization; an external auditor comes from outside it.",
+    "mistakes": "An auditor is not the same as an accountant. The accountant prepares the accounts; the auditor checks them. Spelling: the ending is -or, not -er.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-or marks the person who does the action: visit → visitor, inspect → inspector, audit → auditor.",
+    "formation": "audit (verb) + -or → auditor (noun, a person).",
+    "affixes": [
+     "-or"
+    ],
+    "forms": [
+     "auditors"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fallacy",
+  "base": "fallacy",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "philosophy",
+   "research",
+   "education"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "A fallacy is a false idea that many people believe, or a mistake in reasoning that makes an argument weak. Fallacious is the adjective: based on a false idea or on bad reasoning. Fallaciously is the adverb: in a way that rests on a mistake in reasoning.",
+  "root": {
+   "form": "fallacia",
+   "origin": "Latin",
+   "meaning": "a trick or deception, from fallere (to deceive)"
+  },
+  "usage": {
+   "basic": "Many people think that expensive things are always better, but this idea is wrong.",
+   "improved": "It is a fallacy that expensive things are always better.",
+   "target": "fallacy",
+   "why": "\"Fallacy\" says three things in one word: the idea is false, many people believe it, and it sounds reasonable until you examine it.",
+   "avoid": "Do not use \"fallacy\" for a simple error or a lie. \"I made a fallacy in my homework\" is wrong; say \"I made a mistake\". A fallacy is a false belief or a fault in reasoning."
+  },
+  "related": [
+   {
+    "word": "misconception",
+    "note": "A wrong idea that comes from not understanding something well. It is softer and more common than fallacy."
+   },
+   {
+    "word": "myth",
+    "note": "Something many people believe that is not true. It is the everyday word; fallacy is more formal and often points to bad reasoning."
+   },
+   {
+    "word": "flaw",
+    "note": "A fault or weak point. A flaw in an argument may be a fallacy, but a flaw can also be in a plan, a product or a person's character."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "fallible",
+    "note": "Able to make mistakes. It shares the Latin root, but it is a different word and it describes people: people are fallible, arguments are fallacious."
+   }
+  ],
+  "members": [
+   {
+    "word": "fallacy",
+    "pos": "noun",
+    "role": "base",
+    "def": "A false idea that many people believe is true, or a mistake in reasoning that makes an argument weak.",
+    "bn": "ভ্রান্ত ধারণা; যুক্তির ত্রুটি; হেত্বাভাস",
+    "ipa": "/ˈfæləsi/",
+    "say": "FAL-uh-see",
+    "ex": {
+     "everyday": "It is a fallacy that you must spend a lot of money to eat well.",
+     "professional": "The plan rests on the fallacy that customers always choose the cheapest product.",
+     "speaking": "I think it's a common fallacy that older people can't learn new technology, because my grandfather makes video calls every day.",
+     "writing": "The belief that more homework always produces better students is, in my view, a fallacy."
+    },
+    "syn": [
+     "misconception",
+     "myth",
+     "false belief"
+    ],
+    "ant": [
+     "truth",
+     "fact"
+    ],
+    "col": [
+     "a common fallacy",
+     "a logical fallacy",
+     "a popular fallacy",
+     "it is a fallacy that",
+     "expose a fallacy",
+     "the fallacy of the argument"
+    ],
+    "grammar": "Countable noun. Common patterns: It is a fallacy that + clause; the fallacy of + noun or -ing form. A \"logical fallacy\" is a known type of mistake in reasoning.",
+    "mistakes": "Do not use fallacy for a lie or a simple wrong answer; it is a false belief or a fault in reasoning. Spelling: double l and one c: fallacy, plural fallacies.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A FALLacy is an idea that FALLs down when you test it.",
+    "formation": "From Latin fallacia (a trick), from fallere (to deceive). It is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "fallacies"
+    ]
+   },
+   {
+    "word": "fallacious",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Based on a false idea or on a mistake in reasoning, so that the conclusion cannot be trusted.",
+    "bn": "ভ্রান্ত; ভ্রমাত্মক; ত্রুটিপূর্ণ যুক্তির ওপর দাঁড়ানো",
+    "ipa": "/fəˈleɪʃəs/",
+    "say": "fuh-LAY-shus",
+    "ex": {
+     "everyday": "It is fallacious to think that a team will win today just because it won last week.",
+     "professional": "The sales forecast was built on a fallacious assumption about last year's growth.",
+     "speaking": "I find that argument fallacious, because one bad experience doesn't prove that a whole city is unsafe.",
+     "writing": "It is fallacious to conclude that one event caused another simply because it happened first."
+    },
+    "syn": [
+     "false",
+     "mistaken",
+     "flawed",
+     "unsound"
+    ],
+    "ant": [
+     "sound",
+     "valid"
+    ],
+    "col": [
+     "a fallacious argument",
+     "fallacious reasoning",
+     "a fallacious assumption",
+     "a fallacious belief",
+     "it is fallacious to assume"
+    ],
+    "grammar": "Formal adjective, used before a noun (a fallacious argument) or after \"be\" (the reasoning is fallacious). Common pattern: It is fallacious to + verb. It describes arguments, reasoning and ideas, not people.",
+    "mistakes": "Do not describe a person as fallacious. Say \"His argument is fallacious\", not \"He is fallacious\". Notice that the stress moves: FAL-uh-see, but fuh-LAY-shus.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "mystery → mysterious, fallacy → fallacious: the y becomes i before -ous.",
+    "formation": "fallacy (noun) + -ous → fallacious (adjective); the y changes to i.",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "fallaciously",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is based on a false idea or on a mistake in reasoning.",
+    "bn": "ভ্রান্তভাবে; ভুল যুক্তির ভিত্তিতে",
+    "ipa": "/fəˈleɪʃəsli/",
+    "say": "fuh-LAY-shus-lee",
+    "ex": {
+     "everyday": "My brother fallaciously believes that a coin must land on heads after it has landed on tails five times.",
+     "professional": "The report fallaciously treats a rise in website visits as proof of higher sales.",
+     "speaking": "I think people often fallaciously assume that anything natural must be safe.",
+     "writing": "Supporters of the policy fallaciously equate higher spending with better results."
+    },
+    "syn": [
+     "wrongly",
+     "mistakenly"
+    ],
+    "ant": [
+     "correctly",
+     "soundly"
+    ],
+    "col": [
+     "fallaciously assume",
+     "fallaciously argue",
+     "fallaciously conclude",
+     "fallaciously believe"
+    ],
+    "grammar": "Formal adverb, usually placed before a verb of thinking or arguing: fallaciously assume, fallaciously conclude. It is rare outside formal writing; in speech \"wrongly\" is the natural choice.",
+    "mistakes": "Do not use fallaciously for a simple wrong action. Say \"I took the wrong bus by mistake\", not \"I fallaciously took the wrong bus\". The word is about wrong reasoning.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "fallacious + ly. It goes with thinking verbs: fallaciously assume, fallaciously conclude.",
+    "formation": "fallacious (adjective) + -ly → fallaciously (adverb).",
+    "affixes": [
+     "-ous",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "sample",
+  "base": "sample",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "research",
+   "science",
+   "healthcare"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A sample is a small part or a small number that shows what the whole thing or the whole group is like. To sample is to try a small amount of something, or to choose some members of a large group in order to study them. Sampling is the process of choosing a sample, especially in research.",
+  "root": {
+   "form": "exemplum",
+   "origin": "Latin, through Old French essample",
+   "meaning": "an example: one thing taken out to show what the rest is like"
+  },
+  "usage": {
+   "basic": "The researchers asked a small group of 200 students, who were chosen to show what all the students think.",
+   "improved": "The researchers questioned a sample of 200 students.",
+   "target": "sample",
+   "why": "\"Sample\" already means a small group chosen to stand for a larger one, so the long explanation is not needed.",
+   "avoid": "Do not use \"sample\" when you mean a typical case that explains an idea. \"For sample, many people work from home\" is wrong; say \"For example\"."
+  },
+  "related": [
+   {
+    "word": "example",
+    "note": "It has the same origin, but a different job: an example explains an idea or a rule; a sample is a real piece of the thing itself."
+   },
+   {
+    "word": "specimen",
+    "note": "A sample that is collected for scientific or medical study, such as a specimen of a plant or of blood."
+   },
+   {
+    "word": "population",
+    "note": "In research, the whole group that a sample is taken from. The sample is studied in order to learn about the population."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "simple",
+    "note": "Easy, not complicated. Only one letter is different, so check the spelling: a simple question, but a sample question."
+   }
+  ],
+  "members": [
+   {
+    "word": "sample",
+    "pos": "noun",
+    "role": "base",
+    "def": "A small amount of something, or a small number of people or things from a larger group, that shows what the whole is like.",
+    "bn": "নমুনা",
+    "ipa": "/ˈsæmpəl/",
+    "say": "SAM-pul",
+    "ex": {
+     "everyday": "The shop gave me a free sample of the new tea.",
+     "professional": "Please send us a sample of the fabric before we place the full order.",
+     "speaking": "When I buy perfume, I always ask for a sample first, because the smell changes after an hour.",
+     "writing": "A sample of only twenty people is too small to represent the views of an entire city."
+    },
+    "syn": [
+     "specimen",
+     "example"
+    ],
+    "ant": [],
+    "col": [
+     "a free sample",
+     "a blood sample",
+     "a random sample",
+     "a representative sample",
+     "take a sample",
+     "sample size"
+    ],
+    "grammar": "Countable noun: a sample of + noun (a sample of the water, a sample of 500 adults). It is often used before another noun: sample size, sample questions.",
+    "mistakes": "Do not write \"for sample\" when you introduce a case; the phrase is \"for example\". A sample is a real small part of something, such as a sample of cloth.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "SAMPLE is \"exAMPLE\" with the front cut off, and that is its real history. A sample is a small real example of the whole thing.",
+    "formation": "From Old French essample, from Latin exemplum (example). It is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "samples"
+    ]
+   },
+   {
+    "word": "sample",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To try a small amount of something to see what it is like, or to choose and test some members of a larger group.",
+    "bn": "চেখে দেখা; নমুনা সংগ্রহ করা",
+    "ipa": "/ˈsæmpəl/",
+    "say": "SAM-pul",
+    "ex": {
+     "everyday": "We sampled three kinds of cheese at the market before choosing one.",
+     "professional": "The inspectors sampled the water at ten points along the river.",
+     "speaking": "Whenever I travel, I love sampling the street food, because it tells me a lot about a place.",
+     "writing": "A study that samples only city residents cannot describe the habits of the whole country."
+    },
+    "syn": [
+     "try",
+     "taste",
+     "test"
+    ],
+    "ant": [],
+    "col": [
+     "sample the food",
+     "sample the local dishes",
+     "sample the water",
+     "sample a product",
+     "randomly sampled",
+     "sample the population"
+    ],
+    "grammar": "Transitive verb: sample something. In research it is often passive: Five hundred adults were sampled.",
+    "mistakes": "The verb takes a direct object: \"We sampled the dishes\", not \"We sampled of the dishes\". To sample food is to try a little of it, not to eat a full meal.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Picture a market stall: the seller gives you a sample (noun), and you sample (verb) it before you buy.",
+    "formation": "sample (noun) → sample (verb), with no change in spelling or pronunciation.",
+    "affixes": [],
+    "forms": [
+     "samples",
+     "sampled",
+     "sampling"
+    ]
+   },
+   {
+    "word": "sampling",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The process of choosing a small number of people or things from a larger group, in order to study them and learn about the whole group.",
+    "bn": "নমুনায়ন; নমুনা নির্বাচন",
+    "ipa": "/ˈsæmplɪŋ/",
+    "say": "SAM-pling",
+    "ex": {
+     "everyday": "The teacher checked five notebooks from the pile, and this quick sampling saved her an hour.",
+     "professional": "Random sampling gave the quality team a fair picture of the whole delivery.",
+     "speaking": "In my statistics course, the hardest part was sampling, because choosing the right people is harder than it sounds.",
+     "writing": "Careful sampling is essential if the results of a study are to be applied to the wider population."
+    },
+    "syn": [
+     "selection"
+    ],
+    "ant": [],
+    "col": [
+     "random sampling",
+     "a sampling method",
+     "a sampling technique",
+     "sampling error",
+     "water sampling"
+    ],
+    "grammar": "Usually an uncountable noun, often used before another noun: sampling method, sampling error. \"A sampling of\" (a small selection of) is also heard, mainly in American English.",
+    "mistakes": "In research writing, keep the two nouns apart: the sample is the group that was chosen; sampling is the way it was chosen. Write \"The sample was small\", but \"The sampling was random\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Sampling is like tasting one spoonful to judge a pot of soup: stir first, so that the spoonful is fair.",
+    "formation": "sample (verb) + -ing → sampling (noun, the process); the final e is dropped.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "survey",
+  "base": "survey",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "research",
+   "society",
+   "science"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "A survey is an activity in which many people are asked the same questions to find out what they think or do; it can also be a careful examination and measurement of land or a building. To survey is to ask people these questions, or to look at and measure something carefully. A surveyor is a person whose job is to examine and measure land or buildings.",
+  "root": {
+   "form": "super + videre",
+   "origin": "Latin, through Old French",
+   "meaning": "over + to see: to look over the whole of something"
+  },
+  "usage": {
+   "basic": "The company asked 500 customers the same list of questions to find out what they thought of the service.",
+   "improved": "The company carried out a survey of 500 customers to find out what they thought of the service.",
+   "target": "survey",
+   "why": "\"Carry out a survey\" is the standard phrase for asking many people the same questions in an organized way. It sounds exact and academic.",
+   "avoid": "Do not use \"survey\" when you ask one or two people informally. \"I did a survey of my mother about dinner\" sounds strange; say \"I asked my mother\"."
+  },
+  "related": [
+   {
+    "word": "questionnaire",
+    "note": "The written list of questions itself. A survey is the whole activity; a questionnaire is the tool that it often uses."
+   },
+   {
+    "word": "poll",
+    "note": "A quick survey of public opinion, usually with only a few questions, often about politics or an election."
+   },
+   {
+    "word": "census",
+    "note": "An official count of all the people in a country. A survey asks only some people; a census tries to include everyone."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "surveillance",
+    "note": "Careful watching of a person or place, for example by the police or by cameras. It is not the noun of \"survey\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "survey",
+    "pos": "noun",
+    "role": "base",
+    "def": "An activity in which many people are asked the same questions in order to find out their opinions or habits.",
+    "bn": "জরিপ; সমীক্ষা",
+    "ipa": "/ˈsɜːrveɪ/",
+    "say": "SUR-vay",
+    "ex": {
+     "everyday": "I filled in a short survey about the new bus route.",
+     "professional": "Our customer survey suggests that delivery time matters more to buyers than price.",
+     "speaking": "I once took part in a survey about reading habits, and it made me realize how little I read.",
+     "writing": "Surveys of public opinion can help governments to understand what citizens need most."
+    },
+    "syn": [
+     "poll",
+     "study"
+    ],
+    "ant": [],
+    "col": [
+     "carry out a survey",
+     "conduct a survey",
+     "a survey of students",
+     "an online survey",
+     "survey results",
+     "take part in a survey"
+    ],
+    "grammar": "Countable noun. Verbs: carry out, conduct or do a survey. Use \"of\" for the people asked (a survey of 200 students) and \"on\" or \"about\" for the topic (a survey on eating habits). The noun is stressed on the first syllable.",
+    "mistakes": "Learners often write \"make a survey\". The usual verbs are carry out, conduct and do: \"We carried out a survey.\" Also notice the stress: SUR-vey for the noun.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "sur- (over) + -vey (from a word for \"see\", like \"view\"): a survey gives you a view over a whole group.",
+    "formation": "From Old French, from Latin super (over) + videre (to see). The noun is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "surveys"
+    ],
+    "senses": [
+     {
+      "id": "survey|noun#2",
+      "def": "A careful examination and measurement of an area of land or of a building, often before it is bought or built on.",
+      "bn": "ভূমি জরিপ; ভবন পরিদর্শন",
+      "ex": "The bank asked for a survey of the house before it agreed to the loan."
+     }
+    ]
+   },
+   {
+    "word": "survey",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To ask many people the same questions in order to find out their opinions or habits.",
+    "bn": "জরিপ করা; সমীক্ষা চালানো",
+    "ipa": "/sərˈveɪ/",
+    "say": "sur-VAY",
+    "ex": {
+     "everyday": "The school surveyed parents about the new lunch menu.",
+     "professional": "We surveyed 300 employees to learn why so many people were leaving.",
+     "speaking": "If I surveyed my friends, I'm sure most of them would say they sleep less than seven hours.",
+     "writing": "When residents are surveyed before a project begins, planners can avoid costly mistakes."
+    },
+    "syn": [
+     "poll",
+     "question"
+    ],
+    "ant": [],
+    "col": [
+     "survey customers",
+     "survey the public",
+     "the people surveyed",
+     "those surveyed",
+     "survey the damage",
+     "survey the scene"
+    ],
+    "grammar": "Transitive verb: survey somebody, or survey somebody about something. The past participle often follows the noun: most of the people surveyed. The verb is usually stressed on the second syllable; some American speakers stress the first syllable when they mean asking questions.",
+    "mistakes": "Do not add a preposition before the people: \"We surveyed 200 students\", not \"We surveyed to 200 students\". Spelling: surveyed and surveying keep the y.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "The stress tells them apart: you answer a SUR-vey, and researchers sur-VEY you.",
+    "formation": "The verb survey and the noun survey have the same spelling; the verb is the older word. The stress usually differs: sur-VEY (verb), SUR-vey (noun).",
+    "affixes": [],
+    "forms": [
+     "surveys",
+     "surveyed",
+     "surveying"
+    ],
+    "senses": [
+     {
+      "id": "survey|verb#2",
+      "def": "To look carefully at the whole of something, or to examine and measure land or a building.",
+      "bn": "ভালো করে দেখে নেওয়া; জমি জরিপ করা",
+      "ex": "She stood at the door and surveyed the messy room."
+     }
+    ]
+   },
+   {
+    "word": "surveyor",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is to examine and measure land or buildings and to record the details.",
+    "bn": "জরিপকারী; ভূমি জরিপকারী; আমিন",
+    "ipa": "/sərˈveɪər/",
+    "say": "sur-VAY-ur",
+    "ex": {
+     "everyday": "A surveyor came to measure the land before my uncle built his house.",
+     "professional": "The surveyor's report listed several problems with the roof.",
+     "speaking": "My cousin works as a surveyor, so he spends most of his day outdoors with measuring equipment.",
+     "writing": "Before a new road is planned, surveyors must map the land and record its features."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a land surveyor",
+     "a building surveyor",
+     "a quantity surveyor",
+     "a surveyor's report",
+     "hire a surveyor"
+    ],
+    "grammar": "Countable noun for a person. It is used for people who examine land and buildings, from the second meaning of the verb.",
+    "mistakes": "A surveyor is not a person who asks the questions in an opinion survey; that person is a researcher or an interviewer. Spelling: the ending is -or, not -er.",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "Picture a person at the roadside with a measuring instrument on three legs, looking over the land: that is a surveyor.",
+    "formation": "survey (verb) + -or → surveyor (noun, a person).",
+    "affixes": [
+     "-or"
+    ],
+    "forms": [
+     "surveyors"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "senate",
+  "base": "senate",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "government",
+   "politics"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "A senate is a group of people who help to make a country's laws; in many countries it is the smaller, more senior part of the parliament or congress. A senator is a member of a senate. Senatorial is the adjective: connected with a senate or with a senator.",
+  "root": {
+   "form": "senatus",
+   "origin": "Latin",
+   "meaning": "a council of elders, from senex (old man)"
+  },
+  "usage": {
+   "basic": "The new law must also be accepted by the upper group of lawmakers.",
+   "improved": "The new law must also be approved by the senate.",
+   "target": "senate",
+   "why": "\"Senate\" is the exact name of the body, so the reader knows which part of the law-making system is meant.",
+   "avoid": "Do not use \"senate\" for every law-making body. Many countries have a parliament with only one house and no senate; for those, say \"parliament\" or use the body's own name."
+  },
+  "related": [
+   {
+    "word": "parliament",
+    "note": "The group of people who make a country's laws. In some countries a senate is one of the two parts of the parliament."
+   },
+   {
+    "word": "legislature",
+    "note": "The general, formal word for any body that makes laws. A senate is one kind of legislature, or one part of one."
+   },
+   {
+    "word": "congress",
+    "note": "The name of the law-making body in some countries. Where it has two parts, the senate is usually the smaller one."
+   }
+  ],
+  "members": [
+   {
+    "word": "senate",
+    "pos": "noun",
+    "role": "base",
+    "def": "A group of elected or chosen people who help to make a country's or a state's laws; in many countries it is the smaller, more senior part of the parliament.",
+    "bn": "সিনেট; আইনসভার উচ্চকক্ষ",
+    "ipa": "/ˈsenət/",
+    "say": "SEN-it",
+    "ex": {
+     "everyday": "The news said that the senate would vote on the tax law tomorrow.",
+     "professional": "The bill passed the lower house but was blocked in the senate.",
+     "speaking": "I don't follow politics closely, but I do watch the big senate debates when an important law is being discussed.",
+     "writing": "In a system with two chambers, the senate can review and delay laws passed by the lower house."
+    },
+    "syn": [
+     "upper house",
+     "upper chamber"
+    ],
+    "ant": [],
+    "col": [
+     "the senate votes",
+     "a seat in the senate",
+     "a senate committee",
+     "a senate hearing",
+     "pass the senate",
+     "the university senate"
+    ],
+    "grammar": "Countable noun, usually with \"the\". It has a capital letter when it is the name of one particular body: the Senate. American English uses a singular verb (the Senate has voted); British English also allows a plural verb.",
+    "mistakes": "Do not drop \"the\": \"The bill went to the senate\", not \"The bill went to senate\". The senate is the whole group; one member is a senator.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "SENate and SENior share a Latin root that means \"old\": the first senate, in ancient Rome, was a council of older men.",
+    "formation": "From Latin senatus (a council of elders), from senex (old man). It is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "senates"
+    ],
+    "senses": [
+     {
+      "id": "senate|noun#2",
+      "def": "The group of people who govern some universities.",
+      "bn": "বিশ্ববিদ্যালয়ের সিনেট",
+      "ex": "The university senate approved the new degree program."
+     }
+    ]
+   },
+   {
+    "word": "senator",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who is a member of a senate.",
+    "bn": "সিনেটর; সিনেট সদস্য",
+    "ipa": "/ˈsenətər/",
+    "say": "SEN-uh-tur",
+    "ex": {
+     "everyday": "A senator visited our town to open the new bridge.",
+     "professional": "The company invited a local senator to speak at the opening of its factory.",
+     "speaking": "If I could ask a senator one question, I'd ask why public transport gets so little money.",
+     "writing": "Senators who serve long terms may be better able to resist short-term political pressure."
+    },
+    "syn": [
+     "legislator",
+     "lawmaker"
+    ],
+    "ant": [],
+    "col": [
+     "a state senator",
+     "a former senator",
+     "a senior senator",
+     "elect a senator",
+     "a senator from the region",
+     "senators voted"
+    ],
+    "grammar": "Countable noun for a person. It is used as a title, with a capital letter, before a name. Pattern: a senator from or for + a place.",
+    "mistakes": "Spelling: senator ends in -or, and the middle vowel is a: not \"senater\" or \"senetor\". Use it only for a member of a senate; a member of a parliament without a senate is a member of parliament.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "senate + -or: one senator, a hundred senators, one senate.",
+    "formation": "senate (noun) + -or → senator (noun, a person); the final e is dropped.",
+    "affixes": [
+     "-or"
+    ],
+    "forms": [
+     "senators"
+    ]
+   },
+   {
+    "word": "senatorial",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with a senate or with a senator.",
+    "bn": "সিনেট-সংক্রান্ত; সিনেটরের",
+    "ipa": "/ˌsenəˈtɔːriəl/",
+    "say": "sen-uh-TOR-ee-ul",
+    "ex": {
+     "everyday": "Posters for the senatorial election covered every wall in the town.",
+     "professional": "The firm follows senatorial debates closely, because new trade rules could affect its exports.",
+     "speaking": "I remember watching a senatorial debate on television, and I was surprised at how polite the speakers were.",
+     "writing": "In some political systems, senatorial approval is required before senior judges can take office."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a senatorial election",
+     "a senatorial candidate",
+     "a senatorial race",
+     "a senatorial debate",
+     "a senatorial district"
+    ],
+    "grammar": "Formal adjective, used only before a noun, and it cannot be compared. In everyday English the noun \"senate\" before another noun is more common: a senate committee, a senate seat.",
+    "mistakes": "Do not use it after \"be\". Say \"It was a senatorial election\" or \"an election for the senate\", not \"The election was senatorial\". The stress moves to the third syllable: sen-uh-TOR-ee-ul.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "Like editor → editorial: senator → senatorial. Add -ial and move the stress to TOR.",
+    "formation": "senator (noun) + -ial → senatorial (adjective); the stress moves from SEN to TOR.",
+    "affixes": [
+     "-ial"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

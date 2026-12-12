@@ -1,0 +1,976 @@
+[
+ {
+  "id": "grill",
+  "base": "grill",
+  "lists": [
+   "everyday"
+  ],
+  "topics": [
+   "culture"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Grill is the action: to cook food on metal bars over a fire, or close to strong direct heat. A grill is the noun: the frame of metal bars, or the cooking equipment that has one. Grilled is the adjective for food cooked this way.",
+  "root": {
+   "form": "gril",
+   "origin": "French",
+   "meaning": "a frame of metal bars for cooking over a fire"
+  },
+  "usage": {
+   "basic": "We cooked the fish on metal bars over hot coals.",
+   "improved": "We grilled the fish over hot coals.",
+   "target": "grilled",
+   "why": "\"Grill\" names the method in one word: direct heat from a fire or a hot element, with little or no oil.",
+   "avoid": "In informal English \"to grill somebody\" means to ask them many hard questions. Do not use that meaning in formal writing; say \"question somebody closely\". Also remember that in British English \"grill\" usually means heat from above inside a cooker, which Americans call \"broil\"."
+  },
+  "related": [
+   {
+    "word": "barbecue",
+    "note": "To cook food outdoors over a fire, or the meal and party where this happens. Grilling can also be done indoors."
+   },
+   {
+    "word": "roast",
+    "note": "To cook with dry heat all around the food, usually in an oven and for a longer time."
+   },
+   {
+    "word": "broil",
+    "note": "The American word for cooking food under strong heat from above. British speakers call this grilling."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "grille",
+    "note": "A screen of metal bars that protects a window, a door or the front of a car. It sounds the same, but it is not for cooking."
+   },
+   {
+    "word": "girl",
+    "note": "The same letters g, i, r, l in a different order. Check the spelling when you type quickly."
+   }
+  ],
+  "members": [
+   {
+    "word": "grill",
+    "pos": "verb",
+    "role": "base",
+    "def": "To cook food on a frame of metal bars over a fire, or close to strong direct heat.",
+    "bn": "গ্রিল করা; সরাসরি আঁচে ঝলসানো",
+    "ipa": "/ɡrɪl/",
+    "say": "GRIL",
+    "ex": {
+     "everyday": "Grill the fish for five minutes on each side.",
+     "professional": "Our cooks grill the meat in front of the customers.",
+     "speaking": "In summer we often grill chicken on the roof and eat together under the open sky.",
+     "writing": "People who grill their food instead of frying it use far less oil in their cooking."
+    },
+    "syn": [
+     "barbecue",
+     "broil"
+    ],
+    "ant": [],
+    "col": [
+     "grill fish",
+     "grill the meat",
+     "grill over charcoal",
+     "grill on both sides",
+     "grill until golden"
+    ],
+    "grammar": "Usually with an object: grill something. In American English grilling is done over a fire or on a grill, often outdoors. In British English \"grill\" often means to cook under strong heat from above.",
+    "mistakes": "Do not confuse grilling with frying. Grilling uses direct heat and little or no oil; frying uses a pan with oil. Spelling: double l in grill, grilled and grilling.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "A grill leaves dark lines on the food, like the two straight l's at the end of the word.",
+    "formation": "Base word of this family. English took it from French: the verb from griller, the noun from gril (a frame of metal bars for cooking over a fire).",
+    "affixes": [],
+    "forms": [
+     "grills",
+     "grilled",
+     "grilling"
+    ],
+    "senses": [
+     {
+      "id": "grill|verb#2",
+      "def": "To ask someone many hard questions for a long time (informal).",
+      "bn": "জেরা করা",
+      "ex": "My parents grilled me about where I had been all evening."
+     }
+    ]
+   },
+   {
+    "word": "grill",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A frame of metal bars on which food is cooked over a fire, or a piece of cooking equipment that has one.",
+    "bn": "গ্রিল; খাবার ঝলসানোর শিকের জালি",
+    "ipa": "/ɡrɪl/",
+    "say": "GRIL",
+    "ex": {
+     "everyday": "Put the corn on the grill and turn it every few minutes.",
+     "professional": "The kitchen staff clean the grill at the end of every shift.",
+     "speaking": "We have a small charcoal grill at home, and I use it whenever my friends come over.",
+     "writing": "In many rural areas a simple grill over a wood fire is still an ordinary way of cooking the evening meal."
+    },
+    "syn": [
+     "barbecue"
+    ],
+    "ant": [],
+    "col": [
+     "a charcoal grill",
+     "a gas grill",
+     "on the grill",
+     "light the grill",
+     "clean the grill",
+     "under the grill"
+    ],
+    "grammar": "Countable noun: a grill, two grills. Food cooks \"on the grill\" (over the fire); in British English also \"under the grill\" (heat from above). The word is also common in the names of restaurants that serve grilled food.",
+    "mistakes": "In South Asia the metal bars on a window are often called a \"grill\". In international English that is usually spelled \"grille\", and \"grill\" makes people think of cooking.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "You grill (verb) the fish on the grill (noun): the action and the tool share one word.",
+    "formation": "grill (noun) has the same spelling as the verb grill. Both came from French: the noun from gril, the verb from griller.",
+    "affixes": [],
+    "forms": [
+     "grills"
+    ]
+   },
+   {
+    "word": "grilled",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Cooked on a grill or close to strong direct heat.",
+    "bn": "গ্রিল করা; আঁচে ঝলসানো",
+    "ipa": "/ɡrɪld/",
+    "say": "GRILD",
+    "ex": {
+     "everyday": "I'll have the grilled chicken sandwich, please.",
+     "professional": "The hotel restaurant is known for its grilled fish and fresh salads.",
+     "speaking": "I prefer grilled food to fried food, because it feels lighter and I can taste the meat better.",
+     "writing": "Replacing fried dishes with grilled ones is a simple way of reducing the amount of fat in a diet."
+    },
+    "syn": [
+     "barbecued"
+    ],
+    "ant": [],
+    "col": [
+     "grilled chicken",
+     "grilled fish",
+     "grilled vegetables",
+     "grilled meat",
+     "a grilled cheese sandwich",
+     "lightly grilled"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\": grilled fish; the fish is grilled. Often with an adverb: lightly grilled, freshly grilled.",
+    "mistakes": "Say \"grilled chicken\", not \"grill chicken\". Before a noun the cooking word needs -ed: grilled fish, fried rice, boiled eggs.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "grill + ed: the cooking is finished and the food is ready, with dark lines from the bars.",
+    "formation": "grill (verb) + -ed → grilled (adjective). It is also the past form of the verb; before a noun it works as a describing word: grilled fish.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "stir",
+  "base": "stir",
+  "lists": [
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "culture"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Stir is the action: to move a spoon round and round in a liquid or in food so that it mixes; it can also mean to make someone feel a strong emotion. A stir is the noun: excitement, surprise or anger among many people. Stir-fry is a compound verb: to fry small pieces of food quickly while stirring them. Stirring is the adjective: making people feel strong emotions such as pride or courage.",
+  "root": {
+   "form": "styrian",
+   "origin": "Old English",
+   "meaning": "to move; to set in motion"
+  },
+  "usage": {
+   "basic": "The singer's sudden decision to leave the band made a lot of people surprised and excited.",
+   "improved": "The singer's sudden decision to leave the band caused a stir.",
+   "target": "stir",
+   "why": "\"Cause a stir\" is a fixed phrase for news that makes many people talk, with excitement, surprise or some anger. It is shorter and more natural than the long description.",
+   "avoid": "Do not use \"stir\" when you mean \"shake\". You stir with a spoon inside a cup or a pot; you shake a closed bottle. And \"stirring\" as an adjective is for speeches, music and stories, not for food."
+  },
+  "related": [
+   {
+    "word": "mix",
+    "note": "To put different things together so that they become one. Stirring is one way of mixing."
+   },
+   {
+    "word": "shake",
+    "note": "To move something quickly up and down or from side to side. You shake a bottle; you stir a cup of tea."
+   },
+   {
+    "word": "moving",
+    "note": "Making you feel a deep, often sad, emotion. A moving story may make you cry; a stirring story fills you with energy and pride."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "steer",
+    "note": "To control the direction of a car, a boat or a bicycle. The vowel is different: stir sounds like \"her\", steer sounds like \"here\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "stir",
+    "pos": "verb",
+    "role": "base",
+    "def": "To move a spoon or a stick round and round in a liquid or in food so that it mixes.",
+    "bn": "নাড়া; নেড়ে মেশানো",
+    "ipa": "/stɜːr/",
+    "say": "STUR",
+    "ex": {
+     "everyday": "Stir the soup every few minutes so that it does not burn.",
+     "professional": "The assistant stirs the paint well before pouring it into the trays.",
+     "speaking": "I always put one spoon of sugar in my tea and stir it slowly while I plan my day.",
+     "writing": "Small changes, such as stirring less sugar into each cup of tea, can reduce the amount of sugar a person eats in a week."
+    },
+    "syn": [
+     "mix",
+     "blend"
+    ],
+    "ant": [],
+    "col": [
+     "stir the soup",
+     "stir in the sugar",
+     "stir well",
+     "stir constantly",
+     "stir gently",
+     "stir up trouble"
+    ],
+    "grammar": "Usually with an object: stir something; stir something into something; stir in the sugar. Double the r before -ed and -ing: stirred, stirring. \"Stir up\" trouble or anger means to cause it on purpose.",
+    "mistakes": "Spelling: stirred and stirring have a double r. Pronunciation: stir has the vowel of \"her\", not the vowel of \"steer\" (to control a car).",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "You sTIR in a cIRcle: the spoon goes round and round.",
+    "formation": "Base word, from Old English styrian (to move, to set in motion).",
+    "affixes": [],
+    "forms": [
+     "stirs",
+     "stirred",
+     "stirring"
+    ],
+    "senses": [
+     {
+      "id": "stir|verb#2",
+      "def": "To make someone feel a strong emotion, or to make a feeling or memory wake up.",
+      "bn": "আবেগ জাগানো; মনে নাড়া দেওয়া",
+      "ex": "The old song stirred memories of my school days."
+     }
+    ]
+   },
+   {
+    "word": "stir",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A feeling of excitement, surprise or anger among many people.",
+    "bn": "আলোড়ন; চাঞ্চল্য",
+    "ipa": "/stɜːr/",
+    "say": "STUR",
+    "ex": {
+     "everyday": "Her bright green hair caused quite a stir at the wedding.",
+     "professional": "The plan to close the local office created a stir among the staff.",
+     "speaking": "A few years ago a huge shopping mall opened in my town, and it caused a real stir.",
+     "writing": "Proposals to raise the price of public transport usually cause a stir, since they affect almost every household."
+    },
+    "syn": [
+     "commotion",
+     "fuss",
+     "sensation"
+    ],
+    "ant": [
+     "calm"
+    ],
+    "col": [
+     "cause a stir",
+     "create a stir",
+     "quite a stir",
+     "a stir among the staff",
+     "give something a stir"
+    ],
+    "grammar": "Singular noun, almost always with \"a\": cause a stir, create a stir. It has no plural in this meaning. The person or thing that reacts comes after \"among\": a stir among parents.",
+    "mistakes": "Keep the article: \"The news caused a stir\", not \"caused stir\". The usual verbs are \"cause\" and \"create\"; \"did a stir\" is wrong.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "When you stir a pot, everything inside starts to move. When news causes a stir, everyone in town starts to move and talk.",
+    "formation": "stir (verb) → stir (noun), with no change of form.",
+    "affixes": [],
+    "forms": [],
+    "senses": [
+     {
+      "id": "stir|noun#2",
+      "def": "One act of stirring something with a spoon.",
+      "bn": "একবার নাড়া",
+      "ex": "Give the rice a quick stir before you serve it."
+     }
+    ]
+   },
+   {
+    "word": "stir-fry",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To cook small pieces of food quickly in a little very hot oil while moving them all the time.",
+    "bn": "অল্প তেলে চড়া আঁচে নেড়ে নেড়ে ভাজা",
+    "ipa": "/ˈstɜːr fraɪ/",
+    "say": "STUR-fry",
+    "ex": {
+     "everyday": "Stir-fry the vegetables for two minutes, then add the sauce.",
+     "professional": "The cook stir-fries each order in a large pan over a very high flame.",
+     "speaking": "When I am short of time, I stir-fry some vegetables with an egg and eat them with rice.",
+     "writing": "Vegetables that are stir-fried for a short time stay crisp and keep their bright color."
+    },
+    "syn": [
+     "sauté"
+    ],
+    "ant": [],
+    "col": [
+     "stir-fry the vegetables",
+     "stir-fry for two minutes",
+     "stir-fry over high heat",
+     "stir-fried noodles",
+     "a chicken stir-fry"
+    ],
+    "grammar": "Verb with an object, written with a hyphen: stir-fry something. Forms: stir-fries, stir-fried, stir-frying. It is also a countable noun for the dish: a vegetable stir-fry. The -ed form is common before a noun: stir-fried noodles.",
+    "mistakes": "Stir-frying is quick and uses very little oil. When the food is covered by the oil, the verb is \"deep-fry\", not \"stir-fry\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "The name is the method: you STIR while you FRY.",
+    "formation": "stir (verb) + fry (verb) → stir-fry (verb), written with a hyphen. Two actions are joined in one word: you keep stirring the food while it fries.",
+    "affixes": [],
+    "forms": [
+     "stir-fries",
+     "stir-fried",
+     "stir-frying"
+    ]
+   },
+   {
+    "word": "stirring",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Making people feel strong emotions such as pride, hope or courage.",
+    "bn": "উদ্দীপনাময়; আবেগ জাগানো",
+    "ipa": "/ˈstɜːrɪŋ/",
+    "say": "STUR-ing",
+    "ex": {
+     "everyday": "The film ends with a stirring song, and everyone in the hall sang along.",
+     "professional": "The director gave a stirring speech before the team began the difficult project.",
+     "speaking": "At my graduation one of our teachers gave a stirring talk, and I still remember parts of it.",
+     "writing": "A stirring speech may win public support for a short time, but lasting change depends on practical policies."
+    },
+    "syn": [
+     "inspiring",
+     "rousing",
+     "moving"
+    ],
+    "ant": [
+     "dull",
+     "uninspiring"
+    ],
+    "col": [
+     "a stirring speech",
+     "stirring music",
+     "a stirring story",
+     "a stirring performance",
+     "stirring words"
+    ],
+    "grammar": "Adjective, usually before a noun. It describes speeches, music, stories and events, not people. The same spelling is the -ing form of the verb: \"She is stirring the soup.\"",
+    "mistakes": "Do not use \"stirring\" for a quiet, sad feeling; for that say \"moving\" or \"touching\". Stirring suggests energy, pride or courage. Spelling: double r.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A stirring speech stirs the feelings of the listeners the way a spoon stirs tea: nothing stays still.",
+    "formation": "stir (verb) + -ing → stirring (adjective). The r is doubled. It comes from the second meaning of the verb: to make someone feel a strong emotion.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "chop",
+  "base": "chop",
+  "lists": [
+   "everyday"
+  ],
+  "topics": [
+   "culture"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Chop is the action: to cut something into pieces with a knife or an axe, using short, hard hits. A chop is the noun: a thick piece of meat with a bone in it, or one hard cutting hit. A chopper is a tool for chopping, and also an informal word for a helicopter. Choppy is the adjective for water with many small, rough waves, as if the surface had been chopped up.",
+  "usage": {
+   "basic": "First cut the onions into small pieces, then add them to the pan.",
+   "improved": "First chop the onions, then add them to the pan.",
+   "target": "chop",
+   "why": "\"Chop\" gives both the action and the result in one word: quick cuts that leave many small pieces. It is the normal word in recipes.",
+   "avoid": "Do not use \"chop\" for neat, thin, flat pieces; that is \"slice\". You slice bread, you do not chop it. \"Chop\" for cutting jobs or budgets (\"two hundred jobs were chopped\") is informal; in formal writing use \"cut\" or \"reduce\"."
+  },
+  "related": [
+   {
+    "word": "cut",
+    "note": "The general word. Chop, slice and dice are all special ways of cutting."
+   },
+   {
+    "word": "slice",
+    "note": "To cut something into thin, flat pieces: slice bread, slice a tomato."
+   },
+   {
+    "word": "dice",
+    "note": "To cut food into small square pieces of the same size."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "chopsticks",
+    "note": "The two thin sticks used for eating in East Asia. The \"chop\" in this word has a different origin: it comes from an old trade-language word meaning \"quick\", not from cutting."
+   },
+   {
+    "word": "shop",
+    "note": "A place where you buy things. Chop begins with the sound of \"chair\"; shop begins with the sound of \"she\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "chop",
+    "pos": "verb",
+    "role": "base",
+    "def": "To cut something into pieces with a knife, an axe or another sharp tool, using short, hard hits.",
+    "bn": "টুকরো টুকরো করে কাটা; কুচানো; কোপানো",
+    "ipa": "/tʃɑːp/",
+    "say": "CHOP",
+    "ex": {
+     "everyday": "Chop the onions and tomatoes into small pieces.",
+     "professional": "Two assistants chop vegetables all morning for the lunch service.",
+     "speaking": "I enjoy cooking, but I am slow, and it takes me ages to chop everything.",
+     "writing": "When forests are chopped down for farmland, many animals lose the places where they live."
+    },
+    "syn": [
+     "cut",
+     "dice",
+     "hack"
+    ],
+    "ant": [],
+    "col": [
+     "chop onions",
+     "chop vegetables",
+     "chop wood",
+     "chop down a tree",
+     "chop something into pieces",
+     "finely chopped"
+    ],
+    "grammar": "With an object: chop something (up) (into pieces). Phrasal verbs: chop down a tree, chop off a branch, chop up vegetables. Double the p: chopped, chopping. A chopping board is the flat board you chop food on.",
+    "mistakes": "Spelling: chopped and chopping have a double p. The usual preposition for the result is \"into\": \"Chop the carrots into small pieces.\"",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "CHOP sounds like the knife hitting the board: chop, chop, chop.",
+    "formation": "Base word. It has been in English since the Middle Ages and is best learned as a whole word.",
+    "affixes": [],
+    "forms": [
+     "chops",
+     "chopped",
+     "chopping"
+    ]
+   },
+   {
+    "word": "chop",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A thick slice of meat, usually lamb or pork, with a piece of bone in it.",
+    "bn": "হাড়সহ মাংসের পুরু টুকরো; চাপ",
+    "ipa": "/tʃɑːp/",
+    "say": "CHOP",
+    "ex": {
+     "everyday": "We grilled lamb chops and ate them with salad.",
+     "professional": "The butcher cuts the chops by hand and weighs them for each customer.",
+     "speaking": "On holidays my father cooks mutton chops over charcoal, and the whole street can smell them.",
+     "writing": "For a family on a low income, even a few chops for a special dinner can be a large expense."
+    },
+    "syn": [
+     "cutlet"
+    ],
+    "ant": [],
+    "col": [
+     "a lamb chop",
+     "a pork chop",
+     "mutton chops",
+     "grilled chops",
+     "a karate chop"
+    ],
+    "grammar": "Countable noun: a chop, two chops. The kind of meat comes first: a lamb chop. In informal British English \"get the chop\" means to lose your job or to be stopped.",
+    "mistakes": "In South Asia a \"chop\" is often a fried snack, such as a potato chop. In British and American English a chop is a thick piece of meat on the bone, so explain the snack when you speak to an international listener.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "The butcher chops the meat, and each thick piece that falls is a chop.",
+    "formation": "chop (verb) → chop (noun), with no change of form: the piece that has been chopped off, or the hit itself.",
+    "affixes": [],
+    "forms": [
+     "chops"
+    ],
+    "senses": [
+     {
+      "id": "chop|noun#2",
+      "def": "A hard, quick hit made with an axe, a knife or the side of the hand.",
+      "bn": "কোপ",
+      "ex": "He cut the branch off with one chop of the axe."
+     }
+    ]
+   },
+   {
+    "word": "chopper",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A tool or machine for chopping food or wood.",
+    "bn": "কুচি করার যন্ত্র; কাটার হাতিয়ার",
+    "ipa": "/ˈtʃɑːpər/",
+    "say": "CHOP-er",
+    "ex": {
+     "everyday": "This little chopper cuts an onion in a few seconds.",
+     "professional": "The kitchen uses an electric chopper to prepare vegetables in large amounts.",
+     "speaking": "I recently bought a hand chopper, and it has saved me a lot of time in the kitchen.",
+     "writing": "Simple tools such as a vegetable chopper can shorten the time that working parents spend preparing meals."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a vegetable chopper",
+     "an electric chopper",
+     "a food chopper",
+     "a meat chopper",
+     "a police chopper"
+    ],
+    "grammar": "Countable noun: a chopper, two choppers. In informal English, especially in the news and in films, a chopper is a helicopter: \"A rescue chopper landed on the beach.\"",
+    "mistakes": "\"Chopper\" for a helicopter is informal. In an essay or a report, write \"helicopter\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "The blades of a helicopter chop the air: chop-chop-chop. That is why people call it a chopper.",
+    "formation": "chop (verb) + -er (a thing that does the action) → chopper (noun). The p is doubled.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "choppers"
+    ],
+    "senses": [
+     {
+      "id": "chopper|noun#2",
+      "def": "A helicopter (informal).",
+      "bn": "হেলিকপ্টার (কথ্য)",
+      "ex": "A police chopper was flying low over the river."
+     }
+    ]
+   },
+   {
+    "word": "choppy",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "(Of the sea, a lake or a river) having many small, rough waves.",
+    "bn": "ছোট ছোট ঢেউয়ে অশান্ত; উত্তাল",
+    "ipa": "/ˈtʃɑːpi/",
+    "say": "CHOP-ee",
+    "ex": {
+     "everyday": "The water was choppy, so the boat ride made me feel sick.",
+     "professional": "Ferry services were delayed this morning because of choppy seas.",
+     "speaking": "I once crossed a wide river in choppy water, and I held on to my seat the whole way.",
+     "writing": "Small fishing boats are at particular risk when strong winds make coastal waters choppy."
+    },
+    "syn": [
+     "rough"
+    ],
+    "ant": [
+     "calm",
+     "smooth"
+    ],
+    "col": [
+     "choppy water",
+     "choppy seas",
+     "a choppy river",
+     "a little choppy",
+     "choppy sentences"
+    ],
+    "grammar": "Adjective, before a noun or after be, become and get: choppy water; the sea became choppy. Comparative choppier, superlative choppiest.",
+    "mistakes": "Choppy is for many small rough waves, not for a great storm. For very large, dangerous waves say \"rough seas\" or \"stormy seas\". Spelling: double p.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Choppy water looks as if someone has chopped the smooth surface into many little pieces.",
+    "formation": "chop + -y → choppy (adjective). The p is doubled. The water moves in short, sudden waves, as if it had been chopped up.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "choppier",
+     "choppiest"
+    ],
+    "senses": [
+     {
+      "id": "choppy|adjective#2",
+      "def": "(Of writing, speech or movement) not smooth; stopping and starting.",
+      "bn": "অমসৃণ; থেমে থেমে চলা",
+      "ex": "His essay felt choppy because it had too many very short sentences."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "slice",
+  "base": "slice",
+  "lists": [
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "culture"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A slice is the noun: a thin, flat piece cut from something larger, such as bread, cake or meat; it can also mean a share of something. Slice is also the verb: to cut something into thin, flat pieces. Sliced is the adjective for food that has been cut this way.",
+  "root": {
+   "form": "esclice",
+   "origin": "Old French",
+   "meaning": "a thin broken piece of wood; a splinter"
+  },
+  "usage": {
+   "basic": "Could I have one more thin piece of bread, please?",
+   "improved": "Could I have one more slice of bread, please?",
+   "target": "slice",
+   "why": "\"Slice\" is the natural counting word for bread, cake, pizza, cheese and meat. It tells the listener the shape of the piece: thin and flat.",
+   "avoid": "Do not use \"slice\" for things that are not cut thin and flat. Say \"a piece of chocolate\" and \"a sheet of paper\", not \"a slice of chocolate\" or \"a slice of paper\"."
+  },
+  "related": [
+   {
+    "word": "piece",
+    "note": "The general word for a part of something. A slice is one kind of piece: thin, flat and cut with a knife."
+   },
+   {
+    "word": "chop",
+    "note": "To cut something into small, rough pieces with quick hits. You chop onions, but you slice bread."
+   },
+   {
+    "word": "share",
+    "note": "The part of something that belongs to one person or group. \"A slice of the profits\" is a less formal way of saying \"a share of the profits\"."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "slide",
+    "note": "To move smoothly over a surface. One letter is different: slice has c, slide has d."
+   }
+  ],
+  "members": [
+   {
+    "word": "slice",
+    "pos": "noun",
+    "role": "base",
+    "def": "A thin, flat piece that has been cut from something larger, especially food.",
+    "bn": "ফালি; পাতলা টুকরো",
+    "ipa": "/slaɪs/",
+    "say": "SLYSS",
+    "ex": {
+     "everyday": "Would you like another slice of cake?",
+     "professional": "The café puts a slice of lemon in every glass of water.",
+     "speaking": "For breakfast I usually have two slices of bread with an egg and a cup of tea.",
+     "writing": "A breakfast of a few slices of white bread and a sweet drink is unlikely to give a child enough energy for a full school day."
+    },
+    "syn": [
+     "piece"
+    ],
+    "ant": [],
+    "col": [
+     "a slice of bread",
+     "a slice of cake",
+     "a slice of pizza",
+     "a thin slice",
+     "a thick slice",
+     "cut into slices"
+    ],
+    "grammar": "Countable noun: a slice, two slices. Pattern: a slice of + food. The food word after \"of\" is usually uncountable and stays singular: three slices of bread, two slices of cheese.",
+    "mistakes": "Bread is uncountable, so count the slices: \"two slices of bread\", not \"two breads\" or \"two slice of bread\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "SLICE has ICE inside it: picture a thin, flat piece of ice cut from a big block.",
+    "formation": "Base word. It came into English from Old French esclice, which meant a thin broken piece of wood.",
+    "affixes": [],
+    "forms": [
+     "slices"
+    ],
+    "senses": [
+     {
+      "id": "slice|noun#2",
+      "def": "A part or share of something, such as money, time or a market.",
+      "bn": "অংশ; ভাগ",
+      "ex": "Rent takes a large slice of my salary every month."
+     }
+    ]
+   },
+   {
+    "word": "slice",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To cut something into thin, flat pieces.",
+    "bn": "ফালি করে কাটা; পাতলা করে কাটা",
+    "ipa": "/slaɪs/",
+    "say": "SLYSS",
+    "ex": {
+     "everyday": "Slice the cucumber thinly and add it to the salad.",
+     "professional": "The machine slices two hundred loaves of bread an hour.",
+     "speaking": "When my mother cooks, I help by slicing the onions, even though they make me cry.",
+     "writing": "Schools could encourage healthy eating simply by offering fruit that has already been washed and sliced."
+    },
+    "syn": [
+     "cut",
+     "carve"
+    ],
+    "ant": [],
+    "col": [
+     "slice the bread",
+     "slice an onion",
+     "slice thinly",
+     "slice something in half",
+     "slice something into pieces",
+     "slice through"
+    ],
+    "grammar": "With an object: slice something (up); slice something into pieces; slice something in half. \"Slice through something\" means to cut through it easily: \"The knife sliced through the rope.\"",
+    "mistakes": "Slice and chop are different. Slicing gives thin, flat pieces (slice bread, slice a tomato); chopping gives small, rough pieces (chop onions, chop wood). For firewood say \"chop wood\", not \"slice wood\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "A slice (noun) is what you get when you slice (verb).",
+    "formation": "slice (noun) → slice (verb), with no change of form: to cut something into slices.",
+    "affixes": [],
+    "forms": [
+     "slices",
+     "sliced",
+     "slicing"
+    ]
+   },
+   {
+    "word": "sliced",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Cut into thin, flat pieces.",
+    "bn": "ফালি করা; পাতলা করে কাটা",
+    "ipa": "/slaɪst/",
+    "say": "SLYST",
+    "ex": {
+     "everyday": "We need a loaf of sliced bread and some butter.",
+     "professional": "The shop sells sliced fruit in small boxes for office workers.",
+     "speaking": "My favorite snack is sliced mango with a little salt and chili.",
+     "writing": "Ready-to-eat products such as sliced fruit save time, but they usually cost more and use more packaging."
+    },
+    "syn": [],
+    "ant": [
+     "whole"
+    ],
+    "col": [
+     "sliced bread",
+     "sliced tomatoes",
+     "sliced onions",
+     "sliced cheese",
+     "thinly sliced",
+     "sliced fruit"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\": sliced bread; the bread is sliced. Often with an adverb: thinly sliced, finely sliced, thickly sliced. The informal saying \"the best thing since sliced bread\" means a very good new thing.",
+    "mistakes": "\"A slice of bread\" is one piece; \"sliced bread\" is a loaf that has already been cut. Do not write \"slice bread\" for bread that is already cut.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "slice + d: the cutting is done, and the pieces are ready to eat.",
+    "formation": "slice (verb) + -d → sliced (adjective). The verb already ends in e, so only d is added. It is also the past form of the verb.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "incentive",
+  "base": "incentive",
+  "lists": [
+   "awl",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "employment",
+   "government"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Incentive is the noun: a reward or advantage that makes people want to do something. Incentivize is the verb: to give people an incentive. Disincentive is the opposite noun: something that makes people less willing to do something.",
+  "root": {
+   "form": "incentivus",
+   "origin": "Latin",
+   "meaning": "setting the tune (from canere, to sing): something that stirs a person to act"
+  },
+  "usage": {
+   "basic": "The government gives people some money back so that they want to buy solar panels.",
+   "improved": "The government offers a financial incentive to buy solar panels.",
+   "target": "incentive",
+   "why": "\"Incentive\" names the reward and its purpose in one word: something that is offered in order to make people want to act.",
+   "avoid": "Do not use \"incentive\" for a simple reason or wish. \"My incentive for calling you is to say hello\" sounds strange; say \"I am calling to say hello\". An incentive is something that rewards or pushes you."
+  },
+  "related": [
+   {
+    "word": "motivation",
+    "note": "The wish to do something, which often comes from inside you. An incentive comes from outside: someone offers it."
+   },
+   {
+    "word": "reward",
+    "note": "Something good you receive after you have done something. An incentive is promised before, to make you start."
+   },
+   {
+    "word": "deterrent",
+    "note": "Something that stops people from doing a thing because they fear the result, such as a heavy fine. It is stronger than a disincentive."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "initiative",
+    "note": "A new plan, or the ability to act without being told. \"Take the initiative\" has nothing to do with rewards."
+   }
+  ],
+  "members": [
+   {
+    "word": "incentive",
+    "pos": "noun",
+    "role": "base",
+    "def": "Something that makes a person want to do something or to work harder, for example a reward or extra money.",
+    "bn": "প্রণোদনা; উৎসাহ জোগানোর বিষয়",
+    "ipa": "/ɪnˈsɛntɪv/",
+    "say": "in-SEN-tiv",
+    "ex": {
+     "everyday": "The free breakfast is a good incentive to get to class on time.",
+     "professional": "The company offers a cash incentive to staff who bring in new customers.",
+     "speaking": "For me, the biggest incentive to study English is the chance to work abroad.",
+     "writing": "Lower taxes on electric cars give drivers a clear financial incentive to stop using gasoline."
+    },
+    "syn": [
+     "motivation",
+     "encouragement",
+     "reward"
+    ],
+    "ant": [
+     "disincentive",
+     "deterrent"
+    ],
+    "col": [
+     "a financial incentive",
+     "a tax incentive",
+     "an incentive to work",
+     "offer an incentive",
+     "provide an incentive",
+     "a strong incentive"
+    ],
+    "grammar": "Countable and uncountable noun. Patterns: an incentive to do something; an incentive for someone (to do something). With \"little\" or \"no\" it has no article: \"There is little incentive to save.\"",
+    "mistakes": "The usual pattern is incentive + to + verb. Say \"an incentive to save money\", not \"an incentive of saving money\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "in-CENT-ive: think of a few extra CENTS in your pocket that push you to do the job.",
+    "formation": "From Latin incentivus (setting the tune, stirring to action). Here the ending -ive is on a noun, as in motive and objective.",
+    "affixes": [
+     "-ive"
+    ],
+    "forms": [
+     "incentives"
+    ]
+   },
+   {
+    "word": "incentivize",
+    "alt": [
+     "incentivise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make someone want to do something by offering a reward or an advantage.",
+    "bn": "প্রণোদনা দেওয়া; উৎসাহিত করা",
+    "ipa": "/ɪnˈsɛntɪvaɪz/",
+    "say": "in-SEN-tih-vyze",
+    "ex": {
+     "everyday": "My parents incentivized good grades with a little extra pocket money.",
+     "professional": "The new bonus plan incentivizes teams to finish projects early.",
+     "speaking": "I think schools should incentivize reading, maybe with a small prize for every book a child finishes.",
+     "writing": "Governments can incentivize recycling by charging less to households that throw away less waste."
+    },
+    "syn": [
+     "encourage",
+     "motivate"
+    ],
+    "ant": [
+     "discourage",
+     "deter"
+    ],
+    "col": [
+     "incentivize employees",
+     "incentivize people to save",
+     "incentivize investment",
+     "be incentivized to do something",
+     "incentivize good behavior"
+    ],
+    "grammar": "Transitive verb. incentivize someone to do something; incentivize something (incentivize saving). Often passive: \"Staff are incentivized to sell more.\" It belongs to business and policy language; in conversation \"encourage\" is more natural.",
+    "mistakes": "It needs an object before \"to + verb\". Say \"The plan incentivizes people to save\", not \"The plan incentivizes to save\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "incentive + ize = give an incentive, just as modernize = make modern.",
+    "formation": "incentive (noun) + -ize → incentivize (verb): the final -e of incentive is dropped. British English also spells it incentivise.",
+    "affixes": [
+     "-ize"
+    ],
+    "forms": [
+     "incentivizes",
+     "incentivized",
+     "incentivizing"
+    ]
+   },
+   {
+    "word": "disincentive",
+    "pos": "noun",
+    "role": "negative",
+    "def": "Something that makes a person less willing to do something.",
+    "bn": "নিরুৎসাহিত করে এমন বিষয়; অনুৎসাহের কারণ",
+    "ipa": "/ˌdɪsɪnˈsɛntɪv/",
+    "say": "dis-in-SEN-tiv",
+    "ex": {
+     "everyday": "The long walk to the gym is a real disincentive on cold mornings.",
+     "professional": "High fees act as a disincentive to small firms that want to join the program.",
+     "speaking": "In my city, the terrible traffic is a big disincentive to driving, so I take the train to work.",
+     "writing": "Very high taxes on extra income may be a disincentive to work longer hours."
+    },
+    "syn": [
+     "deterrent",
+     "discouragement"
+    ],
+    "ant": [
+     "incentive",
+     "encouragement"
+    ],
+    "col": [
+     "a disincentive to work",
+     "act as a disincentive",
+     "a strong disincentive",
+     "a disincentive to investment",
+     "create a disincentive",
+     "a financial disincentive"
+    ],
+    "grammar": "Countable noun. a disincentive to something (to investment); a disincentive to doing something or to do something; a disincentive for someone.",
+    "mistakes": "The opposite of incentive is disincentive, not \"unincentive\" or \"non-incentive\". It is a fairly formal word; in conversation people more often say \"It puts me off\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "dis- turns the meaning around: an incentive pulls you toward an action, and a disincentive pushes you away from it.",
+    "formation": "dis- (opposite) + incentive (noun) → disincentive (noun).",
+    "affixes": [
+     "dis-",
+     "-ive"
+    ],
+    "forms": [
+     "disincentives"
+    ]
+   }
+  ]
+ }
+]

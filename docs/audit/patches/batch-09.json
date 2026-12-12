@@ -1,0 +1,99 @@
+{
+  "batch": "09",
+  "reviewed": [
+    "profit", "compete", "invest", "employ", "produce", "strategy", "prioritize",
+    "delegate", "collaborate", "communicate", "achieve", "expand", "finance", "market",
+    "operate", "motivate", "coordinate", "economy", "analyze", "sustain", "pollute",
+    "conserve", "protect", "destroy", "develop", "urban", "populate", "govern"
+  ],
+  "patches": [
+    {
+      "family": "protect",
+      "field": "lookalike:project",
+      "old": "A planned piece of work. Only two letters are different, so check your spelling.",
+      "new": "A planned piece of work. Only one letter is different (j instead of t), so check your spelling.",
+      "category": "other",
+      "reason": "Protect and project differ by one letter (t / j), not two."
+    },
+    {
+      "family": "govern", "word": "governmental", "pos": "adjective",
+      "field": "ex.everyday",
+      "old": "She works for a non-governmental group that helps street children.",
+      "new": "Several governmental agencies are helping families after the flood.",
+      "category": "example",
+      "reason": "The sentence used the opposite word \"non-governmental\", not the member \"governmental\"."
+    },
+    {
+      "family": "govern", "word": "governmental", "pos": "adjective",
+      "field": "ex.speaking",
+      "old": "I would like to work for a non-governmental organization that supports rural schools.",
+      "new": "In my country, governmental bodies and charities often work together to support rural schools.",
+      "category": "example",
+      "reason": "The sentence used the opposite word \"non-governmental\", not the member \"governmental\"."
+    },
+    {
+      "family": "motivate", "word": "unmotivated", "pos": "adjective",
+      "field": "mistakes",
+      "old": "Unmotivated = never had the wish. Demotivated = had it but lost it because of something. \"Inmotivated\" does not exist.",
+      "new": "Unmotivated = without the wish to act, for any reason. Demotivated = had the wish but lost it because of something. \"Inmotivated\" does not exist.",
+      "category": "definition",
+      "reason": "Unmotivated does not mean the wish was never there; the entry's own examples describe a temporary lack of motivation."
+    },
+    {
+      "family": "motivate",
+      "field": "usage.avoid",
+      "old": "Do not use \"motivate\" when someone is forced or ordered. \"The police motivated him to stop the car\" is wrong — say \"The police ordered him to stop\". Motivation comes from wanting to, not from having to. Also, only people can be motivated: \"The rain motivated the flood\" is wrong — say \"The rain caused the flood\".",
+      "new": "Do not use \"motivate\" when someone is forced or ordered. \"The police motivated him to stop the car\" is wrong — say \"The police ordered him to stop\". Motivation comes from wanting to, not from having to. Also, do not use \"motivate\" for a physical cause: \"The rain motivated the flood\" is wrong — say \"The rain caused the flood\".",
+      "category": "other",
+      "reason": "\"Only people can be motivated\" is too strong and contradicts the family's own collocation \"politically motivated\" (used of actions and decisions)."
+    },
+    {
+      "family": "analyze", "word": "analyst", "pos": "noun",
+      "field": "formation",
+      "old": "analyze (verb) + -ist (a person who does something) → analyst.",
+      "new": "analyze (verb) → analyst (a person who analyzes). The person ending sounds like -ist, but here it is spelled -yst: the y of analyze stays.",
+      "category": "derivation",
+      "reason": "Analyst is spelled with -yst; \"analyze + -ist\" as written would give the misspelling \"analist\"."
+    },
+    {
+      "family": "analyze", "word": "analyst", "pos": "noun",
+      "field": "memory",
+      "old": "-ist is a person: artist, scientist, analyst.",
+      "new": "The ending sounds like -ist (artist, scientist), but an analyst keeps the Y of analYze: analYst.",
+      "category": "spelling",
+      "reason": "The note presented analyst as an -ist word, which invites the misspelling \"analist\"."
+    }
+  ],
+  "flags": [
+    {
+      "family": "analyze", "word": "analyze", "pos": "verb", "field": "affixes",
+      "category": "derivation",
+      "issue": "Affix is listed as \"-ize\" but the word ends in -yze (the formation note itself says -yze). Likewise analyst lists \"-ist\" although the spelling is -yst. If the affix list is free text, change them to \"-yze\" and \"-yst\"; if it is a controlled list used for cross-links, keep them but be aware they do not match the spelling."
+    },
+    {
+      "family": "populate", "word": "populate", "pos": "verb", "field": "ex.professional",
+      "category": "example",
+      "issue": "\"The form is populated automatically with the customer's details\" uses the computing sense (to fill a form or table with data), which the definition does not cover. Either add that sense to the definition or replace the sentence with one about people living in a place."
+    },
+    {
+      "family": "develop", "word": "development", "pos": "noun", "field": "ex.writing",
+      "category": "example",
+      "issue": "This sentence (\"Economic development should not come at the cost of the natural environment.\") is word-for-word the same as ex.writing of \"economic\" in the economy family. Not wrong, but one of the two should be reworded so learners do not meet the same sentence twice."
+    },
+    {
+      "family": "motivate", "field": "lookalike:motive",
+      "category": "derivation",
+      "issue": "\"motive\" is listed both under related and under lookalike, and the formation note of motivate says it is built from motive + -ate. It is a true relative, not a lookalike; I would keep the related note and drop the lookalike entry (or add motive as a family member)."
+    },
+    {
+      "family": "prioritize", "word": "prior", "pos": "adjective", "field": "ex.writing",
+      "category": "example",
+      "issue": "The sentence uses the fixed phrase \"prior to\" (which works as a preposition), not prior as an adjective before a noun. Acceptable because the grammar note covers \"prior to\", but an attributive example such as \"without prior notice\" would illustrate the adjective better."
+    },
+    {
+      "family": "govern", "word": "governmental", "pos": "adjective", "field": "col",
+      "category": "collocation",
+      "issue": "\"non-governmental organization\" is a collocation of the separate word non-governmental. Harmless and useful for learners (NGO), so left in place; remove only if collocations must contain the bare member."
+    }
+  ]
+}

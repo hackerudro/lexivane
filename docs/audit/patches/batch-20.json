@@ -1,0 +1,135 @@
+{
+  "batch": "20",
+  "reviewed": [
+    "utilize",
+    "visible",
+    "volunteer",
+    "abstract",
+    "accumulate",
+    "advocate",
+    "allocate",
+    "ambiguous",
+    "appear",
+    "arbitrary",
+    "assemble",
+    "assign",
+    "assist",
+    "sure",
+    "attach",
+    "attain",
+    "bias",
+    "capacity",
+    "cease",
+    "challenge",
+    "circumstance",
+    "cite",
+    "coincide",
+    "collapse",
+    "compatible",
+    "compel",
+    "complement",
+    "comply"
+  ],
+  "patches": [
+    {
+      "family": "visible",
+      "word": "visibility",
+      "pos": "noun",
+      "field": "mistakes",
+      "old": "Say \"poor visibility\" or \"low visibility\", not \"bad visibility\" or \"small visibility\". Do not say \"a visibility\".",
+      "new": "Say \"poor visibility\" or \"low visibility\", not \"small visibility\" or \"weak visibility\". Do not say \"a visibility\".",
+      "category": "collocation",
+      "reason": "\"Bad visibility\" is a normal, accepted collocation, so it should not be listed as an error."
+    },
+    {
+      "family": "sure",
+      "word": "sure",
+      "pos": "adjective",
+      "field": "mistakes",
+      "old": "\"I am sure to pass\" means other people are certain I will pass; for your own belief say \"I am sure (that) I will pass\". In writing, avoid \"sure\" as an adverb: not \"It sure is hot\" but \"It certainly is hot\".",
+      "new": "\"I am sure to pass\" means \"I will certainly pass\" (it describes the result, not a feeling); for your own belief say \"I am sure (that) I will pass\". In writing, avoid \"sure\" as an adverb: not \"It sure is hot\" but \"It certainly is hot\".",
+      "category": "grammar",
+      "reason": "\"Sure to do\" means certain to happen in the speaker's view; it does not mean that other people are certain."
+    },
+    {
+      "family": "cease",
+      "word": "ceasefire",
+      "pos": "noun",
+      "field": "mistakes",
+      "old": "As a noun it is one word (a ceasefire). The two-word form \"cease fire\" is the order given to soldiers.",
+      "new": "As a noun it is one word (a ceasefire) or, mainly in American English, hyphenated (a cease-fire). The two separate words \"cease fire\" are the order given to soldiers.",
+      "category": "spelling",
+      "reason": "The note said the noun is only one word, which contradicts the valid variant \"cease-fire\" listed in alt and forms."
+    },
+    {
+      "family": "collapse",
+      "word": "collapse",
+      "pos": "noun",
+      "field": "grammar",
+      "old": "Uncountable or singular noun. Pattern: the collapse OF something. Common phrases: on the verge / brink OF collapse, in a state of collapse.",
+      "new": "Usually singular or uncountable; a plural is possible for separate events (two bank collapses). Pattern: the collapse OF something. Common phrases: on the verge / brink OF collapse, in a state of collapse.",
+      "category": "grammar",
+      "reason": "The noun is also countable (the entry itself lists the plural \"collapses\"), so \"uncountable or singular\" was inconsistent."
+    },
+    {
+      "family": "compel",
+      "word": "compulsory",
+      "pos": "adjective",
+      "field": "def",
+      "old": "Something that must be done because of a law or a rule.",
+      "new": "Required by a law or a rule, so that you must do it.",
+      "category": "definition",
+      "reason": "The definition was worded as a noun (\"Something that...\") although the word is an adjective."
+    }
+  ],
+  "flags": [
+    {
+      "family": "attach",
+      "field": "root.origin",
+      "category": "etymology",
+      "issue": "Root is given as \"a- + tache (Old French): to fasten with a nail or pin\". Modern dictionaries usually derive attach from Old French atachier, an alteration of estachier (to fasten, fix), from estache (a stake). The \"tache = nail\" account is an older, disputed explanation. I would reword the root to \"atachier (Old French): to fasten, to fix\" and drop the nail/pin gloss, but did not patch because sources differ."
+    },
+    {
+      "family": "sure",
+      "word": "assure",
+      "pos": "verb",
+      "field": "formation",
+      "category": "etymology",
+      "issue": "Formation says \"Latin ad- ... + sure\", which joins a Latin prefix to the English word. Historically it is Old French assurer, from Latin ad- (to) + securus (safe). Acceptable as a simplification; consider rewording for accuracy."
+    },
+    {
+      "family": "sure",
+      "field": "lookalike:sore",
+      "category": "pronunciation",
+      "issue": "The note says sore has a \"similar sound for some speakers\". The true sound-alike of sure (for speakers who say SHOR) is \"shore\"; sore begins with s, not sh. Consider replacing the lookalike with \"shore\" or rewording the note as an s / sh confusion."
+    },
+    {
+      "family": "ambiguous",
+      "word": "ambiguity",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "spelling",
+      "issue": "The note lists \"ambiguousness\" next to the non-word \"ambiguousity\" as a spelling error. \"Ambiguousness\" is a real, though rare, dictionary word. I would say: not \"ambiguousity\"; \"ambiguousness\" exists but is rare, so use \"ambiguity\"."
+    },
+    {
+      "family": "accumulate",
+      "field": "usage.improved",
+      "category": "grammar",
+      "issue": "\"Plastic waste has accumulated in the oceans for many years\" is acceptable, but with \"for many years\" the continuous form \"has been accumulating\" is more natural (usage.target would then become \"accumulating\"). Left unchanged because the simple form is not wrong."
+    },
+    {
+      "family": "collapse",
+      "word": "collapsible",
+      "pos": "adjective",
+      "field": "member",
+      "category": "other",
+      "issue": "The level value is missing (\"-\"). The same gap occurs for comply / non-compliance. An editor should assign levels (probably C1 for both)."
+    },
+    {
+      "family": "compatible",
+      "field": "usage.target",
+      "category": "other",
+      "issue": "Level inconsistency, not patched because levels are editorial: the family is marked B2 while its base word \"compatible\" is marked C1. The same mismatch (family B2, base C1) occurs in the families cite, coincide and compel."
+    }
+  ]
+}

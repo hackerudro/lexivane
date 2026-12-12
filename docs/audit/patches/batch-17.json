@@ -1,0 +1,111 @@
+{
+  "batch": "17",
+  "reviewed": [
+    "satisfy", "please", "enjoy", "excite", "fascinate", "frustrate", "disappoint",
+    "admire", "respect", "honest", "patient", "convenient", "necessary", "certain",
+    "likely", "frequent", "extreme", "intense", "strong", "wide", "deep", "adequate",
+    "adjust", "alter", "anticipate", "appropriate", "approximate", "attribute"
+  ],
+  "patches": [
+    {
+      "family": "please",
+      "field": "lookalike:plead",
+      "old": "To ask for something in a strong, emotional way, or to answer a charge in court. Not connected with please.",
+      "new": "To ask for something in a strong, emotional way, or to answer a charge in court. Its meaning is different from please.",
+      "category": "etymology",
+      "reason": "Plead goes back through Old French to Latin placitum, from placere, so it is historically connected with please; only the meaning differs."
+    },
+    {
+      "family": "extreme",
+      "word": "extremism",
+      "pos": "noun",
+      "field": "memory",
+      "old": "-ism is a system of ideas: tourism, racism, extremism.",
+      "new": "-ism is a system of ideas: racism, socialism, extremism.",
+      "category": "other",
+      "reason": "Tourism is an activity and an industry, not a system of ideas, so it is a wrong example of this meaning of -ism."
+    },
+    {
+      "family": "alter",
+      "word": "alternate",
+      "pos": "verb",
+      "field": "col",
+      "old": "alternate between A and B; alternate with; alternate days; alternate weeks",
+      "new": "alternate between A and B; alternate with; alternate A with B; alternate between the two",
+      "category": "collocation",
+      "reason": "\"Alternate days\" and \"alternate weeks\" use the adjective alternate (every second), not this verb member."
+    },
+    {
+      "family": "adjust",
+      "word": "adjustable",
+      "pos": "adjective",
+      "field": "ex.writing",
+      "old": "Adjustable working hours allow parents to combine a career with family life.",
+      "new": "Schools should provide adjustable desks and chairs so that children of different heights can sit comfortably.",
+      "category": "example",
+      "reason": "The natural phrase is \"flexible working hours\"; adjustable is used for objects and settings, as the entry's own grammar note says."
+    }
+  ],
+  "flags": [
+    {
+      "family": "necessary",
+      "word": "necessity",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "grammar",
+      "issue": "The note presents \"the necessity to save water\" as an error. \"Necessity (for someone) to do something\" is an accepted pattern (\"There is no necessity to hurry\"), so the rule is too strict. I would reword it to say that \"the necessity of + -ing\" is the most common pattern rather than call the infinitive wrong."
+    },
+    {
+      "family": "wide",
+      "word": "width",
+      "pos": "noun",
+      "field": "ant",
+      "category": "other",
+      "issue": "\"length; height\" are other dimensions, not opposites of width. The same applies to \"height\" in the ant list of depth (family deep). I would remove them (width has no real antonym; depth can keep \"shallowness\")."
+    },
+    {
+      "family": "adjust",
+      "field": "root.form",
+      "category": "etymology",
+      "issue": "This family has no root line at all, unlike the other 27 families on the sheet. If one is wanted: ajuster / ajoster (Old French), \"to bring near, to make fit\", from Latin ad- + juxta (near); the spelling was later influenced by \"just\"."
+    },
+    {
+      "family": "admire",
+      "word": "admirer",
+      "pos": "noun",
+      "field": "ex.speaking",
+      "category": "example",
+      "issue": "The example and the mistakes note name a real person (Rabindranath Tagore). If the no-real-people rule applies to existing examples, replace with a generic phrase such as \"a great admirer of classical Bengali poetry\"."
+    },
+    {
+      "family": "attribute",
+      "word": "attribution",
+      "pos": "noun",
+      "field": "ex.speaking",
+      "category": "example",
+      "issue": "The example names a real person (Einstein), and so does the grammar note of the verb attribute (\"The quote is attributed to Einstein\"). If the no-real-people rule applies to existing text, replace with a generic wording such as \"a famous scientist\"."
+    },
+    {
+      "family": "approximate",
+      "word": "approximately",
+      "pos": "adverb",
+      "field": "ex.writing",
+      "category": "example",
+      "issue": "\"Approximately one third of the food produced in the world is wasted every year\" states a real-world statistic that cannot be verified here. Consider a neutral sentence without a factual claim, for example about the figures in a chart."
+    },
+    {
+      "family": "likely",
+      "word": "likely",
+      "pos": "adjective",
+      "field": "syn",
+      "category": "other",
+      "issue": "\"possible\" is listed as a synonym, but the family's own related note says possible is weaker than likely. Minor inconsistency; I would drop \"possible\" from the list."
+    },
+    {
+      "family": "wide",
+      "field": "lookalike:wild",
+      "category": "spelling",
+      "issue": "\"One letter different from wide\" is loose: wild is not wide with one letter replaced (w-i-d-e vs w-i-l-d; two positions differ). I would say \"It looks similar to wide\" instead."
+    }
+  ]
+}

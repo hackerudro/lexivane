@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "ancestor",
+  "base": "ancestor",
+  "lists": [
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "society",
+   "science"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "An ancestor is a person in your family who lived a long time ago, before your grandparents. Ancestral is the adjective: belonging to or coming from your ancestors. Ancestry is the noun for your family origins as a whole: the line of people you come from.",
+  "root": {
+   "form": "ante- + cedere",
+   "origin": "Latin",
+   "meaning": "before + to go: a person who has gone before"
+  },
+  "usage": {
+   "basic": "My family still owns the old house in the village where our family lived for many generations.",
+   "improved": "My family still owns our ancestral home in the village.",
+   "target": "ancestral",
+   "why": "\"Ancestral home\" says in two words that the house has belonged to the family for many generations. It is a natural phrase in both speaking and writing.",
+   "avoid": "Do not use \"ancestor\" for relatives you have met. Your grandparents are not usually called your ancestors; the word is for people in your family who lived long before you were born. Do not use it for the people who come after you either: those are your descendants."
+  },
+  "related": [
+   {
+    "word": "descendant",
+    "note": "The opposite direction in time: your children, grandchildren and the people who come after them. You are a descendant of your ancestors."
+   },
+   {
+    "word": "forefather",
+    "note": "An ancestor, especially a man. It is a more literary word, common in speeches about a nation's history."
+   },
+   {
+    "word": "heritage",
+    "note": "The traditions, buildings and culture that a family or a nation receives from earlier generations."
+   }
+  ],
+  "members": [
+   {
+    "word": "ancestor",
+    "pos": "noun",
+    "role": "base",
+    "def": "A person in your family who lived a long time ago, usually before your grandparents.",
+    "bn": "পূর্বপুরুষ",
+    "ipa": "/ˈænsɛstər/",
+    "say": "AN-ses-ter",
+    "ex": {
+     "everyday": "My ancestors were farmers in the north of the country.",
+     "professional": "The museum guide explained how our early ancestors made tools from stone.",
+     "speaking": "I would love to know more about my ancestors, but my family kept very few records.",
+     "writing": "Many traditions that people follow today were started by their ancestors centuries ago."
+    },
+    "syn": [
+     "forefather",
+     "forebear"
+    ],
+    "ant": [
+     "descendant"
+    ],
+    "col": [
+     "distant ancestors",
+     "early ancestors",
+     "a common ancestor",
+     "human ancestors",
+     "the land of one's ancestors"
+    ],
+    "grammar": "Countable noun, usually plural: my ancestors. It can also mean an early form of an animal, a plant or a machine: the wolf is the ancestor of the dog. Pattern: an ancestor of something.",
+    "mistakes": "Do not mix up ancestor and descendant. Ancestors lived before you; descendants come after you. \"My ancestors will live in this house one day\" is wrong; say \"My descendants will live in this house one day\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "ANCestor and ANCient both begin with ANC, and both point to long ago. Your ancestors are the ancient members of your family.",
+    "formation": "From Latin antecessor (a person who goes before): ante (before) + cedere (to go). The word became shorter in Old French before it reached English.",
+    "affixes": [],
+    "forms": [
+     "ancestors"
+    ]
+   },
+   {
+    "word": "ancestral",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Belonging to, or coming from, the people in your family who lived long ago.",
+    "bn": "পৈতৃক; পূর্বপুরুষের",
+    "ipa": "/ænˈsɛstrəl/",
+    "say": "an-SES-trul",
+    "ex": {
+     "everyday": "We visit our ancestral village every year during the holidays.",
+     "professional": "The lawyer was asked to settle a dispute over ancestral land.",
+     "speaking": "My ancestral home is in a small village, and my grandparents still live there.",
+     "writing": "Many families who move to cities keep strong ties with their ancestral villages."
+    },
+    "syn": [
+     "inherited",
+     "family"
+    ],
+    "ant": [],
+    "col": [
+     "ancestral home",
+     "ancestral land",
+     "ancestral village",
+     "ancestral property",
+     "ancestral roots"
+    ],
+    "grammar": "Adjective, almost always before a noun: ancestral home, ancestral land. It is not used with \"very\" and has no comparative form.",
+    "mistakes": "Notice the spelling and the stress: an-SES-tral, with no \"o\". Do not write \"ancestoral\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "ancestor + al, with the o squeezed out. An ancestral home is the home of your ancestors: the house where the family's story began.",
+    "formation": "ancestor (noun) + -al → ancestral (adjective). The \"o\" is dropped: ancestr- + -al.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "ancestry",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The family, people or place that a person comes from, going back many generations.",
+    "bn": "বংশ; বংশপরিচয়",
+    "ipa": "/ˈænsɛstri/",
+    "say": "AN-ses-tree",
+    "ex": {
+     "everyday": "She found out that part of her ancestry is from a region near the mountains.",
+     "professional": "The form asks about nationality, not ancestry.",
+     "speaking": "I can trace my ancestry back only four generations, which is not very far.",
+     "writing": "People of mixed ancestry often grow up with more than one language and culture."
+    },
+    "syn": [
+     "descent",
+     "origins",
+     "roots"
+    ],
+    "ant": [],
+    "col": [
+     "trace one's ancestry",
+     "of mixed ancestry",
+     "family ancestry",
+     "common ancestry",
+     "share an ancestry"
+    ],
+    "grammar": "Usually uncountable or singular: her ancestry. Common patterns: of + adjective + ancestry (of mixed ancestry); trace your ancestry (back) to a place or a time.",
+    "mistakes": "Ancestry is the whole line; an ancestor is one person in it. Say \"One of my ancestors was a sailor\", not \"One of my ancestry was a sailor\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The ending -ry often names a whole collection: jewel → jewelry, machine → machinery. Ancestry is all your ancestors taken together.",
+    "formation": "ancestor (noun) + -y → ancestry (noun). The \"o\" is dropped: ancestr- + -y.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "ancestries"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "annual",
+  "base": "annual",
+  "lists": [
+   "oxford3000",
+   "awl",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "employment",
+   "government"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Annual is the adjective: happening once every year, or counted over one year. Annually is the adverb: once a year, every year. Biannual means happening twice a year. An anniversary is the date on which something important happened in an earlier year; it comes from the same Latin root, annus (year), and not from the English word annual itself.",
+  "root": {
+   "form": "annus",
+   "origin": "Latin",
+   "meaning": "year"
+  },
+  "usage": {
+   "basic": "The company has a big meeting that happens one time every year in March.",
+   "improved": "The company holds its annual meeting in March.",
+   "target": "annual",
+   "why": "\"Annual\" packs \"that happens once every year\" into one word placed before the noun. It is the normal word in reports and in descriptions of charts: annual income, annual rainfall.",
+   "avoid": "In relaxed conversation \"annual\" can sound like office language. \"We make an annual visit to my aunt\" is correct but stiff; \"We visit my aunt every year\" is more natural. Also do not add \"every year\" to it: \"an annual festival every year\" says the same thing twice."
+  },
+  "related": [
+   {
+    "word": "yearly",
+    "note": "The same meaning as annual, in plainer English. Yearly is a little less formal: a yearly check-up, an annual medical examination."
+   },
+   {
+    "word": "quarterly",
+    "note": "Four times a year, once every three months. Common in business: a quarterly report."
+   },
+   {
+    "word": "perennial",
+    "note": "Lasting for many years, or coming back again and again: a perennial problem. It shares the root annus but has a different meaning."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "biennial",
+    "note": "Once every two years. Biannual is twice in one year. The two are confused so often that many writers say \"twice a year\" or \"every two years\" instead."
+   },
+   {
+    "word": "annul",
+    "note": "A verb: to state officially that a marriage, an election or an agreement no longer counts. One letter shorter than annual, and no connection with years."
+   }
+  ],
+  "members": [
+   {
+    "word": "annual",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Happening once every year; also, counted or measured over a period of one year.",
+    "bn": "বার্ষিক; বাৎসরিক",
+    "ipa": "/ˈænjuəl/",
+    "say": "AN-yoo-ul",
+    "ex": {
+     "everyday": "The village holds its annual fair at the end of winter.",
+     "professional": "Staff can take up to twenty days of annual leave.",
+     "speaking": "My family has an annual tradition of meeting at my grandmother's house for the new year.",
+     "writing": "The chart shows the annual rainfall in three regions over a ten-year period."
+    },
+    "syn": [
+     "yearly"
+    ],
+    "ant": [],
+    "col": [
+     "annual report",
+     "annual income",
+     "annual leave",
+     "annual meeting",
+     "annual budget",
+     "annual event"
+    ],
+    "grammar": "Adjective, almost always before a noun: an annual event, annual income. It has no comparative form. As a noun, an annual is a plant that lives for only one year, or a book that comes out once a year; this use is much less common.",
+    "mistakes": "Do not add \"every year\" after it: \"an annual meeting every year\" repeats the idea. Check the spelling too: annual has a double n and one l; \"anual\" is wrong.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "ANNual and ANNiversary both carry ANN, from Latin annus, a year. When you see ANN at the start of a word, think \"year\".",
+    "formation": "From Latin annualis (yearly), from annus (year). The ending -al makes an adjective.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "annually",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Once every year; in each year.",
+    "bn": "প্রতি বছর; বছরে একবার",
+    "ipa": "/ˈænjuəli/",
+    "say": "AN-yoo-uh-lee",
+    "ex": {
+     "everyday": "The fee for the sports club is paid annually.",
+     "professional": "Our safety equipment is checked annually by an outside inspector.",
+     "speaking": "I see my dentist annually, although I know I should go more often.",
+     "writing": "Large numbers of tourists visit the coast annually, which puts pressure on local water supplies."
+    },
+    "syn": [
+     "yearly",
+     "every year",
+     "each year"
+    ],
+    "ant": [],
+    "col": [
+     "paid annually",
+     "held annually",
+     "reviewed annually",
+     "published annually",
+     "updated annually"
+    ],
+    "grammar": "Adverb. Usually after the verb or at the end of the clause: The prize is awarded annually. After a number it means \"per year\": The factory produces 5,000 cars annually.",
+    "mistakes": "Do not write \"annually every year\"; annually already means every year. Spelling: annual + -ly = annually, with a double n and a double l.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "annual + ly. Your birthday comes annually: once a year, never twice.",
+    "formation": "annual (adjective) + -ly → annually (adverb).",
+    "affixes": [
+     "-al",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "biannual",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Happening twice every year.",
+    "bn": "বছরে দুবার হয় এমন; ষাণ্মাসিক",
+    "ipa": "/baɪˈænjuəl/",
+    "say": "by-AN-yoo-ul",
+    "ex": {
+     "everyday": "The school sends parents a biannual report, in June and in December.",
+     "professional": "The board holds a biannual review of all major projects.",
+     "speaking": "My college has a biannual book sale, and I always buy far too much.",
+     "writing": "A biannual inspection is more likely to find safety problems than a single yearly visit."
+    },
+    "syn": [
+     "twice-yearly",
+     "half-yearly",
+     "semiannual"
+    ],
+    "ant": [],
+    "col": [
+     "a biannual meeting",
+     "a biannual report",
+     "a biannual review",
+     "a biannual event"
+    ],
+    "grammar": "Adjective, before a noun: a biannual meeting. Because many readers confuse it with biennial, careful writers often say \"twice a year\" or \"twice-yearly\" instead.",
+    "mistakes": "Biannual = twice a year. Biennial = once every two years. Do not use biannual for an event that is held every second year.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "bi- = two, annual = yearly: two times in one year. The word for \"every two years\" has an E: biEnnial, as in Every second year.",
+    "formation": "bi- (two, twice) + annual (adjective) → biannual (adjective): twice a year.",
+    "affixes": [
+     "bi-",
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "anniversary",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A date that is exactly one or more years after an important event, often a day when people remember or celebrate that event.",
+    "bn": "বার্ষিকী; বর্ষপূর্তি",
+    "ipa": "/ˌænəˈvɜrsəri/",
+    "say": "an-uh-VUR-suh-ree",
+    "ex": {
+     "everyday": "My parents went out for dinner on their wedding anniversary.",
+     "professional": "The firm marked its tenth anniversary with a small party for the staff.",
+     "speaking": "Last year was my grandparents' fiftieth anniversary, so the whole family came together.",
+     "writing": "National anniversaries give citizens a chance to remember their shared history."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "wedding anniversary",
+     "celebrate an anniversary",
+     "mark the anniversary",
+     "the tenth anniversary",
+     "the anniversary of the event"
+    ],
+    "grammar": "Countable noun. Pattern: the anniversary of an event (the anniversary of the school's opening). Use an ordinal number: the fifth anniversary, the fiftieth anniversary. Preposition: on our anniversary.",
+    "mistakes": "For a living person, the day is a birthday: say \"Today is my birthday\", not \"Today is my birth anniversary\". Also use an ordinal number: \"our tenth anniversary\", not \"our ten anniversary\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "ANNI (year) + VERS (turn): the year has turned, and the date has come round again.",
+    "formation": "From Latin anniversarius (returning every year): annus (year) + versus (turned). The word anniversary shares the root annus with annual; it is not formed from the English word annual.",
+    "affixes": [
+     "-ary"
+    ],
+    "forms": [
+     "anniversaries"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "appeal",
+  "base": "appeal",
+  "lists": [
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "crime",
+   "government"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "To appeal (verb) is to ask people seriously for help, to be attractive or interesting to someone, or to ask a higher court to change a decision. An appeal (noun) is the request itself, or the quality that makes something attractive. Appealing describes something that attracts you; unappealing describes something that does not.",
+  "root": {
+   "form": "appellare",
+   "origin": "Latin",
+   "meaning": "to call on someone, to speak to someone"
+  },
+  "usage": {
+   "basic": "Many young workers like the idea of flexible hours.",
+   "improved": "Flexible hours appeal to many young workers.",
+   "target": "appeal",
+   "why": "\"Appeal to\" puts the attractive thing first, as the subject. That is useful when the essay is about the thing and not about the people, and it sounds less personal than \"like\".",
+   "avoid": "Do not use \"appeal\" for a small everyday request. \"I appealed to my brother to pass the salt\" sounds much too serious; say \"asked\". An appeal is an earnest request, often a public one, for help or support."
+  },
+  "related": [
+   {
+    "word": "attract",
+    "note": "To pull interest toward something. \"The job attracts me\" and \"The job appeals to me\" mean nearly the same, but appeal needs \"to\"."
+   },
+   {
+    "word": "request",
+    "note": "A polite or official act of asking. A request can be small; an appeal is urgent and often made to many people."
+   },
+   {
+    "word": "plead",
+    "note": "To ask in a strong, emotional way, almost begging. It is more personal and more desperate than appeal."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "appear",
+    "note": "To come into view, or to seem. Only the last letter is different, but the meaning is not connected: \"It appears to me\" (it seems) is not \"It appeals to me\" (I like it)."
+   }
+  ],
+  "members": [
+   {
+    "word": "appeal",
+    "pos": "verb",
+    "role": "base",
+    "def": "To ask people seriously, and often publicly, for help, money or information.",
+    "bn": "আবেদন জানানো; আকুল অনুরোধ করা",
+    "ipa": "/əˈpil/",
+    "say": "uh-PEEL",
+    "ex": {
+     "everyday": "The family appealed for help in finding their lost dog.",
+     "professional": "The police are appealing to anyone who saw the accident to contact them.",
+     "speaking": "When our local library was about to close, we appealed to the council to save it.",
+     "writing": "Charities often appeal to the public for donations after a natural disaster."
+    },
+    "syn": [
+     "plead",
+     "call for",
+     "request"
+    ],
+    "ant": [],
+    "col": [
+     "appeal for help",
+     "appeal for calm",
+     "appeal to the public",
+     "appeal to someone to do something",
+     "appeal directly",
+     "appeal against a decision"
+    ],
+    "grammar": "In most uses it is intransitive and needs a preposition. Appeal for something (help, calm, donations). Appeal to someone to do something. Appeal to someone can also mean \"attract them\"; in that meaning it is not normally used in continuous tenses: \"The idea appeals to me\". In British English you appeal against a decision; in American English you usually appeal a decision, with no preposition.",
+    "mistakes": "Do not leave out \"to\" in the meaning \"attract\": \"This job appeals to me\", not \"This job appeals me\". The attractive thing is the subject, so do not say \"I appeal to this job\".",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "appeal|verb#2",
+      "def": "To be attractive or interesting to someone.",
+      "bn": "আকৃষ্ট করা; ভালো লাগা",
+      "ex": "The quiet life of the village appeals to me more and more."
+     },
+     {
+      "id": "appeal|verb#3",
+      "def": "To ask a higher court or a person in authority to change a decision.",
+      "bn": "আপিল করা",
+      "ex": "The company plans to appeal against the fine."
+     }
+    ],
+    "freq": "high",
+    "memory": "Inside ap-PEAL you can hear the peal of a bell that calls people together. To appeal is to call out to people for help.",
+    "formation": "From Latin appellare (to call on someone, to address), through Old French apeler.",
+    "affixes": [],
+    "forms": [
+     "appeals",
+     "appealed",
+     "appealing"
+    ]
+   },
+   {
+    "word": "appeal",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A serious request for help, money or information, often made to the public.",
+    "bn": "আবেদন; আর্জি",
+    "ipa": "/əˈpil/",
+    "say": "uh-PEEL",
+    "ex": {
+     "everyday": "The school made an appeal for old books and toys.",
+     "professional": "The hospital launched an appeal to raise money for new equipment.",
+     "speaking": "I once gave some money to a television appeal for flood victims.",
+     "writing": "A direct appeal to the public can raise money far more quickly than a slow official process."
+    },
+    "syn": [
+     "request",
+     "plea",
+     "call"
+    ],
+    "ant": [],
+    "col": [
+     "launch an appeal",
+     "make an appeal",
+     "an urgent appeal",
+     "an appeal for help",
+     "wide appeal",
+     "lose its appeal"
+    ],
+    "grammar": "Countable when it is a request: an appeal for help, an appeal to parents. Uncountable when it means attraction: The film has wide appeal. Patterns: an appeal for something; an appeal to someone; an appeal against a decision.",
+    "mistakes": "The usual verbs are make and launch: \"The school made an appeal for books\", not \"did an appeal\" or \"gave an appeal\".",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "appeal|noun#2",
+      "def": "The quality that makes a person or thing attractive or interesting.",
+      "bn": "আকর্ষণ; আবেদন",
+      "ex": "For me, the appeal of the job is the chance to travel."
+     },
+     {
+      "id": "appeal|noun#3",
+      "def": "A formal request to a court or a person in authority to change a decision.",
+      "bn": "আপিল",
+      "ex": "Her lawyer has made an appeal against the court's decision."
+     }
+    ],
+    "freq": "high",
+    "memory": "Three A's: an appeal Asks for help, Attracts people, or goes to court Again.",
+    "formation": "appeal (verb) → appeal (noun), with no change in form: the act of appealing, or the power to attract.",
+    "affixes": [],
+    "forms": [
+     "appeals"
+    ]
+   },
+   {
+    "word": "appealing",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Attractive or interesting; making you want to have, do or try something.",
+    "bn": "আকর্ষণীয়; মনোগ্রাহী",
+    "ipa": "/əˈpilɪŋ/",
+    "say": "uh-PEE-ling",
+    "ex": {
+     "everyday": "The cake in the window looked very appealing.",
+     "professional": "A shorter working week is an appealing offer for new staff.",
+     "speaking": "The idea of living near the sea is very appealing to me.",
+     "writing": "Cheap fast food is appealing to busy families, which partly explains its popularity."
+    },
+    "syn": [
+     "attractive",
+     "tempting",
+     "inviting"
+    ],
+    "ant": [
+     "unappealing",
+     "unattractive",
+     "off-putting"
+    ],
+    "col": [
+     "an appealing idea",
+     "an appealing option",
+     "find something appealing",
+     "appealing to customers",
+     "look appealing",
+     "visually appealing"
+    ],
+    "grammar": "Adjective. Before a noun (an appealing idea) or after be / look / sound / find (It sounds appealing; I find it appealing). Pattern: appealing to someone. Comparative: more appealing.",
+    "mistakes": "Appealing describes the thing, not your feeling. Say \"The offer is appealing\" or \"I am attracted by the offer\", not \"I am appealing by the offer\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "If something appeals to you, it is appealing. The -ing form names the thing that does the attracting.",
+    "formation": "appeal (verb) + -ing → appealing (adjective): having appeal.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unappealing",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not attractive or interesting; not making you want it.",
+    "bn": "অনাকর্ষণীয়; মন টানে না এমন",
+    "ipa": "/ˌʌnəˈpilɪŋ/",
+    "say": "un-uh-PEE-ling",
+    "ex": {
+     "everyday": "The soup was cold and grey and looked completely unappealing.",
+     "professional": "Long hours and low pay make the job unappealing to graduates.",
+     "speaking": "I find the idea of a twelve-hour flight quite unappealing.",
+     "writing": "If public transport is slow and crowded, it will remain unappealing to people who own cars."
+    },
+    "syn": [
+     "unattractive",
+     "uninviting",
+     "off-putting"
+    ],
+    "ant": [
+     "appealing",
+     "attractive",
+     "tempting"
+    ],
+    "col": [
+     "find something unappealing",
+     "an unappealing prospect",
+     "an unappealing option",
+     "look unappealing",
+     "unappealing to customers"
+    ],
+    "grammar": "Adjective. Before a noun (an unappealing prospect) or after be / look / sound / find (I find it unappealing). Pattern: unappealing to someone.",
+    "mistakes": "The negative prefix is un-: unappealing, not \"disappealing\" or \"inappealing\". It is a fairly mild word; for something really horrible, say \"disgusting\" or \"awful\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "un- + appealing: it does not call to you at all. Picture a plate of cold, wet fries.",
+    "formation": "un- (not) + appealing (adjective) → unappealing (adjective).",
+    "affixes": [
+     "un-",
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "appoint",
+  "base": "appoint",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "business",
+   "leadership"
+  ],
+  "topics": [
+   "employment",
+   "government",
+   "healthcare"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "To appoint someone is to choose them officially for a job or a position. An appointment is the act of choosing someone, or the job itself; in daily life it is most often an arranged time to see a doctor, a dentist or another professional. An appointee is the person who has been appointed.",
+  "root": {
+   "form": "à point",
+   "origin": "Old French",
+   "meaning": "to the point: to settle or arrange something exactly"
+  },
+  "usage": {
+   "basic": "The board will pick a new director next month.",
+   "improved": "The board will appoint a new director next month.",
+   "target": "appoint",
+   "why": "\"Appoint\" shows that the choice is official and that the people who choose have the power to give the job. \"Pick\" could be any choice, even of players for a game.",
+   "avoid": "Do not use \"appoint\" when people vote: a president or a member of parliament is elected, not appointed. And do not use \"appointment\" for meeting a friend. \"I have an appointment with my friend at the cafe\" sounds like business; say \"I'm meeting my friend at the cafe\"."
+  },
+  "related": [
+   {
+    "word": "elect",
+    "note": "To choose someone by voting. A committee appoints a manager; the voters elect a mayor."
+   },
+   {
+    "word": "nominate",
+    "note": "To suggest someone officially for a job or a prize. A nominated person has been proposed but not yet chosen."
+   },
+   {
+    "word": "hire",
+    "note": "To give someone a job. Hire is the everyday word for any job; appoint is more formal and is used for positions of responsibility."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "disappoint",
+    "note": "To make someone sad because something was not as good as they hoped. It looks like dis- + appoint, but today its meaning has nothing to do with giving someone a job."
+   }
+  ],
+  "members": [
+   {
+    "word": "appoint",
+    "pos": "verb",
+    "role": "base",
+    "def": "To choose someone officially for a job or a position of responsibility.",
+    "bn": "নিয়োগ দেওয়া; নিযুক্ত করা",
+    "ipa": "/əˈpɔɪnt/",
+    "say": "uh-POYNT",
+    "ex": {
+     "everyday": "The club appointed my uncle as its new treasurer.",
+     "professional": "The company has appointed a new head of finance.",
+     "speaking": "At my school, the teachers appointed two students from each class to help new pupils.",
+     "writing": "Governments should appoint judges on the basis of ability, not political loyalty."
+    },
+    "syn": [
+     "name",
+     "select",
+     "assign"
+    ],
+    "ant": [
+     "dismiss",
+     "remove"
+    ],
+    "col": [
+     "appoint a manager",
+     "appoint someone as director",
+     "appoint a committee",
+     "appoint someone to a post",
+     "newly appointed",
+     "officially appoint"
+    ],
+    "grammar": "Transitive. Patterns: appoint someone; appoint someone (as) something (\"They appointed her (as) chair\"); appoint someone to a post or a committee; appoint someone to do something. The passive is very common: He was appointed manager in May. In formal English, \"at the appointed time\" means at the time that was arranged.",
+    "mistakes": "Do not say \"appoint someone for manager\". Say \"appoint someone as manager\" or simply \"appoint someone manager\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Point at one person and say \"The job is yours\". To ap-POINT is to point to the person who has been chosen.",
+    "formation": "From Old French apointier (to arrange, to settle), from the phrase à point (to the point).",
+    "affixes": [],
+    "forms": [
+     "appoints",
+     "appointed",
+     "appointing"
+    ]
+   },
+   {
+    "word": "appointment",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An arrangement to see someone at a fixed time, especially a doctor or another professional.",
+    "bn": "সাক্ষাতের নির্ধারিত সময়; অ্যাপয়েন্টমেন্ট",
+    "ipa": "/əˈpɔɪntmənt/",
+    "say": "uh-POYNT-munt",
+    "ex": {
+     "everyday": "I have a dentist's appointment at four o'clock.",
+     "professional": "Clients can book an appointment online or by phone.",
+     "speaking": "I had to cancel my appointment because the bus never came.",
+     "writing": "Long waits for hospital appointments are a serious problem in many public health systems."
+    },
+    "syn": [
+     "arrangement",
+     "booking",
+     "meeting"
+    ],
+    "ant": [],
+    "col": [
+     "make an appointment",
+     "book an appointment",
+     "cancel an appointment",
+     "miss an appointment",
+     "a doctor's appointment",
+     "by appointment"
+    ],
+    "grammar": "Countable noun. Patterns: an appointment with someone; an appointment at or for a time; an appointment to do something. Verbs: make, book, have, keep, miss, cancel. \"By appointment\" (no article) means only at a time arranged before.",
+    "mistakes": "Say \"make an appointment\" or \"book an appointment\", not \"take an appointment\". An appointment is with a doctor, a bank or an office; with friends you simply \"meet\" or \"have plans\".",
+    "cefr": "B1",
+    "senses": [
+     {
+      "id": "appointment|noun#2",
+      "def": "The act of choosing someone for a job or position; also the job itself.",
+      "bn": "নিয়োগ",
+      "ex": "Her appointment as head teacher surprised nobody."
+     }
+    ],
+    "freq": "high",
+    "memory": "The doctor's diary has one POINT in time with your name on it. That point is your appointment.",
+    "formation": "appoint (verb) + -ment → appointment (noun).",
+    "affixes": [
+     "-ment"
+    ],
+    "forms": [
+     "appointments"
+    ]
+   },
+   {
+    "word": "appointee",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who has been officially chosen for a job or position.",
+    "bn": "নিয়োগপ্রাপ্ত ব্যক্তি",
+    "ipa": "/əˌpɔɪnˈti/",
+    "say": "uh-poyn-TEE",
+    "ex": {
+     "everyday": "The new appointee at the town library has already changed the opening hours.",
+     "professional": "Each appointee must complete a training course in the first month.",
+     "speaking": "I think the latest appointee to our college board is a good choice, because she used to teach here.",
+     "writing": "A political appointee may lack the experience that a career official has built up over many years."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a political appointee",
+     "a new appointee",
+     "a government appointee",
+     "a recent appointee"
+    ],
+    "grammar": "Countable noun, fairly formal; common in news about government and in documents about hiring. Pattern: an appointee to a post or a board.",
+    "mistakes": "Do not confuse the two ends of the action. The board appoints; the appointee is the person who receives the job. The stress is on the last syllable: appoin-TEE.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ee marks the person who receives the action: an employee is employed, a trainee is trained, an appointee is appointed.",
+    "formation": "appoint (verb) + -ee → appointee (noun, the person who is appointed).",
+    "affixes": [
+     "-ee"
+    ],
+    "forms": [
+     "appointees"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "approve",
+  "base": "approve",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "government",
+   "employment",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "To approve of something is to think it is good or right; to approve a plan is to accept it officially. Approval is the noun: a good opinion, or official permission. To disapprove is the opposite: to think that something is bad or wrong. Disapproval is the feeling, or the words and looks, that show you think something is wrong.",
+  "root": {
+   "form": "ad- + probare",
+   "origin": "Latin",
+   "meaning": "to + to test or find good: to judge that something is good"
+  },
+  "usage": {
+   "basic": "The council has to say yes to the plan before work can start.",
+   "improved": "The council has to approve the plan before work can start.",
+   "target": "approve",
+   "why": "\"Approve\" shows that the yes is official and comes from a person or group with the power to decide. It is the normal verb for plans, budgets, loans and requests.",
+   "avoid": "Do not use \"approve\" for simple liking. \"I approve of this pizza\" works only as a joke; say \"I like this pizza\". Approve of is for a judgment that something is right or suitable, such as behavior, a decision or a person's choice."
+  },
+  "related": [
+   {
+    "word": "authorize",
+    "note": "To give official permission for something. It is close to approve, but it stresses the power to allow the action."
+   },
+   {
+    "word": "endorse",
+    "note": "To say publicly that you support a person, a plan or a product. You can endorse something without having the power to approve it."
+   },
+   {
+    "word": "consent",
+    "note": "To agree to something, or the agreement itself. Consent is given by the person affected; approval is given by the person in charge."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "improve",
+    "note": "To make something better. Only the beginning is different (im- and ap-), but the meaning is different: a manager improves a plan and then approves it."
+   }
+  ],
+  "members": [
+   {
+    "word": "approve",
+    "pos": "verb",
+    "role": "base",
+    "def": "To think that something is good or right; also, to accept a plan or a request officially.",
+    "bn": "অনুমোদন করা; সমর্থন করা",
+    "ipa": "/əˈpruv/",
+    "say": "uh-PROOV",
+    "ex": {
+     "everyday": "My mother does not approve of eating in front of the television.",
+     "professional": "The bank approved our loan within a week.",
+     "speaking": "My parents did not approve of my plan at first, but they changed their minds.",
+     "writing": "Before a new medicine can be sold, the authorities must approve it."
+    },
+    "syn": [
+     "accept",
+     "agree to",
+     "authorize"
+    ],
+    "ant": [
+     "disapprove",
+     "reject",
+     "refuse"
+    ],
+    "col": [
+     "approve a plan",
+     "approve a budget",
+     "approve a request",
+     "approve a loan",
+     "approve of someone",
+     "officially approve"
+    ],
+    "grammar": "Two patterns with two meanings. Approve of someone or something (intransitive) = have a good opinion: She approves of the idea. Approve something (transitive) = accept it officially: The committee approved the budget. Passive: The plan was approved by the board.",
+    "mistakes": "Do not drop \"of\" when you mean \"have a good opinion\": \"Her parents do not approve of her friends\", not \"do not approve her friends\". Without \"of\", approve means to give official permission.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "apPROVE contains PROVE. When a plan has proved that it is good, the boss approves it.",
+    "formation": "From Latin approbare (to judge as good): ad- (to) + probare (to test, to find good). It reached English through Old French aprover.",
+    "affixes": [],
+    "forms": [
+     "approves",
+     "approved",
+     "approving"
+    ]
+   },
+   {
+    "word": "approval",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The feeling or opinion that something is good; also, official permission for a plan or a request.",
+    "bn": "অনুমোদন; সম্মতি",
+    "ipa": "/əˈpruvəl/",
+    "say": "uh-PROO-vul",
+    "ex": {
+     "everyday": "He looked at his father, hoping for a sign of approval.",
+     "professional": "We cannot order the equipment until we have written approval from the director.",
+     "speaking": "When I was younger, I cared too much about the approval of my classmates.",
+     "writing": "Large building projects should require the approval of local residents."
+    },
+    "syn": [
+     "permission",
+     "consent",
+     "agreement"
+    ],
+    "ant": [
+     "disapproval",
+     "rejection",
+     "refusal"
+    ],
+    "col": [
+     "give approval",
+     "seek approval",
+     "win approval",
+     "final approval",
+     "official approval",
+     "subject to approval"
+    ],
+    "grammar": "Usually uncountable: get approval, need approval. In business it can be countable for single official permissions: The project needs three approvals. Patterns: approval for a plan; approval of something; approval from someone. Common phrases: a nod of approval, a seal of approval.",
+    "mistakes": "The noun is approval, not \"approvement\". Spelling: approve drops its final e before -al.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "approve → approval, like arrive → arrival and remove → removal: drop the e, add -al.",
+    "formation": "approve (verb) + -al → approval (noun). The final e is dropped.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": [
+     "approvals"
+    ]
+   },
+   {
+    "word": "disapprove",
+    "pos": "verb",
+    "role": "negative",
+    "def": "To think that something or someone is bad, wrong or not suitable.",
+    "bn": "অপছন্দ করা; অনুমোদন না করা",
+    "ipa": "/ˌdɪsəˈpruv/",
+    "say": "dis-uh-PROOV",
+    "ex": {
+     "everyday": "My grandmother disapproves of wasting food.",
+     "professional": "Several managers disapproved of the decision to close the smaller office.",
+     "speaking": "I disapprove of people talking loudly on the phone in a quiet train.",
+     "writing": "Many parents disapprove of advertising that is aimed directly at young children."
+    },
+    "syn": [
+     "object to",
+     "frown on",
+     "dislike"
+    ],
+    "ant": [
+     "approve",
+     "support",
+     "favor"
+    ],
+    "col": [
+     "disapprove of something",
+     "strongly disapprove",
+     "disapprove of smoking",
+     "disapprove of someone's behavior",
+     "openly disapprove"
+    ],
+    "grammar": "Almost always intransitive with \"of\": disapprove of something, of someone, or of someone doing something. It can stand alone: \"He wanted to leave school, but his parents disapproved.\" It is rarely used for an official refusal; for that, say \"reject\" or \"refuse\": The bank rejected the loan.",
+    "mistakes": "Do not leave out \"of\": \"They disapprove of the plan\", not \"They disapprove the plan\". And the prefix is dis-, not un-: \"unapprove\" is not the word for this meaning.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "dis- turns the meaning round: agree / disagree, like / dislike, approve / disapprove.",
+    "formation": "dis- (not, the opposite of) + approve (verb) → disapprove (verb).",
+    "affixes": [
+     "dis-"
+    ],
+    "forms": [
+     "disapproves",
+     "disapproved",
+     "disapproving"
+    ]
+   },
+   {
+    "word": "disapproval",
+    "pos": "noun",
+    "role": "negative",
+    "def": "The feeling or opinion that something is bad or wrong; a word, look or action that shows this.",
+    "bn": "অসম্মতি; অননুমোদন; অপছন্দ",
+    "ipa": "/ˌdɪsəˈpruvəl/",
+    "say": "dis-uh-PROO-vul",
+    "ex": {
+     "everyday": "She shook her head in disapproval when she saw the mess.",
+     "professional": "Staff showed their disapproval of the new rule by writing to the director.",
+     "speaking": "I could feel my teacher's disapproval when I arrived late for the third time.",
+     "writing": "Public disapproval can force a company to change its behavior faster than a new law can."
+    },
+    "syn": [
+     "objection",
+     "criticism",
+     "displeasure"
+    ],
+    "ant": [
+     "approval",
+     "support"
+    ],
+    "col": [
+     "express disapproval",
+     "show disapproval",
+     "strong disapproval",
+     "public disapproval",
+     "a look of disapproval",
+     "disapproval of the plan"
+    ],
+    "grammar": "Uncountable noun. Pattern: disapproval of something. Common phrases: in disapproval (shake your head in disapproval), with disapproval (look at someone with disapproval).",
+    "mistakes": "The usual preposition is \"of\": write \"disapproval of the plan\"; \"disapproval about the plan\" is not natural.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A frown and a slow shake of the head: that is the face of disapproval.",
+    "formation": "disapprove (verb) + -al → disapproval (noun). The final e is dropped. It can also be seen as dis- + approval.",
+    "affixes": [
+     "dis-",
+     "-al"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

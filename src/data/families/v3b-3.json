@@ -1,0 +1,952 @@
+[
+ {
+  "id": "cause",
+  "base": "cause",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "research",
+   "science",
+   "society",
+   "environment"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A cause is the thing that makes something happen, and to cause is to make it happen. Causal describes the link between a cause and its result. Causation is the act or process of causing something. Causality is the general relationship between causes and their results.",
+  "root": {
+   "form": "causa",
+   "origin": "Latin",
+   "meaning": "a reason, a cause"
+  },
+  "usage": {
+   "basic": "The two numbers rise together, but that does not prove that one of them makes the other happen.",
+   "improved": "The two numbers rise together, but that does not prove a causal link.",
+   "target": "causal",
+   "why": "\"A causal link\" is the exact research term for \"one thing makes the other happen\". It is shorter and it separates this idea clearly from a simple pattern.",
+   "avoid": "\"Cause\" is mostly used for bad results (cause damage, cause problems). \"My teacher caused my success\" sounds odd; say \"My teacher helped me to succeed\". \"Causal\" is a formal research word, not for casual talk."
+  },
+  "related": [
+   {
+    "word": "reason",
+    "note": "Why something happens or why someone does something. A reason explains; a cause produces. Say \"the reason FOR\", but \"the cause OF\"."
+   },
+   {
+    "word": "effect",
+    "note": "The result that a cause produces. The two words form the pair \"cause and effect\"."
+   },
+   {
+    "word": "lead to",
+    "note": "To have something as a result. More neutral than cause, so it also fits good results: \"Hard work led to success.\""
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "casual",
+    "note": "Relaxed or informal (casual clothes). The letters u and s change places: caUSal is about causes, caSUal is about being relaxed."
+   },
+   {
+    "word": "casualty",
+    "note": "A person hurt or killed in an accident or a war. It looks like causality but is a different word."
+   }
+  ],
+  "members": [
+   {
+    "word": "cause",
+    "pos": "noun",
+    "role": "base",
+    "def": "The thing, person or event that makes something happen.",
+    "bn": "কারণ",
+    "ipa": "/kɔːz/",
+    "say": "KAWZ",
+    "ex": {
+     "everyday": "Nobody knows the cause of the fire yet.",
+     "professional": "The main cause of the delay was a problem with the supplier.",
+     "speaking": "In my city, the biggest cause of stress is probably the traffic.",
+     "writing": "Poverty is often described as a major cause of crime, although the relationship is complex."
+    },
+    "syn": [
+     "reason",
+     "source",
+     "origin"
+    ],
+    "ant": [
+     "effect",
+     "result",
+     "consequence"
+    ],
+    "col": [
+     "the cause of",
+     "main cause",
+     "root cause",
+     "cause and effect",
+     "a common cause",
+     "underlying cause"
+    ],
+    "grammar": "Countable noun: a cause, the causes. Pattern: the cause OF something. The pattern \"cause FOR\" + a feeling means a reason to feel it: cause for concern. A second meaning is an aim that people support: a good cause.",
+    "mistakes": "Do not say \"the cause for the accident\". Say \"the cause of the accident\". Compare: \"the reason for the accident\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "beCAUSE gives the CAUSE: the answer to \"Why?\" starts with \"Because\".",
+    "formation": "From Latin causa (a reason), through French. The verb cause has the same form.",
+    "affixes": [],
+    "forms": [
+     "causes"
+    ]
+   },
+   {
+    "word": "cause",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make something happen, especially something bad.",
+    "bn": "ঘটানো; (কোনো কিছুর) কারণ হওয়া",
+    "ipa": "/kɔːz/",
+    "say": "KAWZ",
+    "ex": {
+     "everyday": "The heavy rain caused long delays on the roads.",
+     "professional": "A software error caused the system to shut down for an hour.",
+     "speaking": "I try not to use my phone late at night because it causes me to sleep badly.",
+     "writing": "Researchers must be careful before claiming that one factor causes another."
+    },
+    "syn": [
+     "lead to",
+     "bring about",
+     "produce",
+     "result in"
+    ],
+    "ant": [
+     "prevent"
+    ],
+    "col": [
+     "cause damage",
+     "cause problems",
+     "cause concern",
+     "cause delays",
+     "cause harm",
+     "cause an accident"
+    ],
+    "grammar": "Transitive verb. Patterns: cause + noun (cause damage); cause + object + TO + verb (cause the price to rise); cause + person + noun (cause him trouble).",
+    "mistakes": "Do not say \"cause that the price rises\" or \"cause the price rise\". Say \"cause the price to rise\". Also, cause usually has a bad result; for good results, \"lead to\" or \"bring\" is more natural.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "The usual objects of cause are troubles: cause problems, cause damage, cause delays, cause pain.",
+    "formation": "cause (noun) → cause (verb): the same form, with no ending added.",
+    "affixes": [],
+    "forms": [
+     "causes",
+     "caused",
+     "causing"
+    ]
+   },
+   {
+    "word": "causal",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with the way one thing makes another thing happen.",
+    "bn": "কারণগত; কার্যকারণ-সম্পর্কিত",
+    "ipa": "/ˈkɔːzəl/",
+    "say": "KAW-zul",
+    "ex": {
+     "everyday": "The doctor saw no causal link between my headaches and my diet.",
+     "professional": "The report looked for a causal relationship between staff training and the number of errors.",
+     "speaking": "People often assume a causal connection when two things simply happen at the same time.",
+     "writing": "A correlation between two variables does not prove a causal relationship."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "causal link",
+     "causal relationship",
+     "causal connection",
+     "causal factor",
+     "causal effect",
+     "causal explanation"
+    ],
+    "grammar": "Adjective, used before a noun: a causal link, a causal factor. It is formal and is used mostly in research, law and medicine.",
+    "mistakes": "Do not confuse causal with casual. Causal (KAW-zul) is about causes; casual (KAZH-oo-ul) means relaxed or informal. Write \"casual clothes\", but \"a causal link\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "CAUSal starts with CAUSe. In caSUal the letters are relaxed and out of order.",
+    "formation": "cause (noun) → drop -e + -al → causal (adjective).",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "causation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act or process of one thing making another thing happen.",
+    "bn": "কার্যকারণ; একটি ঘটনা থেকে আরেকটি ঘটনা ঘটা",
+    "ipa": "/kɔːˈzeɪʃən/",
+    "say": "kaw-ZAY-shun",
+    "ex": {
+     "everyday": "We won when I wore my lucky shirt, but that is coincidence, not causation.",
+     "professional": "The lawyers had to prove causation between the faulty product and the injury.",
+     "speaking": "My statistics teacher repeated one sentence all year: correlation is not causation.",
+     "writing": "Establishing causation usually requires a controlled experiment and not only a survey."
+    },
+    "syn": [
+     "causality"
+    ],
+    "ant": [],
+    "col": [
+     "correlation and causation",
+     "prove causation",
+     "establish causation",
+     "evidence of causation",
+     "a question of causation"
+    ],
+    "grammar": "Uncountable noun. It is often contrasted with correlation. Verbs: prove, establish, show causation.",
+    "mistakes": "Do not use causation where you mean cause. \"The causation of the fire was a candle\" is wrong; say \"The cause of the fire was a candle\". Causation is the process; a cause is the thing.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Remember the pair: correlation is two things moving together; causation is one thing making the other happen.",
+    "formation": "cause (verb) → drop -e + -ation → causation (noun).",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": []
+   },
+   {
+    "word": "causality",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The relationship between a cause and the result it produces; also the principle that every event has a cause.",
+    "bn": "কার্যকারণ সম্পর্ক",
+    "ipa": "/kɔːˈzæləti/",
+    "say": "kaw-ZAL-uh-tee",
+    "ex": {
+     "everyday": "Small children learn about causality when they drop a spoon and watch it fall.",
+     "professional": "The data show a pattern, but they tell us nothing about causality.",
+     "speaking": "I find questions of causality difficult, because many things usually happen at the same time.",
+     "writing": "The direction of causality is unclear: poor health may reduce income, or low income may harm health."
+    },
+    "syn": [
+     "causation"
+    ],
+    "ant": [],
+    "col": [
+     "the direction of causality",
+     "a question of causality",
+     "establish causality",
+     "reverse causality",
+     "the principle of causality"
+    ],
+    "grammar": "Uncountable noun, formal and technical. It is close in meaning to causation; causality is more often used for the general relationship or principle.",
+    "mistakes": "Do not confuse causality with casualty. A casualty (KAZH-oo-ul-tee) is a person hurt or killed in an accident or a war; causality is about cause and effect.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "causal + ity = the quality of being causal: the line that runs from cause to effect.",
+    "formation": "causal (adjective) + -ity → causality (noun).",
+    "affixes": [
+     "-al",
+     "-ity"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "synthesis",
+  "base": "synthesis",
+  "lists": [
+   "science",
+   "ielts",
+   "technology"
+  ],
+  "topics": [
+   "research",
+   "science",
+   "education"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Synthesis is the noun: the act of combining separate ideas, results or substances into one whole, or the new whole that is produced. Synthesize is the verb: to combine things in this way. Synthetic describes a material made by combining chemicals, not found in nature.",
+  "root": {
+   "form": "syn- + tithenai (thesis)",
+   "origin": "Greek",
+   "meaning": "together + to put: a putting together"
+  },
+  "usage": {
+   "basic": "A good literature review does not just list the earlier studies; it puts their findings together to make one clear picture.",
+   "improved": "A good literature review does not just list the earlier studies; it synthesizes their findings.",
+   "target": "synthesizes",
+   "why": "\"Synthesizes\" means \"combines separate parts into one new whole\". It is the standard verb for this step in academic writing.",
+   "avoid": "Do not use \"synthesize\" for simply mixing things in daily life. \"I synthesized milk and sugar in my tea\" is wrong; say \"mixed\". And it is not the same as \"summarize\", which only makes one text shorter."
+  },
+  "related": [
+   {
+    "word": "combine",
+    "note": "The everyday word for joining two or more things. Synthesize adds the idea of making something new from them."
+   },
+   {
+    "word": "integrate",
+    "note": "To join parts so that they work together as one."
+   },
+   {
+    "word": "analysis",
+    "note": "The opposite process: breaking something into its parts to understand it. Analysis takes apart; synthesis puts together."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "sympathize",
+    "note": "To feel sorry for someone. It starts with the same sound but has no connection."
+   },
+   {
+    "word": "synchronize",
+    "note": "To make things happen at the same time. It also begins with syn- (together) but is a different word."
+   }
+  ],
+  "members": [
+   {
+    "word": "synthesis",
+    "pos": "noun",
+    "role": "base",
+    "def": "The act of combining separate ideas, results or substances into one whole; also the new whole that is made.",
+    "bn": "সমন্বয়; সংশ্লেষণ",
+    "ipa": "/ˈsɪnθəsɪs/",
+    "say": "SIN-thuh-sis",
+    "ex": {
+     "everyday": "Her cooking is a synthesis of her grandmother's recipes and modern ideas.",
+     "professional": "The final report offers a synthesis of the views of all five teams.",
+     "speaking": "My favorite music is a synthesis of folk songs and electronic sounds.",
+     "writing": "The essay should end with a synthesis of the arguments on both sides."
+    },
+    "syn": [
+     "combination",
+     "blend",
+     "fusion",
+     "integration"
+    ],
+    "ant": [
+     "analysis",
+     "separation"
+    ],
+    "col": [
+     "a synthesis of",
+     "a synthesis of ideas",
+     "research synthesis",
+     "chemical synthesis",
+     "a successful synthesis"
+    ],
+    "grammar": "Countable and uncountable. Irregular plural: syntheses (SIN-thuh-seez). Pattern: a synthesis OF A and B.",
+    "mistakes": "The plural is syntheses, not \"synthesises\". Compare: analysis → analyses, hypothesis → hypotheses.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Analysis breaks a thing into parts; synthesis builds the parts into a whole. Learn them as a pair.",
+    "formation": "From Greek synthesis: syn- (together) + thesis (a putting, a placing).",
+    "affixes": [
+     "syn-",
+     "-sis"
+    ],
+    "forms": [
+     "syntheses"
+    ]
+   },
+   {
+    "word": "synthesize",
+    "alt": [
+     "synthesise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To combine separate ideas, results or substances to make one new whole.",
+    "bn": "(বিভিন্ন তথ্য, ধারণা বা উপাদান) একত্র করে নতুন কিছু গড়া; সংশ্লেষণ করা",
+    "ipa": "/ˈsɪnθəsaɪz/",
+    "say": "SIN-thuh-syze",
+    "ex": {
+     "everyday": "The article synthesizes advice from many parents into ten simple tips.",
+     "professional": "Her job is to synthesize feedback from all departments into one short report.",
+     "speaking": "When I write an essay, I read several sources and then try to synthesize the main ideas in my own words.",
+     "writing": "A review article should synthesize the findings of earlier studies and not merely list them."
+    },
+    "syn": [
+     "combine",
+     "integrate",
+     "bring together"
+    ],
+    "ant": [
+     "separate"
+    ],
+    "col": [
+     "synthesize information",
+     "synthesize findings",
+     "synthesize ideas",
+     "synthesize data",
+     "synthesize the evidence",
+     "synthesize sources"
+    ],
+    "grammar": "Transitive verb: synthesize + noun (synthesize the findings). Pattern: synthesize A and B INTO something (into one report). In chemistry it means to produce a substance by combining others. British spelling: synthesise.",
+    "mistakes": "Do not confuse synthesize with summarize. To summarize is to make one text shorter; to synthesize is to combine several sources into something new.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "SYN- means together (as in synonym): to synthesize is to put pieces together.",
+    "formation": "synthesis (noun) → synthes- + -ize → synthesize (verb).",
+    "affixes": [
+     "syn-",
+     "-ize"
+    ],
+    "forms": [
+     "synthesizes",
+     "synthesized",
+     "synthesizing"
+    ]
+   },
+   {
+    "word": "synthetic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Made by combining chemical substances, not produced naturally by plants or animals.",
+    "bn": "কৃত্রিম; সংশ্লেষিত (রাসায়নিকভাবে তৈরি)",
+    "ipa": "/sɪnˈθetɪk/",
+    "say": "sin-THET-ik",
+    "ex": {
+     "everyday": "This jacket is made of synthetic material, so it dries quickly.",
+     "professional": "The factory replaced natural rubber with a cheaper synthetic product.",
+     "speaking": "I prefer cotton to synthetic fabrics because cotton feels cooler in hot weather.",
+     "writing": "Synthetic fertilizers can raise crop yields, but their heavy use may damage soil and water."
+    },
+    "syn": [
+     "artificial",
+     "man-made"
+    ],
+    "ant": [
+     "natural"
+    ],
+    "col": [
+     "synthetic fabric",
+     "synthetic fiber",
+     "synthetic material",
+     "synthetic chemicals",
+     "synthetic rubber",
+     "synthetic fertilizer"
+    ],
+    "grammar": "Adjective, usually before a noun: synthetic fibers. It is not normally used with \"very\". The plural noun synthetics means synthetic materials.",
+    "mistakes": "Do not use synthetic for a person's behavior; say fake or artificial (\"a fake smile\"). For combining ideas, use the noun or the verb: \"a synthesis of ideas\", not \"synthetic ideas\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "SYNthetic = put together (syn-) in a factory, not grown in a field.",
+    "formation": "synthesis (noun) → synthet- + -ic → synthetic (adjective), like analysis → analytic.",
+    "affixes": [
+     "syn-",
+     "-ic"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "ideology",
+  "base": "ideology",
+  "lists": [
+   "awl",
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "politics",
+   "government",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "An ideology is a set of ideas and beliefs about how society should be organized. Ideological describes things connected with such a set of ideas. Ideologically is the adverb.",
+  "root": {
+   "form": "idea + -logy",
+   "origin": "Greek, through French",
+   "meaning": "idea + study: at first, the study of ideas"
+  },
+  "usage": {
+   "basic": "The two groups disagree because they have very different sets of beliefs about how a country should be run.",
+   "improved": "The two groups disagree because they follow different ideologies.",
+   "target": "ideologies",
+   "why": "\"Ideologies\" names a whole system of political beliefs in one word, so the sentence is shorter and more exact.",
+   "avoid": "Do not use \"ideology\" for one personal opinion or a simple idea. \"My ideology is that breakfast is important\" sounds wrong; say \"my view\". An ideology is a whole system of political or social beliefs."
+  },
+  "related": [
+   {
+    "word": "belief",
+    "note": "Something that a person thinks is true. An ideology is a connected system of many beliefs."
+   },
+   {
+    "word": "doctrine",
+    "note": "A set of principles taught by a political or religious group. More fixed and official than ideology."
+   },
+   {
+    "word": "worldview",
+    "note": "The general way a person sees and understands the world. Wider and more personal than ideology."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "idealism",
+    "note": "The belief that a perfect life or society can be reached, even when this is not realistic. It comes from \"ideal\", not from ideology."
+   },
+   {
+    "word": "ideal",
+    "note": "Perfect, or the best possible. \"An ideal place\", never \"an ideological place\", for somewhere that is perfect."
+   }
+  ],
+  "members": [
+   {
+    "word": "ideology",
+    "pos": "noun",
+    "role": "base",
+    "def": "A set of ideas and beliefs about how a society, a government or an economy should be organized.",
+    "bn": "মতাদর্শ; ভাবাদর্শ",
+    "ipa": "/ˌaɪdiˈɑːlədʒi/",
+    "say": "eye-dee-AHL-uh-jee",
+    "ex": {
+     "everyday": "My grandparents never talked about ideology; they just wanted peace and enough food.",
+     "professional": "The charity works with every community and follows no political ideology.",
+     "speaking": "I'm more interested in practical solutions than in ideology when I think about my city's problems.",
+     "writing": "Economic policy is shaped not only by evidence but also by the ideology of those in power."
+    },
+    "syn": [
+     "doctrine",
+     "belief system",
+     "philosophy"
+    ],
+    "ant": [],
+    "col": [
+     "political ideology",
+     "dominant ideology",
+     "economic ideology",
+     "a rigid ideology",
+     "follow an ideology",
+     "driven by ideology"
+    ],
+    "grammar": "Countable (two rival ideologies) and uncountable (a debate driven by ideology). Plural: ideologies. Often after an adjective: political, economic, religious ideology.",
+    "mistakes": "Do not use ideology for a single opinion. Not \"I have an ideology about homework\" but \"I have a view about homework\". Do not confuse it with idea or ideal.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "IDEA + -OLOGY: a whole system built from ideas about how society should work.",
+    "formation": "ideo- (idea) + -logy (study, system) → ideology. It came into English from French.",
+    "affixes": [
+     "-ology"
+    ],
+    "forms": [
+     "ideologies"
+    ]
+   },
+   {
+    "word": "ideological",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with a set of beliefs about how society should be organized.",
+    "bn": "মতাদর্শগত; আদর্শিক",
+    "ipa": "/ˌaɪdiəˈlɑːdʒɪkəl/",
+    "say": "eye-dee-uh-LAHJ-ih-kul",
+    "ex": {
+     "everyday": "The two brothers have ideological differences, but they still eat dinner together every Friday.",
+     "professional": "The committee tried to keep ideological arguments out of the budget meeting.",
+     "speaking": "I don't have strong ideological views; I usually judge each issue separately.",
+     "writing": "Ideological differences between groups can make compromise on practical matters more difficult."
+    },
+    "syn": [
+     "political",
+     "doctrinal"
+    ],
+    "ant": [
+     "pragmatic"
+    ],
+    "col": [
+     "ideological differences",
+     "ideological divide",
+     "ideological debate",
+     "ideological commitment",
+     "ideological position",
+     "for ideological reasons"
+    ],
+    "grammar": "Adjective, usually before a noun: ideological differences, ideological reasons.",
+    "mistakes": "Do not confuse ideological with ideal or idealistic. \"An ideological place for a picnic\" is wrong; say \"an ideal place for a picnic\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "ideology → ideological, like biology → biological: -y changes to -ical.",
+    "formation": "ideology (noun) → ideolog- + -ical → ideological (adjective).",
+    "affixes": [
+     "-ical"
+    ],
+    "forms": []
+   },
+   {
+    "word": "ideologically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is connected with a set of beliefs about how society should be organized.",
+    "bn": "মতাদর্শগতভাবে; আদর্শিক দিক থেকে",
+    "ipa": "/ˌaɪdiəˈlɑːdʒɪkli/",
+    "say": "eye-dee-uh-LAHJ-ik-lee",
+    "ex": {
+     "everyday": "My two uncles are ideologically far apart, so we avoid politics at family dinners.",
+     "professional": "The board is ideologically mixed, which leads to long but useful discussions.",
+     "speaking": "Ideologically, my parents and I often disagree, but we respect each other.",
+     "writing": "Policies that are ideologically attractive do not always work well in practice."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "ideologically driven",
+     "ideologically motivated",
+     "ideologically opposed",
+     "ideologically divided",
+     "ideologically neutral"
+    ],
+    "grammar": "Adverb. Usually before an adjective or past participle (ideologically driven, ideologically opposed), or at the start of a sentence with a comma.",
+    "mistakes": "Spelling: ideological + -ly = ideologically. Do not write \"ideologicly\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "ideological + ly, as logical + ly = logically.",
+    "formation": "ideological (adjective) + -ly → ideologically (adverb).",
+    "affixes": [
+     "-ical",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "bureaucracy",
+  "base": "bureaucracy",
+  "lists": [
+   "ielts",
+   "business",
+   "oxford5000"
+  ],
+  "topics": [
+   "politics",
+   "government",
+   "employment"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Bureaucracy is the system of officials and rules that runs a government or a large organization; it can also mean too many rules and forms. A bureaucrat is an official who works in such a system. Bureaucratic describes the system or its slow, rule-bound way of working.",
+  "root": {
+   "form": "bureau + kratos",
+   "origin": "French and Greek",
+   "meaning": "office (desk) + rule: rule by offices"
+  },
+  "usage": {
+   "basic": "It takes months to open a business here because there are too many official rules, forms and offices.",
+   "improved": "It takes months to open a business here because of bureaucracy.",
+   "target": "bureaucracy",
+   "why": "One word covers the rules, the forms and the offices together, and it carries the idea that the process is slow.",
+   "avoid": "\"Bureaucracy\" usually sounds critical. For a neutral description, say \"administration\" or \"the civil service\". And calling an official \"a bureaucrat\" to their face may sound rude."
+  },
+  "related": [
+   {
+    "word": "administration",
+    "note": "The work of managing an organization or a country. The neutral word; bureaucracy often suggests too many rules."
+   },
+   {
+    "word": "red tape",
+    "note": "An informal phrase for official rules and paperwork that seem unnecessary and cause delay."
+   },
+   {
+    "word": "civil service",
+    "note": "The government departments and the people who work in them. A neutral, official term."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "democracy",
+    "note": "Rule by the people. It ends in -cracy (rule) too, but it is not in this family."
+   },
+   {
+    "word": "bureau",
+    "note": "An office or organization that provides a service (an information bureau). It is the first half of bureaucracy, used here as a separate word."
+   }
+  ],
+  "members": [
+   {
+    "word": "bureaucracy",
+    "pos": "noun",
+    "role": "base",
+    "def": "The system of officials and rules that runs a government or a large organization; also, official rules and processes that seem too many and too slow.",
+    "bn": "আমলাতন্ত্র; আমলাতান্ত্রিক জটিলতা",
+    "ipa": "/bjʊˈrɑːkrəsi/",
+    "say": "byoo-RAH-kruh-see",
+    "ex": {
+     "everyday": "Getting a new passport involved a lot of bureaucracy and three separate visits.",
+     "professional": "The new online system cuts bureaucracy for small businesses.",
+     "speaking": "What frustrates me most about official paperwork is the bureaucracy; every form needs another form.",
+     "writing": "Excessive bureaucracy can discourage people from starting new businesses."
+    },
+    "syn": [
+     "red tape",
+     "administration",
+     "paperwork"
+    ],
+    "ant": [],
+    "col": [
+     "reduce bureaucracy",
+     "cut bureaucracy",
+     "government bureaucracy",
+     "unnecessary bureaucracy",
+     "layers of bureaucracy",
+     "a large bureaucracy"
+    ],
+    "grammar": "Uncountable for the rules and paperwork (too much bureaucracy); countable for a system or organization (a large bureaucracy; state bureaucracies). Plural: bureaucracies.",
+    "mistakes": "Spelling is the main problem: b-u-r-e-a-u + cracy. Do not write \"burocracy\". Also, do not say \"a bureaucracy\" for one rule; say \"too much bureaucracy\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "BUREAU is French for office or desk; -CRACY is rule (as in democracy). Bureaucracy = rule by desks.",
+    "formation": "bureau (office) + -cracy (rule, from Greek kratos) → bureaucracy.",
+    "affixes": [
+     "-cracy"
+    ],
+    "forms": [
+     "bureaucracies"
+    ]
+   },
+   {
+    "word": "bureaucrat",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An official who works in a government department or a large organization, especially one who follows the rules very strictly.",
+    "bn": "আমলা; সরকারি কর্মকর্তা",
+    "ipa": "/ˈbjʊrəkræt/",
+    "say": "BYOOR-uh-krat",
+    "ex": {
+     "everyday": "A bureaucrat at the office told us to come back with two more photocopies.",
+     "professional": "The decision was made by senior bureaucrats in the finance department.",
+     "speaking": "My uncle was a bureaucrat for thirty years, and he still loves filling in forms correctly.",
+     "writing": "Elected politicians decide policy, while bureaucrats are responsible for carrying it out."
+    },
+    "syn": [
+     "official",
+     "civil servant",
+     "administrator"
+    ],
+    "ant": [],
+    "col": [
+     "government bureaucrat",
+     "senior bureaucrat",
+     "career bureaucrat",
+     "faceless bureaucrats",
+     "a petty bureaucrat"
+    ],
+    "grammar": "Countable noun for a person. It often carries a slightly negative tone; \"civil servant\" and \"official\" are neutral.",
+    "mistakes": "Do not use bureaucrat as a polite job title. Say \"He is a civil servant\" or \"a government official\". Bureaucrat can suggest someone who cares more about rules than about people.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "democracy → democrat, bureaucracy → bureaucrat: -cracy is the system, -crat is the person.",
+    "formation": "bureaucracy (noun) → bureau + -crat (a member of a ruling group) → bureaucrat, like democracy → democrat.",
+    "affixes": [
+     "-crat"
+    ],
+    "forms": [
+     "bureaucrats"
+    ]
+   },
+   {
+    "word": "bureaucratic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with official rules and processes, especially when they are too many, too slow and too complicated.",
+    "bn": "আমলাতান্ত্রিক",
+    "ipa": "/ˌbjʊrəˈkrætɪk/",
+    "say": "byoor-uh-KRAT-ik",
+    "ex": {
+     "everyday": "Changing the name on the electricity bill was a slow, bureaucratic process.",
+     "professional": "The company removed several bureaucratic steps from its approval system.",
+     "speaking": "I find bureaucratic procedures stressful, so I always prepare my documents the night before.",
+     "writing": "Bureaucratic delays can prevent aid from reaching people who need it urgently."
+    },
+    "syn": [
+     "administrative",
+     "rule-bound"
+    ],
+    "ant": [],
+    "col": [
+     "bureaucratic process",
+     "bureaucratic procedures",
+     "bureaucratic delays",
+     "bureaucratic obstacles",
+     "bureaucratic system",
+     "overly bureaucratic"
+    ],
+    "grammar": "Adjective. Before a noun (bureaucratic delays) or after be (The system is too bureaucratic). Usually negative in tone.",
+    "mistakes": "Do not use the noun as an adjective: not \"a bureaucracy process\" but \"a bureaucratic process\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "democrat → democratic, bureaucrat → bureaucratic: add -ic and stress KRAT.",
+    "formation": "bureaucrat (noun) + -ic → bureaucratic (adjective).",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "federal",
+  "base": "federal",
+  "lists": [
+   "awl",
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "politics",
+   "government"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Federal is the adjective: it describes a system in which a central government shares power with states or regions, or the central government in such a system. A federation is a country or group organized in this way. Federalism is the system, or the idea, of sharing power like this.",
+  "root": {
+   "form": "foedus",
+   "origin": "Latin",
+   "meaning": "a treaty, an agreement between partners"
+  },
+  "usage": {
+   "basic": "In some countries, power is shared between the central government and the governments of the regions.",
+   "improved": "Some countries have a federal system of government.",
+   "target": "federal",
+   "why": "\"A federal system\" is the exact name for this way of sharing power, so a long explanation becomes a short phrase.",
+   "avoid": "Use \"federal\" only for countries that have this system. For a country with a single central government, say \"the national government\" or \"the central government\", not \"the federal government\"."
+  },
+  "related": [
+   {
+    "word": "central",
+    "note": "The central government is the main government of a whole country. In a federal system it shares power with the states."
+   },
+   {
+    "word": "national",
+    "note": "Connected with a whole nation. A safe general word when you do not know whether a system is federal."
+   },
+   {
+    "word": "union",
+    "note": "A group of states or countries that have joined together."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "feudal",
+    "note": "Connected with the old system in which people received land in return for serving a lord. Similar letters, very different meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "federal",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Connected with a system in which a central government shares power with states or regions; also, belonging to the central government in such a system.",
+    "bn": "যুক্তরাষ্ট্রীয়; ফেডারেল (কেন্দ্র ও অঙ্গরাজ্যের মধ্যে ক্ষমতা ভাগ করা ব্যবস্থার)",
+    "ipa": "/ˈfedərəl/",
+    "say": "FED-er-ul",
+    "ex": {
+     "everyday": "In that country, each state runs its own schools, but the highways are a federal responsibility.",
+     "professional": "The company must follow both federal and state tax rules.",
+     "speaking": "I once read about a federal system, where regions make many of their own laws, and I found it interesting.",
+     "writing": "In a federal system, regional governments keep control of certain areas such as education."
+    },
+    "syn": [],
+    "ant": [
+     "unitary"
+    ],
+    "col": [
+     "federal government",
+     "federal system",
+     "federal law",
+     "federal state",
+     "federal budget",
+     "federal court"
+    ],
+    "grammar": "Adjective, almost always before a noun: federal law, the federal government. It is not used with \"very\".",
+    "mistakes": "Do not use federal for every national government. If a country is not divided into self-governing states or provinces, say \"the central government\" or \"the national government\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "FEDeral comes from a word for a treaty: states that have made an agreement to form one country.",
+    "formation": "From Latin foedus (a treaty or agreement) + -al → federal.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "federation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A country made of states or regions that govern themselves in some matters but share one central government; also, a group of clubs or organizations that have joined together.",
+    "bn": "ফেডারেশন; যুক্তরাষ্ট্র; সংঘ",
+    "ipa": "/ˌfedəˈreɪʃən/",
+    "say": "fed-uh-RAY-shun",
+    "ex": {
+     "everyday": "Our local chess club belongs to the national chess federation.",
+     "professional": "The federation of small retailers negotiated lower delivery costs for its members.",
+     "speaking": "I'm a member of a student federation that organizes sports events between universities.",
+     "writing": "In a federation, the constitution usually states which powers belong to the center and which to the regions."
+    },
+    "syn": [
+     "union",
+     "association",
+     "alliance",
+     "league"
+    ],
+    "ant": [],
+    "col": [
+     "a federation of states",
+     "form a federation",
+     "a sports federation",
+     "an international federation",
+     "a member of the federation"
+    ],
+    "grammar": "Countable noun. Pattern: a federation OF + plural noun (a federation of states, a federation of trade unions).",
+    "mistakes": "Do not confuse federation with foundation. A federation is a group of states or organizations joined together; a foundation is an organization that gives money for good purposes, or the base of a building.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "FEDERation: separate members joined by agreement into one body.",
+    "formation": "federate (to join in a union; from the same root as federal) → drop -e + -ion → federation.",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": [
+     "federations"
+    ]
+   },
+   {
+    "word": "federalism",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A system of government in which power is shared between a central government and states or regions; also the belief in such a system.",
+    "bn": "যুক্তরাষ্ট্রীয় শাসনব্যবস্থা; যুক্তরাষ্ট্রবাদ",
+    "ipa": "/ˈfedərəlɪzəm/",
+    "say": "FED-er-uh-liz-um",
+    "ex": {
+     "everyday": "Our history teacher explained federalism as one house where every family has its own room.",
+     "professional": "The conference brought together experts on federalism and local government.",
+     "speaking": "I learned about federalism in a politics course, and I finally understood why some countries have state laws.",
+     "writing": "Supporters of federalism argue that it allows regions with different needs to make their own decisions."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a system of federalism",
+     "fiscal federalism",
+     "the principles of federalism",
+     "supporters of federalism",
+     "a debate about federalism"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". A supporter of the system is a federalist.",
+    "mistakes": "Do not use federalism for the central government itself. \"The federalism decided to raise taxes\" is wrong; say \"The federal government decided to raise taxes\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ism names a system or belief: federal + ism = the system of sharing power between the center and the regions.",
+    "formation": "federal (adjective) + -ism (a system or belief) → federalism.",
+    "affixes": [
+     "-al",
+     "-ism"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,983 @@
+[
+ {
+  "id": "irony",
+  "base": "irony",
+  "lists": [
+   "ielts",
+   "oxford5000",
+   "everyday"
+  ],
+  "topics": [
+   "literature",
+   "culture"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Irony is the noun: a situation that is the opposite of what you expected, often in a strange or funny way, or a way of speaking in which you say the opposite of what you mean. Ironic describes such a situation or remark. Ironically is the adverb, often used to comment on a whole sentence.",
+  "root": {
+   "form": "eironeia",
+   "origin": "Greek",
+   "meaning": "pretended ignorance: saying less than you know"
+  },
+  "usage": {
+   "basic": "It is strange and a little funny that the fire station burned down.",
+   "improved": "It is ironic that the fire station burned down.",
+   "target": "ironic",
+   "why": "\"Ironic\" names exactly this: a result that is the opposite of what you would expect. One adjective replaces \"strange and a little funny\".",
+   "avoid": "Do not use \"ironic\" for something that is only unlucky or a coincidence. Rain on your wedding day is bad luck, not irony. It becomes ironic only if, for example, you chose that day because the forecast promised sunshine."
+  },
+  "related": [
+   {
+    "word": "sarcasm",
+    "note": "Saying the opposite of what you mean in order to hurt or laugh at someone. Sarcasm is unkind; irony need not be."
+   },
+   {
+    "word": "coincidence",
+    "note": "Two things that happen together by chance. No opposite result is needed."
+   },
+   {
+    "word": "satire",
+    "note": "Humor used to criticize people or ideas. Satire often uses irony as a tool."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "iron",
+    "note": "The metal, or the tool for pressing clothes. There is no connection in meaning, and the r is pronounced differently: EYE-urn."
+   }
+  ],
+  "members": [
+   {
+    "word": "irony",
+    "pos": "noun",
+    "role": "base",
+    "def": "A situation that is strange or funny because it is the opposite of what you expected; also saying the opposite of what you mean, as a joke or to make a point.",
+    "bn": "পরিহাস; শ্লেষ",
+    "ipa": "/ˈaɪrəni/",
+    "say": "EYE-ruh-nee",
+    "ex": {
+     "everyday": "The irony is that he moved to the city for a quiet life.",
+     "professional": "There was some irony in the fact that the safety manager slipped on the wet floor.",
+     "speaking": "The irony is that I studied English for ten years but learned the most from watching films.",
+     "writing": "The author uses irony to show the gap between what the characters say and what they do."
+    },
+    "syn": [
+     "paradox",
+     "incongruity",
+     "wryness",
+     "mockery"
+    ],
+    "ant": [
+     "sincerity"
+    ],
+    "col": [
+     "the irony is that",
+     "a touch of irony",
+     "dramatic irony",
+     "bitter irony",
+     "the irony of the situation",
+     "with heavy irony"
+    ],
+    "grammar": "Usually uncountable; countable for one example (one of life's little ironies). The irony OF something; the irony IS THAT + clause. Dramatic irony = the audience knows something that a character does not.",
+    "mistakes": "Do not confuse irony with sarcasm. Sarcasm is meant to hurt or mock a person (\"Oh, brilliant work!\" to someone who failed). Irony can be gentle, and it can be a situation, not only words.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A fire station on fire, a swimming teacher who cannot swim: when reality turns upside down, that is irony.",
+    "formation": "From Greek eironeia (pretending not to know). The ending -y makes a noun. The adjective changes y to -ic: irony → ironic.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "ironies"
+    ]
+   },
+   {
+    "word": "ironic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Strange or funny because it is the opposite of what you expected; saying the opposite of what you really mean.",
+    "bn": "পরিহাসপূর্ণ; শ্লেষাত্মক",
+    "ipa": "/aɪˈrɑːnɪk/",
+    "say": "eye-RON-ik",
+    "ex": {
+     "everyday": "It's ironic that my dentist loves sweets.",
+     "professional": "It is ironic that the new time-saving software takes two hours to install.",
+     "speaking": "It's quite ironic that I became a teacher, because I hated school as a child.",
+     "writing": "It is ironic that technologies designed to connect people can leave them feeling more alone."
+    },
+    "syn": [
+     "paradoxical",
+     "wry",
+     "sarcastic",
+     "mocking"
+    ],
+    "ant": [
+     "sincere",
+     "straightforward"
+    ],
+    "col": [
+     "it is ironic that",
+     "ironic smile",
+     "ironic twist",
+     "ironic comment",
+     "deeply ironic",
+     "ironic tone"
+    ],
+    "grammar": "Adjective. Very common in the pattern \"It is ironic THAT + clause\". Before a noun it describes a way of speaking or looking: an ironic smile, an ironic comment. \"Ironical\" also exists but is rare today.",
+    "mistakes": "Do not use \"ironic\" for simple bad luck. \"I missed the bus and then it started to rain\" is unlucky. \"The bus was late because the driver was at a meeting about punctuality\" is ironic.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "IRONIC = the result makes a U-turn. A lifeguard who cannot swim: ironic.",
+    "formation": "irony (noun) → iron- + -ic (adjective ending) → ironic. The final y is dropped and the stress moves to the second syllable.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "ironically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is the opposite of what you would expect; in a way that says the opposite of what you mean.",
+    "bn": "পরিহাসের বিষয় হলো; শ্লেষের সুরে",
+    "ipa": "/aɪˈrɑːnɪkli/",
+    "say": "eye-RON-ik-lee",
+    "ex": {
+     "everyday": "Ironically, the only day I forgot my umbrella was the only day it rained.",
+     "professional": "Ironically, the cheapest supplier turned out to be the most expensive in the long run.",
+     "speaking": "Ironically, I started to enjoy math only after I finished school.",
+     "writing": "Ironically, efforts to save time with new devices may leave people busier than before."
+    },
+    "syn": [
+     "paradoxically",
+     "oddly enough",
+     "strangely"
+    ],
+    "ant": [
+     "predictably"
+    ],
+    "col": [
+     "ironically enough",
+     "smile ironically",
+     "somewhat ironically",
+     "perhaps ironically",
+     "ironically named"
+    ],
+    "grammar": "Adverb. Usually at the start of a sentence with a comma, to comment on the whole statement: \"Ironically, …\". Also after verbs of speaking or smiling: \"'Wonderful,' she said ironically.\"",
+    "mistakes": "Do not start a sentence with \"Ironically\" unless the result is truly the opposite of what was expected. For a simple surprise use \"Surprisingly\"; for bad news use \"Unfortunately\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "\"Ironically,\" at the start of a sentence is a signpost: the opposite of what you expect is coming.",
+    "formation": "ironic (adjective) + -ally → ironically (adverb). Adjectives in -ic add -ally, not just -ly.",
+    "affixes": [
+     "-ic",
+     "-ally"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "satire",
+  "base": "satire",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "literature",
+   "culture",
+   "politics"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Satire is the noun: writing, drama or drawing that uses humor to show that a person, a government or an idea is foolish or bad. Satirical describes work of this kind. Satirize is the verb: to criticize something in this way. A satirist is a person who writes or performs satire.",
+  "root": {
+   "form": "satura",
+   "origin": "Latin",
+   "meaning": "a mixed dish; later, a poem that mixed many subjects and laughed at foolishness"
+  },
+  "usage": {
+   "basic": "The cartoon makes fun of politicians to show that they are greedy.",
+   "improved": "The cartoon is a satire on greedy politicians.",
+   "target": "satire",
+   "why": "\"Satire\" tells the reader that the humor has a serious purpose: to criticize. \"Makes fun of\" could be only a joke.",
+   "avoid": "Do not use \"satire\" for humor that has no target. A film full of silly jokes is \"a comedy\"; it is satire only if it attacks something, such as corruption or vanity."
+  },
+  "related": [
+   {
+    "word": "parody",
+    "note": "A funny copy of the style of a particular writer, song or film."
+   },
+   {
+    "word": "irony",
+    "note": "Saying the opposite of what you mean, or a result opposite to what was expected. Satire often uses irony."
+   },
+   {
+    "word": "mockery",
+    "note": "Laughing at someone in an unkind way. It need not have any serious purpose."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "satyr",
+    "note": "A creature in old Greek stories, half man and half goat. It sounds similar but is not related."
+   }
+  ],
+  "members": [
+   {
+    "word": "satire",
+    "pos": "noun",
+    "role": "base",
+    "def": "A way of criticizing people, governments or ideas by using humor to show their faults; a book, play or film that does this.",
+    "bn": "ব্যঙ্গ; ব্যঙ্গরচনা",
+    "ipa": "/ˈsætaɪər/",
+    "say": "SAT-eye-ur",
+    "ex": {
+     "everyday": "The show is a satire on life in a modern office.",
+     "professional": "The magazine is known for its sharp political satire.",
+     "speaking": "I enjoy satire because it makes me laugh and think at the same time.",
+     "writing": "Satire allows writers to expose corruption among the powerful without naming it directly."
+    },
+    "syn": [
+     "parody",
+     "mockery",
+     "lampoon",
+     "caricature"
+    ],
+    "ant": [
+     "praise",
+     "tribute"
+    ],
+    "col": [
+     "political satire",
+     "a satire on",
+     "biting satire",
+     "social satire",
+     "sharp satire",
+     "a work of satire"
+    ],
+    "grammar": "Uncountable for the style (political satire); countable for one work (a satire ON modern life). The preposition is usually ON, sometimes OF.",
+    "mistakes": "Satire is not the same as a joke. Do not write \"He told a satire\"; a satire is a whole work (a book, play, cartoon or show), not a single funny remark.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "SATire makes powerful people SIT uncomfortably: it laughs at them in order to show their faults.",
+    "formation": "From Latin satura, later satira. The adjective adds -ical: satire → satirical.",
+    "affixes": [],
+    "forms": [
+     "satires"
+    ]
+   },
+   {
+    "word": "satirical",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Using humor to criticize and show the faults of people or ideas.",
+    "bn": "ব্যঙ্গাত্মক",
+    "ipa": "/səˈtɪrɪkəl/",
+    "say": "suh-TEER-ih-kul",
+    "ex": {
+     "everyday": "My uncle draws satirical cartoons for the local newspaper.",
+     "professional": "The website publishes satirical news stories that some readers mistake for real ones.",
+     "speaking": "I like watching satirical shows, because they explain politics in a funny way.",
+     "writing": "Satirical writing can draw public attention to problems that serious reports fail to reach."
+    },
+    "syn": [
+     "mocking",
+     "ironic",
+     "humorous",
+     "biting"
+    ],
+    "ant": [
+     "serious",
+     "respectful",
+     "earnest"
+    ],
+    "col": [
+     "satirical cartoon",
+     "satirical magazine",
+     "satirical novel",
+     "satirical show",
+     "satirical tone"
+    ],
+    "grammar": "Adjective, mostly before a noun (a satirical novel). Also after be (The tone is satirical). \"Satiric\" means the same but is much less common.",
+    "mistakes": "Satirical does not simply mean \"funny\". A satirical cartoon has a target. For humor with no criticism, say \"humorous\" or \"comic\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "A SATIRICAL cartoon: big head, small body, and a serious point behind the laugh.",
+    "formation": "satire (noun) + -ical (adjective ending) → satirical. The final e is dropped and the stress moves: SAT-ire → sa-TIR-ical.",
+    "affixes": [
+     "-ical"
+    ],
+    "forms": []
+   },
+   {
+    "word": "satirize",
+    "alt": [
+     "satirise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To use humor to criticize a person, group or idea and show their faults.",
+    "bn": "ব্যঙ্গ করা; ব্যঙ্গের মাধ্যমে সমালোচনা করা",
+    "ipa": "/ˈsætəraɪz/",
+    "say": "SAT-uh-ryze",
+    "ex": {
+     "everyday": "The comedian satirizes people who cannot live without their phones.",
+     "professional": "The play satirizes office politics and endless meetings.",
+     "speaking": "There's a popular show in my country that satirizes the news every week.",
+     "writing": "The novel satirizes a society in which wealth matters more than honesty."
+    },
+    "syn": [
+     "mock",
+     "ridicule",
+     "lampoon",
+     "parody"
+    ],
+    "ant": [
+     "praise",
+     "honor",
+     "celebrate"
+    ],
+    "col": [
+     "satirize politicians",
+     "satirize society",
+     "gently satirize",
+     "satirize the rich",
+     "mercilessly satirize"
+    ],
+    "grammar": "Transitive verb: satirize + the person or thing criticized. Often passive: The minister was satirized in a cartoon.",
+    "mistakes": "Do not add a preposition: not \"satirize on the government\" but \"satirize the government\". The noun takes ON (a satire on the government); the verb takes a direct object.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ize = to do it to someone: criticize, satirize. To satirize is to criticize with a smile.",
+    "formation": "satire (noun) + -ize (verb ending) → satirize. The final e is dropped. British spelling: satirise.",
+    "affixes": [
+     "-ize"
+    ],
+    "forms": [
+     "satirizes",
+     "satirized",
+     "satirizing"
+    ]
+   },
+   {
+    "word": "satirist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who writes or performs satire.",
+    "bn": "ব্যঙ্গলেখক; ব্যঙ্গরচয়িতা",
+    "ipa": "/ˈsætərɪst/",
+    "say": "SAT-uh-rist",
+    "ex": {
+     "everyday": "The satirist on the radio makes fun of everyone, including himself.",
+     "professional": "The newspaper employs a satirist who writes a weekly column.",
+     "speaking": "I admire satirists, because it takes courage to laugh at powerful people in public.",
+     "writing": "Where the press is not free, a satirist may risk punishment for a single cartoon."
+    },
+    "syn": [
+     "humorist",
+     "parodist"
+    ],
+    "ant": [],
+    "col": [
+     "political satirist",
+     "famous satirist",
+     "a sharp satirist",
+     "leading satirist",
+     "the work of a satirist"
+    ],
+    "grammar": "Countable noun for a person. Often after an adjective: a political satirist, a great satirist.",
+    "mistakes": "A satirist is not just any comedian. A comedian wants laughter; a satirist uses laughter to criticize. Do not call a writer of gentle family jokes a satirist.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ist = a person who practices something: artist, novelist, satirist.",
+    "formation": "satire (noun) + -ist (a person who does it) → satirist. The final e is dropped.",
+    "affixes": [
+     "-ist"
+    ],
+    "forms": [
+     "satirists"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tragedy",
+  "base": "tragedy",
+  "lists": [
+   "ielts",
+   "oxford5000",
+   "everyday"
+  ],
+  "topics": [
+   "literature",
+   "culture",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A tragedy is a very sad event, especially one in which people die, or a serious play with a sad ending. Tragic describes such an event or play. Tragically is the adverb: in a very sad way.",
+  "root": {
+   "form": "tragoidia",
+   "origin": "Greek",
+   "meaning": "the ancient Greek name for a serious play with a sad ending"
+  },
+  "usage": {
+   "basic": "The boat accident was a very sad event for the whole town.",
+   "improved": "The boat accident was a tragedy for the whole town.",
+   "target": "tragedy",
+   "why": "\"Tragedy\" carries the weight of the event: great loss and deep sadness. \"A very sad event\" is weaker and longer.",
+   "avoid": "Do not use \"tragedy\" or \"tragic\" for small disappointments in formal writing. \"It was a tragedy that the shop was closed\" is exaggeration; say \"It was a pity\" or \"It was disappointing\"."
+  },
+  "related": [
+   {
+    "word": "disaster",
+    "note": "An event that causes great damage or loss. A disaster destroys; a tragedy brings deep sorrow."
+   },
+   {
+    "word": "catastrophe",
+    "note": "A sudden event that causes very great harm. Stronger and more formal than disaster."
+   },
+   {
+    "word": "misfortune",
+    "note": "Bad luck, or an unlucky event. Much weaker than tragedy."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "strategy",
+    "note": "A plan for reaching a goal. The sound is similar, but the word is not related."
+   }
+  ],
+  "members": [
+   {
+    "word": "tragedy",
+    "pos": "noun",
+    "role": "base",
+    "def": "A very sad event, especially one in which people die; also a serious play or story with a sad ending.",
+    "bn": "মর্মান্তিক ঘটনা; বিয়োগান্ত নাটক",
+    "ipa": "/ˈtrædʒədi/",
+    "say": "TRAJ-uh-dee",
+    "ex": {
+     "everyday": "The fire was a tragedy for the families who lived in the building.",
+     "professional": "The company changed its safety rules after the tragedy at the factory.",
+     "speaking": "The ferry accident ten years ago was the worst tragedy my town has ever known.",
+     "writing": "It is a tragedy that many children still die from diseases that can easily be prevented."
+    },
+    "syn": [
+     "disaster",
+     "catastrophe",
+     "calamity",
+     "misfortune"
+    ],
+    "ant": [
+     "comedy",
+     "blessing",
+     "joy"
+    ],
+    "col": [
+     "a terrible tragedy",
+     "end in tragedy",
+     "personal tragedy",
+     "a human tragedy",
+     "Greek tragedy",
+     "tragedy strikes"
+    ],
+    "grammar": "Countable or uncountable noun. It is a tragedy THAT + clause. The tragedy OF something. For the theater: a tragedy (one play) or tragedy (the type of drama).",
+    "mistakes": "Do not use \"tragic\" as a noun. Tragic is the adjective: \"It was a tragedy\" or \"It was tragic\", never \"It was a tragic\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "The two theater masks: the smiling face is comedy, the crying face is tragedy.",
+    "formation": "From Greek tragoidia, through Latin and French. The adjective drops -edy and adds -ic: tragedy → tragic.",
+    "affixes": [],
+    "forms": [
+     "tragedies"
+    ]
+   },
+   {
+    "word": "tragic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very sad, usually because someone dies or suffers greatly; connected with tragedy in the theater.",
+    "bn": "মর্মান্তিক; বিয়োগান্ত; করুণ",
+    "ipa": "/ˈtrædʒɪk/",
+    "say": "TRAJ-ik",
+    "ex": {
+     "everyday": "We heard the tragic news on the radio this morning.",
+     "professional": "The report describes the tragic consequences of ignoring safety checks.",
+     "speaking": "The film has a tragic ending, and honestly I cried for ten minutes.",
+     "writing": "The tragic loss of life on the roads could be reduced by stricter speed limits."
+    },
+    "syn": [
+     "heartbreaking",
+     "disastrous",
+     "devastating",
+     "sorrowful"
+    ],
+    "ant": [
+     "happy",
+     "fortunate",
+     "comic"
+    ],
+    "col": [
+     "tragic accident",
+     "tragic death",
+     "tragic loss",
+     "tragic event",
+     "tragic hero",
+     "tragic consequences"
+    ],
+    "grammar": "Adjective. Before a noun (a tragic accident) or after be (It is tragic that …). \"Tragic hero\" = the main character of a tragedy, who falls because of a weakness.",
+    "mistakes": "Tragic is much stronger than sad, and it describes events, not feelings. Do not say \"I felt tragic\"; a person feels \"sad\" or \"heartbroken\". Events, deaths and stories are tragic.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "TRAGic = TRAGedy + -ic. If the news makes a whole town cry, it is tragic.",
+    "formation": "tragedy (noun) → trag- + -ic (adjective ending) → tragic.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "tragically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a very sad way, especially when it involves death or great suffering.",
+    "bn": "মর্মান্তিকভাবে; দুঃখজনকভাবে",
+    "ipa": "/ˈtrædʒɪkli/",
+    "say": "TRAJ-ik-lee",
+    "ex": {
+     "everyday": "Tragically, the rescue boat arrived a few minutes too late.",
+     "professional": "The founder died tragically young, and her daughter now runs the firm.",
+     "speaking": "My grandfather tragically lost his brother during the war, and he rarely talks about it.",
+     "writing": "Tragically, many of these accidents could have been prevented by simple safety measures."
+    },
+    "syn": [
+     "sadly",
+     "heartbreakingly",
+     "disastrously",
+     "unfortunately"
+    ],
+    "ant": [
+     "happily",
+     "fortunately",
+     "luckily"
+    ],
+    "col": [
+     "die tragically",
+     "tragically killed",
+     "tragically young",
+     "end tragically",
+     "tragically short"
+    ],
+    "grammar": "Adverb. At the start of a sentence with a comma it comments on the whole event (Tragically, …). Also before a past participle or adjective: tragically killed, tragically young.",
+    "mistakes": "Spelling: tragic + ally → tragically, not \"tragicly\". The -al- is written but hardly pronounced.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Remember the hidden -al-: tragic-AL-ly, like basic-AL-ly and automatic-AL-ly.",
+    "formation": "tragic (adjective) + -ally → tragically (adverb). Adjectives in -ic add -ally.",
+    "affixes": [
+     "-ic",
+     "-ally"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "comedy",
+  "base": "comedy",
+  "lists": [
+   "ielts",
+   "oxford3000",
+   "everyday"
+  ],
+  "topics": [
+   "literature",
+   "culture"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Comedy is the noun: a funny film, play or show, or entertainment that makes people laugh. A comedian is a person whose job is to make people laugh. Comic is the adjective connected with comedy: a comic actor, a comic novel. Comical describes something that is funny because it looks or sounds strange or silly.",
+  "root": {
+   "form": "komoidia",
+   "origin": "Greek",
+   "meaning": "an amusing play; the opposite kind of play to a tragedy"
+  },
+  "usage": {
+   "basic": "We watched a funny film last night.",
+   "improved": "We watched a comedy last night.",
+   "target": "comedy",
+   "why": "\"Comedy\" names the type of film in one word, which is how people really talk about films, books and shows.",
+   "avoid": "Do not use \"comedy\" for a funny person or a funny moment in daily life. \"My brother is a comedy\" is wrong; say \"My brother is really funny\" or \"My brother is a real comedian\"."
+  },
+  "related": [
+   {
+    "word": "humor",
+    "note": "The quality of being funny, or the ability to see what is funny (a sense of humor)."
+   },
+   {
+    "word": "farce",
+    "note": "A comedy with silly, impossible situations."
+   },
+   {
+    "word": "tragedy",
+    "note": "The opposite kind of play: serious, with a sad ending."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "comet",
+    "note": "A bright object with a long tail that travels around the sun."
+   },
+   {
+    "word": "commodity",
+    "note": "A product that is bought and sold, such as rice or oil."
+   }
+  ],
+  "members": [
+   {
+    "word": "comedy",
+    "pos": "noun",
+    "role": "base",
+    "def": "A film, play or show that is meant to make people laugh; also this kind of entertainment.",
+    "bn": "হাসির নাটক বা চলচ্চিত্র; মিলনান্ত নাটক",
+    "ipa": "/ˈkɑːmədi/",
+    "say": "KOM-uh-dee",
+    "ex": {
+     "everyday": "Let's watch a comedy tonight; I need a good laugh.",
+     "professional": "The channel plans to produce three new comedies next year.",
+     "speaking": "I prefer comedies to horror films, because I watch films to relax.",
+     "writing": "Comedy can make difficult social issues easier for audiences to discuss."
+    },
+    "syn": [
+     "farce",
+     "humor",
+     "light entertainment"
+    ],
+    "ant": [
+     "tragedy"
+    ],
+    "col": [
+     "romantic comedy",
+     "comedy show",
+     "comedy series",
+     "stand-up comedy",
+     "comedy club",
+     "watch a comedy"
+    ],
+    "grammar": "Countable for one film, play or show (a comedy, two comedies); uncountable for the type of entertainment (I like comedy). Used before other nouns: comedy show, comedy writer.",
+    "mistakes": "Comedy is a noun, not an adjective. Do not say \"The film is very comedy\". Say \"The film is very funny\" or \"It is a comedy\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Opposite ends of the theater: a comedy ends with a wedding, a tragedy ends with a funeral.",
+    "formation": "From Greek komoidia, through Latin and French. The person adds -ian: comedy → comedian.",
+    "affixes": [],
+    "forms": [
+     "comedies"
+    ]
+   },
+   {
+    "word": "comedian",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is to make people laugh by telling jokes or acting in a funny way.",
+    "bn": "কৌতুকাভিনেতা; কৌতুকশিল্পী",
+    "ipa": "/kəˈmiːdiən/",
+    "say": "kuh-MEE-dee-un",
+    "ex": {
+     "everyday": "The comedian at the wedding party had everyone laughing.",
+     "professional": "The event organizers hired a comedian to host the awards evening.",
+     "speaking": "My favorite comedian tells stories about ordinary family life, which is why I find him so funny.",
+     "writing": "Comedians often address serious subjects in a way that politicians cannot."
+    },
+    "syn": [
+     "comic",
+     "humorist",
+     "entertainer"
+    ],
+    "ant": [],
+    "col": [
+     "stand-up comedian",
+     "famous comedian",
+     "television comedian",
+     "a born comedian",
+     "popular comedian"
+    ],
+    "grammar": "Countable noun for a person, male or female. \"Stand-up comedian\" = one who tells jokes alone on a stage. \"A comic\" can also mean a comedian.",
+    "mistakes": "Do not say \"joker\" for the job. A joker is a friend who likes joking, or a playing card. The profession is \"comedian\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "-ian = a person with a skill: musician, magician, comedian. Stress the MEE: co-ME-dian.",
+    "formation": "comedy (noun) + -ian (a person) → comedian. The y changes to i.",
+    "affixes": [
+     "-ian"
+    ],
+    "forms": [
+     "comedians"
+    ]
+   },
+   {
+    "word": "comic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with comedy; meant to make people laugh.",
+    "bn": "হাস্যরসাত্মক; কৌতুকপূর্ণ",
+    "ipa": "/ˈkɑːmɪk/",
+    "say": "KOM-ik",
+    "ex": {
+     "everyday": "The film has some wonderful comic moments.",
+     "professional": "The actor is best known for comic roles in television series.",
+     "speaking": "I like novels with a comic side, even when the story is serious.",
+     "writing": "The servant provides comic relief in an otherwise dark play."
+    },
+    "syn": [
+     "funny",
+     "humorous",
+     "amusing",
+     "comedic"
+    ],
+    "ant": [
+     "tragic",
+     "serious"
+    ],
+    "col": [
+     "comic relief",
+     "comic actor",
+     "comic novel",
+     "comic timing",
+     "comic effect",
+     "comic moment"
+    ],
+    "grammar": "Adjective, usually before a noun (a comic actor, comic timing). Also a noun: a comic = a comedian, or a magazine that tells stories in pictures (also called a comic book).",
+    "mistakes": "Comic and comical are different. Comic = belonging to comedy, intended to be funny (a comic writer). Comical = funny because it is odd or silly, often by accident (a comical hat).",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "\"Comic relief\": a funny scene that RELIEVES the tension in a serious story. Learn the two words together.",
+    "formation": "comedy → comic: from Greek komikos, the adjective of the same root. The ending -ic marks the adjective.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "comical",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Funny in a strange or silly way, often without intending to be.",
+    "bn": "হাস্যকর; মজার",
+    "ipa": "/ˈkɑːmɪkəl/",
+    "say": "KOM-ih-kul",
+    "ex": {
+     "everyday": "The puppy looked comical with a sock on its head.",
+     "professional": "His attempt to hide the mistake was almost comical.",
+     "speaking": "My first attempt to ride a motorbike was comical; I kept falling off before it even moved.",
+     "writing": "The contrast between the official's grand title and his tiny office is deliberately comical."
+    },
+    "syn": [
+     "funny",
+     "amusing",
+     "ridiculous",
+     "absurd"
+    ],
+    "ant": [
+     "serious",
+     "solemn"
+    ],
+    "col": [
+     "look comical",
+     "comical sight",
+     "almost comical",
+     "comical expression",
+     "comical effect"
+    ],
+    "grammar": "Adjective. After look / be / seem (He looked comical) or before a noun (a comical sight). Adverb: comically.",
+    "mistakes": "Do not use \"comical\" for professional comedy. Not \"a comical film\" or \"a comical actor\" but \"a comedy\" and \"a comic actor\". Comical is for things that make you laugh because they look silly.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "A cat that misses its jump and falls off the sofa is comicAL: Accidentally Laughable.",
+    "formation": "comic (adjective) + -al → comical.",
+    "affixes": [
+     "-ical"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "lyric",
+  "base": "lyric",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "literature",
+   "culture"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "A lyric is a short poem that expresses personal feelings; in the plural, lyrics are the words of a song. Lyrical describes writing, music or speech that is beautiful and full of feeling. A lyricist is a person who writes the words of songs.",
+  "root": {
+   "form": "lyra",
+   "origin": "Greek",
+   "meaning": "the lyre, a small harp: the first lyric poems were sung to it"
+  },
+  "usage": {
+   "basic": "I like the song because the words are beautiful.",
+   "improved": "I like the song because the lyrics are beautiful.",
+   "target": "lyrics",
+   "why": "\"Lyrics\" is the exact word for the words of a song. \"Words\" is not wrong, but \"lyrics\" is what a fluent speaker usually says.",
+   "avoid": "Do not use \"lyrics\" for the words of a poem, a speech or a book. A poem has \"lines\" or \"verses\"; only songs have lyrics."
+  },
+  "related": [
+   {
+    "word": "verse",
+    "note": "One group of lines in a song or poem; also poetry in general."
+   },
+   {
+    "word": "melody",
+    "note": "The tune of a song. The melody is the music; the lyrics are the words."
+   },
+   {
+    "word": "songwriter",
+    "note": "A person who writes songs: the music, the words or both. A lyricist writes only the words."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "lyre",
+    "note": "An old musical instrument like a small harp."
+   },
+   {
+    "word": "liar",
+    "note": "A person who tells lies. It sounds the same as lyre."
+   }
+  ],
+  "members": [
+   {
+    "word": "lyric",
+    "pos": "noun",
+    "role": "base",
+    "def": "The words of a song (usually plural: lyrics); also a short poem that expresses the writer's feelings.",
+    "bn": "গানের কথা; গীতিকবিতা",
+    "ipa": "/ˈlɪrɪk/",
+    "say": "LIR-ik",
+    "ex": {
+     "everyday": "I know the tune, but I can never remember the lyrics.",
+     "professional": "The band prints the lyrics of every song inside the album cover.",
+     "speaking": "I learned a lot of English by reading the lyrics of my favorite songs.",
+     "writing": "Song lyrics often reflect the hopes and worries of the generation that wrote them."
+    },
+    "syn": [
+     "words",
+     "verse",
+     "lines"
+    ],
+    "ant": [],
+    "col": [
+     "song lyrics",
+     "write the lyrics",
+     "the lyrics of a song",
+     "lyrics and music",
+     "remember the lyrics",
+     "lyric poetry"
+    ],
+    "grammar": "Countable noun, nearly always plural for songs: the lyrics ARE beautiful. Lyrics OF / TO a song. Singular \"a lyric\" means one line of a song or one short poem. As an adjective before a noun: lyric poetry, a lyric poet.",
+    "mistakes": "Do not treat \"lyrics\" as singular: not \"the lyrics is nice\" but \"the lyrics are nice\". And do not say \"a lyrics\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "LYRics come from the LYRe, the small harp that ancient poets played while they sang. Music = sound; lyrics = words.",
+    "formation": "From Greek lyrikos (for the lyre). The person adds -ist: lyric → lyricist.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": [
+     "lyrics"
+    ]
+   },
+   {
+    "word": "lyrical",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Expressing strong feelings in a beautiful way, like a song or a poem.",
+    "bn": "গীতিময়; কাব্যিক ও আবেগপূর্ণ",
+    "ipa": "/ˈlɪrɪkəl/",
+    "say": "LIR-ih-kul",
+    "ex": {
+     "everyday": "She gave a lyrical description of the village where she grew up.",
+     "professional": "The travel writer is known for her lyrical style.",
+     "speaking": "My father becomes almost lyrical when he talks about the rivers of his childhood.",
+     "writing": "The novel opens with a lyrical passage describing the monsoon."
+    },
+    "syn": [
+     "poetic",
+     "expressive",
+     "songlike",
+     "melodious"
+    ],
+    "ant": [
+     "prosaic",
+     "plain",
+     "flat"
+    ],
+    "col": [
+     "lyrical style",
+     "lyrical description",
+     "lyrical prose",
+     "wax lyrical",
+     "lyrical beauty"
+    ],
+    "grammar": "Adjective. Before a noun (lyrical prose) or after be / become (He became lyrical). Idiom: \"wax lyrical about something\" = talk about it with great enthusiasm.",
+    "mistakes": "Lyrical does not mean \"having lyrics\". \"A lyrical song\" is not simply a song with words; it is a song that is beautiful and full of feeling.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Lyrical language SINGS. If a description sounds like a poem, it is lyrical.",
+    "formation": "lyric (noun) + -al (adjective ending) → lyrical.",
+    "affixes": [
+     "-ical"
+    ],
+    "forms": []
+   },
+   {
+    "word": "lyricist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who writes the words of songs.",
+    "bn": "গীতিকার",
+    "ipa": "/ˈlɪrɪsɪst/",
+    "say": "LIR-ih-sist",
+    "ex": {
+     "everyday": "The lyricist wrote the whole song in one evening.",
+     "professional": "The film's producers hired a lyricist and a composer to create six songs.",
+     "speaking": "I admire lyricists, because they can tell a whole story in three minutes.",
+     "writing": "A skilled lyricist can express complex emotions in very simple language."
+    },
+    "syn": [
+     "songwriter"
+    ],
+    "ant": [],
+    "col": [
+     "famous lyricist",
+     "talented lyricist",
+     "lyricist and composer",
+     "work as a lyricist",
+     "award-winning lyricist"
+    ],
+    "grammar": "Countable noun for a person. Often paired with \"composer\": the lyricist writes the words, the composer writes the music.",
+    "mistakes": "Pronounce the c as s: LIR-ih-sist, not \"LIR-ik-ist\". The c is hard in lyric but soft in lyricist.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ist = a person: artist, novelist, lyricist. The lyricist gives the singer something to say.",
+    "formation": "lyric (noun) + -ist (a person who does it) → lyricist. The c changes its sound from k to s.",
+    "affixes": [
+     "-ist"
+    ],
+    "forms": [
+     "lyricists"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "ready",
+    "base": "ready",
+    "lists": ["essential", "oxford3000", "everyday", "business"],
+    "topics": ["employment", "education"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Ready describes a person or thing that is prepared and can be used or can act now. Readiness is the state of being prepared or willing. Readily describes doing something quickly, easily and without objection.",
+    "usage": {
+      "basic": "Information about the course can be found easily and quickly on the website.",
+      "improved": "Information about the course is readily available on the website.",
+      "target": "readily",
+      "why": "\"Readily available\" is a polished collocation that means \"easy to get, without effort or delay\". It is very common in reports and IELTS essays.",
+      "avoid": "\"Readily\" does not mean \"in a ready way\" or \"already\". Do not say \"I am readily for the exam\" or \"I have readily finished\". Say \"I am ready for the exam\" and \"I have already finished\"."
+    },
+    "related": [
+      { "word": "prepared", "note": "Ready because you made plans or did work beforehand. \"Prepared\" stresses the effort; \"ready\" stresses the present state." },
+      { "word": "willing", "note": "Happy to do something if it is needed. \"Readily\" often carries this meaning: she readily agreed = she agreed willingly." },
+      { "word": "easily", "note": "The everyday word for one meaning of readily." }
+    ],
+    "lookalikes": [
+      { "word": "already", "note": "Before now, or sooner than expected: \"I have already eaten.\" Do not confuse it with \"all ready\" (everything is prepared): \"We are all ready.\"" },
+      { "word": "read", "note": "To look at words and understand them. \"Ready\" starts with the same four letters, and the past form \"read\" even has the same vowel sound (RED), but the words are not related." }
+    ],
+    "members": [
+      {
+        "word": "ready",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Prepared for something and able to do it or be used now.",
+        "bn": "প্রস্তুত, তৈরি",
+        "ipa": "/ˈredi/",
+        "say": "RED-ee",
+        "ex": {
+          "everyday": "Dinner is ready, so please come to the table.",
+          "professional": "The report will be ready for review by Thursday afternoon.",
+          "speaking": "I do not feel ready to live alone yet, because I cannot cook very well.",
+          "writing": "Many graduates are not ready for the demands of the modern workplace."
+        },
+        "syn": ["prepared", "set", "willing"],
+        "ant": ["unprepared"],
+        "col": ["ready for", "ready to go", "get ready", "ready to use", "ready and willing", "make ready"],
+        "grammar": "Adjective, normally after a verb (be / get / feel ready), not before a noun. Patterns: ready FOR + noun (ready for the exam); ready TO + verb (ready to start). \"Get ready\" = prepare yourself. \"Ready-made\" and \"ready-to-eat\" are common compounds.",
+        "mistakes": "Do not say \"I am ready for go\" or \"ready for going\"; say \"I am ready to go\". Do not say \"I am ready with my homework\" when you mean it is finished; say \"I have finished my homework\".",
+        "cefr": "A1",
+        "freq": "high",
+        "memory": "\"Ready, steady, go!\" The runner who is READY is prepared before the race starts.",
+        "formation": "A basic Old English adjective (ræde) + -y. Root of readily and readiness.",
+        "affixes": [],
+        "forms": ["readier", "readiest"]
+      },
+      {
+        "word": "readily",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "Quickly and easily; also willingly, without hesitation.",
+        "bn": "সহজে; সানন্দে",
+        "ipa": "/ˈredəli/",
+        "say": "RED-uh-lee",
+        "ex": {
+          "everyday": "Fresh fish is readily available in the market near my house.",
+          "professional": "The supplier readily agreed to replace the damaged goods.",
+          "speaking": "I readily admit that I spend too much time on my phone.",
+          "writing": "When healthy food is not readily available, people tend to rely on cheap processed meals."
+        },
+        "syn": ["easily", "willingly", "promptly"],
+        "ant": ["reluctantly", "with difficulty"],
+        "col": ["readily available", "readily accessible", "readily agree", "readily admit", "readily accept", "readily understood"],
+        "grammar": "Adverb. Two meanings: (1) easily: readily available, readily understood; (2) willingly: readily agree, readily accept. It comes before the adjective, participle or main verb.",
+        "mistakes": "Spelling: ready → readily (y changes to i), not \"readyly\". It does not mean \"already\": not \"I readily know him\" but \"I already know him\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Learn it inside its favorite phrase: \"readily available\" = easy to get right now.",
+        "formation": "ready − y + i + -ly → readily. The y changes to i.",
+        "affixes": ["-ly"],
+        "forms": []
+      },
+      {
+        "word": "readiness",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The state of being prepared for something, or of being willing to do something.",
+        "bn": "প্রস্তুতি, প্রস্তুত অবস্থা; আগ্রহ",
+        "ipa": "/ˈredinəs/",
+        "say": "RED-ee-nus",
+        "ex": {
+          "everyday": "We packed our bags the night before in readiness for the early train.",
+          "professional": "The audit will test the company's readiness for the new regulations.",
+          "speaking": "What employers in my field want most is a readiness to learn new things.",
+          "writing": "A country's readiness for natural disasters depends on planning as much as on wealth."
+        },
+        "syn": ["preparedness", "willingness", "preparation"],
+        "ant": ["unwillingness", "reluctance"],
+        "col": ["readiness for", "readiness to learn", "in readiness for", "a state of readiness", "school readiness", "job readiness"],
+        "grammar": "Uncountable noun. Patterns: readiness FOR something (prepared); readiness TO do something (willing); IN readiness FOR something = prepared for it in advance.",
+        "mistakes": "Spelling: ready → readiness (y changes to i), not \"readyness\". Do not say \"readiness of the exam\"; say \"readiness for the exam\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "readY → readIness, like happY → happIness. \"Job readiness\" = being prepared for work.",
+        "formation": "ready − y + i + -ness → readiness. The y changes to i.",
+        "affixes": ["-ness"],
+        "forms": []
+      }
+    ]
+  }
+]

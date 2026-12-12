@@ -1,0 +1,1220 @@
+[
+ {
+  "id": "moderate",
+  "base": "moderate",
+  "lists": [
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "politics",
+   "society",
+   "technology"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Moderate is the adjective: not too much and not too little; not extreme. Moderately is the adverb: to a medium degree. Moderation is the noun: staying within sensible limits. Moderate is also a verb, said with a full ending like \"late\": to make something less strong, or to lead a discussion or check an online group so that it stays fair. A moderator is the person who does that job.",
+  "root": {
+   "form": "moderari",
+   "origin": "Latin",
+   "meaning": "to keep within limits, to control; from modus (a measure)"
+  },
+  "usage": {
+   "basic": "Doctors say you should do some exercise every day that is not too hard and not too easy.",
+   "improved": "Doctors recommend moderate exercise every day.",
+   "target": "moderate",
+   "why": "\"Moderate\" says \"in the middle, not too much and not too little\" in one word. \"Moderate exercise\" is the normal phrase in health advice.",
+   "avoid": "Do not use \"moderate\" to judge quality. \"The food was moderate\" sounds odd; say \"The food was average\" or \"The food was OK\". Use moderate for amount, size, strength, speed, price or opinions."
+  },
+  "related": [
+   {
+    "word": "average",
+    "note": "Ordinary, like most others of its kind, or the middle number of a set. Average is about what is typical; moderate is about not being extreme."
+   },
+   {
+    "word": "mild",
+    "note": "Not strong or severe: mild weather, a mild illness. Mild is at the weak end; moderate is in the middle."
+   },
+   {
+    "word": "reasonable",
+    "note": "Fair and sensible. A moderate price is in the middle; a reasonable price is one you think is fair."
+   },
+   {
+    "word": "extreme",
+    "note": "Very great in degree, far from the middle. It is the usual opposite of moderate: extreme heat, extreme views."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "modest",
+    "note": "Not proud about your own success, or fairly small (a modest house, a modest increase). It is close in meaning for amounts, but a modest person is not the same as a moderate person, who avoids extreme opinions."
+   },
+   {
+    "word": "modify",
+    "note": "To change something a little. \"I modified the post\" means I changed it; \"I moderated the post\" means I checked it as a moderator."
+   }
+  ],
+  "members": [
+   {
+    "word": "moderate",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Not very large and not very small, not very strong and not very weak; in the middle. Also, not extreme in opinions.",
+    "bn": "মাঝারি; পরিমিত; মধ্যপন্থী",
+    "ipa": "/ˈmɑːdərət/",
+    "say": "MAH-der-ut",
+    "ex": {
+     "everyday": "Cook the onions over moderate heat until they turn soft.",
+     "professional": "The company reported moderate growth in sales this year.",
+     "speaking": "I do moderate exercise, like fast walking, about four times a week.",
+     "writing": "Even a moderate rise in fuel prices can have a serious effect on low-income families."
+    },
+    "syn": [
+     "medium",
+     "reasonable"
+    ],
+    "ant": [
+     "extreme",
+     "excessive"
+    ],
+    "col": [
+     "moderate exercise",
+     "moderate amount",
+     "moderate growth",
+     "moderate heat",
+     "moderate views",
+     "moderate success"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\". The ending is weak: -ut. As a noun, \"a moderate\" is a person whose political opinions are not extreme.",
+    "mistakes": "Pronunciation: the adjective ends with a weak sound, MAH-der-ut. The full ending \"-ayt\" belongs to the verb, not to the adjective.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Moderate is the MIDDLE setting on a fan or a stove: not low, not high.",
+    "formation": "From Latin moderatus (kept within limits), from modus (a measure). It is the base word of the family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "moderately",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "To a medium degree; fairly, but not very.",
+    "bn": "মাঝারিভাবে; পরিমিতভাবে; মোটামুটি",
+    "ipa": "/ˈmɑːdərətli/",
+    "say": "MAH-der-ut-lee",
+    "ex": {
+     "everyday": "The restaurant was moderately priced, so we could afford dessert too.",
+     "professional": "The new software was only moderately successful in its first year.",
+     "speaking": "I'm moderately good at cooking; I can follow a recipe, but I can't invent dishes.",
+     "writing": "Students who use social media moderately can still find enough time for study and rest."
+    },
+    "syn": [
+     "fairly",
+     "reasonably",
+     "quite"
+    ],
+    "ant": [
+     "extremely",
+     "excessively"
+    ],
+    "col": [
+     "moderately priced",
+     "moderately successful",
+     "moderately high",
+     "moderately difficult",
+     "moderately active",
+     "eat moderately"
+    ],
+    "grammar": "Adverb. Before an adjective, adverb or past participle (moderately priced, moderately well), or after verbs such as eat, drink and exercise.",
+    "mistakes": "Use the adverb before an adjective or participle: \"a moderately priced hotel\", not \"a moderate priced hotel\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "On a scale from slightly to extremely, moderately sits in the middle: slightly warm, moderately warm, extremely warm.",
+    "formation": "moderate (adjective) + -ly → moderately (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "moderation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The habit of staying within sensible limits and not doing or having too much of anything.",
+    "bn": "পরিমিতিবোধ; সংযম; মিতাচার",
+    "ipa": "/ˌmɑːdəˈreɪʃən/",
+    "say": "mah-duh-RAY-shun",
+    "ex": {
+     "everyday": "Sweets are fine in moderation, but not after every meal.",
+     "professional": "The nutritionist advised moderation rather than a strict diet.",
+     "speaking": "I love video games, but I try to play in moderation so that I still get enough sleep.",
+     "writing": "Moderation in the use of natural resources is essential if future generations are to enjoy them."
+    },
+    "syn": [
+     "restraint",
+     "self-control"
+    ],
+    "ant": [
+     "excess"
+    ],
+    "col": [
+     "in moderation",
+     "eat in moderation",
+     "show moderation",
+     "a call for moderation",
+     "moderation in all things",
+     "content moderation"
+    ],
+    "grammar": "Uncountable noun. The phrase \"in moderation\" (not too much) is by far the most common use: eat, drink or use something in moderation.",
+    "mistakes": "The phrase is \"in moderation\". Do not say \"with moderation\" or \"in a moderation\".",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "moderation|noun#2",
+      "def": "The work of checking what people post in an online group, or of checking that exam marks are fair.",
+      "bn": "তদারকি; নিয়ন্ত্রণ",
+      "ex": "The website spends a lot of money on content moderation."
+     }
+    ],
+    "freq": "medium",
+    "memory": "Remember the saying \"everything in moderation\": a little of each thing, too much of nothing.",
+    "formation": "moderate (verb) + -ion → moderation (noun). The final e is dropped.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": []
+   },
+   {
+    "word": "moderate",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make something less strong or extreme; also, to lead a discussion or check an online group so that it stays fair and polite.",
+    "bn": "প্রশমিত করা; সংযত করা; সঞ্চালনা করা",
+    "ipa": "/ˈmɑːdəreɪt/",
+    "say": "MAH-duh-rayt",
+    "ex": {
+     "everyday": "He moderated his voice when he saw that the baby was asleep.",
+     "professional": "A senior editor moderates all comments before they appear on the website.",
+     "speaking": "Last year I moderated a debate at my college, and keeping everyone to the time limit was the hardest part.",
+     "writing": "Central banks raise interest rates in order to moderate the growth of prices."
+    },
+    "syn": [
+     "soften",
+     "reduce",
+     "chair"
+    ],
+    "ant": [
+     "intensify"
+    ],
+    "col": [
+     "moderate a debate",
+     "moderate a discussion",
+     "moderate comments",
+     "moderate your tone",
+     "moderate your demands",
+     "moderate the effects of"
+    ],
+    "grammar": "Usually transitive: moderate + a debate, comments, your language. It can be intransitive when something becomes less strong by itself (the wind moderated in the evening). The ending is said in full: -ayt.",
+    "mistakes": "Do not confuse moderate with modify. \"I moderated the document\" does not mean that you changed it; for changes say \"I modified it\" or \"I edited it\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Adjective: MAH-der-ut (weak ending). Verb: MAH-duh-RAYT (full ending). The same pattern appears in separate and estimate.",
+    "formation": "moderate (adjective) → moderate (verb): the same spelling, but the ending is said -ayt in the verb.",
+    "affixes": [],
+    "forms": [
+     "moderates",
+     "moderated",
+     "moderating"
+    ]
+   },
+   {
+    "word": "moderator",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who leads a discussion or debate and keeps it fair, or who checks the messages in an online group.",
+    "bn": "সঞ্চালক; মধ্যস্থতাকারী",
+    "ipa": "/ˈmɑːdəreɪtər/",
+    "say": "MAH-duh-ray-ter",
+    "ex": {
+     "everyday": "The moderator of our neighborhood chat group removed the rude messages.",
+     "professional": "The moderator gave each speaker two minutes to answer the question.",
+     "speaking": "I'm a moderator of an online study group, so I check that the posts are helpful and polite.",
+     "writing": "Online platforms rely on moderators to remove content that is harmful or illegal."
+    },
+    "syn": [
+     "chair",
+     "host"
+    ],
+    "ant": [],
+    "col": [
+     "forum moderator",
+     "debate moderator",
+     "content moderator",
+     "panel moderator",
+     "act as moderator",
+     "an independent moderator"
+    ],
+    "grammar": "Countable noun. Patterns: the moderator of a debate or a group; act as (a) moderator.",
+    "mistakes": "Spelling: the ending is -or, not -er. Also, a moderator keeps a discussion fair; a person who helps two sides end a dispute is usually called a mediator.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A moderator keeps a discussion moderate: no shouting, no insults, and nobody speaks for too long.",
+    "formation": "moderate (verb) + -or → moderator (noun, a person). The final e is dropped.",
+    "affixes": [
+     "-or"
+    ],
+    "forms": [
+     "moderators"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "monster",
+  "base": "monster",
+  "lists": [
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "literature"
+  ],
+  "level": "B1",
+  "priority": 3,
+  "relation": "Monster is the noun: a large, ugly, frightening creature in stories, or a very cruel person. Monstrous is the adjective: very cruel, unfair or shocking, or very large and ugly. Monstrosity is a noun for a thing, usually a building, that is very large and very ugly.",
+  "root": {
+   "form": "monstrum",
+   "origin": "Latin",
+   "meaning": "a strange creature or event seen as a warning, from monere (to warn)"
+  },
+  "usage": {
+   "basic": "It is very wrong and shocking to punish a child for the mistakes of his parents.",
+   "improved": "It is monstrous to punish a child for the mistakes of his parents.",
+   "target": "monstrous",
+   "why": "\"Monstrous\" puts \"very wrong and shocking\" into one strong word. It shows the reader how serious your moral judgment is.",
+   "avoid": "Monstrous is a very strong word. Do not use it for small problems: \"The line at the bank was monstrous\" works only as a joke. In a calm academic essay, \"unjust\" or \"unacceptable\" is often a better choice."
+  },
+  "related": [
+   {
+    "word": "beast",
+    "note": "A large or dangerous animal; also a cruel person. A beast is a real animal; a monster belongs to stories."
+   },
+   {
+    "word": "giant",
+    "note": "A very tall, strong person in stories, or anything very large. A giant is big but not always bad; a monster is frightening."
+   },
+   {
+    "word": "outrageous",
+    "note": "Very shocking and unacceptable. It is close to monstrous in the meaning \"shocking\", but a little less strong."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "demonstrate",
+    "note": "To show something clearly. It contains the letters \"monstr\" and goes back to a related Latin word for \"show\", but it has nothing to do with monsters today."
+   }
+  ],
+  "members": [
+   {
+    "word": "monster",
+    "pos": "noun",
+    "role": "base",
+    "def": "A large, ugly and frightening creature in stories; also a person who is very cruel.",
+    "bn": "দানব; দৈত্য; রাক্ষস",
+    "ipa": "/ˈmɑːnstər/",
+    "say": "MAHN-ster",
+    "ex": {
+     "everyday": "My little sister thinks there is a monster under her bed.",
+     "professional": "The film studio spent a year designing the monster for its new horror movie.",
+     "speaking": "As a child I loved stories about sea monsters, even though they gave me bad dreams.",
+     "writing": "In many traditional tales, the monster stands for a fear that the community cannot name directly."
+    },
+    "syn": [
+     "beast",
+     "creature",
+     "giant"
+    ],
+    "ant": [],
+    "col": [
+     "a sea monster",
+     "a monster movie",
+     "a scary monster",
+     "fight a monster",
+     "create a monster",
+     "a monster under the bed"
+    ],
+    "grammar": "Countable noun. Informally it can stand before another noun to mean \"very big\": a monster truck, a monster wave. \"Create a monster\" means to start something that you can no longer control.",
+    "mistakes": "Calling a real person \"a monster\" is a very strong insult: it means the person is extremely cruel. Do not use it for someone who is only strict or unfriendly.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "The Latin word was a warning sign. A monster in a story is often a warning too: do not go into the dark forest alone.",
+    "formation": "From Latin monstrum (a strange creature seen as a warning), through French. It is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "monsters"
+    ]
+   },
+   {
+    "word": "monstrous",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very cruel, unfair or shocking; also very large and ugly or frightening.",
+    "bn": "নৃশংস; ভয়ংকর; দানবীয়",
+    "ipa": "/ˈmɑːnstrəs/",
+    "say": "MAHN-strus",
+    "ex": {
+     "everyday": "A monstrous wave crashed over the sea wall during the storm.",
+     "professional": "The lawyer described the decision to dismiss the injured worker as monstrous.",
+     "speaking": "I think it's monstrous that some people leave their pets behind when they move away.",
+     "writing": "It would be monstrous to deny medical treatment to people simply because they are poor."
+    },
+    "syn": [
+     "outrageous",
+     "shocking",
+     "horrible",
+     "huge"
+    ],
+    "ant": [
+     "humane",
+     "tiny"
+    ],
+    "col": [
+     "a monstrous crime",
+     "a monstrous injustice",
+     "a monstrous lie",
+     "a monstrous act",
+     "of monstrous size",
+     "absolutely monstrous"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\". Common patterns: \"It is monstrous that + clause\" and \"It is monstrous to + verb\". Use absolutely or truly with it, not \"very\".",
+    "mistakes": "Spelling: there is no e after the t. Write monstrous, not \"monsterous\", and say it in two syllables: MAHN-strus.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Monstrous = like a monster. A monstrous act is one that only a monster would do.",
+    "formation": "monster (noun) + -ous → monstrous (adjective). The e is dropped: monstr- + -ous.",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "monstrosity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Something, especially a building, that is very large and very ugly.",
+    "bn": "কদাকার বিশাল বস্তু; বিকট স্থাপনা",
+    "ipa": "/mɑːnˈstrɑːsəti/",
+    "say": "mahn-STRAH-suh-tee",
+    "ex": {
+     "everyday": "Who allowed that concrete monstrosity to be built next to the beautiful old houses?",
+     "professional": "Local residents called the planned shopping center a monstrosity and asked the council to reject it.",
+     "speaking": "There's a huge gray monstrosity of a parking garage in my town center, and I really wish they would pull it down.",
+     "writing": "Cities that allow concrete monstrosities to replace historic streets lose much of their character."
+    },
+    "syn": [
+     "eyesore"
+    ],
+    "ant": [],
+    "col": [
+     "a concrete monstrosity",
+     "an architectural monstrosity",
+     "an ugly monstrosity",
+     "a modern monstrosity",
+     "a monstrosity of a building"
+    ],
+    "grammar": "Countable noun. It always gives a strong negative opinion. The informal pattern \"a monstrosity of a + noun\" is common: a monstrosity of a hotel.",
+    "mistakes": "Do not use monstrosity for a cruel person; that is a monster. A monstrosity is an ugly thing.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "curious → curiosity, monstrous → monstrosity. Picture a huge gray block that spoils the view of a pretty street.",
+    "formation": "monstrous (adjective) + -ity → monstrosity (noun). The ending -ous becomes -os- before -ity, as in curious → curiosity.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": [
+     "monstrosities"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mount",
+  "base": "mount",
+  "lists": [
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "economy",
+   "politics"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Mount is the verb: to grow steadily, to organize and begin something such as a campaign, to get on a horse or bicycle, or to fix something in place. Mounting is the adjective for something, usually a worry, that keeps growing: mounting pressure. Dismount is the opposite of getting on: to get off a horse or bicycle. Surmount means to get over a difficulty, and insurmountable describes a problem that is too big to get over.",
+  "root": {
+   "form": "mons, mont-",
+   "origin": "Latin",
+   "meaning": "a mountain; in Old French it gave monter, to go up"
+  },
+  "usage": {
+   "basic": "The pressure on the minister to leave his job is getting bigger and bigger.",
+   "improved": "There is mounting pressure on the minister to resign.",
+   "target": "mounting",
+   "why": "\"Mounting pressure\" is a fixed, natural pair. One adjective shows that the pressure is growing step by step and is becoming hard to ignore.",
+   "avoid": "Do not use \"mounting\" for ordinary good things that grow. \"My mounting salary\" sounds strange; say \"my rising salary\". Mounting goes mostly with words of worry or tension: debts, costs, pressure, concern, anger, evidence."
+  },
+  "related": [
+   {
+    "word": "climb",
+    "note": "To go up something, using your feet and often your hands. You climb a hill or a ladder; you mount a horse or a bicycle."
+   },
+   {
+    "word": "rise",
+    "note": "To go up or become higher. Prices rise and costs mount, but rise is neutral, while mount suggests growing trouble."
+   },
+   {
+    "word": "overcome",
+    "note": "To succeed in dealing with a problem. It is the everyday word; surmount is the formal one."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "amount",
+    "note": "A quantity of something, and a verb in \"amount to\" (add up to). It goes back to the same old root, but it is a separate word with its own family."
+   },
+   {
+    "word": "mountain",
+    "note": "A very high hill. It shares the Latin root, but you do not \"mount\" a mountain in modern English; you climb it."
+   }
+  ],
+  "members": [
+   {
+    "word": "mount",
+    "pos": "verb",
+    "role": "base",
+    "def": "To grow steadily in amount or strength, often said of problems, costs or feelings.",
+    "bn": "ক্রমশ বাড়া; বৃদ্ধি পাওয়া",
+    "ipa": "/maʊnt/",
+    "say": "MOWNT",
+    "ex": {
+     "everyday": "The bills mounted up while he was out of work.",
+     "professional": "Costs are mounting, so the project manager has asked for a new budget.",
+     "speaking": "As the exam got closer, I could feel the tension mounting in our whole class.",
+     "writing": "As evidence of the damage mounts, governments are finding it harder to ignore the problem."
+    },
+    "syn": [
+     "grow",
+     "increase",
+     "build up"
+    ],
+    "ant": [
+     "fall",
+     "decrease"
+    ],
+    "col": [
+     "pressure mounts",
+     "tension mounts",
+     "costs mount up",
+     "mount a campaign",
+     "mount an attack",
+     "mount an exhibition"
+    ],
+    "grammar": "Intransitive when it means \"grow\" (debts are mounting; the bills mounted up). Transitive in its other meanings: mount a campaign, mount a horse, mount a camera on the wall.",
+    "mistakes": "When it means \"grow\", mount takes no object: say \"Our debts are mounting\", not \"We are mounting our debts\". And you climb a mountain; you do not \"mount\" it.",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "mount|verb#2",
+      "def": "To organize and begin something, such as a campaign, an attack or an exhibition.",
+      "bn": "আয়োজন করা; শুরু করা",
+      "ex": "The students mounted a campaign to save the library."
+     },
+     {
+      "id": "mount|verb#3",
+      "def": "To get on a horse, a bicycle or a motorcycle.",
+      "bn": "চড়া; আরোহণ করা",
+      "ex": "She mounted her bicycle and rode away."
+     },
+     {
+      "id": "mount|verb#4",
+      "def": "To fix something firmly on a wall or on a support.",
+      "bn": "স্থাপন করা; বসানো",
+      "ex": "We mounted the television on the living room wall."
+     }
+    ],
+    "freq": "medium",
+    "memory": "Mount is the first half of mountain. When problems mount, they pile up like a mountain.",
+    "formation": "From Old French monter (to go up), from Latin mons, mont- (a mountain). It is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "mounts",
+     "mounted",
+     "mounting"
+    ]
+   },
+   {
+    "word": "mounting",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Growing steadily; used especially for something that causes worry.",
+    "bn": "ক্রমবর্ধমান",
+    "ipa": "/ˈmaʊntɪŋ/",
+    "say": "MOWN-ting",
+    "ex": {
+     "everyday": "She opened the letters with mounting worry as she saw how much she owed.",
+     "professional": "The firm closed two branches because of mounting losses.",
+     "speaking": "I watched the final with mounting excitement, because my team scored twice in the last ten minutes.",
+     "writing": "Many cities face mounting pressure on housing as their populations grow."
+    },
+    "syn": [
+     "growing",
+     "increasing",
+     "rising"
+    ],
+    "ant": [
+     "falling",
+     "declining"
+    ],
+    "col": [
+     "mounting pressure",
+     "mounting debts",
+     "mounting concern",
+     "mounting evidence",
+     "mounting tension",
+     "mounting costs"
+    ],
+    "grammar": "Adjective, used only before a noun: mounting costs. In \"the costs are mounting\", mounting is the -ing form of the verb, not this adjective.",
+    "mistakes": "Do not put \"very\" before it or use it after \"be\" as an adjective: say \"mounting costs\" or \"rapidly mounting costs\", not \"very mounting costs\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Mounting pressure is pressure that climbs higher and higher, like a pile of letters that nobody has answered.",
+    "formation": "mount (verb) + -ing → mounting (adjective).",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "dismount",
+    "pos": "verb",
+    "role": "negative",
+    "def": "To get off a horse, a bicycle or a motorcycle.",
+    "bn": "(ঘোড়া বা সাইকেল থেকে) নামা; অবতরণ করা",
+    "ipa": "/dɪsˈmaʊnt/",
+    "say": "dis-MOWNT",
+    "ex": {
+     "everyday": "The sign says that cyclists must dismount and walk through the tunnel.",
+     "professional": "The police officer dismounted from her motorcycle to direct the traffic.",
+     "speaking": "The path was so steep that I dismounted and pushed my bike to the top.",
+     "writing": "Where a cycle path crosses a crowded sidewalk, riders are usually required to dismount."
+    },
+    "syn": [
+     "get off"
+    ],
+    "ant": [
+     "mount",
+     "get on"
+    ],
+    "col": [
+     "dismount from a horse",
+     "dismount from a bicycle",
+     "cyclists dismount",
+     "dismount and walk",
+     "dismount quickly"
+    ],
+    "grammar": "Usually intransitive: dismount, or dismount from + a horse or bicycle. It is a rather formal word, common on signs and in written rules; in conversation people say \"get off\".",
+    "mistakes": "Use \"from\", not \"of\": \"dismount from the horse\". Do not use it for cars or buses: you get out of a car and get off a bus.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "dis- turns an action around: connect and disconnect, mount and dismount. First you get on, then you get off.",
+    "formation": "dis- (the opposite action) + mount (verb) → dismount (verb).",
+    "affixes": [
+     "dis-"
+    ],
+    "forms": [
+     "dismounts",
+     "dismounted",
+     "dismounting"
+    ]
+   },
+   {
+    "word": "surmount",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To deal successfully with a difficulty; to get over a problem.",
+    "bn": "অতিক্রম করা; জয় করা; কাটিয়ে ওঠা",
+    "ipa": "/sərˈmaʊnt/",
+    "say": "ser-MOWNT",
+    "ex": {
+     "everyday": "With her family's help, she surmounted every problem in her first year at college.",
+     "professional": "The engineers surmounted several technical difficulties before the bridge could open.",
+     "speaking": "I had to surmount my fear of speaking in public before I could become a teacher.",
+     "writing": "Developing countries must surmount serious financial obstacles in order to build modern health systems."
+    },
+    "syn": [
+     "overcome",
+     "get over",
+     "conquer"
+    ],
+    "ant": [
+     "give in to"
+    ],
+    "col": [
+     "surmount an obstacle",
+     "surmount a difficulty",
+     "surmount a problem",
+     "surmount a barrier",
+     "surmount a challenge",
+     "successfully surmount"
+    ],
+    "grammar": "Transitive verb with no preposition: surmount + a problem, an obstacle, a difficulty. It is formal; \"overcome\" is the everyday word.",
+    "mistakes": "Do not add a preposition: say \"surmount a problem\", not \"surmount over a problem\". In conversation, \"overcome\" or \"get over\" usually sounds more natural.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "sur- means \"over\", as in surface and survive. To surmount a problem is to climb over it, as you would climb over a wall.",
+    "formation": "sur- (over, from French) + mount (verb) → surmount (verb): to climb over.",
+    "affixes": [
+     "sur-"
+    ],
+    "forms": [
+     "surmounts",
+     "surmounted",
+     "surmounting"
+    ]
+   },
+   {
+    "word": "insurmountable",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Too big or too difficult to deal with or get over.",
+    "bn": "অনতিক্রম্য; দুর্লঙ্ঘ্য",
+    "ipa": "/ˌɪnsərˈmaʊntəbəl/",
+    "say": "in-ser-MOWN-tuh-bul",
+    "ex": {
+     "everyday": "After his fall, the stairs became an insurmountable problem for my grandfather.",
+     "professional": "The delay is annoying, but it is not an insurmountable obstacle to finishing the project.",
+     "speaking": "At first the grammar seemed insurmountable, but it became easier once I started reading every day.",
+     "writing": "The cost of a university education should not be an insurmountable barrier for talented students from poor families."
+    },
+    "syn": [
+     "impossible",
+     "overwhelming"
+    ],
+    "ant": [
+     "manageable"
+    ],
+    "col": [
+     "insurmountable obstacle",
+     "insurmountable problem",
+     "insurmountable barrier",
+     "insurmountable difficulties",
+     "seem insurmountable",
+     "almost insurmountable"
+    ],
+    "grammar": "Adjective, before a noun or after be, seem or prove. It is formal and describes problems, obstacles and barriers, not people. The positive form \"surmountable\" exists but is rare.",
+    "mistakes": "Do not use it with \"very\"; the meaning is already complete. Use almost, seemingly or apparently: \"an almost insurmountable problem\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Break it into four parts: in (not) + sur (over) + mount (climb) + able. A wall that you are not able to climb over.",
+    "formation": "in- (not) + surmount (verb) + -able → insurmountable (adjective): not able to be surmounted.",
+    "affixes": [
+     "in-",
+     "sur-",
+     "-able"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "neglect",
+  "base": "neglect",
+  "lists": [
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "healthcare",
+   "crime"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Neglect is the verb: to fail to give enough care or attention to someone or something. Neglected is the adjective for a person, place or thing that has not received enough care. Negligent describes a person who fails to take proper care in a job or duty, and negligence is the noun for that failure, often used in law. Negligible has moved away in meaning: it describes an amount so small that it can safely be ignored. All five go back to one Latin verb that meant to pay no attention to something.",
+  "root": {
+   "form": "neglegere",
+   "origin": "Latin",
+   "meaning": "nec (not) + legere (to pick up, to choose): to leave something alone, to pay no attention to it"
+  },
+  "usage": {
+   "basic": "The accident happened because the company did not take enough care about safety.",
+   "improved": "The accident was caused by the company's negligence.",
+   "target": "negligence",
+   "why": "\"Negligence\" names a failure to take proper care, in one noun. It is the exact word used in reports and in law when someone is to blame.",
+   "avoid": "Negligence is a serious word that suggests blame and often legal responsibility. Do not use it for a small personal slip: \"Sorry for my negligence, I forgot to call you\" is too heavy; say \"Sorry, I forgot to call\"."
+  },
+  "related": [
+   {
+    "word": "ignore",
+    "note": "To choose not to notice or answer something. You ignore a phone call, but you neglect a child or a garden."
+   },
+   {
+    "word": "careless",
+    "note": "Not paying enough attention, so that you make mistakes. It is the everyday word; negligent is formal and suggests a duty."
+   },
+   {
+    "word": "overlook",
+    "note": "To fail to notice something, usually by accident. Neglect goes on for some time; you overlook one detail at one moment."
+   }
+  ],
+  "members": [
+   {
+    "word": "neglect",
+    "pos": "verb",
+    "role": "base",
+    "def": "To fail to give enough care or attention to a person, a thing or a duty.",
+    "bn": "অবহেলা করা; উপেক্ষা করা",
+    "ipa": "/nɪˈɡlɛkt/",
+    "say": "nih-GLEKT",
+    "ex": {
+     "everyday": "He neglected the garden all summer, and now it is full of weeds.",
+     "professional": "Managers who neglect staff training usually pay for it later.",
+     "speaking": "When I started my first job, I neglected my health and hardly ever exercised.",
+     "writing": "Governments that neglect rural areas often see large numbers of people moving to the cities."
+    },
+    "syn": [
+     "ignore",
+     "overlook",
+     "disregard"
+    ],
+    "ant": [
+     "look after",
+     "care for"
+    ],
+    "col": [
+     "neglect your duty",
+     "neglect a child",
+     "neglect your health",
+     "neglect your studies",
+     "neglect to mention",
+     "badly neglect"
+    ],
+    "grammar": "Transitive verb: neglect + a person, thing or duty. Formal: neglect to do something (fail to do it). Neglect is also an uncountable noun: years of neglect, child neglect, fall into neglect.",
+    "mistakes": "Neglect and ignore are different. To ignore is to choose not to notice something; to neglect is to fail to look after it. \"He ignored the phone\" (he did not answer it), but \"He neglected his children\" (he did not care for them).",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "neg- is the \"no\" of negative. To neglect something is to give it NO care.",
+    "formation": "From Latin neglegere: nec (not) + legere (to pick up, to choose). It is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "neglects",
+     "neglected",
+     "neglecting"
+    ]
+   },
+   {
+    "word": "neglected",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Not given enough care or attention, and often in bad condition because of this.",
+    "bn": "অবহেলিত; উপেক্ষিত",
+    "ipa": "/nɪˈɡlɛktɪd/",
+    "say": "nih-GLEK-tid",
+    "ex": {
+     "everyday": "The house looked neglected, with broken windows and long grass.",
+     "professional": "The charity provides food and schooling for neglected children.",
+     "speaking": "There is a neglected park near my home that could be lovely if the city cleaned it up.",
+     "writing": "Mental health remains a neglected area of public spending in many countries."
+    },
+    "syn": [
+     "uncared-for",
+     "abandoned",
+     "overlooked"
+    ],
+    "ant": [
+     "well-kept",
+     "cared-for"
+    ],
+    "col": [
+     "neglected children",
+     "a neglected garden",
+     "a neglected area",
+     "a neglected building",
+     "feel neglected",
+     "long neglected"
+    ],
+    "grammar": "Adjective, before a noun (a neglected garden) or after be, feel or look (she felt neglected). The same form is the past tense and past participle of the verb.",
+    "mistakes": "Do not confuse neglected with negligent. The child who gets no care is neglected; the parent who gives no care is negligent.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Picture a garden that nobody has watered for a year: dry, wild and full of weeds. That is a neglected garden.",
+    "formation": "neglect (verb) + -ed → neglected (adjective).",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "negligent",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Not taking the care that your job or duty requires, so that harm may happen.",
+    "bn": "কর্তব্যে অবহেলাকারী; গাফিল; অসতর্ক",
+    "ipa": "/ˈnɛɡlɪdʒənt/",
+    "say": "NEG-lih-junt",
+    "ex": {
+     "everyday": "It was negligent of the driver to leave the school bus unlocked.",
+     "professional": "The court decided that the hospital had been negligent in its treatment of the patient.",
+     "speaking": "I think a landlord is negligent if he knows the wiring is dangerous and does nothing about it.",
+     "writing": "Employers who are negligent about safety should face heavy fines."
+    },
+    "syn": [
+     "careless",
+     "irresponsible",
+     "neglectful"
+    ],
+    "ant": [
+     "careful",
+     "responsible"
+    ],
+    "col": [
+     "grossly negligent",
+     "be found negligent",
+     "negligent driving",
+     "a negligent employer",
+     "negligent in doing something",
+     "negligent about safety"
+    ],
+    "grammar": "Adjective. Patterns: negligent in (doing) something, negligent about something, \"it was negligent of someone to do something\". The adverb is negligently. It is formal and common in legal language.",
+    "mistakes": "Do not confuse negligent with negligible. A negligent doctor is careless about duty; a negligible risk is a very small risk.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "negligENT ends like studENT: both describe a person. A negligent person is the one who neglects a duty.",
+    "formation": "neglect (verb) → negligent (adjective): the stem changes to neglig-, from the Latin form negligere, and -ent is added.",
+    "affixes": [
+     "-ent"
+    ],
+    "forms": []
+   },
+   {
+    "word": "negligence",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Failure to take the care that your job or duty requires, especially when this causes harm.",
+    "bn": "অবহেলা; গাফিলতি; কর্তব্যে অবহেলা",
+    "ipa": "/ˈnɛɡlɪdʒəns/",
+    "say": "NEG-lih-juns",
+    "ex": {
+     "everyday": "The fire started because of the owner's negligence: he had left the stove on all night.",
+     "professional": "The patient's family accused the clinic of medical negligence.",
+     "speaking": "In my view, most road accidents in my city are caused by negligence, not by bad luck.",
+     "writing": "Companies should be held legally responsible when their negligence damages the environment."
+    },
+    "syn": [
+     "carelessness",
+     "neglect"
+    ],
+    "ant": [
+     "care",
+     "attention"
+    ],
+    "col": [
+     "medical negligence",
+     "gross negligence",
+     "criminal negligence",
+     "professional negligence",
+     "a negligence claim",
+     "accuse someone of negligence"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Common patterns: through negligence, the negligence of + person, accuse someone of negligence.",
+    "mistakes": "Negligence and the noun neglect are not the same. Neglect is a lack of care over a long time (the house showed years of neglect); negligence is a failure in a duty, for which someone can be blamed.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "silent → silence, negligent → negligence. Change -ent to -ence to turn the adjective into the noun.",
+    "formation": "negligent (adjective) → negligence (noun): the ending -ent changes to -ence.",
+    "affixes": [
+     "-ence"
+    ],
+    "forms": []
+   },
+   {
+    "word": "negligible",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "So small or unimportant that it is not worth thinking about.",
+    "bn": "নগণ্য; অতি সামান্য; উপেক্ষণীয়",
+    "ipa": "/ˈnɛɡlɪdʒəbəl/",
+    "say": "NEG-lih-juh-bul",
+    "ex": {
+     "everyday": "The difference in price between the two shops is negligible, so buy wherever is closer.",
+     "professional": "The change in packaging had a negligible effect on sales.",
+     "speaking": "The extra travel time is negligible, maybe five minutes, so I don't mind taking the quieter road.",
+     "writing": "Supporters of the scheme argue that its cost is negligible compared with its long-term benefits."
+    },
+    "syn": [
+     "insignificant",
+     "tiny",
+     "minimal",
+     "trivial"
+    ],
+    "ant": [
+     "significant",
+     "considerable"
+    ],
+    "col": [
+     "negligible effect",
+     "negligible amount",
+     "negligible risk",
+     "negligible difference",
+     "negligible impact",
+     "almost negligible"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\". It is used with almost or practically, but not with \"very\".",
+    "mistakes": "Negligible is about size or importance, never about a person's behavior. \"The doctor was negligible\" is wrong if you mean careless; say \"The doctor was negligent\". The ending is -ible, not -able.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Negligible first meant \"able to be neglected\": so small that you can ignore it and nothing bad will happen.",
+    "formation": "neglect (verb) → negligible (adjective): the stem neglig- + -ible (able to be). The first meaning was \"able to be neglected\", that is, small enough to ignore.",
+    "affixes": [
+     "-ible"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "object",
+  "base": "object",
+  "lists": [
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "politics",
+   "government",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Object is the verb, with the stress on the second part (ob-JECT): to say that you disagree with something or do not like it. Objection is the noun: a statement or feeling of disagreement, or a reason against something. Objectionable is the adjective: unpleasant or offensive, so that people are likely to object to it. An objector is a person who objects. The noun object (a thing; stress on the first part, OB-ject) has the same spelling and the same Latin origin, but its meaning is different, so it is not treated as part of this family.",
+  "root": {
+   "form": "ob- + jacere",
+   "origin": "Latin",
+   "meaning": "against, in the way + to throw: to throw something in the way. An objection is \"thrown against\" an idea; an object was first a thing \"thrown before\" the eyes or the mind."
+  },
+  "usage": {
+   "basic": "Many people who live nearby said they were against the plan to build a factory.",
+   "improved": "Many local residents objected to the plan to build a factory.",
+   "target": "objected",
+   "why": "\"Object to\" says in one verb that people openly stated their disagreement. It is the normal verb for formal complaints about plans, rules and decisions.",
+   "avoid": "Do not use \"object\" for a simple dislike of food or things. \"I object to tea\" sounds odd; say \"I don't like tea\". Object is for plans, decisions, rules and behavior that you think are wrong."
+  },
+  "related": [
+   {
+    "word": "oppose",
+    "note": "To be against something and try to stop it. Oppose takes a direct object (oppose the plan); object needs \"to\" (object to the plan)."
+   },
+   {
+    "word": "protest",
+    "note": "To show strong disagreement in public, often with other people. It is stronger and more public than object."
+   },
+   {
+    "word": "disagree",
+    "note": "To have a different opinion. You can disagree quietly; when you object, you say so and usually give a reason."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "objective",
+    "note": "A goal (noun), or based on facts and not on feelings (adjective). It grew from the noun object, not from the verb, and it has nothing to do with disagreeing."
+   },
+   {
+    "word": "abject",
+    "note": "Extremely bad or without any hope: abject poverty. Only one letter is different, but the meaning is not connected with objecting."
+   }
+  ],
+  "members": [
+   {
+    "word": "object",
+    "pos": "verb",
+    "role": "base",
+    "def": "To say that you disagree with something, do not like it or think it is wrong.",
+    "bn": "আপত্তি করা; প্রতিবাদ করা",
+    "ipa": "/əbˈdʒɛkt/",
+    "say": "ub-JEKT",
+    "ex": {
+     "everyday": "My neighbors objected to the noise from the party.",
+     "professional": "Two members of the board objected to the proposal, so the vote was delayed.",
+     "speaking": "I don't object to working on weekends if I get a day off later in the week.",
+     "writing": "Many parents object to advertising that is aimed directly at young children."
+    },
+    "syn": [
+     "protest",
+     "oppose",
+     "disagree"
+    ],
+    "ant": [
+     "agree",
+     "accept",
+     "approve"
+    ],
+    "col": [
+     "object to a plan",
+     "object to a proposal",
+     "object to the idea",
+     "strongly object",
+     "object on the grounds that",
+     "object to being"
+    ],
+    "grammar": "Intransitive verb: object to + noun or -ing form (I object to being treated like a child). Also object that + clause. Here \"to\" is a preposition, so the next verb takes -ing.",
+    "mistakes": "Say \"I object to paying extra\", not \"I object to pay extra\" or \"I object paying extra\". Also keep the stress on the second syllable: ob-JECT is the verb; OB-ject is the noun for a thing.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Many two-syllable words are stressed at the front as nouns and at the end as verbs: a REC-ord but to re-CORD, an OB-ject but to ob-JECT.",
+    "formation": "From Latin obicere (past form objectus): ob- (against) + jacere (to throw). It is the base word of the family.",
+    "affixes": [
+     "ob-"
+    ],
+    "forms": [
+     "objects",
+     "objected",
+     "objecting"
+    ]
+   },
+   {
+    "word": "objection",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A statement or feeling that you disagree with something or do not like it; a reason against it.",
+    "bn": "আপত্তি",
+    "ipa": "/əbˈdʒɛkʃən/",
+    "say": "ub-JEK-shun",
+    "ex": {
+     "everyday": "If nobody has any objection, I'll open the window.",
+     "professional": "The council received more than fifty objections to the new parking charges.",
+     "speaking": "My main objection to living in the city center is the noise at night.",
+     "writing": "The strongest objection to the policy is that it would place the heaviest burden on the poorest families."
+    },
+    "syn": [
+     "protest",
+     "complaint",
+     "opposition"
+    ],
+    "ant": [
+     "approval",
+     "agreement"
+    ],
+    "col": [
+     "raise an objection",
+     "have no objection",
+     "a strong objection",
+     "the main objection",
+     "an objection to",
+     "lodge an objection"
+    ],
+    "grammar": "Countable noun. Patterns: an objection to + noun or -ing; have no objection to something; raise, make or lodge an objection.",
+    "mistakes": "The usual preposition is \"to\": \"an objection to the plan\", not \"an objection about the plan\". The verbs are raise or make: \"She raised an objection\", not \"She said an objection\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "In courtroom films the lawyer jumps up and shouts \"Objection!\" It means \"I object to that question\".",
+    "formation": "object (verb) + -ion → objection (noun).",
+    "affixes": [
+     "ob-",
+     "-ion"
+    ],
+    "forms": [
+     "objections"
+    ]
+   },
+   {
+    "word": "objectionable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Unpleasant or offensive, so that people are likely to complain about it.",
+    "bn": "আপত্তিকর",
+    "ipa": "/əbˈdʒɛkʃənəbəl/",
+    "say": "ub-JEK-shuh-nuh-bul",
+    "ex": {
+     "everyday": "Some passengers found his loud jokes objectionable.",
+     "professional": "The website removes any comments that contain objectionable language.",
+     "speaking": "I find it objectionable when people talk loudly on their phones in a quiet train car.",
+     "writing": "Advertisements that parents consider objectionable should not be shown during children's programs."
+    },
+    "syn": [
+     "offensive",
+     "unpleasant",
+     "unacceptable"
+    ],
+    "ant": [
+     "acceptable",
+     "pleasant"
+    ],
+    "col": [
+     "objectionable content",
+     "objectionable language",
+     "objectionable behavior",
+     "find something objectionable",
+     "highly objectionable",
+     "morally objectionable"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\"; also in the pattern \"find something objectionable\". It is a formal word.",
+    "mistakes": "Objectionable does not mean \"open to debate\". It means offensive. For an idea that people can argue against, say \"debatable\" or \"questionable\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "objection + able: so unpleasant that an objection is to be expected.",
+    "formation": "objection (noun) + -able → objectionable (adjective).",
+    "affixes": [
+     "ob-",
+     "-ion",
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "objector",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who says that they are against something, such as a plan or a law.",
+    "bn": "আপত্তিকারী; বিরোধী",
+    "ipa": "/əbˈdʒɛktər/",
+    "say": "ub-JEK-ter",
+    "ex": {
+     "everyday": "The only objector to the street party was a man who works night shifts.",
+     "professional": "The planning office must reply in writing to every objector.",
+     "speaking": "I wouldn't call myself an objector, but I did sign the letter against closing our local library.",
+     "writing": "A conscientious objector is a person who refuses to fight in a war because of moral or religious beliefs."
+    },
+    "syn": [
+     "opponent",
+     "protester"
+    ],
+    "ant": [
+     "supporter"
+    ],
+    "col": [
+     "a conscientious objector",
+     "objectors to the plan",
+     "a leading objector",
+     "local objectors",
+     "objectors to the scheme"
+    ],
+    "grammar": "Countable noun: an objector to + a plan, a law, a scheme. It is an official-sounding word, used mostly about planning and law. The best-known phrase is \"conscientious objector\".",
+    "mistakes": "Spelling: the ending is -or, not -er. In everyday speech \"people who are against the plan\" or \"opponents of the plan\" sounds more natural than \"objectors\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-or names the person who does the action: an actor acts, a visitor visits, an objector objects.",
+    "formation": "object (verb) + -or → objector (noun, a person).",
+    "affixes": [
+     "ob-",
+     "-or"
+    ],
+    "forms": [
+     "objectors"
+    ]
+   }
+  ]
+ }
+]

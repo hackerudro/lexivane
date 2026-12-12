@@ -1,0 +1,110 @@
+[
+  {
+    "id": "delicate",
+    "base": "delicate",
+    "lists": ["oxford5000", "ielts", "everyday"],
+    "topics": [],
+    "level": "B2",
+    "priority": 3,
+    "relation": "Delicate describes something that is easily broken or damaged, something fine and light, or a situation that needs great care. Delicately describes how something is done with care and gentleness. A delicacy is a rare or special food; delicacy is also the quality of being delicate or careful.",
+    "root": { "form": "delicatus", "origin": "Latin", "meaning": "pleasing, fine, tender" },
+    "usage": {
+      "basic": "This is a difficult subject that could easily upset people, so please speak carefully.",
+      "improved": "This is a delicate subject, so please speak carefully.",
+      "target": "delicate",
+      "why": "\"Delicate\" tells the listener that the subject can easily cause hurt or trouble and must be handled with care. One adjective replaces a whole clause.",
+      "avoid": "Do not use \"delicate\" to mean \"tasty\". \"The biryani was very delicate\" is wrong — say \"delicious\". A \"delicate flavor\" is a light, mild taste, not a strong, rich one."
+    },
+    "related": [
+      { "word": "fragile", "note": "Easily broken. Used for objects, health and peace. Delicate can also mean fine and beautiful; fragile cannot." },
+      { "word": "sensitive", "note": "Easily hurt or affected; needing care. A sensitive issue and a delicate issue are almost the same." },
+      { "word": "subtle", "note": "Not obvious; fine and hard to notice (a subtle difference)." },
+      { "word": "tactful", "note": "Careful not to upset people in what you say. A delicate matter needs a tactful person." }
+    ],
+    "lookalikes": [
+      { "word": "delicious", "note": "Having a very pleasant taste. The most common mix-up with delicate." },
+      { "word": "dedicate", "note": "To give your time and effort to something. Only one letter different." },
+      { "word": "delegate", "note": "To give part of your work to someone else; or a person sent to a meeting to represent others." }
+    ],
+    "members": [
+      {
+        "word": "delicate",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Easily broken or damaged; fine, light and pleasant; or needing great care because it could cause problems.",
+        "bn": "নাজুক; সূক্ষ্ম; কোমল; স্পর্শকাতর",
+        "ipa": "/ˈdelɪkət/",
+        "say": "DEL-ih-kut",
+        "ex": {
+          "everyday": "Be careful with those glasses; they are very delicate.",
+          "professional": "The talks have reached a delicate stage, so nothing should be shared with the press.",
+          "speaking": "My grandmother has delicate health, so we never let her travel alone.",
+          "writing": "Governments must find a delicate balance between economic growth and environmental protection."
+        },
+        "syn": ["fragile", "fine", "sensitive"],
+        "ant": ["strong", "tough", "robust"],
+        "col": ["delicate balance", "delicate skin", "delicate situation", "delicate matter", "delicate flavor", "delicate health"],
+        "grammar": "Adjective. Before a noun (a delicate flower, a delicate issue) or after be (The situation is delicate). It is not used with \"to\" or \"for\" patterns.",
+        "mistakes": "Pronunciation: the ending is weak — DEL-ih-kut, not \"del-ih-KATE\". Do not confuse with \"delicious\" (tasty).",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Think of a thin glass cup: beautiful, light and easy to break. A delicate matter can \"break\" just as easily.",
+        "formation": "Base adjective, from Latin delicatus (pleasing, tender).",
+        "affixes": ["-ate"],
+        "forms": []
+      },
+      {
+        "word": "delicately",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a very careful, gentle or fine way.",
+        "bn": "আলতোভাবে; সূক্ষ্মভাবে; সতর্কভাবে",
+        "ipa": "/ˈdelɪkətli/",
+        "say": "DEL-ih-kut-lee",
+        "ex": {
+          "everyday": "She delicately lifted the sleeping baby from the sofa.",
+          "professional": "The issue of pay cuts must be handled delicately.",
+          "speaking": "My mother makes delicately spiced fish curry that is not too hot for children.",
+          "writing": "Questions of religion and culture need to be discussed delicately in a diverse society."
+        },
+        "syn": ["gently", "carefully", "tactfully"],
+        "ant": ["roughly", "clumsily", "bluntly"],
+        "col": ["handle delicately", "delicately balanced", "delicately flavored", "delicately put", "delicately carved"],
+        "grammar": "Adverb. After the verb or object (handle the matter delicately) or before a past participle (delicately balanced, delicately carved).",
+        "mistakes": "Keep the e before -ly: delicately, not \"delicatly\". Do not say \"handle it delicate\"; say \"handle it delicately\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "delicate + ly. You hold an egg delicately; you raise a painful subject delicately.",
+        "formation": "delicate (adjective) + -ly → delicately (adverb).",
+        "affixes": ["-ly"],
+        "forms": []
+      },
+      {
+        "word": "delicacy",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A special food that is rare, expensive or typical of one place; also the quality of being delicate, or great care in dealing with a difficult matter.",
+        "bn": "বিশেষ উপাদেয় খাবার; সূক্ষ্মতা; কোমলতা",
+        "ipa": "/ˈdelɪkəsi/",
+        "say": "DEL-ih-kuh-see",
+        "ex": {
+          "everyday": "Hilsa cooked in mustard sauce is a delicacy in Bengali homes.",
+          "professional": "The matter was handled with great delicacy by the HR team.",
+          "speaking": "Whenever I travel, I try the local delicacies, even if they look a bit strange.",
+          "writing": "Traditional delicacies are an important part of a nation's cultural identity and should be preserved."
+        },
+        "syn": ["specialty", "treat", "tact"],
+        "ant": ["roughness", "bluntness"],
+        "col": ["local delicacy", "a great delicacy", "regional delicacies", "with great delicacy", "a matter of some delicacy"],
+        "grammar": "Countable when it means a special food (a delicacy, local delicacies). Uncountable when it means fineness or careful handling (with great delicacy).",
+        "mistakes": "A delicacy is not just any tasty food; it must be special, rare or typical of a place. Spelling: delicate → delicacy (t changes to c), not \"delicasy\" or \"delicaty\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Every region has its DELICACY — the special dish visitors are told they must try.",
+        "formation": "delicate (adjective) → delicac- + -y (noun ending) → delicacy. The t changes to c.",
+        "affixes": ["-cy"],
+        "forms": ["delicacies"]
+      }
+    ]
+  }
+]

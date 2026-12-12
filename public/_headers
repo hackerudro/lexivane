@@ -1,0 +1,25 @@
+# Response headers, in the format Cloudflare Pages and Netlify read.
+# On any other host, set the same rules in that host's own configuration.
+
+# The service worker and the HTML pages must be re-checked on every visit.
+/sw.js
+  Cache-Control: no-cache
+
+/manifest.webmanifest
+  Cache-Control: no-cache
+
+# Workspace files carry a content hash in their name, so they never change.
+/app/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Fonts change only when a font package is upgraded.
+/fonts/*
+  Cache-Control: public, max-age=2592000
+
+# The workspace is private to each learner and is kept out of search engines.
+/app/*
+  X-Robots-Tag: noindex
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

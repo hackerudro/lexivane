@@ -1,0 +1,502 @@
+[
+  {
+    "id": "insert",
+    "base": "insert",
+    "lists": ["awl", "oxford5000", "ielts", "technology"],
+    "topics": ["technology"],
+    "level": "B2",
+    "priority": 3,
+    "relation": "Insert is the action of putting one thing into another. Insertion is the act of doing this, or the thing that has been added.",
+    "root": { "form": "in- + serere", "origin": "Latin", "meaning": "to join in, to put into" },
+    "usage": {
+      "basic": "Put your card into the machine and type your PIN.",
+      "improved": "Insert your card into the machine and enter your PIN.",
+      "target": "Insert",
+      "why": "\"Insert\" is the exact word for placing something into a slot, a gap or a text. It is the word used in instructions, manuals and software menus, so it sounds clear and professional.",
+      "avoid": "Do not use \"insert\" for ordinary actions at home. \"I inserted the milk into the fridge\" sounds like a robot; say \"I put the milk in the fridge\"."
+    },
+    "related": [
+      { "word": "add", "note": "To put something with other things. You add sugar to tea; you insert a sentence into a paragraph or a key into a lock." },
+      { "word": "enter", "note": "To type information into a computer (enter your password). Insert is for placing an object or a piece of text inside something." },
+      { "word": "embed", "note": "To fix something firmly inside something else (embed a video in a web page)." }
+    ],
+    "lookalikes": [
+      { "word": "assert", "note": "To say something firmly and with confidence. Same ending -sert, but a completely different meaning." },
+      { "word": "invert", "note": "To turn something upside down or put it in the opposite order." }
+    ],
+    "members": [
+      {
+        "word": "insert",
+        "pos": "verb",
+        "role": "base",
+        "def": "To put something into something else, or into a space between two things.",
+        "bn": "ঢোকানো, সন্নিবেশ করা",
+        "ipa": "/ɪnˈsɜːrt/",
+        "say": "in-SURT",
+        "ex": {
+          "everyday": "Insert the key and turn it to the right.",
+          "professional": "Please insert a table after the second paragraph of the report.",
+          "speaking": "When I edit my essays, I often insert an extra example to make my point clearer.",
+          "writing": "Some employers have inserted new clauses into contracts to limit working from home."
+        },
+        "syn": ["put in", "add", "place"],
+        "ant": ["remove", "delete", "take out"],
+        "col": ["insert a card", "insert a coin", "insert a comment", "insert a clause", "insert text", "insert the key into the lock"],
+        "grammar": "Transitive verb: insert something INTO / IN / BETWEEN something (insert a coin into the slot). There is also a noun, an insert (stress on the first part: IN-surt), meaning an extra printed page placed inside a magazine or package.",
+        "mistakes": "Use \"into\" or \"in\", not \"to\": \"insert the card into the machine\", not \"insert the card to the machine\". The verb stress is on the second part: in-SURT.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "The \"Insert\" key on a keyboard and the \"Insert\" menu in Word both put something new INto your text.",
+        "formation": "Latin in- (into) + serere (to join) → insert.",
+        "affixes": ["in-"],
+        "forms": ["inserts", "inserted", "inserting"]
+      },
+      {
+        "word": "insertion",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of putting something into something else; also a thing that has been added, especially to a text.",
+        "bn": "সন্নিবেশ, ঢোকানোর কাজ",
+        "ipa": "/ɪnˈsɜːrʃən/",
+        "say": "in-SUR-shun",
+        "ex": {
+          "everyday": "The insertion of the SIM card took me three attempts because it is so small.",
+          "professional": "The lawyer suggested the insertion of a clause about late payment.",
+          "speaking": "After the insertion of a few short quotes, my presentation felt much more interesting.",
+          "writing": "The insertion of advertisements into children's programs remains a controversial practice."
+        },
+        "syn": ["addition", "inclusion", "introduction"],
+        "ant": ["removal", "deletion"],
+        "col": ["the insertion of a clause", "the insertion of a tube", "insertion point", "a later insertion", "careful insertion"],
+        "grammar": "Uncountable for the act (the insertion OF something INTO something). Countable for a piece of added text (several later insertions). Mostly formal, technical or medical.",
+        "mistakes": "Do not use \"insert\" as the noun for the action: say \"the insertion of a new paragraph\", not \"the insert of a new paragraph\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "insert + ion: the t stays in the spelling but sounds like \"sh\": in-SUR-shun.",
+        "formation": "insert (verb) + -ion → insertion (noun).",
+        "affixes": ["in-", "-ion"],
+        "forms": ["insertions"]
+      }
+    ]
+  },
+  {
+    "id": "intervene",
+    "base": "intervene",
+    "lists": ["awl", "oxford5000", "ielts", "healthcare", "leadership"],
+    "topics": ["government", "healthcare", "economy", "society"],
+    "level": "C1",
+    "priority": 2,
+    "relation": "Intervene is the action of stepping into a situation to change it or stop a problem. Intervention is that action as a thing (a government intervention, a medical intervention). Intervening is an adjective with a time or space meaning: the intervening years are the years between two events.",
+    "root": { "form": "inter- + venire", "origin": "Latin", "meaning": "to come between" },
+    "usage": {
+      "basic": "The government should step in to stop food prices from rising.",
+      "improved": "The government should intervene to stop food prices from rising.",
+      "target": "intervene",
+      "why": "\"Intervene\" is the formal, exact word for an authority or a person entering a situation in order to improve it. It is very common in IELTS essays about what governments should do.",
+      "avoid": "Do not use \"intervene\" for ordinary help. \"I intervened to carry my friend's bags\" is too serious; say \"I helped my friend carry her bags\". Intervene needs a problem, a conflict or a process that someone steps into."
+    },
+    "related": [
+      { "word": "interfere", "note": "To get involved when you are NOT wanted. Intervene is usually helpful and positive; interfere is negative." },
+      { "word": "step in", "note": "The everyday phrasal verb with the same meaning as intervene." },
+      { "word": "mediate", "note": "To help two sides in a disagreement reach an agreement. A special kind of intervening." }
+    ],
+    "members": [
+      {
+        "word": "intervene",
+        "pos": "verb",
+        "role": "base",
+        "def": "To become involved in a situation in order to improve it or to stop a problem.",
+        "bn": "হস্তক্ষেপ করা",
+        "ipa": "/ˌɪntərˈviːn/",
+        "say": "in-ter-VEEN",
+        "ex": {
+          "everyday": "The two boys started fighting, and a teacher had to intervene.",
+          "professional": "The manager intervened before the disagreement damaged the project.",
+          "speaking": "If I saw someone being bullied, I would intervene or at least call for help.",
+          "writing": "Governments should intervene when private companies fail to protect the environment."
+        },
+        "syn": ["step in", "get involved", "mediate"],
+        "ant": ["stand by", "stay out"],
+        "col": ["intervene in a dispute", "intervene to stop", "intervene directly", "the government intervened", "intervene on behalf of", "refuse to intervene"],
+        "grammar": "Intransitive verb (no object). Patterns: intervene IN something (intervene in a conflict); intervene TO + verb (intervene to prevent a crisis); intervene ON BEHALF OF someone.",
+        "mistakes": "It takes no direct object: say \"intervene in the conflict\", not \"intervene the conflict\". Do not confuse with \"interfere\", which means getting involved when nobody wants you to.",
+        "cefr": "C1",
+        "freq": "high",
+        "memory": "inter (between) + vene (come): you COME BETWEEN two fighting people to stop them.",
+        "formation": "Latin inter- (between) + venire (to come) → intervene.",
+        "affixes": ["inter-"],
+        "forms": ["intervenes", "intervened", "intervening"]
+      },
+      {
+        "word": "intervention",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Action taken to become involved in a situation in order to improve it or stop a problem.",
+        "bn": "হস্তক্ষেপ",
+        "ipa": "/ˌɪntərˈvenʃən/",
+        "say": "in-ter-VEN-shun",
+        "ex": {
+          "everyday": "Without the quick intervention of a neighbor, the fire would have spread.",
+          "professional": "Early intervention by the support team prevented a serious system failure.",
+          "speaking": "I believe early intervention is important when a child is struggling at school.",
+          "writing": "Government intervention is necessary to ensure that healthcare remains affordable for everyone."
+        },
+        "syn": ["involvement", "action", "interference"],
+        "ant": ["non-intervention", "inaction"],
+        "col": ["government intervention", "early intervention", "medical intervention", "military intervention", "state intervention", "intervention in the market"],
+        "grammar": "Countable or uncountable noun. Patterns: intervention IN something (intervention in the economy); intervention BY someone. In healthcare, \"an intervention\" is a treatment or action to improve health.",
+        "mistakes": "The vowel changes: interVENE (long ee) but interVENtion (short e). Do not write \"intervension\"; the spelling is -tion.",
+        "cefr": "C1",
+        "freq": "high",
+        "memory": "Three ready-made IELTS phrases: \"government intervention\", \"early intervention\", \"medical intervention\".",
+        "formation": "intervene (verb) → intervent- + -ion → intervention (noun). The -ene changes to -ent-.",
+        "affixes": ["inter-", "-ion"],
+        "forms": ["interventions"]
+      },
+      {
+        "word": "intervening",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Coming or existing between two events, dates or places.",
+        "bn": "মধ্যবর্তী",
+        "ipa": "/ˌɪntərˈviːnɪŋ/",
+        "say": "in-ter-VEE-ning",
+        "ex": {
+          "everyday": "I met him again after ten years, and in the intervening time he had become a father.",
+          "professional": "The contract was signed in 2019; during the intervening period, costs have doubled.",
+          "speaking": "I left my village as a child, and it changed a lot in the intervening years.",
+          "writing": "In the intervening decades, life expectancy in the region has risen dramatically."
+        },
+        "syn": ["in-between"],
+        "ant": [],
+        "col": ["the intervening years", "the intervening period", "the intervening months", "the intervening time", "the intervening decades"],
+        "grammar": "Adjective, used ONLY before a noun, almost always a time word: the intervening years / weeks / period. It cannot come after \"be\".",
+        "mistakes": "This adjective is not about stepping in to help. \"The intervening years\" does not mean \"years of intervention\"; it means \"the years in between\". Do not say \"The years were intervening\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "The intervening years are the years that CAME BETWEEN then and now.",
+        "formation": "intervene (verb) + -ing → intervening. The e is dropped. Here the old meaning \"come between\" is still very clear.",
+        "affixes": ["inter-", "-ing"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "isolate",
+    "base": "isolate",
+    "lists": ["awl", "oxford5000", "ielts", "healthcare", "science"],
+    "topics": ["healthcare", "society", "science", "urbanization"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Isolate is the action of separating a person or thing from others. Isolation is the state of being separate or alone. Isolated describes a person who feels cut off, a place that is far from others, or a single event that is not part of a pattern.",
+    "root": { "form": "insula", "origin": "Latin", "meaning": "island" },
+    "usage": {
+      "basic": "Old people who live alone often feel cut off from other people.",
+      "improved": "Old people who live alone often feel isolated.",
+      "target": "isolated",
+      "why": "\"Isolated\" says exactly that a person has little contact with others and feels separate from society. It is more precise than \"alone\" and more formal than \"cut off\".",
+      "avoid": "Do not use \"isolated\" when you only mean \"alone\" or \"quiet\". \"I had an isolated evening at home\" is wrong; say \"I had a quiet evening alone\". Being alone can be pleasant; being isolated is usually a problem."
+    },
+    "related": [
+      { "word": "separate", "note": "The general word. Isolate is stronger: to separate something completely so that it has no contact with others." },
+      { "word": "lonely", "note": "A feeling of sadness because you have no company. Isolated describes the situation; lonely describes the feeling." },
+      { "word": "remote", "note": "Far away from towns and people (a remote village). An isolated village is remote and also hard to reach." },
+      { "word": "quarantine", "note": "A period when a person or animal is kept apart to stop a disease from spreading." }
+    ],
+    "lookalikes": [
+      { "word": "insulate", "note": "To cover something so that heat, sound or electricity cannot pass through (insulate a roof). It comes from the same Latin word for island, but it is a different word with a different meaning." }
+    ],
+    "members": [
+      {
+        "word": "isolate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To separate a person or thing from others; to keep something apart.",
+        "bn": "বিচ্ছিন্ন করা, আলাদা করে রাখা",
+        "ipa": "/ˈaɪsəleɪt/",
+        "say": "EYE-suh-layt",
+        "ex": {
+          "everyday": "When my brother had the flu, we isolated him in his room so that nobody else got sick.",
+          "professional": "The technicians isolated the fault to one damaged cable.",
+          "speaking": "I try not to isolate myself when I am stressed, because talking to friends really helps.",
+          "writing": "Working entirely from home can isolate employees from their colleagues and weaken teamwork."
+        },
+        "syn": ["separate", "cut off", "set apart"],
+        "ant": ["integrate", "connect", "include"],
+        "col": ["isolate a patient", "isolate the problem", "isolate yourself", "isolate the cause", "isolate someone from society"],
+        "grammar": "Transitive verb: isolate someone / something FROM others (isolate the sick animals from the healthy ones). Reflexive: isolate yourself. In science and problem-solving: isolate a virus, isolate the cause.",
+        "mistakes": "The preposition is FROM, not \"of\" or \"with\": \"isolated from society\", not \"isolated of society\". The first letter sounds like \"eye\": EYE-suh-layt, not \"iss-o-late\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "ISOLate hides the old word ISLe (island). To isolate someone is to put them on an island, away from everyone.",
+        "formation": "A back-formation from isolated, which came through Italian and French from Latin insula (island). The ending -ate makes the verb.",
+        "affixes": ["-ate"],
+        "forms": ["isolates", "isolated", "isolating"]
+      },
+      {
+        "word": "isolation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The state of being separate from other people or things; the feeling of being alone and without support.",
+        "bn": "বিচ্ছিন্নতা, নিঃসঙ্গতা",
+        "ipa": "/ˌaɪsəˈleɪʃən/",
+        "say": "eye-suh-LAY-shun",
+        "ex": {
+          "everyday": "After moving to a new city, she struggled with a feeling of isolation.",
+          "professional": "These sales figures should not be looked at in isolation from the wider market.",
+          "speaking": "I think social isolation is a serious problem for elderly people in big cities.",
+          "writing": "Technology can reduce the isolation of rural communities by connecting them to services online."
+        },
+        "syn": ["separation", "loneliness", "solitude"],
+        "ant": ["contact", "integration", "company"],
+        "col": ["social isolation", "in isolation", "a sense of isolation", "isolation from society", "geographical isolation", "feelings of isolation"],
+        "grammar": "Uncountable noun. Patterns: isolation FROM someone / something; live IN isolation; \"look at something in isolation\" = consider it alone, without its context.",
+        "mistakes": "Do not say \"an isolation\" or \"isolations\"; it is uncountable. Say \"a feeling of isolation\" or \"a sense of isolation\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "\"Social isolation\" is the standard pair for IELTS essays about old people, cities and technology.",
+        "formation": "isolate (verb) + -ion → isolation (noun). The e is dropped.",
+        "affixes": ["-ion"],
+        "forms": []
+      },
+      {
+        "word": "isolated",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Far away from other places or people; feeling alone and cut off; or happening only once, not as part of a pattern.",
+        "bn": "বিচ্ছিন্ন; নিঃসঙ্গ; দুর্গম",
+        "ipa": "/ˈaɪsəleɪtɪd/",
+        "say": "EYE-suh-lay-tid",
+        "ex": {
+          "everyday": "My grandparents live in an isolated village with no bus service.",
+          "professional": "This was an isolated incident and does not show a wider safety problem.",
+          "speaking": "When I first moved abroad, I felt quite isolated because I did not speak the language well.",
+          "writing": "Elderly people in large cities often become isolated when their families move away."
+        },
+        "syn": ["remote", "cut off", "lonely"],
+        "ant": ["connected", "accessible", "widespread"],
+        "col": ["feel isolated", "an isolated village", "an isolated incident", "an isolated case", "socially isolated", "isolated from society"],
+        "grammar": "Adjective. Before a noun (an isolated area) or after be / feel / become (She felt isolated). Pattern: isolated FROM something. \"An isolated case / incident\" = a single one, not part of a pattern.",
+        "mistakes": "This is the adjective, not only the past tense. \"The nurse isolated the patient\" (verb, an action) is different from \"The patient felt isolated\" (adjective, a state). Do not say \"I feel isolating\" for yourself; say \"I feel isolated\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Three uses, one picture: an island. An isolated village, an isolated person and an isolated case each stand alone like an island.",
+        "formation": "From Italian isolato (made into an island) via French isolé; in English it works as the -ed adjective of isolate.",
+        "affixes": ["-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "modify",
+    "base": "modify",
+    "lists": ["awl", "oxford5000", "ielts", "technology", "science"],
+    "topics": ["technology", "science", "environment"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Modify is the action of changing something slightly, usually to improve it. Modification is the change itself. Modified describes something that has been changed from its original form.",
+    "root": { "form": "modus + facere", "origin": "Latin", "meaning": "to make to a measure, to adjust" },
+    "usage": {
+      "basic": "We changed the design a little to make the chair more comfortable.",
+      "improved": "We modified the design to make the chair more comfortable.",
+      "target": "modified",
+      "why": "\"Modify\" means to change part of something while keeping the main thing the same. It shows that the change was small, planned and made for a purpose.",
+      "avoid": "Do not use \"modify\" for a complete change or for simple daily actions. \"I modified my clothes after work\" is wrong; say \"I changed my clothes\". If everything becomes different, use \"replace\" or \"transform\"."
+    },
+    "related": [
+      { "word": "adjust", "note": "To change something a little so that it fits or works better (adjust the seat). Often a quick, small physical change." },
+      { "word": "alter", "note": "To change something. Very close to modify, but slightly more general." },
+      { "word": "adapt", "note": "To change something, or yourself, to suit a new situation or a new use." },
+      { "word": "amend", "note": "To change a law, contract or official document." }
+    ],
+    "lookalikes": [
+      { "word": "modernize", "note": "To make something more modern. You can modify a machine without making it modern at all." },
+      { "word": "moderate", "note": "Not extreme; medium. It shares the Latin root modus (measure) but is a different word." }
+    ],
+    "members": [
+      {
+        "word": "modify",
+        "pos": "verb",
+        "role": "base",
+        "def": "To change something slightly, usually to make it better or more suitable.",
+        "bn": "কিছুটা পরিবর্তন করা, পরিমার্জন করা",
+        "ipa": "/ˈmɑːdɪfaɪ/",
+        "say": "MAH-dih-fy",
+        "ex": {
+          "everyday": "I modified the recipe a little because I did not have any butter.",
+          "professional": "We need to modify the software so that it works on older phones.",
+          "speaking": "I had to modify my study plan when I started working full time.",
+          "writing": "Schools should modify their teaching methods to suit students with different abilities."
+        },
+        "syn": ["adjust", "alter", "adapt"],
+        "ant": ["keep", "preserve"],
+        "col": ["modify the design", "modify a plan", "modify your behavior", "slightly modify", "modify the law", "modify existing systems"],
+        "grammar": "Transitive verb: modify + noun (modify the plan). Often with adverbs: slightly / heavily / genetically modify. In grammar, an adjective \"modifies\" a noun (gives more information about it).",
+        "mistakes": "Spelling of the forms: modify → modifies, modified (y changes to i), but modifying (y stays). Do not say \"modify on the plan\"; there is no preposition.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "A phone \"mod\" or a car \"mod\" is a small change made by the owner. To MODify is to make a mod.",
+        "formation": "Latin modus (measure) + -ificare (to make) → modificare → modify. The ending -ify means \"to make\".",
+        "affixes": ["-ify"],
+        "forms": ["modifies", "modified", "modifying"]
+      },
+      {
+        "word": "modification",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A small change made to something to improve it or make it more suitable; the act of making such a change.",
+        "bn": "পরিমার্জন, আংশিক পরিবর্তন",
+        "ipa": "/ˌmɑːdɪfɪˈkeɪʃən/",
+        "say": "mah-dih-fih-KAY-shun",
+        "ex": {
+          "everyday": "With a few modifications, this old desk could become a nice dining table.",
+          "professional": "The client has requested several modifications to the original design.",
+          "speaking": "I made a small modification to my daily routine, and now I exercise before breakfast.",
+          "writing": "Even a minor modification of traffic rules can produce a significant fall in accidents."
+        },
+        "syn": ["change", "adjustment", "alteration"],
+        "ant": [],
+        "col": ["make a modification", "minor modification", "major modification", "modification to the design", "genetic modification", "without modification"],
+        "grammar": "Countable or uncountable noun. Patterns: a modification TO something (most common); modification OF something; make modifications.",
+        "mistakes": "Say \"make a modification\", not \"do a modification\". The usual preposition is TO: \"modifications to the plan\", not \"modifications on the plan\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "modify → modiFICation: the y becomes -ification, as in simplify → simplification.",
+        "formation": "modify (verb) → modific- + -ation → modification (noun). The y changes to i and c is added.",
+        "affixes": ["-ification"],
+        "forms": ["modifications"]
+      },
+      {
+        "word": "modified",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Changed slightly from the original form.",
+        "bn": "পরিমার্জিত, পরিবর্তিত",
+        "ipa": "/ˈmɑːdɪfaɪd/",
+        "say": "MAH-dih-fyd",
+        "ex": {
+          "everyday": "He drives a modified car with bigger wheels and a louder engine.",
+          "professional": "A modified version of the form will be available next week.",
+          "speaking": "I follow a modified version of my mother's recipe because I prefer less oil.",
+          "writing": "Many consumers remain unsure whether genetically modified crops are safe to eat."
+        },
+        "syn": ["altered", "adapted", "adjusted"],
+        "ant": ["original", "unchanged"],
+        "col": ["genetically modified", "a modified version", "slightly modified", "heavily modified", "modified crops", "modified food"],
+        "grammar": "Adjective made from the past participle. Mostly before a noun (a modified version). Very often follows an adverb: genetically / slightly / heavily modified. \"GM\" = genetically modified.",
+        "mistakes": "This is the adjective, not only the past tense. \"They modified the plan\" (verb) but \"the modified plan\" (adjective before a noun). The form \"unmodified\" exists but is technical; in general English say \"original\" or \"unchanged\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "GM food = Genetically MODIFIED food. Remember the M.",
+        "formation": "modify (verb) → modified: y changes to i, then -ed is added. The past participle is used as an adjective.",
+        "affixes": ["-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "monitor",
+    "base": "monitor",
+    "lists": ["awl", "oxford3000", "ielts", "business", "healthcare", "technology"],
+    "topics": ["healthcare", "technology", "environment", "government"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Monitor (verb) is the action of watching and checking something regularly over time. A monitor (noun) is a screen, a machine or a person that watches or shows information. Monitoring is the name of the activity itself.",
+    "root": { "form": "monere", "origin": "Latin", "meaning": "to warn, to remind" },
+    "usage": {
+      "basic": "The nurses keep checking the patient's heart rate all the time.",
+      "improved": "The nurses monitor the patient's heart rate continuously.",
+      "target": "monitor",
+      "why": "\"Monitor\" means to watch something again and again over a period of time so that you notice any change. \"Keep checking all the time\" becomes one professional word.",
+      "avoid": "Do not use \"monitor\" for a single quick look. \"I monitored the time on my phone\" is wrong; say \"I checked the time\". Monitoring always continues over a period."
+    },
+    "related": [
+      { "word": "observe", "note": "To watch carefully in order to learn something. Monitor adds the idea of regular checking to catch changes or problems." },
+      { "word": "track", "note": "To follow the movement or progress of something (track a parcel, track your spending)." },
+      { "word": "supervise", "note": "To be in charge of people and make sure they work correctly. You supervise staff; you monitor results." }
+    ],
+    "lookalikes": [
+      { "word": "mentor", "note": "An experienced person who advises and guides a less experienced one. Similar sound, different meaning." }
+    ],
+    "members": [
+      {
+        "word": "monitor",
+        "pos": "verb",
+        "role": "base",
+        "def": "To watch and check something regularly over a period of time to see how it changes.",
+        "bn": "পর্যবেক্ষণ করা, নজরে রাখা",
+        "ipa": "/ˈmɑːnɪtər/",
+        "say": "MAH-nih-ter",
+        "ex": {
+          "everyday": "I use an app to monitor how many steps I walk each day.",
+          "professional": "We monitor customer satisfaction through monthly surveys.",
+          "speaking": "My parents monitored my screen time closely when I was a child.",
+          "writing": "Governments should closely monitor air quality in large industrial cities."
+        },
+        "syn": ["track", "observe", "keep an eye on"],
+        "ant": ["ignore", "neglect"],
+        "col": ["monitor progress", "monitor the situation", "closely monitor", "monitor performance", "monitor a patient", "carefully monitor"],
+        "grammar": "Transitive verb: monitor + noun (monitor progress). Also monitor + how / what / whether clause (monitor how the patient responds). Often with closely, carefully, regularly, constantly.",
+        "mistakes": "No preposition: \"monitor the situation\", not \"monitor on the situation\" or \"monitor about the situation\". The past form has one t and one r: monitored, not \"monitorred\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "A heart MONITOR in a hospital never stops watching the patient. To monitor = to watch like that machine.",
+        "formation": "From the noun monitor (Latin: a person who warns). In English the verb was made from the noun with no change in spelling.",
+        "affixes": [],
+        "forms": ["monitors", "monitored", "monitoring"]
+      },
+      {
+        "word": "monitor",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A screen that shows information from a computer; also a machine or person that watches and checks something.",
+        "bn": "মনিটর (কম্পিউটারের পর্দা); পর্যবেক্ষক যন্ত্র বা ব্যক্তি",
+        "ipa": "/ˈmɑːnɪtər/",
+        "say": "MAH-nih-ter",
+        "ex": {
+          "everyday": "I bought a bigger monitor so that I can work more comfortably at home.",
+          "professional": "Independent monitors were invited to observe the election.",
+          "speaking": "At work I use two monitors, which makes it much easier to compare documents.",
+          "writing": "Wearable heart monitors allow doctors to detect health problems at an early stage."
+        },
+        "syn": ["screen", "display", "observer"],
+        "ant": [],
+        "col": ["computer monitor", "heart monitor", "baby monitor", "a second monitor", "election monitors", "human rights monitors"],
+        "grammar": "Countable noun. Three common meanings: a computer screen; a machine that measures something (a heart monitor); a person whose job is to watch that things are done fairly (election monitors).",
+        "mistakes": "A monitor is only the screen, not the whole computer. Do not say \"My monitor is slow\" when you mean the computer. The spelling ends in -or, not -er.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "The monitor on your desk lets you WATCH what the computer is doing: the noun and the verb share the idea of watching.",
+        "formation": "Latin monitor (a person who warns or reminds), from monere (to warn) + -or (a person or thing that does something).",
+        "affixes": ["-or"],
+        "forms": ["monitors"]
+      },
+      {
+        "word": "monitoring",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The activity of watching and checking something regularly over time.",
+        "bn": "পর্যবেক্ষণ, নিয়মিত নজরদারি",
+        "ipa": "/ˈmɑːnɪtərɪŋ/",
+        "say": "MAH-nih-ter-ing",
+        "ex": {
+          "everyday": "My father's blood pressure needs regular monitoring.",
+          "professional": "Continuous monitoring of the network helps us find problems before customers notice them.",
+          "speaking": "I think constant monitoring by parents can make teenagers feel that they are not trusted.",
+          "writing": "Careful monitoring of water quality is essential for protecting public health."
+        },
+        "syn": ["observation", "tracking", "supervision"],
+        "ant": [],
+        "col": ["regular monitoring", "constant monitoring", "close monitoring", "monitoring system", "environmental monitoring", "monitoring of progress"],
+        "grammar": "Uncountable noun (no \"a\", no plural). Pattern: the monitoring OF something. Often used before another noun: a monitoring system, monitoring equipment.",
+        "mistakes": "Do not say \"a monitoring\" or \"monitorings\". Say \"regular monitoring\" or \"a monitoring program\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "monitor + ing = the whole activity, like train → training and plan → planning.",
+        "formation": "monitor (verb) + -ing → monitoring (noun for the activity). The r is not doubled.",
+        "affixes": ["-ing"],
+        "forms": []
+      }
+    ]
+  }
+]

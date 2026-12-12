@@ -1,0 +1,13 @@
+{
+  "batch": "followup-01",
+  "reviewer": "ai",
+  "note": "Clear-cut items taken from the open flags of sheets 25 and 27: inflected forms that belong to another part of speech.",
+  "reviewed": [],
+  "patches": [
+    { "family": "mature", "word": "mature", "pos": "adjective", "field": "forms", "old": "matures; matured; maturing", "new": "", "category": "inflection", "reason": "These are forms of the verb mature, not of the adjective." },
+    { "family": "moral", "word": "moral", "pos": "adjective", "field": "forms", "old": "morals", "new": "", "category": "inflection", "reason": "Morals is the plural of the noun, not a form of the adjective." },
+    { "family": "military", "word": "militant", "pos": "adjective", "field": "forms", "old": "militants", "new": "", "category": "inflection", "reason": "Militants is the plural of the noun, not a form of the adjective." },
+    { "family": "race", "word": "racist", "pos": "adjective", "field": "forms", "old": "racists", "new": "", "category": "inflection", "reason": "Racists is the plural of the noun, not a form of the adjective." }
+  ],
+  "flags": []
+}

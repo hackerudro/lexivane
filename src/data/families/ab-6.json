@@ -1,0 +1,814 @@
+[
+ {
+  "id": "alcohol",
+  "base": "alcohol",
+  "lists": [
+   "oxford3000",
+   "healthcare",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "society",
+   "crime"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Alcohol is the substance in drinks such as beer and wine, and a general word for those drinks. Alcoholic as an adjective describes a drink that contains it; as a noun it is a person who cannot stop drinking. Alcoholism is that illness. Non-alcoholic describes a drink with no alcohol in it.",
+  "root": {
+   "form": "al-kuhl",
+   "origin": "Arabic",
+   "meaning": "the fine powder (kohl); later, the pure essence of a liquid"
+  },
+  "usage": {
+   "basic": "People who drink too much beer and wine often get liver disease.",
+   "improved": "Excessive alcohol consumption often leads to liver disease.",
+   "target": "alcohol",
+   "why": "\"Alcohol\" covers beer, wine and every similar drink in one general word, and \"alcohol consumption\" is the standard phrase in health and social writing.",
+   "avoid": "Do not call someone \"an alcoholic\" just because he or she drinks sometimes; it is a serious medical label for a person who cannot stop. For a person who has drunk too much tonight, the word is \"drunk\"."
+  },
+  "related": [
+   {
+    "word": "liquor",
+    "note": "Strong alcoholic drink such as whisky or vodka (American English). British English says \"spirits\"."
+   },
+   {
+    "word": "drunk",
+    "note": "Having had too much alcohol at this moment. An alcoholic has a long-term illness; a drunk person is in a temporary state."
+   },
+   {
+    "word": "sober",
+    "note": "Not drunk; having had no alcohol."
+   },
+   {
+    "word": "beverage",
+    "note": "A formal word for any drink. \"Alcoholic beverages\" is common on menus and in laws."
+   }
+  ],
+  "members": [
+   {
+    "word": "alcohol",
+    "pos": "noun",
+    "role": "base",
+    "def": "Drinks such as beer, wine and whisky that can make people drunk; also the clear liquid in these drinks.",
+    "bn": "মদ, মদজাতীয় পানীয়; অ্যালকোহল (রাসায়নিক তরল)",
+    "ipa": "/ˈælkəhɔːl/",
+    "say": "AL-kuh-hawl",
+    "ex": {
+     "everyday": "I do not drink alcohol, so I will just have a lemonade.",
+     "professional": "The sale of alcohol to anyone under eighteen is strictly prohibited.",
+     "speaking": "In my culture most people avoid alcohol for religious reasons, so celebrations usually involve tea and sweets.",
+     "writing": "Higher taxes on alcohol have reduced consumption in several European countries."
+    },
+    "syn": [
+     "drink",
+     "liquor",
+     "spirits"
+    ],
+    "ant": [],
+    "col": [
+     "drink alcohol",
+     "alcohol consumption",
+     "alcohol abuse",
+     "under the influence of alcohol",
+     "avoid alcohol",
+     "alcohol-free"
+    ],
+    "grammar": "Uncountable noun: no \"an\" and no plural for drinks. Usual verbs: drink, avoid, give up, sell, ban alcohol. \"Under the influence of alcohol\" is the formal phrase for drunk.",
+    "mistakes": "Do not say \"an alcohol\" or \"two alcohols\"; say \"a drink\" or \"two drinks\". Use \"drink alcohol\", not \"take alcohol\" or \"eat alcohol\". The h is pronounced: AL-kuh-hawl.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Many English words beginning with AL- come from Arabic, where al means \"the\": ALcohol, ALgebra, ALgorithm.",
+    "formation": "From Arabic al-kuhl through Latin. A base noun; other members add endings to it.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "alcoholic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Containing alcohol, or connected with alcohol.",
+    "bn": "অ্যালকোহলযুক্ত, মদজাতীয়",
+    "ipa": "/ˌælkəˈhɔːlɪk/",
+    "say": "al-kuh-HAW-lik",
+    "ex": {
+     "everyday": "Is this punch alcoholic, or can the children drink it?",
+     "professional": "Alcoholic beverages may not be served at company events during working hours.",
+     "speaking": "I have never tried alcoholic drinks, and honestly I have never felt the need to.",
+     "writing": "Advertising for alcoholic drinks should be restricted in order to protect young people."
+    },
+    "syn": [
+     "intoxicating",
+     "strong"
+    ],
+    "ant": [
+     "non-alcoholic",
+     "soft"
+    ],
+    "col": [
+     "alcoholic drinks",
+     "alcoholic beverages",
+     "strongly alcoholic",
+     "alcoholic content",
+     "alcoholic liver disease"
+    ],
+    "grammar": "Adjective. Usually before a noun: alcoholic drinks. It describes drinks or things related to alcohol; to describe a person you normally use the noun: \"He is an alcoholic.\"",
+    "mistakes": "Do not say \"alcohol drinks\"; say \"alcoholic drinks\". Notice that the stress moves: AL-kuh-hawl but al-kuh-HAW-lik.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ic makes the adjective: alcohol → alcoholIC, like acid → acidic.",
+    "formation": "alcohol (noun) + -ic (adjective ending) → alcoholic.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "alcoholic",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who cannot stop drinking alcohol regularly and in large amounts, so that it has become an illness.",
+    "bn": "মদ্যপ, মদে আসক্ত ব্যক্তি",
+    "ipa": "/ˌælkəˈhɔːlɪk/",
+    "say": "al-kuh-HAW-lik",
+    "ex": {
+     "everyday": "His father was an alcoholic, so he decided never to drink.",
+     "professional": "The center offers free counseling for alcoholics and their families.",
+     "speaking": "A neighbor of ours was an alcoholic, and I saw how much his family suffered because of it.",
+     "writing": "Alcoholics should be treated as patients who need medical help rather than as criminals."
+    },
+    "syn": [
+     "heavy drinker",
+     "problem drinker"
+    ],
+    "ant": [
+     "non-drinker",
+     "teetotaler"
+    ],
+    "col": [
+     "a recovering alcoholic",
+     "become an alcoholic",
+     "the child of an alcoholic",
+     "help for alcoholics",
+     "a former alcoholic"
+    ],
+    "grammar": "Countable noun for a person. \"A recovering alcoholic\" is someone who has stopped drinking and is trying not to start again.",
+    "mistakes": "An alcoholic is not the same as a drunk person. \"He is drunk\" = he drank too much today. \"He is an alcoholic\" = he has a long-term illness. Do not forget the article: \"He is an alcoholic\", not \"He is alcoholic\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "With \"an\" it is a person (an alcoholic); without it, a drink (alcoholic drinks).",
+    "formation": "The adjective alcoholic used as a noun for a person. The ending -holic is now copied in words like workaholic.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": [
+     "alcoholics"
+    ]
+   },
+   {
+    "word": "alcoholism",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The medical condition of being unable to stop drinking too much alcohol.",
+    "bn": "মদ্যাসক্তি, মদে আসক্তি",
+    "ipa": "/ˈælkəhɔːlɪzəm/",
+    "say": "AL-kuh-haw-liz-um",
+    "ex": {
+     "everyday": "He lost his job and his home because of alcoholism.",
+     "professional": "The hospital runs a twelve-week treatment program for alcoholism.",
+     "speaking": "I watched a documentary about alcoholism, and it showed how the whole family is affected.",
+     "writing": "Alcoholism is closely linked to unemployment, family breakdown and violent crime."
+    },
+    "syn": [
+     "alcohol addiction",
+     "alcohol dependence"
+    ],
+    "ant": [
+     "sobriety"
+    ],
+    "col": [
+     "suffer from alcoholism",
+     "treatment for alcoholism",
+     "struggle with alcoholism",
+     "chronic alcoholism",
+     "the effects of alcoholism"
+    ],
+    "grammar": "Uncountable noun: no \"an\" and no plural. Patterns: suffer FROM alcoholism; treatment FOR alcoholism; a struggle WITH alcoholism.",
+    "mistakes": "Alcoholism is the illness; an alcoholic is the person. Do not say \"He has an alcoholism\" or \"He is alcoholism\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ism can name a condition: alcoholISM. The stress goes back to the first part: AL-kuh-haw-liz-um.",
+    "formation": "alcohol (noun) + -ism (a condition) → alcoholism.",
+    "affixes": [
+     "-ism"
+    ],
+    "forms": []
+   },
+   {
+    "word": "non-alcoholic",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not containing any alcohol.",
+    "bn": "অ্যালকোহলমুক্ত",
+    "ipa": "/ˌnɑːn ælkəˈhɔːlɪk/",
+    "say": "non-al-kuh-HAW-lik",
+    "ex": {
+     "everyday": "Do you have any non-alcoholic drinks for the children?",
+     "professional": "Only non-alcoholic beverages will be served at the staff lunch.",
+     "speaking": "At weddings in my country, the drinks are always non-alcoholic, usually fruit juice or a yogurt drink.",
+     "writing": "The growing market for non-alcoholic beer shows that many consumers want healthier choices."
+    },
+    "syn": [
+     "alcohol-free",
+     "soft"
+    ],
+    "ant": [
+     "alcoholic"
+    ],
+    "col": [
+     "non-alcoholic drinks",
+     "non-alcoholic beverages",
+     "non-alcoholic beer",
+     "non-alcoholic cocktail",
+     "non-alcoholic option"
+    ],
+    "grammar": "Adjective. Before a noun (non-alcoholic drinks) or after be. Written with a hyphen; in American English \"nonalcoholic\" (one word) is also common. \"Soft drinks\" are cold non-alcoholic drinks such as cola.",
+    "mistakes": "The negative uses non-, not un- or in-: \"non-alcoholic\", not \"unalcoholic\". Do not say \"without alcoholic drinks\"; say \"non-alcoholic drinks\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "NON- = not. NON-alcoholic = no alcohol inside, like non-stop = no stops.",
+    "formation": "non- (not) + alcoholic → non-alcoholic.",
+    "affixes": [
+     "non-",
+     "-ic"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "smoke",
+  "base": "smoke",
+  "lists": [
+   "oxford3000",
+   "essential",
+   "healthcare",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "environment",
+   "society"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "To smoke is the action of using cigarettes, or of producing smoke. Smoke as a noun is the gray or black gas from a fire. Smoking is the habit. A smoker is a person who has the habit, and a non-smoker is a person who does not. Smoky describes a place or thing full of smoke.",
+  "usage": {
+   "basic": "People who do not use cigarettes are also harmed when others use them nearby.",
+   "improved": "Non-smokers are also harmed when others smoke nearby.",
+   "target": "Non-smokers",
+   "why": "\"Non-smokers\" names a whole group of people in one word, where the basic sentence needs six. Health writing uses it all the time.",
+   "avoid": "Do not use \"smoke\" for the white cloud above hot tea or boiling water: that is \"steam\". The dirty gas from cars and factories is usually called \"fumes\" or \"exhaust\"."
+  },
+  "related": [
+   {
+    "word": "tobacco",
+    "note": "The dried leaves that are inside cigarettes. \"The tobacco industry\" = companies that make cigarettes."
+   },
+   {
+    "word": "fumes",
+    "note": "Strong-smelling, harmful gas or smoke from cars, chemicals or paint."
+   },
+   {
+    "word": "steam",
+    "note": "The white gas that hot water produces. Not smoke, because nothing is burning."
+   },
+   {
+    "word": "vape",
+    "note": "To breathe in vapor from an electronic cigarette instead of tobacco smoke."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "smog",
+    "note": "Dirty air over a city, a word made from smoke + fog. Related in meaning, but a separate word."
+   },
+   {
+    "word": "spoke",
+    "note": "The past form of speak. One letter different."
+   }
+  ],
+  "members": [
+   {
+    "word": "smoke",
+    "pos": "verb",
+    "role": "base",
+    "def": "To breathe the smoke of a cigarette in and out; also, to produce smoke.",
+    "bn": "ধূমপান করা; ধোঁয়া বের হওয়া",
+    "ipa": "/smoʊk/",
+    "say": "SMOHK",
+    "ex": {
+     "everyday": "My uncle smokes ten cigarettes a day, and we all want him to stop.",
+     "professional": "Employees may only smoke in the marked area outside the building.",
+     "speaking": "I have never smoked, mainly because my father had serious lung problems.",
+     "writing": "People who smoke are far more likely to develop heart disease than those who do not."
+    },
+    "syn": [
+     "puff",
+     "light up"
+    ],
+    "ant": [],
+    "col": [
+     "smoke a cigarette",
+     "smoke heavily",
+     "stop smoking",
+     "quit smoking",
+     "start smoking",
+     "smoke indoors"
+    ],
+    "grammar": "With or without an object: \"He smokes\" / \"He smokes a pipe\". After stop, quit, give up and start, use the -ing form: stop smoking. \"Do you smoke?\" asks about the habit.",
+    "mistakes": "Bengali says \"সিগারেট খাওয়া\", but English never uses eat, drink or take here: say \"smoke a cigarette\". Also, \"He stopped to smoke\" means he paused in order to smoke; \"He stopped smoking\" means he gave up the habit.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "In English you do not eat or drink a cigarette. The verb is already inside the noun: you SMOKE the smoke.",
+    "formation": "A base verb from Old English. The noun has the same form.",
+    "affixes": [],
+    "forms": [
+     "smokes",
+     "smoked",
+     "smoking"
+    ]
+   },
+   {
+    "word": "smoke",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The gray, white or black gas that comes from something that is burning.",
+    "bn": "ধোঁয়া",
+    "ipa": "/smoʊk/",
+    "say": "SMOHK",
+    "ex": {
+     "everyday": "The kitchen was full of smoke because I burned the toast.",
+     "professional": "Smoke from the fire spread through the warehouse within minutes.",
+     "speaking": "In winter there is a lot of smoke in my area because the brick factories nearby start working.",
+     "writing": "Smoke from factories and vehicles is a major cause of air pollution in rapidly growing cities."
+    },
+    "syn": [
+     "fumes",
+     "smog"
+    ],
+    "ant": [],
+    "col": [
+     "cigarette smoke",
+     "thick smoke",
+     "a cloud of smoke",
+     "secondhand smoke",
+     "smoke alarm",
+     "smoke from the fire"
+    ],
+    "grammar": "Uncountable noun: no \"a\" and no plural. To count, say \"a cloud of smoke\". \"Secondhand smoke\" is other people's cigarette smoke that you breathe in. Saying: \"There is no smoke without fire.\"",
+    "mistakes": "Do not say \"smokes\" or \"a smoke\" for the gas: \"There was a lot of smoke\", not \"many smokes\". Do not say \"black gas\"; say \"black smoke\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Where there is FIRE, there is SMOKE: picture the gray cloud rising from a chimney.",
+    "formation": "Same form as the verb smoke. No ending is added.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "smoking",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The habit or activity of breathing in smoke from cigarettes.",
+    "bn": "ধূমপান",
+    "ipa": "/ˈsmoʊkɪŋ/",
+    "say": "SMOH-king",
+    "ex": {
+     "everyday": "Smoking is not allowed anywhere inside the hospital.",
+     "professional": "The company introduced a no-smoking policy for all its offices and vehicles.",
+     "speaking": "My father gave up smoking five years ago, and his health has improved a lot since then.",
+     "writing": "Smoking remains the leading preventable cause of death in many parts of the world."
+    },
+    "syn": [
+     "tobacco use"
+    ],
+    "ant": [],
+    "col": [
+     "give up smoking",
+     "quit smoking",
+     "passive smoking",
+     "a smoking ban",
+     "no smoking",
+     "smoking area",
+     "the dangers of smoking"
+    ],
+    "grammar": "Uncountable noun: no article. It can be the subject of a sentence: \"Smoking causes cancer.\" Often used before another noun: a smoking ban, a smoking area. \"Passive smoking\" = breathing in other people's smoke.",
+    "mistakes": "Do not say \"The smoking is bad for health\"; say \"Smoking is bad for your health\". Do not say \"give up to smoke\"; say \"give up smoking\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "The sign on every wall: NO SMOKING. The -ing form is the name of the habit.",
+    "formation": "smoke (verb) + -ing → smoking (noun, the activity). The final e is dropped.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "smoker",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who smokes cigarettes regularly.",
+    "bn": "ধূমপায়ী",
+    "ipa": "/ˈsmoʊkər/",
+    "say": "SMOH-ker",
+    "ex": {
+     "everyday": "My grandfather was a heavy smoker for forty years.",
+     "professional": "Smokers pay higher premiums for health insurance than other customers.",
+     "speaking": "I am not a smoker myself, but several of my friends started at university.",
+     "writing": "Smokers place a heavy burden on public health services, which is one argument for higher tobacco taxes."
+    },
+    "syn": [
+     "tobacco user"
+    ],
+    "ant": [
+     "non-smoker"
+    ],
+    "col": [
+     "heavy smoker",
+     "regular smoker",
+     "a former smoker",
+     "chain smoker",
+     "light smoker"
+    ],
+    "grammar": "Countable noun for a person. Usual adjectives: a heavy smoker (smokes a lot), a light smoker, a chain smoker (smokes one cigarette after another).",
+    "mistakes": "Do not say \"a big smoker\" or \"a strong smoker\"; say \"a heavy smoker\". \"I am a smoker\" is about your habit, not about what you are doing now.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "-er = the person who does it: smoke → smokER, like drive → driver.",
+    "formation": "smoke (verb) + -r → smoker (noun, a person).",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "smokers"
+    ]
+   },
+   {
+    "word": "non-smoker",
+    "pos": "noun",
+    "role": "negative",
+    "def": "A person who does not smoke.",
+    "bn": "অধূমপায়ী",
+    "ipa": "/ˌnɑːnˈsmoʊkər/",
+    "say": "non-SMOH-ker",
+    "ex": {
+     "everyday": "We are looking for a flatmate who is a non-smoker.",
+     "professional": "Non-smokers generally receive lower life insurance rates.",
+     "speaking": "As a non-smoker, I find it unpleasant when people light cigarettes at a bus stop.",
+     "writing": "Bans on smoking in public places exist mainly to protect non-smokers from secondhand smoke."
+    },
+    "syn": [],
+    "ant": [
+     "smoker"
+    ],
+    "col": [
+     "protect non-smokers",
+     "a lifelong non-smoker",
+     "non-smokers only",
+     "the rights of non-smokers",
+     "harm non-smokers"
+    ],
+    "grammar": "Countable noun for a person, written with a hyphen. The related adjective is \"non-smoking\": a non-smoking room, a non-smoking area.",
+    "mistakes": "Do not say \"no-smoker\" or \"unsmoker\". A person is a \"non-smoker\"; a room or area is \"non-smoking\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "NON- = not. A NON-smoker is NOT a smoker.",
+    "formation": "non- (not) + smoker → non-smoker.",
+    "affixes": [
+     "non-",
+     "-er"
+    ],
+    "forms": [
+     "non-smokers"
+    ]
+   },
+   {
+    "word": "smoky",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Full of smoke; having the taste, smell or look of smoke.",
+    "bn": "ধোঁয়াটে, ধোঁয়ায় ভরা",
+    "ipa": "/ˈsmoʊki/",
+    "say": "SMOH-kee",
+    "ex": {
+     "everyday": "The room was so smoky that my eyes started to water.",
+     "professional": "The chef uses charcoal to give the grilled chicken a smoky flavor.",
+     "speaking": "I love the smoky taste of kebabs cooked over an open fire.",
+     "writing": "Women who cook over wood fires in small, smoky kitchens face a high risk of lung disease."
+    },
+    "syn": [
+     "smoke-filled",
+     "hazy"
+    ],
+    "ant": [
+     "clear",
+     "fresh"
+    ],
+    "col": [
+     "smoky room",
+     "smoky flavor",
+     "smoky kitchen",
+     "smoky air",
+     "smoky atmosphere",
+     "a smoky smell"
+    ],
+    "grammar": "Adjective. Before a noun (a smoky room) or after be. Comparative: smokier, smokiest. For food it is positive: a smoky flavor.",
+    "mistakes": "Spelling: smoke drops its e before -y: smoky, not \"smokey\" in standard spelling. Do not use it for a person who smokes; that is \"a smoker\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "-y = full of: smoke → smoky, rain → rainy, dust → dusty.",
+    "formation": "smoke (noun) + -y (full of) → smoky. The final e is dropped.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "smokier",
+     "smokiest"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "taste",
+  "base": "taste",
+  "lists": [
+   "oxford3000",
+   "essential",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "healthcare"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Taste as a noun is the feeling that food gives in your mouth, or a person's ability to choose beautiful and suitable things. To taste is the verb. Tasty describes food that has a good taste. Tasteful describes clothes, decoration or behavior that show good judgment. Tasteless describes food with no taste, or a remark or object that shows bad judgment.",
+  "usage": {
+   "basic": "Her apartment is decorated in a simple and attractive way that shows she has good judgment.",
+   "improved": "Her apartment has simple, tasteful decoration.",
+   "target": "tasteful",
+   "why": "\"Tasteful\" says that something is attractive and also shows good judgment: not too bright, not too much. It replaces a whole clause with one adjective.",
+   "avoid": "Never use \"tasteful\" for food: \"tasteful biryani\" is wrong; say \"tasty biryani\" or \"delicious biryani\". Tasty = good in the mouth. Tasteful = good in style. Also, \"tasty\" is informal, so in formal writing prefer \"flavorful\" or \"appetizing\"."
+  },
+  "related": [
+   {
+    "word": "flavor",
+    "note": "The particular taste of a food or drink: vanilla flavor, a strong flavor. British spelling: flavour."
+   },
+   {
+    "word": "delicious",
+    "note": "Having a very good taste. Stronger than tasty; say \"absolutely delicious\", not \"very delicious\"."
+   },
+   {
+    "word": "preference",
+    "note": "Liking one thing more than another. \"Tastes\" in the plural (musical tastes) means much the same as preferences."
+   },
+   {
+    "word": "elegant",
+    "note": "Attractive and showing good style. Close to tasteful, but stronger."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "test",
+    "note": "An exam or a check. Taste has the long sound AY (TAYST); test has the short sound E (TEST). \"Taste the soup\" is not \"test the soup\"."
+   },
+   {
+    "word": "toast",
+    "note": "Bread made brown by heating. Similar letters, different vowel."
+   },
+   {
+    "word": "waste",
+    "note": "To use something badly. It rhymes with taste but is not connected with it."
+   }
+  ],
+  "members": [
+   {
+    "word": "taste",
+    "pos": "noun",
+    "role": "base",
+    "def": "The feeling that a food or drink gives in your mouth; also a person's ability to choose things that are attractive and suitable.",
+    "bn": "স্বাদ; রুচি",
+    "ipa": "/teɪst/",
+    "say": "TAYST",
+    "ex": {
+     "everyday": "I do not like the taste of bitter gourd.",
+     "professional": "We adjust our products to suit local tastes in each market.",
+     "speaking": "My sister has excellent taste in clothes, so I always ask her opinion before I buy anything.",
+     "writing": "Global brands have changed the tastes of young consumers in almost every country."
+    },
+    "syn": [
+     "flavor",
+     "preference",
+     "style"
+    ],
+    "ant": [
+     "tastelessness"
+    ],
+    "col": [
+     "a sweet taste",
+     "have good taste",
+     "taste in music",
+     "a matter of taste",
+     "sense of taste",
+     "in bad taste",
+     "local tastes"
+    ],
+    "grammar": "Countable or uncountable. Food: the taste OF mango; a bitter taste. Judgment (uncountable): She has good taste IN music. Plural \"tastes\" = the things people like. \"In good / bad taste\" = suitable / offensive.",
+    "mistakes": "Do not say \"The taste of the soup is tasty\". Say \"The soup tastes good\" or \"The soup is tasty\". Say \"good taste in clothes\", not \"good taste of clothes\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "One word, two homes: TASTE lives in your mouth (flavor) and in your eye (style).",
+    "formation": "From Old French taster (to touch, to try). A base noun; the verb has the same form.",
+    "affixes": [],
+    "forms": [
+     "tastes"
+    ]
+   },
+   {
+    "word": "taste",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To have a particular flavor; also, to try a little food or drink to find out its flavor.",
+    "bn": "স্বাদ লাগা; চেখে দেখা",
+    "ipa": "/teɪst/",
+    "say": "TAYST",
+    "ex": {
+     "everyday": "This mango tastes really sweet.",
+     "professional": "The chef tastes every sauce before it leaves the kitchen.",
+     "speaking": "The first time I tasted sushi, I did not like it, but now it is one of my favorite foods.",
+     "writing": "Food grown locally often tastes better because it is sold soon after it is picked."
+    },
+    "syn": [
+     "try",
+     "sample",
+     "savor"
+    ],
+    "ant": [],
+    "col": [
+     "taste good",
+     "taste sweet",
+     "taste like chicken",
+     "taste of garlic",
+     "taste the difference",
+     "taste delicious"
+    ],
+    "grammar": "Two uses. (1) Linking verb + adjective: \"It tastes good / salty\" (simple form, no continuous). Also taste LIKE + noun, taste OF + noun. (2) Action verb + object: \"Taste the soup and tell me if it needs salt.\"",
+    "mistakes": "Do not say \"It is tasting good\" or \"It tastes well\". Say \"It tastes good\" (simple tense, adjective). Do not say \"test the food\" when you mean try it with your tongue: \"taste the food\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Sense verbs take adjectives: it looks good, smells good, sounds good, TASTES good.",
+    "formation": "Same form as the noun taste. No ending is added.",
+    "affixes": [],
+    "forms": [
+     "tastes",
+     "tasted",
+     "tasting"
+    ]
+   },
+   {
+    "word": "tasty",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having a pleasant flavor; good to eat.",
+    "bn": "সুস্বাদু, মজাদার",
+    "ipa": "/ˈteɪsti/",
+    "say": "TAY-stee",
+    "ex": {
+     "everyday": "This soup is really tasty; can I have the recipe?",
+     "professional": "The café is known for its quick, tasty and affordable lunches.",
+     "speaking": "Street food in my city is cheap and very tasty, especially the spicy chickpea snacks.",
+     "writing": "Healthy meals can be just as tasty as fast food if they are prepared with care."
+    },
+    "syn": [
+     "delicious",
+     "flavorful",
+     "appetizing",
+     "yummy"
+    ],
+    "ant": [
+     "tasteless",
+     "bland"
+    ],
+    "col": [
+     "tasty food",
+     "a tasty meal",
+     "tasty snack",
+     "really tasty",
+     "tasty and healthy",
+     "tasty dish"
+    ],
+    "grammar": "Adjective used only for food and drink. Before a noun (a tasty meal) or after be / look. Comparative: tastier, tastiest. Slightly informal.",
+    "mistakes": "Do not use \"tasty\" for style or clothes: \"a tasty dress\" is wrong; say \"a tasteful dress\". Do not say \"very taste food\"; say \"very tasty food\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "tastY = Yummy. Both are about food and both end in Y.",
+    "formation": "taste (noun) + -y (having the quality of) → tasty. The final e is dropped.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "tastier",
+     "tastiest"
+    ]
+   },
+   {
+    "word": "tasteful",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Attractive and showing good judgment in style; not too bright, loud or showy.",
+    "bn": "রুচিসম্মত, রুচিশীল",
+    "ipa": "/ˈteɪstfəl/",
+    "say": "TAYST-ful",
+    "ex": {
+     "everyday": "She wore a simple but tasteful dress to the wedding.",
+     "professional": "The hotel lobby has tasteful furniture and soft lighting.",
+     "speaking": "I like tasteful decoration, with a few plants and pictures rather than lots of bright colors.",
+     "writing": "Tasteful modern buildings can be added to historic districts without damaging their character."
+    },
+    "syn": [
+     "elegant",
+     "stylish",
+     "refined"
+    ],
+    "ant": [
+     "tasteless",
+     "tacky",
+     "vulgar"
+    ],
+    "col": [
+     "tasteful decoration",
+     "tasteful design",
+     "tasteful furniture",
+     "simple and tasteful",
+     "tasteful clothes"
+    ],
+    "grammar": "Adjective for clothes, design, decoration, gifts and behavior. Before a noun or after be. The adverb is \"tastefully\": a tastefully decorated room.",
+    "mistakes": "Do not use \"tasteful\" for food: \"The curry was tasteful\" is wrong; say \"The curry was tasty\". Spelling: one l (tasteful).",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "tasteFUL = FULL of good taste (style). TastY is for your tongue; tasteFUL is for your eyes.",
+    "formation": "taste (noun) + -ful (full of) → tasteful.",
+    "affixes": [
+     "-ful"
+    ],
+    "forms": []
+   },
+   {
+    "word": "tasteless",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Having no flavor; also, showing bad judgment about what is suitable or polite.",
+    "bn": "স্বাদহীন, বিস্বাদ; রুচিহীন",
+    "ipa": "/ˈteɪstləs/",
+    "say": "TAYST-lus",
+    "ex": {
+     "everyday": "The rice was overcooked and completely tasteless.",
+     "professional": "The advertisement was withdrawn after customers complained that it was tasteless.",
+     "speaking": "Hospital food in my experience is usually tasteless, so my family always brought me home-cooked meals.",
+     "writing": "Tasteless jokes about minorities can cause real harm, even when no offense is intended."
+    },
+    "syn": [
+     "bland",
+     "flavorless",
+     "offensive",
+     "tacky"
+    ],
+    "ant": [
+     "tasty",
+     "tasteful"
+    ],
+    "col": [
+     "tasteless food",
+     "tasteless joke",
+     "completely tasteless",
+     "tasteless remark",
+     "bland and tasteless"
+    ],
+    "grammar": "Adjective with two meanings, so it is the opposite of both tasty (food) and tasteful (style or behavior). Before a noun or after be.",
+    "mistakes": "\"A tasteless joke\" is not a joke that fails to be funny; it is a joke that is offensive or badly timed. The context shows which meaning is intended.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-less = without. Without flavor (food) or without good judgment (jokes): both are TASTELESS.",
+    "formation": "taste (noun) + -less (without) → tasteless.",
+    "affixes": [
+     "-less"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

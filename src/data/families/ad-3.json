@@ -1,0 +1,640 @@
+[
+  {
+    "id": "law",
+    "base": "law",
+    "lists": ["essential", "oxford3000", "ielts", "business"],
+    "topics": ["crime", "government", "society"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "A law is an official rule of a country. A lawyer is a person trained to advise people about the law. Lawful means allowed by the law; unlawful means not allowed by the law. A lawsuit is a disagreement that is taken to a court. To outlaw something is to make it illegal.",
+    "usage": {
+      "basic": "The government decided that nobody is allowed to smoke in public buildings anymore.",
+      "improved": "The government outlawed smoking in public buildings.",
+      "target": "outlawed",
+      "why": "\"Outlaw\" says in one strong verb that a new law now forbids something. It is shorter and more formal than \"decided that nobody is allowed to\".",
+      "avoid": "Do not use \"law\" for the rules of a school, a game or a company. \"It is the law of my office to wear a tie\" is wrong — say \"It is a rule in my office\". Laws are made by governments."
+    },
+    "related": [
+      { "word": "legal", "note": "Allowed by the law, or connected with the law. Legal and illegal are the everyday words; lawful and unlawful are more formal. They belong to a different word family." },
+      { "word": "legislation", "note": "A law or a group of laws made by a parliament. A more formal, uncountable word." },
+      { "word": "regulation", "note": "An official rule made by a government department or an organization, usually more detailed than a law." },
+      { "word": "attorney", "note": "The usual American word for a lawyer who represents people in court." }
+    ],
+    "lookalikes": [
+      { "word": "low", "note": "Not high (LOH). Law is pronounced LAW with an open vowel. Many learners say both words the same way." },
+      { "word": "raw", "note": "Not cooked. It rhymes with law but begins with r." }
+    ],
+    "members": [
+      {
+        "word": "law",
+        "pos": "noun",
+        "role": "base",
+        "def": "An official rule that everyone in a country must follow; also the whole system of these rules.",
+        "bn": "আইন",
+        "ipa": "/lɔː/",
+        "say": "LAW",
+        "ex": {
+          "everyday": "Wearing a seat belt is the law in most countries.",
+          "professional": "The new data protection law affects every company that stores customer information.",
+          "speaking": "My cousin is studying law at university because she wants to become a judge.",
+          "writing": "Stricter laws alone will not reduce crime unless they are properly enforced."
+        },
+        "syn": ["rule", "regulation", "act", "legislation"],
+        "ant": [],
+        "col": ["break the law", "obey the law", "pass a law", "against the law", "by law", "law and order", "enforce the law"],
+        "grammar": "Countable for one rule (a new law); uncountable with \"the\" for the whole system (the law). Patterns: a law ON / AGAINST something; against the law; by law (= because the law says so). No article for the subject you study: \"study law\".",
+        "mistakes": "Say \"break the law\", not \"break the rule of law\" or \"cut the law\". Say \"It is against the law\", not \"It is against of law\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "LAW and LAWyer start the same way: a lawyer is a person who knows the law.",
+        "formation": "A very old word that came into English from Old Norse, meaning \"something laid down\" for everyone.",
+        "affixes": [],
+        "forms": ["laws"]
+      },
+      {
+        "word": "lawyer",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person whose job is to give advice about the law and to speak for people in court.",
+        "bn": "আইনজীবী; উকিল",
+        "ipa": "/ˈlɔɪər/",
+        "say": "LOY-er",
+        "ex": {
+          "everyday": "We asked a lawyer to check the papers before we bought the apartment.",
+          "professional": "Our lawyers are reviewing the contract and will reply by Monday.",
+          "speaking": "My father wanted me to become a lawyer, but I was more interested in computers.",
+          "writing": "People who cannot afford a lawyer are far more likely to lose their case."
+        },
+        "syn": ["attorney", "solicitor", "barrister", "advocate"],
+        "ant": [],
+        "col": ["hire a lawyer", "defense lawyer", "human rights lawyer", "consult a lawyer", "a lawyer for the company", "afford a lawyer"],
+        "grammar": "Countable noun for a person. \"Lawyer\" is the general word. American English also uses \"attorney\"; British English has \"solicitor\" (gives advice) and \"barrister\" (speaks in higher courts).",
+        "mistakes": "Pronunciation: LOY-er, not \"LAW-yar\" or \"LIE-er\". (A \"liar\" is a person who tells lies!)",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "law + yer: a few job words take -yer after w — lawyer, sawyer.",
+        "formation": "law (noun) + -yer (a person who works with something) → lawyer.",
+        "affixes": ["-yer"],
+        "forms": ["lawyers"]
+      },
+      {
+        "word": "lawful",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Allowed or accepted by the law.",
+        "bn": "আইনসম্মত; বৈধ",
+        "ipa": "/ˈlɔːfəl/",
+        "say": "LAW-ful",
+        "ex": {
+          "everyday": "The guard said he was only following a lawful order.",
+          "professional": "The company must show that it has a lawful reason to collect personal data.",
+          "speaking": "I think peaceful marches are a lawful way for people to show that they disagree.",
+          "writing": "Citizens have a duty to obey lawful instructions from the police during an emergency."
+        },
+        "syn": ["legal", "legitimate", "permitted"],
+        "ant": ["unlawful", "illegal"],
+        "col": ["lawful order", "lawful reason", "lawful owner", "lawful means", "lawful arrest"],
+        "grammar": "Formal adjective, used mostly before a noun in legal or official language. In everyday English \"legal\" is far more common.",
+        "mistakes": "One l at the end: lawful, not \"lawfull\". Do not use it in casual talk: \"Is it lawful to park here?\" sounds stiff — say \"Is it legal to park here?\"",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "law + ful = \"full of law\": it follows the law completely.",
+        "formation": "law (noun) + -ful (having the quality of) → lawful (adjective).",
+        "affixes": ["-ful"],
+        "forms": []
+      },
+      {
+        "word": "unlawful",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not allowed by the law.",
+        "bn": "বেআইনি; আইনবহির্ভূত",
+        "ipa": "/ʌnˈlɔːfəl/",
+        "say": "un-LAW-ful",
+        "ex": {
+          "everyday": "It is unlawful to sell alcohol to children.",
+          "professional": "The court decided that the dismissal of the two workers was unlawful.",
+          "speaking": "In my country it is unlawful to drive without insurance, but some people still do it.",
+          "writing": "Unlawful arrests damage public trust in the police and should be punished."
+        },
+        "syn": ["illegal", "illegitimate", "criminal"],
+        "ant": ["lawful", "legal"],
+        "col": ["unlawful arrest", "unlawful killing", "unlawful dismissal", "unlawful act", "declared unlawful"],
+        "grammar": "Formal adjective. Common in legal phrases before a noun (unlawful arrest) or after be: \"It is unlawful to + verb\".",
+        "mistakes": "The opposite of lawful is unlawful, not \"inlawful\" or \"illawful\". (The opposite of legal is illegal.)",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "un + law + ful: NOT following the law.",
+        "formation": "un- (not) + lawful (adjective) → unlawful.",
+        "affixes": ["un-", "-ful"],
+        "forms": []
+      },
+      {
+        "word": "lawsuit",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A problem or complaint that a person or company takes to a court to be decided, not a criminal case.",
+        "bn": "মামলা (দেওয়ানি মামলা)",
+        "ipa": "/ˈlɔːsuːt/",
+        "say": "LAW-soot",
+        "ex": {
+          "everyday": "The family filed a lawsuit against the hospital after the operation went wrong.",
+          "professional": "The firm settled the lawsuit for two million dollars to avoid a long trial.",
+          "speaking": "I read about a lawsuit in which a customer took a phone company to court over hidden charges.",
+          "writing": "The fear of lawsuits can push companies to improve the safety of their products."
+        },
+        "syn": ["case", "suit", "legal action"],
+        "ant": [],
+        "col": ["file a lawsuit", "bring a lawsuit against someone", "settle a lawsuit", "win a lawsuit", "face a lawsuit", "a lawsuit over something"],
+        "grammar": "Countable noun. Patterns: a lawsuit AGAINST a person or company; a lawsuit OVER a problem. Verbs: file / bring / win / lose / settle a lawsuit.",
+        "mistakes": "Say \"file a lawsuit\", not \"do a lawsuit\" or \"make a case on him\". A lawsuit is between people or companies; a crime leads to a \"prosecution\" or a \"criminal case\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Law + suit: to \"sue\" someone is to start a lawsuit — sue and suit come from the same idea of following someone to court.",
+        "formation": "law + suit (an old word for a case in court) → lawsuit (compound noun).",
+        "affixes": [],
+        "forms": ["lawsuits"]
+      },
+      {
+        "word": "outlaw",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To make something illegal by passing a law against it.",
+        "bn": "আইন করে নিষিদ্ধ করা",
+        "ipa": "/ˈaʊtlɔː/",
+        "say": "OWT-law",
+        "ex": {
+          "everyday": "Many cities have outlawed plastic bags in shops.",
+          "professional": "The new rules outlaw unfair fees for late payments.",
+          "speaking": "I think the government should outlaw using a phone while driving, even hands-free.",
+          "writing": "Several countries have outlawed child labor, yet the practice continues where the law is not enforced."
+        },
+        "syn": ["ban", "prohibit", "forbid"],
+        "ant": ["legalize", "allow", "permit"],
+        "col": ["outlaw discrimination", "outlaw the practice", "outlaw child labor", "be outlawed by", "outlaw the sale of"],
+        "grammar": "Transitive verb: outlaw + noun / -ing form. Often passive: \"The practice was outlawed in 2010.\" As a noun, an outlaw is an old-fashioned word for a criminal who hides from the police.",
+        "mistakes": "Outlaw is something a government does with a law. A school or a company cannot outlaw things — it \"bans\" or \"does not allow\" them.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "OUT + LAW: the law puts it OUTside what is allowed.",
+        "formation": "out + law → outlaw. First a noun (a person outside the protection of the law), later a verb (to put something outside the law).",
+        "affixes": ["out-"],
+        "forms": ["outlaws", "outlawed", "outlawing"]
+      }
+    ]
+  },
+  {
+    "id": "penalty",
+    "base": "penalty",
+    "lists": ["oxford3000", "ielts", "business"],
+    "topics": ["crime", "government", "society"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "A penalty is a punishment for breaking a law, a rule or a contract. To penalize is to give someone a penalty. Penal describes things connected with legal punishment, such as the penal system.",
+    "root": { "form": "poena", "origin": "Latin", "meaning": "punishment, pain" },
+    "usage": {
+      "basic": "Drivers who go too fast should get stronger punishments.",
+      "improved": "Drivers who go too fast should face heavier penalties.",
+      "target": "penalties",
+      "why": "\"Penalty\" is the exact word for an official punishment set by a law or a rule, especially a fine. \"Face a heavy penalty\" is a strong IELTS collocation.",
+      "avoid": "Do not use \"penalty\" for what parents or teachers do to children. \"My mother gave me a penalty\" sounds wrong — say \"My mother punished me\"."
+    },
+    "related": [
+      { "word": "punishment", "note": "The general word for making someone suffer because they did wrong. A penalty is an official punishment fixed by a law or rule." },
+      { "word": "fine", "note": "Money you must pay as a penalty: a parking fine. A fine is one type of penalty." },
+      { "word": "sentence", "note": "The punishment a judge gives in court, such as five years in prison." },
+      { "word": "sanction", "note": "An official penalty against a country or organization that breaks international rules." }
+    ],
+    "lookalikes": [
+      { "word": "panel", "note": "A flat piece of wood or glass, or a small group of experts. Penal and panel use the same letters in a different order." },
+      { "word": "penny", "note": "A small coin. It starts with the same letters but is not related." }
+    ],
+    "members": [
+      {
+        "word": "penalty",
+        "pos": "noun",
+        "role": "base",
+        "def": "A punishment for breaking a law, a rule or an agreement.",
+        "bn": "শাস্তি; দণ্ড; জরিমানা",
+        "ipa": "/ˈpenəlti/",
+        "say": "PEN-ul-tee",
+        "ex": {
+          "everyday": "There is a penalty of fifty dollars if you return the car late.",
+          "professional": "The contract includes a penalty for late delivery.",
+          "speaking": "I think the penalty for dropping litter in my city is too low to change people's habits.",
+          "writing": "Heavier penalties for drunk driving have reduced road deaths in several countries."
+        },
+        "syn": ["punishment", "fine", "sanction"],
+        "ant": ["reward"],
+        "col": ["heavy penalty", "face a penalty", "impose a penalty", "pay a penalty", "the death penalty", "penalty for an offense", "maximum penalty"],
+        "grammar": "Countable noun. Pattern: a penalty FOR something. Verbs: impose a penalty ON someone; face / pay a penalty. In football, a penalty is a free kick at the goal.",
+        "mistakes": "The preposition is FOR: \"the penalty for speeding\", not \"the penalty of speeding\". (But \"a penalty of $100\" gives the amount.) Plural: penalties, not \"penaltys\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "In football, a foul near the goal brings a PENALTY kick — break the rule, pay the penalty.",
+        "formation": "penal (connected with punishment) + -ty (noun ending) → penalty.",
+        "affixes": ["-ty"],
+        "forms": ["penalties"]
+      },
+      {
+        "word": "penalize",
+        "alt": ["penalise"],
+        "pos": "verb",
+        "role": "derived",
+        "def": "To punish someone for breaking a rule or a law; also to put someone at an unfair disadvantage.",
+        "bn": "শাস্তি দেওয়া; দণ্ডিত করা; অসুবিধায় ফেলা",
+        "ipa": "/ˈpiːnəlaɪz/",
+        "say": "PEE-nuh-lyze",
+        "ex": {
+          "everyday": "The library penalizes people who bring books back late.",
+          "professional": "Companies that miss the tax deadline will be penalized.",
+          "speaking": "I do not think students should be penalized for small spelling mistakes in a speaking class.",
+          "writing": "A tax on fuel penalizes rural families, who have no alternative to driving."
+        },
+        "syn": ["punish", "fine", "disadvantage"],
+        "ant": ["reward"],
+        "col": ["penalize someone for something", "be heavily penalized", "unfairly penalize", "penalize companies", "penalize the poor"],
+        "grammar": "Transitive verb. Pattern: penalize someone FOR (doing) something. Very common in the passive: \"You will be penalized for late payment.\"",
+        "mistakes": "In IELTS Writing you are penalized FOR writing too few words, not \"penalized of\" or \"penalized about\". Also note the first vowel is usually long: PEE-nuh-lyze.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "penal + ize = give a PENALty: -ize makes a verb, like modern → modernize.",
+        "formation": "penal (adjective) + -ize (to make or give) → penalize (verb). British spelling: penalise.",
+        "affixes": ["-ize"],
+        "forms": ["penalizes", "penalized", "penalizing"]
+      },
+      {
+        "word": "penal",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with the punishment of people who break the law.",
+        "bn": "দণ্ড-সংক্রান্ত; দণ্ডমূলক",
+        "ipa": "/ˈpiːnəl/",
+        "say": "PEE-nul",
+        "ex": {
+          "everyday": "The old island was once a penal colony for prisoners from the mainland.",
+          "professional": "The offense is punishable under section 420 of the penal code.",
+          "speaking": "I read that our penal code was written a very long time ago and needs to be updated.",
+          "writing": "Many experts believe the penal system should focus on changing behavior rather than only punishing it."
+        },
+        "syn": ["punitive", "disciplinary"],
+        "ant": [],
+        "col": ["penal code", "penal system", "penal reform", "penal colony", "penal institution"],
+        "grammar": "Formal adjective, used only before a noun and mostly in fixed legal phrases: the penal code, the penal system. You cannot say \"The law is penal.\"",
+        "mistakes": "Do not confuse penal (about punishment) with panel (a board or a group of experts). And it is PEE-nul, not \"PEN-al\".",
+        "cefr": "C2",
+        "freq": "low",
+        "memory": "The PENAL code is the book of PENALties: one lists the other.",
+        "formation": "From Latin poena (punishment) + -al (adjective ending) → penal. Penalty and penalize are built on it.",
+        "affixes": ["-al"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "prison",
+    "base": "prison",
+    "lists": ["oxford3000", "ielts", "essential"],
+    "topics": ["crime", "society", "government"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "A prison is the building where criminals are kept. A prisoner is a person who is kept there. To imprison is to put someone in prison. Imprisonment is the punishment of being kept in prison.",
+    "root": { "form": "prehensio (prensio)", "origin": "Latin, through French", "meaning": "the act of seizing or catching someone" },
+    "usage": {
+      "basic": "The judge sent him to jail for ten years.",
+      "improved": "The judge sentenced him to ten years' imprisonment.",
+      "target": "imprisonment",
+      "why": "\"Imprisonment\" names the punishment itself in formal, legal language. It is the word used in laws, court reports and academic essays about crime.",
+      "avoid": "Do not use \"imprisonment\" in everyday conversation. \"My uncle got imprisonment\" is unnatural — say \"My uncle went to prison\" or \"was sent to jail\"."
+    },
+    "related": [
+      { "word": "jail", "note": "A place where people are kept for a short time or while waiting for trial. In everyday speech jail and prison are often used in the same way." },
+      { "word": "custody", "note": "The state of being held by the police: \"in custody\". It usually comes before a trial, not after." },
+      { "word": "detention", "note": "Keeping someone in an official place and not letting them leave, often without a court sentence." },
+      { "word": "inmate", "note": "A person living in a prison. A more official word than prisoner." }
+    ],
+    "lookalikes": [
+      { "word": "poison", "note": "A substance that can kill you if you eat or drink it. Similar shape and sound, unrelated meaning." },
+      { "word": "prism", "note": "A piece of glass that splits light into colors. Only the first letters are the same." }
+    ],
+    "members": [
+      {
+        "word": "prison",
+        "pos": "noun",
+        "role": "base",
+        "def": "A building where people are kept as a punishment for a crime.",
+        "bn": "কারাগার; জেলখানা",
+        "ipa": "/ˈprɪzən/",
+        "say": "PRIZ-un",
+        "ex": {
+          "everyday": "He spent two years in prison for stealing cars.",
+          "professional": "The charity provides job training for people who have recently left prison.",
+          "speaking": "I do not think prison is the best answer for young people who commit small crimes.",
+          "writing": "Overcrowded prisons often make offenders more dangerous rather than preparing them for a normal life."
+        },
+        "syn": ["jail", "penitentiary"],
+        "ant": ["freedom"],
+        "col": ["go to prison", "send someone to prison", "in prison", "prison sentence", "release from prison", "prison population", "life in prison"],
+        "grammar": "Countable for the building (a new prison); used with no article for the punishment: go to prison, be in prison, be sent to prison. Often used before a noun: prison sentence, prison officer.",
+        "mistakes": "No \"the\" when you mean the punishment: \"He went to prison\" (as a prisoner). \"He went to the prison\" means he visited the building.",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "PRISon holds PRISoners: learn the two words as a pair.",
+        "formation": "From Old French prisun (capture), from a Latin word meaning \"seizing\".",
+        "affixes": [],
+        "forms": ["prisons"]
+      },
+      {
+        "word": "prisoner",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who is kept in prison, or who has been caught and is not free to leave.",
+        "bn": "বন্দি; কয়েদি",
+        "ipa": "/ˈprɪzənər/",
+        "say": "PRIZ-uh-ner",
+        "ex": {
+          "everyday": "Two prisoners escaped during the night but were caught the next morning.",
+          "professional": "The program teaches prisoners practical skills such as carpentry and coding.",
+          "speaking": "I watched a documentary about a prisoner who earned a university degree while serving his sentence.",
+          "writing": "Educating prisoners is far cheaper than paying for them to return to prison again and again."
+        },
+        "syn": ["inmate", "convict", "captive"],
+        "ant": ["guard", "free person"],
+        "col": ["political prisoner", "prisoner of war", "release a prisoner", "take someone prisoner", "former prisoner", "hold someone prisoner"],
+        "grammar": "Countable noun for a person. Fixed phrases with no article: take / hold / keep someone prisoner.",
+        "mistakes": "Three syllables in careful speech: PRIZ-uh-ner. Do not say \"prisoned person\"; say \"prisoner\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "prison + er: the person in the prison, like village → villager.",
+        "formation": "prison (noun) + -er (a person connected with it) → prisoner (noun).",
+        "affixes": ["-er"],
+        "forms": ["prisoners"]
+      },
+      {
+        "word": "imprison",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To put someone in prison or keep them somewhere they cannot leave.",
+        "bn": "কারারুদ্ধ করা; বন্দি করা",
+        "ipa": "/ɪmˈprɪzən/",
+        "say": "im-PRIZ-un",
+        "ex": {
+          "everyday": "The king imprisoned his own brother in a tower.",
+          "professional": "The journalist was imprisoned for publishing secret government documents.",
+          "speaking": "I do not believe people should be imprisoned just for criticizing their leaders.",
+          "writing": "Some governments imprison their opponents instead of answering their arguments."
+        },
+        "syn": ["jail", "lock up", "detain"],
+        "ant": ["free", "release"],
+        "col": ["be imprisoned for a crime", "wrongly imprisoned", "imprisoned for life", "imprison opponents", "imprisoned without trial"],
+        "grammar": "Transitive verb, usually passive: be imprisoned FOR a crime / FOR ten years. Formal; in conversation people say \"put in prison\" or \"lock up\".",
+        "mistakes": "The prefix is im-, not in- or em-: imprison. The n of in- changes to m before p, as in import and impossible.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "IM = in: to IMprison is to put someone IN prison.",
+        "formation": "im- (in, into) + prison (noun) → imprison (verb).",
+        "affixes": ["im-"],
+        "forms": ["imprisons", "imprisoned", "imprisoning"]
+      },
+      {
+        "word": "imprisonment",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The punishment of being kept in prison; the time someone spends there.",
+        "bn": "কারাদণ্ড; কারাবাস",
+        "ipa": "/ɪmˈprɪzənmənt/",
+        "say": "im-PRIZ-un-munt",
+        "ex": {
+          "everyday": "The thief was given three years' imprisonment.",
+          "professional": "Breaking this safety law can lead to a large fine or even imprisonment.",
+          "speaking": "I think life imprisonment is a fairer punishment than the death penalty.",
+          "writing": "For non-violent offenders, community service may be more effective than imprisonment."
+        },
+        "syn": ["custody", "detention", "confinement"],
+        "ant": ["freedom", "release"],
+        "col": ["life imprisonment", "a term of imprisonment", "sentenced to imprisonment", "false imprisonment", "years of imprisonment"],
+        "grammar": "Uncountable noun. Patterns: (number) years' imprisonment; be sentenced TO imprisonment; life imprisonment (= prison until death or for a very long time).",
+        "mistakes": "Uncountable: do not say \"an imprisonment\" or \"imprisonments\". Say \"a term of imprisonment\" or \"a prison sentence\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "imprison + ment: the state of being imprisoned, like punish → punishment.",
+        "formation": "imprison (verb) + -ment (state or result) → imprisonment (noun).",
+        "affixes": ["im-", "-ment"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "prosecute",
+    "base": "prosecute",
+    "lists": ["oxford5000", "ielts"],
+    "topics": ["crime", "government"],
+    "level": "C1",
+    "priority": 3,
+    "relation": "To prosecute is to officially accuse someone of a crime in a court. Prosecution is this process, and \"the prosecution\" is the team of lawyers who try to prove the person is guilty. A prosecutor is one of these lawyers.",
+    "root": { "form": "pro- + sequi (secut-)", "origin": "Latin", "meaning": "to follow forward, to chase" },
+    "usage": {
+      "basic": "The company was taken to court for polluting the river.",
+      "improved": "The company was prosecuted for polluting the river.",
+      "target": "prosecuted",
+      "why": "\"Prosecuted\" tells the reader exactly what kind of court action it was: the state accused the company of a crime. \"Taken to court\" could also mean a private lawsuit.",
+      "avoid": "Do not use \"prosecute\" for a private disagreement between two people about money. For that say \"sue\" or \"take to court\". Only the state prosecutes crimes."
+    },
+    "related": [
+      { "word": "sue", "note": "To start a lawsuit against a person or company to get money. People sue each other; the state prosecutes criminals." },
+      { "word": "charge", "note": "To accuse someone of a crime officially. First the police charge a person; then that person is prosecuted in court." },
+      { "word": "convict", "note": "To decide in court that someone is guilty. A person is prosecuted first and convicted only if the court agrees." },
+      { "word": "trial", "note": "The meeting in court where the prosecution and the defense present their arguments." }
+    ],
+    "lookalikes": [
+      { "word": "persecute", "note": "To treat people cruelly for a long time because of their religion, race or beliefs. Prosecute = take to court; persecute = treat cruelly. A very common confusion." },
+      { "word": "execute", "note": "To carry out a plan, or to kill someone as a legal punishment. Similar ending, different word." }
+    ],
+    "members": [
+      {
+        "word": "prosecute",
+        "pos": "verb",
+        "role": "base",
+        "def": "To officially accuse someone of a crime and try to prove it in a court.",
+        "bn": "আদালতে অভিযুক্ত করা; ফৌজদারি মামলা চালানো",
+        "ipa": "/ˈprɑːsɪkjuːt/",
+        "say": "PROS-ih-kyoot",
+        "ex": {
+          "everyday": "Shoplifters will be prosecuted, the sign on the door warned.",
+          "professional": "The tax office can prosecute directors who hide company income.",
+          "speaking": "I think people who spread dangerous lies online should be prosecuted like any other offender.",
+          "writing": "Governments should prosecute companies that pollute rivers instead of simply warning them."
+        },
+        "syn": ["charge", "try", "bring to trial"],
+        "ant": ["defend", "pardon"],
+        "col": ["prosecute someone for a crime", "be prosecuted for fraud", "successfully prosecute", "prosecute a case", "prosecute offenders"],
+        "grammar": "Transitive verb. Pattern: prosecute someone FOR (doing) something. Very often passive: \"He was prosecuted for theft.\" A lawyer also \"prosecutes a case\".",
+        "mistakes": "Do not confuse it with \"persecute\" (treat cruelly). And the preposition is FOR: \"prosecuted for stealing\", not \"prosecuted of stealing\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "PROsecute = PROfessional court action. PERsecute = PERsonal cruelty.",
+        "formation": "From Latin prosequi: pro- (forward) + sequi (to follow) — the law \"follows\" the criminal to court.",
+        "affixes": ["pro-"],
+        "forms": ["prosecutes", "prosecuted", "prosecuting"]
+      },
+      {
+        "word": "prosecution",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The process of trying to prove in court that someone is guilty of a crime; also the lawyers who do this.",
+        "bn": "ফৌজদারি মামলা পরিচালনা; রাষ্ট্রপক্ষ",
+        "ipa": "/ˌprɑːsɪˈkjuːʃən/",
+        "say": "pros-ih-KYOO-shun",
+        "ex": {
+          "everyday": "Drivers without insurance may face prosecution.",
+          "professional": "The prosecution presented new evidence on the second day of the trial.",
+          "speaking": "I heard that the prosecution could not prove the case, so the man was set free.",
+          "writing": "Fear of prosecution discourages some businesses from breaking environmental laws."
+        },
+        "syn": ["legal action", "trial", "the state"],
+        "ant": ["defense"],
+        "col": ["face prosecution", "the prosecution argued", "witness for the prosecution", "criminal prosecution", "avoid prosecution", "lead to prosecution"],
+        "grammar": "Uncountable or countable for the process (face prosecution; several prosecutions). \"The prosecution\" (singular, with \"the\") = the lawyers against the accused; its opposite in court is \"the defense\".",
+        "mistakes": "\"Face prosecution\" has no article. But the lawyers are always \"the prosecution\". Do not say \"a prosecution lawyer said\" when you mean \"the prosecutor said\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "In every courtroom film there are two sides: the PROSECUTION attacks, the DEFENSE protects.",
+        "formation": "prosecute (verb) + -ion → prosecution (noun). Drop the final e. The stress moves to -KYOO-.",
+        "affixes": ["pro-", "-ion"],
+        "forms": ["prosecutions"]
+      },
+      {
+        "word": "prosecutor",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A lawyer who works for the state and tries to prove in court that someone is guilty of a crime.",
+        "bn": "সরকারি কৌঁসুলি; রাষ্ট্রপক্ষের আইনজীবী",
+        "ipa": "/ˈprɑːsɪkjuːtər/",
+        "say": "PROS-ih-kyoo-ter",
+        "ex": {
+          "everyday": "The prosecutor asked the witness to describe what she saw that night.",
+          "professional": "Prosecutors are examining the bank's records as part of a wider inquiry.",
+          "speaking": "My friend works as a public prosecutor, and she says the job is stressful but meaningful.",
+          "writing": "Prosecutors must be independent of politicians so that powerful people can also be brought to court."
+        },
+        "syn": ["state lawyer", "district attorney"],
+        "ant": ["defense lawyer"],
+        "col": ["public prosecutor", "chief prosecutor", "state prosecutor", "prosecutors said", "federal prosecutor"],
+        "grammar": "Countable noun for a person. \"Public prosecutor\" is the full title in many countries; in the US the local one is often called a \"district attorney\".",
+        "mistakes": "The ending is -or, not -er: prosecutor. The prosecutor works against the accused; the lawyer who helps the accused is the \"defense lawyer\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "-or is a person: actor, editor, prosecutor.",
+        "formation": "prosecute (verb) + -or (a person who does it) → prosecutor (noun). Drop the final e.",
+        "affixes": ["pro-", "-or"],
+        "forms": ["prosecutors"]
+      }
+    ]
+  },
+  {
+    "id": "rob",
+    "base": "rob",
+    "lists": ["oxford3000", "ielts", "everyday"],
+    "topics": ["crime", "society"],
+    "level": "B1",
+    "priority": 2,
+    "relation": "To rob is to take money or things from a person or a place by force or by threats. A robber is the person who does it. A robbery is the crime itself.",
+    "usage": {
+      "basic": "Two men stole money from the bank with guns.",
+      "improved": "Two armed men robbed the bank.",
+      "target": "robbed",
+      "why": "\"Rob\" focuses on the victim or the place and includes the idea of force. \"Robbed the bank\" is the natural phrase; \"stole the bank\" would mean they carried the building away.",
+      "avoid": "Do not use \"rob\" with the thing that is taken. \"He robbed my phone\" is wrong — say \"He stole my phone\" or \"He robbed me of my phone\"."
+    },
+    "related": [
+      { "word": "steal", "note": "To take something that is not yours. You steal a THING; you rob a PERSON or a PLACE." },
+      { "word": "burglary", "note": "The crime of entering a building to steal, usually when nobody is there. Robbery uses force against people; burglary means breaking in." },
+      { "word": "theft", "note": "The general word for the crime of stealing, with or without force." },
+      { "word": "mug", "note": "To attack and rob someone in a street. More informal than rob." }
+    ],
+    "lookalikes": [
+      { "word": "robe", "note": "A long loose piece of clothing (ROHB). One extra e changes the vowel sound and the meaning." },
+      { "word": "rub", "note": "To move your hand back and forth on a surface. Different vowel, different word." }
+    ],
+    "members": [
+      {
+        "word": "rob",
+        "pos": "verb",
+        "role": "base",
+        "def": "To take money or things from a person or place illegally, using force or threats.",
+        "bn": "ডাকাতি করা; ছিনতাই করা; লুট করা",
+        "ipa": "/rɑːb/",
+        "say": "RAHB",
+        "ex": {
+          "everyday": "Someone robbed the corner shop last night.",
+          "professional": "The delivery driver was robbed while unloading the van.",
+          "speaking": "A friend of mine was robbed on his way home, so now I avoid dark streets at night.",
+          "writing": "People who rob others at knifepoint should receive longer sentences than ordinary thieves."
+        },
+        "syn": ["hold up", "mug", "loot"],
+        "ant": [],
+        "col": ["rob a bank", "rob a store", "be robbed at gunpoint", "rob someone of their money", "get robbed"],
+        "grammar": "Transitive verb. The object is the person or place: rob a bank, rob a tourist. Pattern: rob someone OF something. Double the b: robbed, robbing. It can also mean \"take away something important\": \"The injury robbed him of his career.\"",
+        "mistakes": "Rob + person / place; steal + thing. Say \"They robbed me\" and \"They stole my wallet\", never \"They robbed my wallet\" or \"They stole me\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "ROB a Bank, steal a Thing: the b in rob can remind you of bank.",
+        "formation": "A short old verb from French. The final b is doubled before -ed, -ing, -er and -ery.",
+        "affixes": [],
+        "forms": ["robs", "robbed", "robbing"]
+      },
+      {
+        "word": "robber",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who takes money or things from a person or place using force or threats.",
+        "bn": "ডাকাত; ছিনতাইকারী",
+        "ipa": "/ˈrɑːbər/",
+        "say": "RAH-ber",
+        "ex": {
+          "everyday": "The robbers ran away when they heard the police siren.",
+          "professional": "Security cameras recorded the robber leaving through the back door.",
+          "speaking": "When I was a child, I was afraid that a robber would break into our house at night.",
+          "writing": "Armed robbers are less likely to attack shops that are protected by cameras and alarms."
+        },
+        "syn": ["thief", "mugger", "bandit"],
+        "ant": ["victim"],
+        "col": ["bank robber", "armed robber", "masked robber", "a gang of robbers", "catch a robber"],
+        "grammar": "Countable noun for a person. Usually has a word before it: a bank robber, an armed robber.",
+        "mistakes": "A robber uses force or threats; a thief steals quietly; a burglar breaks into buildings. Spelling: double b — robber, not \"rober\".",
+        "cefr": "B1",
+        "freq": "medium",
+        "memory": "rob + b + er: the person who robs. Children play \"cops and ROBBERS\".",
+        "formation": "rob (verb) + -er (a person who does it) → robber. The b is doubled.",
+        "affixes": ["-er"],
+        "forms": ["robbers"]
+      },
+      {
+        "word": "robbery",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The crime of taking money or things from a person or place using force or threats.",
+        "bn": "ডাকাতি; ছিনতাই",
+        "ipa": "/ˈrɑːbəri/",
+        "say": "RAH-buh-ree",
+        "ex": {
+          "everyday": "There was a robbery at the jewelry shop on our street.",
+          "professional": "The bank improved its security after an attempted robbery last year.",
+          "speaking": "Luckily, I have never been the victim of a robbery, but I am always careful with my bag.",
+          "writing": "Street robbery tends to increase in areas where unemployment among young men is high."
+        },
+        "syn": ["theft", "hold-up", "mugging"],
+        "ant": [],
+        "col": ["armed robbery", "bank robbery", "commit a robbery", "attempted robbery", "street robbery", "a victim of robbery"],
+        "grammar": "Countable for one event (two robberies), uncountable for the crime in general (He was charged with robbery). Verb: commit a robbery.",
+        "mistakes": "Say \"commit a robbery\", not \"do a robbery\" or \"make a robbery\". Plural: robberies (y → ies).",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "-ery names the crime: rob → robbery, bribe → bribery.",
+        "formation": "rob (verb) + -ery (noun ending for an activity) → robbery. The b is doubled.",
+        "affixes": ["-ery"],
+        "forms": ["robberies"]
+      }
+    ]
+  }
+]

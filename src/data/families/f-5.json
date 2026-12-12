@@ -1,0 +1,664 @@
+[
+  {
+    "id": "prefer",
+    "base": "prefer",
+    "lists": ["essential", "oxford3000", "ielts", "everyday"],
+    "topics": ["culture", "society"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Prefer is the action of liking one thing more than another. A preference is the thing you like more, or the feeling of liking it more. Preferable describes the better or more suitable choice. Preferably is the adverb: it shows what you would like best, if possible.",
+    "root": { "form": "prae- + ferre", "origin": "Latin", "meaning": "to carry in front, to put before others" },
+    "usage": {
+      "basic": "I like tea more than coffee.",
+      "improved": "I prefer tea to coffee.",
+      "target": "prefer",
+      "why": "\"Prefer\" already contains the idea of \"more than\", so the sentence is shorter and sounds more fluent. It is the standard verb for comparing your likes in IELTS Speaking.",
+      "avoid": "Do not say \"prefer tea than coffee\" — the preposition is \"to\": \"prefer tea to coffee\". Do not say \"I am preferring\"; prefer is not used in the -ing tenses. And \"more preferable\" is wrong, because preferable already means \"better\"."
+    },
+    "related": [
+      { "word": "would rather", "note": "A spoken alternative: I would rather stay home (than go out). It is followed by a verb without \"to\"." },
+      { "word": "favor", "note": "To support or like one option more, often in formal or official choices (British spelling: favour)." },
+      { "word": "priority", "note": "The thing that is most important and must be dealt with first. A preference is what you like; a priority is what matters most." }
+    ],
+    "lookalikes": [
+      { "word": "refer", "note": "To mention something or to send someone to another place for help. Same ending, different meaning." },
+      { "word": "proffer", "note": "A rare, formal word meaning to offer something. Do not confuse it with prefer." }
+    ],
+    "members": [
+      {
+        "word": "prefer",
+        "pos": "verb",
+        "role": "base",
+        "def": "To like one thing or person more than another; to choose one thing rather than another.",
+        "bn": "বেশি পছন্দ করা, অগ্রাধিকার দেওয়া",
+        "ipa": "/prɪˈfɜːr/",
+        "say": "prih-FUR",
+        "ex": {
+          "everyday": "Do you prefer rice or bread with your curry?",
+          "professional": "Most of our clients prefer to be contacted by email.",
+          "speaking": "I prefer watching films at home because the cinema near me is always crowded.",
+          "writing": "Many employees now prefer flexible working hours to a higher salary."
+        },
+        "syn": ["like better", "favor", "would rather have", "choose"],
+        "ant": ["dislike", "reject"],
+        "col": ["prefer A to B", "prefer to do something", "prefer doing something", "would prefer", "much prefer", "prefer not to say"],
+        "grammar": "Patterns: prefer A TO B; prefer + -ing (general taste); prefer TO + verb; would prefer TO + verb (one occasion); prefer to do A RATHER THAN do B. Not used in continuous tenses.",
+        "mistakes": "Do not say \"I prefer tea than coffee\" or \"prefer tea more than coffee\". Say \"I prefer tea TO coffee\". Spelling: double r in preferred and preferring.",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "PRE-fer: you put one thing PRE (before) the others — it comes first for you.",
+        "formation": "From Latin praeferre: prae- (before) + ferre (to carry). The final r doubles before -ed and -ing because the stress is on -FER.",
+        "affixes": ["pre-"],
+        "forms": ["prefers", "preferred", "preferring"]
+      },
+      {
+        "word": "preference",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A greater liking for one thing than for another; the thing that you like more.",
+        "bn": "পছন্দ, অগ্রাধিকার",
+        "ipa": "/ˈprɛfərəns/",
+        "say": "PREF-er-uns",
+        "ex": {
+          "everyday": "We can eat at home or go out; I have no strong preference.",
+          "professional": "Please let us know your seating preference when you book.",
+          "speaking": "My personal preference is for quiet holidays in the countryside rather than busy cities.",
+          "writing": "Jobs should be given according to ability, without preference for any social group."
+        },
+        "syn": ["liking", "choice", "taste", "priority"],
+        "ant": ["dislike", "aversion"],
+        "col": ["personal preference", "have a preference for", "express a preference", "in order of preference", "give preference to", "customer preferences"],
+        "grammar": "Countable or uncountable noun. Patterns: a preference FOR something; in preference TO something; give preference TO someone.",
+        "mistakes": "Do not say \"a preference to tea\" — say \"a preference FOR tea\". Spelling: one r in the middle (preference), although \"preferred\" has two.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "The stress moves to the front: pre-FER (verb) but PREF-er-ence (noun), like re-FER → REF-er-ence.",
+        "formation": "prefer (verb) + -ence (noun ending) → preference. The r is not doubled because the stress moves to the first syllable.",
+        "affixes": ["pre-", "-ence"],
+        "forms": ["preferences"]
+      },
+      {
+        "word": "preferable",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Better or more suitable than another choice.",
+        "bn": "অধিকতর পছন্দনীয়, তুলনায় ভালো",
+        "ipa": "/ˈprɛfərəbəl/",
+        "say": "PREF-er-uh-bul",
+        "ex": {
+          "everyday": "A small flat near work is preferable to a big house far away.",
+          "professional": "A short phone call is preferable to a long chain of emails.",
+          "speaking": "For me, taking the train is preferable to flying because I can relax and enjoy the view.",
+          "writing": "Preventing illness through education is far preferable to treating it in hospitals."
+        },
+        "syn": ["better", "more suitable", "more desirable"],
+        "ant": ["worse", "less desirable"],
+        "col": ["preferable to", "far preferable", "infinitely preferable", "a preferable option", "it is preferable to"],
+        "grammar": "Adjective. Pattern: A is preferable TO B; It is preferable TO + verb. Make it stronger with far, much or infinitely — never with \"more\".",
+        "mistakes": "Do not say \"more preferable\" or \"preferable than\". Say \"preferable TO\". The stress is on the first syllable: PREF-er-uh-bul.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "preferABLE = ABLE to be preferred — the option most people would pick.",
+        "formation": "prefer (verb) + -able (can be) → preferable. Single r, because the stress is on the first syllable.",
+        "affixes": ["pre-", "-able"],
+        "forms": []
+      },
+      {
+        "word": "preferably",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "Used to say what would be best or what you would like most, if it is possible.",
+        "bn": "সম্ভব হলে, ... হলেই ভালো হয়",
+        "ipa": "/ˈprɛfərəbli/",
+        "say": "PREF-er-uh-blee",
+        "ex": {
+          "everyday": "Let's meet tomorrow, preferably before lunch.",
+          "professional": "We need an assistant, preferably someone with experience in sales.",
+          "speaking": "I would like to live near the sea one day, preferably in a small quiet town.",
+          "writing": "Children should learn a second language, preferably from the first years of primary school."
+        },
+        "syn": ["ideally", "if possible", "rather"],
+        "ant": [],
+        "col": ["preferably before", "preferably with", "preferably in writing", "preferably someone who", "preferably not"],
+        "grammar": "Adverb. Usually placed after a comma, before the detail you would like best: a room, preferably with a window.",
+        "mistakes": "Spelling: preferable → preferably (drop the e, add y). Do not use it to mean \"probably\" — \"He will preferably come\" is wrong.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Job adverts use it all the time: \"a graduate, PREFERABLY with two years of experience\".",
+        "formation": "preferable (adjective) → preferabl- + -y → preferably (adverb).",
+        "affixes": ["pre-", "-able", "-ly"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "flexible",
+    "base": "flexible",
+    "lists": ["awl", "oxford3000", "ielts", "business", "leadership", "everyday"],
+    "topics": ["employment", "education", "economy"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Flexible describes a thing that bends easily, or a person or plan that can change easily. Flexibility is this quality. Flexibly describes acting in a way that can change. Inflexible is the opposite of flexible.",
+    "root": { "form": "flectere (flex-)", "origin": "Latin", "meaning": "to bend" },
+    "usage": {
+      "basic": "My working hours can change easily when I need them to.",
+      "improved": "My working hours are flexible.",
+      "target": "flexible",
+      "why": "\"Flexible\" expresses \"able to change easily to suit new needs\" in one word. It is a key adjective for talking about modern work, study and personal qualities.",
+      "avoid": "Do not use \"flexible\" for something that is simply soft. \"This pillow is flexible\" is wrong — say \"soft\". Flexible means it bends without breaking, like a rubber pipe. And \"flexible price\" does not mean cheap; if you mean you can discuss it, say \"the price is negotiable\"."
+    },
+    "related": [
+      { "word": "adaptable", "note": "Able to change in order to deal with new situations. Usually describes people; flexible also describes plans, hours and materials." },
+      { "word": "versatile", "note": "Able to do many different things or be used in many ways: a versatile actor, a versatile tool." },
+      { "word": "rigid", "note": "The opposite idea: stiff, strict and impossible to bend or change." }
+    ],
+    "lookalikes": [
+      { "word": "feasible", "note": "Possible and practical to do. It sounds a little like flexible but has a different meaning." },
+      { "word": "flammable", "note": "Able to burn easily. Similar shape, no connection." }
+    ],
+    "members": [
+      {
+        "word": "flexible",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Able to bend easily without breaking; or able to change easily to suit new situations.",
+        "bn": "নমনীয়; পরিস্থিতি অনুযায়ী বদলাতে সক্ষম",
+        "ipa": "/ˈflɛksəbəl/",
+        "say": "FLEK-suh-bul",
+        "ex": {
+          "everyday": "Yoga keeps my body strong and flexible.",
+          "professional": "We offer flexible working hours to all full-time staff.",
+          "speaking": "I am quite flexible about food; I can eat almost anything when I travel.",
+          "writing": "A flexible education system allows students to learn at their own pace."
+        },
+        "syn": ["adaptable", "adjustable", "bendable", "open"],
+        "ant": ["inflexible", "rigid", "stiff", "fixed"],
+        "col": ["flexible working hours", "flexible schedule", "flexible approach", "be flexible about", "highly flexible", "flexible payment plan"],
+        "grammar": "Adjective. Used before a noun (a flexible plan) or after be (I can be flexible). Patterns: flexible ABOUT / ON something; flexible WITH someone.",
+        "mistakes": "Spelling ends in -ible, not -able: flexible. Do not say \"flexible timing job\" — say \"a job with flexible hours\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "FLEX your arm — it bends. A FLEXible person can \"bend\" their plans without breaking.",
+        "formation": "From Latin flex- (bent) + -ible (able to be) → flexible.",
+        "affixes": ["-ible"],
+        "forms": []
+      },
+      {
+        "word": "flexibility",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The ability to bend easily, or to change easily to suit new situations.",
+        "bn": "নমনীয়তা",
+        "ipa": "/ˌflɛksəˈbɪləti/",
+        "say": "flek-suh-BIL-uh-tee",
+        "ex": {
+          "everyday": "Swimming is great for improving your flexibility.",
+          "professional": "Remote work gives employees greater flexibility in planning their day.",
+          "speaking": "What I value most in my job is the flexibility to start late when I need to.",
+          "writing": "Online courses offer a degree of flexibility that traditional universities cannot match."
+        },
+        "syn": ["adaptability", "freedom", "suppleness"],
+        "ant": ["inflexibility", "rigidity"],
+        "col": ["greater flexibility", "offer flexibility", "flexibility in working hours", "the flexibility to", "a degree of flexibility", "show flexibility"],
+        "grammar": "Uncountable noun. Patterns: flexibility IN something; the flexibility TO + verb.",
+        "mistakes": "Do not say \"a flexibility\" or \"flexibilities\". Say \"more flexibility\" or \"greater flexibility\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "-ible → -ibility: flexible → flexibility, possible → possibility, responsible → responsibility.",
+        "formation": "flexible (adjective) → flexibil- + -ity (noun ending). The -le changes to -il-.",
+        "affixes": ["-ible", "-ity"],
+        "forms": []
+      },
+      {
+        "word": "flexibly",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that can change easily to suit different needs.",
+        "bn": "নমনীয়ভাবে",
+        "ipa": "/ˈflɛksəbli/",
+        "say": "FLEK-suh-blee",
+        "ex": {
+          "everyday": "The café staff work flexibly so that students can fit shifts around their classes.",
+          "professional": "Parents of young children may ask to work flexibly.",
+          "speaking": "I like studying online because I can plan my time flexibly around my job.",
+          "writing": "Companies that allow staff to work flexibly often report higher levels of job satisfaction."
+        },
+        "syn": ["adaptably", "freely"],
+        "ant": ["rigidly", "strictly"],
+        "col": ["work flexibly", "respond flexibly", "think flexibly", "apply the rules flexibly", "use time flexibly"],
+        "grammar": "Adverb of manner. Usually comes after the verb or its object: work flexibly, apply the rules flexibly.",
+        "mistakes": "Spelling: flexible → flexibly (drop the e, add y). Not \"flexiblely\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "Learn it with one verb: \"WORK FLEXIBLY\" — choosing when and where you work.",
+        "formation": "flexible (adjective) → flexibl- + -y → flexibly (adverb).",
+        "affixes": ["-ible", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "inflexible",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not willing or not able to change; (of a material) stiff and hard to bend.",
+        "bn": "অনমনীয়, কঠোর",
+        "ipa": "/ɪnˈflɛksəbəl/",
+        "say": "in-FLEK-suh-bul",
+        "ex": {
+          "everyday": "My old boss was so inflexible that he never let anyone leave five minutes early.",
+          "professional": "Inflexible contracts make it hard for small firms to react to changes in the market.",
+          "speaking": "I find it difficult to work with inflexible people who refuse to listen to new ideas.",
+          "writing": "An inflexible school timetable leaves little room for creativity or individual interests."
+        },
+        "syn": ["rigid", "stubborn", "fixed", "strict"],
+        "ant": ["flexible", "adaptable"],
+        "col": ["inflexible rules", "inflexible attitude", "inflexible system", "rigid and inflexible", "inflexible working hours"],
+        "grammar": "Adjective. Used before a noun (inflexible rules) or after be. Pattern: inflexible ABOUT / ON something.",
+        "mistakes": "Do not say \"unflexible\" or \"not flexibility\". The correct negative is \"inflexible\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "in + flexible: like a dry stick — try to bend it and it breaks.",
+        "formation": "in- (not) + flexible (adjective) → inflexible.",
+        "affixes": ["in-", "-ible"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "adapt",
+    "base": "adapt",
+    "lists": ["awl", "oxford3000", "ielts", "business", "science"],
+    "topics": ["environment", "globalization", "employment", "science", "culture"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Adapt is the action of changing in order to suit a new situation or purpose. Adaptation is the process of changing, or a film or play made from a book. Adaptable describes someone who can change easily, and adaptability is that quality. An adapter is a small device that makes two different things fit together.",
+    "root": { "form": "ad- + aptare", "origin": "Latin", "meaning": "to fit to (aptus = fitted, suitable)" },
+    "usage": {
+      "basic": "It took me a few months to get used to life in the new country and change my habits.",
+      "improved": "It took me a few months to adapt to life in the new country.",
+      "target": "adapt",
+      "why": "\"Adapt\" covers both \"get used to\" and \"change yourself to fit\". It is a compact, natural verb for talking about moving, new jobs, new technology and climate change.",
+      "avoid": "Do not use \"adapt\" for a small, quick setting change. \"I adapted the volume\" is wrong — say \"I adjusted the volume\". And never confuse it with \"adopt\": you adopt a child or a new policy (take it as your own); you adapt to a new situation (change to fit it)."
+    },
+    "related": [
+      { "word": "adjust", "note": "To make a small change so that something fits or works better: adjust a seat. For people, \"adjust to\" is very close to \"adapt to\"." },
+      { "word": "get used to", "note": "The everyday phrase for becoming comfortable with something new." },
+      { "word": "modify", "note": "To change something slightly to improve it. Formal; used for designs, plans and behavior." }
+    ],
+    "lookalikes": [
+      { "word": "adopt", "note": "To take something as your own: adopt a child, adopt a new method. One letter is different, and the meaning is completely different." },
+      { "word": "adept", "note": "Very skilled at doing something (adept at solving problems). An adjective, not a verb." }
+    ],
+    "members": [
+      {
+        "word": "adapt",
+        "pos": "verb",
+        "role": "base",
+        "def": "To change your behavior or ideas to suit a new situation; or to change something so that it can be used for a different purpose.",
+        "bn": "মানিয়ে নেওয়া, খাপ খাওয়ানো; (নতুন কাজে লাগাতে) বদলে নেওয়া",
+        "ipa": "/əˈdæpt/",
+        "say": "uh-DAPT",
+        "ex": {
+          "everyday": "Children usually adapt quickly to a new school.",
+          "professional": "We adapted the training materials for our overseas offices.",
+          "speaking": "When I moved to the city, I had to adapt to a much faster way of life.",
+          "writing": "Workers must be prepared to adapt to new technology throughout their careers."
+        },
+        "syn": ["adjust", "get used to", "modify", "alter"],
+        "ant": ["resist", "stay the same"],
+        "col": ["adapt to change", "adapt quickly", "adapt to a new environment", "adapt a novel for television", "adapt easily", "struggle to adapt"],
+        "grammar": "Without an object: adapt TO something (adapt to change). With an object: adapt something FOR / TO a purpose (adapt a book for the screen). Also: adapt yourself to.",
+        "mistakes": "Do not say \"adapt with the weather\" — say \"adapt TO the weather\". Do not write \"adopt to a new place\" — that is a different verb.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "adApt = chAnge to fit (A for alter). adOpt = take as your Own (O for own).",
+        "formation": "From Latin adaptare: ad- (to) + aptare (to fit). Add -ation for the noun and -able for the adjective.",
+        "affixes": ["ad-"],
+        "forms": ["adapts", "adapted", "adapting"]
+      },
+      {
+        "word": "adaptation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The process of changing to suit a new situation; or a film, play or TV show that is made from a book.",
+        "bn": "অভিযোজন, খাপ খাইয়ে নেওয়া; (বই থেকে তৈরি চলচ্চিত্র বা নাটকের) রূপান্তর",
+        "ipa": "/ˌædæpˈteɪʃən/",
+        "say": "ad-ap-TAY-shun",
+        "ex": {
+          "everyday": "The film adaptation was good, but I still liked the book better.",
+          "professional": "The adaptation of our product for the Asian market took almost a year.",
+          "speaking": "I recently watched a television adaptation of a famous Bengali novel, and I really enjoyed it.",
+          "writing": "Adaptation to climate change will require major investment in flood defenses and farming methods."
+        },
+        "syn": ["adjustment", "modification", "version"],
+        "ant": [],
+        "col": ["film adaptation", "adaptation to climate change", "screen adaptation", "adaptation of a novel", "climate adaptation", "a period of adaptation"],
+        "grammar": "Uncountable for the process (adaptation TO a new environment); countable for a film or play (an adaptation OF a novel).",
+        "mistakes": "Do not write \"adaption\" in formal English — the standard noun is \"adaptation\". Do not confuse it with \"adoption\" (taking a child or an idea as your own).",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Two meanings, one idea — change to fit: animals show ADAPTATION to the desert; a film is an ADAPTATION of a book.",
+        "formation": "adapt (verb) + -ation (noun ending) → adaptation.",
+        "affixes": ["ad-", "-ation"],
+        "forms": ["adaptations"]
+      },
+      {
+        "word": "adaptable",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Able to change easily in order to deal with new or different situations.",
+        "bn": "সহজে মানিয়ে নিতে পারে এমন",
+        "ipa": "/əˈdæptəbəl/",
+        "say": "uh-DAP-tuh-bul",
+        "ex": {
+          "everyday": "Cats are very adaptable animals; ours felt at home in the new flat within a day.",
+          "professional": "We are looking for adaptable people who enjoy learning new systems.",
+          "speaking": "I would say I am adaptable, because I have lived in three different cities and settled in quickly each time.",
+          "writing": "In a rapidly changing job market, adaptable workers are more likely to remain employed."
+        },
+        "syn": ["flexible", "versatile", "adjustable"],
+        "ant": ["inflexible", "rigid"],
+        "col": ["highly adaptable", "adaptable to change", "an adaptable person", "adaptable workforce", "flexible and adaptable"],
+        "grammar": "Adjective for people, animals, plans and tools. Pattern: adaptable TO something.",
+        "mistakes": "Do not confuse \"adaptable\" (able to change) with \"adoptable\" (able to be adopted). Say \"adaptable TO new conditions\", not \"adaptable with\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "adapt + ABLE = ABLE to adapt. A great word to describe yourself in a job interview.",
+        "formation": "adapt (verb) + -able (can do / can be) → adaptable.",
+        "affixes": ["ad-", "-able"],
+        "forms": []
+      },
+      {
+        "word": "adaptability",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The ability to change easily to suit new situations.",
+        "bn": "মানিয়ে নেওয়ার ক্ষমতা, অভিযোজন ক্ষমতা",
+        "ipa": "/əˌdæptəˈbɪləti/",
+        "say": "uh-dap-tuh-BIL-uh-tee",
+        "ex": {
+          "everyday": "Moving house three times in two years really tested our adaptability.",
+          "professional": "Adaptability is one of the main qualities we look for in new managers.",
+          "speaking": "I think adaptability is my strongest skill, since I can work well with almost any team.",
+          "writing": "Schools should develop students' adaptability rather than train them for a single profession."
+        },
+        "syn": ["flexibility", "versatility"],
+        "ant": ["inflexibility", "rigidity"],
+        "col": ["show adaptability", "require adaptability", "adaptability to change", "flexibility and adaptability", "develop adaptability"],
+        "grammar": "Uncountable noun. Pattern: adaptability TO something.",
+        "mistakes": "Do not say \"an adaptability\" or \"adaptabilities\". It is uncountable: \"She showed great adaptability.\"",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "adaptable → adaptaBILity, exactly like able → ability.",
+        "formation": "adaptable (adjective) → adaptabil- + -ity (noun ending). The -le changes to -il-.",
+        "affixes": ["ad-", "-able", "-ity"],
+        "forms": []
+      },
+      {
+        "word": "adapter",
+        "alt": ["adaptor"],
+        "pos": "noun",
+        "role": "derived",
+        "def": "A small device that connects two pieces of equipment, or lets a plug fit a different kind of socket.",
+        "bn": "অ্যাডাপ্টার (ভিন্ন ধরনের প্লাগ বা যন্ত্র সংযোগ করার ছোট যন্ত্রাংশ)",
+        "ipa": "/əˈdæptər/",
+        "say": "uh-DAP-ter",
+        "ex": {
+          "everyday": "I forgot my travel adapter, so I could not charge my phone at the hotel.",
+          "professional": "You will need an adapter to connect the laptop to the projector.",
+          "speaking": "Whenever I go abroad, the first thing I pack is a universal adapter for my devices.",
+          "writing": "Requiring one standard charger for all phones would reduce the number of adapters thrown away each year."
+        },
+        "syn": ["connector", "converter"],
+        "ant": [],
+        "col": ["travel adapter", "power adapter", "plug adapter", "universal adapter", "USB adapter"],
+        "grammar": "Countable noun. Usually has a word before it that shows its type: a power adapter, a travel adapter.",
+        "mistakes": "Do not call a charger an \"adapter\" in every case: an adapter only makes two things fit; a charger sends power to a battery. Both spellings, adapter and adaptor, are accepted.",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "An ADAPTER helps your plug ADAPT to a foreign socket — the plug \"changes to fit\".",
+        "formation": "adapt (verb) + -er (a thing that does the action) → adapter. Also spelled adaptor.",
+        "affixes": ["ad-", "-er"],
+        "forms": ["adapters"]
+      }
+    ]
+  },
+  {
+    "id": "solve",
+    "base": "solve",
+    "lists": ["essential", "oxford3000", "ielts", "business", "everyday"],
+    "topics": ["education", "science", "technology", "government"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Solve is the action of finding the answer to a problem. A solution is the answer or the way of dealing with the problem. Solvable describes a problem that can be solved. Unsolved describes a problem or mystery that nobody has solved yet.",
+    "root": { "form": "solvere", "origin": "Latin", "meaning": "to loosen, to untie" },
+    "usage": {
+      "basic": "The government needs to find a good answer to the housing problem.",
+      "improved": "The government needs to find a solution to the housing problem.",
+      "target": "solution",
+      "why": "\"Solution\" is the natural partner of \"problem\". \"Answer\" fits questions; \"solution\" fits problems, and it lets you add useful adjectives: a practical solution, a long-term solution.",
+      "avoid": "You solve a problem, a puzzle, a crime or an equation — not a question or a topic. \"Solve the question\" should be \"answer the question\", and \"solve pollution\" should be \"solve the problem of pollution\" or \"reduce pollution\". Also, \"solve my doubt\" is not natural English — say \"clear up my doubt\"."
+    },
+    "related": [
+      { "word": "resolve", "note": "To end a disagreement or a difficulty, often by discussion: resolve a conflict, resolve a complaint. More formal than solve." },
+      { "word": "tackle", "note": "To start dealing with a difficult problem in a determined way. Tackling a problem does not mean it is solved yet." },
+      { "word": "fix", "note": "An informal word for repairing something or putting a problem right." }
+    ],
+    "lookalikes": [
+      { "word": "dissolve", "note": "To mix a solid into a liquid until it disappears (sugar dissolves in tea), or to formally end a group. Same root, different meaning." },
+      { "word": "solvent", "note": "Having enough money to pay your debts; also a liquid that dissolves other things. It does not mean \"a person who solves\"." }
+    ],
+    "members": [
+      {
+        "word": "solve",
+        "pos": "verb",
+        "role": "base",
+        "def": "To find the answer to a problem, or a way of dealing with a difficulty.",
+        "bn": "সমাধান করা",
+        "ipa": "/sɑːlv/",
+        "say": "SOLV",
+        "ex": {
+          "everyday": "My son solved the puzzle in less than five minutes.",
+          "professional": "Restarting the server solved the problem immediately.",
+          "speaking": "I enjoy solving practical problems, such as fixing things around the house.",
+          "writing": "Building more roads will not solve the problem of traffic congestion in the long term."
+        },
+        "syn": ["resolve", "work out", "fix", "figure out"],
+        "ant": ["cause", "create"],
+        "col": ["solve a problem", "solve a puzzle", "solve a crime", "solve a mystery", "solve an equation", "problem-solving skills"],
+        "grammar": "Transitive verb: solve + noun (solve a problem). No preposition after it. The object is a problem, puzzle, crime, mystery or equation.",
+        "mistakes": "Do not say \"solve the question\" — say \"answer the question\". Do not say \"solve about the problem\" or \"give solve\". Say \"solve the problem\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "The root means \"to untie\": to SOLVE a problem is to untie a knot.",
+        "formation": "From Latin solvere (to loosen). The noun changes -ve to -ution: solve → solution.",
+        "affixes": [],
+        "forms": ["solves", "solved", "solving"]
+      },
+      {
+        "word": "solution",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A way of dealing with a problem, or the answer to a puzzle; in science, a liquid with something mixed completely into it.",
+        "bn": "সমাধান; (রসায়নে) দ্রবণ",
+        "ipa": "/səˈluːʃən/",
+        "say": "suh-LOO-shun",
+        "ex": {
+          "everyday": "The simplest solution is to leave home ten minutes earlier.",
+          "professional": "We offer software solutions for small and medium-sized businesses.",
+          "speaking": "I think the best solution to the noise problem in my area would be stricter rules for construction sites.",
+          "writing": "There is no single solution to climate change; a combination of measures is required."
+        },
+        "syn": ["answer", "remedy", "fix", "way out"],
+        "ant": ["problem", "cause"],
+        "col": ["find a solution", "a solution to the problem", "practical solution", "long-term solution", "come up with a solution", "effective solution"],
+        "grammar": "Countable noun. Pattern: a solution TO a problem (not \"of\" or \"for\" in careful English). Verbs: find, offer, propose, come up with a solution.",
+        "mistakes": "Do not say \"the solution of this problem\". Say \"the solution TO this problem\". Do not say \"give a solution\" in essays — say \"offer\" or \"propose a solution\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "IELTS \"problem and SOLUTION\" essays: every problem paragraph needs a solution paragraph.",
+        "formation": "solve (verb) → solu- + -tion (noun ending). The v changes to u, as in Latin solutio.",
+        "affixes": ["-tion"],
+        "forms": ["solutions"]
+      },
+      {
+        "word": "solvable",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Able to be solved.",
+        "bn": "সমাধানযোগ্য",
+        "ipa": "/ˈsɑːlvəbəl/",
+        "say": "SOL-vuh-bul",
+        "ex": {
+          "everyday": "Don't panic; a flat tire is a solvable problem.",
+          "professional": "The delay is annoying, but it is solvable if we add one more person to the team.",
+          "speaking": "I believe most arguments between friends are solvable if both people listen carefully.",
+          "writing": "World hunger is a solvable problem, since the planet already produces enough food for everyone."
+        },
+        "syn": ["fixable", "manageable", "answerable"],
+        "ant": ["unsolvable", "impossible"],
+        "col": ["a solvable problem", "easily solvable", "perfectly solvable", "solvable issue"],
+        "grammar": "Adjective. Used before a noun (a solvable problem) or after be (The problem is solvable).",
+        "mistakes": "Do not confuse it with \"soluble\", which mainly means able to dissolve in a liquid (soluble in water). For problems, \"solvable\" is the clear modern choice.",
+        "cefr": null,
+        "freq": "low",
+        "memory": "solve + ABLE = ABLE to be solved.",
+        "formation": "solve (verb) → solv- + -able (can be) → solvable. The final e is dropped.",
+        "affixes": ["-able"],
+        "forms": []
+      },
+      {
+        "word": "unsolved",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not yet solved or explained.",
+        "bn": "অমীমাংসিত, সমাধান হয়নি এমন",
+        "ipa": "/ʌnˈsɑːlvd/",
+        "say": "un-SOLVD",
+        "ex": {
+          "everyday": "What happened to the missing ship is still an unsolved mystery.",
+          "professional": "We cannot close the project while two technical issues remain unsolved.",
+          "speaking": "I love documentaries about unsolved crimes because I try to guess what really happened.",
+          "writing": "Despite decades of aid, the problem of rural poverty remains largely unsolved."
+        },
+        "syn": ["unresolved", "unanswered", "unexplained", "open"],
+        "ant": ["solved", "resolved"],
+        "col": ["unsolved mystery", "unsolved crime", "unsolved problem", "remain unsolved", "unsolved case", "still unsolved"],
+        "grammar": "Adjective. Used before a noun (an unsolved case) or after remain / be / go (The crime went unsolved).",
+        "mistakes": "Do not say \"not solved problem\" or \"unsolving problem\". Say \"an unsolved problem\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "TV shows about \"UNSOLVED mysteries\": the knot has still not been untied.",
+        "formation": "un- (not) + solved (past participle of solve) → unsolved.",
+        "affixes": ["un-", "-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "consequence",
+    "base": "consequence",
+    "lists": ["awl", "oxford3000", "ielts"],
+    "topics": ["environment", "crime", "society", "government", "healthcare"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "A consequence is a result of an action, usually a bad one. Consequently is the linking adverb that introduces the result (= as a result). Consequent is the formal adjective for something that happens as a result.",
+    "root": { "form": "con- + sequi", "origin": "Latin", "meaning": "to follow closely" },
+    "usage": {
+      "basic": "If people keep cutting down forests, very bad things will happen later.",
+      "improved": "If people keep cutting down forests, there will be serious consequences.",
+      "target": "consequences",
+      "why": "\"Consequences\" names the results that follow from an action and suggests that they are important and probably negative. It turns a vague phrase like \"bad things\" into exact, academic language.",
+      "avoid": "Do not use \"consequence\" for a happy result. \"The consequence of my hard work was a promotion\" sounds odd — say \"result\". And \"consequently\" is formal: in a chat with friends say \"so\", not \"Consequently, I missed the bus\"."
+    },
+    "related": [
+      { "word": "result", "note": "The neutral word for what happens because of something — good or bad." },
+      { "word": "effect", "note": "A change that one thing causes in another: the effects of smoking on health." },
+      { "word": "outcome", "note": "The final result of a process, meeting or event, especially when it was uncertain before." }
+    ],
+    "lookalikes": [
+      { "word": "subsequent", "note": "Happening later, after something else — but not necessarily caused by it. Consequent = caused by; subsequent = simply after." },
+      { "word": "consecutive", "note": "Following one after another without a break: three consecutive days." },
+      { "word": "sequence", "note": "The order in which things happen or are arranged. Same root (to follow), different family." }
+    ],
+    "members": [
+      {
+        "word": "consequence",
+        "pos": "noun",
+        "role": "base",
+        "def": "Something that happens as a result of an action or situation, especially something bad.",
+        "bn": "পরিণতি, পরিণাম, ফল",
+        "ipa": "/ˈkɑːnsəkwɛns/",
+        "say": "KON-suh-kwens",
+        "ex": {
+          "everyday": "If you stay up all night, you will have to face the consequences tomorrow.",
+          "professional": "Missing this deadline could have serious financial consequences for the company.",
+          "speaking": "I once left my assignment until the last night, and as a consequence I got a very low mark.",
+          "writing": "Rising sea levels will have devastating consequences for millions of people living on the coast."
+        },
+        "syn": ["result", "outcome", "effect", "repercussion"],
+        "ant": ["cause", "reason", "source"],
+        "col": ["serious consequences", "face the consequences", "as a consequence", "have consequences for", "long-term consequences", "unintended consequences"],
+        "grammar": "Countable noun, usually plural. Patterns: the consequences OF an action; consequences FOR people; as a consequence (OF something); in consequence (formal).",
+        "mistakes": "Do not say \"consequences on people\" — say \"consequences FOR people\" (but \"effects ON people\"). Do not say \"as a consequent\" — say \"as a consequence\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "con-SEQUENCE: a consequence is the next step in the SEQUENCE — it follows your action.",
+        "formation": "From Latin consequentia: con- (with) + sequi (to follow) + -ence (noun ending).",
+        "affixes": ["con-", "-ence"],
+        "forms": ["consequences"]
+      },
+      {
+        "word": "consequently",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "As a result; because of that.",
+        "bn": "ফলে, ফলস্বরূপ",
+        "ipa": "/ˈkɑːnsəkwɛntli/",
+        "say": "KON-suh-kwent-lee",
+        "ex": {
+          "everyday": "The bridge was closed, and consequently we arrived two hours late.",
+          "professional": "Demand fell sharply; consequently, we reduced production in March.",
+          "speaking": "I grew up near the sea and consequently I have always loved swimming.",
+          "writing": "Many rural schools lack trained teachers. Consequently, students there achieve lower exam results."
+        },
+        "syn": ["as a result", "therefore", "thus", "hence"],
+        "ant": [],
+        "col": ["and consequently", "consequently, ...", "consequently lead to", "consequently suffer"],
+        "grammar": "Linking adverb. Usually begins a new sentence followed by a comma, or comes after a semicolon or \"and\". It does not join two clauses by itself with only a comma.",
+        "mistakes": "Do not write \"It rained, consequently we stayed home\" with only a comma. Write \"It rained. Consequently, we stayed home\" or \"It rained; consequently, we stayed home\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "In essays, upgrade \"so\" to CONSEQUENTLY: cause first, full stop, \"Consequently,\" + result.",
+        "formation": "consequent (adjective) + -ly → consequently (adverb).",
+        "affixes": ["con-", "-ent", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "consequent",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Happening as a result of something (a formal word).",
+        "bn": "ফলস্বরূপ ঘটা, পরিণামজনিত",
+        "ipa": "/ˈkɑːnsəkwənt/",
+        "say": "KON-suh-kwunt",
+        "ex": {
+          "everyday": "The heavy rain and the consequent flooding kept everyone at home for two days.",
+          "professional": "The supplier's failure and the consequent delay cost us two major contracts.",
+          "speaking": "I remember the power cut last summer and the consequent chaos on the roads in my city.",
+          "writing": "The closure of factories and the consequent rise in unemployment damaged the whole region."
+        },
+        "syn": ["resulting", "resultant", "ensuing", "following"],
+        "ant": ["preceding", "causal"],
+        "col": ["the consequent rise in", "the consequent loss of", "consequent delay", "consequent increase", "consequent on / upon"],
+        "grammar": "Formal adjective used before a noun, typically in the pattern \"X and the consequent Y\". Also: consequent ON / UPON something (very formal).",
+        "mistakes": "Do not confuse it with \"consistent\" (always the same) or \"subsequent\" (later in time). In everyday English say \"resulting\": \"the resulting delay\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "Learn the frame: \"[cause] and the CONSEQUENT [result]\" — the rain and the consequent flooding.",
+        "formation": "From Latin consequent- (following closely): con- + sequi + -ent (adjective ending).",
+        "affixes": ["con-", "-ent"],
+        "forms": []
+      }
+    ]
+  }
+]

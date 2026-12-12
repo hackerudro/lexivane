@@ -1,0 +1,934 @@
+[
+ {
+  "id": "tax",
+  "base": "tax",
+  "lists": [
+   "oxford3000",
+   "business",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "economy",
+   "government"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Tax (noun) is money that people and companies must pay to the government. Tax (verb) is the action of making them pay it. Taxation is the system or act of taxing. A taxpayer is a person who pays tax. Taxable describes income or goods on which tax must be paid.",
+  "root": {
+   "form": "taxare",
+   "origin": "Latin",
+   "meaning": "to judge the value of something, to charge"
+  },
+  "usage": {
+   "basic": "The government should make people pay extra money when they buy sugary drinks.",
+   "improved": "The government should tax sugary drinks.",
+   "target": "tax",
+   "why": "The verb \"tax\" replaces \"make people pay extra money when they buy\". It is direct and is the normal word in essays about public policy.",
+   "avoid": "Only a government collects tax. Do not say \"The bank took a tax for the transfer\" — a bank or a shop takes a \"fee\" or a \"charge\"."
+  },
+  "related": [
+   {
+    "word": "tariff",
+    "note": "A tax on goods that come into or leave a country."
+   },
+   {
+    "word": "fee",
+    "note": "Money you pay for a service. A fee goes to a company or school; a tax goes to the government."
+   },
+   {
+    "word": "revenue",
+    "note": "The money that a government receives from taxes, or that a company receives from sales."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "taxing",
+    "note": "As an adjective it means very tiring or difficult (a taxing job). It is not about paying money."
+   },
+   {
+    "word": "taxi",
+    "note": "A car with a driver that you pay to take you somewhere. The spelling is close, but there is no connection in modern use."
+   }
+  ],
+  "members": [
+   {
+    "word": "tax",
+    "pos": "noun",
+    "role": "base",
+    "def": "Money that people and businesses must pay to the government.",
+    "bn": "কর, ট্যাক্স",
+    "ipa": "/tæks/",
+    "say": "TAKS",
+    "ex": {
+     "everyday": "The price on the menu does not include tax.",
+     "professional": "The company paid over two million dollars in tax last year.",
+     "speaking": "I don't mind paying tax as long as the money is spent on schools and hospitals.",
+     "writing": "A higher tax on tobacco would discourage young people from smoking."
+    },
+    "syn": [
+     "duty",
+     "levy"
+    ],
+    "ant": [
+     "subsidy"
+    ],
+    "col": [
+     "pay tax",
+     "income tax",
+     "tax on fuel",
+     "raise taxes",
+     "tax cut",
+     "before tax",
+     "tax rate"
+    ],
+    "grammar": "Countable or uncountable. Patterns: a tax ON something (a tax on sugar); pay tax ON your income; pay 500 dollars IN tax.",
+    "mistakes": "Use on: not \"a tax for cigarettes\" but \"a tax on cigarettes\". Say \"pay tax\", not \"give tax\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "TAX and TAKES sound close: tax is what the government TAKES from your income.",
+    "formation": "A base word, from Latin taxare (to charge). The noun and the verb have the same form.",
+    "affixes": [],
+    "forms": [
+     "taxes"
+    ]
+   },
+   {
+    "word": "tax",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make people or companies pay money to the government on what they earn or buy.",
+    "bn": "কর আরোপ করা",
+    "ipa": "/tæks/",
+    "say": "TAKS",
+    "ex": {
+     "everyday": "In some countries, plastic bags are taxed to reduce waste.",
+     "professional": "Profits earned abroad are taxed at a lower rate.",
+     "speaking": "I think the government should tax luxury cars more heavily.",
+     "writing": "Governments should tax polluting industries and use the money to clean the environment."
+    },
+    "syn": [
+     "charge",
+     "levy a tax on"
+    ],
+    "ant": [
+     "exempt",
+     "subsidize"
+    ],
+    "col": [
+     "tax income",
+     "heavily taxed",
+     "tax the rich",
+     "tax imports",
+     "tax at a rate of"
+    ],
+    "grammar": "Transitive verb: tax + people, income or goods. Very often passive: Income is taxed AT 20 percent.",
+    "mistakes": "No preposition after the verb: not \"tax on sugary drinks\" (as a verb) but \"tax sugary drinks\". \"A tax on\" is the noun pattern.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Noun: a tax ON sugar. Verb: tax sugar. The verb goes straight to its object.",
+    "formation": "The same form as the noun tax; no ending is added.",
+    "affixes": [],
+    "forms": [
+     "taxes",
+     "taxed",
+     "taxing"
+    ]
+   },
+   {
+    "word": "taxation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The system by which a government collects taxes, or the act of taxing.",
+    "bn": "করব্যবস্থা, কর আরোপ",
+    "ipa": "/tækˈseɪʃən/",
+    "say": "tak-SAY-shun",
+    "ex": {
+     "everyday": "The news program explained the new rules on taxation in simple words.",
+     "professional": "Our accountant gave a short talk on changes in business taxation.",
+     "speaking": "I believe fair taxation is the best way to pay for public services.",
+     "writing": "Higher taxation of the wealthy could reduce the gap between rich and poor."
+    },
+    "syn": [
+     "taxes",
+     "levying"
+    ],
+    "ant": [],
+    "col": [
+     "direct taxation",
+     "level of taxation",
+     "system of taxation",
+     "fair taxation",
+     "taxation policy",
+     "double taxation"
+    ],
+    "grammar": "Uncountable and formal. Pattern: the taxation OF income / companies. In everyday speech people usually just say tax or taxes.",
+    "mistakes": "Do not use it for one payment: not \"I paid my taxation\" but \"I paid my taxes\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ation makes a formal noun from a verb: inform → information, tax → taxation.",
+    "formation": "tax (verb) + -ation → taxation (noun).",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": []
+   },
+   {
+    "word": "taxpayer",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who pays tax to the government.",
+    "bn": "করদাতা",
+    "ipa": "/ˈtækspeɪər/",
+    "say": "TAKS-pay-er",
+    "ex": {
+     "everyday": "As a taxpayer, I want the roads in my area to be repaired.",
+     "professional": "Every taxpayer must send in the form before the end of March.",
+     "speaking": "I became a taxpayer two years ago when I got my first full-time job.",
+     "writing": "Expensive sports events are often paid for by ordinary taxpayers rather than private companies."
+    },
+    "syn": [
+     "citizen",
+     "contributor"
+    ],
+    "ant": [],
+    "col": [
+     "taxpayers' money",
+     "ordinary taxpayers",
+     "cost to the taxpayer",
+     "burden on taxpayers",
+     "at the taxpayer's expense"
+    ],
+    "grammar": "Countable noun, written as one word. \"The taxpayer\" (singular) can mean all the people who pay tax: a cost to the taxpayer.",
+    "mistakes": "Write it as one word: taxpayer, not \"tax payer\" or \"tax-payer\". Say \"taxpayers' money\" for public money.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "tax + payer: the one who PAYS the TAX.",
+    "formation": "tax (noun) + payer (pay + -er) → taxpayer, a compound noun.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "taxpayers"
+    ]
+   },
+   {
+    "word": "taxable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "On which you must pay tax.",
+    "bn": "করযোগ্য",
+    "ipa": "/ˈtæksəbəl/",
+    "say": "TAK-suh-bul",
+    "ex": {
+     "everyday": "I was surprised to learn that prize money is taxable.",
+     "professional": "Bonuses are treated as taxable income.",
+     "speaking": "My scholarship was not taxable, which helped me a great deal as a student.",
+     "writing": "If all forms of income were taxable, governments could afford better public services."
+    },
+    "syn": [
+     "subject to tax"
+    ],
+    "ant": [
+     "tax-free",
+     "tax-exempt"
+    ],
+    "col": [
+     "taxable income",
+     "taxable profit",
+     "taxable benefits",
+     "fully taxable",
+     "taxable amount"
+    ],
+    "grammar": "Adjective. Before a noun (taxable income) or after be (The interest is taxable). It describes money or goods, not people.",
+    "mistakes": "Not \"a taxable person\" in general English; say \"a person who has to pay tax\" or \"a taxpayer\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "tax + able = ABLE to be TAXed.",
+    "formation": "tax (verb) + -able → taxable (adjective).",
+    "affixes": [
+     "-able"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "trade",
+  "base": "trade",
+  "lists": [
+   "oxford3000",
+   "business",
+   "ielts"
+  ],
+  "topics": [
+   "economy",
+   "globalization"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Trade (noun) is the activity of buying and selling goods and services, especially between countries. Trade (verb) is the action of buying and selling, or of exchanging one thing for another. A trader is a person who does this. Trading is the activity itself, especially on a market.",
+  "usage": {
+   "basic": "Buying and selling between the two countries has grown quickly.",
+   "improved": "Trade between the two countries has grown quickly.",
+   "target": "trade",
+   "why": "\"Trade\" is the one exact noun for buying and selling between countries or companies. It is essential in essays about the economy and globalization.",
+   "avoid": "Do not use \"trade\" for your own small shopping. \"I did some trade at the supermarket\" is wrong — say \"I did some shopping\"."
+  },
+  "related": [
+   {
+    "word": "commerce",
+    "note": "A formal word for the buying and selling of goods, especially on a large scale."
+   },
+   {
+    "word": "exchange",
+    "note": "To give one thing and get another. Trade can also mean a simple exchange."
+   },
+   {
+    "word": "deal",
+    "note": "An agreement in business: a trade deal between two countries."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "tradition",
+    "note": "A custom passed from parents to children. It begins with the same letters but is not connected with trade."
+   },
+   {
+    "word": "tread",
+    "note": "To step or walk on something. The same letters in a different order."
+   }
+  ],
+  "members": [
+   {
+    "word": "trade",
+    "pos": "noun",
+    "role": "base",
+    "def": "The activity of buying and selling goods and services, especially between countries.",
+    "bn": "বাণিজ্য, ব্যবসা",
+    "ipa": "/treɪd/",
+    "say": "TRAYD",
+    "ex": {
+     "everyday": "The old market was once the center of the spice trade.",
+     "professional": "Trade with neighboring countries makes up half of our revenue.",
+     "speaking": "My hometown grew rich from the tea trade many years ago.",
+     "writing": "International trade creates jobs, but it can also harm small local producers."
+    },
+    "syn": [
+     "commerce",
+     "business",
+     "dealing"
+    ],
+    "ant": [],
+    "col": [
+     "international trade",
+     "free trade",
+     "trade agreement",
+     "trade deficit",
+     "trade between countries",
+     "fair trade"
+    ],
+    "grammar": "Usually uncountable: trade BETWEEN countries; trade WITH a country; trade IN a product (the trade in oil). Countable when it means a skilled job (learn a trade) or a single exchange.",
+    "mistakes": "Not \"a trade\" or \"trades\" for the general activity: say \"international trade\". Use in for the product: \"the trade in gold\", not \"the trade of gold\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "A TRADE is a path of goods: goods go one way and money comes back the other way.",
+    "formation": "A base word. The noun and the verb have the same form; trade + -er → trader.",
+    "affixes": [],
+    "forms": [
+     "trades"
+    ]
+   },
+   {
+    "word": "trade",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To buy and sell goods or services; to give one thing and get another in return.",
+    "bn": "বাণিজ্য করা, কেনাবেচা করা; বিনিময় করা",
+    "ipa": "/treɪd/",
+    "say": "TRAYD",
+    "ex": {
+     "everyday": "I traded my sandwich for my friend's noodles at lunch.",
+     "professional": "The company trades in more than forty countries.",
+     "speaking": "As a child, I used to trade stickers with my classmates.",
+     "writing": "Countries that trade freely with one another are less likely to go to war."
+    },
+    "syn": [
+     "deal",
+     "exchange",
+     "swap"
+    ],
+    "ant": [],
+    "col": [
+     "trade with",
+     "trade in goods",
+     "trade freely",
+     "trade something for",
+     "trade shares"
+    ],
+    "grammar": "Intransitive: trade WITH a country; trade IN a product. Transitive: trade something FOR something else (exchange). Regular verb.",
+    "mistakes": "Not \"trade to China\" but \"trade with China\". When you exchange, use for: \"trade my bike for a guitar\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Trade WITH a partner, trade IN a product, trade one thing FOR another.",
+    "formation": "The same form as the noun trade; no ending is added.",
+    "affixes": [],
+    "forms": [
+     "trades",
+     "traded",
+     "trading"
+    ]
+   },
+   {
+    "word": "trader",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who buys and sells things as a job.",
+    "bn": "ব্যবসায়ী, বণিক",
+    "ipa": "/ˈtreɪdər/",
+    "say": "TRAY-der",
+    "ex": {
+     "everyday": "The market traders start setting up their stalls at five in the morning.",
+     "professional": "She works as a currency trader for a large bank.",
+     "speaking": "My grandfather was a rice trader, and he taught me a lot about business.",
+     "writing": "Small traders often struggle to compete with large supermarket chains."
+    },
+    "syn": [
+     "dealer",
+     "merchant",
+     "seller"
+    ],
+    "ant": [],
+    "col": [
+     "market trader",
+     "street trader",
+     "small trader",
+     "currency trader",
+     "local traders"
+    ],
+    "grammar": "Countable noun. It often has a word before it showing the place or the product: a market trader, a grain trader.",
+    "mistakes": "A trader buys and sells; a tradesman (or tradesperson) is a skilled worker such as a plumber. Do not mix them up.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-er is the one who does it: the tradER trades.",
+    "formation": "trade (verb) + -er → trader. Only -r is added because trade already ends in e.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "traders"
+    ]
+   },
+   {
+    "word": "trading",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The activity of buying and selling goods, shares or money.",
+    "bn": "কেনাবেচা, লেনদেন",
+    "ipa": "/ˈtreɪdɪŋ/",
+    "say": "TRAY-ding",
+    "ex": {
+     "everyday": "Sunday trading is not allowed in some towns.",
+     "professional": "Trading was slow this morning because of the holiday.",
+     "speaking": "A friend of mine tried online trading, but he found it very stressful.",
+     "writing": "Longer trading hours are convenient for shoppers but hard on shop workers."
+    },
+    "syn": [
+     "dealing",
+     "buying and selling"
+    ],
+    "ant": [],
+    "col": [
+     "trading partner",
+     "trading hours",
+     "online trading",
+     "trading company",
+     "trading day",
+     "heavy trading"
+    ],
+    "grammar": "Uncountable noun. Very often used before another noun: trading partner, trading hours.",
+    "mistakes": "Use trade for the general idea between countries (international trade) and trading for the daily activity (trading hours, share trading).",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "trade + -ing = trade in action, hour by hour and day by day.",
+    "formation": "trade (verb) → trad- + -ing → trading (noun). The final e is dropped.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "labor",
+  "base": "labor",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "employment",
+   "economy",
+   "globalization"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Labor is work, especially hard physical work, and also all the workers of a country or industry. A laborer is a person who does hard physical work. Laborious describes a task that needs a lot of time and effort.",
+  "root": {
+   "form": "labor",
+   "origin": "Latin",
+   "meaning": "work, effort, hardship"
+  },
+  "usage": {
+   "basic": "Factories move to poorer countries because workers there cost less.",
+   "improved": "Factories move to poorer countries because labor is cheaper there.",
+   "target": "labor",
+   "why": "\"Labor\" is the economic term for workers and their work seen as a cost or a resource. It makes the sentence sound like an analysis, not a chat.",
+   "avoid": "Do not use \"labor\" for ordinary tasks or for one person. \"I did some labor on my report\" is wrong — say \"I did some work on my report\". A person is \"a laborer\" or \"a worker\", not \"a labor\"."
+  },
+  "related": [
+   {
+    "word": "workforce",
+    "note": "All the people who work in a company or a country."
+   },
+   {
+    "word": "employment",
+    "note": "The state of having a paid job, or the number of people who have jobs."
+   },
+   {
+    "word": "toil",
+    "note": "A literary word for long, hard, tiring work."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "laboratory",
+    "note": "A room for scientific work. It grew from the same Latin root, but today it has its own separate meaning."
+   },
+   {
+    "word": "collaborate",
+    "note": "To work together with someone. You can see \"labor\" inside it, but it belongs to another family."
+   },
+   {
+    "word": "elaborate",
+    "note": "Having many careful details (an elaborate plan). It is not about workers."
+   }
+  ],
+  "members": [
+   {
+    "word": "labor",
+    "alt": [
+     "labour"
+    ],
+    "pos": "noun",
+    "role": "base",
+    "def": "Work, especially hard physical work; also the workers of a country or industry as a group.",
+    "bn": "শ্রম; শ্রমশক্তি",
+    "ipa": "/ˈleɪbər/",
+    "say": "LAY-ber",
+    "ex": {
+     "everyday": "The repair bill includes the cost of parts and labor.",
+     "professional": "Rising labor costs are forcing the company to raise its prices.",
+     "speaking": "In my country, farming still depends on a lot of manual labor.",
+     "writing": "Many companies move production abroad in search of cheaper labor."
+    },
+    "syn": [
+     "work",
+     "workforce",
+     "effort"
+    ],
+    "ant": [
+     "rest",
+     "management"
+    ],
+    "col": [
+     "manual labor",
+     "cheap labor",
+     "labor market",
+     "labor force",
+     "child labor",
+     "labor costs",
+     "skilled labor"
+    ],
+    "grammar": "Uncountable noun. Often used before another noun: labor market, labor costs. British spelling: labour. It also means the process of giving birth (be in labor).",
+    "mistakes": "Do not say \"a labor\" or \"labors\" for people. Say \"a laborer\", \"workers\" or \"the labor force\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Labor Day is the holiday for workers — labor is the work, and the people who do it.",
+    "formation": "Taken directly from Latin labor (work). It is the base word of the family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "laborer",
+    "alt": [
+     "labourer"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is hard physical work, usually outdoors and without special training.",
+    "bn": "শ্রমিক, দিনমজুর",
+    "ipa": "/ˈleɪbərər/",
+    "say": "LAY-ber-er",
+    "ex": {
+     "everyday": "Two laborers carried the bricks up to the roof.",
+     "professional": "The building firm hires extra laborers during the dry season.",
+     "speaking": "My grandfather worked as a farm laborer before he saved enough to buy his own land.",
+     "writing": "Day laborers have little job security and rarely receive health benefits."
+    },
+    "syn": [
+     "worker",
+     "manual worker"
+    ],
+    "ant": [],
+    "col": [
+     "farm laborer",
+     "day laborer",
+     "manual laborer",
+     "unskilled laborer",
+     "construction laborer"
+    ],
+    "grammar": "Countable noun. It usually has a word before it showing the kind of work: a farm laborer, a day laborer. British spelling: labourer.",
+    "mistakes": "Do not use laborer for office staff or skilled professionals; say worker or employee. A laborer does physical work.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-er is the one who does it: the laborER does the labor.",
+    "formation": "labor (noun / verb) + -er (a person) → laborer.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "laborers"
+    ]
+   },
+   {
+    "word": "laborious",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Taking a lot of time and effort; slow and tiring to do.",
+    "bn": "শ্রমসাধ্য, কষ্টসাধ্য",
+    "ipa": "/ləˈbɔːriəs/",
+    "say": "luh-BOR-ee-us",
+    "ex": {
+     "everyday": "Washing all the clothes by hand was a laborious job.",
+     "professional": "Checking every invoice by hand is a laborious process.",
+     "speaking": "Learning to write Chinese characters was laborious, but I enjoyed the challenge.",
+     "writing": "Machines have replaced many laborious tasks that once took workers days to complete."
+    },
+    "syn": [
+     "tiring",
+     "time-consuming",
+     "painstaking"
+    ],
+    "ant": [
+     "easy",
+     "effortless"
+    ],
+    "col": [
+     "laborious process",
+     "laborious task",
+     "laborious work",
+     "slow and laborious",
+     "long and laborious"
+    ],
+    "grammar": "Adjective. Before a noun (a laborious process) or after be. It describes tasks and processes, not people. The spelling is the same in British English (no u).",
+    "mistakes": "Do not use it for a hard-working person: not \"a laborious student\" but \"a hard-working student\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "labor + -ious = FULL of labor: a job that eats your time and energy.",
+    "formation": "labor (noun) + -ious (full of) → laborious. Note the stress moves: LAY-ber → luh-BOR-ee-us.",
+    "affixes": [
+     "-ious"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "merge",
+  "base": "merge",
+  "lists": [
+   "business",
+   "technology",
+   "ielts"
+  ],
+  "topics": [
+   "economy",
+   "globalization"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Merge is the action: two or more things join and become one. A merger is the joining of two companies or organizations into one.",
+  "root": {
+   "form": "mergere",
+   "origin": "Latin",
+   "meaning": "to dip, to sink into"
+  },
+  "usage": {
+   "basic": "The two banks joined together and became one big bank.",
+   "improved": "The two banks merged.",
+   "target": "merged",
+   "why": "\"Merged\" already contains both ideas — joining together and becoming one — so the sentence is short and businesslike.",
+   "avoid": "Do not use \"merge\" for cooking or for people meeting. \"Merge the eggs and the flour\" is wrong — say \"Mix the eggs and the flour\"."
+  },
+  "related": [
+   {
+    "word": "combine",
+    "note": "To put two or more things together. More general than merge."
+   },
+   {
+    "word": "acquisition",
+    "note": "When one company buys another. In a merger the two join as partners; in an acquisition one takes control."
+   },
+   {
+    "word": "unite",
+    "note": "To join together for a shared purpose, used for people and groups."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "emerge",
+    "note": "To come out or to appear. The extra e- changes the meaning completely."
+   },
+   {
+    "word": "margin",
+    "note": "The empty space at the side of a page, or the amount of profit. Similar letters only."
+   }
+  ],
+  "members": [
+   {
+    "word": "merge",
+    "pos": "verb",
+    "role": "base",
+    "def": "To join together and become one thing; to join two things into one.",
+    "bn": "একীভূত হওয়া, মিশে এক হয়ে যাওয়া",
+    "ipa": "/mɜːrdʒ/",
+    "say": "MURJ",
+    "ex": {
+     "everyday": "The two lanes merge into one just before the bridge.",
+     "professional": "We plan to merge the two departments to reduce costs.",
+     "speaking": "My school merged with another one nearby, so suddenly I had many new classmates.",
+     "writing": "When large companies merge, consumers often end up with fewer choices and higher prices."
+    },
+    "syn": [
+     "combine",
+     "join",
+     "unite"
+    ],
+    "ant": [
+     "separate",
+     "split",
+     "divide"
+    ],
+    "col": [
+     "merge with",
+     "merge into",
+     "merge two companies",
+     "merge files",
+     "merge together",
+     "merge data"
+    ],
+    "grammar": "Intransitive (The banks merged) or transitive (They merged the two teams). Patterns: merge WITH something; merge INTO one; merge A and B.",
+    "mistakes": "Use with: not \"merge to another company\" but \"merge with another company\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Think of two roads that MERGE into one: after the meeting point there is only a single road.",
+    "formation": "From Latin mergere (to dip into). A base verb.",
+    "affixes": [],
+    "forms": [
+     "merges",
+     "merged",
+     "merging"
+    ]
+   },
+   {
+    "word": "merger",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The joining of two or more companies or organizations into one.",
+    "bn": "একীভূতকরণ (দুই প্রতিষ্ঠানের)",
+    "ipa": "/ˈmɜːrdʒər/",
+    "say": "MUR-jer",
+    "ex": {
+     "everyday": "My sister lost her job after the merger of the two newspapers.",
+     "professional": "The merger will create the largest airline in the region.",
+     "speaking": "I remember reading about a big merger between two phone companies in my country.",
+     "writing": "Governments should examine every large merger to make sure it does not harm competition."
+    },
+    "syn": [
+     "union",
+     "combination",
+     "amalgamation"
+    ],
+    "ant": [
+     "split",
+     "break-up"
+    ],
+    "col": [
+     "merger between",
+     "merger with",
+     "mergers and acquisitions",
+     "proposed merger",
+     "approve a merger"
+    ],
+    "grammar": "Countable noun. Patterns: a merger BETWEEN two companies; a merger WITH another company; the merger OF A and B.",
+    "mistakes": "Merger is for organizations. For roads, files or data use the -ing form: \"the merging of the two lanes\", not \"the merger of the lanes\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Here -er is NOT a person: a merger is the event, not someone who merges.",
+    "formation": "merge (verb) + -r → merger (noun for the act). Unlike in teacher, the ending here names the event.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "mergers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "monopoly",
+  "base": "monopoly",
+  "lists": [
+   "business",
+   "ielts"
+  ],
+  "topics": [
+   "economy",
+   "government"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "A monopoly is the complete control of a market by one company, so that there is no competition. Monopolize is the action: to take complete control of something and leave no room for others.",
+  "root": {
+   "form": "monos + polein",
+   "origin": "Greek",
+   "meaning": "single, alone + to sell — the only seller"
+  },
+  "usage": {
+   "basic": "One company controls the whole phone market, so nobody else can compete.",
+   "improved": "One company has a monopoly on the phone market.",
+   "target": "monopoly",
+   "why": "\"Monopoly\" expresses \"controls the whole market, so nobody else can compete\" in one exact term from economics.",
+   "avoid": "Do not call a company a \"monopoly\" just because it is big or popular. If it has real competitors, it is a \"market leader\", not a monopoly."
+  },
+  "related": [
+   {
+    "word": "competition",
+    "note": "The situation when several companies try to win the same customers. A monopoly has none."
+   },
+   {
+    "word": "dominate",
+    "note": "To be the strongest in an area. A company can dominate a market without having a full monopoly."
+   },
+   {
+    "word": "cartel",
+    "note": "A group of companies that secretly agree on prices instead of competing."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "monotony",
+    "note": "Boring sameness (the monotony of the job). It shares mono- (one) but has nothing to do with markets."
+   },
+   {
+    "word": "monologue",
+    "note": "A long speech by one person. Again mono- means one, but the meaning is different."
+   }
+  ],
+  "members": [
+   {
+    "word": "monopoly",
+    "pos": "noun",
+    "role": "base",
+    "def": "A situation in which one company controls all the business in a market, so there is no competition.",
+    "bn": "একচেটিয়া ব্যবসা, একচেটিয়া অধিকার",
+    "ipa": "/məˈnɑːpəli/",
+    "say": "muh-NAH-puh-lee",
+    "ex": {
+     "everyday": "The only bus company in town has a monopoly, so the fares are high.",
+     "professional": "The new law is designed to break up monopolies in the energy sector.",
+     "speaking": "In my area one internet provider has a monopoly, so the service is slow and expensive.",
+     "writing": "When a private company holds a monopoly on water supply, prices tend to rise sharply."
+    },
+    "syn": [
+     "sole control",
+     "domination"
+    ],
+    "ant": [
+     "competition"
+    ],
+    "col": [
+     "have a monopoly on",
+     "state monopoly",
+     "break up a monopoly",
+     "near monopoly",
+     "monopoly power",
+     "hold a monopoly"
+    ],
+    "grammar": "Countable noun. Patterns: a monopoly ON / OVER / OF something. It can be used more widely: No country has a monopoly on good ideas.",
+    "mistakes": "Stress the second syllable: muh-NAH-puh-lee, not MO-no-po-ly. Say \"a monopoly on\", not \"a monopoly for\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "MONO = one (as in monorail) + POLY from \"sell\": only ONE seller — just like trying to own every street in the board game.",
+    "formation": "Greek mono- (one, alone) + -poly (from polein, to sell) → monopoly.",
+    "affixes": [
+     "mono-"
+    ],
+    "forms": [
+     "monopolies"
+    ]
+   },
+   {
+    "word": "monopolize",
+    "alt": [
+     "monopolise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To take complete control of something so that other people cannot share it.",
+    "bn": "একচেটিয়া দখল করা",
+    "ipa": "/məˈnɑːpəlaɪz/",
+    "say": "muh-NAH-puh-lyze",
+    "ex": {
+     "everyday": "My little brother monopolizes the TV remote every evening.",
+     "professional": "A few large firms monopolize the online advertising market.",
+     "speaking": "I try not to monopolize the conversation when I meet new people.",
+     "writing": "If a handful of companies monopolize the media, the public hears only one point of view."
+    },
+    "syn": [
+     "dominate",
+     "control",
+     "take over"
+    ],
+    "ant": [
+     "share"
+    ],
+    "col": [
+     "monopolize the market",
+     "monopolize the conversation",
+     "monopolize power",
+     "monopolize someone's time",
+     "monopolize attention"
+    ],
+    "grammar": "Transitive verb: monopolize + market, conversation, time or attention. British spelling: monopolise.",
+    "mistakes": "No preposition after it: not \"monopolize on the market\" but \"monopolize the market\". (The noun takes on: a monopoly on the market.)",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ize = to make: monopolize = to MAKE yourself a monopoly — of a market, or of the sofa.",
+    "formation": "monopoly (noun) → monopol- + -ize → monopolize (verb). The y is dropped.",
+    "affixes": [
+     "mono-",
+     "-ize"
+    ],
+    "forms": [
+     "monopolizes",
+     "monopolized",
+     "monopolizing"
+    ]
+   }
+  ]
+ }
+]

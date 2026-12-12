@@ -1,0 +1,962 @@
+[
+ {
+  "id": "stock",
+  "base": "stock",
+  "lists": [
+   "business",
+   "ielts",
+   "oxford3000"
+  ],
+  "topics": [
+   "economy"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Stock (noun) is the supply of goods that a shop or business keeps ready to sell or use. To stock (verb) is to keep such a supply, or to fill a place with what it needs. To restock is to fill something again after the supply has been used or sold. A stockpile is a large supply that is collected and kept for later, often for an emergency.",
+  "root": {
+   "form": "stocc",
+   "origin": "Old English",
+   "meaning": "a tree trunk or block of wood; the meaning \"a store of goods\" came much later"
+  },
+  "usage": {
+   "basic": "The shop does not have that phone to sell right now.",
+   "improved": "That phone is out of stock right now.",
+   "target": "stock",
+   "why": "\"Out of stock\" is the fixed phrase that shops and websites use when they have sold all of something. It is shorter and sounds natural.",
+   "avoid": "Do not use \"stock\" for ordinary things that you own and use every day. \"My stock of clothes is in the cupboard\" sounds like a shop; say \"My clothes are in the cupboard\"."
+  },
+  "related": [
+   {
+    "word": "supply",
+    "note": "An amount of something that is ready to be used. It is more general than stock: a supply of water, a supply of paper."
+   },
+   {
+    "word": "inventory",
+    "note": "A full list of the goods a business holds, or the goods themselves. It is the more formal business word, common in American English."
+   },
+   {
+    "word": "reserve",
+    "note": "Something kept back and not used now, so that it is there when it is needed: oil reserves, a reserve of energy."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "stack",
+    "note": "A neat pile of things, one on top of another: a stack of plates. A stack is about the shape of the pile; stock is about goods kept for sale or use."
+   }
+  ],
+  "members": [
+   {
+    "word": "stock",
+    "pos": "noun",
+    "role": "base",
+    "def": "A supply of goods that a shop or business keeps ready to sell or use.",
+    "bn": "মজুত; মজুত পণ্য",
+    "ipa": "/stɑːk/",
+    "say": "STAHK",
+    "ex": {
+     "everyday": "The shop has no stock of umbrellas left after a week of rain.",
+     "professional": "We count our stock every Friday and order whatever is running low.",
+     "speaking": "I always keep a small stock of rice and lentils at home in case I cannot go shopping.",
+     "writing": "Small shops cannot hold a large stock of goods, so they have to order more often than supermarkets do."
+    },
+    "syn": [
+     "supply",
+     "goods",
+     "inventory",
+     "store"
+    ],
+    "ant": [],
+    "col": [
+     "in stock",
+     "out of stock",
+     "a stock of food",
+     "hold stock",
+     "stock levels",
+     "while stocks last"
+    ],
+    "grammar": "Countable or uncountable noun. The fixed phrases \"in stock\" and \"out of stock\" have no article. For a supply of one thing, say \"a stock of\" + noun: a stock of medicine.",
+    "mistakes": "Do not add \"the\" to the fixed phrases. Say \"The book is in stock\" and \"It is out of stock\", not \"in the stock\" or \"out of the stock\".",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "stock|noun#2",
+      "def": "A share in the ownership of a company, which people can buy and sell.",
+      "bn": "শেয়ার",
+      "ex": "The value of the company's stock fell after the bad news."
+     }
+    ],
+    "freq": "high",
+    "memory": "Think of the shelves at the back of a shop. Everything waiting there to be sold is the stock.",
+    "formation": "A base noun from Old English. It has no prefix or suffix.",
+    "affixes": [],
+    "forms": [
+     "stocks"
+    ]
+   },
+   {
+    "word": "stock",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To keep a supply of something to sell, or to fill a place with the things it needs.",
+    "bn": "মজুত রাখা; বিক্রির জন্য রাখা",
+    "ipa": "/stɑːk/",
+    "say": "STAHK",
+    "ex": {
+     "everyday": "The corner shop stocks fresh bread every morning.",
+     "professional": "We no longer stock that model, but we can order it for you.",
+     "speaking": "Before a long holiday, I stock the fridge with enough food for the whole family.",
+     "writing": "Pharmacies in rural areas should be required to stock basic medicines at all times."
+    },
+    "syn": [
+     "carry",
+     "keep",
+     "supply"
+    ],
+    "ant": [],
+    "col": [
+     "stock a product",
+     "stock up on food",
+     "stock the shelves",
+     "well stocked",
+     "fully stocked",
+     "stock a wide range"
+    ],
+    "grammar": "Transitive verb: a shop stocks something. \"Stock something with something\" means to fill it: stock the fridge with food. The phrasal verb \"stock up (on something)\" means to buy a lot of something to keep for later.",
+    "mistakes": "With \"stock up\", use \"on\" before the thing you buy. Say \"We stocked up on rice\", not \"We stocked up rice\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "If a shop has something in stock (noun), the shop stocks it (verb). Same word, same idea.",
+    "formation": "stock (noun) → stock (verb), with no change in form: to keep a stock of something.",
+    "affixes": [],
+    "forms": [
+     "stocks",
+     "stocked",
+     "stocking"
+    ]
+   },
+   {
+    "word": "restock",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To fill something again with goods or supplies after they have been used or sold.",
+    "bn": "আবার মজুত করা; নতুন করে ভরে রাখা",
+    "ipa": "/ˌriːˈstɑːk/",
+    "say": "ree-STAHK",
+    "ex": {
+     "everyday": "The supermarket restocks its shelves late at night, when there are few customers.",
+     "professional": "Please restock the first-aid box as soon as anything is used.",
+     "speaking": "After my relatives stayed with us for a week, I had to restock the whole kitchen.",
+     "writing": "After a flood, one of the first tasks is to restock local clinics with medicines and clean water."
+    },
+    "syn": [
+     "refill",
+     "resupply",
+     "replenish"
+    ],
+    "ant": [],
+    "col": [
+     "restock the shelves",
+     "restock the fridge",
+     "restock supplies",
+     "restock a store",
+     "restock with"
+    ],
+    "grammar": "Transitive verb: restock something, or restock something with something. It can also be used alone in business talk: \"We restock every Monday.\"",
+    "mistakes": "Write it as one word with no space: restock, not \"re stock\". The stress is on the second part: ree-STAHK.",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "re- means \"again\". To restock is to stock again, like refill and rebuild.",
+    "formation": "re- (again) + stock (verb) → restock (verb).",
+    "affixes": [
+     "re-"
+    ],
+    "forms": [
+     "restocks",
+     "restocked",
+     "restocking"
+    ]
+   },
+   {
+    "word": "stockpile",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A large amount of something that is collected and kept to be used later, especially in an emergency.",
+    "bn": "বিপুল মজুত; জমিয়ে রাখা ভান্ডার",
+    "ipa": "/ˈstɑːkpaɪl/",
+    "say": "STAHK-pyle",
+    "ex": {
+     "everyday": "My aunt keeps a stockpile of candles and matches for power cuts.",
+     "professional": "The relief agency maintains a stockpile of tents and blankets for the flood season.",
+     "speaking": "Before my exams I build up a little stockpile of snacks so that I do not have to go out.",
+     "writing": "A country that keeps a large stockpile of weapons may make its neighbors feel less safe."
+    },
+    "syn": [
+     "reserve",
+     "store",
+     "supply",
+     "hoard"
+    ],
+    "ant": [
+     "shortage"
+    ],
+    "col": [
+     "a stockpile of food",
+     "a stockpile of weapons",
+     "build up a stockpile",
+     "an emergency stockpile",
+     "a large stockpile"
+    ],
+    "grammar": "Countable noun, usually \"a stockpile of\" + noun. The same word is also a verb: to stockpile food, medicine or weapons means to collect a large amount and keep it.",
+    "mistakes": "Write it as one word, and use \"of\" for the thing that is stored: \"a stockpile of medicine\", not \"a stock pile for medicine\". The stress is on the first part: STAHK-pyle.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "stock + pile: a big PILE of STOCK, waiting for the day it is needed.",
+    "formation": "stock (noun) + pile (noun, a heap) → stockpile (noun): a pile of stock kept for later.",
+    "affixes": [],
+    "forms": [
+     "stockpiles"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "suppose",
+  "base": "suppose",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Suppose is the verb: to think that something is probably true, without being sure. Supposed is the adjective for something that people say is true, when the speaker doubts it. Supposedly is the adverb: as people say, though it may not be true. A supposition is an idea that someone accepts as true without proof.",
+  "usage": {
+   "basic": "People say this road is the fastest way, but I am not sure that it is true.",
+   "improved": "This road is supposedly the fastest way.",
+   "target": "supposedly",
+   "why": "One word, \"supposedly\", does two jobs: it shows that other people say this, and that you are not sure they are right.",
+   "avoid": "Do not use \"I suppose\" when you want to sound confident. In a job interview, \"I suppose I am good at teamwork\" sounds weak and unsure; say \"I work well in a team\"."
+  },
+  "related": [
+   {
+    "word": "assume",
+    "note": "To accept that something is true without checking. It is a little stronger and more formal than suppose, and it is the usual word in reports."
+   },
+   {
+    "word": "guess",
+    "note": "To give an answer without enough information. In American conversation \"I guess\" is used very much like \"I suppose\"."
+   },
+   {
+    "word": "presume",
+    "note": "To believe something is true because it is very likely. It sounds more formal and more certain than suppose."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "superstition",
+    "note": "A belief in luck or magic, such as thinking that a black cat brings bad luck. It looks a little like supposition, but the two words are not connected."
+   }
+  ],
+  "members": [
+   {
+    "word": "suppose",
+    "pos": "verb",
+    "role": "base",
+    "def": "To think that something is probably true, although you are not completely sure.",
+    "bn": "মনে করা; ধরে নেওয়া; অনুমান করা",
+    "ipa": "/səˈpoʊz/",
+    "say": "suh-POHZ",
+    "ex": {
+     "everyday": "I suppose the bus is late because of the rain.",
+     "professional": "We cannot simply suppose that customers will accept a higher price.",
+     "speaking": "I suppose I could study abroad one day, but I have not made any real plans yet.",
+     "writing": "It is a mistake to suppose that every young person wants to live in a large city."
+    },
+    "syn": [
+     "assume",
+     "guess",
+     "imagine",
+     "presume"
+    ],
+    "ant": [
+     "know"
+    ],
+    "col": [
+     "I suppose so",
+     "I suppose not",
+     "suppose that",
+     "be supposed to",
+     "reasonable to suppose",
+     "no reason to suppose"
+    ],
+    "grammar": "Verb, usually followed by a clause: I suppose (that) he is busy. With this meaning it is not normally used in the -ing tenses. At the start of a sentence, \"Suppose (that)\" or \"Supposing (that)\" asks the listener to imagine a situation: Suppose you lost your job. What would you do?",
+    "mistakes": "Do not drop the -d in \"be supposed to\". Say \"I am supposed to finish today\", not \"I am suppose to finish today\".",
+    "cefr": "B1",
+    "senses": [
+     {
+      "id": "suppose|verb#2",
+      "def": "In \"be supposed to\": to be expected to do something because of a rule, a plan or what people believe.",
+      "bn": "করার কথা থাকা",
+      "ex": "We are supposed to be at the station by nine."
+     }
+    ],
+    "freq": "high",
+    "memory": "\"I suppose so\" is a soft yes: you agree, but you are not fully sure. Suppose = think, with a little doubt.",
+    "formation": "A base verb that came into English from Old French. No ending has been added.",
+    "affixes": [],
+    "forms": [
+     "supposes",
+     "supposed",
+     "supposing"
+    ]
+   },
+   {
+    "word": "supposed",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Said or believed by many people to be something, although this may not be true.",
+    "bn": "কথিত; তথাকথিত",
+    "ipa": "/səˈpoʊzd/",
+    "say": "suh-POHZD",
+    "ex": {
+     "everyday": "The supposed shortcut took us twenty minutes longer than the main road.",
+     "professional": "The supposed savings from the new system have not yet appeared in the accounts.",
+     "speaking": "I once tried a supposed miracle cream for my skin, and honestly it did nothing.",
+     "writing": "The supposed benefits of longer school days should be examined carefully before any change is made."
+    },
+    "syn": [
+     "so-called",
+     "alleged",
+     "claimed",
+     "apparent"
+    ],
+    "ant": [
+     "real",
+     "proven",
+     "actual"
+    ],
+    "col": [
+     "the supposed benefits",
+     "the supposed advantages",
+     "a supposed expert",
+     "a supposed link",
+     "the supposed cause"
+    ],
+    "grammar": "Adjective, used only before a noun: the supposed benefits. It shows that the speaker doubts the claim. Before a noun, many speakers say it with three syllables: suh-POH-zid. Do not mix it up with \"be supposed to\" (be expected to), which is a form of the verb.",
+    "mistakes": "It cannot stand alone after \"be\". \"The benefits are supposed\" is not a sentence; say \"the supposed benefits\" or \"the benefits are supposed to be large\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Put invisible quotation marks around the next noun: the supposed \"expert\" is someone people call an expert, and you are not convinced.",
+    "formation": "suppose (verb) + -d → supposed (adjective). The word already ends in e, so only -d is added.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "supposedly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "As people say or believe, although you are not sure that it is true.",
+    "bn": "কথিত আছে যে; যেমনটা বলা হয়",
+    "ipa": "/səˈpoʊzɪdli/",
+    "say": "suh-POH-zid-lee",
+    "ex": {
+     "everyday": "This is supposedly the best tea stall in town, but I have had better tea at home.",
+     "professional": "The software was supposedly tested before release, yet it failed on the first day.",
+     "speaking": "My cousin is supposedly coming to visit next month, but he changes his plans all the time.",
+     "writing": "Many products are sold as supposedly natural, although the label gives little real information."
+    },
+    "syn": [
+     "allegedly",
+     "reportedly",
+     "apparently"
+    ],
+    "ant": [
+     "certainly",
+     "undoubtedly"
+    ],
+    "col": [
+     "supposedly safe",
+     "supposedly independent",
+     "supposedly natural",
+     "supposedly true",
+     "supposedly based on"
+    ],
+    "grammar": "Adverb. It goes before an adjective or a main verb (supposedly safe; was supposedly tested), or at the start of a sentence with a comma: Supposedly, the shop opens at nine.",
+    "mistakes": "The standard word is supposedly, with -edly: do not say or write \"supposably\". And it always carries doubt, so do not use it for something you are sure about.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Supposedly = \"so people suppose\". Others believe it; you are waiting to see.",
+    "formation": "supposed (adjective) + -ly → supposedly (adverb). Here -ed is said as a full syllable: suh-POH-zid-lee.",
+    "affixes": [
+     "-ed",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "supposition",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An idea that someone accepts as true without having proof.",
+    "bn": "অনুমান; ধরে নেওয়া ধারণা",
+    "ipa": "/ˌsʌpəˈzɪʃən/",
+    "say": "sup-uh-ZISH-un",
+    "ex": {
+     "everyday": "It is only a supposition that the neighbors are moving; nobody has asked them.",
+     "professional": "The budget was built on the supposition that sales would rise every year.",
+     "speaking": "I chose my degree on the supposition that it would lead to a good job, and luckily it did.",
+     "writing": "The argument rests on the supposition that people always act in their own interest."
+    },
+    "syn": [
+     "assumption",
+     "guess",
+     "belief"
+    ],
+    "ant": [
+     "fact",
+     "proof",
+     "certainty"
+    ],
+    "col": [
+     "on the supposition that",
+     "based on supposition",
+     "pure supposition",
+     "a reasonable supposition",
+     "mere supposition"
+    ],
+    "grammar": "Countable (a supposition) or uncountable (pure supposition). The common pattern is \"on the supposition that\" + clause. It is a formal word; in everyday English \"assumption\" or \"guess\" is more usual.",
+    "mistakes": "Do not confuse supposition with superstition (a belief in luck or magic). Also notice the sound change: suppose has the stress on -POHZ, but supposition has it on -ZISH-.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "A supposition is what you get when you suppose: a thought you are treating as true for now, with no proof yet.",
+    "formation": "suppose (verb) + -ition → supposition (noun). The final e is dropped and the stress moves to -si-.",
+    "affixes": [
+     "-ition"
+    ],
+    "forms": [
+     "suppositions"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "suppress",
+  "base": "suppress",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "government",
+   "politics",
+   "healthcare",
+   "psychology"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Suppress is the action: to stop something by force, or to stop a feeling, a fact or a body process from showing or working. Suppression is the act of doing this. A suppressant is a medicine or substance that holds back something in the body, such as a cough or the feeling of hunger.",
+  "root": {
+   "form": "sub- + premere",
+   "origin": "Latin",
+   "meaning": "under, down + to press: to press down"
+  },
+  "usage": {
+   "basic": "The government used force to stop the protest.",
+   "improved": "The government used force to suppress the protest.",
+   "target": "suppress",
+   "why": "\"Suppress\" says more than \"stop\". It shows that something was pushed down by power, against the wishes of the people involved.",
+   "avoid": "Do not use \"suppress\" for simply ending an ordinary activity. \"I suppressed watching TV\" is wrong; say \"I stopped watching TV\". Suppress needs something that is trying to come out or grow: a feeling, a protest, a fact."
+  },
+  "related": [
+   {
+    "word": "repress",
+    "note": "Very close in meaning. Repress is used more for feelings and memories that a person pushes out of the mind, and for harsh control of a whole people."
+   },
+   {
+    "word": "restrain",
+    "note": "To hold someone or something back and keep it under control. It is milder than suppress: you restrain yourself from laughing."
+   },
+   {
+    "word": "censor",
+    "note": "To remove parts of a book, film or news report because those in power do not want people to see them. It is one way of suppressing information."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "oppress",
+    "note": "To treat a group of people cruelly and unfairly for a long time. You oppress people, but you suppress things: a protest, a feeling, a report."
+   }
+  ],
+  "members": [
+   {
+    "word": "suppress",
+    "pos": "verb",
+    "role": "base",
+    "def": "To stop something from continuing, growing or being seen, often by using force or strong control.",
+    "bn": "দমন করা; চেপে রাখা",
+    "ipa": "/səˈpres/",
+    "say": "suh-PRESS",
+    "ex": {
+     "everyday": "I could not suppress a smile when my little brother tried to look serious.",
+     "professional": "The manager was accused of trying to suppress a report about safety problems.",
+     "speaking": "When I am nervous in an interview, I try to suppress the urge to speak too fast.",
+     "writing": "A government that tries to suppress criticism usually loses the trust of its citizens."
+    },
+    "syn": [
+     "hold back",
+     "crush",
+     "restrain",
+     "hide"
+    ],
+    "ant": [
+     "express",
+     "encourage",
+     "reveal"
+    ],
+    "col": [
+     "suppress a protest",
+     "suppress a smile",
+     "suppress evidence",
+     "suppress the truth",
+     "suppress your feelings",
+     "suppress the immune system"
+    ],
+    "grammar": "Transitive verb: it always has an object (suppress something). It is often passive: The news was suppressed for years.",
+    "mistakes": "Do not confuse suppress with oppress. You suppress a thing (a protest, a feeling, a report); you oppress people. \"The ruler suppressed the poor\" should be \"The ruler oppressed the poor\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "sup-PRESS: you PRESS something down so that it cannot come up, like holding the lid down on a boiling pot.",
+    "formation": "From Latin supprimere: sub- (down, under) + premere (to press). Before the letter p, sub- changes to sup-.",
+    "affixes": [
+     "sup-"
+    ],
+    "forms": [
+     "suppresses",
+     "suppressed",
+     "suppressing"
+    ]
+   },
+   {
+    "word": "suppression",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of stopping something by force or control, or of keeping something from being known or felt.",
+    "bn": "দমন; অবদমন",
+    "ipa": "/səˈpreʃən/",
+    "say": "suh-PRESH-un",
+    "ex": {
+     "everyday": "Years of suppression of his anger left him tired and unhappy.",
+     "professional": "The fire suppression system in the server room is tested twice a year.",
+     "speaking": "I think the suppression of honest opinions at work makes people less creative.",
+     "writing": "The suppression of free speech may bring calm for a while, but it rarely solves the real problem."
+    },
+    "syn": [
+     "repression",
+     "control",
+     "crackdown"
+    ],
+    "ant": [
+     "freedom",
+     "expression",
+     "encouragement"
+    ],
+    "col": [
+     "the suppression of protest",
+     "suppression of evidence",
+     "suppression of free speech",
+     "fire suppression",
+     "violent suppression",
+     "suppression of the immune system"
+    ],
+    "grammar": "Uncountable noun, usually in the pattern \"the suppression of\" + noun. It can also follow a noun that names what is being stopped: fire suppression, noise suppression.",
+    "mistakes": "The preposition is \"of\": \"the suppression of news\", not \"the suppression on news\". Spelling: double p and double s, suppression.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "suppress + ion. Press, pressure, suppression: all of them are about pushing down.",
+    "formation": "suppress (verb) + -ion → suppression (noun).",
+    "affixes": [
+     "sup-",
+     "-ion"
+    ],
+    "forms": []
+   },
+   {
+    "word": "suppressant",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A medicine or other substance that stops or reduces something in the body, such as a cough or the feeling of hunger.",
+    "bn": "দমনকারী ওষুধ; প্রশমক",
+    "ipa": "/səˈpresənt/",
+    "say": "suh-PRESS-unt",
+    "ex": {
+     "everyday": "The pharmacist gave me a cough suppressant so that I could sleep at night.",
+     "professional": "Patients should not take an appetite suppressant without advice from a doctor.",
+     "speaking": "I once took a cough suppressant before an exam because I did not want to disturb the other students.",
+     "writing": "The sale of any appetite suppressant should be controlled, because such products can be misused by people who want to lose weight quickly."
+    },
+    "syn": [],
+    "ant": [
+     "stimulant"
+    ],
+    "col": [
+     "a cough suppressant",
+     "an appetite suppressant",
+     "a fire suppressant",
+     "take a suppressant",
+     "a mild suppressant"
+    ],
+    "grammar": "Countable noun. It almost always comes after a noun that names what is held back: a cough suppressant, an appetite suppressant.",
+    "mistakes": "Spelling: the ending is -ant, not -ent, and the word keeps the double p and double s of suppress. Write suppressant, not \"supressent\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-ant often names a thing that does a job (a disinfectant, a pollutant). A suppressant is a thing that suppresses.",
+    "formation": "suppress (verb) + -ant (a thing that does the action) → suppressant (noun).",
+    "affixes": [
+     "sup-",
+     "-ant"
+    ],
+    "forms": [
+     "suppressants"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "supreme",
+  "base": "supreme",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "government",
+   "politics"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Supreme is the adjective: highest in rank or power, or the greatest possible. Supremely is the adverb: extremely, to the highest degree. Supremacy is the noun: the position of being more powerful or better than all others.",
+  "root": {
+   "form": "supremus",
+   "origin": "Latin",
+   "meaning": "highest; from super, above"
+  },
+  "usage": {
+   "basic": "She was very, very sure that she would win.",
+   "improved": "She was supremely confident that she would win.",
+   "target": "supremely",
+   "why": "One strong adverb replaces \"very, very\". \"Supremely confident\" is a common pair of words and sounds natural in careful writing.",
+   "avoid": "Do not use \"supreme\" for ordinary good things. \"The lunch was supreme\" sounds odd; say \"The lunch was excellent\". Supreme is for the very top of power, rank or degree."
+  },
+  "related": [
+   {
+    "word": "ultimate",
+    "note": "Final, or the greatest of its kind: the ultimate goal, the ultimate test. It is close to supreme when it means \"greatest\"."
+   },
+   {
+    "word": "superior",
+    "note": "Higher in rank or better in quality than something else. Superior compares two things; supreme is above all of them."
+   },
+   {
+    "word": "dominance",
+    "note": "Greater power or influence than others have. It is close to supremacy, but it does not have to mean first place over everyone."
+   }
+  ],
+  "members": [
+   {
+    "word": "supreme",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Highest in rank or power, or the greatest possible in amount or quality.",
+    "bn": "সর্বোচ্চ; পরম; চরম",
+    "ipa": "/suːˈpriːm/",
+    "say": "soo-PREEM",
+    "ex": {
+     "everyday": "With a supreme effort, she carried the heavy box up four floors.",
+     "professional": "In many countries a supreme court has the final word on what the law means.",
+     "speaking": "For me, passing my driving test at the first attempt was a moment of supreme happiness.",
+     "writing": "In a democracy the constitution is the supreme law, and no leader stands above it."
+    },
+    "syn": [
+     "highest",
+     "greatest",
+     "ultimate",
+     "chief"
+    ],
+    "ant": [
+     "lowest",
+     "minor"
+    ],
+    "col": [
+     "supreme court",
+     "supreme effort",
+     "supreme importance",
+     "supreme authority",
+     "supreme confidence",
+     "reign supreme"
+    ],
+    "grammar": "Adjective, usually before a noun. It already means \"highest\", so it is not used with \"very\" or \"most\". In the fixed phrase \"reign supreme\" (be the most important or powerful) it comes after the verb.",
+    "mistakes": "Do not say \"the most supreme\" or \"very supreme\". Supreme is already the top: say \"the supreme authority\" or \"a matter of supreme importance\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "SUPer + extREME: supreme is above everything else.",
+    "formation": "From Latin supremus (highest), which comes from super (above). In English it is a base word with no added ending.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "supremely",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Extremely; to the highest degree.",
+    "bn": "চরমভাবে; অত্যন্ত; পরম মাত্রায়",
+    "ipa": "/suːˈpriːmli/",
+    "say": "soo-PREEM-lee",
+    "ex": {
+     "everyday": "The old cat looked supremely comfortable on the warm windowsill.",
+     "professional": "She is supremely well organized, so her projects rarely run late.",
+     "speaking": "I am not supremely confident about my grammar, but I can explain my ideas clearly.",
+     "writing": "Some leaders remain supremely confident in their policies even when the results are poor."
+    },
+    "syn": [
+     "extremely",
+     "enormously",
+     "highly"
+    ],
+    "ant": [
+     "slightly",
+     "barely"
+    ],
+    "col": [
+     "supremely confident",
+     "supremely important",
+     "supremely talented",
+     "supremely happy",
+     "supremely well"
+    ],
+    "grammar": "Adverb of degree. It goes before an adjective or another adverb: supremely confident, supremely well. It is strong and rather formal.",
+    "mistakes": "Do not put supremely before a verb to mean \"very much\". \"I supremely like this song\" is wrong; say \"I like this song very much\". Use supremely before an adjective.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "supreme + ly. If \"very\" is the first floor and \"extremely\" is the top floor, \"supremely\" is the roof.",
+    "formation": "supreme (adjective) + -ly → supremely (adverb). Keep the final e: supremely.",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "supremacy",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The position of being more powerful, more successful or better than everyone else.",
+    "bn": "আধিপত্য; শ্রেষ্ঠত্ব; সর্বোচ্চ কর্তৃত্ব",
+    "ipa": "/suːˈpreməsi/",
+    "say": "soo-PREM-uh-see",
+    "ex": {
+     "everyday": "My two brothers fight for supremacy over the TV remote every evening.",
+     "professional": "Two firms are competing for supremacy in the market for electric scooters.",
+     "speaking": "At my school, two football teams always battled for supremacy, and the whole town came to watch.",
+     "writing": "The supremacy of the law means that even the most powerful people must obey it."
+    },
+    "syn": [
+     "dominance",
+     "superiority",
+     "control"
+    ],
+    "ant": [
+     "inferiority"
+    ],
+    "col": [
+     "a struggle for supremacy",
+     "military supremacy",
+     "the supremacy of the law",
+     "achieve supremacy",
+     "challenge the supremacy of",
+     "supremacy over"
+    ],
+    "grammar": "Uncountable noun. Patterns: the supremacy of something; supremacy over someone or something; supremacy in a field. A supremacist is a person who believes that their own group should rule over others; it is a strongly negative word.",
+    "mistakes": "The vowel changes. Supreme has a long \"ee\" (soo-PREEM), but supremacy has a short \"e\" (soo-PREM-uh-see). Spell the ending -acy: supremacy, not \"supremecy\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-acy makes a noun for a state or position (privacy, accuracy). Supremacy is the state of being supreme.",
+    "formation": "supreme (adjective) + -acy → supremacy (noun). The final e is dropped and the long vowel becomes short.",
+    "affixes": [
+     "-acy"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "surround",
+  "base": "surround",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "environment",
+   "urbanization"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Surround is the verb: to be on every side of something. Surrounding is the adjective for places and things that are near and all around. Surroundings is a noun that is always plural: everything that is around a person or a place.",
+  "usage": {
+   "basic": "The hotel is in a quiet place with nice things all around it.",
+   "improved": "The hotel is set in quiet, pleasant surroundings.",
+   "target": "surroundings",
+   "why": "One noun, \"surroundings\", names everything around a place: the land, the buildings and the general feeling. The sentence becomes shorter and more exact.",
+   "avoid": "Do not use \"surroundings\" for the people in your life. \"My surroundings support me\" is unclear; say \"The people around me support me\"."
+  },
+  "related": [
+   {
+    "word": "environment",
+    "note": "The conditions in which a person lives or works, or the natural world of air, water and land. It is wider than surroundings, which means the things close around you."
+   },
+   {
+    "word": "enclose",
+    "note": "To put a wall or fence around something, or to put something inside an envelope. Enclose shuts a thing in; surround only says what is on every side."
+   },
+   {
+    "word": "nearby",
+    "note": "Not far away. A nearby village is close; the surrounding villages are close and on all sides."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "surrender",
+    "note": "To stop fighting and accept that you have lost. The first letters are the same, but the meaning is different: soldiers who are surrounded may have to surrender."
+   }
+  ],
+  "members": [
+   {
+    "word": "surround",
+    "pos": "verb",
+    "role": "base",
+    "def": "To be on every side of something or someone, or to move into a position all around them.",
+    "bn": "ঘিরে রাখা; ঘিরে ফেলা; বেষ্টন করা",
+    "ipa": "/səˈraʊnd/",
+    "say": "suh-ROWND",
+    "ex": {
+     "everyday": "Tall trees surround our village on three sides.",
+     "professional": "A great deal of confusion still surrounds the new tax rules, so we have asked for written guidance.",
+     "speaking": "I try to surround myself with positive people, because their energy helps me stay motivated.",
+     "writing": "Many old city centers are now surrounded by wide roads that are difficult to cross on foot."
+    },
+    "syn": [
+     "encircle",
+     "enclose",
+     "ring"
+    ],
+    "ant": [],
+    "col": [
+     "be surrounded by",
+     "surround yourself with",
+     "surround a building",
+     "surrounded by mountains",
+     "completely surrounded",
+     "the mystery that surrounds"
+    ],
+    "grammar": "Transitive verb: A surrounds B. It is very often passive with \"by\": The lake is surrounded by hills. \"Surround yourself with\" people or things means to choose to have them around you. It can also be used for ideas: the secrecy that surrounds the plan.",
+    "mistakes": "Surround is a verb and \"around\" is a preposition; do not mix them. Say \"Trees surround the house\" or \"There are trees around the house\", not \"Trees are surround the house\". In the passive the preposition is \"by\": surrounded by trees.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "sur-ROUND: the things are all ROUND you.",
+    "formation": "A base verb in modern English. Its present meaning has been shaped by the word \"round\", which makes it easy to remember.",
+    "affixes": [],
+    "forms": [
+     "surrounds",
+     "surrounded",
+     "surrounding"
+    ]
+   },
+   {
+    "word": "surrounding",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Near and all around a place.",
+    "bn": "আশপাশের; চারপাশের; পার্শ্ববর্তী",
+    "ipa": "/səˈraʊndɪŋ/",
+    "say": "suh-ROWN-ding",
+    "ex": {
+     "everyday": "People come from the surrounding villages to shop at the Saturday market.",
+     "professional": "The factory must not release waste water onto the surrounding land.",
+     "speaking": "My hometown is small, but the surrounding countryside is really beautiful, with rivers and rice fields.",
+     "writing": "A new airport brings jobs, but it also increases noise and traffic in the surrounding area."
+    },
+    "syn": [
+     "nearby",
+     "neighboring",
+     "adjacent"
+    ],
+    "ant": [
+     "distant",
+     "faraway"
+    ],
+    "col": [
+     "the surrounding area",
+     "surrounding villages",
+     "surrounding countryside",
+     "surrounding buildings",
+     "the surrounding region",
+     "surrounding streets"
+    ],
+    "grammar": "Adjective, used only before a noun: the surrounding area. It has no comparative form and is not used with \"very\". The same spelling is also the -ing form of the verb: Hills are surrounding the town on all sides.",
+    "mistakes": "\"The surrounding\" alone is not a noun. Say \"the surrounding area\" (adjective + noun) or \"the surroundings\" (plural noun), not \"I like the surrounding of my college\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "The surrounding area is the area that surrounds the place you are talking about. Always add a noun after it.",
+    "formation": "surround (verb) + -ing → surrounding (adjective).",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "surroundings",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Everything that is around a person or a place: the buildings, land, objects and conditions there.",
+    "bn": "পারিপার্শ্বিক পরিবেশ; চারপাশ; পরিবেশ",
+    "ipa": "/səˈraʊndɪŋz/",
+    "say": "suh-ROWN-dingz",
+    "ex": {
+     "everyday": "The puppy needed a few days to get used to its new surroundings.",
+     "professional": "The hotel offers meeting rooms in quiet, comfortable surroundings.",
+     "speaking": "I study best in calm surroundings, so I usually go to the library instead of a busy café.",
+     "writing": "Children need safe and pleasant surroundings in order to learn well."
+    },
+    "syn": [
+     "environment",
+     "setting",
+     "background"
+    ],
+    "ant": [],
+    "col": [
+     "new surroundings",
+     "natural surroundings",
+     "familiar surroundings",
+     "beautiful surroundings",
+     "pleasant surroundings",
+     "get used to your surroundings"
+    ],
+    "grammar": "Plural noun. It always has -s and takes a plural verb: The surroundings are beautiful. It cannot be used with \"a\" or with a number.",
+    "mistakes": "Do not say \"a beautiful surrounding\" or \"the surroundings is\". Say \"beautiful surroundings\" and \"the surroundings are\". For air, water and nature in general, the word is \"the environment\", not \"the surroundings\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Many things surround you, not one, so the noun is always plural: surroundingS.",
+    "formation": "surrounding (adjective) + -s → surroundings (noun, always plural): the things that surround you.",
+    "affixes": [
+     "-ing",
+     "-s"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

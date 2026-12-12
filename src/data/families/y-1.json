@@ -1,0 +1,886 @@
+[
+ {
+  "id": "afford",
+  "base": "afford",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "society",
+   "urbanization"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Afford is the verb: to have enough money (or time) for something. Affordable describes a thing or a price that people can pay for. Unaffordable is the opposite. Affordability is the noun: how affordable something is.",
+  "root": {
+   "form": "geforthian",
+   "origin": "Old English",
+   "meaning": "to carry out, to manage to do something"
+  },
+  "usage": {
+   "basic": "Many young people do not have enough money to buy a house.",
+   "improved": "Many young people cannot afford to buy a house.",
+   "target": "afford",
+   "why": "\"Cannot afford\" replaces the long phrase \"do not have enough money\". It is the natural way to talk about what is possible with your money.",
+   "avoid": "Do not use \"afford\" without can, could or be able to. \"I afford a car\" sounds wrong — say \"I can afford a car\"."
+  },
+  "related": [
+   {
+    "word": "budget",
+    "note": "A plan for how much money you can spend. If something is within your budget, you can afford it."
+   },
+   {
+    "word": "cheap",
+    "note": "Low in price. Cheap can also suggest low quality; affordable sounds more positive."
+   }
+  ],
+  "members": [
+   {
+    "word": "afford",
+    "pos": "verb",
+    "role": "base",
+    "def": "To have enough money or time to buy or do something.",
+    "bn": "কেনার বা করার সামর্থ্য থাকা",
+    "ipa": "/əˈfɔːrd/",
+    "say": "uh-FORD",
+    "ex": {
+     "everyday": "We can't afford a new car this year.",
+     "professional": "The company cannot afford to lose its biggest client.",
+     "speaking": "When I was a student, I couldn't afford to eat out very often.",
+     "writing": "Many families in developing countries cannot afford basic health care."
+    },
+    "syn": [
+     "pay for",
+     "manage"
+    ],
+    "ant": [],
+    "col": [
+     "can afford",
+     "cannot afford to",
+     "afford the rent",
+     "afford to buy",
+     "afford the cost"
+    ],
+    "grammar": "Almost always used with can, could or be able to. Patterns: afford + noun (afford a car); afford + to + verb (afford to travel). Not normally used in the passive.",
+    "mistakes": "Do not say \"I can't afford buying it\". Say \"I can't afford to buy it\". Do not drop can: \"I afford it\" is wrong.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "If you can afFORD it, you can buy a FORD car — you have enough money.",
+    "formation": "A base verb. The other members are built from it: afford + -able → affordable.",
+    "affixes": [],
+    "forms": [
+     "affords",
+     "afforded",
+     "affording"
+    ]
+   },
+   {
+    "word": "affordable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Cheap enough for most people to buy or pay for.",
+    "bn": "সাধ্যের মধ্যে, সাশ্রয়ী",
+    "ipa": "/əˈfɔːrdəbəl/",
+    "say": "uh-FOR-duh-bul",
+    "ex": {
+     "everyday": "We are looking for an affordable apartment near the station.",
+     "professional": "Our goal is to offer high-quality products at affordable prices.",
+     "speaking": "In my city, public transport is quite affordable, so most people use buses.",
+     "writing": "Governments should invest in affordable housing for low-income families."
+    },
+    "syn": [
+     "reasonable",
+     "inexpensive",
+     "low-cost"
+    ],
+    "ant": [
+     "unaffordable",
+     "expensive"
+    ],
+    "col": [
+     "affordable housing",
+     "affordable price",
+     "affordable health care",
+     "easily affordable",
+     "more affordable"
+    ],
+    "grammar": "Adjective. Before a noun (affordable housing) or after be (The rent is affordable). Often followed by for: affordable for students.",
+    "mistakes": "Affordable describes the thing or the price, not the person. Not \"I am affordable to buy it\" but \"I can afford it\" or \"It is affordable for me\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "afford + able = you are ABLE to AFFORD it.",
+    "formation": "afford (verb) + -able (can be done) → affordable (adjective).",
+    "affixes": [
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unaffordable",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Too expensive for people to pay for.",
+    "bn": "সাধ্যের বাইরে",
+    "ipa": "/ˌʌnəˈfɔːrdəbəl/",
+    "say": "un-uh-FOR-duh-bul",
+    "ex": {
+     "everyday": "Rent in the city center has become unaffordable for us.",
+     "professional": "Without a discount, the software is unaffordable for small businesses.",
+     "speaking": "For many young people in my country, buying a flat is simply unaffordable.",
+     "writing": "When university fees become unaffordable, talented students from poor families lose their chance to study."
+    },
+    "syn": [
+     "too expensive",
+     "out of reach"
+    ],
+    "ant": [
+     "affordable"
+    ],
+    "col": [
+     "become unaffordable",
+     "unaffordable housing",
+     "unaffordable for many",
+     "simply unaffordable"
+    ],
+    "grammar": "Adjective. Often used after be or become, and followed by for + person: unaffordable for ordinary families.",
+    "mistakes": "The negative prefix is un-, not in- or dis-: unaffordable, never \"inaffordable\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "un- = not. UNaffordable = NOT affordable, the price is out of reach.",
+    "formation": "un- (not) + affordable → unaffordable.",
+    "affixes": [
+     "un-",
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "affordability",
+    "pos": "noun",
+    "role": "derived",
+    "def": "How easy or hard it is for people to pay for something.",
+    "bn": "ক্রয়সাধ্যতা, সাধ্যের মধ্যে থাকা",
+    "ipa": "/əˌfɔːrdəˈbɪləti/",
+    "say": "uh-for-duh-BIL-uh-tee",
+    "ex": {
+     "everyday": "Affordability is the main reason we chose this neighborhood.",
+     "professional": "The report compares the affordability of housing in ten major cities.",
+     "speaking": "For me, affordability matters more than the brand when I buy a phone.",
+     "writing": "The affordability of higher education has become a serious concern in many countries."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "housing affordability",
+     "affordability of health care",
+     "improve affordability",
+     "affordability crisis"
+    ],
+    "grammar": "Uncountable noun. Patterns: the affordability OF something; housing affordability.",
+    "mistakes": "Do not use a plural: not \"affordabilities\". Spelling: the ending -able changes to -ability.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "ABLE becomes ABILITY: affordable → affordability, just like possible → possibility.",
+    "formation": "affordable (adjective) → affordab- + -ility → affordability (noun). The ending -able changes to -ability.",
+    "affixes": [
+     "-ability"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "base": "bank",
+  "lists": [
+   "oxford3000",
+   "essential",
+   "business",
+   "everyday"
+  ],
+  "topics": [
+   "economy"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A bank is the company or place that keeps and lends money. A banker is a person who owns a bank or has an important job in one. Banking is the business or activity of banks.",
+  "root": {
+   "form": "banca",
+   "origin": "Old Italian",
+   "meaning": "a bench — the table where money changers did their work"
+  },
+  "usage": {
+   "basic": "I check my money and pay my bills on my phone.",
+   "improved": "I use mobile banking to check my balance and pay my bills.",
+   "target": "banking",
+   "why": "\"Banking\" names the whole activity of managing money through a bank in one word, so the sentence sounds exact and modern.",
+   "avoid": "Do not call everyone who works in a bank a \"banker\". The person at the counter is a \"bank teller\" or \"bank clerk\"; a banker usually has a senior job."
+  },
+  "related": [
+   {
+    "word": "loan",
+    "note": "Money that a bank lends to you and that you must pay back."
+   },
+   {
+    "word": "account",
+    "note": "The arrangement you have with a bank to keep your money there."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "bankrupt",
+    "note": "Not able to pay your debts. It comes from the same old word, but it is a separate family."
+   },
+   {
+    "word": "riverbank",
+    "note": "The land along the side of a river. This \"bank\" has the same spelling but a different meaning and history."
+   }
+  ],
+  "members": [
+   {
+    "word": "bank",
+    "pos": "noun",
+    "role": "base",
+    "def": "A company or place where people keep, borrow and move money.",
+    "bn": "ব্যাংক",
+    "ipa": "/bæŋk/",
+    "say": "BANK",
+    "ex": {
+     "everyday": "I need to go to the bank before it closes.",
+     "professional": "The bank approved our loan application within a week.",
+     "speaking": "I opened my first bank account when I started university.",
+     "writing": "Central banks play a key role in keeping prices stable."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "bank account",
+     "central bank",
+     "bank loan",
+     "bank transfer",
+     "bank statement",
+     "commercial bank"
+    ],
+    "grammar": "Countable noun. Prepositions: at the bank (the place), in the bank (money kept there), from a bank (borrow). As a verb, \"bank with\" means to have an account somewhere: I bank with a local bank.",
+    "mistakes": "Say \"I have money in the bank\", not \"on the bank\". The bank of a river is a different meaning with the same spelling.",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "Long ago, money changers sat at a BENCH (banca) in the market — that bench became the BANK.",
+    "formation": "A base noun. bank + -er → banker; bank + -ing → banking.",
+    "affixes": [],
+    "forms": [
+     "banks"
+    ]
+   },
+   {
+    "word": "banker",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who owns a bank or has an important job in one.",
+    "bn": "ব্যাংকার, ব্যাংক কর্মকর্তা",
+    "ipa": "/ˈbæŋkər/",
+    "say": "BANG-ker",
+    "ex": {
+     "everyday": "My uncle was a banker for thirty years.",
+     "professional": "The company hired an investment banker to manage the sale.",
+     "speaking": "My father wanted me to become a banker, but I chose teaching instead.",
+     "writing": "Some people argue that bankers are paid far more than their work is worth."
+    },
+    "syn": [
+     "financier"
+    ],
+    "ant": [],
+    "col": [
+     "investment banker",
+     "senior banker",
+     "central banker",
+     "successful banker"
+    ],
+    "grammar": "Countable noun for a person. It often has a word before it that shows the type: an investment banker.",
+    "mistakes": "Not every bank worker is a banker. The person who serves you at the counter is a bank teller or a bank clerk.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-er is a person who does a job: teacher, driver, banker.",
+    "formation": "bank (noun) + -er (a person) → banker.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "bankers"
+    ]
+   },
+   {
+    "word": "banking",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The business of banks, or the activity of using a bank's services.",
+    "bn": "ব্যাংকিং, ব্যাংকের লেনদেন",
+    "ipa": "/ˈbæŋkɪŋ/",
+    "say": "BANG-king",
+    "ex": {
+     "everyday": "Online banking saves me a trip to the branch.",
+     "professional": "She has worked in banking for over ten years.",
+     "speaking": "I do almost all my banking on my phone these days.",
+     "writing": "Mobile banking has given millions of rural people access to financial services."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "online banking",
+     "mobile banking",
+     "banking system",
+     "banking sector",
+     "investment banking",
+     "banking services"
+    ],
+    "grammar": "Uncountable noun. No article for the general activity: work in banking. Often used before another noun: the banking sector.",
+    "mistakes": "Do not say \"a banking\" or \"bankings\". Say \"the banking sector\" or simply \"banking\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "bank + -ing = everything a bank is DOING: saving, lending and moving money.",
+    "formation": "bank + -ing (an activity) → banking (noun).",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "bankrupt",
+  "base": "bankrupt",
+  "lists": [
+   "business",
+   "ielts"
+  ],
+  "topics": [
+   "economy"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Bankrupt is the adjective: a person or company that cannot pay its debts. Bankruptcy is the noun: the state of being bankrupt, or the legal process for it.",
+  "root": {
+   "form": "banca rotta",
+   "origin": "Italian",
+   "meaning": "broken bench — the table of a money changer who could not pay"
+  },
+  "usage": {
+   "basic": "The company lost all its money and could not pay what it owed.",
+   "improved": "The company went bankrupt.",
+   "target": "bankrupt",
+   "why": "\"Went bankrupt\" says in two words that the company could not pay its debts and failed. It is the standard expression in business and in the news.",
+   "avoid": "Do not use \"bankrupt\" just because you have little money this month. \"I'm bankrupt until payday\" is only a joke — say \"I'm short of money\" or, informally, \"I'm broke\"."
+  },
+  "related": [
+   {
+    "word": "insolvent",
+    "note": "A formal word for not having enough money to pay debts. Used mostly in law and accounting."
+   },
+   {
+    "word": "broke",
+    "note": "Informal: having no money right now. It is about your pocket today, not a legal state."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "bank",
+    "note": "The place that keeps money. Bank, banker and banking form a separate family."
+   }
+  ],
+  "members": [
+   {
+    "word": "bankrupt",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Not able to pay your debts, and officially said to be so by law.",
+    "bn": "দেউলিয়া",
+    "ipa": "/ˈbæŋkrʌpt/",
+    "say": "BANK-rupt",
+    "ex": {
+     "everyday": "The shop on our street went bankrupt last year.",
+     "professional": "Several of our suppliers went bankrupt during the recession.",
+     "speaking": "My uncle's business went bankrupt, so he had to start again from zero.",
+     "writing": "Without government support, many small firms would have gone bankrupt during the crisis."
+    },
+    "syn": [
+     "insolvent",
+     "ruined"
+    ],
+    "ant": [
+     "solvent"
+    ],
+    "col": [
+     "go bankrupt",
+     "be declared bankrupt",
+     "nearly bankrupt",
+     "bankrupt company"
+    ],
+    "grammar": "Adjective. The most common pattern is go bankrupt; also be declared bankrupt. It can also be a verb: The court case bankrupted the firm.",
+    "mistakes": "Say \"go bankrupt\", not \"become bankruptcy\" or \"fall bankrupt\". Bankrupt is the adjective; bankruptcy is the noun.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "bank + RUPT (broken, as in interrupt and erupt): your bank is broken.",
+    "formation": "From Italian banca rotta (broken bench). The -rupt part means broken, as in interrupt.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "bankruptcy",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The state of not being able to pay your debts, or the legal process for this.",
+    "bn": "দেউলিয়াত্ব",
+    "ipa": "/ˈbæŋkrʌptsi/",
+    "say": "BANK-rupt-see",
+    "ex": {
+     "everyday": "The family lost their home after the bankruptcy.",
+     "professional": "The airline filed for bankruptcy after two years of heavy losses.",
+     "speaking": "I read that many restaurants in my city faced bankruptcy during the pandemic.",
+     "writing": "A sudden rise in interest rates can push heavily indebted companies into bankruptcy."
+    },
+    "syn": [
+     "insolvency",
+     "financial ruin"
+    ],
+    "ant": [
+     "solvency"
+    ],
+    "col": [
+     "file for bankruptcy",
+     "declare bankruptcy",
+     "face bankruptcy",
+     "on the verge of bankruptcy",
+     "bankruptcy court"
+    ],
+    "grammar": "Uncountable for the state (face bankruptcy); countable for single cases (a rise in bankruptcies). Common pattern: file for bankruptcy.",
+    "mistakes": "Spelling: keep the t — bankruptcy, not \"bankrupcy\". Say \"file for bankruptcy\", not \"file a bankruptcy on\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "bankrupT + CY: the t is almost silent when you speak, so remember to write it.",
+    "formation": "bankrupt (adjective) + -cy (a state) → bankruptcy (noun).",
+    "affixes": [
+     "-cy"
+    ],
+    "forms": [
+     "bankruptcies"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "capital",
+  "base": "capital",
+  "lists": [
+   "oxford3000",
+   "business",
+   "ielts"
+  ],
+  "topics": [
+   "economy",
+   "globalization",
+   "government"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Capital is money or property used to start or grow a business (it also means a country's main city, and a big letter). Capitalism is the economic system based on private ownership. A capitalist is a person who supports or profits from that system. Capitalize means to write with a capital letter, or (capitalize on) to use a chance well.",
+  "root": {
+   "form": "caput / capitalis",
+   "origin": "Latin",
+   "meaning": "head — the head or chief thing"
+  },
+  "usage": {
+   "basic": "She did not have enough money to start her business.",
+   "improved": "She did not have enough capital to start her business.",
+   "target": "capital",
+   "why": "\"Capital\" is the exact word for money that is used to start or grow a business, not money for daily spending.",
+   "avoid": "Do not call everyday money \"capital\". \"I have no capital for lunch\" is wrong — say \"I have no money for lunch\"."
+  },
+  "related": [
+   {
+    "word": "assets",
+    "note": "Valuable things that a person or company owns, such as buildings, machines and cash."
+   },
+   {
+    "word": "socialism",
+    "note": "An economic system where the state owns or controls the main industries. Often compared with capitalism."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "capitol",
+    "note": "A building where lawmakers meet, especially in the United States. Capital with -al is the city or the money."
+   }
+  ],
+  "members": [
+   {
+    "word": "capital",
+    "pos": "noun",
+    "role": "base",
+    "def": "Money or property used to start or grow a business; also the main city of a country.",
+    "bn": "মূলধন, পুঁজি; রাজধানী",
+    "ipa": "/ˈkæpɪtəl/",
+    "say": "KAP-ih-tul",
+    "ex": {
+     "everyday": "Dhaka is the capital of Bangladesh.",
+     "professional": "The startup raised enough capital to open a second office.",
+     "speaking": "I would love to open a small café one day, but I don't have the capital yet.",
+     "writing": "Developing countries need foreign capital to build roads, ports and power stations."
+    },
+    "syn": [
+     "funds",
+     "assets"
+    ],
+    "ant": [],
+    "col": [
+     "raise capital",
+     "foreign capital",
+     "capital city",
+     "capital investment",
+     "human capital",
+     "working capital"
+    ],
+    "grammar": "Uncountable when it means business money (raise capital, not \"a capital\"). Countable when it means a city (the capital of France) or a big letter (write in capitals).",
+    "mistakes": "Do not say \"capitals\" for business money. Do not confuse capital with capitol (a government building in the US).",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "CAP = head (as in captain): the capital is the HEAD city, and capital is the HEAD money that starts a business.",
+    "formation": "From Latin capitalis (of the head). It is the base noun of the family.",
+    "affixes": [],
+    "forms": [
+     "capitals"
+    ]
+   },
+   {
+    "word": "capitalism",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An economic system in which businesses are owned by private people, not the state, and are run for profit.",
+    "bn": "পুঁজিবাদ",
+    "ipa": "/ˈkæpɪtəlɪzəm/",
+    "say": "KAP-ih-tul-iz-um",
+    "ex": {
+     "everyday": "We learned about capitalism in our economics class.",
+     "professional": "The book examines how modern capitalism rewards new ideas.",
+     "speaking": "I think capitalism encourages people to work hard, but it can also increase inequality.",
+     "writing": "Critics of capitalism argue that it widens the gap between rich and poor."
+    },
+    "syn": [
+     "free enterprise",
+     "market economy"
+    ],
+    "ant": [
+     "socialism",
+     "communism"
+    ],
+    "col": [
+     "modern capitalism",
+     "global capitalism",
+     "free-market capitalism",
+     "rise of capitalism",
+     "critics of capitalism"
+    ],
+    "grammar": "Uncountable noun. No article in general statements: Capitalism encourages competition.",
+    "mistakes": "Do not say \"the capitalism\" for the general idea. Do not confuse it with capitalist, which is the person.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ism = a system of ideas: socialism, communism, capitalism — the system built on CAPITAL.",
+    "formation": "capital (noun) + -ism (a system or belief) → capitalism.",
+    "affixes": [
+     "-ism"
+    ],
+    "forms": []
+   },
+   {
+    "word": "capitalist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who supports capitalism, or who uses their money to own businesses and make profit.",
+    "bn": "পুঁজিবাদী, পুঁজিপতি",
+    "ipa": "/ˈkæpɪtəlɪst/",
+    "say": "KAP-ih-tul-ist",
+    "ex": {
+     "everyday": "He jokes that he became a capitalist the day he opened his first shop.",
+     "professional": "A venture capitalist agreed to put money into the young company.",
+     "speaking": "I wouldn't call myself a capitalist, but I do believe hard work should be rewarded.",
+     "writing": "In a market economy, capitalists place their money where they expect the highest returns."
+    },
+    "syn": [
+     "investor",
+     "financier"
+    ],
+    "ant": [
+     "socialist",
+     "communist"
+    ],
+    "col": [
+     "venture capitalist",
+     "capitalist economy",
+     "capitalist system",
+     "capitalist society",
+     "wealthy capitalist"
+    ],
+    "grammar": "Countable noun for a person. It is also used as an adjective before a noun: a capitalist economy, capitalist countries.",
+    "mistakes": "Capitalist is the person or the describing word; capitalism is the system. Not \"a capitalism country\" but \"a capitalist country\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ist is a person: artist, scientist, capitalist.",
+    "formation": "capital (noun) + -ist (a person who believes in or does something) → capitalist.",
+    "affixes": [
+     "-ist"
+    ],
+    "forms": [
+     "capitalists"
+    ]
+   },
+   {
+    "word": "capitalize",
+    "alt": [
+     "capitalise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To write a word with a big first letter; (capitalize on) to use a situation to get an advantage.",
+    "bn": "বড় হাতের অক্ষরে লেখা; (সুযোগ) কাজে লাগানো",
+    "ipa": "/ˈkæpɪtəlaɪz/",
+    "say": "KAP-ih-tul-ize",
+    "ex": {
+     "everyday": "Remember to capitalize the first word of every sentence.",
+     "professional": "We should capitalize on the growing demand for online courses.",
+     "speaking": "I try to capitalize on my free time by learning new skills.",
+     "writing": "Countries with young populations can capitalize on this advantage by improving education."
+    },
+    "syn": [
+     "take advantage of",
+     "make the most of",
+     "exploit"
+    ],
+    "ant": [],
+    "col": [
+     "capitalize on an opportunity",
+     "capitalize on success",
+     "capitalize on demand",
+     "capitalize a word",
+     "fully capitalize on"
+    ],
+    "grammar": "With the meaning \"use an advantage\" it always takes on: capitalize ON something. With the meaning \"write with a capital letter\" it takes a direct object: capitalize the name.",
+    "mistakes": "Do not forget on: not \"capitalize the opportunity\" but \"capitalize on the opportunity\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "To capitalize ON a chance is to turn it into CAPITAL — something valuable for you.",
+    "formation": "capital (noun) + -ize (to make or do) → capitalize (verb). British spelling: capitalise.",
+    "affixes": [
+     "-ize"
+    ],
+    "forms": [
+     "capitalizes",
+     "capitalized",
+     "capitalizing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cost",
+  "base": "cost",
+  "lists": [
+   "oxford3000",
+   "essential",
+   "business",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "economy"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Cost (noun) is the money you need for something. Cost (verb) says how much money something needs. Costly describes something that costs a lot or causes big problems. Cost-effective describes something that gives good results for the money spent.",
+  "usage": {
+   "basic": "The new system gives good results and does not need much money.",
+   "improved": "The new system is cost-effective.",
+   "target": "cost-effective",
+   "why": "\"Cost-effective\" says in one word that the result is worth the money. It is very common in business writing and in IELTS essays.",
+   "avoid": "\"Cost-effective\" does not simply mean cheap. Do not use it for a low price alone: a cheap phone that breaks in a month is not cost-effective."
+  },
+  "related": [
+   {
+    "word": "price",
+    "note": "The amount a seller asks for. Cost is what the buyer or maker actually has to spend."
+   },
+   {
+    "word": "fee",
+    "note": "Money you pay for a service, such as a school fee or a doctor's fee."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "coast",
+    "note": "The land beside the sea. It has a different vowel sound (KOHST) and a different spelling."
+   }
+  ],
+  "members": [
+   {
+    "word": "cost",
+    "pos": "noun",
+    "role": "base",
+    "def": "The amount of money needed to buy, make or do something.",
+    "bn": "খরচ, ব্যয়",
+    "ipa": "/kɔːst/",
+    "say": "KAWST",
+    "ex": {
+     "everyday": "The cost of the repair was higher than I expected.",
+     "professional": "We need to reduce our production costs by ten percent.",
+     "speaking": "The cost of living in my city has gone up a lot in recent years.",
+     "writing": "The high cost of medical treatment prevents many poor people from visiting a doctor."
+    },
+    "syn": [
+     "price",
+     "expense",
+     "charge"
+    ],
+    "ant": [],
+    "col": [
+     "cost of living",
+     "high cost",
+     "reduce costs",
+     "cover the cost",
+     "at a cost of",
+     "running costs"
+    ],
+    "grammar": "Countable or uncountable. Pattern: the cost OF something. The plural costs often means the money a business has to spend: cut costs.",
+    "mistakes": "A cost is high or low, not expensive or cheap: not \"the cost is expensive\" but \"the cost is high\". Say \"the cost of living\", not \"the cost for living\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Price is what is written on the label; cost is what really leaves your pocket.",
+    "formation": "A base word. The noun and the verb have the same form.",
+    "affixes": [],
+    "forms": [
+     "costs"
+    ]
+   },
+   {
+    "word": "cost",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To have a particular price; to need a certain amount of money.",
+    "bn": "দাম হওয়া, খরচ পড়া",
+    "ipa": "/kɔːst/",
+    "say": "KAWST",
+    "ex": {
+     "everyday": "How much does this jacket cost?",
+     "professional": "The delay cost the company thousands of dollars.",
+     "speaking": "My laptop cost a lot, but it was worth every penny.",
+     "writing": "Building new motorways costs billions, yet it rarely solves traffic problems."
+    },
+    "syn": [
+     "be priced at",
+     "come to"
+    ],
+    "ant": [],
+    "col": [
+     "cost a lot",
+     "cost a fortune",
+     "cost money",
+     "cost twice as much",
+     "cost someone their job"
+    ],
+    "grammar": "Irregular verb: cost – cost – cost. Patterns: It costs + amount; It cost me + amount; It costs + amount + to + verb. Not used in the passive.",
+    "mistakes": "Do not say \"It costed 500 taka\". Say \"It cost 500 taka\". Do not say \"The price costs…\"; say \"It costs…\" or \"The price is…\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Cost never changes: today it costs, yesterday it cost — like cut, put and hit.",
+    "formation": "The same form as the noun cost; no ending is added.",
+    "affixes": [],
+    "forms": [
+     "costs",
+     "costing"
+    ]
+   },
+   {
+    "word": "costly",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Costing a lot of money, or causing a lot of problems or loss.",
+    "bn": "ব্যয়বহুল",
+    "ipa": "/ˈkɔːstli/",
+    "say": "KAWST-lee",
+    "ex": {
+     "everyday": "Repairing an old car can be more costly than buying a new one.",
+     "professional": "Hiring the wrong person is a costly mistake for any company.",
+     "speaking": "Private education is quite costly in my country, so many families struggle to pay for it.",
+     "writing": "Although renewable energy is costly at first, it saves money in the long term."
+    },
+    "syn": [
+     "expensive",
+     "pricey"
+    ],
+    "ant": [
+     "cheap",
+     "inexpensive"
+    ],
+    "col": [
+     "costly mistake",
+     "costly process",
+     "prove costly",
+     "costly delay",
+     "extremely costly"
+    ],
+    "grammar": "Adjective, even though it ends in -ly (it is not an adverb). Before a noun (a costly mistake) or after be / prove (It proved costly).",
+    "mistakes": "Costly is not an adverb. Not \"He bought it costly\" but \"He paid a lot for it\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Costly looks like an adverb but is an adjective, like friendly and lovely.",
+    "formation": "cost (noun) + -ly → costly (adjective). Here -ly makes an adjective, as in friendly.",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": [
+     "costlier",
+     "costliest"
+    ]
+   },
+   {
+    "word": "cost-effective",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Giving good results for the amount of money spent.",
+    "bn": "ব্যয়সাশ্রয়ী",
+    "ipa": "/ˌkɔːst ɪˈfektɪv/",
+    "say": "kawst-ih-FEK-tiv",
+    "ex": {
+     "everyday": "Cooking at home is more cost-effective than ordering food every day.",
+     "professional": "Email is still one of the most cost-effective ways to reach customers.",
+     "speaking": "I think cycling is the most cost-effective way to get around my city.",
+     "writing": "Preventing disease through vaccination is far more cost-effective than treating it later."
+    },
+    "syn": [
+     "economical",
+     "efficient"
+    ],
+    "ant": [
+     "wasteful",
+     "uneconomical"
+    ],
+    "col": [
+     "cost-effective solution",
+     "cost-effective way",
+     "cost-effective method",
+     "highly cost-effective",
+     "prove cost-effective"
+    ],
+    "grammar": "Adjective, written with a hyphen. Before a noun (a cost-effective solution) or after be. Comparative: more cost-effective.",
+    "mistakes": "It does not just mean cheap. Something is cost-effective only when the result is good for the money. Keep the hyphen.",
+    "cefr": "C1",
+    "freq": "high",
+    "memory": "COST + EFFECTIVE: a low cost AND a good effect together.",
+    "formation": "cost (noun) + effective (adjective), joined with a hyphen → cost-effective.",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ }
+]

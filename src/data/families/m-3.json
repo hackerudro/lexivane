@@ -1,0 +1,1026 @@
+[
+ {
+  "id": "confirm",
+  "base": "confirm",
+  "lists": [
+   "awl",
+   "ielts",
+   "oxford3000",
+   "business",
+   "everyday"
+  ],
+  "topics": [
+   "science",
+   "healthcare",
+   "employment"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Confirm is the action: to say or show that something is definitely true or definitely arranged. Confirmation is the statement, message or proof that does this. Confirmed describes something that has been shown to be true or made definite. Unconfirmed is the opposite: nobody has yet shown that it is true.",
+  "root": {
+   "form": "con- + firmare",
+   "origin": "Latin",
+   "meaning": "to make firm, to make strong"
+  },
+  "usage": {
+   "basic": "The new study shows that the earlier results were really true.",
+   "improved": "The new study confirms the earlier results.",
+   "target": "confirms",
+   "why": "\"Confirm\" means to make something certain that people already believed or expected. It tells the reader that the earlier results now have extra support.",
+   "avoid": "Do not use \"confirm\" for completely new information. If nobody expected or suggested it before, use \"show\", \"reveal\" or \"announce\". Also, \"Please confirm me\" is wrong — say \"Please confirm\" or \"Please let me know\"."
+  },
+  "related": [
+   {
+    "word": "verify",
+    "note": "To check carefully that something is true or correct. Verify is the checking; confirm is saying the result is \"yes\"."
+   },
+   {
+    "word": "prove",
+    "note": "To show with facts that something is true. Stronger than confirm."
+   },
+   {
+    "word": "affirm",
+    "note": "To state firmly and publicly that something is true. Formal. It shares the root \"firm\" but is a separate word."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "conform",
+    "note": "To follow rules or behave like other people (conform to the standard). One letter different from confirm, with a very different meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "confirm",
+    "pos": "verb",
+    "role": "base",
+    "def": "To say or show that something is definitely true, or that an arrangement is definite.",
+    "bn": "নিশ্চিত করা",
+    "ipa": "/kənˈfɜːrm/",
+    "say": "kun-FURM",
+    "ex": {
+     "everyday": "I called the restaurant to confirm our table for eight o'clock.",
+     "professional": "Please confirm your attendance by Friday.",
+     "speaking": "Living abroad confirmed my belief that people everywhere want the same basic things.",
+     "writing": "Recent research confirms that regular exercise reduces the risk of heart disease."
+    },
+    "syn": [
+     "verify",
+     "prove",
+     "check",
+     "validate"
+    ],
+    "ant": [
+     "deny",
+     "contradict",
+     "disprove"
+    ],
+    "col": [
+     "confirm a booking",
+     "confirm the details",
+     "confirm that",
+     "confirm a diagnosis",
+     "confirm your attendance",
+     "confirm receipt"
+    ],
+    "grammar": "Transitive: confirm + noun (confirm the date); confirm + that clause; confirm + what / whether clause. Formal emails: \"Please confirm receipt of this message.\"",
+    "mistakes": "Do not put a person directly after it: say \"Please confirm the time (with me)\", not \"Please confirm me the time\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "conFIRM: you make the plan FIRM, so it will not move.",
+    "formation": "From Latin confirmare: con- (completely) + firmare (to make firm).",
+    "affixes": [
+     "con-"
+    ],
+    "forms": [
+     "confirms",
+     "confirmed",
+     "confirming"
+    ]
+   },
+   {
+    "word": "confirmation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A statement, message or proof that something is true or definitely arranged.",
+    "bn": "নিশ্চিতকরণ, নিশ্চয়তা",
+    "ipa": "/ˌkɑːnfərˈmeɪʃən/",
+    "say": "kon-fer-MAY-shun",
+    "ex": {
+     "everyday": "I received a confirmation email a few minutes after I booked the flight.",
+     "professional": "We are still waiting for written confirmation from the client.",
+     "speaking": "I was very relieved when I finally got confirmation of my university place.",
+     "writing": "The results provide further confirmation that early education improves children's later success."
+    },
+    "syn": [
+     "proof",
+     "verification",
+     "evidence"
+    ],
+    "ant": [
+     "denial"
+    ],
+    "col": [
+     "confirmation email",
+     "written confirmation",
+     "receive confirmation",
+     "confirmation of the booking",
+     "official confirmation",
+     "await confirmation"
+    ],
+    "grammar": "Countable or uncountable. Patterns: confirmation OF something; confirmation THAT + clause. Common verbs: receive, get, send, await.",
+    "mistakes": "Do not say \"I got a confirm\". The noun is \"confirmation\": \"I got a confirmation.\"",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "After every online order you get a CONFIRMATION email — the proof that it is real.",
+    "formation": "confirm (verb) + -ation → confirmation (noun).",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": [
+     "confirmations"
+    ]
+   },
+   {
+    "word": "confirmed",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Shown to be true or made definite; no longer in doubt.",
+    "bn": "নিশ্চিত, প্রমাণিত",
+    "ipa": "/kənˈfɜːrmd/",
+    "say": "kun-FURMD",
+    "ex": {
+     "everyday": "You cannot enter the hotel without a confirmed booking.",
+     "professional": "We now have twelve confirmed orders for the new model.",
+     "speaking": "I do not want to tell my family until I have a confirmed job offer.",
+     "writing": "The number of confirmed cases of the disease doubled within a single month."
+    },
+    "syn": [
+     "definite",
+     "proven",
+     "verified"
+    ],
+    "ant": [
+     "unconfirmed",
+     "uncertain"
+    ],
+    "col": [
+     "confirmed case",
+     "confirmed booking",
+     "confirmed order",
+     "confirmed report",
+     "confirmed date"
+    ],
+    "grammar": "Adjective, almost always before a noun (a confirmed case). It can also mean \"fixed in a habit and unlikely to change\": a confirmed bachelor.",
+    "mistakes": "As an adjective it describes a noun: \"a confirmed booking\". Do not use it for a person who feels sure: say \"I am sure\" or \"I am certain\", not \"I am confirmed\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "News language: \"500 confirmed cases\" = cases that tests have proved.",
+    "formation": "confirm (verb) + -ed → confirmed, used as an adjective.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unconfirmed",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not yet shown to be true; not yet checked or made definite.",
+    "bn": "অনিশ্চিত, এখনো যাচাই হয়নি এমন",
+    "ipa": "/ˌʌnkənˈfɜːrmd/",
+    "say": "un-kun-FURMD",
+    "ex": {
+     "everyday": "There are unconfirmed rumors that the school will close next year.",
+     "professional": "The meeting time is still unconfirmed, so please keep the whole afternoon free.",
+     "speaking": "I try not to share unconfirmed news on social media because it might be false.",
+     "writing": "Unconfirmed reports spread quickly online and can cause unnecessary panic."
+    },
+    "syn": [
+     "unverified",
+     "unproven",
+     "uncertain"
+    ],
+    "ant": [
+     "confirmed",
+     "verified"
+    ],
+    "col": [
+     "unconfirmed reports",
+     "unconfirmed rumors",
+     "unconfirmed information",
+     "remain unconfirmed",
+     "still unconfirmed"
+    ],
+    "grammar": "Adjective. Before a noun (unconfirmed reports) or after be / remain (The news remains unconfirmed).",
+    "mistakes": "The negative is \"unconfirmed\", not \"inconfirmed\" or \"disconfirmed\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Journalists say \"according to unconfirmed reports\" when they are not yet sure.",
+    "formation": "un- (not) + confirmed → unconfirmed.",
+    "affixes": [
+     "un-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "contrast",
+  "base": "contrast",
+  "lists": [
+   "awl",
+   "ielts",
+   "oxford3000"
+  ],
+  "topics": [
+   "education",
+   "society",
+   "culture"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "A contrast (noun, stress on CON-) is a clear difference between two things when you put them side by side. To contrast (verb, stress on -TRAST) is to compare two things in order to show how they are different, or to be clearly different from something. Contrasting describes two or more things that are very different from each other.",
+  "root": {
+   "form": "contra- + stare",
+   "origin": "Latin",
+   "meaning": "to stand against"
+  },
+  "usage": {
+   "basic": "Life in the village is slow and quiet. But life in the city is fast and noisy.",
+   "improved": "Life in the village is slow and quiet. In contrast, city life is fast and noisy.",
+   "target": "contrast",
+   "why": "\"In contrast\" tells the reader clearly that the second idea is the opposite of the first. It is a stronger and more academic link than \"but\", and very useful in both IELTS Writing tasks.",
+   "avoid": "Do not use \"in contrast\" when the two things are only a little different, or when the second sentence simply adds a surprising fact about the SAME thing — then use \"however\". \"In contrast\" needs two different subjects that you set side by side. Do not confuse it with \"on the contrary\", which is used to reject an idea."
+  },
+  "related": [
+   {
+    "word": "compare",
+    "note": "To look at how things are similar AND different. Contrast looks only at the differences."
+   },
+   {
+    "word": "difference",
+    "note": "The general word. A contrast is a strong, clear difference that you notice easily."
+   },
+   {
+    "word": "whereas",
+    "note": "A linking word that puts two opposite facts in one sentence: Some people love cities, whereas others prefer villages."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "contract",
+    "note": "A written legal agreement. Only one letter different from contrast."
+   },
+   {
+    "word": "contrary",
+    "note": "Opposite. \"On the contrary\" rejects what was just said; \"in contrast\" compares two different things."
+   }
+  ],
+  "members": [
+   {
+    "word": "contrast",
+    "pos": "noun",
+    "role": "base",
+    "def": "A clear difference between two or more things that you can see when you compare them.",
+    "bn": "বৈপরীত্য, স্পষ্ট পার্থক্য",
+    "ipa": "/ˈkɑːntræst/",
+    "say": "KON-trast",
+    "ex": {
+     "everyday": "I love the contrast between the white walls and the dark wooden floor.",
+     "professional": "There is a sharp contrast between this year's sales figures and last year's.",
+     "speaking": "My hometown is very quiet, in contrast to Dhaka, where I live now.",
+     "writing": "In contrast to older generations, many young people today prefer to rent rather than buy a home."
+    },
+    "syn": [
+     "difference",
+     "opposition",
+     "distinction"
+    ],
+    "ant": [
+     "similarity"
+    ],
+    "col": [
+     "in contrast",
+     "by contrast",
+     "in contrast to",
+     "sharp contrast",
+     "stark contrast",
+     "the contrast between"
+    ],
+    "grammar": "Countable or uncountable noun. Patterns: a contrast BETWEEN A and B; in contrast TO / WITH something. \"In contrast, …\" / \"By contrast, …\" start a sentence and take a comma.",
+    "mistakes": "Do not say \"in the contrast\" or \"on contrast\". The fixed phrases are \"in contrast\" and \"by contrast\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Black on white is high CONTRAST — the two colors stand against each other.",
+    "formation": "From Latin contra (against) + stare (to stand). The noun is stressed on the first syllable: KON-trast.",
+    "affixes": [
+     "contra-"
+    ],
+    "forms": [
+     "contrasts"
+    ]
+   },
+   {
+    "word": "contrast",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To compare two things to show how they are different; or to be clearly different from something else.",
+    "bn": "তুলনা করে পার্থক্য দেখানো; স্পষ্টভাবে আলাদা হওয়া",
+    "ipa": "/kənˈtræst/",
+    "say": "kun-TRAST",
+    "ex": {
+     "everyday": "The red curtains contrast nicely with the pale yellow walls.",
+     "professional": "The report contrasts our performance with that of our main competitors.",
+     "speaking": "The calm life in my village contrasts sharply with the busy life I have in the capital.",
+     "writing": "This essay will compare and contrast the benefits of online and classroom learning."
+    },
+    "syn": [
+     "differ",
+     "compare",
+     "set against"
+    ],
+    "ant": [
+     "match",
+     "resemble"
+    ],
+    "col": [
+     "contrast sharply with",
+     "contrast A with B",
+     "compare and contrast",
+     "contrast strongly",
+     "contrast markedly with"
+    ],
+    "grammar": "Transitive: contrast A WITH B (= compare to show differences). Intransitive: A contrasts WITH B (= A is very different from B). The verb is stressed on the second syllable.",
+    "mistakes": "Stress: noun KON-trast, verb kun-TRAST. And say \"contrast with\", not \"contrast to\" after the verb.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Exam instruction: \"Compare and contrast\" = show what is the same AND what is different.",
+    "formation": "The same spelling as the noun, but the stress moves to the second syllable for the verb.",
+    "affixes": [
+     "contra-"
+    ],
+    "forms": [
+     "contrasts",
+     "contrasted",
+     "contrasting"
+    ]
+   },
+   {
+    "word": "contrasting",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very different from each other in style, color or opinion.",
+    "bn": "বিপরীতধর্মী, একেবারে ভিন্ন",
+    "ipa": "/kənˈtræstɪŋ/",
+    "say": "kun-TRAS-ting",
+    "ex": {
+     "everyday": "She wore a blue dress with a contrasting yellow scarf.",
+     "professional": "The two directors have contrasting ideas about how to grow the business.",
+     "speaking": "My brother and I have contrasting personalities: he is outgoing, and I am rather shy.",
+     "writing": "There are two contrasting views on whether governments should fund the arts."
+    },
+    "syn": [
+     "different",
+     "opposing",
+     "conflicting"
+    ],
+    "ant": [
+     "similar",
+     "matching"
+    ],
+    "col": [
+     "contrasting views",
+     "contrasting colors",
+     "contrasting opinions",
+     "contrasting styles",
+     "contrasting approaches",
+     "sharply contrasting"
+    ],
+    "grammar": "Adjective used before a plural noun (contrasting views) or a single noun that is set against another (a contrasting color).",
+    "mistakes": "Do not say \"contrasted views\" for \"very different views\". The adjective is \"contrasting\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A Task 2 \"discuss both views\" question gives you two CONTRASTING views.",
+    "formation": "contrast (verb) + -ing → contrasting (adjective).",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "convert",
+  "base": "convert",
+  "lists": [
+   "awl",
+   "ielts",
+   "oxford3000",
+   "technology",
+   "science"
+  ],
+  "topics": [
+   "technology",
+   "environment",
+   "science",
+   "economy"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Convert is the action: to change something from one form, use or system into another. Conversion is the process or the result of this change. Convertible describes something that can be changed into another form. A converter is a device or program that does the changing.",
+  "root": {
+   "form": "con- + vertere",
+   "origin": "Latin",
+   "meaning": "to turn around, to turn into"
+  },
+  "usage": {
+   "basic": "Solar panels change sunlight into electricity.",
+   "improved": "Solar panels convert sunlight into electricity.",
+   "target": "convert",
+   "why": "\"Convert\" means to change something into a different form that has a new use. It is the exact word for energy, money, files, measurements and buildings.",
+   "avoid": "Do not use \"convert\" for ordinary changes where nothing becomes a new form. \"I converted my clothes\" or \"I converted my mind\" are wrong — say \"I changed my clothes\" and \"I changed my mind\"."
+  },
+  "related": [
+   {
+    "word": "transform",
+    "note": "To change completely in appearance or character. More dramatic than convert."
+   },
+   {
+    "word": "exchange",
+    "note": "To give one thing and receive another. You exchange money at a bank; the bank converts taka into dollars."
+   },
+   {
+    "word": "translate",
+    "note": "To change words from one language into another."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "converse",
+    "note": "To have a conversation (formal). It looks like convert but belongs with conversation."
+   },
+   {
+    "word": "covert",
+    "note": "Secret or hidden (a covert operation). No n, and a different meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "convert",
+    "pos": "verb",
+    "role": "base",
+    "def": "To change something into a different form, system or use; or to change in this way.",
+    "bn": "রূপান্তর করা, এক রূপ থেকে অন্য রূপে বদলানো",
+    "ipa": "/kənˈvɜːrt/",
+    "say": "kun-VURT",
+    "ex": {
+     "everyday": "We converted the spare bedroom into a small office.",
+     "professional": "Please convert the document to PDF before you send it to the client.",
+     "speaking": "When I travel, I always convert prices into taka in my head to see if something is expensive.",
+     "writing": "Modern power plants can convert household waste into useful energy."
+    },
+    "syn": [
+     "change",
+     "turn",
+     "transform",
+     "adapt"
+    ],
+    "ant": [],
+    "col": [
+     "convert into",
+     "convert to",
+     "convert energy",
+     "convert currency",
+     "convert a file",
+     "convert a building"
+    ],
+    "grammar": "Patterns: convert A INTO / TO B (convert dollars into taka); convert TO something (She converted to Islam; The farm converted to solar power). Transitive or intransitive.",
+    "mistakes": "Do not say \"convert sunlight as electricity\" or \"convert in electricity\". Use INTO or TO.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "con-VERT: -vert means turn (as in reverse). To convert is to TURN one thing INTO another.",
+    "formation": "From Latin convertere: con- (completely) + vertere (to turn). There is also a noun, a convert (KON-vurt): a person who has changed religion or opinion.",
+    "affixes": [
+     "con-"
+    ],
+    "forms": [
+     "converts",
+     "converted",
+     "converting"
+    ]
+   },
+   {
+    "word": "conversion",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act or process of changing something from one form, system or use to another.",
+    "bn": "রূপান্তর",
+    "ipa": "/kənˈvɜːrʒən/",
+    "say": "kun-VUR-zhun",
+    "ex": {
+     "everyday": "The conversion of the old garage into a bedroom cost less than we expected.",
+     "professional": "Our website has a conversion rate of three percent from visitors to buyers.",
+     "speaking": "I use an app on my phone for currency conversion whenever I shop online.",
+     "writing": "The conversion of farmland into housing threatens food production in many countries."
+    },
+    "syn": [
+     "change",
+     "transformation",
+     "switch"
+    ],
+    "ant": [],
+    "col": [
+     "conversion rate",
+     "currency conversion",
+     "conversion of A into B",
+     "energy conversion",
+     "loft conversion",
+     "conversion to"
+    ],
+    "grammar": "Countable or uncountable. Patterns: the conversion OF A INTO / TO B; conversion FROM A TO B; someone's conversion TO a religion or idea.",
+    "mistakes": "Spelling: conversion with -sion, not \"convertion\". The t of convert changes to s.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Online shops count \"conversions\": visitors who turn into customers.",
+    "formation": "convert (verb) → convers- + -ion → conversion (noun). The t changes to s.",
+    "affixes": [
+     "con-",
+     "-ion"
+    ],
+    "forms": [
+     "conversions"
+    ]
+   },
+   {
+    "word": "convertible",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Able to be changed into a different form or used in a different way.",
+    "bn": "রূপান্তরযোগ্য",
+    "ipa": "/kənˈvɜːrtəbəl/",
+    "say": "kun-VUR-tuh-bul",
+    "ex": {
+     "everyday": "We bought a convertible sofa that turns into a bed for guests.",
+     "professional": "The loan is convertible into company shares after three years.",
+     "speaking": "My laptop is convertible, so I can also use it as a tablet when I read.",
+     "writing": "Furniture that is convertible offers a practical solution for people living in very small apartments."
+    },
+    "syn": [
+     "changeable",
+     "adaptable",
+     "exchangeable"
+    ],
+    "ant": [
+     "fixed"
+    ],
+    "col": [
+     "convertible sofa",
+     "convertible laptop",
+     "convertible currency",
+     "convertible into",
+     "freely convertible"
+    ],
+    "grammar": "Adjective. Pattern: convertible INTO / TO something. As a noun, \"a convertible\" is a car with a roof that folds down.",
+    "mistakes": "Spelling: -ible, not \"convertable\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "A convertible car converts from closed to open — the roof folds away.",
+    "formation": "convert (verb) + -ible → convertible (adjective).",
+    "affixes": [
+     "con-",
+     "-ible"
+    ],
+    "forms": []
+   },
+   {
+    "word": "converter",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A device or program that changes something into a different form.",
+    "bn": "রূপান্তরকারী যন্ত্র বা প্রোগ্রাম",
+    "ipa": "/kənˈvɜːrtər/",
+    "say": "kun-VUR-ter",
+    "ex": {
+     "everyday": "I need a converter to charge my phone in a country with different plugs.",
+     "professional": "We use an online file converter to turn the scanned pages into editable text.",
+     "speaking": "I often use a currency converter on my phone when I plan a trip abroad.",
+     "writing": "Cheap power converters have made it easier for rural homes to use solar electricity."
+    },
+    "syn": [
+     "adapter",
+     "transformer"
+    ],
+    "ant": [],
+    "col": [
+     "currency converter",
+     "file converter",
+     "power converter",
+     "unit converter",
+     "online converter"
+    ],
+    "grammar": "Countable noun for a thing, not a person. Usually has a word before it that shows what is changed: a currency converter.",
+    "mistakes": "A converter is a tool. A person who has changed religion is \"a convert\", not \"a converter\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-er = the thing that does the job: a printer prints, a converter converts.",
+    "formation": "convert (verb) + -er → converter (noun, a device).",
+    "affixes": [
+     "con-",
+     "-er"
+    ],
+    "forms": [
+     "converters"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "correlate",
+  "base": "correlate",
+  "lists": [
+   "ielts",
+   "oxford5000",
+   "science"
+  ],
+  "topics": [
+   "science",
+   "healthcare",
+   "education",
+   "economy"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Correlate is the verb: two things correlate when they change together, so that when one goes up the other also goes up (or down). A correlation is this connection between them. Correlated describes two things that are connected in this way.",
+  "root": {
+   "form": "cor- + relate",
+   "origin": "Latin",
+   "meaning": "to relate to each other, together"
+  },
+  "usage": {
+   "basic": "Studies show that people who sleep less often weigh more — the two things go together.",
+   "improved": "Studies show a strong correlation between lack of sleep and weight gain.",
+   "target": "correlation",
+   "why": "\"Correlation\" names a measured connection between two things without saying that one causes the other. That careful meaning is exactly what academic writing needs.",
+   "avoid": "Do not use \"correlation\" when you mean a clear cause. If smoking causes cancer, say \"causes\". A correlation only means two things rise or fall together. Also avoid it for personal relationships: \"my correlation with my boss\" is wrong — say \"my relationship with my boss\"."
+  },
+  "related": [
+   {
+    "word": "link",
+    "note": "A connection between two things. The everyday word; correlation is the scientific one."
+   },
+   {
+    "word": "association",
+    "note": "A connection between two things that often appear together. Close to correlation, slightly less technical."
+   },
+   {
+    "word": "cause",
+    "note": "Something that makes another thing happen. Famous warning: correlation does not mean causation."
+   },
+   {
+    "word": "relationship",
+    "note": "The general word for how two things or people are connected. Correlate is built on \"relate\"."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "collaborate",
+    "note": "To work together with someone. It starts and ends in a similar way but is about people working, not numbers moving together."
+   }
+  ],
+  "members": [
+   {
+    "word": "correlate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To be connected so that a change in one thing goes together with a change in another; or to show such a connection.",
+    "bn": "পারস্পরিক সম্পর্ক থাকা বা দেখানো",
+    "ipa": "/ˈkɔːrəleɪt/",
+    "say": "KOR-uh-layt",
+    "ex": {
+     "everyday": "The hours I sleep seem to correlate with how well I do at work the next day.",
+     "professional": "Customer satisfaction correlates closely with delivery speed.",
+     "speaking": "From my experience, high exam marks do not always correlate with success in real life.",
+     "writing": "Higher levels of education correlate strongly with better health and longer life."
+    },
+    "syn": [
+     "correspond",
+     "be linked",
+     "be connected"
+    ],
+    "ant": [],
+    "col": [
+     "correlate with",
+     "correlate strongly",
+     "correlate closely",
+     "correlate positively",
+     "correlate negatively",
+     "correlate highly"
+    ],
+    "grammar": "Usually intransitive: A correlates WITH B. Transitive (researchers do it): correlate A WITH B = compare them to find a connection.",
+    "mistakes": "Say \"correlates WITH income\", not \"correlates to income\" in careful writing, and never \"correlates income\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "cor- (together) + relate: two things that RELATE to each other and move TOGETHER.",
+    "formation": "cor- (a form of com-, together) + relate → correlate. Made from the noun correlation.",
+    "affixes": [
+     "cor-",
+     "-ate"
+    ],
+    "forms": [
+     "correlates",
+     "correlated",
+     "correlating"
+    ]
+   },
+   {
+    "word": "correlation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A connection between two things in which one changes when the other changes.",
+    "bn": "পারস্পরিক সম্পর্ক",
+    "ipa": "/ˌkɔːrəˈleɪʃən/",
+    "say": "kor-uh-LAY-shun",
+    "ex": {
+     "everyday": "I have noticed a correlation between drinking coffee late and sleeping badly.",
+     "professional": "The data shows a clear correlation between training hours and staff performance.",
+     "speaking": "I believe there is a correlation between how much children read and how well they write.",
+     "writing": "There is a strong correlation between poverty and low educational achievement."
+    },
+    "syn": [
+     "link",
+     "connection",
+     "association",
+     "relationship"
+    ],
+    "ant": [],
+    "col": [
+     "strong correlation",
+     "direct correlation",
+     "positive correlation",
+     "negative correlation",
+     "correlation between A and B",
+     "show a correlation"
+    ],
+    "grammar": "Countable or uncountable. Patterns: a correlation BETWEEN A AND B; the correlation OF A WITH B. Positive = both rise together; negative = one rises as the other falls.",
+    "mistakes": "Say \"a correlation BETWEEN smoking and illness\", not \"a correlation of smoking and illness\" or \"correlation among\" for two things.",
+    "cefr": "C1",
+    "freq": "high",
+    "memory": "co-RELATION: a relation that two things share together.",
+    "formation": "cor- (together) + relation → correlation (noun).",
+    "affixes": [
+     "cor-",
+     "-ion"
+    ],
+    "forms": [
+     "correlations"
+    ]
+   },
+   {
+    "word": "correlated",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected in such a way that when one thing changes, the other changes too.",
+    "bn": "পরস্পর সম্পর্কযুক্ত",
+    "ipa": "/ˈkɔːrəleɪtɪd/",
+    "say": "KOR-uh-lay-tid",
+    "ex": {
+     "everyday": "My mood and the weather are closely correlated — I always feel better on sunny days.",
+     "professional": "Sales of the two products are highly correlated, so we promote them together.",
+     "speaking": "In my view, happiness and income are only weakly correlated once people have enough to live on.",
+     "writing": "Air pollution levels are strongly correlated with the number of vehicles on the road."
+    },
+    "syn": [
+     "linked",
+     "connected",
+     "related",
+     "associated"
+    ],
+    "ant": [
+     "unrelated",
+     "independent"
+    ],
+    "col": [
+     "highly correlated",
+     "strongly correlated",
+     "closely correlated",
+     "positively correlated",
+     "negatively correlated",
+     "correlated with"
+    ],
+    "grammar": "Adjective used after be, nearly always with an adverb and WITH: A is strongly correlated WITH B; A and B are highly correlated.",
+    "mistakes": "Do not write \"correlated to\" in formal work, and do not use it to claim a cause. \"Correlated with\" only says the two things move together.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Learn the chunk: \"X is strongly correlated with Y\" — a ready-made sentence for describing research.",
+    "formation": "correlate (verb) + -d → correlated, used as an adjective.",
+    "affixes": [
+     "cor-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "decline",
+  "base": "decline",
+  "lists": [
+   "awl",
+   "ielts",
+   "oxford3000",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "society",
+   "environment",
+   "healthcare"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Decline (verb) means to become smaller, fewer or worse — or, in a second meaning, to say no politely. A decline (noun) is the process of going down or getting worse. Declining describes something that is going down now.",
+  "root": {
+   "form": "de- + clinare",
+   "origin": "Latin",
+   "meaning": "to bend down or away"
+  },
+  "usage": {
+   "basic": "The number of people who read newspapers went down a lot between 2000 and 2020.",
+   "improved": "The number of people who read newspapers declined sharply between 2000 and 2020.",
+   "target": "declined",
+   "why": "\"Decline\" is the standard academic word for numbers, quality or health going down over time. With an adverb such as \"sharply\" or \"steadily\" it describes a trend exactly, which is what IELTS Writing Task 1 rewards.",
+   "avoid": "Do not use \"decline\" for a physical movement downward. \"The ball declined from the table\" is wrong — say \"fell\". And for a firm or angry \"no\", use \"refuse\" or \"reject\"; \"decline\" is a polite, formal \"no, thank you\"."
+  },
+  "related": [
+   {
+    "word": "decrease",
+    "note": "To become smaller in number or amount. Decline can also mean getting worse in quality, health or power."
+   },
+   {
+    "word": "fall",
+    "note": "The simple, everyday word for going down. Works for numbers and for objects."
+   },
+   {
+    "word": "refuse",
+    "note": "To say no. Stronger and less polite than decline."
+   },
+   {
+    "word": "deteriorate",
+    "note": "To get worse in quality or condition. More formal; never used for numbers."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "incline",
+    "note": "A slope, or to lean toward something (be inclined to agree). The opposite direction of the same root."
+   },
+   {
+    "word": "recline",
+    "note": "To lean or lie back (a reclining seat). Same root, different meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "decline",
+    "pos": "verb",
+    "role": "base",
+    "def": "To become smaller, fewer, weaker or worse; also, to say no to something politely.",
+    "bn": "কমে যাওয়া, অবনতি হওয়া; ভদ্রভাবে না বলা",
+    "ipa": "/dɪˈklaɪn/",
+    "say": "dih-KLYNE",
+    "ex": {
+     "everyday": "My grandfather's health has declined a lot since last winter.",
+     "professional": "Profits declined by eight percent in the last quarter.",
+     "speaking": "I had to decline the job offer because the office was too far from my home.",
+     "writing": "The birth rate has declined steadily in most developed countries over the past fifty years."
+    },
+    "syn": [
+     "decrease",
+     "fall",
+     "drop",
+     "refuse"
+    ],
+    "ant": [
+     "increase",
+     "rise",
+     "accept"
+    ],
+    "col": [
+     "decline sharply",
+     "decline steadily",
+     "decline by 10 percent",
+     "decline an invitation",
+     "decline an offer",
+     "decline to comment"
+    ],
+    "grammar": "Meaning 1 (go down) is intransitive: Sales declined BY 5% / FROM 80 TO 60. Meaning 2 (say no): decline + noun (decline an offer) or decline TO + verb (decline to answer).",
+    "mistakes": "Do not make meaning 1 passive or transitive: say \"Sales declined\", not \"Sales were declined\" or \"The company declined its sales\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "de- = down. A line going DOWN on a graph shows a DEcline.",
+    "formation": "From Latin declinare: de- (down, away) + clinare (to bend).",
+    "affixes": [
+     "de-"
+    ],
+    "forms": [
+     "declines",
+     "declined",
+     "declining"
+    ]
+   },
+   {
+    "word": "decline",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A gradual fall in the number, amount, quality or strength of something.",
+    "bn": "হ্রাস, অবনতি",
+    "ipa": "/dɪˈklaɪn/",
+    "say": "dih-KLYNE",
+    "ex": {
+     "everyday": "There has been a decline in the number of sparrows in our neighborhood.",
+     "professional": "The company reported a sharp decline in sales last year.",
+     "speaking": "I think the decline of traditional crafts in my country is really sad.",
+     "writing": "The decline in face-to-face communication is often blamed on smartphones."
+    },
+    "syn": [
+     "decrease",
+     "fall",
+     "drop",
+     "reduction"
+    ],
+    "ant": [
+     "increase",
+     "rise",
+     "growth"
+    ],
+    "col": [
+     "a decline in",
+     "sharp decline",
+     "steady decline",
+     "gradual decline",
+     "in decline",
+     "economic decline"
+    ],
+    "grammar": "Usually singular or uncountable. Patterns: a decline IN something (numbers, quality); the decline OF something (an industry, an empire); be IN decline / ON the decline.",
+    "mistakes": "For numbers say \"a decline IN sales\", not \"a decline of sales\". With numbers, \"of\" shows the amount: \"a decline of 10 percent\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Same sound as the verb — no stress change. \"A sharp decline\" = the line on the graph drops quickly.",
+    "formation": "The verb decline used as a noun with no change in spelling or stress.",
+    "affixes": [
+     "de-"
+    ],
+    "forms": [
+     "declines"
+    ]
+   },
+   {
+    "word": "declining",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Becoming smaller, fewer, weaker or worse over time.",
+    "bn": "ক্রমহ্রাসমান, ক্রমশ কমতে থাকা",
+    "ipa": "/dɪˈklaɪnɪŋ/",
+    "say": "dih-KLY-ning",
+    "ex": {
+     "everyday": "The village school may close because of declining student numbers.",
+     "professional": "We need a new strategy to deal with declining revenue.",
+     "speaking": "My grandmother moved in with us because of her declining health.",
+     "writing": "A declining birth rate creates serious challenges for a country's future workforce."
+    },
+    "syn": [
+     "falling",
+     "decreasing",
+     "shrinking",
+     "worsening"
+    ],
+    "ant": [
+     "rising",
+     "growing",
+     "increasing"
+    ],
+    "col": [
+     "declining population",
+     "declining birth rate",
+     "declining health",
+     "declining sales",
+     "declining standards",
+     "declining industry"
+    ],
+    "grammar": "Adjective used before a noun (declining sales). It shows a process that is still happening now.",
+    "mistakes": "Do not say \"declined sales\" for sales that are going down. Use \"declining sales\" (still falling).",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ing = still in progress. Declining numbers are going down right now.",
+    "formation": "decline (verb) − e + -ing → declining (adjective).",
+    "affixes": [
+     "de-",
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

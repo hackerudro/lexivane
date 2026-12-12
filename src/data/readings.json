@@ -1,0 +1,344 @@
+[
+  {
+    "id": "adult-learning-habits",
+    "title": "Going back to study as an adult",
+    "topic": "education",
+    "level": "B1",
+    "text": [
+      "Many adults go back to study after years away from the classroom. Some want a better job, and others simply want to understand a subject they have always found interesting. At first, an adult learner may feel slow next to younger students. This feeling is normal, and it usually passes after the first few weeks.",
+      "Good habits matter more than talent. Short study sessions every day work better than one long session at the weekend, because repetition helps the brain keep new information. It is also wise to set small, achievable goals. Trying to memorize fifty new words in one evening rarely works, but learning five words a day is realistic. When the goal is small, you can see your improvement, and this builds confidence.",
+      "Adults also have one clear advantage: experience. They can connect new ideas to real situations from work and family life, which makes learning more practical. If you have difficulty with a topic, ask for help early instead of hiding the problem. Teachers and classmates are usually happy to explain. Finally, remember that steady effort is more important than speed. Friends and family can encourage you, but the daily work is yours."
+    ],
+    "targets": ["learner|noun", "repetition|noun", "achievable|adjective", "memorize|verb", "improvement|noun", "confidence|noun", "practical|adjective", "difficulty|noun", "effort|noun", "encourage|verb"],
+    "questions": [
+      { "kind": "comprehension", "q": "According to the text, why do short daily study sessions work better than one long session?", "options": ["They leave the weekend free for rest.", "Repetition helps the brain keep new information.", "Teachers prefer to give short lessons.", "Adults get tired faster than young students."], "answer": 1, "why": "The second paragraph says daily sessions work better \"because repetition helps the brain keep new information\"." },
+      { "kind": "comprehension", "q": "What advantage do adult learners have, according to the writer?", "options": ["They have more free time.", "They have a stronger memory.", "They have experience from work and family life.", "They have younger classmates to help them."], "answer": 2, "why": "The third paragraph names experience as the clear advantage, because adults can connect new ideas to real situations." },
+      { "kind": "vocabulary", "q": "In the text, \"achievable\" goals are goals that", "options": ["are possible to reach.", "take many years to finish.", "are chosen by a teacher.", "are larger than usual."], "answer": 0, "why": "Achievable means possible to reach. The text gives the example of five words a day, which is realistic." },
+      { "kind": "vocabulary", "q": "Which word could replace \"encourage\" in the last sentence?", "options": ["replace", "test", "warn", "support"], "answer": 3, "why": "To encourage someone is to give them support and hope. Friends and family can support you, but they cannot do the work for you." },
+      { "kind": "inference", "q": "What would the writer most likely tell a learner who does not understand a lesson?", "options": ["Wait and hope it becomes clear later.", "Study it alone for a whole weekend.", "Ask a teacher or classmate soon.", "Change to an easier course."], "answer": 2, "why": "The writer says to \"ask for help early instead of hiding the problem\" and adds that teachers and classmates are happy to explain." }
+    ]
+  },
+  {
+    "id": "plastic-waste-problem",
+    "title": "Why plastic waste is hard to solve",
+    "topic": "environment",
+    "level": "B2",
+    "text": [
+      "Plastic is light, cheap and strong, which explains why it is found in almost every home. The same qualities, however, make it a serious problem once it is thrown away. A disposable bag or bottle may be used for only a few minutes, yet the material can remain in the environment for a very long time. Because it breaks down so slowly, plastic waste tends to accumulate in rivers, on beaches and in the open sea.",
+      "The damage is not always visible. Large pieces can trap or injure wildlife, while tiny fragments spread through water and soil and may contaminate the food that animals eat. Pollution of this kind is difficult to clean up, so most experts agree that it is better to stop plastic from reaching nature in the first place.",
+      "Recycling helps, but it is not a complete answer. Not every type of plastic is easy to recycle, and collection systems differ greatly from place to place. A more sustainable approach is to reduce consumption. Shoppers can carry their own bags, choose products with less packaging and reuse containers instead of throwing them away. Manufacturers also have a role: when they offer a practical alternative, such as refill stations or paper packaging, people find it much easier to change their habits."
+    ],
+    "targets": ["disposable|adjective", "accumulate|verb", "visible|adjective", "wildlife|noun", "contaminate|verb", "pollution|noun", "recycle|verb", "sustainable|adjective", "reduce|verb", "consumption|noun", "reuse|verb", "alternative|noun"],
+    "questions": [
+      { "kind": "comprehension", "q": "Why does plastic waste build up in rivers and seas?", "options": ["It is heavier than other kinds of waste.", "It breaks down very slowly.", "It is mostly produced near the coast.", "It is released by recycling centers."], "answer": 1, "why": "The first paragraph says plastic tends to accumulate \"because it breaks down so slowly\"." },
+      { "kind": "comprehension", "q": "According to the passage, why is recycling not a complete answer?", "options": ["It uses more energy than making new plastic.", "Most shoppers refuse to sort their waste.", "Recycled plastic is harmful to wildlife.", "Some plastics are hard to recycle and collection systems vary."], "answer": 3, "why": "The third paragraph gives two reasons: not every type of plastic is easy to recycle, and collection systems differ from place to place." },
+      { "kind": "vocabulary", "q": "A \"disposable\" bag is one that is", "options": ["meant to be thrown away after use.", "made from natural materials.", "too expensive to replace.", "strong enough to last for years."], "answer": 0, "why": "Disposable describes something made to be used once or a few times and then thrown away. The text says such a bag may be used for only a few minutes." },
+      { "kind": "vocabulary", "q": "Which phrase is closest in meaning to \"accumulate\" in the first paragraph?", "options": ["sink quickly", "change color", "build up", "break apart"], "answer": 2, "why": "To accumulate is to collect and increase over time. Because plastic stays for so long, more and more of it gathers in rivers and seas." },
+      { "kind": "inference", "q": "What does the last paragraph suggest about changing people's habits?", "options": ["It is easier when companies offer practical alternatives.", "It is impossible without strict new laws.", "It depends mainly on better recycling machines.", "It happens quickly once people learn the facts."], "answer": 0, "why": "The writer says people find it \"much easier to change their habits\" when manufacturers offer a practical alternative, so company choices matter." }
+    ]
+  },
+  {
+    "id": "backing-up-your-files",
+    "title": "Keeping a second copy of your files",
+    "topic": "technology",
+    "level": "B1",
+    "text": [
+      "Most of us keep important things on a phone or laptop: family photos, work documents, messages and contacts. We rarely think about them until something goes wrong. A phone can be lost, a laptop can stop working, and a single mistake can remove a whole folder. When that happens, many people discover that they are unable to get their files back.",
+      "The solution is simple: keep a second copy, called a backup. There are two common ways to do this. You can store your files on a small external drive at home, or you can use online storage, which keeps your data on a company's computers. Online services are convenient because you can access your files from any device with an internet connection. An external drive, on the other hand, works even when you are offline.",
+      "A backup is useless if it is old, so the best choice is an automatic one. Many phones and computers can copy new files every day without any action from the user. It takes only a few minutes to install and set up this kind of tool. Finally, check your backup from time to time. Open a few files and make sure they work. A reliable copy of your digital life costs little, but losing everything can be painful."
+    ],
+    "targets": ["remove|verb", "unable|adjective", "store|verb", "storage|noun", "convenient|adjective", "access|verb", "useless|adjective", "automatic|adjective", "user|noun", "install|verb", "reliable|adjective", "digital|adjective"],
+    "questions": [
+      { "kind": "comprehension", "q": "What is a backup, according to the text?", "options": ["A second copy of your files", "A faster internet connection", "A program that deletes old files", "A new phone or laptop"], "answer": 0, "why": "The second paragraph says: \"keep a second copy, called a backup\"." },
+      { "kind": "comprehension", "q": "What is one advantage of an external drive?", "options": ["It never stops working.", "It copies new files by itself every day.", "It works when you are offline.", "It keeps data on a company's computers."], "answer": 2, "why": "The text says an external drive \"works even when you are offline\", unlike online storage, which needs an internet connection." },
+      { "kind": "vocabulary", "q": "\"A backup is useless if it is old.\" What does \"useless\" mean here?", "options": ["dangerous", "expensive", "slow", "of no help"], "answer": 3, "why": "Useless means it does not help. An old backup does not contain your newest files, so it cannot give them back to you." },
+      { "kind": "vocabulary", "q": "Which word could replace \"reliable\" in the last sentence?", "options": ["cheap", "dependable", "modern", "private"], "answer": 1, "why": "Reliable means you can depend on it. The writer wants a copy that will really work when you need it." },
+      { "kind": "inference", "q": "Why does the writer advise opening a few files in the backup from time to time?", "options": ["Because online storage is usually unsafe.", "Because files grow larger every month.", "Because checking makes the computer faster.", "Because a backup can fail without you noticing."], "answer": 3, "why": "The writer says to open files and \"make sure they work\". This suggests a copy may be broken even when you believe it is fine." }
+    ]
+  },
+  {
+    "id": "better-sleep-habits",
+    "title": "Small changes for better sleep",
+    "topic": "healthcare",
+    "level": "B1",
+    "text": [
+      "Almost everyone has a sleepless night now and then. One bad night is not a problem, but poor sleep over many weeks can harm both body and mind. People who sleep badly often feel exhausted during the day, find it hard to concentrate and lose their temper more easily. Sleep is the time when the body can recover from the day and the brain can sort new memories.",
+      "Our modern lifestyle is often the cause. Many of us work late, look at bright screens in bed and drink coffee in the evening. Stress also plays a part: when we worry about money or work, the mind stays active long after the lights go out.",
+      "The good news is that small changes help. Try to go to bed and get up at the same time every day, even at the weekend. Avoid heavy meals and coffee late in the evening. Exercise regularly, but not just before bed. Many people find it relaxing to read a book, take a warm shower or listen to quiet music in the last hour of the day. Keep the bedroom dark, cool and quiet. If tiredness continues for several weeks in spite of these steps, it is sensible to talk to a doctor, because long-term sleep problems sometimes have a medical cause."
+    ],
+    "targets": ["sleepless|adjective", "harm|verb", "exhausted|adjective", "concentrate|verb", "recover|verb", "lifestyle|noun", "stress|noun", "avoid|verb", "regularly|adverb", "relaxing|adjective", "tiredness|noun", "sensible|adjective"],
+    "questions": [
+      { "kind": "comprehension", "q": "According to the text, what happens while we sleep?", "options": ["The brain stops working completely.", "The body uses more energy than in the day.", "The body recovers and the brain sorts memories.", "Worries about money and work disappear."], "answer": 2, "why": "The first paragraph says sleep is when \"the body can recover from the day and the brain can sort new memories\"." },
+      { "kind": "comprehension", "q": "Which of these does the writer give as a cause of poor sleep?", "options": ["Looking at bright screens in bed", "Reading a book in the evening", "Exercising during the day", "Keeping the bedroom cool"], "answer": 0, "why": "The second paragraph lists working late, bright screens in bed and evening coffee as causes. The other options are things the writer recommends." },
+      { "kind": "vocabulary", "q": "People who sleep badly often feel \"exhausted\". This means they feel", "options": ["slightly bored.", "extremely tired.", "very hungry.", "a little nervous."], "answer": 1, "why": "Exhausted means very, very tired, with no energy left. This is the natural result of sleeping badly for a long time." },
+      { "kind": "vocabulary", "q": "\"It is sensible to talk to a doctor.\" Which word is closest in meaning to \"sensible\"?", "options": ["expensive", "unusual", "frightening", "wise"], "answer": 3, "why": "Sensible means showing good judgment. Seeing a doctor is a wise step because the problem may have a medical cause." },
+      { "kind": "inference", "q": "What can we understand about a single bad night of sleep?", "options": ["It always leads to illness.", "It is normal and no reason to worry.", "It should be treated with medicine.", "It shows that stress is too high."], "answer": 1, "why": "The text says almost everyone has a sleepless night sometimes and that \"one bad night is not a problem\". Only weeks of poor sleep are a concern." }
+    ]
+  },
+  {
+    "id": "local-budget-decisions",
+    "title": "How a town decides what to spend",
+    "topic": "government",
+    "level": "B2",
+    "text": [
+      "Every year, a local authority has to decide how to spend a limited amount of public money. Roads need repairs, schools need teachers and parks need care, but there is never enough to pay for everything. The way these choices are made says a great deal about how a community is governed.",
+      "In most places the process begins with a proposal from officials, who estimate costs and suggest how to allocate funds between services. Elected representatives then debate the plan, change parts of it and finally vote. Because these representatives depend on the support of local people, they have a strong reason to listen.",
+      "Many councils now go a step further and invite residents to take part directly. During a public consultation, citizens can attend meetings, complete surveys or comment online. Some towns even set aside a small share of the budget and let residents decide how to use it. Supporters argue that this makes leaders more accountable and helps people understand why difficult decisions are necessary. Critics reply that only a small, active group usually takes part, so the results may not reflect what the wider population wants. Whatever the method, a budget is only a plan. Officials still have to implement it carefully, and taxpayers have a right to see clear reports on what was actually achieved."
+    ],
+    "targets": ["authority|noun", "proposal|noun", "allocate|verb", "representative|noun", "debate|verb", "vote|verb", "consultation|noun", "citizen|noun", "accountable|adjective", "necessary|adjective", "implement|verb", "taxpayer|noun"],
+    "questions": [
+      { "kind": "comprehension", "q": "Who usually prepares the first version of the budget?", "options": ["Local residents", "Elected representatives", "Taxpayers", "Officials"], "answer": 3, "why": "The second paragraph says the process \"begins with a proposal from officials\". Representatives debate it only afterwards." },
+      { "kind": "comprehension", "q": "What do critics say about inviting residents to take part?", "options": ["It costs too much to organize.", "Only a small, active group usually joins in.", "Residents choose projects that cannot be built.", "It delays repairs to roads and schools."], "answer": 1, "why": "The critics' point in the third paragraph is that \"only a small, active group usually takes part\", so results may not show what most people want." },
+      { "kind": "vocabulary", "q": "Officials suggest how to \"allocate\" funds between services. What does \"allocate\" mean?", "options": ["collect money from the public", "borrow money for a short time", "share money out for set purposes", "cut money to save costs"], "answer": 2, "why": "To allocate is to decide that an amount will be used for a particular purpose. Here the money is divided between roads, schools, parks and other services." },
+      { "kind": "vocabulary", "q": "If leaders are \"accountable\", they", "options": ["must explain and answer for their decisions.", "are skilled at working with numbers.", "are paid directly by local residents.", "can change the budget whenever they like."], "answer": 0, "why": "Accountable means responsible for your actions and expected to explain them. Taking part lets residents see and question what leaders decide." },
+      { "kind": "inference", "q": "Why do elected representatives have \"a strong reason to listen\" to local people?", "options": ["The law makes them attend every meeting.", "Officials instruct them to do so.", "They need people's support to keep their position.", "Local people pay their travel costs."], "answer": 2, "why": "The text says representatives \"depend on the support of local people\". Since they are elected, losing that support could mean losing their seat." }
+    ]
+  },
+  {
+    "id": "aging-societies",
+    "title": "Living longer, planning differently",
+    "topic": "society",
+    "level": "C1",
+    "text": [
+      "In much of the world, people are living longer and having fewer children than their grandparents did. Rising life expectancy is one of the great achievements of modern medicine and public health, yet an aging population also has far-reaching implications for how societies organize work, care and housing.",
+      "Public discussion often rests on the assumption that older people are simply dependent on the young. This perception is misleading. Many continue to work, look after grandchildren, volunteer in their communities and support relatives financially, and the value of this unpaid contribution is substantial even though it rarely appears in official figures. Ageism, the habit of judging people's abilities by their date of birth, hides these facts and can push capable individuals out of working life earlier than they would choose.",
+      "None of this means the challenges are imaginary. Some older adults are genuinely vulnerable, particularly those who live alone on a low income, and isolation can damage health as surely as physical illness. Pension and care systems designed for a younger society will come under growing pressure. The most promising responses acknowledge both sides of the picture: flexible retirement, housing that allows several generations to live near one another, and inclusive public spaces and services that people of every age can use. A society that plans for its oldest members is, in the end, planning for everyone's future."
+    ],
+    "targets": ["expectancy|noun", "aging|adjective", "implication|noun", "assumption|noun", "dependent|adjective", "perception|noun", "contribution|noun", "ageism|noun", "vulnerable|adjective", "isolation|noun", "acknowledge|verb", "inclusive|adjective"],
+    "questions": [
+      { "kind": "comprehension", "q": "According to the passage, why is older people's unpaid work often overlooked?", "options": ["It rarely appears in official figures.", "Older people prefer not to mention it.", "It takes place only inside the home.", "It is less useful than paid work."], "answer": 0, "why": "The second paragraph says the value of this contribution is substantial \"even though it rarely appears in official figures\"." },
+      { "kind": "comprehension", "q": "Which of these does the writer describe as a promising response?", "options": ["Lowering the retirement age for everyone", "Building separate towns for older people", "Encouraging families to have more children", "Housing that lets several generations live near one another"], "answer": 3, "why": "The third paragraph lists flexible retirement, housing for several generations living near one another, and inclusive public spaces and services." },
+      { "kind": "vocabulary", "q": "In the second paragraph, an \"assumption\" is", "options": ["a fact that has been proven.", "something accepted as true without proof.", "an official rule or law.", "a memory of the past."], "answer": 1, "why": "An assumption is a belief people accept without checking it. The writer calls this one misleading, which shows it has not been proven." },
+      { "kind": "vocabulary", "q": "Which phrase could replace \"vulnerable\" in the third paragraph?", "options": ["independent", "hard to please", "at risk of harm", "well known"], "answer": 2, "why": "Vulnerable means easily hurt or harmed. The example is people living alone on a low income, who have little protection if something goes wrong." },
+      { "kind": "inference", "q": "Which statement best describes the writer's view of population aging?", "options": ["It is a crisis that cannot be managed.", "It is not really a problem at all.", "It concerns older people only.", "It brings real challenges that good planning can handle."], "answer": 3, "why": "The writer says the challenges are not imaginary but also describes promising responses, and ends by saying that planning for older members helps everyone." }
+    ]
+  },
+  {
+    "id": "remote-work-shift",
+    "title": "The move to working from home",
+    "topic": "employment",
+    "level": "B2",
+    "text": [
+      "Not long ago, working from home was a privilege for a few. Today, in many office-based jobs, it has become an ordinary arrangement. Employees save the time and money they used to spend on travel, and they often report greater satisfaction because they can fit work around family life. For an employer, offering flexible hours and locations makes it easier to recruit skilled people and to retain them.",
+      "Remote work is not without problems, however. It is harder to collaborate when colleagues never meet in person, and new staff may struggle to learn the unwritten rules of an organization through a screen. Some people feel isolated; others find that the line between work and rest disappears, so their workload quietly grows. Managers, for their part, must learn to judge results rather than hours, since they can no longer supervise by simply walking around the office.",
+      "For these reasons, many companies have settled on a mixed model in which staff spend part of the week in the workplace and the rest at home. The office is used for meetings, training and creative discussion, while tasks that need quiet concentration are done remotely. Whether this model improves productivity depends less on technology than on trust, clear goals and the willingness of both sides to adjust."
+    ],
+    "targets": ["arrangement|noun", "satisfaction|noun", "employer|noun", "flexible|adjective", "recruit|verb", "retain|verb", "collaborate|verb", "employee|noun", "workload|noun", "supervise|verb", "workplace|noun", "productivity|noun"],
+    "questions": [
+      { "kind": "comprehension", "q": "How do employers benefit from offering flexible work, according to the text?", "options": ["They can pay lower wages.", "They need fewer managers.", "They find it easier to hire and keep skilled people.", "Their staff work longer hours."], "answer": 2, "why": "The first paragraph says flexible hours and locations make it \"easier to recruit skilled people and to retain them\"." },
+      { "kind": "comprehension", "q": "In the mixed model, what is the office mainly used for?", "options": ["Tasks that need quiet concentration", "Meetings, training and creative discussion", "Checking how many hours people work", "Welcoming customers and visitors"], "answer": 1, "why": "The third paragraph says the office is used for \"meetings, training and creative discussion\", while quiet tasks are done remotely." },
+      { "kind": "vocabulary", "q": "Employers want to recruit skilled people and \"retain\" them. What does \"retain\" mean?", "options": ["train", "reward", "replace", "keep"], "answer": 3, "why": "To retain staff is to keep them in the organization so that they do not leave for another job." },
+      { "kind": "vocabulary", "q": "Managers can no longer \"supervise\" by walking around the office. To supervise is to", "options": ["watch and direct people's work.", "share news with colleagues.", "greet staff in the morning.", "tidy and organize a room."], "answer": 0, "why": "To supervise means to be in charge of people and check that their work is done properly. With remote staff, managers must judge results instead." },
+      { "kind": "inference", "q": "Based on the passage, who would probably find full-time remote work hardest?", "options": ["An experienced worker with a long journey to the office", "A new employee who has just joined the organization", "A manager who already judges staff by results", "A worker whose tasks need quiet concentration"], "answer": 1, "why": "The text says new staff may struggle to learn an organization's unwritten rules through a screen. The other people described would benefit from remote work." }
+    ]
+  },
+  {
+    "id": "inflation-and-households",
+    "title": "What rising prices mean for families",
+    "topic": "economy",
+    "level": "B2",
+    "text": [
+      "Inflation is a general rise in prices over time. When it is low and stable, most people hardly notice it. When it climbs quickly, however, it affects almost every decision a household makes. The same amount of money buys fewer goods than before, so families must think carefully about each purchase.",
+      "Prices rise for several reasons. Sometimes consumers want to buy more than businesses can produce. At other times a shortage of fuel, food or materials makes production more costly, and companies pass these costs on to their customers. Prices of some items, such as fresh food and energy, fluctuate from month to month, while rents and fees tend to move more slowly.",
+      "The effects are not shared equally. People whose wages rise with prices may lose little, but those on a fixed income find that they can afford less each year. Savings kept in cash slowly lose their value, whereas a debt with a fixed interest rate can become easier to repay if incomes rise. To protect themselves, households often review their regular expenses, cancel services they rarely use and compare prices more actively. Such steps cannot stop inflation, but they help families keep their spending under control until conditions improve."
+    ],
+    "targets": ["inflation|noun", "stable|adjective", "purchase|noun", "consumer|noun", "shortage|noun", "costly|adjective", "fluctuate|verb", "afford|verb", "savings|noun", "debt|noun", "expense|noun", "spending|noun"],
+    "questions": [
+      { "kind": "comprehension", "q": "According to the text, which prices change the most from month to month?", "options": ["Rents", "Fresh food and energy", "Service fees", "Factory wages"], "answer": 1, "why": "The second paragraph says prices of items \"such as fresh food and energy\" fluctuate monthly, while rents and fees move more slowly." },
+      { "kind": "comprehension", "q": "Which group does the writer say is hurt most by rising prices?", "options": ["People on a fixed income", "People whose wages rise with prices", "People with fixed-rate debts", "Companies with higher costs"], "answer": 0, "why": "The third paragraph says those on a fixed income \"can afford less each year\", while people whose wages rise may lose little." },
+      { "kind": "vocabulary", "q": "Some prices \"fluctuate\" from month to month. This means they", "options": ["rise at a steady speed.", "stay exactly the same.", "keep going up and down.", "fall and never recover."], "answer": 2, "why": "To fluctuate is to change often, rising and falling. The text contrasts these prices with rents and fees, which move more slowly." },
+      { "kind": "vocabulary", "q": "In the second paragraph, a \"shortage\" of fuel is", "options": ["a sudden increase in fuel.", "a new tax on fuel.", "a long delay in paying for fuel.", "a lack of enough fuel."], "answer": 3, "why": "A shortage is a situation where there is not enough of something. When fuel is hard to get, production becomes more costly." },
+      { "kind": "inference", "q": "What can be inferred about keeping large savings in cash when inflation is high?", "options": ["The money will buy less as time passes.", "It is the safest way to protect wealth.", "It helps to bring prices down.", "It makes debts easier to repay."], "answer": 0, "why": "The text says savings kept in cash \"slowly lose their value\". When prices rise, the same amount of cash buys fewer goods." }
+    ]
+  },
+  {
+    "id": "global-supply-chains",
+    "title": "The long journey of everyday products",
+    "topic": "globalization",
+    "level": "C1",
+    "text": [
+      "A simple cotton shirt may be designed on one continent, woven on a second, sewn on a third and sold on a fourth. Such journeys are the visible face of globalization, a process in which national economies have become so closely integrated that few products are now made entirely in one place.",
+      "Several developments facilitated this change. Container shipping lowered the cost of moving goods, digital communication allowed managers to coordinate distant factories, and trade agreements removed many taxes on imports. Manufacturers responded by placing each stage of production wherever it could be done most cheaply or skillfully. Consumers gained lower prices and wider choice, while emerging economies that learned to export manufactured goods often saw rapid growth in employment and rising prosperity.",
+      "Yet the system has costs that its early supporters underestimated. Regions that lost factories often struggled to replace well-paid jobs, and critics point to poor labor conditions where regulation is weak. Long supply chains have also proved fragile: when a single supplier of a key component stops production, assembly lines thousands of kilometers away can fall silent within days. Many firms are therefore trying to diversify their sources rather than depend on one country or one partner, accepting slightly higher costs in exchange for security. Globalization is unlikely to end, but it is becoming more cautious, as companies weigh reliability alongside the search for the most competitive price."
+    ],
+    "targets": ["globalization|noun", "integrated|adjective", "facilitate|verb", "import|noun", "manufacturer|noun", "emerging|adjective", "export|verb", "prosperity|noun", "labor|noun", "supplier|noun", "diversify|verb", "competitive|adjective"],
+    "questions": [
+      { "kind": "comprehension", "q": "Which development does the passage say lowered the cost of moving goods?", "options": ["Digital communication", "Trade agreements", "Cheaper factory labor", "Container shipping"], "answer": 3, "why": "The second paragraph states that \"container shipping lowered the cost of moving goods\". The other developments had different effects." },
+      { "kind": "comprehension", "q": "Why are many firms now trying to use more than one source?", "options": ["To offer consumers lower prices", "To avoid paying taxes on imports", "To reduce the danger of depending on one supplier or country", "To improve conditions for factory workers"], "answer": 2, "why": "The third paragraph explains that one supplier stopping can halt distant assembly lines, so firms diversify \"rather than depend on one country or one partner\"." },
+      { "kind": "vocabulary", "q": "\"Several developments facilitated this change.\" Which phrase is closest to \"facilitated\"?", "options": ["made easier", "slowed down", "argued against", "paid for"], "answer": 0, "why": "To facilitate something is to make it easier or help it happen. Cheaper shipping and better communication helped production spread across countries." },
+      { "kind": "vocabulary", "q": "In the passage, \"emerging\" economies are economies that are", "options": ["shrinking after a long period of growth.", "growing and becoming more important.", "closed to foreign trade.", "based only on farming."], "answer": 1, "why": "Emerging means starting to appear or become important. These economies saw rapid growth in employment once they began exporting manufactured goods." },
+      { "kind": "inference", "q": "What does the final sentence imply about companies today?", "options": ["Price no longer influences their decisions.", "They plan to stop trading across borders.", "They will pay somewhat more for a dependable supply.", "They expect governments to cover their losses."], "answer": 2, "why": "Companies now \"weigh reliability alongside\" price and accept slightly higher costs for security. Price still matters, but it is no longer the only concern." }
+    ]
+  },
+  {
+    "id": "how-science-tests-ideas",
+    "title": "How science tests an idea",
+    "topic": "science",
+    "level": "B2",
+    "text": [
+      "Science is often presented as a collection of facts, but it is better understood as a way of testing ideas. The process usually begins with an observation that needs explaining: a plant grows faster in one corner of a garden, or a metal behaves strangely when heated. A researcher then proposes a hypothesis, a possible explanation that can be tested.",
+      "A good hypothesis allows us to predict what will happen under particular conditions. The next step is an experiment designed to check that prediction. Scientists try to change only one factor at a time, so that they know what caused any difference, and they record the results as carefully as possible, because small errors can lead to a false conclusion. They also guard against bias, the natural human tendency to see what we hope to see.",
+      "One result is never enough. Other teams must be able to repeat the work and verify it, and only when the findings are consistent across many studies does the wider community begin to accept them. Even then, a well-supported theory remains open to revision if new evidence appears. This willingness to admit uncertainty is sometimes mistaken for weakness. In fact, it is the main strength of science: ideas survive not because an important person declares them true, but because repeated testing has so far failed to prove them wrong."
+    ],
+    "targets": ["observation|noun", "researcher|noun", "hypothesis|noun", "predict|verb", "experiment|noun", "conclusion|noun", "bias|noun", "verify|verb", "consistent|adjective", "theory|noun", "evidence|noun", "uncertainty|noun"],
+    "questions": [
+      { "kind": "comprehension", "q": "According to the text, what is a hypothesis?", "options": ["A possible explanation that can be tested", "A fact that has already been proven", "The final result of an experiment", "A careful record of measurements"], "answer": 0, "why": "The first paragraph defines a hypothesis as \"a possible explanation that can be tested\"." },
+      { "kind": "comprehension", "q": "When does the wider scientific community begin to accept a finding?", "options": ["When a famous scientist supports it", "When the findings are consistent across many studies", "As soon as the first experiment succeeds", "When no one is interested in testing it again"], "answer": 1, "why": "The third paragraph says acceptance comes \"only when the findings are consistent across many studies\"." },
+      { "kind": "vocabulary", "q": "Other teams must repeat the work and \"verify\" it. To verify something is to", "options": ["make it better.", "make it public.", "argue against it.", "check that it is true."], "answer": 3, "why": "To verify is to check that something is correct. Other teams repeat the experiment to see whether they get the same result." },
+      { "kind": "vocabulary", "q": "In the second paragraph, \"bias\" refers to", "options": ["an honest mistake in a measurement.", "a lack of scientific training.", "a tendency to favor the result you want.", "a strong interest in research."], "answer": 2, "why": "The text explains bias as \"the natural human tendency to see what we hope to see\", so it pushes a person toward one result unfairly." },
+      { "kind": "inference", "q": "How would the writer most likely react to a claim based on one surprising experiment?", "options": ["Accept it if the scientist is well known.", "Reject it as certainly false.", "Treat it as proof that science is weak.", "Wait until others have repeated the work."], "answer": 3, "why": "The writer says \"one result is never enough\" and that other teams must repeat and verify the work before findings are accepted." }
+    ]
+  },
+  {
+    "id": "why-festivals-matter",
+    "title": "Why festivals matter",
+    "topic": "culture",
+    "level": "B1",
+    "text": [
+      "Every culture has special days when normal life stops for a while. Shops close, families travel to be together, and streets fill with music, lights and the smell of food. Some festivals are religious, some mark the new year or the harvest, and others remember an important event in history. The details are different in every place, but the purpose is very similar.",
+      "A festival is a celebration of what a community shares. People wear traditional clothes, cook dishes that are rarely made at other times and follow customs they learned as children. A lamp, a flower or a special kind of bread may look simple, but each one is a symbol with a meaning that everyone understands. Taking part gives people a sense of belonging, and it makes them proud of where they come from.",
+      "Festivals also help to preserve heritage. Grandparents tell old stories, parents teach songs and recipes, and children carry these memories into the future. Today many people live far from their home town, and some festivals have become more commercial than before. Even so, the festive season remains a memorable time. When neighbors from other backgrounds are invited to join, a festival can also teach respect between cultures. Each tradition is unique, yet the joy of celebrating together is something all people know."
+    ],
+    "targets": ["religious|adjective", "celebration|noun", "traditional|adjective", "custom|noun", "symbol|noun", "belonging|noun", "proud|adjective", "preserve|verb", "heritage|noun", "festive|adjective", "memorable|adjective", "unique|adjective"],
+    "questions": [
+      { "kind": "comprehension", "q": "According to the text, what is the main purpose of a festival?", "options": ["To give workers a day of rest", "To help shops sell more goods", "To celebrate what a community shares", "To bring visitors from other countries"], "answer": 2, "why": "The second paragraph says: \"A festival is a celebration of what a community shares.\"" },
+      { "kind": "comprehension", "q": "How do festivals help to keep heritage alive?", "options": ["Shops close for several days.", "People travel long distances.", "Streets are filled with lights.", "Older family members pass on stories, songs and recipes."], "answer": 3, "why": "The third paragraph explains that grandparents tell stories, parents teach songs and recipes, and children carry these memories into the future." },
+      { "kind": "vocabulary", "q": "In the second paragraph, a \"symbol\" is", "options": ["a gift given to a guest.", "an object that stands for an idea.", "a dish cooked once a year.", "a song that children learn."], "answer": 1, "why": "A symbol is something that represents an idea. The lamp, flower or bread looks simple but has \"a meaning that everyone understands\"." },
+      { "kind": "vocabulary", "q": "The festive season is a \"memorable\" time. This means it is", "options": ["special and easy to remember.", "difficult to organize.", "the same every year.", "tiring for most families."], "answer": 0, "why": "Memorable describes something worth remembering because it is special. Festivals stay in people's minds for years." },
+      { "kind": "inference", "q": "What does the writer seem to think about festivals that have become more commercial?", "options": ["They have lost all their meaning.", "They are still valuable to people.", "They should no longer be held.", "They are better than in the past."], "answer": 1, "why": "After mentioning that some festivals are more commercial, the writer adds \"Even so, the festive season remains a memorable time\", so their value continues." }
+    ]
+  },
+  {
+    "id": "daily-commute-choices",
+    "title": "Getting to work: car, bus or bike?",
+    "topic": "transportation",
+    "level": "B1",
+    "text": [
+      "For millions of people, the day begins with a journey to work or school. This daily commute can be the most tiring part of the day. In large cities, roads fill with cars every morning, and traffic congestion means that a short trip may take an hour. Drivers lose time, burn fuel and often arrive in a bad mood.",
+      "Public transportation offers another choice. A single bus or train can carry many passengers, so it uses less road space than private cars. Commuters are happy to leave the car at home when services are frequent, punctual and clean. However, if buses are overcrowded and uncomfortable, or if the last departure is too early in the evening, people quickly return to driving.",
+      "Cycling and walking are growing in popularity for short distances. They cost almost nothing, they are good for health and they produce no emissions. The main worry is safety. A cyclist who must share a busy road with fast traffic takes a real risk, so separate bike lanes make a big difference. In the end, most cities need a mix of choices. When trains, buses, bike lanes and footpaths connect well, each person can choose the best way to travel, and the whole city moves more easily."
+    ],
+    "targets": ["commute|noun", "congestion|noun", "transportation|noun", "commuter|noun", "frequent|adjective", "punctual|adjective", "overcrowded|adjective", "uncomfortable|adjective", "departure|noun", "emission|noun", "safety|noun", "cyclist|noun"],
+    "questions": [
+      { "kind": "comprehension", "q": "Why does public transportation use less road space than cars?", "options": ["Buses mostly travel at night.", "One bus or train carries many passengers.", "Trains are faster than cars.", "Cars are not allowed in city centers."], "answer": 1, "why": "The second paragraph says a single bus or train \"can carry many passengers, so it uses less road space than private cars\"." },
+      { "kind": "comprehension", "q": "According to the text, what makes people go back to driving?", "options": ["Cheaper fuel for private cars", "New bike lanes on busy roads", "Crowded buses or an early last departure", "Frequent and clean train services"], "answer": 2, "why": "The text says people return to driving if buses are overcrowded and uncomfortable, or if the last departure is too early." },
+      { "kind": "vocabulary", "q": "Commuters like services that are \"punctual\". A punctual bus", "options": ["arrives and leaves at the right time.", "costs very little to use.", "is new and modern.", "has many empty seats."], "answer": 0, "why": "Punctual means on time, not late. Commuters need to know that the bus will come when the timetable says." },
+      { "kind": "vocabulary", "q": "What does \"congestion\" mean in the first paragraph?", "options": ["dirty air from car engines", "an accident between two cars", "a high price for fuel", "too much traffic blocking the roads"], "answer": 3, "why": "Congestion is when a road is so full of vehicles that they move very slowly. That is why a short trip may take an hour." },
+      { "kind": "inference", "q": "What would the writer probably suggest to a city that wants more people to cycle?", "options": ["Build separate lanes for bikes.", "Make public buses more expensive.", "Give every resident a free bike.", "Close roads to all cars."], "answer": 0, "why": "The writer says safety is the main worry for cyclists and that \"separate bike lanes make a big difference\"." }
+    ]
+  },
+  {
+    "id": "online-fraud",
+    "title": "How online fraud works",
+    "topic": "crime",
+    "level": "B2",
+    "text": [
+      "Fraud is one of the oldest crimes, but the internet has given it new forms. Instead of knocking on doors, a fraudster can now send thousands of messages in a few seconds and wait for someone to reply. The typical message pretends to come from a bank, a delivery company or a government office. It warns of a problem and asks the receiver to click a link or share personal details at once.",
+      "The aim is usually to steal money or an identity. With a password or card number, criminals can make unauthorized payments, open accounts in another person's name or sell the information to others. Because the offenders often operate from another country, it is difficult for the police to investigate such cases, and victims rarely get their money back.",
+      "Prevention therefore matters more than punishment. Banks use software to detect unusual activity, but individuals remain the first line of defense. A few habits offer good protection: be suspicious of any message that creates pressure to act quickly, check the sender's address carefully, and never follow a link when you can visit the official website directly. If you believe you have been tricked, report it to your bank immediately, since a fast response may stop the transfer. There is no shame in being a victim; these schemes are designed by professionals to deceive careful people."
+    ],
+    "targets": ["fraud|noun", "fraudster|noun", "identity|noun", "criminal|noun", "unauthorized|adjective", "offender|noun", "investigate|verb", "victim|noun", "prevention|noun", "punishment|noun", "detect|verb", "suspicious|adjective"],
+    "questions": [
+      { "kind": "comprehension", "q": "Why is it difficult for the police to investigate online fraud?", "options": ["Victims usually refuse to report it.", "Banks do not share information.", "The messages disappear after a few seconds.", "The offenders often operate from another country."], "answer": 3, "why": "The second paragraph says investigation is difficult \"because the offenders often operate from another country\"." },
+      { "kind": "comprehension", "q": "What should you do if you think you have been tricked?", "options": ["Tell your bank immediately.", "Reply to the sender and ask for the money.", "Buy a new phone or computer.", "Wait to see whether money is taken."], "answer": 0, "why": "The text says to \"report it to your bank immediately, since a fast response may stop the transfer\"." },
+      { "kind": "vocabulary", "q": "What are \"unauthorized\" payments?", "options": ["payments of very large amounts", "payments that arrive late", "payments made without permission", "payments made in cash"], "answer": 2, "why": "Unauthorized means done without permission. The criminals use a stolen password or card number, so the owner never agreed to the payments." },
+      { "kind": "vocabulary", "q": "\"Be suspicious of any message that creates pressure.\" A suspicious person is", "options": ["thankful for the warning.", "not ready to trust something.", "interested in new offers.", "slow to read messages."], "answer": 1, "why": "To be suspicious is to feel that something may be dishonest. The writer advises doubting messages that push you to act fast." },
+      { "kind": "inference", "q": "Why do fraud messages usually tell the receiver to act \"at once\"?", "options": ["The links stop working after an hour.", "Banks close early in the evening.", "A hurried person has no time to think or check.", "The police can trace slow replies."], "answer": 2, "why": "The advice to distrust messages that create pressure to act quickly suggests the hurry is deliberate: people who stop to check are harder to trick." }
+    ]
+  },
+  {
+    "id": "growing-cities-housing",
+    "title": "Growing cities and the search for a home",
+    "topic": "urbanization",
+    "level": "B2",
+    "text": [
+      "More than half of the world's people now live in towns and cities, and the share continues to rise. Urbanization is driven mainly by opportunity. Cities attract workers because they bring jobs, universities, hospitals and entertainment together in one place, and people who migrate from rural areas usually hope for a higher income and a better future for their children.",
+      "Rapid growth, however, puts heavy pressure on housing. When the population increases faster than new homes can be built, prices and rents climb, and many families can no longer find an affordable place near their work. Some move to distant suburbs and accept long journeys; others crowd into small apartments. In the worst cases, overcrowding becomes severe and informal housing appears on the edges of the city, often without clean water or safe electricity.",
+      "Planners generally see two ways forward. One is expansion: allowing the city to spread outward onto new land. The other is to increase density by building taller residential blocks in existing neighborhoods. Outward growth is simpler but requires new roads and long pipes and cables, while dense building uses land efficiently but can meet opposition from current residents. Most successful cities combine both, and they plan transport, schools and green space before building begins rather than after."
+    ],
+    "targets": ["urbanization|noun", "attract|verb", "migrate|verb", "population|noun", "affordable|adjective", "suburb|noun", "overcrowding|noun", "expansion|noun", "density|noun", "residential|adjective", "neighborhood|noun", "resident|noun"],
+    "questions": [
+      { "kind": "comprehension", "q": "According to the passage, what mainly drives people to move to cities?", "options": ["The opportunities that cities offer", "The lower cost of city homes", "The cleaner air and water", "The advice of city planners"], "answer": 0, "why": "The first paragraph says urbanization \"is driven mainly by opportunity\": jobs, universities, hospitals and the hope of a higher income." },
+      { "kind": "comprehension", "q": "What is one disadvantage of dense building mentioned in the text?", "options": ["It needs long pipes and cables.", "It uses too much new land.", "It makes journeys to work longer.", "It can meet opposition from current residents."], "answer": 3, "why": "The third paragraph says dense building \"uses land efficiently but can meet opposition from current residents\". Long pipes are a cost of outward growth." },
+      { "kind": "vocabulary", "q": "An \"affordable\" place to live is one that is", "options": ["large enough for a family.", "cheap enough for people to pay for.", "close to the city center.", "recently built."], "answer": 1, "why": "Affordable means not too expensive for someone to pay. When prices and rents climb, families can no longer find such a home." },
+      { "kind": "vocabulary", "q": "In the third paragraph, \"density\" refers to", "options": ["the height of the tallest building.", "the cost of land in the city.", "how many homes or people fill an area.", "the distance between two towns."], "answer": 2, "why": "Density is the number of people or buildings in a given space. Taller residential blocks put more homes on the same land." },
+      { "kind": "inference", "q": "What does the final sentence suggest about less successful cities?", "options": ["They refuse to allow any growth.", "They build only tall apartment blocks.", "They spend too much on green space.", "They often add transport and schools after homes are built."], "answer": 3, "why": "Successful cities plan services \"before building begins rather than after\". This implies that other cities leave such planning until later." }
+    ]
+  },
+  {
+    "id": "rethinking-exams",
+    "title": "What should exams measure?",
+    "topic": "education",
+    "level": "C1",
+    "text": [
+      "For generations, formal education has been organized around the examination. Students absorb a body of knowledge, reproduce it under timed conditions and receive a grade that follows them into adult life. The system is efficient and appears objective, yet a growing number of educators question whether it measures the abilities that matter most.",
+      "Their central objection is that traditional assessment rewards memorization at the expense of reasoning. A candidate can recall a definition without being able to apply it, or summarize an argument without being able to evaluate whether it is sound. Now that information is available instantly, they argue, the emphasis should shift from storing facts to using them: learning to interpret unfamiliar data, to distinguish reliable sources from unreliable ones and to build a coherent case in speech and writing.",
+      "Defenders of examinations reply that such skills cannot develop in a vacuum. Critical thinking about history or chemistry requires a solid base of historical or chemical knowledge, and written tests remain a fair way of checking that this fundamental material has been learned. Alternatives such as projects are also harder to mark consistently and easier for well-resourced families to influence. The most persuasive position lies between the two camps. A balanced curriculum would keep examinations for core knowledge while adding tasks, such as extended investigations and oral presentations, that reveal how well students can use what they know. Reform of this kind is demanding for teachers, but it brings what schools measure closer to what they hope learners will ultimately attain."
+    ],
+    "targets": ["assessment|noun", "memorization|noun", "reasoning|noun", "evaluate|verb", "emphasis|noun", "interpret|verb", "distinguish|verb", "coherent|adjective", "critical|adjective", "fundamental|adjective", "curriculum|noun", "attain|verb"],
+    "questions": [
+      { "kind": "comprehension", "q": "What is the critics' central objection to traditional examinations?", "options": ["They cost schools too much money.", "They cause students too much stress.", "They reward recalling facts rather than reasoning.", "They take too long to mark."], "answer": 2, "why": "The second paragraph states that traditional assessment \"rewards memorization at the expense of reasoning\"." },
+      { "kind": "comprehension", "q": "According to defenders of examinations, what is a weakness of projects?", "options": ["Students find them less interesting.", "They are harder to mark consistently and easier for some families to influence.", "They leave too little time for other subjects.", "They cannot be completed outside school."], "answer": 1, "why": "The third paragraph says projects \"are also harder to mark consistently and easier for well-resourced families to influence\"." },
+      { "kind": "vocabulary", "q": "Students should learn to build a \"coherent\" case. A coherent case is one that is", "options": ["short and simple.", "full of strong feeling.", "completely new.", "clear and logically connected."], "answer": 3, "why": "Coherent means that the parts fit together in a clear, logical way, so that a listener or reader can follow the argument." },
+      { "kind": "vocabulary", "q": "Which word could replace \"attain\" in the final sentence?", "options": ["achieve", "remember", "avoid", "explain"], "answer": 0, "why": "To attain something is to reach or achieve it, usually after effort. The sentence is about what schools hope learners will finally achieve." },
+      { "kind": "inference", "q": "What can be inferred about the writer's own position?", "options": ["Examinations should be abolished.", "Examinations and skill-based tasks are both worth keeping.", "Projects are fairer than written tests.", "Schools should leave the present system unchanged."], "answer": 1, "why": "The writer calls the position \"between the two camps\" the most persuasive and describes a curriculum that keeps exams while adding other tasks." }
+    ]
+  },
+  {
+    "id": "automation-and-work",
+    "title": "Will intelligent machines take our jobs?",
+    "topic": "technology",
+    "level": "C1",
+    "text": [
+      "Each wave of technological change has raised the same fear: that machines will leave people without work. Mechanical looms, factory robots and office computers all displaced particular kinds of labor, yet over time new occupations emerged alongside the old. The latest generation of artificial intelligence has revived the debate, because it reaches into tasks once thought to require human judgment.",
+      "Earlier automation was largely limited to routine physical or clerical work. Today's systems can draft text, analyze images and generate computer code, and their capabilities are advancing quickly. This does not mean that whole professions will vanish overnight. Most jobs consist of many different tasks, only some of which a machine can perform reliably. A more likely outcome is that software will handle the repetitive parts while people concentrate on work involving negotiation, care or responsibility for a final decision. Used well, the technology may enhance human expertise rather than replace it.",
+      "The transition will nevertheless be uneven. Workers whose skills are easily automated may see their bargaining power fall, and the gains from higher productivity could flow mainly to those who own the systems. Growing reliance on automated decisions also raises questions of accountability when errors occur. How societies respond, through retraining, regulation and a fair sharing of benefits, will determine whether this innovation widens existing gaps or helps to close them. For individuals, the essential task is to adapt continuously rather than depend on a single qualification for life."
+    ],
+    "targets": ["technological|adjective", "displace|verb", "emerge|verb", "automation|noun", "generate|verb", "capability|noun", "enhance|verb", "replace|verb", "reliance|noun", "automated|adjective", "innovation|noun", "intelligence|noun"],
+    "questions": [
+      { "kind": "comprehension", "q": "According to the passage, how does the latest technology differ from earlier automation?", "options": ["It is far cheaper to install.", "It reaches into tasks once thought to need human judgment.", "It is limited to physical work.", "It no longer makes any errors."], "answer": 1, "why": "The first paragraph says artificial intelligence \"reaches into tasks once thought to require human judgment\", while earlier automation handled routine work." },
+      { "kind": "comprehension", "q": "Why does the writer think whole professions are unlikely to vanish overnight?", "options": ["Most jobs contain many tasks, and machines can do only some of them reliably.", "Governments have made such changes illegal.", "Workers will refuse to use the new systems.", "The technology is too expensive for most firms."], "answer": 0, "why": "The second paragraph explains that most jobs \"consist of many different tasks, only some of which a machine can perform reliably\"." },
+      { "kind": "vocabulary", "q": "Machines \"displaced\" particular kinds of labor. Which phrase is closest in meaning?", "options": ["made safer", "paid less for", "pushed out of its place", "trained again"], "answer": 2, "why": "To displace is to force something or someone out of their usual position. Machines took over work that people had done before." },
+      { "kind": "vocabulary", "q": "Which word could replace \"reliance\" in the third paragraph?", "options": ["resistance", "investment", "confusion", "dependence"], "answer": 3, "why": "Reliance means depending on something. As more decisions are left to automated systems, people depend on those systems more." },
+      { "kind": "inference", "q": "If nothing is done to share the benefits, who is most likely to gain from higher productivity?", "options": ["The owners of the automated systems", "Workers with easily automated skills", "People who provide retraining", "Officials who write regulations"], "answer": 0, "why": "The text warns that the gains \"could flow mainly to those who own the systems\", and that fair sharing depends on how societies respond." }
+    ]
+  },
+  {
+    "id": "preventive-healthcare",
+    "title": "Staying well before you fall ill",
+    "topic": "healthcare",
+    "level": "B2",
+    "text": [
+      "Most people visit a doctor only when they feel ill. Yet many serious conditions develop quietly for years before any symptom appears. High blood pressure and some forms of diabetes, for example, can remain undiagnosed for a long time while they slowly damage the heart, eyes or kidneys. Preventive healthcare aims to find such problems early, or to stop them from developing at all.",
+      "Prevention takes several forms. Vaccination trains the immune system to recognize an infection before the body ever meets it. Regular check-ups allow doctors to monitor weight, blood pressure and blood sugar, and to notice small changes. Screening tests can lead to an early diagnosis, at a stage when a disease is still treatable and care is simpler, cheaper and more likely to succeed.",
+      "Daily habits matter just as much as medical services. Good nutrition, regular physical activity, enough sleep and avoiding tobacco all lower the risk of long-term illness. Unfortunately, prevention is easy to neglect because its benefits are invisible: nobody notices the heart attack that did not happen. Cost and distance are further obstacles, especially where clinics are few. Public awareness campaigns and low-cost local services can help. For individuals, the message is simple: do not wait for pain before you consult a professional, since health is far easier to keep than to restore."
+    ],
+    "targets": ["symptom|noun", "undiagnosed|adjective", "preventive|adjective", "vaccination|noun", "immune|adjective", "infection|noun", "monitor|verb", "diagnosis|noun", "treatable|adjective", "nutrition|noun", "awareness|noun", "consult|verb"],
+    "questions": [
+      { "kind": "comprehension", "q": "Why can a condition such as high blood pressure go unnoticed for a long time?", "options": ["The tests for it are unreliable.", "It affects only very old people.", "Doctors rarely look for it.", "It can develop for years without any symptom."], "answer": 3, "why": "The first paragraph says many serious conditions \"develop quietly for years before any symptom appears\"." },
+      { "kind": "comprehension", "q": "According to the text, why is prevention easy to neglect?", "options": ["It is usually painful.", "Doctors do not recommend it.", "Its benefits cannot be seen.", "It takes many years of study."], "answer": 2, "why": "The third paragraph says prevention is neglected \"because its benefits are invisible\": nobody notices an illness that never happened." },
+      { "kind": "vocabulary", "q": "In the second paragraph, a \"diagnosis\" is", "options": ["the identification of an illness.", "a medicine taken every day.", "a period of rest after an illness.", "a short stay in hospital."], "answer": 0, "why": "A diagnosis is a doctor's judgment about what illness a person has. Screening tests help doctors find a disease early." },
+      { "kind": "vocabulary", "q": "A disease that is \"treatable\" is one that", "options": ["passes easily between people.", "can be cured or controlled with medical care.", "is likely to come back.", "is caused by daily habits."], "answer": 1, "why": "Treatable means doctors are able to treat it successfully. The text says early care is simpler and more likely to succeed." },
+      { "kind": "inference", "q": "What would the writer probably say to a healthy adult who never has a check-up?", "options": ["Check-ups are only useful once you feel ill.", "Check-ups are meant for older people.", "A vaccination is all the prevention you need.", "Feeling well does not prove that nothing is wrong."], "answer": 3, "why": "Because serious conditions can develop for years without symptoms, a person may feel well and still have a problem that a check-up could find." }
+    ]
+  },
+  {
+    "id": "saving-water-at-home",
+    "title": "Saving water at home",
+    "topic": "environment",
+    "level": "B1",
+    "text": [
+      "Turn on a tap, and clean water comes out. It seems so easy that we rarely think about it. But fresh water is a limited resource. Only a small part of the water on Earth is fresh, and people, farms and factories all need a share. In many regions, long dry seasons and growing cities are putting the water supply under pressure.",
+      "A lot of water is lost at home without anyone noticing. A tap that drips all night, a very long shower or a half-empty washing machine may seem like small things, but together they waste a large amount over a year. Experts warn that most of this loss is avoidable.",
+      "It is not hard to conserve water. Turn off the tap while you brush your teeth. Repair leaks as soon as you find them. Wash fruit and vegetables in a bowl, and then use that water for your plants. Collect rainwater for the garden if you can. Some families also check their water bill each month, because it shows how their usage changes. These habits protect rivers and lakes, and they bring a small saving too. When people are aware of how much water they use, they usually become less wasteful. Nothing can take the place of water: people, animals and crops cannot survive without it."
+    ],
+    "targets": ["limited|adjective", "supply|noun", "waste|verb", "warn|verb", "avoidable|adjective", "conserve|verb", "usage|noun", "protect|verb", "saving|noun", "aware|adjective", "wasteful|adjective", "survive|verb"],
+    "questions": [
+      { "kind": "comprehension", "q": "Why is the water supply under pressure in many regions?", "options": ["Long dry seasons and growing cities", "Old taps in people's homes", "People drinking more than before", "Factories closing down"], "answer": 0, "why": "The first paragraph says \"long dry seasons and growing cities are putting the water supply under pressure\"." },
+      { "kind": "comprehension", "q": "Why do some families check their water bill each month?", "options": ["To pay it before the last day", "To compare it with their neighbors' bills", "To look for mistakes by the water company", "To see how their water use changes"], "answer": 3, "why": "The text says families check the bill \"because it shows how their usage changes\"." },
+      { "kind": "vocabulary", "q": "\"It is not hard to conserve water.\" To conserve water is to", "options": ["make it clean.", "use it carefully and not waste it.", "heat it for washing.", "carry it from place to place."], "answer": 1, "why": "To conserve something is to protect it by using less of it. All the tips that follow are ways of using less water." },
+      { "kind": "vocabulary", "q": "Experts say most of this loss is \"avoidable\". This means it", "options": ["is expensive to repair.", "is difficult to notice.", "can be prevented.", "happens in every home."], "answer": 2, "why": "Avoidable means it does not have to happen. Simple actions such as repairing leaks can stop the loss." },
+      { "kind": "inference", "q": "What does the writer suggest about small actions such as fixing a dripping tap?", "options": ["They are too small to matter.", "Together they can save a lot of water.", "They are useful only in dry countries.", "They cost more than they save."], "answer": 1, "why": "The writer says small losses \"together waste a large amount over a year\", so stopping them saves a large amount as well." }
+    ]
+  }
+]

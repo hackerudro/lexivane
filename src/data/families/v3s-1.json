@@ -1,0 +1,915 @@
+[
+ {
+  "id": "elastic",
+  "base": "elastic",
+  "lists": [
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "science",
+   "economy"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "Elastic is the adjective: able to stretch and then go back to its first shape, or able to change easily. Elasticity is the noun for this quality; in economics it means how strongly demand or supply reacts when the price changes. Inelastic is the negative adjective: not stretching, or not changing much when the price changes.",
+  "usage": {
+   "basic": "These trousers have a waist that can stretch and go back again, so they fit several sizes.",
+   "improved": "These trousers have an elastic waist, so they fit several sizes.",
+   "target": "elastic",
+   "why": "One word, \"elastic\", says \"can stretch and return to its shape\". The sentence becomes shorter and sounds natural.",
+   "avoid": "Do not use \"elastic\" for a person who changes plans easily. \"My manager is very elastic about working hours\" sounds strange; say \"flexible\". \"Elastic\" is mainly for materials and, in economics, for demand and supply."
+  },
+  "related": [
+   {
+    "word": "flexible",
+    "note": "Able to bend or change easily. It is the usual word for people, plans and timetables; elastic is mainly for materials that stretch."
+   },
+   {
+    "word": "stretch",
+    "note": "To make something longer or wider by pulling it. An elastic material can stretch and then return to its shape."
+   },
+   {
+    "word": "rigid",
+    "note": "Stiff and impossible to bend or change. It is the opposite idea."
+   }
+  ],
+  "members": [
+   {
+    "word": "elastic",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Able to stretch and then return to its first shape or size; also, able to change easily when the situation changes.",
+    "bn": "স্থিতিস্থাপক; নমনীয়",
+    "ipa": "/ɪˈlæstɪk/",
+    "say": "ih-LAS-tik",
+    "ex": {
+     "everyday": "Baby socks have a soft elastic top so that they stay on small feet.",
+     "professional": "The fabric is elastic enough to fit several sizes, which lowers our production costs.",
+     "speaking": "I prefer shoes with elastic sides because I can put them on in a few seconds.",
+     "writing": "Demand for luxury goods tends to be elastic, since consumers can easily stop buying them when prices rise."
+    },
+    "syn": [
+     "stretchy",
+     "flexible",
+     "springy"
+    ],
+    "ant": [
+     "rigid",
+     "stiff",
+     "inelastic"
+    ],
+    "col": [
+     "elastic waist",
+     "elastic band",
+     "elastic fabric",
+     "elastic material",
+     "elastic demand",
+     "highly elastic"
+    ],
+    "grammar": "Adjective, before a noun (an elastic waist) or after \"be\" (the material is elastic). The same word is also an uncountable noun for the stretchy material used in clothes: a piece of elastic. \"Elastic band\" is mainly British; Americans usually say \"rubber band\".",
+    "mistakes": "Elastic and flexible are not the same. A flexible ruler bends without breaking; an elastic band stretches and then springs back. For a timetable, a plan or working hours, say \"flexible\", not \"elastic\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Think of an elastic band: you pull it, you let go, and it jumps back to its first size.",
+    "formation": "The base word of the family. The ending -ic is common in adjectives (basic, electric). The same form is also used as a noun for the stretchy material.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "elasticity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The ability to stretch and return to the first shape; in economics, how much demand or supply changes when the price changes.",
+    "bn": "স্থিতিস্থাপকতা",
+    "ipa": "/ɪˌlæˈstɪsəti/",
+    "say": "ih-las-TISS-uh-tee",
+    "ex": {
+     "everyday": "Old rubber loses its elasticity and breaks when you pull it.",
+     "professional": "Before changing our prices, we studied the price elasticity of each product.",
+     "speaking": "My old swimming goggles are useless now because the strap has lost its elasticity.",
+     "writing": "The elasticity of demand for public transport determines whether lower fares will actually attract more passengers."
+    },
+    "syn": [
+     "stretchiness",
+     "flexibility",
+     "springiness"
+    ],
+    "ant": [
+     "rigidity",
+     "stiffness"
+    ],
+    "col": [
+     "lose elasticity",
+     "skin elasticity",
+     "price elasticity",
+     "elasticity of demand",
+     "high elasticity"
+    ],
+    "grammar": "Usually an uncountable noun: the elasticity of rubber. In economics it is followed by \"of\": the elasticity of demand, the elasticity of supply. Economists sometimes use the plural for different measured values.",
+    "mistakes": "Watch the stress and the sound of c. In elastic the stress is on LAS and c sounds like /k/; in elasticity the stress moves to TISS and c sounds like /s/. Do not make the noun \"elasticness\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "elastic + ity. Skin, rubber and demand can all have elasticity: the power to stretch or move and then settle again.",
+    "formation": "elastic (adjective) + -ity → elasticity (noun). The letter c changes its sound from /k/ to /s/.",
+    "affixes": [
+     "-ic",
+     "-ity"
+    ],
+    "forms": [
+     "elasticities"
+    ]
+   },
+   {
+    "word": "inelastic",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not able to stretch; in economics, describing demand or supply that stays almost the same when the price goes up or down.",
+    "bn": "অস্থিতিস্থাপক",
+    "ipa": "/ˌɪnɪˈlæstɪk/",
+    "say": "in-ih-LAS-tik",
+    "ex": {
+     "everyday": "The old strap had become hard and inelastic, so I bought a new one.",
+     "professional": "Because demand for our spare parts is inelastic, a small price rise should not reduce sales much.",
+     "speaking": "I'd say demand for rice in my country is inelastic, because families buy it whatever the price is.",
+     "writing": "If demand for fuel is inelastic, a higher tax will raise revenue without greatly reducing consumption."
+    },
+    "syn": [
+     "rigid",
+     "fixed",
+     "unresponsive"
+    ],
+    "ant": [
+     "elastic",
+     "flexible"
+    ],
+    "col": [
+     "inelastic demand",
+     "inelastic supply",
+     "relatively inelastic",
+     "price inelastic",
+     "perfectly inelastic"
+    ],
+    "grammar": "Adjective, after \"be\" (demand is inelastic) or before a noun (inelastic demand). It is used mostly in economics and science, rarely in everyday talk.",
+    "mistakes": "The negative is made with in-, not un-: write \"inelastic demand\", not \"unelastic demand\". Do not use it for a person who refuses to change; say \"inflexible\" or \"stubborn\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "in- means \"not\": inelastic demand does not stretch or shrink when the price moves. People still need salt, whatever it costs.",
+    "formation": "in- (not) + elastic (adjective) → inelastic (adjective).",
+    "affixes": [
+     "in-",
+     "-ic"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "element",
+  "base": "element",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "science",
+   "education"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "An element is one of the basic parts that something is made of, or a simple chemical substance such as oxygen or gold. Elementary describes the first and simplest level of a subject. Elemental describes something basic and powerful, like a force of nature, or something connected with chemical elements.",
+  "root": {
+   "form": "elementum",
+   "origin": "Latin",
+   "meaning": "a first or basic part; a first principle"
+  },
+  "usage": {
+   "basic": "Trust is an important part of a good team.",
+   "improved": "Trust is a key element of a good team.",
+   "target": "element",
+   "why": "\"Element\" presents trust as one of the basic parts that the whole team is built from. \"A key element of\" is a natural phrase in formal speaking and writing.",
+   "avoid": "Do not use \"element\" for a physical piece of a machine or a set of objects. \"An element of the engine\" and \"an element of furniture\" sound wrong; say \"a part of the engine\" and \"a piece of furniture\"."
+  },
+  "related": [
+   {
+    "word": "component",
+    "note": "One of the parts of a machine or system. It is the better word for physical parts: the components of a computer."
+   },
+   {
+    "word": "factor",
+    "note": "Something that helps to cause a result. A factor influences what happens; an element is a part of the thing itself."
+   },
+   {
+    "word": "aspect",
+    "note": "One side or feature of a situation that you can look at separately: every aspect of the problem."
+   }
+  ],
+  "members": [
+   {
+    "word": "element",
+    "pos": "noun",
+    "role": "base",
+    "def": "One of the basic parts that something is made of; in science, a simple substance such as oxygen or iron that cannot be divided into simpler substances.",
+    "bn": "উপাদান; মৌল; মৌলিক পদার্থ",
+    "ipa": "/ˈɛləmənt/",
+    "say": "EL-uh-munt",
+    "ex": {
+     "everyday": "Good music is an important element of any wedding party.",
+     "professional": "Customer service is a key element of our plan for next year.",
+     "speaking": "For me, the most enjoyable element of traveling is trying the local food.",
+     "writing": "Regular feedback is an essential element of effective teaching."
+    },
+    "syn": [
+     "part",
+     "component",
+     "feature",
+     "factor"
+    ],
+    "ant": [],
+    "col": [
+     "key element",
+     "essential element",
+     "basic elements",
+     "an element of risk",
+     "the element of surprise",
+     "chemical element"
+    ],
+    "grammar": "Countable noun. \"An element of + plural or uncountable noun\" names a part: a key element of the course. \"An element of + risk / truth / luck\" means a small amount of it. \"In your element\" means doing something you enjoy and do well. \"The elements\" can mean bad weather.",
+    "mistakes": "Learners write \"a key element for the plan\". The usual prepositions are \"of\" and \"in\": \"a key element of the plan\", \"a key element in her success\". For a physical part of a machine, use \"part\" or \"component\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Think of the chemical elements in a science classroom: the basic building blocks of everything. An element of a plan is a building block too.",
+    "formation": "The base word of the family, from Latin elementum (a basic part). The letters -ment belong to the original word here; they were not added to an English verb.",
+    "affixes": [],
+    "forms": [
+     "elements"
+    ]
+   },
+   {
+    "word": "elementary",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Belonging to the first and simplest level of a subject; very basic and easy.",
+    "bn": "প্রাথমিক; প্রারম্ভিক; সহজ ও মৌলিক",
+    "ipa": "/ˌɛləˈmɛntəri/",
+    "say": "el-uh-MEN-tuh-ree",
+    "ex": {
+     "everyday": "My little sister is in the third grade at the local elementary school.",
+     "professional": "The report contained several elementary errors, so we sent it back to the writer.",
+     "speaking": "I took an elementary Japanese course last year, but I've forgotten most of it.",
+     "writing": "Every adult should have at least an elementary understanding of how to manage money."
+    },
+    "syn": [
+     "basic",
+     "simple",
+     "introductory",
+     "primary"
+    ],
+    "ant": [
+     "advanced",
+     "complex"
+    ],
+    "col": [
+     "elementary school",
+     "elementary level",
+     "elementary education",
+     "elementary mistake",
+     "elementary knowledge",
+     "elementary course"
+    ],
+    "grammar": "Adjective, usually before a noun: elementary level, an elementary mistake. \"Elementary school\" is American English for the first school that children attend; British English says \"primary school\".",
+    "mistakes": "Do not mix up elementary and elemental. A simple mistake is \"an elementary mistake\", and the first school is \"elementary school\", never \"elemental school\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "At elementary school you learn the first elements of every subject: letters, numbers and simple facts.",
+    "formation": "element (noun) + -ary → elementary (adjective). The stress moves to MEN.",
+    "affixes": [
+     "-ary"
+    ],
+    "forms": []
+   },
+   {
+    "word": "elemental",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Basic and powerful, like a force of nature; in science, connected with a chemical element or in the form of a pure element.",
+    "bn": "মৌলিক; আদিম ও প্রবল; মৌল-সংক্রান্ত",
+    "ipa": "/ˌɛləˈmɛntəl/",
+    "say": "el-uh-MEN-tul",
+    "ex": {
+     "everyday": "Standing on the cliff in the storm, we felt the elemental power of the sea.",
+     "professional": "The laboratory report lists the elemental makeup of each soil sample.",
+     "speaking": "I love camping because it takes me back to elemental things like fire, water and fresh air.",
+     "writing": "The need to belong to a group is an elemental part of human nature."
+    },
+    "syn": [
+     "basic",
+     "fundamental",
+     "primal"
+    ],
+    "ant": [],
+    "col": [
+     "elemental force",
+     "elemental power",
+     "elemental need",
+     "elemental analysis",
+     "elemental form"
+    ],
+    "grammar": "Adjective, almost always before a noun: elemental forces, an elemental need. It is formal or literary. In science, \"elemental sulfur\" means sulfur as a pure element, not joined with other substances.",
+    "mistakes": "Elemental does not mean \"easy\" or \"for beginners\". \"An elemental English course\" should be \"an elementary English course\". Keep elemental for basic natural forces, deep human needs and chemistry.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Elemental makes you think of the old idea of four elements: earth, air, fire and water. Elemental power is the raw power of nature.",
+    "formation": "element (noun) + -al → elemental (adjective). The stress moves to MEN.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "elevate",
+  "base": "elevate",
+  "lists": [
+   "oxford5000",
+   "ielts",
+   "healthcare"
+  ],
+  "topics": [
+   "healthcare",
+   "urbanization"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Elevate is the action: to lift something to a higher place, or to raise it to a higher level or position. Elevation is the height of a place above the sea, or the act of raising something. Elevated describes something that is higher than normal or raised above the ground. An elevator is the machine that carries people up and down inside a building.",
+  "root": {
+   "form": "elevare (e- + levare)",
+   "origin": "Latin",
+   "meaning": "out, up + to lift: to raise up (from levis, light in weight)"
+  },
+  "usage": {
+   "basic": "The doctor told him that his blood pressure was higher than normal.",
+   "improved": "The doctor told him that his blood pressure was elevated.",
+   "target": "elevated",
+   "why": "In medical and technical English, \"elevated\" is the usual word for a level that is above the normal range. It is shorter and more exact than \"higher than normal\".",
+   "avoid": "Do not use \"elevate\" for lifting an ordinary object in daily life. \"Please elevate the box onto the shelf\" sounds strange; say \"lift\" or \"put\". Prices and wages are \"raised\", not \"elevated\"."
+  },
+  "related": [
+   {
+    "word": "raise",
+    "note": "The everyday word for moving something up or making an amount bigger: raise your hand, raise prices. Elevate is more formal."
+   },
+   {
+    "word": "lift",
+    "note": "To move something up with your hands or a machine. In British English \"a lift\" is also the word for an elevator."
+   },
+   {
+    "word": "altitude",
+    "note": "Height above the sea, used especially for aircraft and mountains. Elevation is used more for places on the ground."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "alleviate",
+    "note": "To make pain or a problem less serious. It sounds a little like elevate, but it means to reduce, not to raise."
+   }
+  ],
+  "members": [
+   {
+    "word": "elevate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To lift something to a higher place; to raise someone or something to a higher or more important level.",
+    "bn": "উঁচু করা; উন্নীত করা; তুলে ধরা",
+    "ipa": "/ˈɛləveɪt/",
+    "say": "EL-uh-vayt",
+    "ex": {
+     "everyday": "The nurse told me to elevate my ankle on a pillow to reduce the swelling.",
+     "professional": "She was elevated to the position of regional director after only two years.",
+     "speaking": "I think a good soundtrack can really elevate a film, even when the story is quite simple.",
+     "writing": "Governments should elevate the status of teachers in order to attract talented graduates to the profession."
+    },
+    "syn": [
+     "raise",
+     "lift",
+     "promote",
+     "boost"
+    ],
+    "ant": [
+     "lower",
+     "demote"
+    ],
+    "col": [
+     "elevate the status of",
+     "elevate your leg",
+     "elevate someone to a position",
+     "elevate the level of",
+     "elevate the quality of"
+    ],
+    "grammar": "Transitive verb: elevate something. \"Elevate somebody / something to + noun\" means to move them to a higher position, and it is often passive: He was elevated to the board. It is a formal word; in everyday speech people say \"raise\" or \"lift\".",
+    "mistakes": "Do not use elevate for prices, wages or your hand. \"The shop elevated its prices\" sounds unnatural; say \"The shop raised its prices\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Think of an elevator: it elevates you from the ground floor to the top of the building.",
+    "formation": "The base word of the family, from Latin elevare (to raise up). The ending -ate is common in verbs (create, educate).",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "elevates",
+     "elevated",
+     "elevating"
+    ]
+   },
+   {
+    "word": "elevation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The height of a place above the level of the sea; also, the act of raising someone or something to a higher level.",
+    "bn": "সমুদ্রপৃষ্ঠ থেকে উচ্চতা; উচ্চতা; পদোন্নতি",
+    "ipa": "/ˌɛləˈveɪʃən/",
+    "say": "el-uh-VAY-shun",
+    "ex": {
+     "everyday": "The village sits at an elevation of two thousand meters, so the nights are cold.",
+     "professional": "Her elevation to head of department surprised nobody in the office.",
+     "speaking": "I get a slight headache at a high elevation, so I always climb slowly.",
+     "writing": "At higher elevations, farmers must choose crops that can survive lower temperatures."
+    },
+    "syn": [
+     "height",
+     "altitude",
+     "rise",
+     "promotion"
+    ],
+    "ant": [
+     "demotion"
+    ],
+    "col": [
+     "at an elevation of",
+     "high elevation",
+     "elevation above sea level",
+     "elevation gain",
+     "elevation to a position"
+    ],
+    "grammar": "Countable or uncountable noun. For places: at an elevation of + number, at high elevations. For people: somebody's elevation to + position (formal). In medicine, \"an elevation in\" means a rise: an elevation in body temperature.",
+    "mistakes": "Do not use elevation for how tall a person or a building is. \"The elevation of the tower is 50 meters\" should be \"The height of the tower is 50 meters\". Elevation is for land measured from sea level.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Hiking maps show elevation: the higher the number, the higher the ground you are standing on.",
+    "formation": "elevate (verb) + -ion → elevation (noun). The final e of elevate is dropped.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "elevations"
+    ]
+   },
+   {
+    "word": "elevated",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Higher than normal; raised above the ground or above the area around it.",
+    "bn": "উঁচু; উত্তোলিত; স্বাভাবিকের চেয়ে বেশি",
+    "ipa": "/ˈɛləveɪtɪd/",
+    "say": "EL-uh-vay-tid",
+    "ex": {
+     "everyday": "The house stands on an elevated piece of land, so it never floods.",
+     "professional": "Patients with elevated blood sugar are asked to come back for a second test.",
+     "speaking": "In my city there's an elevated walkway over the main road, and I use it every day.",
+     "writing": "Building elevated railways can reduce congestion without taking land away from existing roads."
+    },
+    "syn": [
+     "raised",
+     "high",
+     "increased"
+    ],
+    "ant": [
+     "low",
+     "reduced"
+    ],
+    "col": [
+     "elevated blood pressure",
+     "elevated levels",
+     "elevated risk",
+     "elevated temperature",
+     "elevated position",
+     "elevated highway"
+    ],
+    "grammar": "Adjective, usually before a noun (elevated levels, an elevated road) and sometimes after \"be\" (her temperature was elevated). It is common in medical and technical English. The same form is the past tense of the verb elevate.",
+    "mistakes": "Do not use elevated for a tall person or a tall building. \"An elevated man\" is wrong; say \"a tall man\". Elevated means raised above the ground or above the normal level.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "An elevated train runs on a track above the street; an elevated temperature is above the normal line on the chart.",
+    "formation": "elevate (verb) + -d → elevated (adjective). It began as the past participle of elevate and is now a common adjective.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "elevator",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A machine like a small room that carries people or goods up and down between the floors of a building.",
+    "bn": "লিফট",
+    "ipa": "/ˈɛləveɪtər/",
+    "say": "EL-uh-vay-tur",
+    "ex": {
+     "everyday": "The elevator was broken, so we carried the shopping up six floors.",
+     "professional": "Please use the service elevator at the back of the building for all deliveries.",
+     "speaking": "I live on the ninth floor, so I take the elevator several times a day.",
+     "writing": "All new public buildings should have elevators so that people with disabilities can reach every floor."
+    },
+    "syn": [
+     "lift"
+    ],
+    "ant": [],
+    "col": [
+     "take the elevator",
+     "wait for the elevator",
+     "elevator doors",
+     "elevator button",
+     "service elevator",
+     "get stuck in an elevator"
+    ],
+    "grammar": "Countable noun, American English. British English uses \"lift\" for the same machine. You take the elevator, ride in the elevator, and get in or out of it.",
+    "mistakes": "Do not confuse an elevator with an escalator. An elevator is a small room that moves straight up and down; an escalator is a moving staircase. Say \"take the elevator\", not \"climb the elevator\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "The ending -or often names a machine that does a job (generator, calculator). An elevator is the machine that elevates people.",
+    "formation": "elevate (verb) + -or → elevator (noun, a machine that does the action). The final e of elevate is dropped.",
+    "affixes": [
+     "-or"
+    ],
+    "forms": [
+     "elevators"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "enclose",
+  "base": "enclose",
+  "lists": [
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "environment"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "Enclose is the action: to put a wall, fence or cover all around something, or to put something in the same envelope as a letter. An enclosure is a piece of land with a fence or wall around it, or a thing sent inside a letter. Enclosed describes a space that is shut in on all sides, or a paper that is sent with a letter.",
+  "root": {
+   "form": "en- + close",
+   "origin": "Old French enclore, from Latin includere",
+   "meaning": "in + to shut: to shut something in"
+  },
+  "usage": {
+   "basic": "I have put a copy of my certificate in the envelope with this letter.",
+   "improved": "I have enclosed a copy of my certificate with this letter.",
+   "target": "enclosed",
+   "why": "\"Enclosed\" says in one word that the paper is in the same envelope. It is the standard verb in formal letters.",
+   "avoid": "Do not use \"enclose\" for a file sent with an email. \"I have enclosed my CV\" in an email should be \"I have attached my CV\". Enclose is for paper sent in an envelope or parcel."
+  },
+  "related": [
+   {
+    "word": "attach",
+    "note": "To join one thing to another. It is the right word for a file sent with an email: Please see the attached file."
+   },
+   {
+    "word": "surround",
+    "note": "To be on every side of something. Trees can surround a house; a wall or fence encloses it and shuts it in."
+   },
+   {
+    "word": "contain",
+    "note": "To have something inside. A box contains books; a wall encloses a garden."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "disclose",
+    "note": "To tell people something that was secret. Only the first letters are different, but the meaning is almost the opposite of shutting something in."
+   }
+  ],
+  "members": [
+   {
+    "word": "enclose",
+    "pos": "verb",
+    "role": "base",
+    "def": "To put a wall, fence or cover all around something; to put something in the same envelope or package as a letter.",
+    "bn": "ঘিরে রাখা; বেষ্টন করা; (চিঠির সঙ্গে) সংযুক্ত করা",
+    "ipa": "/ɪnˈkloʊz/",
+    "say": "in-KLOHZ",
+    "ex": {
+     "everyday": "We want to enclose the backyard with a low wooden fence to keep the dog in.",
+     "professional": "Please enclose a copy of your receipt when you return the product.",
+     "speaking": "When I applied for the scholarship by mail, I enclosed copies of all my certificates.",
+     "writing": "Cities that enclose their parks with high walls make these spaces feel less welcoming to the public."
+    },
+    "syn": [
+     "surround",
+     "fence in",
+     "shut in",
+     "include"
+    ],
+    "ant": [],
+    "col": [
+     "enclose a copy",
+     "enclose a check",
+     "enclose a document",
+     "enclose an area",
+     "enclose with a fence",
+     "be enclosed by walls"
+    ],
+    "grammar": "Transitive verb. \"Enclose something with / in something\": enclose the yard with a fence. \"Enclose something with a letter\": I enclose a photograph. It is often passive: The garden is enclosed by a stone wall.",
+    "mistakes": "Do not put the person directly after the verb. \"I enclose you my application form\" is wrong; say \"I enclose my application form\" or \"I am sending you my application form\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "en- (in) + close: when you enclose something, you close it in, with a fence or inside an envelope.",
+    "formation": "en- (in) + close (verb) → enclose (verb): to close something in.",
+    "affixes": [
+     "en-"
+    ],
+    "forms": [
+     "encloses",
+     "enclosed",
+     "enclosing"
+    ]
+   },
+   {
+    "word": "enclosure",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An area of land with a fence or wall around it; also, something that is put in an envelope together with a letter.",
+    "bn": "ঘেরা জায়গা; বেষ্টনী; (চিঠির সঙ্গে) সংযুক্তি",
+    "ipa": "/ɪnˈkloʊʒər/",
+    "say": "in-KLOH-zhur",
+    "ex": {
+     "everyday": "The children watched the monkeys playing in their enclosure at the zoo.",
+     "professional": "The letter lists two enclosures: a price list and an order form.",
+     "speaking": "When I was a child, we kept our chickens in a small enclosure behind the house.",
+     "writing": "Modern zoos try to design enclosures that are similar to the animals' natural homes."
+    },
+    "syn": [
+     "pen",
+     "compound",
+     "attachment"
+    ],
+    "ant": [],
+    "col": [
+     "animal enclosure",
+     "zoo enclosure",
+     "fenced enclosure",
+     "walled enclosure",
+     "glass enclosure",
+     "the enclosure of land"
+    ],
+    "grammar": "Countable noun for a fenced area or a thing sent in a letter; uncountable for the act of enclosing land (the enclosure of common land). At the end of a business letter, \"Enc.\" is a short way to show that there are enclosures.",
+    "mistakes": "The noun is enclosure, not \"enclosement\". The ending -sure sounds like the end of \"measure\". For a file sent with an email, the word is \"attachment\", not enclosure.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "At the zoo, each kind of animal lives in its own enclosure: a space closed in by a fence, a wall or glass.",
+    "formation": "enclose (verb) + -ure → enclosure (noun). The final e of enclose is dropped.",
+    "affixes": [
+     "en-",
+     "-ure"
+    ],
+    "forms": [
+     "enclosures"
+    ]
+   },
+   {
+    "word": "enclosed",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Shut in on all sides by walls, a fence or a cover; also, sent in the same envelope as a letter.",
+    "bn": "ঘেরা; আবদ্ধ; (চিঠির সঙ্গে) সংযুক্ত",
+    "ipa": "/ɪnˈkloʊzd/",
+    "say": "in-KLOHZD",
+    "ex": {
+     "everyday": "I feel nervous in small enclosed spaces such as a crowded subway car.",
+     "professional": "Please complete the enclosed form and return it by the end of the month.",
+     "speaking": "My apartment has a small enclosed balcony where I grow herbs all year.",
+     "writing": "Governments are right to ban smoking in enclosed public places, where other people cannot avoid the smoke."
+    },
+    "syn": [
+     "shut in",
+     "walled",
+     "fenced",
+     "confined"
+    ],
+    "ant": [
+     "open"
+    ],
+    "col": [
+     "enclosed space",
+     "enclosed area",
+     "enclosed public places",
+     "fully enclosed",
+     "the enclosed form",
+     "please find enclosed"
+    ],
+    "grammar": "Adjective, before a noun (an enclosed space, the enclosed form) or after \"be\" (the yard is enclosed by a wall). \"Please find enclosed ...\" is a fixed, formal phrase in letters. The same form is the past tense of the verb enclose.",
+    "mistakes": "Enclosed is not the same as closed. A closed shop is not open for business; an enclosed space has walls all around it. Do not say \"an enclosed door\" for a door that is shut.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "An elevator is an enclosed space: walls on every side and no way out until the doors open.",
+    "formation": "enclose (verb) + -d → enclosed (adjective). It began as the past participle of enclose.",
+    "affixes": [
+     "en-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "endure",
+  "base": "endure",
+  "lists": [
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "psychology",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Endure is the action: to suffer something painful or difficult for a long time without giving up; it can also mean to last for a long time. Endurance is the ability to keep going through something hard. Enduring describes something that lasts for a very long time.",
+  "root": {
+   "form": "indurare (in- + durus)",
+   "origin": "Latin",
+   "meaning": "to make hard (durus = hard); the same root is in durable and duration"
+  },
+  "usage": {
+   "basic": "People in the village had to live through three months without clean water.",
+   "improved": "People in the village had to endure three months without clean water.",
+   "target": "endure",
+   "why": "\"Endure\" shows that the experience was painful, that it went on for a long time, and that the people did not give up. \"Live through\" does not show the suffering so clearly.",
+   "avoid": "Do not use \"endure\" for a small, short annoyance. \"I can't endure this song\" sounds too heavy; say \"I can't stand this song\". Keep endure for real pain, hardship or a long, difficult wait."
+  },
+  "related": [
+   {
+    "word": "tolerate",
+    "note": "To accept something you do not like without complaining. It is weaker than endure, which suggests real suffering."
+   },
+   {
+    "word": "bear",
+    "note": "A shorter, more common word for accepting pain or trouble, often in the negative: I can't bear the noise."
+   },
+   {
+    "word": "survive",
+    "note": "To stay alive or continue to exist after a dangerous or difficult time."
+   },
+   {
+    "word": "stamina",
+    "note": "The physical or mental strength to do something for a long time. It is very close in meaning to endurance."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "ensure",
+    "note": "To make certain that something happens. Only one letter is different, but it has nothing to do with suffering or lasting."
+   }
+  ],
+  "members": [
+   {
+    "word": "endure",
+    "pos": "verb",
+    "role": "base",
+    "def": "To suffer something painful or difficult for a long time without giving up; also, to continue to exist for a long time.",
+    "bn": "সহ্য করা; সয়ে যাওয়া; টিকে থাকা",
+    "ipa": "/ɪnˈdʊr/",
+    "say": "in-DUUR",
+    "ex": {
+     "everyday": "My grandfather endured months of pain before his knee operation.",
+     "professional": "The staff had to endure a long period of uncertainty while the company was being sold.",
+     "speaking": "I don't think I could endure a twelve-hour flight without a book or a film.",
+     "writing": "Great works of literature endure because they speak to feelings that every generation shares."
+    },
+    "syn": [
+     "bear",
+     "suffer",
+     "withstand",
+     "last",
+     "survive"
+    ],
+    "ant": [
+     "give up"
+    ],
+    "col": [
+     "endure pain",
+     "endure hardship",
+     "endure suffering",
+     "endure a long wait",
+     "endure for centuries",
+     "be forced to endure"
+    ],
+    "grammar": "Transitive verb with a direct object: endure pain, endure a long delay. It is rather formal. Without an object it means \"to last\": Their friendship endured for fifty years.",
+    "mistakes": "Do not add a preposition after endure. \"She endured with the pain\" is wrong; say \"She endured the pain\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "enDURE and DURable share the letters dur, from a Latin word for \"hard\". A person who endures stays hard and does not break.",
+    "formation": "The base word of the family, from Latin indurare (to make hard), through French. The part dur is also in durable and duration.",
+    "affixes": [],
+    "forms": [
+     "endures",
+     "endured",
+     "enduring"
+    ]
+   },
+   {
+    "word": "endurance",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The ability to keep doing something difficult or painful for a long time without stopping.",
+    "bn": "সহনশক্তি; সহ্যক্ষমতা; দম",
+    "ipa": "/ɪnˈdʊrəns/",
+    "say": "in-DUUR-uns",
+    "ex": {
+     "everyday": "Running a marathon takes more endurance than speed.",
+     "professional": "The night shift tests the endurance of even our most experienced nurses.",
+     "speaking": "I've started swimming twice a week to build up my endurance.",
+     "writing": "Success in a long course of study depends on endurance as much as on natural ability."
+    },
+    "syn": [
+     "stamina",
+     "staying power",
+     "perseverance"
+    ],
+    "ant": [
+     "weakness"
+    ],
+    "col": [
+     "physical endurance",
+     "build endurance",
+     "a test of endurance",
+     "endurance training",
+     "endurance sport",
+     "beyond endurance"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"an\". \"Beyond endurance\" means too painful or difficult to bear. It is often used before another noun: endurance training, an endurance race.",
+    "mistakes": "Do not confuse endurance with patience. Patience is the ability to wait calmly; endurance is the strength to keep going through pain or hard work. A long-distance runner needs endurance; a person in a slow line needs patience.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "An endurance race is not about who is fastest in the first minute; it is about who can still keep going at the end.",
+    "formation": "endure (verb) + -ance → endurance (noun). The final e of endure is dropped.",
+    "affixes": [
+     "-ance"
+    ],
+    "forms": []
+   },
+   {
+    "word": "enduring",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Lasting for a very long time.",
+    "bn": "দীর্ঘস্থায়ী; চিরস্থায়ী",
+    "ipa": "/ɪnˈdʊrɪŋ/",
+    "say": "in-DUUR-ing",
+    "ex": {
+     "everyday": "My most enduring memory of childhood is the smell of my mother's cooking.",
+     "professional": "The firm owes its enduring success to a small group of loyal customers.",
+     "speaking": "I think the enduring appeal of cricket in my country comes from the way it brings families together.",
+     "writing": "Investment in education is likely to offer a more enduring solution to poverty than short-term aid."
+    },
+    "syn": [
+     "lasting",
+     "long-lasting",
+     "permanent",
+     "abiding"
+    ],
+    "ant": [
+     "short-lived",
+     "temporary",
+     "brief"
+    ],
+    "col": [
+     "enduring appeal",
+     "enduring popularity",
+     "enduring legacy",
+     "enduring memory",
+     "enduring friendship",
+     "enduring peace"
+    ],
+    "grammar": "Adjective, usually before a noun, and mostly for good or important things: enduring love, an enduring peace. The same form is the -ing form of the verb: He is enduring great pain.",
+    "mistakes": "Enduring is not normally used for a patient person. \"She is a very enduring woman\" sounds unnatural; say \"She has great endurance\" or \"She is very patient\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "An enduring friendship endures: it is still there after many years, many moves and many changes.",
+    "formation": "endure (verb) + -ing → enduring (adjective). The final e of endure is dropped.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

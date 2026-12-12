@@ -1,0 +1,254 @@
+[
+ {
+  "id": "analyze",
+  "base": "analyze",
+  "lists": [
+   "awl",
+   "ielts",
+   "business",
+   "science",
+   "oxford3000"
+  ],
+  "topics": [
+   "science",
+   "economy",
+   "education"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Analyze is the action. Analysis is the process or the result. Analytical describes a person, skill or approach. Analytically describes how an action is done. An analyst is the person who does this work as a job.",
+  "root": {
+   "form": "ana- + lysis",
+   "origin": "Greek",
+   "meaning": "to loosen up, to break something into parts"
+  },
+  "usage": {
+   "basic": "We need to look carefully at the sales numbers.",
+   "improved": "We need to analyze the sales numbers.",
+   "target": "analyze",
+   "why": "\"Analyze\" tells the listener that you will study the numbers in an organized way to understand them, not just look at them. One exact word replaces four.",
+   "avoid": "Do not use \"analyze\" for a quick look or a simple check. \"I analyzed the menu\" sounds strange — say \"I looked at the menu\"."
+  },
+  "related": [
+   {
+    "word": "examine",
+    "note": "To look at something closely. More general than analyze; you can examine a patient or a document."
+   },
+   {
+    "word": "evaluate",
+    "note": "To judge how good or useful something is. Analyze = understand it; evaluate = judge it."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "analogy",
+    "note": "A comparison between two similar things. It starts with the same letters but is not in this family."
+   }
+  ],
+  "members": [
+   {
+    "word": "analyze",
+    "alt": [
+     "analyse"
+    ],
+    "pos": "verb",
+    "role": "base",
+    "def": "To study something carefully, part by part, to understand it.",
+    "bn": "বিশ্লেষণ করা",
+    "ipa": "/ˈænəlaɪz/",
+    "say": "AN-uh-lyze",
+    "ex": {
+     "everyday": "I need to analyze my monthly expenses.",
+     "professional": "We should analyze the reasons behind the declining revenue.",
+     "speaking": "In my job, I often analyze customer feedback to find common problems.",
+     "writing": "Governments must analyze the long-term effects of climate change before making new policies."
+    },
+    "syn": [
+     "examine",
+     "study",
+     "investigate"
+    ],
+    "ant": [],
+    "col": [
+     "analyze data",
+     "analyze the results",
+     "analyze a problem",
+     "analyze the situation",
+     "carefully analyze"
+    ],
+    "grammar": "Transitive verb: analyze + noun (analyze the data). Also analyze + how / why / what clause. No preposition after it.",
+    "mistakes": "Do not say \"analyze about the data\". Say \"analyze the data\". British spelling is \"analyse\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Think of an ANALyst with a magnifying glass: to ANALyze is to look at every small part.",
+    "formation": "From the noun analysis. The ending -yze (British -yse) makes the verb.",
+    "affixes": [
+     "-ize"
+    ],
+    "forms": [
+     "analyzes",
+     "analyzed",
+     "analyzing"
+    ]
+   },
+   {
+    "word": "analysis",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A careful study of something to understand it, or the result of that study.",
+    "bn": "বিশ্লেষণ",
+    "ipa": "/əˈnæləsɪs/",
+    "say": "uh-NAL-uh-sis",
+    "ex": {
+     "everyday": "After a quick analysis of the prices, we chose the cheaper phone.",
+     "professional": "The analysis revealed several important problems in our process.",
+     "speaking": "I enjoy data analysis because I like finding patterns in numbers.",
+     "writing": "A detailed analysis of traffic data can help cities reduce congestion."
+    },
+    "syn": [
+     "study",
+     "examination",
+     "review"
+    ],
+    "ant": [],
+    "col": [
+     "detailed analysis",
+     "data analysis",
+     "carry out an analysis",
+     "analysis of the results",
+     "in the final analysis"
+    ],
+    "grammar": "Countable or uncountable noun. Plural: analyses (uh-NAL-uh-seez). Pattern: an analysis OF something.",
+    "mistakes": "The plural is \"analyses\", not \"analysises\". Say \"do / carry out an analysis\", not \"make an analysis\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "The stress moves: AN-uh-lyze (verb) but uh-NAL-uh-sis (noun).",
+    "formation": "Greek noun ending -sis (a process). analyze (verb) ↔ analysis (noun).",
+    "affixes": [
+     "-sis"
+    ],
+    "forms": [
+     "analyses"
+    ]
+   },
+   {
+    "word": "analytical",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Using careful, logical thinking to understand something.",
+    "bn": "বিশ্লেষণধর্মী",
+    "ipa": "/ˌænəˈlɪtɪkəl/",
+    "say": "an-uh-LIT-ih-kul",
+    "ex": {
+     "everyday": "My sister is very analytical; she compares every option before she buys anything.",
+     "professional": "This role requires strong analytical skills.",
+     "speaking": "I would describe myself as an analytical person because I like to understand how things work.",
+     "writing": "Schools should help students develop analytical thinking rather than simple memorization."
+    },
+    "syn": [
+     "logical",
+     "systematic",
+     "rational"
+    ],
+    "ant": [
+     "intuitive",
+     "illogical"
+    ],
+    "col": [
+     "analytical skills",
+     "analytical thinking",
+     "analytical approach",
+     "analytical mind",
+     "analytical ability"
+    ],
+    "grammar": "Adjective. Used before a noun (analytical skills) or after be (She is very analytical).",
+    "mistakes": "Do not confuse with \"analytic\", which is mostly used in technical terms. In general English use \"analytical\".",
+    "cefr": "C1",
+    "freq": "high",
+    "memory": "Job adverts love this word: \"strong ANALYTICAL skills\".",
+    "formation": "analysis → analyt- + -ical (adjective ending). The s changes to t.",
+    "affixes": [
+     "-ical"
+    ],
+    "forms": []
+   },
+   {
+    "word": "analytically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a careful and logical way.",
+    "bn": "বিশ্লেষণাত্মকভাবে",
+    "ipa": "/ˌænəˈlɪtɪkli/",
+    "say": "an-uh-LIT-ik-lee",
+    "ex": {
+     "everyday": "Try to think analytically before you choose a new apartment.",
+     "professional": "We need to approach this problem analytically.",
+     "speaking": "At university I learned to think analytically instead of just accepting information.",
+     "writing": "Students who can think analytically are better prepared for the modern workplace."
+    },
+    "syn": [
+     "logically",
+     "systematically"
+    ],
+    "ant": [
+     "emotionally"
+    ],
+    "col": [
+     "think analytically",
+     "approach analytically",
+     "work analytically"
+    ],
+    "grammar": "Adverb of manner. Usually comes after the verb: think analytically, approach a problem analytically.",
+    "mistakes": "Spelling: analytical + ly = analytically (keep -al-). Not \"analyticly\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "analytical + ly — simply add -ly to the adjective.",
+    "formation": "analytical (adjective) + -ly → analytically (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "analyst",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is to study information and explain what it means.",
+    "bn": "বিশ্লেষক",
+    "ipa": "/ˈænəlɪst/",
+    "say": "AN-uh-list",
+    "ex": {
+     "everyday": "My cousin works as a data analyst at a bank.",
+     "professional": "He works as a financial analyst.",
+     "speaking": "I would like to become a business analyst in the future.",
+     "writing": "Many analysts believe that online learning will continue to grow."
+    },
+    "syn": [
+     "expert",
+     "specialist",
+     "researcher"
+    ],
+    "ant": [],
+    "col": [
+     "financial analyst",
+     "data analyst",
+     "business analyst",
+     "market analyst",
+     "political analyst"
+    ],
+    "grammar": "Countable noun for a person. Usually has a word before it that shows the field: a data analyst.",
+    "mistakes": "Do not confuse analyst (a person) with analysis (the study).",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "The ending sounds like -ist (artist, scientist), but an analyst keeps the Y of analYze: analYst.",
+    "formation": "analyze (verb) → analyst (a person who analyzes). The person ending sounds like -ist, but here it is spelled -yst: the y of analyze stays.",
+    "affixes": [
+     "-ist"
+    ],
+    "forms": [
+     "analysts"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,997 @@
+[
+ {
+  "id": "dispute",
+  "base": "dispute",
+  "lists": [
+   "ielts",
+   "oxford5000",
+   "business"
+  ],
+  "topics": [
+   "government",
+   "politics",
+   "employment",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A dispute is a serious disagreement, often about money, land or rights. To dispute something is to say that it is not true or not fair. Disputed describes something that people are still arguing about. Undisputed and indisputable are the negatives: undisputed means that nobody argues about it, and indisputable means that it is so clearly true that nobody can argue about it.",
+  "root": {
+   "form": "disputare",
+   "origin": "Latin",
+   "meaning": "dis- (apart) + putare (to think, to count): to examine a question from different sides, to argue"
+  },
+  "usage": {
+   "basic": "The workers and the company have a big disagreement about pay.",
+   "improved": "The workers and the company are in a dispute over pay.",
+   "target": "dispute",
+   "why": "A dispute is a serious disagreement that is often public or legal and lasts for some time. \"In a dispute over\" is the natural phrase in news and business English.",
+   "avoid": "Do not use \"dispute\" for a small private disagreement. \"I had a dispute with my sister about the TV\" sounds too heavy; say \"I had an argument with my sister\"."
+  },
+  "related": [
+   {
+    "word": "argument",
+    "note": "An angry or lively disagreement in words, often short and personal. A dispute is usually longer, more serious and more formal."
+   },
+   {
+    "word": "conflict",
+    "note": "A serious disagreement or fight, sometimes with violence. A dispute is normally fought with words, lawyers or strikes, not with weapons."
+   },
+   {
+    "word": "controversy",
+    "note": "A public disagreement in which many people take sides. A dispute usually has two clear sides with something to win or lose."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "despite",
+    "note": "A preposition that means \"although something is true\" (despite the rain). The spelling is close, but the meaning has nothing to do with disagreement."
+   }
+  ],
+  "members": [
+   {
+    "word": "dispute",
+    "pos": "noun",
+    "role": "base",
+    "def": "A serious disagreement between people, groups or countries, often about money, land or rights.",
+    "bn": "বিরোধ; বিবাদ",
+    "ipa": "/dɪˈspjuːt/",
+    "say": "dih-SPYOOT",
+    "ex": {
+     "everyday": "The two neighbors had a long dispute about the wall between their gardens.",
+     "professional": "The dispute over late payments was settled without going to court.",
+     "speaking": "In my hometown there was a dispute about a new road, and people talked about it for months.",
+     "writing": "Many disputes between employers and workers could be avoided through regular, honest communication."
+    },
+    "syn": [
+     "disagreement",
+     "conflict",
+     "quarrel"
+    ],
+    "ant": [
+     "agreement"
+    ],
+    "col": [
+     "a dispute over pay",
+     "settle a dispute",
+     "resolve a dispute",
+     "a legal dispute",
+     "a border dispute",
+     "be in dispute"
+    ],
+    "grammar": "Countable noun: a dispute over or about something, a dispute with someone, a dispute between two sides. \"In dispute\" (no article) means that people are still arguing about it: The facts are not in dispute. Some speakers stress the first syllable of the noun (DIS-pyoot); both are heard.",
+    "mistakes": "Say \"a dispute over pay\" or \"a dispute about pay\", not \"a dispute of pay\". Also remember that a dispute is a disagreement, not a physical fight.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "dis- means \"apart\": in a dispute, two sides stand apart and cannot agree.",
+    "formation": "From Latin disputare (to discuss, to argue), through French. The noun has the same form as the verb dispute.",
+    "affixes": [],
+    "forms": [
+     "disputes"
+    ]
+   },
+   {
+    "word": "dispute",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To say that something is not true, not correct or not fair; to argue about something.",
+    "bn": "আপত্তি তোলা; সত্যতা অস্বীকার করা",
+    "ipa": "/dɪˈspjuːt/",
+    "say": "dih-SPYOOT",
+    "ex": {
+     "everyday": "I disputed the bill because the restaurant had charged us for two extra drinks.",
+     "professional": "The supplier disputes our claim that the goods arrived damaged.",
+     "speaking": "Nobody in my family disputes that my grandmother is the best cook.",
+     "writing": "Few people would dispute that clean water is a basic human need."
+    },
+    "syn": [
+     "challenge",
+     "question",
+     "contest"
+    ],
+    "ant": [
+     "accept",
+     "agree"
+    ],
+    "col": [
+     "dispute a claim",
+     "dispute a bill",
+     "dispute the facts",
+     "dispute a decision",
+     "few would dispute that",
+     "hotly disputed"
+    ],
+    "grammar": "Transitive verb: dispute something (dispute a claim, dispute a decision), or dispute that + clause. There is no preposition after it.",
+    "mistakes": "Do not add a preposition: say \"She disputed the charge\", not \"She disputed about the charge\" or \"disputed against the charge\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "When you dispute a bill, you tell the company: \"This is not right, and I will not simply pay it.\"",
+    "formation": "dispute (noun) → dispute (verb): the same spelling, used as an action. No ending is added.",
+    "affixes": [],
+    "forms": [
+     "disputes",
+     "disputed",
+     "disputing"
+    ]
+   },
+   {
+    "word": "disputed",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Not agreed or accepted by everyone; still being argued about.",
+    "bn": "বিতর্কিত; বিরোধপূর্ণ",
+    "ipa": "/dɪˈspjuːtɪd/",
+    "say": "dih-SPYOO-tid",
+    "ex": {
+     "everyday": "The disputed goal was shown again and again on television.",
+     "professional": "The disputed invoice will not be paid until both managers have checked it.",
+     "speaking": "There is a disputed piece of land near my village, and nobody is allowed to build on it.",
+     "writing": "Disputed borders remain a common cause of tension between neighboring countries."
+    },
+    "syn": [
+     "contested",
+     "debated",
+     "controversial"
+    ],
+    "ant": [
+     "undisputed",
+     "agreed",
+     "settled"
+    ],
+    "col": [
+     "disputed territory",
+     "a disputed border",
+     "a disputed claim",
+     "a disputed election",
+     "a disputed decision"
+    ],
+    "grammar": "Adjective, usually before a noun: disputed land, a disputed result. The same spelling is the past form of the verb dispute (She disputed the bill).",
+    "mistakes": "Disputed describes the thing that people argue about, not the people. Say \"a disputed border\", not \"two disputed countries\", when you mean two countries that are arguing.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A disputed goal: one team shouts \"Goal!\" and the other team shouts \"No!\"",
+    "formation": "dispute (verb) + -ed → disputed (adjective). Only -d is added because the verb already ends in -e.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "undisputed",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Accepted by everyone; that nobody argues about.",
+    "bn": "অবিসংবাদিত; তর্কাতীত",
+    "ipa": "/ˌʌndɪˈspjuːtɪd/",
+    "say": "un-dih-SPYOO-tid",
+    "ex": {
+     "everyday": "My mother is the undisputed boss of our kitchen, and nobody else dares to cook biryani.",
+     "professional": "After ten years of steady growth, the firm is the undisputed leader in its local market.",
+     "speaking": "My older brother is the undisputed chess champion of our family.",
+     "writing": "It is an undisputed fact that children need enough sleep in order to learn well."
+    },
+    "syn": [
+     "unquestioned",
+     "accepted",
+     "acknowledged"
+    ],
+    "ant": [
+     "disputed",
+     "doubtful"
+    ],
+    "col": [
+     "the undisputed leader",
+     "the undisputed champion",
+     "an undisputed fact",
+     "the undisputed winner",
+     "undisputed evidence"
+    ],
+    "grammar": "Adjective, usually before a noun and often with \"the\": the undisputed leader, the undisputed champion. It can also follow \"be\": The facts are undisputed.",
+    "mistakes": "Undisputed means that nobody argues about it. It does not mean \"not yet discussed\". For a subject that people have not talked about, say \"It has not been discussed\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "un- + disputed: no dispute at all. The undisputed champion is the one that everyone agrees is the best.",
+    "formation": "un- (not) + disputed (adjective) → undisputed (adjective).",
+    "affixes": [
+     "un-",
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "indisputable",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "So clearly true that nobody can argue against it.",
+    "bn": "অনস্বীকার্য; তর্কাতীত",
+    "ipa": "/ˌɪndɪˈspjuːtəbəl/",
+    "say": "in-dih-SPYOO-tuh-bul",
+    "ex": {
+     "everyday": "It is indisputable that my mother works harder than anyone else in the house.",
+     "professional": "The video gave indisputable proof that the delivery had arrived on time.",
+     "speaking": "For me, it's indisputable that learning English has opened more doors in my career.",
+     "writing": "The benefits of regular exercise for both body and mind are indisputable."
+    },
+    "syn": [
+     "undeniable",
+     "unquestionable",
+     "certain"
+    ],
+    "ant": [
+     "questionable",
+     "debatable",
+     "doubtful"
+    ],
+    "col": [
+     "indisputable evidence",
+     "indisputable proof",
+     "an indisputable fact",
+     "an indisputable truth",
+     "it is indisputable that"
+    ],
+    "grammar": "Adjective, before a noun (indisputable evidence) or after \"be\" (The result is indisputable). Common pattern: It is indisputable that + clause. The adverb is indisputably.",
+    "mistakes": "The usual form has in-, not un-: \"indisputable\". (\"Undisputable\" is rare.) Remember the pair: undisputed = nobody argues about it; indisputable = nobody can argue about it.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "in- (not) + dispute + -able (can be): something that can NOT be disputed.",
+    "formation": "in- (not) + dispute (verb) + -able → indisputable (adjective). The final -e of dispute is dropped.",
+    "affixes": [
+     "in-",
+     "-able"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "distinct",
+  "base": "distinct",
+  "lists": [
+   "awl",
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "research",
+   "science",
+   "culture",
+   "education"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Distinct is the adjective: clearly different from other things, or easy to see, hear or notice. A distinction is a clear difference between two things that seem similar. Distinctive describes a special quality that makes one person or thing easy to recognize. Distinctly is the adverb: clearly.",
+  "root": {
+   "form": "distinctus",
+   "origin": "Latin",
+   "meaning": "separated, marked off as different (from distinguere, to separate)"
+  },
+  "usage": {
+   "basic": "The two languages are not the same, even though they sound similar.",
+   "improved": "The two languages are quite distinct, even though they sound similar.",
+   "target": "distinct",
+   "why": "\"Distinct\" says more than \"different\": it tells the reader that the two things are clearly separate and should not be mixed up.",
+   "avoid": "Do not use \"distinct\" when you only mean \"various\" or \"several\". \"I visited distinct shops\" sounds wrong; say \"I visited different shops\" or \"several shops\"."
+  },
+  "related": [
+   {
+    "word": "distinguish",
+    "note": "A verb from the same Latin root: to see or show the difference between two things. It has its own family (distinguished, distinguishable)."
+   },
+   {
+    "word": "separate",
+    "note": "Not joined or not together. Two distinct things are separate in kind; two separate things may simply be in different places."
+   },
+   {
+    "word": "unique",
+    "note": "The only one of its kind. Something distinctive is easy to recognize, but it does not have to be the only one."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "extinct",
+    "note": "No longer existing, like the dinosaurs. Only the first letters are different, but the meaning is not related."
+   },
+   {
+    "word": "instinct",
+    "note": "A natural feeling or ability that you are born with. It is a noun and has nothing to do with being different."
+   }
+  ],
+  "members": [
+   {
+    "word": "distinct",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Clearly different from something else; or easy to see, hear, smell or notice.",
+    "bn": "স্বতন্ত্র; আলাদা; স্পষ্ট",
+    "ipa": "/dɪˈstɪŋkt/",
+    "say": "dih-STINGKT",
+    "ex": {
+     "everyday": "There was a distinct smell of smoke in the kitchen.",
+     "professional": "The job has three distinct stages: planning, testing and delivery.",
+     "speaking": "For me, my city has two distinct seasons: the hot months and the rainy months.",
+     "writing": "Rural and urban schools face distinct problems and therefore need different kinds of support."
+    },
+    "syn": [
+     "different",
+     "separate",
+     "clear",
+     "noticeable"
+    ],
+    "ant": [
+     "similar",
+     "vague",
+     "indistinct"
+    ],
+    "col": [
+     "distinct from",
+     "quite distinct",
+     "a distinct advantage",
+     "a distinct possibility",
+     "distinct groups",
+     "a distinct smell"
+    ],
+    "grammar": "Adjective. Before a noun (three distinct types) or after \"be\" with from: A is distinct from B. The phrase \"as distinct from\" means \"and not\": children, as distinct from adults. The negative, indistinct (not clear), is much less common.",
+    "mistakes": "The preposition is from: say \"distinct from other languages\", not \"distinct than\" or \"distinct with\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Think of twins wearing shirts of different colors: now they are distinct, and you can tell at once who is who.",
+    "formation": "From Latin distinctus (separated, marked as different). It is the base of the family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "distinction",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A clear difference between two things that seem similar.",
+    "bn": "পার্থক্য; প্রভেদ",
+    "ipa": "/dɪˈstɪŋkʃən/",
+    "say": "dih-STINGK-shun",
+    "ex": {
+     "everyday": "My little brother does not yet make a distinction between weekdays and weekends.",
+     "professional": "The contract draws a clear distinction between full-time and part-time staff.",
+     "speaking": "I think there's an important distinction between being alone and being lonely.",
+     "writing": "A distinction must be made between people who cannot work and those who choose not to."
+    },
+    "syn": [
+     "difference",
+     "contrast"
+    ],
+    "ant": [
+     "similarity"
+    ],
+    "col": [
+     "make a distinction",
+     "draw a distinction",
+     "a clear distinction",
+     "an important distinction",
+     "the distinction between fact and opinion",
+     "with distinction"
+    ],
+    "grammar": "Countable noun in the meaning \"difference\": a distinction between A and B. The usual verbs are make and draw. In the meaning \"honor\" it is often uncountable: She graduated with distinction.",
+    "mistakes": "Say \"make a distinction\" or \"draw a distinction\", not \"do a distinction\". Use between for the two things: the distinction between fact and opinion.",
+    "cefr": "B2",
+    "freq": "high",
+    "senses": [
+     {
+      "id": "distinction|noun#2",
+      "def": "A special mark or honor that is given for excellent work.",
+      "bn": "বিশেষ কৃতিত্ব; সম্মান",
+      "ex": "She passed the course with distinction."
+     }
+    ],
+    "memory": "A distinction is the thin line that you draw between two things so that nobody mixes them up.",
+    "formation": "distinct (adjective) + -ion → distinction (noun).",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "distinctions"
+    ]
+   },
+   {
+    "word": "distinctive",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having a special quality that makes a person or thing easy to recognize.",
+    "bn": "বৈশিষ্ট্যপূর্ণ; স্বাতন্ত্র্যসূচক",
+    "ipa": "/dɪˈstɪŋktɪv/",
+    "say": "dih-STINGK-tiv",
+    "ex": {
+     "everyday": "My aunt has a distinctive laugh, so I always know when she is in the room.",
+     "professional": "The company wants a distinctive logo that customers will remember.",
+     "speaking": "The food in my region has a very distinctive taste because we cook with mustard oil.",
+     "writing": "Each region has a distinctive culture that deserves to be protected."
+    },
+    "syn": [
+     "characteristic",
+     "recognizable",
+     "special"
+    ],
+    "ant": [
+     "ordinary",
+     "common"
+    ],
+    "col": [
+     "a distinctive feature",
+     "a distinctive style",
+     "a distinctive taste",
+     "a distinctive voice",
+     "highly distinctive"
+    ],
+    "grammar": "Adjective, before a noun (a distinctive voice) or after \"be\" (Her style is distinctive). It can take very, highly or quite.",
+    "mistakes": "Distinct and distinctive are different. Distinct = clearly separate, or clearly noticed (two distinct groups). Distinctive = special and easy to recognize (a distinctive voice). Do not say \"two distinctive groups\" when you only mean two separate groups.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A distinctive voice is one that you know with your eyes closed. Distinct tells things apart; distinctive tells you who or what it is.",
+    "formation": "distinct (adjective) + -ive → distinctive (adjective).",
+    "affixes": [
+     "-ive"
+    ],
+    "forms": []
+   },
+   {
+    "word": "distinctly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is clear and easy to see, hear, remember or notice.",
+    "bn": "স্পষ্টভাবে; পরিষ্কারভাবে",
+    "ipa": "/dɪˈstɪŋktli/",
+    "say": "dih-STINGKT-lee",
+    "ex": {
+     "everyday": "I could distinctly hear someone walking around upstairs.",
+     "professional": "Please speak slowly and distinctly when you leave a phone message for a client.",
+     "speaking": "I distinctly remember my first day at school, because I cried the whole morning.",
+     "writing": "Streets that are closed to cars feel distinctly quieter and safer to the people who live on them."
+    },
+    "syn": [
+     "clearly",
+     "plainly",
+     "noticeably"
+    ],
+    "ant": [
+     "vaguely",
+     "faintly"
+    ],
+    "col": [
+     "distinctly remember",
+     "speak distinctly",
+     "hear distinctly",
+     "distinctly different",
+     "distinctly uncomfortable"
+    ],
+    "grammar": "Adverb. Before the verb remember (I distinctly remember), after verbs such as speak and hear (speak distinctly), or before an adjective to mean \"clearly, noticeably\" (distinctly different, distinctly cold).",
+    "mistakes": "Do not use distinctly to mean \"separately\". Say \"The two classes were taught separately\", not \"taught distinctly\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "\"I distinctly remember\" = the picture in my memory is sharp, not cloudy.",
+    "formation": "distinct (adjective) + -ly → distinctly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "dive",
+  "base": "dive",
+  "lists": [
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "environment"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Dive is the action: to jump into water with your head and arms first, to swim under water, or to go down very fast. A dive is one such jump or fall. A diver is a person who dives, for sport or for work under water.",
+  "root": {
+   "form": "dȳfan",
+   "origin": "Old English",
+   "meaning": "to dip or sink under water"
+  },
+  "usage": {
+   "basic": "The boy jumped into the pool with his head first.",
+   "improved": "The boy dived into the pool.",
+   "target": "dived",
+   "why": "The verb \"dive\" already means \"jump into water with your head and arms first\", so the extra words are not needed.",
+   "avoid": "Do not use \"dive\" for an ordinary jump into water with your feet first; that is just \"jump in\". Also, \"take a dive\" for falling prices is informal, so in formal writing use \"fall sharply\"."
+  },
+  "related": [
+   {
+    "word": "plunge",
+    "note": "To fall or jump suddenly and with force, into water or downward. It is more dramatic than dive and does not have to be head first."
+   },
+   {
+    "word": "sink",
+    "note": "To go down below the surface of water without wanting to. A diver chooses to go down; a stone or a damaged boat sinks."
+   },
+   {
+    "word": "leap",
+    "note": "To jump high or far. You can leap over a wall; you dive into water or through the air head first."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "dove",
+    "note": "As a noun, a dove is a white bird like a pigeon, and it rhymes with \"love\". The American past tense \"dove\" (from dive) has the same spelling but rhymes with \"stove\"."
+   },
+   {
+    "word": "drive",
+    "note": "To control a car or other vehicle. One extra letter, r, gives a completely different word: you drive a car, but you dive into water."
+   }
+  ],
+  "members": [
+   {
+    "word": "dive",
+    "pos": "verb",
+    "role": "base",
+    "def": "To jump into water with your head and arms going in first; to swim under water; or to move down very fast.",
+    "bn": "ডুব দেওয়া; ঝাঁপ দেওয়া",
+    "ipa": "/daɪv/",
+    "say": "DYVE",
+    "ex": {
+     "everyday": "The children dived into the river to cool off.",
+     "professional": "Shares in the company dived after the bad news about its sales.",
+     "speaking": "When I was a boy, I used to dive off the old bridge with my cousins.",
+     "writing": "People who dive without proper training put both themselves and their rescuers at risk."
+    },
+    "syn": [
+     "plunge",
+     "jump in"
+    ],
+    "ant": [
+     "surface",
+     "rise"
+    ],
+    "col": [
+     "dive into the water",
+     "dive off a bridge",
+     "dive for cover",
+     "go diving",
+     "dive deep",
+     "dive into a project"
+    ],
+    "grammar": "Intransitive verb: dive into, off, from or under something. Past tense: dived (usual in British English and common everywhere) or dove (common in American English). The past participle is dived. The activity is called diving: go diving, scuba diving.",
+    "mistakes": "Do not put an object straight after it: say \"He dived into the pool\", not \"He dived the pool\". Both \"dived\" and \"dove\" are accepted for the past tense, but \"dived\" is the safer choice in formal writing.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "Dive rhymes with five. Count \"three, four, FIVE\" and DIVE: head first into the water.",
+    "formation": "A native English word, from Old English. It is the base of the family.",
+    "affixes": [],
+    "forms": [
+     "dives",
+     "dived",
+     "dove",
+     "diving"
+    ]
+   },
+   {
+    "word": "dive",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A jump into water with the head and arms first; or a sudden, fast movement down.",
+    "bn": "ডুব; ঝাঁপ; আকস্মিক পতন",
+    "ipa": "/daɪv/",
+    "say": "DYVE",
+    "ex": {
+     "everyday": "She did a perfect dive from the highest board.",
+     "professional": "Sales took a dive in January and did not recover until spring.",
+     "speaking": "My first dive in the sea was scary, but after a minute I loved it.",
+     "writing": "A sudden dive in the price of rice can ruin thousands of small farmers."
+    },
+    "syn": [
+     "plunge",
+     "drop",
+     "fall"
+    ],
+    "ant": [
+     "rise",
+     "climb"
+    ],
+    "col": [
+     "do a dive",
+     "take a dive",
+     "a deep dive",
+     "a steep dive",
+     "a dive into the pool",
+     "make a dive for"
+    ],
+    "grammar": "Countable noun: a dive, two dives. Verbs: do or make a dive (in water); take a dive (prices or sales: informal). \"A deep dive into a topic\" is a business phrase for a very detailed study of it.",
+    "mistakes": "Say \"do a dive\" or \"make a dive\", not \"give a dive\". For prices, \"take a dive\" is informal; in a formal report write \"a sharp fall\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "One dive = one head-first jump. When prices \"take a dive\", they do the same thing: straight down.",
+    "formation": "dive (verb) → dive (noun): the same spelling, used as a thing. No ending is added.",
+    "affixes": [],
+    "forms": [
+     "dives"
+    ]
+   },
+   {
+    "word": "diver",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who dives into water as a sport, or who swims or works under water with special equipment.",
+    "bn": "ডুবুরি",
+    "ipa": "/ˈdaɪvər/",
+    "say": "DY-ver",
+    "ex": {
+     "everyday": "A diver found my uncle's ring at the bottom of the lake.",
+     "professional": "The port hires divers to check the ships for damage below the water.",
+     "speaking": "I'd love to be a diver for a day and see the fish around a coral reef.",
+     "writing": "Divers who visit protected reefs should follow strict rules so that sea life is not harmed."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a scuba diver",
+     "a deep-sea diver",
+     "an experienced diver",
+     "a rescue diver",
+     "a team of divers"
+    ],
+    "grammar": "Countable noun for a person: a diver, two divers. A word in front often shows the type: scuba diver, deep-sea diver. A person who jumps from a plane for sport is a skydiver (one word).",
+    "mistakes": "Do not confuse diver with driver (a person who drives a car). One letter changes the whole meaning: a diver works in water, a driver on the road.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "-er = the person who does it: a teacher teaches, a diver dives.",
+    "formation": "dive (verb) + -er → diver (noun, a person). Only -r is added because dive already ends in -e.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "divers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "divorce",
+  "base": "divorce",
+  "lists": [
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "culture"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A divorce is the legal end of a marriage. To divorce is the action: to end your marriage by law. Divorced describes a person whose marriage has ended in this way.",
+  "root": {
+   "form": "divortium",
+   "origin": "Latin",
+   "meaning": "a separation; from a verb that means to turn in different directions"
+  },
+  "usage": {
+   "basic": "My aunt and uncle ended their marriage last year.",
+   "improved": "My aunt and uncle got divorced last year.",
+   "target": "divorced",
+   "why": "\"Get divorced\" is the natural everyday phrase for ending a marriage by law. It is short and exact, and it is different from \"separate\", which means living apart while still married.",
+   "avoid": "Do not use \"divorce\" for the end of a relationship between people who were never married; say \"they broke up\" or \"they split up\". Also, \"She divorced him\" puts the action on one person, so say \"they got divorced\" when you want to sound neutral."
+  },
+  "related": [
+   {
+    "word": "separate",
+    "note": "To stop living together as a couple. People who separate are still married by law; people who divorce are not."
+   },
+   {
+    "word": "break up",
+    "note": "To end a romantic relationship. It is the everyday phrase for couples who are not married."
+   },
+   {
+    "word": "widowed",
+    "note": "Describes a person whose husband or wife has died. Official forms list it beside single, married and divorced."
+   }
+  ],
+  "members": [
+   {
+    "word": "divorce",
+    "pos": "noun",
+    "role": "base",
+    "def": "The legal ending of a marriage.",
+    "bn": "বিবাহবিচ্ছেদ; তালাক",
+    "ipa": "/dɪˈvɔːrs/",
+    "say": "dih-VORS",
+    "ex": {
+     "everyday": "After the divorce, the children lived with their mother during the week.",
+     "professional": "The lawyer explained how property is usually shared after a divorce.",
+     "speaking": "Divorce is still a difficult subject in my community, so people rarely talk about it openly.",
+     "writing": "A divorce can be painful for children, but living with constant conflict at home may harm them more."
+    },
+    "syn": [],
+    "ant": [
+     "marriage"
+    ],
+    "col": [
+     "get a divorce",
+     "file for divorce",
+     "end in divorce",
+     "go through a divorce",
+     "the divorce rate",
+     "a divorce lawyer"
+    ],
+    "grammar": "Countable and uncountable noun: get a divorce; file for divorce; Divorce is more common than it used to be. A divorce from someone: her divorce from her first husband.",
+    "mistakes": "Say \"get a divorce\" or \"get divorced\", not \"do a divorce\" or \"make a divorce\". It is \"a divorce from someone\", not \"a divorce with someone\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "DI-vorce begins like DI-vide. In a divorce, one married couple divides into two single people.",
+    "formation": "From Latin divortium (a separation), through French. It is the base of the family.",
+    "affixes": [],
+    "forms": [
+     "divorces"
+    ]
+   },
+   {
+    "word": "divorce",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To end your marriage to someone by law.",
+    "bn": "তালাক দেওয়া; বিবাহবিচ্ছেদ করা",
+    "ipa": "/dɪˈvɔːrs/",
+    "say": "dih-VORS",
+    "ex": {
+     "everyday": "She divorced her husband after twelve years of marriage.",
+     "professional": "People who are divorcing often need advice about money and housing.",
+     "speaking": "My neighbors divorced a few years ago, but they still share the care of their son.",
+     "writing": "Couples who divorce should be encouraged to reach an agreement about their children without a long court case."
+    },
+    "syn": [
+     "split up",
+     "separate"
+    ],
+    "ant": [
+     "marry"
+    ],
+    "col": [
+     "divorce her husband",
+     "divorce his wife",
+     "decide to divorce",
+     "agree to divorce",
+     "divorce one thing from another"
+    ],
+    "grammar": "Transitive: divorce someone (She divorced him), with no preposition. Intransitive: They divorced in May. In everyday speech \"get divorced\" is more common than the plain verb. A formal, different meaning: to divorce one thing from another is to treat them as separate (You cannot divorce education from politics).",
+    "mistakes": "No preposition before the person: say \"He divorced his wife\", not \"He divorced with his wife\". (With the adjective, \"from\" is possible: He is divorced from his wife.)",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Marry and divorce work the same way in grammar: you marry someone, and you divorce someone. No \"with\".",
+    "formation": "divorce (noun) → divorce (verb): the same spelling, used as an action. No ending is added.",
+    "affixes": [],
+    "forms": [
+     "divorces",
+     "divorced",
+     "divorcing"
+    ]
+   },
+   {
+    "word": "divorced",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "No longer married, because the marriage was ended by law.",
+    "bn": "তালাকপ্রাপ্ত; বিবাহবিচ্ছিন্ন",
+    "ipa": "/dɪˈvɔːrst/",
+    "say": "dih-VORST",
+    "ex": {
+     "everyday": "My uncle is divorced and lives alone in a small apartment.",
+     "professional": "The form asks whether you are single, married, divorced or widowed.",
+     "speaking": "My best friend's parents got divorced when she was ten, and she grew up with her grandmother.",
+     "writing": "Divorced parents usually continue to share responsibility for raising their children."
+    },
+    "syn": [],
+    "ant": [
+     "married"
+    ],
+    "col": [
+     "get divorced",
+     "be divorced",
+     "divorced parents",
+     "a divorced man",
+     "a divorced woman",
+     "divorced from her husband"
+    ],
+    "grammar": "Adjective. After be or get: She is divorced; They got divorced last year. Before a noun: divorced parents. \"Get divorced\" is the action; \"be divorced\" is the state. The same spelling is the past form of the verb divorce.",
+    "mistakes": "For the action, say \"They got divorced last year\", not \"They were divorce\" or \"They did divorce\". For the state, say \"She is divorced\", not \"She is divorce\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Married, divorced, widowed: three words from official forms, and all three end in -ed.",
+    "formation": "divorce (verb) + -ed → divorced (adjective). Only -d is added because the verb already ends in -e.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "dizzy",
+  "base": "dizzy",
+  "lists": [
+   "everyday",
+   "healthcare"
+  ],
+  "topics": [
+   "healthcare"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "Dizzy is the adjective: feeling that everything is turning around you and that you may fall. Dizziness is the noun for this feeling. Dizzying describes something that makes you feel dizzy, or something so fast, so high or so large that it is hard to take in.",
+  "root": {
+   "form": "dysig",
+   "origin": "Old English",
+   "meaning": "foolish; the meaning \"with a head that seems to turn\" came later"
+  },
+  "usage": {
+   "basic": "When I stood up quickly, I felt that the room was going round.",
+   "improved": "When I stood up quickly, I felt dizzy.",
+   "target": "dizzy",
+   "why": "\"Dizzy\" is the exact everyday word for the feeling that things are turning and you may fall. A doctor or nurse will understand it at once.",
+   "avoid": "Do not use \"dizzy\" when you only mean tired or sleepy. \"I slept badly, so I feel dizzy\" is right only if your head is really spinning; otherwise say \"I feel tired\"."
+  },
+  "related": [
+   {
+    "word": "faint",
+    "note": "To lose consciousness for a short time; \"to feel faint\" is to feel weak, as if you are about to fall. Dizziness often comes just before a person faints."
+   },
+   {
+    "word": "lightheaded",
+    "note": "Feeling a little weak and unsteady, as if your head were empty. It is milder than dizzy: the room does not seem to turn."
+   },
+   {
+    "word": "vertigo",
+    "note": "The medical word for a strong feeling that you or the room are spinning, often when you look down from a height."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "drowsy",
+    "note": "Sleepy and slow, for example after taking some medicines. Learners often mix it up with dizzy, but a drowsy person wants to sleep; a dizzy person feels the room turn."
+   }
+  ],
+  "members": [
+   {
+    "word": "dizzy",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Feeling that everything is turning around you and that you might fall.",
+    "bn": "মাথা ঘুরছে এমন; মাথা ঝিমঝিম করা",
+    "ipa": "/ˈdɪzi/",
+    "say": "DIZ-ee",
+    "ex": {
+     "everyday": "I felt dizzy after spinning around with the children.",
+     "professional": "Tell the nurse at once if the medicine makes you dizzy.",
+     "speaking": "I get dizzy when I look down from a tall building, so I stay away from the windows.",
+     "writing": "Workers who become dizzy in extreme heat must be allowed to rest in the shade and drink water."
+    },
+    "syn": [
+     "lightheaded",
+     "faint",
+     "giddy"
+    ],
+    "ant": [
+     "steady",
+     "clear-headed"
+    ],
+    "col": [
+     "feel dizzy",
+     "get dizzy",
+     "make someone dizzy",
+     "a dizzy spell",
+     "dizzy with hunger",
+     "the dizzy heights"
+    ],
+    "grammar": "Adjective, most often after feel, get, be or make: I feel dizzy; The heat made me dizzy. Before a noun in a few phrases: a dizzy spell (a short time of feeling dizzy), the dizzy heights of success. Used about a person's character, it is informal and means silly, and it can be rude.",
+    "mistakes": "Use feel or be, not have: say \"I feel dizzy\", not \"I have dizzy\". After have, you need the noun: \"I have some dizziness\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "The two Zs in diZZy look like a zigzag line: that is how the room moves when you feel dizzy.",
+    "formation": "A native English word, from Old English dysig (foolish). It is the base of the family.",
+    "affixes": [],
+    "forms": [
+     "dizzier",
+     "dizziest"
+    ]
+   },
+   {
+    "word": "dizziness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The feeling that everything is turning around you and that you may fall.",
+    "bn": "মাথা ঘোরা; মাথা ঘোরার অনুভূতি",
+    "ipa": "/ˈdɪzinəs/",
+    "say": "DIZ-ee-nus",
+    "ex": {
+     "everyday": "The dizziness passed after I sat down and drank some water.",
+     "professional": "Patients should report any dizziness, headache or sickness to the nurse on duty.",
+     "speaking": "I sometimes suffer from dizziness on long bus journeys, especially on mountain roads.",
+     "writing": "Dizziness in older people should be taken seriously because it can lead to dangerous falls."
+    },
+    "syn": [
+     "lightheadedness",
+     "giddiness"
+    ],
+    "ant": [],
+    "col": [
+     "suffer from dizziness",
+     "cause dizziness",
+     "a feeling of dizziness",
+     "sudden dizziness",
+     "a wave of dizziness",
+     "dizziness and nausea"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Say \"some dizziness\" or \"a feeling of dizziness\". Common verbs: cause, feel, experience, suffer from.",
+    "mistakes": "Spelling: the y of dizzy changes to i before -ness: dizziness, not \"dizzyness\". It has no plural: not \"dizzinesses\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "happy → happiness, dizzy → dizziness. The y becomes i, and the feeling becomes a noun.",
+    "formation": "dizzy (adjective) + -ness → dizziness (noun). The y changes to i.",
+    "affixes": [
+     "-ness"
+    ],
+    "forms": []
+   },
+   {
+    "word": "dizzying",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Making you feel dizzy; or so fast, so high or so many that it is hard to take in.",
+    "bn": "মাথা ঘুরিয়ে দেওয়ার মতো; বিস্ময়কর রকমের দ্রুত বা বেশি",
+    "ipa": "/ˈdɪziɪŋ/",
+    "say": "DIZ-ee-ing",
+    "ex": {
+     "everyday": "We looked down from the dizzying height of the bridge and held on tightly.",
+     "professional": "Customers now face a dizzying number of phone plans, and many simply choose the cheapest.",
+     "speaking": "My city has changed at a dizzying speed since I was a child, and I hardly recognize my old street.",
+     "writing": "The dizzying pace of technological change makes it difficult for laws to keep up."
+    },
+    "syn": [
+     "staggering",
+     "confusing",
+     "breathtaking"
+    ],
+    "ant": [],
+    "col": [
+     "a dizzying pace",
+     "a dizzying speed",
+     "a dizzying height",
+     "a dizzying array of",
+     "a dizzying number of"
+    ],
+    "grammar": "Adjective, almost always before a noun: a dizzying pace, a dizzying array of choices. It describes the thing that causes the feeling. The person feels dizzy, not dizzying.",
+    "mistakes": "Do not mix up the two adjectives: \"I feel dizzy\" (my feeling) but \"a dizzying height\" (the cause). \"I feel dizzying\" is wrong.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "It works like boring and bored: the dizzying thing makes you dizzy.",
+    "formation": "dizzy (used as a verb, \"to make dizzy\", now rare) + -ing → dizzying (adjective).",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

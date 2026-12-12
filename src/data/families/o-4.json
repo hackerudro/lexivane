@@ -1,0 +1,614 @@
+[
+  {
+    "id": "advocate",
+    "base": "advocate",
+    "lists": ["awl", "ielts", "oxford5000", "leadership"],
+    "topics": ["government", "society", "healthcare", "environment"],
+    "level": "C1",
+    "priority": 2,
+    "relation": "Advocate the verb is the action: to say publicly that you support an idea or plan. An advocate (noun) is a person who gives this public support, or a person who speaks for someone else. Advocacy is the work of publicly supporting a cause or speaking for a group.",
+    "root": { "form": "ad- + vocare", "origin": "Latin", "meaning": "to call to; to call someone to help you" },
+    "usage": {
+      "basic": "Many doctors say in public that sugary drinks should have a higher tax.",
+      "improved": "Many doctors advocate a higher tax on sugary drinks.",
+      "target": "advocate",
+      "why": "\"Advocate\" means \"publicly recommend and support\". It is shorter, more formal and perfect for presenting other people's views in an IELTS essay.",
+      "avoid": "Do not use \"advocate\" for small personal advice or preferences. \"I advocate eating at the new restaurant\" sounds far too serious — say \"I recommend the new restaurant\"."
+    },
+    "related": [
+      { "word": "support", "note": "The general word. Advocate is stronger: you speak publicly and try to persuade others." },
+      { "word": "recommend", "note": "To say that something is good or should be done. Less formal and less public." },
+      { "word": "campaign", "note": "To take organized action over time to reach a social or political goal." },
+      { "word": "lawyer", "note": "A person who gives legal advice. In Bangladesh and India a court lawyer is often called an advocate, but in American and British everyday English \"lawyer\" is the normal word." }
+    ],
+    "lookalikes": [
+      { "word": "avocado", "note": "A green fruit. The letters are similar, so spell carefully: ad-vo-cate." },
+      { "word": "vocation", "note": "A job that you feel you were born to do. It shares the root voc- (call) but is a different word." }
+    ],
+    "members": [
+      {
+        "word": "advocate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To say publicly that you support an idea, a plan or a way of doing something.",
+        "bn": "জোরালোভাবে সমর্থন করা, কোনো কিছুর পক্ষে প্রকাশ্যে কথা বলা",
+        "ipa": "/ˈædvəkeɪt/",
+        "say": "AD-vuh-kayt",
+        "ex": {
+          "everyday": "My aunt always advocates walking instead of taking a rickshaw for short trips.",
+          "professional": "Our safety officer advocates regular breaks for all machine operators.",
+          "speaking": "I strongly advocate learning a second language at an early age because children learn so quickly.",
+          "writing": "Some experts advocate stricter punishments, while others believe that education prevents crime more effectively."
+        },
+        "syn": ["support", "recommend", "promote", "call for"],
+        "ant": ["oppose", "reject", "criticize"],
+        "col": ["advocate a policy", "advocate change", "advocate the use of", "strongly advocate", "advocate for patients", "openly advocate"],
+        "grammar": "Patterns: advocate + noun (advocate reform); advocate + -ing (advocate raising taxes); advocate that + clause. \"Advocate FOR\" is used with people or a cause you speak for (advocate for children).",
+        "mistakes": "Do not say \"advocate to raise taxes\". Say \"advocate raising taxes\". The verb ends with a clear \"-kayt\" sound; the noun ends with a weak \"-kut\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "ad-VOC-ate has VOC = voice (like vocal). To advocate is to use your VOICE for an idea.",
+        "formation": "Latin ad- (to) + vocare (to call) + -ate (verb ending) → advocate.",
+        "affixes": ["ad-", "-ate"],
+        "forms": ["advocates", "advocated", "advocating"]
+      },
+      {
+        "word": "advocate",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who publicly supports an idea or a group of people, or who speaks for someone else. In some countries, also a lawyer who speaks in court.",
+        "bn": "প্রবক্তা, জোরালো সমর্থক; (আদালতে) আইনজীবী, অ্যাডভোকেট",
+        "ipa": "/ˈædvəkət/",
+        "say": "AD-vuh-kut",
+        "ex": {
+          "everyday": "My grandmother is a strong advocate of home-cooked food.",
+          "professional": "She has become the leading advocate for flexible working hours in our company.",
+          "speaking": "I'm a big advocate of public transport, so I take the metro whenever I can.",
+          "writing": "Advocates of free university education argue that it gives talented students from poor families an equal chance."
+        },
+        "syn": ["supporter", "champion", "defender", "campaigner"],
+        "ant": ["opponent", "critic"],
+        "col": ["a strong advocate of", "a leading advocate", "an advocate for children", "a passionate advocate", "consumer advocates", "advocates of reform"],
+        "grammar": "Countable noun. Patterns: an advocate OF an idea (an advocate of free trade); an advocate FOR a group of people (an advocate for the disabled).",
+        "mistakes": "The noun is pronounced AD-vuh-kut, not AD-vuh-kayt. In international English, do not use \"advocate\" for every lawyer — \"My brother is an advocate\" may not be understood; say \"lawyer\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "\"Advocates of X argue that …\" is a ready-made opening for presenting one side in an IELTS essay.",
+        "formation": "The same spelling as the verb, used for the person. Only the last syllable sounds different: verb -kayt, noun -kut.",
+        "affixes": ["ad-", "-ate"],
+        "forms": ["advocates"]
+      },
+      {
+        "word": "advocacy",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Public support for an idea or cause, or the work of speaking and acting for a group of people who need help.",
+        "bn": "কোনো বিষয়ের পক্ষে জনমত গড়ার কাজ, পক্ষসমর্থন (অ্যাডভোকেসি)",
+        "ipa": "/ˈædvəkəsi/",
+        "say": "AD-vuh-kuh-see",
+        "ex": {
+          "everyday": "Thanks to the parents' advocacy, the school finally built a ramp for wheelchairs.",
+          "professional": "The organization does advocacy work on behalf of garment workers.",
+          "speaking": "I admire people who work in advocacy because they give a voice to those who are not heard.",
+          "writing": "Effective advocacy by environmental groups has persuaded several governments to ban single-use plastic."
+        },
+        "syn": ["support", "promotion", "campaigning", "backing"],
+        "ant": ["opposition"],
+        "col": ["advocacy group", "advocacy work", "patient advocacy", "advocacy of human rights", "public advocacy", "policy advocacy"],
+        "grammar": "Uncountable noun: no \"a\" and no plural. Patterns: advocacy OF an idea; advocacy FOR a group. Common before a noun: an advocacy group.",
+        "mistakes": "Do not write \"advocation\" for this meaning. The noun for the activity is \"advocacy\", and the person is an \"advocate\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "NGOs have \"advocacy teams\": people whose job is to speak up and change opinions.",
+        "formation": "advocate → advoc- + -acy (noun ending for a state or activity) → advocacy, like private → privacy.",
+        "affixes": ["ad-", "-acy"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "allocate",
+    "base": "allocate",
+    "lists": ["awl", "ielts", "oxford5000", "business", "leadership"],
+    "topics": ["government", "economy", "education", "healthcare"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Allocate is the action: to officially decide that an amount of money, time or space will be used for a particular purpose. Allocation is the act of deciding, or the amount that is given. Reallocate means to move money, staff or time that was already given to one purpose to a different purpose.",
+    "root": { "form": "ad- + locus", "origin": "Latin", "meaning": "to a place; to put in its place" },
+    "usage": {
+      "basic": "The government should give more money to rural hospitals.",
+      "improved": "The government should allocate more funds to rural hospitals.",
+      "target": "allocate",
+      "why": "\"Give\" is vague. \"Allocate\" shows an official decision to divide a limited budget and set one part aside for one purpose. It is the standard verb for budgets, time and resources.",
+      "avoid": "Do not use \"allocate\" for presents, help or casual giving. \"I allocated a gift to my friend\" is wrong — say \"I gave my friend a gift\"."
+    },
+    "related": [
+      { "word": "assign", "note": "To give a task or role to a person. You assign tasks; you allocate money, time and space." },
+      { "word": "distribute", "note": "To give things out to many people or places." },
+      { "word": "budget", "note": "A plan for how money will be spent. Money is allocated in a budget." },
+      { "word": "set aside", "note": "The everyday phrasal verb: to keep money or time for a special purpose." }
+    ],
+    "lookalikes": [
+      { "word": "locate", "note": "To find where something is. Allocate contains \"locate\" but means to set aside, not to find." },
+      { "word": "allot", "note": "To give a share of something. Similar meaning and look, but a different, less common word." }
+    ],
+    "members": [
+      {
+        "word": "allocate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To officially decide that a particular amount of money, time, space or other resource will be used for a particular purpose or person.",
+        "bn": "বরাদ্দ করা",
+        "ipa": "/ˈæləkeɪt/",
+        "say": "AL-uh-kayt",
+        "ex": {
+          "everyday": "I allocate one hour every evening to English practice.",
+          "professional": "We have allocated twenty percent of the budget to marketing.",
+          "speaking": "When I prepare for exams, I allocate more time to the subjects I find difficult.",
+          "writing": "Governments should allocate a larger share of public spending to primary education."
+        },
+        "syn": ["assign", "set aside", "distribute", "earmark"],
+        "ant": ["withhold"],
+        "col": ["allocate resources", "allocate funds", "allocate time", "allocate a budget", "allocate seats", "be allocated to"],
+        "grammar": "Patterns: allocate something TO someone / something; allocate something FOR a purpose; allocate someone something (They allocated us a room). Often passive: Funds were allocated to the project.",
+        "mistakes": "Spelling: double l, one c — allocate. Do not say \"allocate money on schools\"; say \"allocate money TO schools\" or \"FOR schools\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "al-LOC-ate: give each thing its LOCation. Each part of the budget gets its own place.",
+        "formation": "Latin ad- (to; it becomes al- before l) + locus (place) + -ate (verb ending) → allocate.",
+        "affixes": ["ad-", "-ate"],
+        "forms": ["allocates", "allocated", "allocating"]
+      },
+      {
+        "word": "allocation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of officially giving out money, time or resources for particular purposes, or the amount that is given.",
+        "bn": "বরাদ্দ",
+        "ipa": "/ˌæləˈkeɪʃən/",
+        "say": "al-uh-KAY-shun",
+        "ex": {
+          "everyday": "Each family received a small allocation of rice after the flood.",
+          "professional": "The allocation of office space will be decided at Monday's meeting.",
+          "speaking": "I think the budget allocation for sports in schools in my country is far too small.",
+          "writing": "The fair allocation of water between farms and cities is becoming a major political issue."
+        },
+        "syn": ["share", "distribution", "allowance", "quota"],
+        "ant": [],
+        "col": ["budget allocation", "resource allocation", "the allocation of funds", "time allocation", "a fair allocation", "an annual allocation"],
+        "grammar": "Uncountable for the act (the allocation of resources); countable for an amount (an allocation of $5,000). Pattern: the allocation OF something TO someone.",
+        "mistakes": "Say \"the allocation OF funds\", not \"the allocation for funds\". Do not confuse with \"location\" (a place).",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "\"Resource allocation\" is the basic question of every budget: who gets how much?",
+        "formation": "allocate (verb) − e + -ion → allocation (noun).",
+        "affixes": ["ad-", "-ion"],
+        "forms": ["allocations"]
+      },
+      {
+        "word": "reallocate",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To take money, time, staff or space away from one use and give it to a different use.",
+        "bn": "নতুন করে বরাদ্দ করা, এক খাত থেকে অন্য খাতে সরানো",
+        "ipa": "/ˌriːˈæləkeɪt/",
+        "say": "ree-AL-uh-kayt",
+        "ex": {
+          "everyday": "After the baby was born, we had to reallocate our monthly budget.",
+          "professional": "We will reallocate two engineers from the old project to the new one.",
+          "speaking": "If I were the mayor, I would reallocate money from new roads to public buses.",
+          "writing": "Governments could reallocate military spending to healthcare without raising taxes."
+        },
+        "syn": ["redistribute", "reassign", "redirect"],
+        "ant": [],
+        "col": ["reallocate resources", "reallocate funds", "reallocate staff", "reallocate from … to …", "reallocate the budget"],
+        "grammar": "Transitive verb. Pattern: reallocate something FROM one use TO another. Noun: reallocation.",
+        "mistakes": "Use it only when the resource was already allocated once. For a first decision, say \"allocate\". No hyphen is needed: reallocate.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "RE (again) + ALLOCATE: decide again where the money goes.",
+        "formation": "re- (again) + allocate → reallocate.",
+        "affixes": ["re-", "ad-", "-ate"],
+        "forms": ["reallocates", "reallocated", "reallocating"]
+      }
+    ]
+  },
+  {
+    "id": "ambiguous",
+    "base": "ambiguous",
+    "lists": ["awl", "ielts", "business"],
+    "topics": ["education", "government", "crime"],
+    "level": "C1",
+    "priority": 2,
+    "relation": "Ambiguous describes words or situations that can be understood in more than one way. Ambiguity is the state of being unclear in this way, or one unclear word or point. Ambiguously describes how something is said or written. Unambiguous is the opposite: clear, with only one possible meaning.",
+    "root": { "form": "ambi- + agere", "origin": "Latin", "meaning": "to go both ways; ambi- means both" },
+    "usage": {
+      "basic": "The rule is not clear because people can understand it in two different ways.",
+      "improved": "The rule is ambiguous.",
+      "target": "ambiguous",
+      "why": "\"Ambiguous\" names one exact kind of unclear: there are two or more possible meanings. A single word replaces a whole clause.",
+      "avoid": "Do not use \"ambiguous\" when something is simply hard to see, hear or understand. A faint photo is \"blurry\", a difficult lecture is \"confusing\", and a person who cannot decide is \"undecided\" — none of these is \"ambiguous\"."
+    },
+    "related": [
+      { "word": "vague", "note": "Not exact, without enough detail. Vague = too little information; ambiguous = two or more possible meanings." },
+      { "word": "unclear", "note": "The general, simple word. It is always safe to use." },
+      { "word": "clear", "note": "Easy to understand. The simple opposite." }
+    ],
+    "lookalikes": [
+      { "word": "ambitious", "note": "Having a strong wish to succeed. Learners often mix up ambiguous and ambitious because they start the same way." },
+      { "word": "ambivalent", "note": "Having two opposite FEELINGS about something at the same time. Ambiguous is about MEANING; ambivalent is about feelings." }
+    ],
+    "members": [
+      {
+        "word": "ambiguous",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Able to be understood in more than one way, so that the meaning is not certain.",
+        "bn": "দ্ব্যর্থক, একাধিক অর্থ হতে পারে এমন; অস্পষ্ট",
+        "ipa": "/æmˈbɪɡjuəs/",
+        "say": "am-BIG-yoo-us",
+        "ex": {
+          "everyday": "His text message was ambiguous, so I didn't know if he was coming or not.",
+          "professional": "The contract contains some ambiguous wording that we should correct before signing.",
+          "speaking": "Sometimes exam questions are ambiguous, and I waste time trying to guess what the examiner wants.",
+          "writing": "Laws that are ambiguous allow powerful people to interpret them in their own favor."
+        },
+        "syn": ["unclear", "vague", "uncertain", "open to interpretation"],
+        "ant": ["unambiguous", "clear", "explicit"],
+        "col": ["ambiguous wording", "an ambiguous statement", "an ambiguous answer", "deliberately ambiguous", "somewhat ambiguous", "an ambiguous position"],
+        "grammar": "Adjective. Before a noun (an ambiguous reply) or after be / remain / seem (The result remains ambiguous). Often with: deliberately, highly, somewhat.",
+        "mistakes": "Do not confuse with \"ambitious\". \"She is an ambiguous student\" is wrong if you mean she wants success — say \"ambitious\". Ambiguous is not usually used to describe a person.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "AMBI = both (an ambidextrous person uses BOTH hands). An ambiguous sentence points BOTH ways.",
+        "formation": "Latin ambi- (both ways) + agere (to drive, to go) + -ous (adjective ending) → ambiguous.",
+        "affixes": ["ambi-", "-ous"],
+        "forms": []
+      },
+      {
+        "word": "ambiguity",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The state of having more than one possible meaning, or a word or statement that is unclear in this way.",
+        "bn": "দ্ব্যর্থতা, অর্থের অস্পষ্টতা",
+        "ipa": "/ˌæmbɪˈɡjuːəti/",
+        "say": "am-bih-GYOO-uh-tee",
+        "ex": {
+          "everyday": "To avoid any ambiguity, I wrote the time and the place in the message.",
+          "professional": "We rewrote the instructions to remove every ambiguity.",
+          "speaking": "I don't like ambiguity at work; I prefer a manager who tells me exactly what to do.",
+          "writing": "Ambiguity in safety regulations can lead to serious accidents in the workplace."
+        },
+        "syn": ["uncertainty", "vagueness", "lack of clarity"],
+        "ant": ["clarity", "certainty"],
+        "col": ["avoid ambiguity", "remove ambiguity", "a source of ambiguity", "ambiguity in the law", "leave no room for ambiguity", "moral ambiguity"],
+        "grammar": "Uncountable for the general state (avoid ambiguity); countable for one unclear point (several ambiguities in the text). Patterns: ambiguity IN / ABOUT something.",
+        "mistakes": "The stress moves: am-BIG-yoo-us → am-bih-GYOO-uh-tee. Spelling: ambiguity, not \"ambiguousity\" or \"ambiguousness\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Good formal writing leaves \"no room for ambiguity\": every sentence has one meaning only.",
+        "formation": "ambiguous (adjective) → ambigu- + -ity → ambiguity (noun). The ending -ous is dropped.",
+        "affixes": ["ambi-", "-ity"],
+        "forms": ["ambiguities"]
+      },
+      {
+        "word": "ambiguously",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that can be understood in more than one way.",
+        "bn": "দ্ব্যর্থকভাবে, অস্পষ্টভাবে",
+        "ipa": "/æmˈbɪɡjuəsli/",
+        "say": "am-BIG-yoo-us-lee",
+        "ex": {
+          "everyday": "\"Maybe,\" she answered ambiguously, and walked away.",
+          "professional": "The clause is ambiguously worded and could cause a dispute later.",
+          "speaking": "Politicians often answer ambiguously when journalists ask them difficult questions.",
+          "writing": "When a law is ambiguously written, courts must decide what the lawmakers intended."
+        },
+        "syn": ["unclearly", "vaguely"],
+        "ant": ["clearly", "unambiguously"],
+        "col": ["ambiguously worded", "ambiguously defined", "answer ambiguously", "ambiguously phrased"],
+        "grammar": "Adverb. Most common before a past participle: ambiguously worded / defined / phrased. Also after a verb of speaking: reply ambiguously.",
+        "mistakes": "Keep all the vowels when you spell it: ambig-u-ous-ly. Do not write \"ambigously\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "ambiguous + ly — nothing is dropped. \"Ambiguously worded\" is the most useful pair.",
+        "formation": "ambiguous (adjective) + -ly → ambiguously (adverb).",
+        "affixes": ["ambi-", "-ous", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "unambiguous",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Clear, with only one possible meaning, so that nobody can misunderstand.",
+        "bn": "দ্ব্যর্থহীন, সুস্পষ্ট",
+        "ipa": "/ˌʌnæmˈbɪɡjuəs/",
+        "say": "un-am-BIG-yoo-us",
+        "ex": {
+          "everyday": "The sign was unambiguous: \"No parking at any time.\"",
+          "professional": "We need an unambiguous statement of who is responsible for each task.",
+          "speaking": "My father's answer was unambiguous — he said no, and that was the end of the discussion.",
+          "writing": "Scientists have provided unambiguous evidence that human activity is warming the planet."
+        },
+        "syn": ["clear", "explicit", "definite", "plain"],
+        "ant": ["ambiguous", "unclear", "vague"],
+        "col": ["unambiguous evidence", "an unambiguous message", "clear and unambiguous", "an unambiguous answer", "unambiguous language"],
+        "grammar": "Adjective. Before a noun (unambiguous evidence) or after be. The pair \"clear and unambiguous\" is common in legal and formal writing. Adverb: unambiguously.",
+        "mistakes": "The negative uses un-, not in- or dis-: unambiguous, not \"inambiguous\". In everyday speech \"clear\" is usually enough.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "UN + ambiguous = NOT pointing two ways. One meaning only.",
+        "formation": "un- (not) + ambiguous → unambiguous.",
+        "affixes": ["un-", "ambi-", "-ous"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "appear",
+    "base": "appear",
+    "lists": ["essential", "oxford3000", "ielts", "everyday", "awl"],
+    "topics": ["society", "environment", "culture"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Appear is the action: to come into view, or to seem. Appearance is the way someone looks, or the act of arriving or being seen. Apparent describes something that is easy to see or that seems true. Apparently means \"according to what I have heard or what seems true\". Disappear is the opposite of appear: to go out of sight or stop existing. Disappearance is the act of disappearing.",
+    "root": { "form": "ad- + parere", "origin": "Latin", "meaning": "to come into sight" },
+    "usage": {
+      "basic": "It looks like the number of young people who smoke is going down.",
+      "improved": "The number of young smokers appears to be falling.",
+      "target": "appears",
+      "why": "\"It looks like\" is conversational. \"Appears to\" is the careful, formal way to say something seems true when you are not 100% sure — very useful in IELTS Writing.",
+      "avoid": "Do not use \"appear\" in the passive or with an object. \"A problem was appeared\" and \"He appeared the document\" are both wrong — say \"A problem appeared\" and \"He showed the document\". Also, with friends \"seem\" or \"look\" is more natural than \"appear\"."
+    },
+    "related": [
+      { "word": "seem", "note": "The closest synonym for the \"looks true\" meaning. Seem is more common in speech; appear is more formal." },
+      { "word": "emerge", "note": "To come out of a hidden place, or to become known. More formal than appear." },
+      { "word": "vanish", "note": "To disappear suddenly and completely." },
+      { "word": "obvious", "note": "Very easy to see or understand. Stronger than apparent." }
+    ],
+    "lookalikes": [
+      { "word": "appeal", "note": "To make a serious request, or to be attractive. One letter is different: appea-L." },
+      { "word": "apparel", "note": "A formal word for clothing. It looks like apparent but is not related in meaning." },
+      { "word": "apparatus", "note": "Equipment for a special job. A different word." }
+    ],
+    "members": [
+      {
+        "word": "appear",
+        "pos": "verb",
+        "role": "base",
+        "def": "1) To start to be seen; to come into view. 2) To seem; to give the idea of being something. 3) To take part in a film, show or court case.",
+        "bn": "দেখা দেওয়া, আবির্ভূত হওয়া; মনে হওয়া, প্রতীয়মান হওয়া; (অনুষ্ঠানে বা আদালতে) হাজির হওয়া",
+        "ipa": "/əˈpɪr/",
+        "say": "uh-PEER",
+        "ex": {
+          "everyday": "A rainbow appeared in the sky after the rain.",
+          "professional": "There appears to be an error in the invoice you sent us.",
+          "speaking": "My hometown appears quiet at first, but it is actually full of life in the evenings.",
+          "writing": "It appears that higher taxes on tobacco have reduced smoking among teenagers."
+        },
+        "syn": ["seem", "emerge", "show up", "look"],
+        "ant": ["disappear", "vanish"],
+        "col": ["appear to be", "it appears that", "suddenly appear", "appear in court", "appear on television", "appear calm"],
+        "grammar": "No object and no passive. Meaning \"seem\": appear + adjective (She appears tired); appear TO do / be; It appears THAT … . It is not normally used in -ing form in this meaning.",
+        "mistakes": "Never passive: say \"A new problem appeared\", not \"A new problem was appeared\". Say \"He appears to be happy\" or \"He appears happy\", not \"He is appearing happy\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "ap-PEAR: imagine a pear suddenly coming into view on an empty plate. It appears!",
+        "formation": "Latin ad- (to; it becomes ap- before p) + parere (to come into sight) → appear.",
+        "affixes": ["ad-"],
+        "forms": ["appears", "appeared", "appearing"]
+      },
+      {
+        "word": "appearance",
+        "pos": "noun",
+        "role": "derived",
+        "def": "1) The way a person or thing looks. 2) The act of arriving, being seen, or taking part in a public event.",
+        "bn": "চেহারা, বাহ্যিক রূপ; আবির্ভাব, উপস্থিতি",
+        "ipa": "/əˈpɪrəns/",
+        "say": "uh-PEER-uns",
+        "ex": {
+          "everyday": "She takes great care of her appearance and always dresses neatly.",
+          "professional": "A clean, tidy appearance is important when you meet clients.",
+          "speaking": "I think young people today worry too much about their physical appearance because of social media.",
+          "writing": "Employers should judge candidates on their skills, not on their appearance."
+        },
+        "syn": ["look", "looks", "image", "arrival"],
+        "ant": ["disappearance"],
+        "col": ["physical appearance", "outward appearance", "make an appearance", "judge by appearances", "a television appearance", "change in appearance"],
+        "grammar": "Uncountable or countable. \"Appearance\" for how someone looks; \"an appearance\" for one time someone is seen in public. Phrases: in appearance; by / to all appearances; make an appearance.",
+        "mistakes": "Spelling: appearANCE, not \"appearence\". Do not say \"her appearance is beautiful\" in natural speech — say \"she looks beautiful\" or \"she has an attractive appearance\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "\"Appearances can be deceiving\": how something looks is not always how it really is.",
+        "formation": "appear (verb) + -ance (noun ending) → appearance.",
+        "affixes": ["ad-", "-ance"],
+        "forms": ["appearances"]
+      },
+      {
+        "word": "apparent",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "1) Easy to see or understand; clear. 2) Seeming to be true, although it may not be.",
+        "bn": "স্পষ্ট, পরিষ্কার বোঝা যায় এমন; আপাতদৃষ্টিতে যা মনে হয়",
+        "ipa": "/əˈpærənt/",
+        "say": "uh-PAIR-unt",
+        "ex": {
+          "everyday": "It was apparent from her face that she had been crying.",
+          "professional": "The benefits of the new system became apparent within a few weeks.",
+          "speaking": "For no apparent reason, my neighbor suddenly stopped talking to our family.",
+          "writing": "It has become apparent that economic growth alone cannot solve the problem of inequality."
+        },
+        "syn": ["clear", "obvious", "evident", "seeming"],
+        "ant": ["unclear", "hidden"],
+        "col": ["become apparent", "it is apparent that", "for no apparent reason", "immediately apparent", "an apparent lack of", "increasingly apparent"],
+        "grammar": "Meaning \"clear\": usually after be / become (It became apparent that …; apparent TO someone). Meaning \"seeming\": only before a noun (his apparent lack of interest).",
+        "mistakes": "The spelling changes from the verb: appear → appArent (no \"ea\"). Do not write \"appearent\". The sound changes too: uh-PAIR-unt.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Something apparent has \"appeared\" clearly in front of you: you cannot miss it.",
+        "formation": "From Latin apparent- (appearing), the same root as appear, + -ent (adjective ending). The vowel is a, not ea.",
+        "affixes": ["ad-", "-ent"],
+        "forms": []
+      },
+      {
+        "word": "apparently",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "According to what you have heard or read, or what seems to be true, although you are not completely sure.",
+        "bn": "আপাতদৃষ্টিতে; যতদূর শোনা বা বোঝা যাচ্ছে",
+        "ipa": "/əˈpærəntli/",
+        "say": "uh-PAIR-unt-lee",
+        "ex": {
+          "everyday": "Apparently, the new café near the station is really good.",
+          "professional": "Apparently the client was not happy with the first design.",
+          "speaking": "I haven't been there myself, but apparently Cox's Bazar has the longest sea beach in the world.",
+          "writing": "Some apparently harmless online games can encourage children to spend large amounts of money."
+        },
+        "syn": ["seemingly", "evidently", "reportedly"],
+        "ant": [],
+        "col": ["apparently not", "apparently so", "apparently unaware", "apparently healthy", "apparently because"],
+        "grammar": "Sentence adverb: at the start with a comma (Apparently, he left), before the main verb, or before an adjective (an apparently simple task). It shows the information is second-hand.",
+        "mistakes": "Apparently does NOT mean \"clearly\" or \"obviously\". \"Apparently he is rich\" = \"I heard he is rich, but I'm not sure\". For \"clearly\", say \"clearly\" or \"obviously\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Start a piece of news with \"Apparently, …\" when you mean \"I heard that … but don't blame me if it's wrong\".",
+        "formation": "apparent (adjective) + -ly → apparently (adverb).",
+        "affixes": ["ad-", "-ent", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "disappear",
+        "pos": "verb",
+        "role": "negative",
+        "def": "To go out of sight, to become impossible to find, or to stop existing.",
+        "bn": "অদৃশ্য হয়ে যাওয়া, উধাও হওয়া; হারিয়ে যাওয়া, বিলুপ্ত হওয়া",
+        "ipa": "/ˌdɪsəˈpɪr/",
+        "say": "dis-uh-PEER",
+        "ex": {
+          "everyday": "My keys have disappeared again — have you seen them?",
+          "professional": "Many small shops disappeared from the market when the large chains arrived.",
+          "speaking": "A lot of the open fields where I used to play as a child have disappeared under new buildings.",
+          "writing": "Hundreds of languages may disappear within this century unless they are actively protected."
+        },
+        "syn": ["vanish", "fade away", "go missing"],
+        "ant": ["appear", "emerge"],
+        "col": ["disappear completely", "disappear from view", "disappear without a trace", "gradually disappear", "disappear overnight", "fast disappearing"],
+        "grammar": "No object and no passive. Patterns: disappear FROM a place; disappear INTO a place. Present perfect is common: It has disappeared.",
+        "mistakes": "Never say \"It was disappeared\" or \"is disappeared\". Say \"It disappeared\" or \"It has disappeared\". Spelling: one s, double p — disappear.",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "DIS (the opposite) + APPEAR: a magician makes a coin appear, then disappear.",
+        "formation": "dis- (the opposite action) + appear → disappear.",
+        "affixes": ["dis-", "ad-"],
+        "forms": ["disappears", "disappeared", "disappearing"]
+      },
+      {
+        "word": "disappearance",
+        "pos": "noun",
+        "role": "negative",
+        "def": "The act of going out of sight, becoming impossible to find, or ceasing to exist.",
+        "bn": "অন্তর্ধান, নিখোঁজ হওয়া; বিলুপ্তি",
+        "ipa": "/ˌdɪsəˈpɪrəns/",
+        "say": "dis-uh-PEER-uns",
+        "ex": {
+          "everyday": "The police are investigating the disappearance of a bicycle from our building.",
+          "professional": "The audit was ordered after the disappearance of several important files.",
+          "speaking": "I feel sad about the disappearance of traditional handloom shops in my town.",
+          "writing": "The disappearance of forests threatens thousands of animal species with extinction."
+        },
+        "syn": ["vanishing", "loss", "extinction"],
+        "ant": ["appearance", "emergence"],
+        "col": ["the disappearance of", "a mysterious disappearance", "the sudden disappearance", "the gradual disappearance", "investigate the disappearance"],
+        "grammar": "Countable or uncountable. Pattern: the disappearance OF someone / something.",
+        "mistakes": "Spelling: disappearANCE, with one s and double p. Do not write \"dissapearance\" or \"disappearence\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "dis + appear + ance: three clear blocks. Build it piece by piece and the spelling is easy.",
+        "formation": "disappear (verb) + -ance (noun ending) → disappearance.",
+        "affixes": ["dis-", "ad-", "-ance"],
+        "forms": ["disappearances"]
+      }
+    ]
+  },
+  {
+    "id": "arbitrary",
+    "base": "arbitrary",
+    "lists": ["awl", "ielts", "oxford5000"],
+    "topics": ["government", "crime", "society"],
+    "level": "C1",
+    "priority": 3,
+    "relation": "Arbitrary describes a decision, rule or choice that is not based on a clear reason, plan or system. Arbitrarily describes how such a decision is made: by chance or by personal wish, without a fair reason.",
+    "root": { "form": "arbiter", "origin": "Latin", "meaning": "a judge; a person who decides by his own will" },
+    "usage": {
+      "basic": "The age limit of 30 for the job does not seem to have any good reason behind it.",
+      "improved": "The age limit of 30 for the job seems arbitrary.",
+      "target": "arbitrary",
+      "why": "\"Arbitrary\" says in one word that a rule or number was chosen without a logical reason. It is a precise way to criticize a decision.",
+      "avoid": "Do not use \"arbitrary\" to mean \"random\" for natural events or \"optional\" for choices. \"The rain was arbitrary\" is wrong — say \"unpredictable\". Arbitrary is for decisions, rules, limits and uses of power."
+    },
+    "related": [
+      { "word": "random", "note": "Happening by chance, with no pattern. Random is neutral; arbitrary usually criticizes a person's decision." },
+      { "word": "unfair", "note": "Not treating people equally. Arbitrary decisions are often unfair, but the words are not the same." },
+      { "word": "subjective", "note": "Based on personal opinion and feelings, not on facts." }
+    ],
+    "lookalikes": [
+      { "word": "arbitration", "note": "A way of ending a disagreement in which a neutral person makes the decision. It comes from the same root (arbiter, a judge), but it describes a fair, official process — almost the opposite feeling of \"arbitrary\"." },
+      { "word": "arbitrator", "note": "The neutral person who decides in an arbitration." }
+    ],
+    "members": [
+      {
+        "word": "arbitrary",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Not based on a reason, plan or system; decided by chance or by what one person wants, and so often seeming unfair.",
+        "bn": "খেয়ালখুশিমতো নেওয়া, যুক্তি বা নিয়মের ভিত্তি ছাড়া; স্বেচ্ছাচারী",
+        "ipa": "/ˈɑːrbətreri/",
+        "say": "AR-buh-trair-ee",
+        "ex": {
+          "everyday": "The teacher's choice of team leaders seemed completely arbitrary.",
+          "professional": "Customers complained that the new delivery charges were arbitrary.",
+          "speaking": "I think some dress codes at work are quite arbitrary; nobody can explain why they exist.",
+          "writing": "Citizens must be protected from arbitrary arrest and detention by the state."
+        },
+        "syn": ["random", "unreasoned", "inconsistent", "unjustified"],
+        "ant": ["reasoned", "logical", "systematic"],
+        "col": ["an arbitrary decision", "an arbitrary rule", "arbitrary arrest", "an arbitrary limit", "seem arbitrary", "purely arbitrary"],
+        "grammar": "Adjective. Before a noun (an arbitrary decision) or after be / seem (The rule seems arbitrary). Often with: purely, somewhat, entirely, rather.",
+        "mistakes": "Pronounce four syllables in American English: AR-buh-trair-ee. Do not confuse with \"arbitration\" (a fair legal process). Do not use it for people's character: say \"unpredictable\", not \"an arbitrary person\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Imagine a king who points and says \"You — prison! You — free!\" with no reason. That is arbitrary power.",
+        "formation": "Latin arbiter (a judge who decides by his own will) + -ary (adjective ending) → arbitrary: depending only on someone's will.",
+        "affixes": ["-ary"],
+        "forms": []
+      },
+      {
+        "word": "arbitrarily",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "Without a clear reason, plan or fair system; by chance or personal wish.",
+        "bn": "খেয়ালখুশিমতো, যথেচ্ছভাবে",
+        "ipa": "/ˌɑːrbəˈtrerəli/",
+        "say": "ar-buh-TRAIR-uh-lee",
+        "ex": {
+          "everyday": "The landlord arbitrarily raised the rent by thirty percent.",
+          "professional": "Deadlines should not be set arbitrarily; they should reflect the real workload.",
+          "speaking": "At my old school, some teachers punished students arbitrarily, which made us feel it was unfair.",
+          "writing": "In a fair legal system, no one can be arbitrarily deprived of their property."
+        },
+        "syn": ["randomly", "without reason", "unfairly"],
+        "ant": ["systematically", "logically"],
+        "col": ["arbitrarily chosen", "arbitrarily decide", "arbitrarily set", "arbitrarily imposed", "arbitrarily change"],
+        "grammar": "Adverb. Before a verb or past participle (arbitrarily chosen) or at the end of a clause (decided arbitrarily).",
+        "mistakes": "Spelling: arbitrary → arbitrarily (y changes to i before -ly). The stress moves to -TRAIR-.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "y → i + ly, the same as voluntary → voluntarily and necessary → necessarily.",
+        "formation": "arbitrary (adjective): change y to i + -ly → arbitrarily (adverb).",
+        "affixes": ["-ary", "-ly"],
+        "forms": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,968 @@
+[
+ {
+  "id": "blind",
+  "base": "blind",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Blind is the adjective: not able to see. Blind is also a verb: to make someone unable to see, for a moment or for life, or to stop someone from noticing the truth. Blindly is the adverb: without being able to see, or without thinking and asking questions. Blindness is the noun for the condition of being unable to see. A blindfold is a piece of cloth tied over the eyes so that a person cannot see.",
+  "usage": {
+   "basic": "Many people do what online advice says without thinking or checking.",
+   "improved": "Many people blindly follow the advice that they find online.",
+   "target": "blindly",
+   "why": "\"Blindly follow\" shows clearly that people act without thinking or asking questions, as if their eyes were closed. It is a strong, natural phrase for essays.",
+   "avoid": "Be respectful when you talk about people. \"Blind people\" and \"people who are blind\" are both used. \"The blind\" as a noun is found in older texts and names, but it can sound impersonal, because it turns people into a label. Do not use blind as an insult (\"Are you blind?\")."
+  },
+  "related": [
+   {
+    "word": "sight",
+    "note": "The ability to see. \"She lost her sight\" means that she became blind."
+   },
+   {
+    "word": "visually impaired",
+    "note": "Having eyesight that glasses cannot fully correct. It is a wider term than blind, and it includes people who can see a little."
+   },
+   {
+    "word": "deaf",
+    "note": "Not able to hear. Like blind, it is an adjective: deaf people, people who are deaf."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "blend",
+    "note": "To mix things together: blend the fruit and the milk. It has a short \"e\" sound; blind has the long \"i\" of \"find\"."
+   },
+   {
+    "word": "bind",
+    "note": "To tie something firmly. There is no \"l\" in it."
+   }
+  ],
+  "members": [
+   {
+    "word": "blind",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Not able to see.",
+    "bn": "অন্ধ; দৃষ্টিহীন",
+    "ipa": "/blaɪnd/",
+    "say": "BLYND",
+    "ex": {
+     "everyday": "My neighbor is blind and walks to the shop with her guide dog every morning.",
+     "professional": "The new website was tested by blind users to make sure that screen readers can read every page.",
+     "speaking": "My grandfather went blind in one eye when he was old, but he still enjoyed listening to the radio.",
+     "writing": "Public buildings should be designed so that blind people can move around them safely and independently."
+    },
+    "senses": [
+     {
+      "id": "blind|adjective#2",
+      "def": "Not willing or not able to notice something: blind to the risks; blind faith.",
+      "bn": "দেখেও না দেখা; অন্ধ (বিশ্বাস)",
+      "ex": "He is blind to his own mistakes."
+     }
+    ],
+    "syn": [
+     "sightless",
+     "visually impaired"
+    ],
+    "ant": [
+     "sighted"
+    ],
+    "col": [
+     "go blind",
+     "blind people",
+     "blind in one eye",
+     "blind from birth",
+     "a blind spot",
+     "blind faith"
+    ],
+    "grammar": "Adjective. \"Go blind\" means to become blind; \"blind in one eye\"; \"blind to something\" means not noticing it. \"Blind people\" and \"people who are blind\" are both normal. As a noun, a blind (often plural: the blinds) is a cover that you pull down over a window.",
+    "mistakes": "Say \"He is blind\" or \"He went blind\", not \"He is a blind\". Blind is an adjective here, so after \"a\" it needs a noun: a blind man, a blind student.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Blind rhymes with find, kind and mind (long I), not with the wind that blows.",
+    "formation": "A basic English adjective, not built from a smaller word. The verb blind, blindly, blindness and blindfold all come from it.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "blind",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make someone unable to see, for a short time or for life; also to stop someone from noticing the truth.",
+    "bn": "অন্ধ করে দেওয়া; চোখ ধাঁধিয়ে দেওয়া",
+    "ipa": "/blaɪnd/",
+    "say": "BLYND",
+    "ex": {
+     "everyday": "The sun blinded me for a second when I came out of the dark cinema.",
+     "professional": "The driver said that he had been blinded by the lights of an oncoming truck.",
+     "speaking": "I think love sometimes blinds people, so they do not see the faults of the person they love.",
+     "writing": "The hope of quick profit can blind investors to obvious risks."
+    },
+    "syn": [
+     "dazzle"
+    ],
+    "ant": [],
+    "col": [
+     "blinded by the sun",
+     "blinded by the light",
+     "temporarily blinded",
+     "blinded by love",
+     "blinded by anger",
+     "blind someone to the truth"
+    ],
+    "grammar": "Transitive verb, very often passive: be blinded by something (blinded by the sun, blinded by anger). For the second meaning the pattern is blind someone to something: success blinded him to the risks.",
+    "mistakes": "Use by for the cause and to for the thing that is not seen: \"He was blinded by pride\"; \"Pride blinded him to his mistakes\", not \"blinded him from his mistakes\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Bright headlights at night blind you for a moment; strong feelings can do the same to your judgment.",
+    "formation": "blind (adjective) → blind (verb), with no change in spelling: to make someone blind.",
+    "affixes": [],
+    "forms": [
+     "blinds",
+     "blinded",
+     "blinding"
+    ]
+   },
+   {
+    "word": "blindly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Without being able to see; also without thinking, checking or asking questions.",
+    "bn": "অন্ধভাবে; না ভেবেচিন্তে",
+    "ipa": "/ˈblaɪndli/",
+    "say": "BLYND-lee",
+    "ex": {
+     "everyday": "The lights went out, and I felt blindly along the wall for the door.",
+     "professional": "We should not blindly copy what other companies do; our customers are different.",
+     "speaking": "I don't blindly trust reviews on the internet, because some of them are written by the sellers.",
+     "writing": "Students should learn to question what they read, not blindly accept it."
+    },
+    "syn": [
+     "unthinkingly",
+     "without question"
+    ],
+    "ant": [
+     "carefully",
+     "thoughtfully"
+    ],
+    "col": [
+     "blindly follow",
+     "blindly accept",
+     "blindly trust",
+     "blindly obey",
+     "blindly copy"
+    ],
+    "grammar": "Adverb. With the meaning \"without thinking\" it usually comes before the verb: blindly follow, blindly accept, blindly trust. In the physical meaning it comes after the verb: he ran blindly into the street.",
+    "mistakes": "\"Blindly follow\" criticizes a person for not thinking; it does not mean \"faithfully\". For praise, say \"She follows the instructions carefully\", not \"She follows the instructions blindly\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "To follow blindly is to walk behind someone with your eyes shut: you never check where you are going.",
+    "formation": "blind (adjective) + -ly → blindly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "blindness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The condition of not being able to see.",
+    "bn": "অন্ধত্ব; দৃষ্টিহীনতা",
+    "ipa": "/ˈblaɪndnəs/",
+    "say": "BLYND-nus",
+    "ex": {
+     "everyday": "The eye doctor explained that the disease can lead to blindness if it is not treated.",
+     "professional": "The clinic runs a program to prevent blindness in older patients.",
+     "speaking": "My aunt has lived with blindness since childhood, and she is one of the most independent people I know.",
+     "writing": "Regular eye tests help doctors to find and treat problems that might otherwise lead to blindness."
+    },
+    "syn": [
+     "sightlessness",
+     "loss of sight"
+    ],
+    "ant": [
+     "sight"
+    ],
+    "col": [
+     "cause blindness",
+     "prevent blindness",
+     "lead to blindness",
+     "partial blindness",
+     "temporary blindness",
+     "color blindness"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Common verbs: cause, prevent, lead to blindness. \"Color blindness\" is the condition of not seeing some colors correctly.",
+    "mistakes": "Use the noun after verbs such as cause and prevent: \"The illness can cause blindness\", not \"The illness can cause blind\". Blind is the adjective; blindness is the condition.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ness turns an adjective into the name of a state: ill → illness, blind → blindness.",
+    "formation": "blind (adjective) + -ness → blindness (noun).",
+    "affixes": [
+     "-ness"
+    ],
+    "forms": []
+   },
+   {
+    "word": "blindfold",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A piece of cloth tied over someone's eyes so that they cannot see.",
+    "bn": "চোখ বাঁধার কাপড়; চোখের পট্টি",
+    "ipa": "/ˈblaɪndfoʊld/",
+    "say": "BLYND-fohld",
+    "ex": {
+     "everyday": "The children took turns wearing a blindfold and trying to find each other in the garden.",
+     "professional": "In the training exercise, one team member wears a blindfold and the others guide her with spoken instructions.",
+     "speaking": "At my birthday party my friends put a blindfold on me and led me into a room full of balloons.",
+     "writing": "Making policy without reliable information is like crossing a busy street in a blindfold."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "wear a blindfold",
+     "put on a blindfold",
+     "tie a blindfold",
+     "take off the blindfold",
+     "remove the blindfold"
+    ],
+    "grammar": "Countable noun: a blindfold, two blindfolds. You wear, put on or take off a blindfold. The same word is also a verb (to blindfold someone), and \"blindfolded\" describes a person whose eyes are covered.",
+    "mistakes": "A blindfold is used to stop someone from seeing, in games and surprises. The soft cover that people wear to sleep on a plane is usually called a sleep mask or an eye mask, not a blindfold.",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "FOLD a cloth, tie it over the eyes, and the person is BLIND for a while: blind + fold.",
+    "formation": "blind (adjective) + fold → blindfold (noun). This is the easy way to remember it; in the word's history the second part was reshaped over time to look like \"fold\".",
+    "affixes": [],
+    "forms": [
+     "blindfolds"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bitter",
+  "base": "bitter",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Bitter is the adjective: with a sharp, unpleasant taste like strong black coffee; also angry and unhappy for a long time because something seemed unfair. Bitterly is the adverb: in an angry, hurt way, or \"extremely\" with cold weather and disappointment. Bitterness is the noun for the taste or the feeling.",
+  "root": {
+   "form": "biter",
+   "origin": "Old English",
+   "meaning": "sharp, cutting; connected with the word \"bite\""
+  },
+  "usage": {
+   "basic": "The fans were very, very disappointed when the match was canceled.",
+   "improved": "The fans were bitterly disappointed when the match was canceled.",
+   "target": "bitterly",
+   "why": "\"Bitterly disappointed\" is a fixed, natural pair. It shows deep disappointment mixed with a feeling that things were unfair, which \"very disappointed\" does not.",
+   "avoid": "Bitterly goes with a small group of negative words: disappointed, cold, complain, regret, cry, divided. It is not a general word for \"very\": \"bitterly happy\" and \"bitterly tired\" are not natural English."
+  },
+  "related": [
+   {
+    "word": "sour",
+    "note": "The sharp taste of lemon or vinegar. Learners often mix up sour and bitter; coffee is bitter, lemon is sour."
+   },
+   {
+    "word": "sweet",
+    "note": "The taste of sugar or honey; the usual opposite of bitter for food and drink."
+   },
+   {
+    "word": "resentful",
+    "note": "Angry because you feel that you were treated unfairly. It is close to the feeling meaning of bitter, but bitter suggests that the feeling has lasted longer."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "better",
+    "note": "The comparative of good. Only the vowel is different: bitter has the short \"i\" of \"sit\", better has the \"e\" of \"bed\"."
+   },
+   {
+    "word": "butter",
+    "note": "The yellow food made from milk. Again only the vowel changes, so listen carefully."
+   }
+  ],
+  "members": [
+   {
+    "word": "bitter",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Having a sharp, unpleasant taste, like strong coffee without sugar; also angry and unhappy for a long time because you feel that you were treated unfairly.",
+    "bn": "তেতো; তিক্ত",
+    "ipa": "/ˈbɪtər/",
+    "say": "BIT-er",
+    "ex": {
+     "everyday": "This medicine is bitter, so I take it with a spoonful of honey.",
+     "professional": "The two partners closed the business after a bitter argument about money.",
+     "speaking": "I love bitter gourd fried with potatoes, although most of my friends hate the taste.",
+     "writing": "Losing a job after many years of loyal service can leave workers bitter and unwilling to trust employers again."
+    },
+    "syn": [
+     "sharp",
+     "resentful",
+     "harsh"
+    ],
+    "ant": [
+     "sweet"
+    ],
+    "col": [
+     "bitter taste",
+     "bitter experience",
+     "bitter argument",
+     "bitter disappointment",
+     "bitter cold",
+     "feel bitter about"
+    ],
+    "grammar": "Adjective. For taste: taste bitter, a bitter taste. For feelings: be or feel bitter about something. It is also used for very cold weather (a bitter wind) and for angry fights (a bitter dispute). The comparative is usually \"more bitter\".",
+    "mistakes": "Bitter and sour are different tastes. Lemons and vinegar are sour; strong coffee, dark chocolate and bitter gourd are bitter. For the feeling, the preposition is about: \"She is still bitter about the decision\", not \"bitter on the decision\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "A bitter taste BITes your tongue: BIT + ter.",
+    "formation": "An old English adjective connected with the word bite: a bitter taste \"bites\" the tongue. Bitterly and bitterness are made from it.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "bitterly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that shows strong anger, sadness or disappointment; also \"extremely\", with cold weather and a few negative feelings.",
+    "bn": "তিক্তভাবে; তীব্রভাবে",
+    "ipa": "/ˈbɪtərli/",
+    "say": "BIT-er-lee",
+    "ex": {
+     "everyday": "It was bitterly cold this morning, so I wore two sweaters.",
+     "professional": "Several employees complained bitterly about the sudden change to their working hours.",
+     "speaking": "I bitterly regret not learning to swim when I was a child.",
+     "writing": "Public opinion remains bitterly divided over the plan to build a new airport near the town."
+    },
+    "syn": [
+     "deeply",
+     "intensely",
+     "resentfully"
+    ],
+    "ant": [],
+    "col": [
+     "bitterly cold",
+     "bitterly disappointed",
+     "complain bitterly",
+     "bitterly regret",
+     "bitterly divided",
+     "cry bitterly"
+    ],
+    "grammar": "Adverb. Before an adjective (bitterly cold, bitterly disappointed) or with a verb (complain bitterly, bitterly regret). It is used only with negative ideas.",
+    "mistakes": "Do not use bitterly for taste. Say \"The tea tastes bitter\", not \"The tea tastes bitterly\": after taste, smell and feel, English uses an adjective.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Bitterly cold weather bites your face; bitterly disappointed people feel the bite inside.",
+    "formation": "bitter (adjective) + -ly → bitterly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "bitterness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A bitter taste; also a feeling of anger and unhappiness that lasts a long time because something seemed unfair.",
+    "bn": "তিক্ততা; তেতো স্বাদ",
+    "ipa": "/ˈbɪtərnəs/",
+    "say": "BIT-er-nus",
+    "ex": {
+     "everyday": "A little sugar takes away the bitterness of the coffee.",
+     "professional": "The manager spoke to each person privately so that the decision would not cause bitterness in the team.",
+     "speaking": "I felt some bitterness when I failed the exam, but later I understood that I hadn't studied enough.",
+     "writing": "Unequal treatment at work creates bitterness, which in turn damages cooperation between colleagues."
+    },
+    "syn": [
+     "resentment",
+     "anger"
+    ],
+    "ant": [
+     "sweetness"
+    ],
+    "col": [
+     "a feeling of bitterness",
+     "a hint of bitterness",
+     "full of bitterness",
+     "without bitterness",
+     "cause bitterness",
+     "bitterness toward someone"
+    ],
+    "grammar": "Uncountable noun. Patterns: bitterness about or over something; bitterness toward a person (British English: towards); speak without bitterness.",
+    "mistakes": "Bitterness is a long, quiet feeling, not a sudden one. For a moment of strong anger say anger or rage: \"He shouted in anger\", not \"He shouted in bitterness\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "bitter + ness: the bitter taste that stays in the mouth, or the bitter feeling that stays in the heart.",
+    "formation": "bitter (adjective) + -ness → bitterness (noun).",
+    "affixes": [
+     "-ness"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "plain",
+  "base": "plain",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Plain is the adjective: simple, with nothing added and no decoration; also clear and easy to understand. Plain is also a noun: a large area of flat land. Plainly is the adverb: clearly, or in a simple way. All three share the old idea of something flat and open, with nothing in the way.",
+  "root": {
+   "form": "planus",
+   "origin": "Latin",
+   "meaning": "flat, level; later also clear and easy to see"
+  },
+  "usage": {
+   "basic": "Please explain the contract in simple words that everyone can understand.",
+   "improved": "Please explain the contract in plain English.",
+   "target": "plain",
+   "why": "\"Plain English\" (or \"plain language\") is the set phrase for clear, simple wording with no difficult or technical terms. It names exactly what you are asking for.",
+   "avoid": "Do not call a person \"plain\" as a neutral description. \"She is rather plain\" means that she is not attractive, and it sounds unkind. If you mean that someone lives or dresses in a simple way, say \"She dresses simply\" or \"He has simple tastes\"."
+  },
+  "related": [
+   {
+    "word": "simple",
+    "note": "Easy, or not complicated. Plain adds the idea that nothing extra has been added: plain rice, a plain white wall."
+   },
+   {
+    "word": "obvious",
+    "note": "Easy to see or understand. \"It is plain that …\" and \"It is obvious that …\" mean almost the same."
+   },
+   {
+    "word": "ordinary",
+    "note": "Normal, not special. An ordinary shirt is not unusual; a plain shirt has no pattern."
+   },
+   {
+    "word": "valley",
+    "note": "Low land between hills or mountains, often with a river. A plain is flat land that stretches a long way in every direction."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "plane",
+    "note": "An aircraft; in mathematics, a flat surface. It sounds exactly the same as plain, so only the spelling tells you which one is meant: a plane ticket, but plain water."
+   },
+   {
+    "word": "plan",
+    "note": "An idea for what you will do in the future. It has a short \"a\" sound and no \"i\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "plain",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Simple, with nothing added and no decoration; also clear and easy to see or understand.",
+    "bn": "সাদামাটা; সাদাসিধে; স্পষ্ট",
+    "ipa": "/pleɪn/",
+    "say": "PLAYN",
+    "ex": {
+     "everyday": "I would like plain rice with the fish, please, not fried rice.",
+     "professional": "The letter explains the new rules in plain language, so that every customer can follow them.",
+     "speaking": "I usually wear plain shirts to work, because bright patterns don't really suit me.",
+     "writing": "It is plain that cheaper public transportation would encourage more people to leave their cars at home."
+    },
+    "syn": [
+     "simple",
+     "clear",
+     "obvious"
+    ],
+    "ant": [
+     "fancy",
+     "patterned",
+     "unclear"
+    ],
+    "col": [
+     "plain English",
+     "plain language",
+     "plain rice",
+     "plain white shirt",
+     "plain paper",
+     "the plain truth"
+    ],
+    "grammar": "Adjective. Before a noun (plain paper, plain yogurt) or after be (the meaning is plain). \"It is plain that + clause\" and \"make it plain that + clause\" mean that something is clear. Comparative plainer, superlative plainest.",
+    "mistakes": "Do not confuse the spelling with plane (an aircraft). The adjective is always plain: \"plain water\", \"in plain words\", not \"plane water\". Also remember that plain food is food with nothing added, not food that tastes bad.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "plAIn has AI in the middle, like rAIn: plain rain water, with nothing added.",
+    "formation": "A basic adjective that came into English through French from Latin planus (flat). The noun plain and the adverb plainly go with it.",
+    "affixes": [],
+    "forms": [
+     "plainer",
+     "plainest"
+    ]
+   },
+   {
+    "word": "plain",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A large area of flat land with few trees.",
+    "bn": "সমভূমি; সমতল ভূমি",
+    "ipa": "/pleɪn/",
+    "say": "PLAYN",
+    "ex": {
+     "everyday": "From the hill we could see the green plain and the river running across it.",
+     "professional": "The farm grows rice on the plain and tea on the hills behind it.",
+     "speaking": "I grew up on a flat plain, so the first time I saw mountains I was amazed.",
+     "writing": "The fertile plains beside great rivers have supported farming communities for thousands of years."
+    },
+    "syn": [
+     "flatland",
+     "grassland"
+    ],
+    "ant": [],
+    "col": [
+     "a flat plain",
+     "a fertile plain",
+     "a coastal plain",
+     "a flood plain",
+     "the open plains",
+     "across the plain"
+    ],
+    "grammar": "Countable noun, often plural for a very large region: the plains. The preposition is on: villages on the plain, cattle on the plains. A flood plain is flat land beside a river that goes under water when the river rises.",
+    "mistakes": "Do not use plain for a small flat place. A flat area for football is a field or a pitch, and an open green place in a town is a park. A plain is very large; it is part of the shape of a country.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A plain is plain land: nothing added, no hills and no mountains, only flat ground.",
+    "formation": "plain (adjective) and plain (noun) have the same spelling and the same Latin source, planus (flat): a plain is flat, open land.",
+    "affixes": [],
+    "forms": [
+     "plains"
+    ]
+   },
+   {
+    "word": "plainly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is clear and easy to see, hear or understand; also in a simple way, without decoration.",
+    "bn": "স্পষ্টভাবে; সাদাসিধেভাবে",
+    "ipa": "/ˈpleɪnli/",
+    "say": "PLAYN-lee",
+    "ex": {
+     "everyday": "I could plainly hear the neighbors talking through the wall.",
+     "professional": "The contract states plainly that payment is due within thirty days.",
+     "speaking": "To put it plainly, I didn't enjoy the film at all, although everyone else loved it.",
+     "writing": "The present system is plainly unfair to families on low incomes and should be reformed."
+    },
+    "syn": [
+     "clearly",
+     "obviously",
+     "simply"
+    ],
+    "ant": [
+     "unclearly",
+     "vaguely"
+    ],
+    "col": [
+     "state plainly",
+     "speak plainly",
+     "to put it plainly",
+     "plainly visible",
+     "plainly wrong",
+     "plainly dressed"
+    ],
+    "grammar": "Adverb. With verbs of speaking and seeing (speak plainly, plainly see), before an adjective to mean \"obviously\" (plainly wrong, plainly unfair), and in \"plainly dressed\" (wearing simple clothes).",
+    "mistakes": "Spelling: plain + -ly = plainly, not \"planely\". \"Speak plainly\" means to say something directly and honestly; when you only mean that a voice is easy to hear, say \"speak clearly\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "plain + ly. What is plainly true lies flat and open in front of you, like a plain: nothing hides it.",
+    "formation": "plain (adjective) + -ly → plainly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "sore",
+  "base": "sore",
+  "lists": [
+   "essential",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Sore is the adjective: painful, especially when touched or used, because of an injury, an infection or too much exercise. Soreness is the noun for that pain. Sorely is the adverb, but its meaning has moved away from pain: today it means \"very much\" or \"badly\" in phrases such as \"sorely missed\" and \"sorely needed\".",
+  "root": {
+   "form": "sār",
+   "origin": "Old English",
+   "meaning": "painful; pain. In older English \"sore\" could also mean \"severely, very much\", and sorely keeps that meaning."
+  },
+  "usage": {
+   "basic": "My legs hurt a little because I ran for a long time yesterday.",
+   "improved": "My legs are sore after yesterday's long run.",
+   "target": "sore",
+   "why": "\"Sore\" is the exact word for the dull pain in a muscle or a part of the body that has been used too much, injured or infected. It is more precise than \"hurt a little\".",
+   "avoid": "Do not use \"sore\" for every kind of pain. A pain inside the head or the stomach is an ache: say \"I have a headache\" or \"My stomach hurts\", not \"My head is sore\" for an ordinary headache. In informal American English \"sore\" can also mean annoyed (\"Don't get sore\"); that use is not suitable for formal writing."
+  },
+  "related": [
+   {
+    "word": "painful",
+    "note": "Causing pain of any kind, in the body or in the mind. Sore is narrower: a part of the body that hurts when you touch or use it."
+   },
+   {
+    "word": "ache",
+    "note": "A steady, dull pain, or to feel that pain: a headache, my back aches."
+   },
+   {
+    "word": "tender",
+    "note": "Painful when touched: the skin around the cut is still tender."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "soar",
+    "note": "To fly high in the air, or to rise very quickly: prices soared. It sounds the same as sore, so check the spelling."
+   },
+   {
+    "word": "sour",
+    "note": "Having a sharp taste like lemon. The spelling is close, but it rhymes with \"hour\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "sore",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Painful, especially when touched or used, because of an injury, an infection or too much exercise.",
+    "bn": "ব্যথাযুক্ত; ব্যথা করছে এমন",
+    "ipa": "/sɔːr/",
+    "say": "SOR",
+    "ex": {
+     "everyday": "I have a sore throat, so I am drinking warm water with ginger.",
+     "professional": "Several workers reported sore backs after lifting heavy boxes all day.",
+     "speaking": "After my first day at the gym, my arms were so sore that I could hardly lift my bag.",
+     "writing": "Office workers who sit for many hours without a break often develop sore necks and shoulders."
+    },
+    "syn": [
+     "painful",
+     "aching",
+     "tender"
+    ],
+    "ant": [],
+    "col": [
+     "sore throat",
+     "sore muscles",
+     "sore feet",
+     "sore back",
+     "feel sore",
+     "a sore point"
+    ],
+    "grammar": "Adjective. Before a noun (a sore throat, sore feet) or after be and feel (my legs are sore). \"A sore point\" is a subject that makes someone upset when it is mentioned. As a noun, a sore is a painful, infected place on the skin.",
+    "mistakes": "Say \"I have a sore throat\", with the article a, not \"I have sore throat\". Do not write \"soar throat\": soar means to fly high.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "After you SOAR over the bar in the high jump, your legs are SORE. Same sound, different spelling: the one that ends in -ore is the pain.",
+    "formation": "An old English word that first meant pain. Soreness adds -ness; sorely adds -ly but now has a different meaning.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "soreness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Pain in a part of the body, especially when it is touched or used.",
+    "bn": "ব্যথা; টাটানি",
+    "ipa": "/ˈsɔːrnəs/",
+    "say": "SOR-nus",
+    "ex": {
+     "everyday": "The soreness in my shoulder went away after two days of rest.",
+     "professional": "Patients may notice some soreness in the arm for a day or two after the injection.",
+     "speaking": "I always feel some soreness in my legs the day after a long hike, but I actually quite like it.",
+     "writing": "Many coaches advise gentle stretching after exercise in the hope of reducing muscle soreness."
+    },
+    "syn": [
+     "pain",
+     "ache",
+     "tenderness"
+    ],
+    "ant": [],
+    "col": [
+     "muscle soreness",
+     "soreness in the throat",
+     "some soreness",
+     "slight soreness",
+     "reduce soreness",
+     "relieve soreness"
+    ],
+    "grammar": "Uncountable noun. The usual pattern is soreness in + a part of the body: soreness in the lower back. Common verbs: feel, cause, reduce, relieve soreness.",
+    "mistakes": "The usual preposition for the place is in: \"soreness in my knee\", not \"soreness on my knee\". In ordinary conversation the adjective is often more natural: \"My knee is sore\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "sore + ness: the feeling that stays in your muscles the day after hard exercise.",
+    "formation": "sore (adjective) + -ness → soreness (noun).",
+    "affixes": [
+     "-ness"
+    ],
+    "forms": []
+   },
+   {
+    "word": "sorely",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Very much; badly. It is used with a small group of words such as missed, needed, tempted and lacking, and today it does not mean \"painfully\".",
+    "bn": "ভীষণভাবে; খুব বেশি",
+    "ipa": "/ˈsɔːrli/",
+    "say": "SOR-lee",
+    "ex": {
+     "everyday": "Our old teacher has retired, and she will be sorely missed by the whole school.",
+     "professional": "The hospital sorely needs more nurses for the night shift.",
+     "speaking": "I was sorely tempted to buy the new phone, but in the end I decided to save the money.",
+     "writing": "Reliable public transportation is sorely lacking in many fast-growing cities."
+    },
+    "syn": [
+     "greatly",
+     "badly",
+     "very much"
+    ],
+    "ant": [],
+    "col": [
+     "sorely missed",
+     "sorely needed",
+     "sorely tempted",
+     "sorely lacking",
+     "sorely tested",
+     "sorely disappointed"
+    ],
+    "grammar": "Adverb, rather formal. Almost always before a past participle or adjective (sorely missed, sorely needed, sorely tempted) or before the verb need (sorely needs). It is not used with positive ideas: not \"sorely happy\".",
+    "mistakes": "Sorely does not describe physical pain. \"My legs hurt sorely\" is not natural modern English; say \"My legs are very sore\". Keep sorely for strong need, loss or temptation: \"His advice will be sorely missed\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "When a person is sorely missed, their absence hurts like a sore place. That is the bridge between the old meaning (pain) and the new one (very much).",
+    "formation": "sore (adjective) + -ly → sorely (adverb). The form is regular, but the meaning has changed: sorely now means \"very much\", not \"in a sore way\".",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "wash",
+  "base": "wash",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Wash (verb) is the action: to make something clean with water and usually soap. A wash (noun) is one act of washing. Washable describes something that can be washed without being damaged. Unwashed describes something that has not been washed and is still dirty.",
+  "usage": {
+   "basic": "You can clean this jacket with water in a machine and it will not be damaged.",
+   "improved": "This jacket is machine washable.",
+   "target": "washable",
+   "why": "\"Washable\" says in one word that a thing can be washed safely. \"Machine washable\" is the exact phrase printed on clothes labels.",
+   "avoid": "Do not use \"wash\" for every kind of cleaning. You brush your teeth, sweep or mop the floor and wipe a table. \"I wash my teeth\" sounds wrong; say \"I brush my teeth\"."
+  },
+  "related": [
+   {
+    "word": "clean",
+    "note": "The general word: to remove dirt in any way. Washing is cleaning with water."
+   },
+   {
+    "word": "rinse",
+    "note": "To pour clean water over something, usually to remove soap. First you wash the plate, then you rinse it."
+   },
+   {
+    "word": "laundry",
+    "note": "Clothes and sheets that need washing or have just been washed. Americans \"do the laundry\"; British speakers also \"do the washing\"."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "watch",
+    "note": "To look at something for a time, or a small clock on your wrist. Watch ends with the sound \"ch\"; wash ends with \"sh\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "wash",
+    "pos": "verb",
+    "role": "base",
+    "def": "To make something clean using water, and usually soap.",
+    "bn": "ধোয়া; ধুয়ে পরিষ্কার করা",
+    "ipa": "/wɑːʃ/",
+    "say": "WOSH",
+    "ex": {
+     "everyday": "Please wash your hands before you sit down to eat.",
+     "professional": "Kitchen staff must wash their hands every time they enter the food area.",
+     "speaking": "I usually wash my clothes on Friday morning, because that is the only time I am free.",
+     "writing": "Children should be taught to wash their hands with soap from an early age."
+    },
+    "syn": [
+     "clean",
+     "rinse"
+    ],
+    "ant": [
+     "dirty"
+    ],
+    "col": [
+     "wash your hands",
+     "wash the dishes",
+     "wash clothes",
+     "wash your hair",
+     "wash the car",
+     "wash up"
+    ],
+    "grammar": "Verb, usually with an object: wash the car, wash your face. Without an object it means to wash yourself: \"He washed and got dressed.\" The -ing form is used as a noun in British English: \"do the washing\" means to wash the clothes (American English: \"do the laundry\"). A washing machine is the machine that washes clothes. \"Wash up\" means to wash the dishes in British English, and to wash your hands and face in American English.",
+    "mistakes": "Use \"with\" for soap and water: \"Wash your hands with soap\", not \"Wash your hands by soap\". For plates and cups after a meal, the usual phrases are \"wash the dishes\" or \"do the dishes\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "WAsh and WAter begin with the same two letters, and you cannot wash without water.",
+    "formation": "Base word: a very old English verb. The noun wash has the same form.",
+    "affixes": [],
+    "forms": [
+     "washes",
+     "washed",
+     "washing"
+    ]
+   },
+   {
+    "word": "wash",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An act of cleaning something or someone with water.",
+    "bn": "ধোয়া; ধোলাই",
+    "ipa": "/wɑːʃ/",
+    "say": "WOSH",
+    "ex": {
+     "everyday": "The car is covered in mud; it needs a good wash.",
+     "professional": "The supplier promises that the uniforms will keep their color after many washes.",
+     "speaking": "I cannot wear my favorite shirt today, because it is in the wash.",
+     "writing": "Clothes that lose their shape after a single wash are a waste of money and materials."
+    },
+    "syn": [
+     "clean",
+     "rinse"
+    ],
+    "ant": [],
+    "col": [
+     "a good wash",
+     "a quick wash",
+     "in the wash",
+     "give something a wash",
+     "a car wash",
+     "after one wash"
+    ],
+    "grammar": "Countable noun, usually singular: give the car a wash, need a wash. \"In the wash\" means being washed or waiting to be washed: \"Your socks are in the wash.\" A car wash is a place where cars are washed.",
+    "mistakes": "Use \"give\" with this noun, not \"make\" or \"do\": say \"I gave the floor a wash\", not \"I made a wash of the floor\". In most cases the verb is simpler: \"I washed the floor.\"",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "Think of a car wash: the car goes in dirty, gets a wash and comes out clean.",
+    "formation": "wash (verb) → wash (noun), with no change in form.",
+    "affixes": [],
+    "forms": [
+     "washes"
+    ]
+   },
+   {
+    "word": "washable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Able to be washed with water without being damaged.",
+    "bn": "ধোয়া যায় এমন; ধোয়ার উপযোগী",
+    "ipa": "/ˈwɑːʃəbəl/",
+    "say": "WOSH-uh-bul",
+    "ex": {
+     "everyday": "We bought a sofa with washable covers because of the children.",
+     "professional": "All the lab coats we supply are made of washable cotton.",
+     "speaking": "When I buy clothes, I check that they are machine washable, because I have no time to wash things by hand.",
+     "writing": "Washable cloth bags are a practical alternative to plastic bags that are thrown away after one use."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "machine washable",
+     "washable covers",
+     "washable fabric",
+     "washable paint",
+     "fully washable",
+     "washable ink"
+    ],
+    "grammar": "Adjective, before a noun (a washable cover) or after \"be\" (the cover is washable). \"Machine washable\" means safe to wash in a washing machine. The opposite idea on a label is \"dry clean only\" or \"hand wash only\".",
+    "mistakes": "Do not confuse washable with washed. A washable shirt can be washed safely; a washed shirt has already been washed and is clean now.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "wash + able = able to be washed. The same pattern gives readable (able to be read) and drinkable (safe to drink).",
+    "formation": "wash (verb) + -able → washable (adjective).",
+    "affixes": [
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unwashed",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not washed; still dirty.",
+    "bn": "না-ধোয়া; অধৌত",
+    "ipa": "/ʌnˈwɑːʃt/",
+    "say": "un-WOSHT",
+    "ex": {
+     "everyday": "There was a pile of unwashed dishes in the sink when I came home.",
+     "professional": "Unwashed vegetables must be stored away from cooked food in the kitchen.",
+     "speaking": "I hate leaving unwashed cups on my desk, so I clean them before I go home.",
+     "writing": "Eating unwashed fruit may expose people to dirt and harmful germs."
+    },
+    "syn": [
+     "dirty",
+     "unclean"
+    ],
+    "ant": [
+     "washed",
+     "clean"
+    ],
+    "col": [
+     "unwashed dishes",
+     "unwashed clothes",
+     "unwashed hands",
+     "unwashed fruit",
+     "unwashed hair"
+    ],
+    "grammar": "Adjective, mostly before a noun: unwashed plates. It can also come after \"be\" or \"leave\": \"The cups were left unwashed.\" There is no verb \"unwash\".",
+    "mistakes": "Before a noun, say \"unwashed dishes\", not \"not washed dishes\". After a verb both are possible: \"The dishes are unwashed\" or \"The dishes are not washed\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "un- means \"not\": unwashed = not washed, just as unopened = not opened.",
+    "formation": "un- (not) + washed (the past participle of wash) → unwashed (adjective).",
+    "affixes": [
+     "un-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,687 @@
+[
+  {
+    "id": "robot",
+    "base": "robot",
+    "lists": ["technology", "science", "ielts", "oxford3000"],
+    "topics": ["technology", "employment", "science", "society"],
+    "level": "B1",
+    "priority": 2,
+    "relation": "A robot is a machine that can do tasks by itself. Robotic is the adjective: connected with robots, or stiff like a robot. Robotics is the science and technology of designing and building robots.",
+    "root": { "form": "robota", "origin": "Czech (first used in a 1920 play by Karel Čapek)", "meaning": "forced labor, hard work" },
+    "usage": {
+      "basic": "Many factories now use machines that move and work by themselves instead of people.",
+      "improved": "Many factories now use robots instead of people.",
+      "target": "robots",
+      "why": "\"Robots\" names the exact kind of machine: one that can carry out a series of actions automatically. It removes a long description and is the word used in every discussion of technology and jobs.",
+      "avoid": "Do not call every machine a robot. A washing machine or a cash machine is just a \"machine\". Use \"robot\" when the machine senses, moves and carries out tasks with some independence."
+    },
+    "related": [
+      { "word": "automation", "note": "The use of machines and computers to do work without people. Robots are one tool of automation." },
+      { "word": "artificial intelligence", "note": "Computer systems that can learn and make decisions. A robot is the body; AI can be its brain." },
+      { "word": "machine", "note": "The general word. Every robot is a machine, but most machines are not robots." }
+    ],
+    "lookalikes": [
+      { "word": "robust", "note": "Strong and not easily damaged (a robust system). It starts with the same three letters but has no connection with robots." },
+      { "word": "bot", "note": "A short form of robot, but used only for a computer program that works automatically on the internet (a chat bot), not for a physical machine." }
+    ],
+    "members": [
+      {
+        "word": "robot",
+        "pos": "noun",
+        "role": "base",
+        "def": "A machine that can do tasks automatically, especially work that people would otherwise do.",
+        "bn": "রোবট, যন্ত্রমানব",
+        "ipa": "/ˈroʊbɑːt/",
+        "say": "ROH-bot",
+        "ex": {
+          "everyday": "We bought a small robot that vacuums the floor by itself.",
+          "professional": "The warehouse uses robots to move heavy boxes at night.",
+          "speaking": "I would love to have a robot that could do all my ironing.",
+          "writing": "Robots are replacing human workers in many factories, which raises concerns about unemployment."
+        },
+        "syn": ["machine", "automaton"],
+        "ant": [],
+        "col": ["industrial robot", "robot arm", "surgical robot", "build a robot", "robot vacuum", "humanoid robot"],
+        "grammar": "Countable noun. Can stand before another noun: a robot arm. Also used for a person who works or speaks without any feeling: \"He answered like a robot.\"",
+        "mistakes": "The stress is on the first syllable: ROH-bot, not roh-BOT. Do not use \"robot\" as an uncountable noun: \"a lot of robots\", not \"a lot of robot\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "ROBOT comes from a word meaning \"hard work\" — a robot does the hard work for you.",
+        "formation": "Borrowed from Czech robota (forced labor). The base noun of the family.",
+        "affixes": [],
+        "forms": ["robots"]
+      },
+      {
+        "word": "robotic",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with robots or done by robots; also, moving or speaking stiffly, like a robot.",
+        "bn": "রোবট-সংক্রান্ত; রোবটের মতো যান্ত্রিক",
+        "ipa": "/roʊˈbɑːtɪk/",
+        "say": "roh-BOT-ik",
+        "ex": {
+          "everyday": "The voice on the phone sounded flat and robotic.",
+          "professional": "The surgeon used a robotic arm to make a very small cut.",
+          "speaking": "I once visited a car factory, and the robotic machines there were amazing to watch.",
+          "writing": "Robotic systems can perform repetitive tasks with greater accuracy than human workers."
+        },
+        "syn": ["automated", "mechanical"],
+        "ant": ["human", "natural", "manual"],
+        "col": ["robotic arm", "robotic surgery", "robotic system", "robotic voice", "robotic technology"],
+        "grammar": "Adjective. Before a noun for technology (robotic surgery). After be / sound for people (He sounds robotic) — this use is negative.",
+        "mistakes": "The stress moves: ROH-bot but roh-BOT-ik. Do not say \"robot surgery\" in formal writing — use \"robotic surgery\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "robot + ic, like hero → heroic. The stress steps forward onto BOT.",
+        "formation": "robot (noun) + -ic (adjective ending) → robotic.",
+        "affixes": ["-ic"],
+        "forms": []
+      },
+      {
+        "word": "robotics",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The science and technology of designing, building and using robots.",
+        "bn": "রোবটবিজ্ঞান, রোবট প্রযুক্তি",
+        "ipa": "/roʊˈbɑːtɪks/",
+        "say": "roh-BOT-iks",
+        "ex": {
+          "everyday": "My son joined the robotics club at school.",
+          "professional": "The company invests heavily in robotics and artificial intelligence.",
+          "speaking": "I think robotics is one of the most exciting fields for young people today.",
+          "writing": "Advances in robotics are likely to transform health care, manufacturing and transport."
+        },
+        "syn": [],
+        "ant": [],
+        "col": ["robotics engineer", "robotics industry", "robotics club", "advances in robotics", "robotics company"],
+        "grammar": "Uncountable noun ending in -s; it takes a singular verb: \"Robotics IS a growing field.\" Often used before another noun: a robotics lab.",
+        "mistakes": "Do not say \"Robotics are\" or \"a robotic\" for the field. Say \"Robotics is...\". Robotics is the science; robots are the machines.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Sciences end in -ics: physics, genetics, robotics.",
+        "formation": "robotic (adjective) + -s → robotics, following the -ics pattern for names of sciences.",
+        "affixes": ["-ics"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "measure",
+    "base": "measure",
+    "lists": ["ielts", "science", "business", "oxford3000"],
+    "topics": ["science", "government", "healthcare", "economy"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Measure (verb) is the action of finding a size or amount. A measure (noun) is an official action taken to solve a problem. A measurement is the number you get when you measure. Measurable means it can be measured. Immeasurable means it is too great to be measured.",
+    "root": { "form": "metiri → mensura", "origin": "Latin", "meaning": "to measure; a measuring" },
+    "usage": {
+      "basic": "The government must do stronger things to cut pollution.",
+      "improved": "The government must take stronger measures to cut pollution.",
+      "target": "measures",
+      "why": "\"Take measures\" is the standard formal phrase for official action against a problem. \"Do things\" is vague and childish; \"take measures\" is what a Band 7+ essay says.",
+      "avoid": "Do not use \"take measures\" for small personal actions. \"I took measures to buy milk\" sounds absurd — say \"I made sure I bought milk\". And do not write \"safety measurements\" when you mean actions: the word is \"measures\"."
+    },
+    "related": [
+      { "word": "assess", "note": "To judge the quality, value or size of something. You measure with numbers; you assess with judgment." },
+      { "word": "weigh", "note": "To find how heavy something is. In English you weigh yourself; you do not \"measure your weight\"." },
+      { "word": "step", "note": "A less formal synonym of the noun measure: \"take steps to reduce costs\"." }
+    ],
+    "lookalikes": [
+      { "word": "measles", "note": "An infectious disease that causes red spots on the skin. It looks similar on the page but has no connection with measuring." }
+    ],
+    "members": [
+      {
+        "word": "measure",
+        "pos": "verb",
+        "role": "base",
+        "def": "To find the size, amount or level of something, usually with a tool or a standard.",
+        "bn": "মাপা, পরিমাপ করা",
+        "ipa": "/ˈmɛʒər/",
+        "say": "MEZH-er",
+        "ex": {
+          "everyday": "Can you measure the window before we buy curtains?",
+          "professional": "The nurse measures each patient's blood pressure every four hours.",
+          "speaking": "I do not think one exam can measure a student's real ability.",
+          "writing": "It is difficult to measure the success of a school by test results alone."
+        },
+        "syn": ["calculate", "assess", "gauge"],
+        "ant": ["estimate", "guess"],
+        "col": ["measure the length", "measure blood pressure", "measure success", "measure accurately", "measure progress", "measure the impact"],
+        "grammar": "Transitive: measure + noun. Also a linking use for size: \"The room measures four meters by five\" (never passive or continuous in this meaning).",
+        "mistakes": "Do not say \"I measured my weight\". Say \"I weighed myself\". The s is said \"zh\", as in \"pleasure\": MEZH-er, not \"mee-zure\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Rhymes with pleasure and treasure: MEAsure. A tape MEAsure tells you how many MEters.",
+        "formation": "From Latin mensura through Old French. The base verb of the family.",
+        "affixes": [],
+        "forms": ["measures", "measured", "measuring"]
+      },
+      {
+        "word": "measure",
+        "pos": "noun",
+        "role": "derived",
+        "def": "An official action that is taken to deal with a problem; also, a sign or amount of something.",
+        "bn": "ব্যবস্থা, পদক্ষেপ; মাপকাঠি",
+        "ipa": "/ˈmɛʒər/",
+        "say": "MEZH-er",
+        "ex": {
+          "everyday": "As a safety measure, we always lock the gate at night.",
+          "professional": "The hospital introduced strict measures to control infection.",
+          "speaking": "I think the government should take stronger measures against air pollution in my city.",
+          "writing": "Tougher measures are needed to reduce traffic congestion in major cities."
+        },
+        "syn": ["step", "action", "method"],
+        "ant": [],
+        "col": ["take measures", "safety measures", "preventive measures", "introduce measures", "a temporary measure", "a measure of success"],
+        "grammar": "Countable noun, usually plural. Patterns: take measures TO do something; measures AGAINST a problem. \"A measure OF something\" = a sign or a certain amount of it.",
+        "mistakes": "Do not say \"do measures\" or \"make measures\". The verb is TAKE: \"take measures\". And measures are actions — numbers are \"measurements\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Learn one chunk for every problem essay: \"The government should take measures to...\".",
+        "formation": "The same form as the verb, used as a noun.",
+        "affixes": [],
+        "forms": ["measures"]
+      },
+      {
+        "word": "measurement",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of measuring something, or the size or amount that you find when you measure it.",
+        "bn": "পরিমাপ, মাপ",
+        "ipa": "/ˈmɛʒərmənt/",
+        "say": "MEZH-er-munt",
+        "ex": {
+          "everyday": "The tailor took my measurements for a new suit.",
+          "professional": "Accurate measurement of the dose is essential for patient safety.",
+          "speaking": "I wrote down the measurements of my room before I ordered the desk.",
+          "writing": "Reliable measurement of air quality allows cities to respond quickly to pollution."
+        },
+        "syn": ["size", "dimension", "calculation"],
+        "ant": [],
+        "col": ["take measurements", "accurate measurement", "precise measurements", "unit of measurement", "measurement error", "measurement of blood pressure"],
+        "grammar": "Countable for the numbers you get (take three measurements). Uncountable for the act of measuring (the measurement OF time).",
+        "mistakes": "Do not write \"safety measurements\" for actions. Actions are \"measures\"; \"measurements\" are sizes and numbers. Verb: TAKE a measurement.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "-ment = the result: pay → payment, measure → measurement (the number you write down).",
+        "formation": "measure (verb) + -ment (noun ending) → measurement. Keep the e.",
+        "affixes": ["-ment"],
+        "forms": ["measurements"]
+      },
+      {
+        "word": "measurable",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Able to be measured; also, large enough to be noticed.",
+        "bn": "পরিমাপযোগ্য",
+        "ipa": "/ˈmɛʒərəbəl/",
+        "say": "MEZH-er-uh-bul",
+        "ex": {
+          "everyday": "There has been a measurable improvement in my running time.",
+          "professional": "Each team must set clear, measurable goals for the quarter.",
+          "speaking": "I like to set measurable targets, such as learning ten new words a day.",
+          "writing": "Public policies should be judged by measurable results rather than by good intentions."
+        },
+        "syn": ["quantifiable", "noticeable", "significant"],
+        "ant": ["immeasurable", "unmeasurable"],
+        "col": ["measurable goals", "measurable results", "measurable improvement", "measurable difference", "measurable outcomes", "measurable effect"],
+        "grammar": "Adjective. Before a noun (measurable progress) or after be (The effect is measurable).",
+        "mistakes": "Spelling: drop the e of measure before -able: measurable, not \"measureable\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "The M in SMART goals stands for Measurable: Specific, Measurable, Achievable...",
+        "formation": "measure (verb) + -able (can be done) → measurable. The final e is dropped.",
+        "affixes": ["-able"],
+        "forms": []
+      },
+      {
+        "word": "immeasurable",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Too large or too great to be measured.",
+        "bn": "অপরিমেয়, অপরিসীম",
+        "ipa": "/ɪˈmɛʒərəbəl/",
+        "say": "ih-MEZH-er-uh-bul",
+        "ex": {
+          "everyday": "A good teacher can make an immeasurable difference to a child's life.",
+          "professional": "The loss of experienced nurses has done immeasurable damage to the service.",
+          "speaking": "My grandmother had an immeasurable influence on the person I am today.",
+          "writing": "The destruction of rainforests causes immeasurable harm to the planet's wildlife."
+        },
+        "syn": ["enormous", "immense", "incalculable"],
+        "ant": ["measurable", "limited", "slight"],
+        "col": ["immeasurable damage", "immeasurable harm", "immeasurable value", "immeasurable benefit", "immeasurable contribution"],
+        "grammar": "Formal adjective, mostly before abstract nouns (harm, value, joy, damage). The adverb is immeasurably: \"Life has improved immeasurably.\"",
+        "mistakes": "Double m: im + measurable = immeasurable. Do not use it for things that are simply big: \"an immeasurable house\" is wrong — say \"a huge house\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "im- = not (as in impossible). Not measurable → so great that no ruler is long enough.",
+        "formation": "im- (not; the form of in- used before m) + measurable → immeasurable.",
+        "affixes": ["im-", "-able"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "calculate",
+    "base": "calculate",
+    "lists": ["ielts", "science", "business", "technology", "oxford3000"],
+    "topics": ["science", "economy", "technology", "education"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Calculate is the action of finding an answer with numbers. A calculation is the process or its result. A calculator is the device that does it for you. Calculated describes an action that was planned carefully in advance (a calculated risk).",
+    "root": { "form": "calculus", "origin": "Latin", "meaning": "a small stone used for counting" },
+    "usage": {
+      "basic": "We need to work out with numbers how much the project will cost.",
+      "improved": "We need to calculate the cost of the project.",
+      "target": "calculate",
+      "why": "\"Calculate\" says clearly that you will use mathematics to reach an exact figure. It is more precise than \"work out\" and more suitable for reports and essays.",
+      "avoid": "Do not use \"calculate\" for counting things one by one or for a rough guess. Say \"count the people in the room\" and \"estimate the number of visitors\"."
+    },
+    "related": [
+      { "word": "count", "note": "To find how many there are by saying one, two, three. Calculate needs adding, multiplying or other mathematics." },
+      { "word": "estimate", "note": "To judge an amount roughly, without exact numbers. Calculate aims at an exact answer." },
+      { "word": "compute", "note": "A more technical synonym, used mainly for calculations done by computers." }
+    ],
+    "lookalikes": [
+      { "word": "calculus", "note": "An advanced branch of mathematics; in medicine and dentistry, a hard deposit such as a kidney stone or tartar on teeth. The root word, but not used as a member of this family in everyday English." },
+      { "word": "calculating", "note": "As an adjective for a person it is negative: clever at planning things for selfish reasons. Do not use it as a compliment." }
+    ],
+    "members": [
+      {
+        "word": "calculate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To find a number or an amount by using mathematics.",
+        "bn": "হিসাব করা, গণনা করা",
+        "ipa": "/ˈkælkjəleɪt/",
+        "say": "KAL-kyuh-layt",
+        "ex": {
+          "everyday": "I calculated how much the trip would cost for four people.",
+          "professional": "The nurse calculates the dose according to the child's weight.",
+          "speaking": "Before I buy anything expensive, I calculate how many hours I would have to work to pay for it.",
+          "writing": "It is difficult to calculate the true cost of air pollution to society."
+        },
+        "syn": ["work out", "compute", "figure out"],
+        "ant": ["guess", "estimate"],
+        "col": ["calculate the cost", "calculate the dose", "calculate the total", "calculate the risk", "calculate how much", "calculate accurately"],
+        "grammar": "Transitive verb: calculate + noun, or calculate + how much / how many / that.... Passive patterns: be calculated FROM the data, be calculated AT ten percent.",
+        "mistakes": "Do not say \"calculate about the cost\". Say \"calculate the cost\". And do not use it for simple counting: \"count the chairs\", not \"calculate the chairs\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "The Romans counted with small stones called calculi. Think of moving stones to find the total.",
+        "formation": "From Latin calculus (counting stone) + -ate (verb ending).",
+        "affixes": ["-ate"],
+        "forms": ["calculates", "calculated", "calculating"]
+      },
+      {
+        "word": "calculation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of using mathematics to find a number, or the answer you get.",
+        "bn": "হিসাব, গণনা",
+        "ipa": "/ˌkælkjəˈleɪʃən/",
+        "say": "kal-kyuh-LAY-shun",
+        "ex": {
+          "everyday": "By my calculations, we should arrive at about six.",
+          "professional": "A small error in the calculation led to the wrong dose.",
+          "speaking": "I did a quick calculation and realized I could not afford the apartment.",
+          "writing": "According to official calculations, the city's population will double within thirty years."
+        },
+        "syn": ["sum", "computation", "estimate"],
+        "ant": [],
+        "col": ["do a calculation", "make a calculation", "a rough calculation", "by my calculations", "an error in the calculation", "according to calculations"],
+        "grammar": "Countable (do a calculation) or uncountable (skill in calculation). Verbs: do / make / perform a calculation.",
+        "mistakes": "Do not say \"calculate a calculation\". Say \"do a calculation\". The stress moves to LAY: kal-kyuh-LAY-shun.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "educate → education, calculate → calculation: drop the e, add -ion.",
+        "formation": "calculate (verb) + -ion (noun ending) → calculation. The final e is dropped.",
+        "affixes": ["-ate", "-ion"],
+        "forms": ["calculations"]
+      },
+      {
+        "word": "calculator",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A small electronic device, or a program, that does mathematics for you.",
+        "bn": "ক্যালকুলেটর, গণনাযন্ত্র",
+        "ipa": "/ˈkælkjəleɪtər/",
+        "say": "KAL-kyuh-lay-ter",
+        "ex": {
+          "everyday": "I used the calculator on my phone to split the bill.",
+          "professional": "The website has an online calculator for monthly loan payments.",
+          "speaking": "I am so used to a calculator that I have almost forgotten how to do sums in my head.",
+          "writing": "Some educators argue that calculators should not be allowed in primary schools, so that children learn basic arithmetic."
+        },
+        "syn": [],
+        "ant": [],
+        "col": ["use a calculator", "pocket calculator", "online calculator", "scientific calculator", "calculator app"],
+        "grammar": "Countable noun. Prepositions: do it ON a calculator, work it out WITH a calculator.",
+        "mistakes": "Spelling: the ending is -or, not -er: calculator, not \"calculater\".",
+        "cefr": "B1",
+        "freq": "medium",
+        "memory": "Machines often end in -or: calculator, elevator, generator.",
+        "formation": "calculate (verb) + -or (a thing or person that does the action) → calculator. The final e is dropped.",
+        "affixes": ["-ate", "-or"],
+        "forms": ["calculators"]
+      },
+      {
+        "word": "calculated",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Planned carefully in advance, with the risks and results already thought about.",
+        "bn": "ভেবেচিন্তে নেওয়া, সুপরিকল্পিত",
+        "ipa": "/ˈkælkjəleɪtɪd/",
+        "say": "KAL-kyuh-lay-tid",
+        "ex": {
+          "everyday": "Leaving his job to open a café was a calculated risk.",
+          "professional": "Buying the smaller company was a calculated move to enter the Asian market.",
+          "speaking": "Moving abroad was a calculated risk for me, but it has really paid off.",
+          "writing": "Such attacks are rarely sudden; they are calculated attempts to spread fear among the public."
+        },
+        "syn": ["deliberate", "planned", "intentional"],
+        "ant": ["accidental", "spontaneous", "careless"],
+        "col": ["a calculated risk", "a calculated move", "a calculated decision", "a calculated attempt", "cold and calculated"],
+        "grammar": "Adjective used before a noun. \"A calculated risk\" is positive (a sensible risk). With words like attack, insult or lie it is negative (done on purpose).",
+        "mistakes": "Do not confuse \"a calculated person\" (wrong) with \"a calculating person\" (someone who plans selfishly). Calculated describes actions, not people.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "A calculated risk = you did the math first, then you jumped.",
+        "formation": "calculate (verb) + -ed → calculated (past participle used as an adjective).",
+        "affixes": ["-ate", "-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "detect",
+    "base": "detect",
+    "lists": ["awl", "science", "healthcare", "technology", "ielts", "oxford5000"],
+    "topics": ["healthcare", "science", "technology", "crime"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Detect is the action: to discover something that is hard to notice. Detection is the act of discovering it. A detector is a device that does this. A detective is a person who finds out who committed a crime. Undetected describes something that nobody has noticed.",
+    "root": { "form": "de- + tegere", "origin": "Latin", "meaning": "to take the cover off, to uncover" },
+    "usage": {
+      "basic": "This machine can find very small amounts of gas in the air that nobody can smell.",
+      "improved": "This sensor can detect very small amounts of gas in the air.",
+      "target": "detect",
+      "why": "\"Detect\" means to discover something hidden or very hard to notice, usually with special equipment or skill. That whole idea is inside the verb, so the sentence becomes shorter and more exact.",
+      "avoid": "Do not use \"detect\" for things that are easy to see. \"I detected my friend at the bus stop\" is wrong — say \"I saw\" or \"I noticed my friend\"."
+    },
+    "related": [
+      { "word": "discover", "note": "To find something for the first time. More general; detect stresses that the thing was hidden or faint." },
+      { "word": "notice", "note": "To become aware of something with your senses. Everyday and effortless; detect suggests skill or equipment." },
+      { "word": "identify", "note": "To say exactly what or who something is. First you detect that something is there; then you identify it." }
+    ],
+    "lookalikes": [
+      { "word": "defect", "note": "A fault in something (a defect in the engine). One letter different from detect — read carefully." },
+      { "word": "protect", "note": "To keep something safe. It shares the root -tect (cover): protect = cover in front; detect = uncover." }
+    ],
+    "members": [
+      {
+        "word": "detect",
+        "pos": "verb",
+        "role": "base",
+        "def": "To notice or discover something that is difficult to see, hear, smell or find.",
+        "bn": "শনাক্ত করা, টের পাওয়া",
+        "ipa": "/dɪˈtɛkt/",
+        "say": "dih-TEKT",
+        "ex": {
+          "everyday": "I detected a strange smell in the kitchen.",
+          "professional": "The scan can detect tumors at a very early stage.",
+          "speaking": "I could detect a little sadness in her voice, so I asked if she was okay.",
+          "writing": "New technology makes it possible to detect diseases long before any symptoms appear."
+        },
+        "syn": ["discover", "notice", "identify", "spot"],
+        "ant": ["miss", "overlook"],
+        "col": ["detect a disease", "detect cancer early", "detect a change", "detect a problem", "difficult to detect", "detect fraud"],
+        "grammar": "Transitive verb: detect + noun. Very often passive: \"The error was detected in time.\" Not normally used in continuous tenses.",
+        "mistakes": "Do not say \"detect about a problem\" or use it for obvious things. \"The test detected the virus\" is right; \"I detected a big red bus\" is wrong.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "A deTECTive deTECTs: both words uncover what is hidden.",
+        "formation": "de- (off, away) + Latin tegere (to cover) → detect: to uncover.",
+        "affixes": ["de-"],
+        "forms": ["detects", "detected", "detecting"]
+      },
+      {
+        "word": "detection",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of noticing or discovering something that is hard to find.",
+        "bn": "শনাক্তকরণ",
+        "ipa": "/dɪˈtɛkʃən/",
+        "say": "dih-TEK-shun",
+        "ex": {
+          "everyday": "The thief escaped detection for years.",
+          "professional": "Early detection of breast cancer greatly improves the chances of survival.",
+          "speaking": "I think early detection is the main reason my grandfather recovered from his illness.",
+          "writing": "Investment in the early detection of disease would save both lives and public money."
+        },
+        "syn": ["discovery", "identification"],
+        "ant": [],
+        "col": ["early detection", "escape detection", "avoid detection", "detection of cancer", "detection rate", "detection system"],
+        "grammar": "Uncountable noun. Pattern: the detection OF something. Fixed phrases: early detection; escape / avoid detection.",
+        "mistakes": "Do not say \"an early detection\" — it is uncountable: \"Early detection saves lives.\"",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Doctors repeat it like a slogan: \"Early detection saves lives.\"",
+        "formation": "detect (verb) + -ion (noun ending) → detection.",
+        "affixes": ["de-", "-ion"],
+        "forms": []
+      },
+      {
+        "word": "detector",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A device that discovers that something, such as smoke, metal or movement, is present.",
+        "bn": "শনাক্তকারী যন্ত্র",
+        "ipa": "/dɪˈtɛktər/",
+        "say": "dih-TEK-ter",
+        "ex": {
+          "everyday": "The smoke detector went off when I burned the toast.",
+          "professional": "Every room in the clinic is fitted with a smoke detector.",
+          "speaking": "I always feel a bit nervous walking through the metal detector at the airport.",
+          "writing": "Installing smoke detectors in every home is a cheap and effective way to save lives."
+        },
+        "syn": ["sensor", "alarm"],
+        "ant": [],
+        "col": ["smoke detector", "metal detector", "lie detector", "motion detector", "install a detector"],
+        "grammar": "Countable noun. Almost always has a word before it that says what it finds: a smoke detector, a metal detector.",
+        "mistakes": "A detector is a machine; a detective is a person. Spelling: the ending is -or, not -er.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "-or for a machine that does the job: calculator, generator, detector.",
+        "formation": "detect (verb) + -or (a thing that does the action) → detector.",
+        "affixes": ["de-", "-or"],
+        "forms": ["detectors"]
+      },
+      {
+        "word": "detective",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A police officer, or a private person, whose job is to find out who committed a crime.",
+        "bn": "গোয়েন্দা",
+        "ipa": "/dɪˈtɛktɪv/",
+        "say": "dih-TEK-tiv",
+        "ex": {
+          "everyday": "I love reading detective stories on the train.",
+          "professional": "Two detectives interviewed the witnesses at the scene.",
+          "speaking": "As a teenager I wanted to be a detective because of all the crime shows I watched.",
+          "writing": "Detectives increasingly rely on DNA evidence and security cameras to solve serious crimes."
+        },
+        "syn": ["investigator", "police officer"],
+        "ant": [],
+        "col": ["private detective", "police detective", "detective story", "detective work", "hire a detective", "detective novel"],
+        "grammar": "Countable noun for a person. Used before a noun in \"detective story / novel\". \"Detective work\" also means any careful search for hidden facts.",
+        "mistakes": "Do not confuse detective (the person) with detector (the machine). \"A smoke detective\" is a funny mistake.",
+        "cefr": "B1",
+        "freq": "medium",
+        "memory": "Sherlock Holmes is the world's most famous detective — he detects the truth.",
+        "formation": "detect (verb) + -ive. First an adjective (detective police), later used as a noun for the person.",
+        "affixes": ["de-", "-ive"],
+        "forms": ["detectives"]
+      },
+      {
+        "word": "undetected",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not noticed or discovered by anyone.",
+        "bn": "অশনাক্ত, কারও নজরে না পড়া",
+        "ipa": "/ˌʌndɪˈtɛktɪd/",
+        "say": "un-dih-TEK-tid",
+        "ex": {
+          "everyday": "The water leak went undetected for weeks.",
+          "professional": "High blood pressure often goes undetected because it has no clear symptoms.",
+          "speaking": "There was a spelling mistake on my CV that went undetected for a whole year.",
+          "writing": "Many cases of online fraud remain undetected because victims are too embarrassed to report them."
+        },
+        "syn": ["unnoticed", "undiscovered", "hidden"],
+        "ant": ["detected", "discovered"],
+        "col": ["go undetected", "remain undetected", "pass undetected", "undetected errors", "largely undetected"],
+        "grammar": "Adjective, used mostly after go / remain / pass: \"The disease went undetected.\" Less often before a noun (undetected errors).",
+        "mistakes": "There is no verb \"undetect\". Say \"The error was not detected\" or \"The error went undetected\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "un- + detected = not found. It nearly always travels with \"go\": go undetected.",
+        "formation": "un- (not) + detected (past participle of detect) → undetected.",
+        "affixes": ["un-", "de-", "-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "examine",
+    "base": "examine",
+    "lists": ["ielts", "healthcare", "science", "essential", "oxford3000"],
+    "topics": ["education", "healthcare", "science", "crime"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Examine is the action: to look at someone or something carefully. An examination is the careful look, or a formal test. Exam is the short, everyday word for a formal test. An examiner is the person who tests you or checks something officially.",
+    "root": { "form": "examinare", "origin": "Latin", "meaning": "to weigh, to test carefully" },
+    "usage": {
+      "basic": "The doctor looked carefully at his knee to find the problem.",
+      "improved": "The doctor examined his knee.",
+      "target": "examined",
+      "why": "\"Examine\" already means \"look carefully in order to find something out\". It is the standard verb for what doctors, scientists and investigators do, and in essays for what your paragraph will do.",
+      "avoid": "Do not use \"examine\" for a quick look. \"I examined my watch to see the time\" sounds strange — say \"I looked at my watch\". And students do not \"examine\" — they \"take an exam\"."
+    },
+    "related": [
+      { "word": "inspect", "note": "To check officially that rules are followed and that everything is in good condition (inspect a factory, inspect a kitchen)." },
+      { "word": "investigate", "note": "To try to find out the truth about a crime, an accident or a problem. It is a longer process than examining one thing." },
+      { "word": "test", "note": "A short check of knowledge or of how something works. A test is usually smaller and less formal than an exam." },
+      { "word": "check", "note": "The quick, everyday word: to make sure something is correct or safe." }
+    ],
+    "lookalikes": [
+      { "word": "example", "note": "One thing that shows what others are like. It starts with exam- but has no connection with testing." }
+    ],
+    "members": [
+      {
+        "word": "examine",
+        "pos": "verb",
+        "role": "base",
+        "def": "To look at someone or something very carefully in order to learn about it or to find a problem.",
+        "bn": "পরীক্ষা করা, খুঁটিয়ে দেখা",
+        "ipa": "/ɪɡˈzæmɪn/",
+        "say": "ig-ZAM-in",
+        "ex": {
+          "everyday": "The officer examined my passport for a long time.",
+          "professional": "The doctor examined the patient and ordered a blood test.",
+          "speaking": "I always examine the reviews carefully before I book a hotel.",
+          "writing": "This essay will examine the causes of youth unemployment and suggest possible solutions."
+        },
+        "syn": ["inspect", "study", "check", "analyze"],
+        "ant": ["ignore", "overlook"],
+        "col": ["examine a patient", "examine the evidence", "examine closely", "examine the causes", "examine carefully", "examine the effects"],
+        "grammar": "Transitive verb: examine + noun. examine something FOR something (examine the car for damage). Also examine how / whether / why.... No preposition directly after it.",
+        "mistakes": "Do not say \"examine about the problem\". Say \"examine the problem\". The x is said \"gz\": ig-ZAM-in, and the last syllable is \"in\", not \"ine\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "A doctor examines you; a teacher gives you an exam. Both look closely at what is inside.",
+        "formation": "From Latin examinare (to weigh, to test). The base verb of the family.",
+        "affixes": [],
+        "forms": ["examines", "examined", "examining"]
+      },
+      {
+        "word": "examination",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A careful look at someone or something; also the formal word for an exam.",
+        "bn": "পরীক্ষা, পরীক্ষা-নিরীক্ষা",
+        "ipa": "/ɪɡˌzæmɪˈneɪʃən/",
+        "say": "ig-zam-ih-NAY-shun",
+        "ex": {
+          "everyday": "The dentist gave my teeth a thorough examination.",
+          "professional": "A physical examination showed no sign of infection.",
+          "speaking": "I was nervous before my eye examination, but the doctor said everything was fine.",
+          "writing": "On closer examination, the statistics reveal a growing gap between rich and poor."
+        },
+        "syn": ["inspection", "check-up", "test", "study"],
+        "ant": [],
+        "col": ["medical examination", "physical examination", "on closer examination", "carry out an examination", "entrance examination", "under examination"],
+        "grammar": "Countable (a medical examination) or uncountable (on closer examination). Pattern: an examination OF something. Verbs: carry out / perform / have an examination.",
+        "mistakes": "For school tests, everyday English says \"exam\"; \"examination\" is for formal notices. Do not say \"make an examination\" — say \"carry out an examination\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "examine + ation: the long word is formal, the short word (exam) is for daily talk.",
+        "formation": "examine (verb) + -ation (noun ending) → examination. The final e is dropped.",
+        "affixes": ["-ation"],
+        "forms": ["examinations"]
+      },
+      {
+        "word": "exam",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A formal test of what you know or can do. In American English, also a medical check.",
+        "bn": "পরীক্ষা",
+        "ipa": "/ɪɡˈzæm/",
+        "say": "ig-ZAM",
+        "ex": {
+          "everyday": "I have a math exam on Monday morning.",
+          "professional": "All new staff must pass a written exam on safety procedures.",
+          "speaking": "I am taking the IELTS exam next month, so I practice speaking every day.",
+          "writing": "Too many exams can cause stress and reduce students' interest in learning."
+        },
+        "syn": ["test", "examination"],
+        "ant": [],
+        "col": ["take an exam", "pass an exam", "fail an exam", "final exam", "exam results", "entrance exam"],
+        "grammar": "Countable noun. Students TAKE (British also: sit) an exam; teachers GIVE or SET an exam. Preposition: an exam IN / ON a subject. American: an eye exam.",
+        "mistakes": "Do not say \"I gave an exam\" when you were the student. Say \"I TOOK an exam\". And \"pass an exam\" means you succeeded, not only that you took it.",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "Students TAKE, teachers GIVE. If you \"gave\" the exam, you were the teacher!",
+        "formation": "A short form of examination, made by cutting off the end.",
+        "affixes": [],
+        "forms": ["exams"]
+      },
+      {
+        "word": "examiner",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who tests someone's knowledge or skill, or who checks something officially.",
+        "bn": "পরীক্ষক",
+        "ipa": "/ɪɡˈzæmɪnər/",
+        "say": "ig-ZAM-ih-ner",
+        "ex": {
+          "everyday": "The driving examiner asked me to park between two cars.",
+          "professional": "The external examiner reviewed a sample of the students' final papers.",
+          "speaking": "In my last speaking test the examiner was friendly, which helped me relax.",
+          "writing": "Examiners should reward original thinking rather than memorized answers."
+        },
+        "syn": ["tester", "assessor", "inspector"],
+        "ant": ["candidate"],
+        "col": ["IELTS examiner", "external examiner", "driving examiner", "medical examiner", "the examiner's questions"],
+        "grammar": "Countable noun for a person. The person who takes the exam is the \"candidate\" or \"test taker\".",
+        "mistakes": "Do not call the person taking the test an examiner. The examiner asks; the candidate answers.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "-er is the doer: the examinER examines; the candidate is examined.",
+        "formation": "examine (verb) + -er (a person who does something) → examiner.",
+        "affixes": ["-er"],
+        "forms": ["examiners"]
+      }
+    ]
+  }
+]

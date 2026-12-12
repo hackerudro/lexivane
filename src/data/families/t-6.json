@@ -1,0 +1,156 @@
+[
+  {
+    "id": "official",
+    "base": "official",
+    "lists": ["essential", "oxford3000", "ielts", "business", "everyday"],
+    "topics": ["government", "employment", "crime"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "An office is a place where people work at desks, and also an important position of authority (the office of president). An officer is a person with authority in the army, the police or an organization. An official is a person with a position of responsibility, especially in government. Official (adjective) describes something done or approved by people in authority; officially is the adverb, and unofficial is the opposite.",
+    "root": { "form": "officium", "origin": "Latin", "meaning": "duty, service" },
+    "usage": {
+      "basic": "The government has not yet said publicly when the election will be.",
+      "improved": "The government has not yet made an official announcement about the election date.",
+      "target": "official",
+      "why": "\"An official announcement\" makes it clear that the information must come from the people in authority, in a formal and public way — rumors and private comments do not count.",
+      "avoid": "Keep the three nouns apart: you work in an office; a police officer stops your car; a government official signs your papers. And official does not mean formal in style — a formal dinner is not \"an official dinner\" unless an authority organized it."
+    },
+    "related": [
+      { "word": "formal", "note": "Serious and following rules of style or behavior. Official = approved by authority; formal = correct in manner. A letter can be formal without being official." },
+      { "word": "authority", "note": "The power to give orders and make decisions; \"the authorities\" = the people who have this power." },
+      { "word": "authorized", "note": "Having official permission: authorized staff only." },
+      { "word": "civil servant", "note": "A person who works for a government department. A more exact term than government official for ordinary government employees." }
+    ],
+    "lookalikes": [
+      { "word": "officious", "note": "Too eager to give orders or use a small amount of power. It is a criticism and does not mean official." }
+    ],
+    "members": [
+      {
+        "word": "official", "pos": "adjective", "role": "base",
+        "def": "Approved or done by someone in authority; connected with a position of responsibility.",
+        "bn": "সরকারি, আনুষ্ঠানিক, দাপ্তরিক",
+        "ipa": "/əˈfɪʃəl/", "say": "uh-FISH-ul",
+        "ex": {
+          "everyday": "The official website has the correct opening times.",
+          "professional": "Please wait for the official confirmation before you book your flight.",
+          "speaking": "Bengali is the official language of my country, but many people also speak English.",
+          "writing": "Official statistics show that unemployment among young people has risen."
+        },
+        "syn": ["authorized", "formal", "approved"],
+        "ant": ["unofficial", "informal"],
+        "col": ["an official language", "an official statement", "an official announcement", "official figures", "official documents", "an official visit"],
+        "grammar": "Adjective, usually before a noun (official figures, an official visit). After be it means \"now public and certain\": It's official — they are getting married.",
+        "mistakes": "Do not confuse official (approved by authority) with formal (serious, following rules of style). \"Formal clothes\", not \"official clothes\"; but \"an official letter from the ministry\".",
+        "cefr": "B1", "freq": "high",
+        "memory": "OFFICial things come from an OFFICE: stamped, signed and approved.",
+        "formation": "office (noun) + -ial (adjective ending) → official. The final e of office is dropped.",
+        "affixes": ["-ial"], "forms": []
+      },
+      {
+        "word": "official", "pos": "noun", "role": "derived",
+        "def": "A person who has a position of responsibility in an organization, especially a government.",
+        "bn": "কর্মকর্তা",
+        "ipa": "/əˈfɪʃəl/", "say": "uh-FISH-ul",
+        "ex": {
+          "everyday": "An official at the airport checked our passports.",
+          "professional": "Senior officials from both companies will attend the meeting.",
+          "speaking": "I had to meet a government official to renew my passport, and the process took a whole day.",
+          "writing": "Public officials who accept bribes should face strict punishment."
+        },
+        "syn": ["administrator", "representative", "officer"],
+        "ant": [],
+        "col": ["a government official", "a senior official", "public officials", "a local official", "an elected official", "a health official"],
+        "grammar": "Countable noun for a person. Usually with a word that shows where the person works: a government / bank / health / UN official.",
+        "mistakes": "Not \"He is an official in the army\" → \"He is an army officer\". Officer = army, police, ships and some job titles; official = government and large organizations.",
+        "cefr": "B2", "freq": "high",
+        "memory": "The adjective became a noun: an official person → an official.",
+        "formation": "The adjective official used as a noun: a person who holds an office.",
+        "affixes": ["-ial"], "forms": ["officials"]
+      },
+      {
+        "word": "office", "pos": "noun", "role": "derived",
+        "def": "A room or building where people work at desks; also an important position of authority.",
+        "bn": "অফিস, দপ্তর, কার্যালয়; পদ",
+        "ipa": "/ˈɔːfɪs/", "say": "AW-fis",
+        "ex": {
+          "everyday": "My sister works in an office near the train station.",
+          "professional": "Our head office is in Singapore, and we have branches in six countries.",
+          "speaking": "I would rather work in an office than from home, because I enjoy talking to colleagues.",
+          "writing": "Politicians who hold public office should be required to declare their income."
+        },
+        "syn": ["workplace", "department", "post"],
+        "ant": [],
+        "col": ["head office", "office hours", "an office building", "at the office", "take office", "hold public office"],
+        "grammar": "Countable for a place (an office, offices). Uncountable for a position of power, with no article: take office, be in office, hold office, leave office. Prepositions: IN an office (inside the room), AT the office (at work).",
+        "mistakes": "Not \"I am going to office\" → \"I am going to the office\" (the place needs an article). But for the position there is no article: \"The president took office in January\".",
+        "cefr": "A1", "freq": "high",
+        "memory": "Latin officium = duty. The OFFICE is where you do your duty.",
+        "formation": "From Latin officium (duty, service). Historically it is the root of the family: officer and official were both made from it.",
+        "affixes": [], "forms": ["offices"]
+      },
+      {
+        "word": "officer", "pos": "noun", "role": "derived",
+        "def": "A person with authority in the army, navy or police; also a person with an important job in an organization.",
+        "bn": "কর্মকর্তা, অফিসার",
+        "ipa": "/ˈɔːfɪsər/", "say": "AW-fih-sur",
+        "ex": {
+          "everyday": "A police officer helped us find our way back to the hotel.",
+          "professional": "Please send the form to our customer service officer.",
+          "speaking": "My uncle is an army officer, so his family moves to a new city every few years.",
+          "writing": "More police officers on the streets may reduce crime, but education is a better long-term solution."
+        },
+        "syn": ["official"],
+        "ant": [],
+        "col": ["a police officer", "an army officer", "a senior officer", "a customs officer", "a chief executive officer", "a loan officer"],
+        "grammar": "Countable noun for a person. Used alone as a polite way to speak to the police: \"Excuse me, officer.\" Common in job titles: chief executive officer (CEO), press officer.",
+        "mistakes": "A person who simply works in an office is an \"office worker\" or \"employee\", not an officer. An officer has rank or authority. In South Asian English \"officer\" is used more widely than in British or American English.",
+        "cefr": "B1", "freq": "high",
+        "memory": "office + er = a person who holds an office (a position of duty). -er = a person: teacher, driver, officer.",
+        "formation": "office (noun) + -er (a person) → officer.",
+        "affixes": ["-er"], "forms": ["officers"]
+      },
+      {
+        "word": "officially", "pos": "adverb", "role": "derived",
+        "def": "In a formal, public way, by someone in authority; or according to what is publicly stated.",
+        "bn": "আনুষ্ঠানিকভাবে, সরকারিভাবে",
+        "ipa": "/əˈfɪʃəli/", "say": "uh-FISH-uh-lee",
+        "ex": {
+          "everyday": "The new bridge was officially opened last week.",
+          "professional": "The merger will be officially announced on Monday.",
+          "speaking": "I officially finished my degree last year, but the graduation ceremony was held this spring.",
+          "writing": "Although child labor is officially banned, it continues in many parts of the world."
+        },
+        "syn": ["formally", "publicly"],
+        "ant": ["unofficially", "informally"],
+        "col": ["officially announced", "officially opened", "officially recognized", "officially confirmed", "officially launched", "officially banned"],
+        "grammar": "Adverb. Usually before the main verb or past participle: officially announced / opened / recognized. At the start of a sentence it can suggest that the truth is different: Officially, he resigned (but really he was forced to leave).",
+        "mistakes": "Spelling: official + ly = officially, with double l. Not \"officialy\". Not \"It was opened official\" → \"It was officially opened\".",
+        "cefr": "B2", "freq": "high",
+        "memory": "A ribbon is cut, a speech is made: now the building is OFFICIALLY open.",
+        "formation": "official (adjective) + -ly → officially (adverb).",
+        "affixes": ["-ial", "-ly"], "forms": []
+      },
+      {
+        "word": "unofficial", "pos": "adjective", "role": "negative",
+        "def": "Not approved or confirmed by someone in authority; not part of someone's official job.",
+        "bn": "অনানুষ্ঠানিক, বেসরকারি",
+        "ipa": "/ˌʌnəˈfɪʃəl/", "say": "un-uh-FISH-ul",
+        "ex": {
+          "everyday": "He is the unofficial leader of our group; everyone asks him what to do.",
+          "professional": "According to unofficial figures, sales rose by ten percent last month.",
+          "speaking": "Cricket is the unofficial national sport of my country, because almost everyone follows it.",
+          "writing": "Unofficial estimates suggest that the real number of homeless people is far higher."
+        },
+        "syn": ["informal", "unconfirmed", "unauthorized"],
+        "ant": ["official", "confirmed"],
+        "col": ["unofficial figures", "unofficial sources", "unofficial reports", "unofficial estimates", "an unofficial visit", "an unofficial leader"],
+        "grammar": "Adjective, usually before a noun. Common in news: unofficial reports / sources / results. Adverb: unofficially.",
+        "mistakes": "Not \"inofficial\" or \"nonofficial\" → \"unofficial\". Unofficial does not mean illegal; it only means not formally approved or confirmed.",
+        "cefr": "B2", "freq": "medium",
+        "memory": "un + official: everybody knows it, but nobody has signed the paper yet.",
+        "formation": "un- (not) + official → unofficial.",
+        "affixes": ["un-", "-ial"], "forms": []
+      }
+    ]
+  }
+]

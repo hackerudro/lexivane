@@ -1,0 +1,879 @@
+[
+ {
+  "id": "warn",
+  "base": "warn",
+  "lists": [
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "environment",
+   "healthcare"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Warn is the action of telling someone about a danger or problem before it happens. A warning is the message, sign or statement that does this.",
+  "usage": {
+   "basic": "The doctor told him that smoking would be bad for his heart.",
+   "improved": "The doctor warned him that smoking would damage his heart.",
+   "target": "warned",
+   "why": "\"Warn\" shows that the message was about a danger and was meant to protect him. \"Told\" is neutral and does not carry this meaning.",
+   "avoid": "Do not use \"warn\" for neutral or good news. \"The teacher warned us that the class would start at nine\" is wrong unless being late is a danger — say \"told us\" or \"informed us\"."
+  },
+  "related": [
+   {
+    "word": "alert",
+    "note": "To tell someone quickly about a danger so they can act. More urgent and official than warn."
+   },
+   {
+    "word": "caution",
+    "note": "To warn someone gently or officially to be careful. More formal."
+   },
+   {
+    "word": "advise",
+    "note": "To tell someone what you think they should do. Advice is friendly; a warning is about danger."
+   },
+   {
+    "word": "threaten",
+    "note": "To say you will harm someone. A warning protects the listener; a threat frightens them."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "worn",
+    "note": "The past participle of \"wear\" (a worn carpet). It sounds exactly like \"warn\" but has no link in meaning."
+   },
+   {
+    "word": "warm",
+    "note": "A little hot. One letter different: warM weather, but warN people."
+   }
+  ],
+  "members": [
+   {
+    "word": "warn",
+    "pos": "verb",
+    "role": "base",
+    "def": "To tell someone about a possible danger or problem so that they can avoid it.",
+    "bn": "সতর্ক করা; সাবধান করা",
+    "ipa": "/wɔːrn/",
+    "say": "WORN",
+    "ex": {
+     "everyday": "My mother warned me not to touch the hot pan.",
+     "professional": "We should warn customers about the delay before they place an order.",
+     "speaking": "My friends warned me that the exam would be difficult, but I did not listen.",
+     "writing": "Scientists have warned that sea levels will continue to rise unless emissions are reduced."
+    },
+    "syn": [
+     "alert",
+     "caution",
+     "advise"
+    ],
+    "ant": [
+     "encourage",
+     "reassure"
+    ],
+    "col": [
+     "warn someone about",
+     "warn of the dangers",
+     "warn against",
+     "warn someone not to",
+     "repeatedly warn",
+     "experts warn that"
+    ],
+    "grammar": "warn + person + ABOUT / OF a danger; warn + person + (NOT) TO + verb; warn (+ person) + THAT clause; warn AGAINST + noun / -ing. In news style the person can be left out: \"Experts warn that ...\"",
+    "mistakes": "Do not say \"warn to him\" or \"warned him to not go\". Say \"warn him\" and \"warned him NOT TO go\". Also not \"warn him for the danger\"; say \"warn him ABOUT the danger\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "A red sign WARNS you before the road bends. WARN comes BEFORE the danger, never after.",
+    "formation": "Base verb from Old English, with the idea of being on guard.",
+    "affixes": [],
+    "forms": [
+     "warns",
+     "warned",
+     "warning"
+    ]
+   },
+   {
+    "word": "warning",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Something that tells you about a danger or problem that may happen.",
+    "bn": "সতর্কবার্তা; সতর্কতা; হুঁশিয়ারি",
+    "ipa": "/ˈwɔːrnɪŋ/",
+    "say": "WOR-ning",
+    "ex": {
+     "everyday": "The storm arrived without warning in the middle of the night.",
+     "professional": "He received a written warning for arriving late three times in one week.",
+     "speaking": "There are health warnings on every cigarette packet, but many people in my country still smoke.",
+     "writing": "Early warning systems can save thousands of lives when a cyclone approaches the coast."
+    },
+    "syn": [
+     "alert",
+     "caution",
+     "notice"
+    ],
+    "ant": [],
+    "col": [
+     "give a warning",
+     "issue a warning",
+     "without warning",
+     "early warning",
+     "health warning",
+     "warning sign"
+    ],
+    "grammar": "Countable or uncountable. a warning ABOUT / OF a danger; a warning TO someone; a warning THAT + clause. The fixed phrase \"without warning\" takes no article. Used before nouns: a warning sign, a warning light.",
+    "mistakes": "Do not say \"tell a warning\" or \"do a warning\". Say \"give / issue a warning\". Say \"without warning\", not \"without a warn\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "warn + ing: the verb is the action, the WARNING is the message — the sign, the letter, the red light.",
+    "formation": "warn (verb) + -ing → warning (noun).",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": [
+     "warnings"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "accident",
+  "base": "accident",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "transportation",
+   "healthcare"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "An accident is a bad event that nobody planned, often one that causes injury or damage. Accidental describes something that happens by chance, not on purpose. Accidentally describes how such an action is done.",
+  "root": {
+   "form": "ad- + cadere",
+   "origin": "Latin",
+   "meaning": "to fall upon, to happen by chance"
+  },
+  "usage": {
+   "basic": "I did not mean to do it, but I deleted the whole folder.",
+   "improved": "I accidentally deleted the whole folder.",
+   "target": "accidentally",
+   "why": "One adverb shows that the action was a mistake and not planned. It replaces the whole clause \"I did not mean to do it\".",
+   "avoid": "Do not use \"accident\" for a crime or a planned event. \"There was an accident of robbery in our area\" is wrong — say \"There was a robbery\" or \"an incident\". An accident is never done on purpose."
+  },
+  "related": [
+   {
+    "word": "incident",
+    "note": "Any event, especially an unpleasant one such as a fight or a theft. An incident may be deliberate; an accident is not."
+   },
+   {
+    "word": "crash",
+    "note": "An accident in which a vehicle hits something. More specific than accident."
+   },
+   {
+    "word": "coincidence",
+    "note": "Two things happening at the same time by chance, in a surprising way. Not a harmful event."
+   },
+   {
+    "word": "deliberately",
+    "note": "On purpose. The opposite of accidentally."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "accent",
+    "note": "The way a person pronounces a language. Same first three letters only."
+   },
+   {
+    "word": "incident",
+    "note": "It ends the same way and is easily mixed up. See the note under related words."
+   }
+  ],
+  "members": [
+   {
+    "word": "accident",
+    "pos": "noun",
+    "role": "base",
+    "def": "A sudden event that is not planned and that causes injury or damage; also something that happens by chance.",
+    "bn": "দুর্ঘটনা; আকস্মিক ঘটনা",
+    "ipa": "/ˈæksɪdənt/",
+    "say": "AK-sih-dunt",
+    "ex": {
+     "everyday": "He broke his leg in a motorcycle accident.",
+     "professional": "Every accident at the factory must be reported within one hour.",
+     "speaking": "I found my favorite cafe by accident when I got lost in the old town.",
+     "writing": "Stricter speed limits would reduce the number of road accidents in large cities."
+    },
+    "syn": [
+     "crash",
+     "collision",
+     "mishap"
+    ],
+    "ant": [],
+    "col": [
+     "road accident",
+     "have an accident",
+     "car accident",
+     "by accident",
+     "serious accident",
+     "accident victims"
+    ],
+    "grammar": "Countable noun. have an accident; be IN an accident; an accident happens / occurs. Fixed phrase: BY accident = not on purpose, with no article.",
+    "mistakes": "Do not say \"He met an accident\" or \"He did an accident\". Say \"He had an accident\" or \"He was in an accident\". Say \"by accident\", not \"by an accident\" or \"by mistake of accident\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Two c's: the first sounds like k, the second like s — AK-sih-dunt. Remember the phrase \"by accident\" as one piece.",
+    "formation": "Base noun, from Latin accidere (to happen).",
+    "affixes": [],
+    "forms": [
+     "accidents"
+    ]
+   },
+   {
+    "word": "accidental",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Happening by chance; not planned or done on purpose.",
+    "bn": "আকস্মিক; অনিচ্ছাকৃত; দুর্ঘটনাজনিত",
+    "ipa": "/ˌæksɪˈdentl/",
+    "say": "ak-sih-DEN-tul",
+    "ex": {
+     "everyday": "The broken window was accidental; the children were only playing cricket.",
+     "professional": "The policy covers accidental damage to company laptops.",
+     "speaking": "My career in teaching was almost accidental, because I only took the job for one summer.",
+     "writing": "Many important scientific discoveries have been the accidental result of experiments with a different purpose."
+    },
+    "syn": [
+     "unintentional",
+     "unplanned",
+     "chance"
+    ],
+    "ant": [
+     "deliberate",
+     "intentional",
+     "planned"
+    ],
+    "col": [
+     "accidental damage",
+     "accidental death",
+     "accidental discovery",
+     "purely accidental",
+     "accidental injury"
+    ],
+    "grammar": "Adjective. Before a noun (accidental damage) or after be (It was accidental). Often with \"purely\" or \"entirely\" for emphasis.",
+    "mistakes": "Do not say \"an accident damage\". Before a noun, use the adjective: \"accidental damage\". The stress moves to the third syllable: ak-sih-DEN-tul.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Insurance papers love this word: \"accidental damage\" — damage nobody meant to cause.",
+    "formation": "accident (noun) + -al (adjective ending) → accidental.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "accidentally",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "By chance or by mistake; without meaning to.",
+    "bn": "ভুলবশত; অনিচ্ছাকৃতভাবে; দুর্ঘটনাক্রমে",
+    "ipa": "/ˌæksɪˈdentəli/",
+    "say": "ak-sih-DEN-tuh-lee",
+    "ex": {
+     "everyday": "I accidentally left my keys inside the car.",
+     "professional": "Someone accidentally sent the draft report to the client.",
+     "speaking": "I accidentally discovered my love of cooking when my mother was ill and I had to make dinner.",
+     "writing": "Young children may accidentally see harmful content when they use the internet without supervision."
+    },
+    "syn": [
+     "by accident",
+     "by mistake",
+     "unintentionally"
+    ],
+    "ant": [
+     "deliberately",
+     "intentionally",
+     "on purpose"
+    ],
+    "col": [
+     "accidentally delete",
+     "accidentally drop",
+     "accidentally discover",
+     "accidentally break",
+     "accidentally on purpose"
+    ],
+    "grammar": "Adverb. Usually goes before the main verb (I accidentally broke it) or at the end of the clause (I broke it accidentally).",
+    "mistakes": "Spelling: accidental + ly = accidentally. Do not write \"accidently\". Keep the -al- in the middle.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Built in steps: accident → accidental → accidentally. Never jump over the -al-.",
+    "formation": "accidental (adjective) + -ly → accidentally (adverb).",
+    "affixes": [
+     "-al",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "ambition",
+  "base": "ambition",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "business",
+   "leadership",
+   "everyday"
+  ],
+  "topics": [
+   "employment",
+   "education"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Ambition is a strong wish to achieve something, or the thing you want to achieve. Ambitious describes a person who has this strong wish, or a plan that aims very high.",
+  "root": {
+   "form": "ambire → ambitio",
+   "origin": "Latin",
+   "meaning": "going around (to ask people for their votes), so: a strong wish for success"
+  },
+  "usage": {
+   "basic": "She really wants to become a judge one day and is working hard for it.",
+   "improved": "Her ambition is to become a judge.",
+   "target": "ambition",
+   "why": "\"Ambition\" shows a serious, long-term goal for life or career, not just a wish. It is the natural word when you talk about future plans.",
+   "avoid": "Do not use \"ambition\" for small or short-term wishes. \"My ambition is to eat biryani tonight\" sounds like a joke — say \"I feel like eating biryani tonight\"."
+  },
+  "related": [
+   {
+    "word": "goal",
+    "note": "Something you plan to achieve. More neutral and can be small: a weekly goal."
+   },
+   {
+    "word": "aim",
+    "note": "The purpose of an action or plan. \"My aim in life\" is understood, but \"my ambition\" is more natural."
+   },
+   {
+    "word": "aspiration",
+    "note": "A strong hope for the future. More formal, and usually plural: career aspirations."
+   },
+   {
+    "word": "determined",
+    "note": "Having decided firmly to do something. Ambitious people want success; determined people do not give up."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "ambiguous",
+    "note": "Having more than one possible meaning; not clear. It starts with ambi- but has nothing to do with goals."
+   },
+   {
+    "word": "ambulance",
+    "note": "A vehicle that takes sick people to hospital."
+   }
+  ],
+  "members": [
+   {
+    "word": "ambition",
+    "pos": "noun",
+    "role": "base",
+    "def": "Something that you want very much to achieve in your life; a strong wish to be successful.",
+    "bn": "উচ্চাকাঙ্ক্ষা; জীবনের লক্ষ্য",
+    "ipa": "/æmˈbɪʃən/",
+    "say": "am-BISH-un",
+    "ex": {
+     "everyday": "His ambition is to open his own restaurant.",
+     "professional": "She has the ambition and the skills to lead the department.",
+     "speaking": "My main ambition is to work for an international organization and travel for my job.",
+     "writing": "Young people need both ambition and opportunity if they are to escape poverty."
+    },
+    "syn": [
+     "goal",
+     "aim",
+     "aspiration"
+    ],
+    "ant": [
+     "laziness",
+     "apathy"
+    ],
+    "col": [
+     "achieve an ambition",
+     "lifelong ambition",
+     "have an ambition",
+     "lack ambition",
+     "burning ambition",
+     "career ambitions"
+    ],
+    "grammar": "Countable for a particular goal (my ambition is ...); uncountable for the quality (She has a lot of ambition). Pattern: an ambition TO + verb. Verbs: have / achieve / fulfill / realize an ambition.",
+    "mistakes": "Do not say \"my ambition is becoming a doctor\" or \"ambition for become\". Say \"my ambition is TO become a doctor\". Do not say \"reach an ambition\"; say \"achieve\" or \"fulfill\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "am-BI-tion: think BIG. An ambition is a BIG wish for your life.",
+    "formation": "From Latin ambitio. The ending -ion makes a noun.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "ambitions"
+    ]
+   },
+   {
+    "word": "ambitious",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Wanting very much to be successful; (of a plan) needing a lot of effort, skill or money to succeed.",
+    "bn": "উচ্চাকাঙ্ক্ষী; উচ্চাভিলাষী",
+    "ipa": "/æmˈbɪʃəs/",
+    "say": "am-BISH-us",
+    "ex": {
+     "everyday": "My cousin is very ambitious and studies until midnight every day.",
+     "professional": "The company has set an ambitious target of doubling sales in two years.",
+     "speaking": "I would say I am quite ambitious, because I always set new goals as soon as I reach one.",
+     "writing": "The government has announced an ambitious plan to provide clean water to every village."
+    },
+    "syn": [
+     "determined",
+     "driven",
+     "challenging"
+    ],
+    "ant": [
+     "unambitious",
+     "lazy",
+     "modest"
+    ],
+    "col": [
+     "ambitious plan",
+     "ambitious project",
+     "ambitious target",
+     "highly ambitious",
+     "ambitious young person",
+     "overly ambitious"
+    ],
+    "grammar": "Adjective. For people: ambitious (She is ambitious); ambitious FOR someone (ambitious for her children). For things: an ambitious plan / project / goal = one that aims very high.",
+    "mistakes": "Do not say \"an ambition person\" or \"He is ambition\". Use the adjective: \"an ambitious person\", \"He is ambitious\". \"Too ambitious\" or \"overly ambitious\" about a plan means it may fail.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "-ious turns the noun into a describing word: ambition → ambitious, caution → cautious.",
+    "formation": "ambition (noun) → ambit- + -ious (adjective ending) → ambitious.",
+    "affixes": [
+     "-ious"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "anger",
+  "base": "anger",
+  "lists": [
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "society"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Anger is the strong feeling you have when something is unfair or bad. Angry describes a person who has this feeling. Angrily describes how a person speaks or acts when they are angry.",
+  "root": {
+   "form": "angr",
+   "origin": "Old Norse",
+   "meaning": "grief, trouble"
+  },
+  "usage": {
+   "basic": "Many people were very upset about the price rise, and they showed it.",
+   "improved": "The price rise caused widespread public anger.",
+   "target": "anger",
+   "why": "The noun \"anger\" lets you describe a strong public feeling in a short, formal way. \"Caused anger\" is a standard phrase in news and essays.",
+   "avoid": "Do not use \"angry\" for small irritations. \"I was angry because the bus was two minutes late\" is too strong — say \"I was annoyed\"."
+  },
+  "related": [
+   {
+    "word": "annoyed",
+    "note": "A little angry. Use it for small problems such as noise or delays."
+   },
+   {
+    "word": "furious",
+    "note": "Extremely angry. Much stronger than angry."
+   },
+   {
+    "word": "rage",
+    "note": "Very strong anger that is hard to control."
+   },
+   {
+    "word": "temper",
+    "note": "A tendency to get angry easily: He has a bad temper; she lost her temper."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "hungry",
+    "note": "Wanting food. Angry and hungry sound similar in fast speech — listen for the first sound."
+   },
+   {
+    "word": "danger",
+    "note": "It contains the letters \"anger\" but is pronounced DAYN-jur and means the possibility of harm."
+   }
+  ],
+  "members": [
+   {
+    "word": "anger",
+    "pos": "noun",
+    "role": "base",
+    "def": "The strong feeling you have when you think someone has behaved badly or something is unfair.",
+    "bn": "রাগ; ক্রোধ; ক্ষোভ",
+    "ipa": "/ˈæŋɡər/",
+    "say": "ANG-gur",
+    "ex": {
+     "everyday": "He could not hide his anger when he saw the broken phone.",
+     "professional": "The sudden job cuts caused a lot of anger among the staff.",
+     "speaking": "When I feel anger rising, I usually go for a walk to calm down.",
+     "writing": "Rising food prices have led to growing public anger in many developing countries."
+    },
+    "syn": [
+     "rage",
+     "fury",
+     "annoyance"
+    ],
+    "ant": [
+     "calm",
+     "calmness",
+     "patience"
+    ],
+    "col": [
+     "public anger",
+     "feel anger",
+     "express anger",
+     "control your anger",
+     "anger at the decision",
+     "growing anger"
+    ],
+    "grammar": "Uncountable noun: never \"an anger\". Patterns: anger AT / OVER / ABOUT something; anger TOWARD someone. The same word is also a formal verb: \"The decision angered local residents\".",
+    "mistakes": "Do not say \"I am anger\" or \"He did anger with me\". Say \"I am angry\" and \"He got angry with me\". Anger is the feeling; angry describes the person.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "ANGER is only one letter short of dANGER — uncontrolled anger really can be dangerous.",
+    "formation": "Base noun, from Old Norse angr (grief).",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "angry",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having a strong feeling against someone or something that is bad or unfair.",
+    "bn": "রাগান্বিত; ক্রুদ্ধ; রেগে থাকা",
+    "ipa": "/ˈæŋɡri/",
+    "say": "ANG-gree",
+    "ex": {
+     "everyday": "My father was angry with me for coming home late.",
+     "professional": "We received several angry emails about the billing error.",
+     "speaking": "I rarely get angry, but rude drivers on the road really upset me.",
+     "writing": "Local residents are angry about the plan to build a factory near the school."
+    },
+    "syn": [
+     "annoyed",
+     "furious",
+     "cross"
+    ],
+    "ant": [
+     "calm",
+     "pleased",
+     "happy"
+    ],
+    "col": [
+     "get angry",
+     "angry with someone",
+     "angry about something",
+     "make someone angry",
+     "angry customers",
+     "an angry reply"
+    ],
+    "grammar": "Adjective. angry WITH / AT a person; angry ABOUT / AT a thing or situation. Verbs: be / get / become / feel angry; make someone angry. Comparative: angrier, angriest.",
+    "mistakes": "Do not say \"angry on me\" or \"angry upon me\" (a copy of Bengali আমার উপর রাগ). Say \"angry WITH me\" or \"angry AT me\". Do not say \"He became anger\"; say \"He got angry\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "angRY loses the e of angER. Angry WITH a person, angry ABOUT a thing.",
+    "formation": "anger (noun) + -y (adjective ending) → angry. The e is dropped.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "angrier",
+     "angriest"
+    ]
+   },
+   {
+    "word": "angrily",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that shows you are angry.",
+    "bn": "রেগে গিয়ে; রাগের সঙ্গে; ক্রুদ্ধভাবে",
+    "ipa": "/ˈæŋɡrəli/",
+    "say": "ANG-gruh-lee",
+    "ex": {
+     "everyday": "She shut the door angrily and walked away.",
+     "professional": "The client reacted angrily when we announced the new fees.",
+     "speaking": "I once replied angrily to a friend's message, and I regretted it the next day.",
+     "writing": "Farmers responded angrily to the decision to end fuel subsidies."
+    },
+    "syn": [
+     "furiously",
+     "crossly",
+     "bitterly"
+    ],
+    "ant": [
+     "calmly",
+     "gently",
+     "patiently"
+    ],
+    "col": [
+     "react angrily",
+     "respond angrily",
+     "shout angrily",
+     "say angrily",
+     "stare angrily"
+    ],
+    "grammar": "Adverb of manner. Usually after the verb (react angrily, speak angrily) or before it for emphasis (He angrily denied the report).",
+    "mistakes": "Spelling: angry → angrily (y changes to i). Do not write \"angryly\". Do not say \"He spoke angry\"; say \"He spoke angrily\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "happy → happily, easy → easily, angry → angrily: y becomes i before -ly.",
+    "formation": "angry (adjective) + -ly → angrily. The y changes to i.",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "beauty",
+  "base": "beauty",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "environment"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Beauty is the quality of being very pleasant to look at, hear or think about. Beautiful describes a person or thing that has this quality. Beautifully describes how something is done or made. Beautify is the action of making a place more beautiful.",
+  "root": {
+   "form": "bellus → beauté",
+   "origin": "Latin, through Old French",
+   "meaning": "pretty, fine"
+  },
+  "usage": {
+   "basic": "Bandarban has very nice hills and rivers to look at.",
+   "improved": "Bandarban is famous for its natural beauty.",
+   "target": "beauty",
+   "why": "\"Natural beauty\" is a strong, ready-made phrase that covers hills, rivers and forests together. It sounds much richer than \"very nice ... to look at\".",
+   "avoid": "Do not normally use \"beautiful\" for a man's appearance. \"My brother is beautiful\" sounds strange — say \"handsome\" or \"good-looking\". For food, say \"delicious\", not \"beautiful\"."
+  },
+  "related": [
+   {
+    "word": "pretty",
+    "note": "Pleasant to look at in a light, delicate way. Weaker than beautiful."
+   },
+   {
+    "word": "handsome",
+    "note": "Good-looking; the usual word for men."
+   },
+   {
+    "word": "attractive",
+    "note": "Pleasant to look at, or interesting. Works for people, places and offers."
+   },
+   {
+    "word": "scenery",
+    "note": "The natural features of an area, such as mountains and forests. \"Beautiful scenery\" is a very common pair."
+   }
+  ],
+  "members": [
+   {
+    "word": "beauty",
+    "pos": "noun",
+    "role": "base",
+    "def": "The quality of being very pleasant to look at, listen to or think about.",
+    "bn": "সৌন্দর্য; রূপ",
+    "ipa": "/ˈbjuːti/",
+    "say": "BYOO-tee",
+    "ex": {
+     "everyday": "We stopped the car to enjoy the beauty of the sunset.",
+     "professional": "The beauty industry spends huge sums on online advertising.",
+     "speaking": "What I love most about my village is the natural beauty of its green fields.",
+     "writing": "Governments must protect areas of natural beauty from uncontrolled development."
+    },
+    "syn": [
+     "attractiveness",
+     "loveliness",
+     "charm"
+    ],
+    "ant": [
+     "ugliness"
+    ],
+    "col": [
+     "natural beauty",
+     "beauty products",
+     "beauty salon",
+     "the beauty of nature",
+     "inner beauty",
+     "great beauty"
+    ],
+    "grammar": "Usually uncountable (the beauty of the hills). Countable only for a beautiful person or thing (That car is a beauty). Also used before nouns: beauty products, beauty salon.",
+    "mistakes": "Do not use the noun as an adjective. \"She is very beauty\" and \"a beauty place\" are wrong; say \"She is very beautiful\" and \"a beautiful place\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Spelling song: B-E-A-U-tiful. The French \"beau\" (fine) hides at the start: BEAU-ty.",
+    "formation": "From Old French beauté. The ending -ty makes a noun of quality.",
+    "affixes": [
+     "-ty"
+    ],
+    "forms": [
+     "beauties"
+    ]
+   },
+   {
+    "word": "beautiful",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very pleasant to look at, hear or experience.",
+    "bn": "সুন্দর; মনোরম; অপরূপ",
+    "ipa": "/ˈbjuːtɪfəl/",
+    "say": "BYOO-tih-ful",
+    "ex": {
+     "everyday": "What a beautiful morning for a walk!",
+     "professional": "The hotel is located in a beautiful area close to the conference center.",
+     "speaking": "Sylhet is one of the most beautiful places I have ever visited.",
+     "writing": "Beautiful public parks improve the quality of life of people who live in crowded cities."
+    },
+    "syn": [
+     "lovely",
+     "attractive",
+     "gorgeous"
+    ],
+    "ant": [
+     "ugly",
+     "plain",
+     "unattractive"
+    ],
+    "col": [
+     "beautiful view",
+     "beautiful scenery",
+     "beautiful weather",
+     "absolutely beautiful",
+     "a beautiful voice",
+     "beautiful beaches"
+    ],
+    "grammar": "Adjective. Before a noun or after be / look. Comparative and superlative with more / most: more beautiful, the most beautiful. Use \"absolutely\" or \"really\" for emphasis.",
+    "mistakes": "Spelling: beauty → beautiful (y changes to i, and only one l). Do not write \"beautifull\" or \"beutiful\". Do not say \"beautifuller\"; say \"more beautiful\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "beauty + ful = FULL of beauty. The y turns into i, and \"full\" loses one l.",
+    "formation": "beauty (noun) + -ful (full of) → beautiful. The y changes to i.",
+    "affixes": [
+     "-ful"
+    ],
+    "forms": []
+   },
+   {
+    "word": "beautifully",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a beautiful way; very well.",
+    "bn": "সুন্দরভাবে; চমৎকারভাবে",
+    "ipa": "/ˈbjuːtɪfli/",
+    "say": "BYOO-tih-flee",
+    "ex": {
+     "everyday": "My niece sings beautifully.",
+     "professional": "The report is beautifully designed and easy to read.",
+     "speaking": "My mother cooks beautifully, and I really miss her food when I am away.",
+     "writing": "Beautifully restored old buildings can attract tourists and create local jobs."
+    },
+    "syn": [
+     "wonderfully",
+     "perfectly",
+     "elegantly"
+    ],
+    "ant": [
+     "badly",
+     "poorly"
+    ],
+    "col": [
+     "beautifully designed",
+     "beautifully written",
+     "sing beautifully",
+     "beautifully decorated",
+     "work beautifully",
+     "beautifully presented"
+    ],
+    "grammar": "Adverb. After a verb (She writes beautifully) or before a past participle (beautifully decorated). It can also mean \"very well\": The plan worked beautifully.",
+    "mistakes": "Do not say \"She sings beautiful\". After a verb of action, use the adverb: \"She sings beautifully\". Here the l is double: beautiful + ly.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "Adjective for things, adverb for actions: a beautiful song, sung beautifully.",
+    "formation": "beautiful (adjective) + -ly → beautifully (adverb).",
+    "affixes": [
+     "-ful",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "beautify",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make a place or thing more beautiful.",
+    "bn": "সৌন্দর্য বাড়ানো; সুশোভিত করা",
+    "ipa": "/ˈbjuːtɪfaɪ/",
+    "say": "BYOO-tih-fy",
+    "ex": {
+     "everyday": "The neighbors planted flowers to beautify the street.",
+     "professional": "The council has a budget to beautify the area around the station.",
+     "speaking": "In my city, the authorities have beautified the lakeside with trees and walking paths.",
+     "writing": "Money spent on beautifying city centers could be better used to improve housing for the poor."
+    },
+    "syn": [
+     "decorate",
+     "improve",
+     "brighten"
+    ],
+    "ant": [
+     "spoil",
+     "ruin"
+    ],
+    "col": [
+     "beautify the city",
+     "beautify the area",
+     "beautify a park",
+     "efforts to beautify",
+     "beautify the surroundings"
+    ],
+    "grammar": "Transitive verb: beautify + place / thing. Rather formal, used mostly for towns, streets and public places. The noun is \"beautification\" (a city beautification project).",
+    "mistakes": "Do not use \"beautify\" for people getting ready. \"She is beautifying herself\" sounds odd; say \"She is doing her makeup\" or \"getting ready\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ify = to make: simplify (make simple), clarify (make clear), beautify (make beautiful).",
+    "formation": "beauty (noun) + -ify (to make) → beautify. The y changes to i.",
+    "affixes": [
+     "-ify"
+    ],
+    "forms": [
+     "beautifies",
+     "beautified",
+     "beautifying"
+    ]
+   }
+  ]
+ }
+]

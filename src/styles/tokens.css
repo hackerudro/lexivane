@@ -1,0 +1,149 @@
+/* Lexivane design tokens. Shared by the learning workspace (src/) and the public
+   website (site/). Components use these names only; no hard-coded colours. */
+:root {
+  /* colour: surfaces and text */
+  --bg: #f5f7fa;
+  --surface: #ffffff;
+  --surface-2: #eef1f6;
+  --surface-3: #e4e8ef;
+  --line: #dce2ea;
+  --line-strong: #c3ccd9;
+  --ink: #101725;
+  --ink-2: #667085;
+  --ink-3: #667085;
+  /* colour: brand */
+  --accent: #5267ef;
+  --accent-hover: #4254d6;
+  --accent-text: #3f51d1;
+  --accent-ink: #ffffff;
+  --accent-soft: #eceffe;
+  --accent-line: #c9d0fb;
+  /* colour: states only */
+  --good: #157f52;
+  --good-soft: #e3f4ec;
+  --warn: #955708;
+  --warn-soft: #fbf0d9;
+  --bad: #c0312e;
+  --bad-soft: #fbe9e8;
+  /* mastery stages: one hue, light to dark = further along */
+  --stage-0: #dce2ea;
+  --stage-1: #c9d0fb;
+  --stage-2: #9aa6f6;
+  --stage-3: #6b7bf1;
+  --stage-4: #4254d6;
+  --stage-5: #26328f;
+  /* charts: validated categorical order */
+  --series-1: #5267ef;
+  --series-2: #d9622b;
+  --series-3: #0f9a8d;
+  --scrim: rgba(16, 23, 37, 0.45);
+  --shadow-pop: 0 1px 2px rgba(16, 23, 37, 0.06), 0 8px 24px rgba(16, 23, 37, 0.1);
+  --ring: 0 0 0 3px rgba(82, 103, 239, 0.28);
+
+  /* type */
+  --font-brand: 'Space Grotesk Variable', 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-ui: 'Geist Variable', 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Noto Sans Arabic', 'Noto Sans Devanagari', 'Noto Sans CJK SC', 'Noto Sans JP', 'Noto Sans KR', sans-serif;
+  --font-read: 'Source Serif 4 Variable', 'Source Serif 4', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-mono: 'Geist Mono Variable', 'Geist Mono', ui-monospace, 'SF Mono', Consolas, monospace;
+  --font-bn: 'Noto Sans Bengali Variable', 'Noto Sans Bengali', 'Hind Siliguri', 'Nirmala UI', sans-serif;
+  --font-ipa: 'Segoe UI', 'Noto Sans', 'Lucida Sans Unicode', 'DejaVu Sans', system-ui, sans-serif;
+  --t-xs: 0.75rem;
+  --t-sm: 0.8125rem;
+  --t-md: 0.875rem;
+  --t-lg: 1rem;
+  --t-xl: 1.25rem;
+
+  /* 8-point spacing */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+  --s8: 64px;
+
+  /* shape and motion */
+  --r-sm: 4px;
+  --r-md: 6px;
+  --r-lg: 8px;
+  --r-xl: 12px;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --fast: 120ms;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #0b0f19;
+    --surface: #141a26;
+    --surface-2: #1b2231;
+    --surface-3: #232c3e;
+    --line: #252e40;
+    --line-strong: #364258;
+    --ink: #f4f6fa;
+    --ink-2: #a3aec2;
+    --ink-3: #8b97ad;
+    --accent: #8290ff;
+    --accent-hover: #9aa6ff;
+    --accent-text: #a4aeff;
+    --accent-ink: #0b0f19;
+    --accent-soft: #1c2244;
+    --accent-line: #2f3a75;
+    --good: #4fd39a;
+    --good-soft: #11291f;
+    --warn: #f0b955;
+    --warn-soft: #2e2410;
+    --bad: #f58682;
+    --bad-soft: #331817;
+    --stage-0: #252e40;
+    --stage-1: #2b3566;
+    --stage-2: #3f4ca0;
+    --stage-3: #5a69d9;
+    --stage-4: #8290ff;
+    --stage-5: #c6ccff;
+    --series-1: #8290ff;
+    --series-2: #e67f41;
+    --series-3: #25b3a4;
+    --scrim: rgba(3, 5, 10, 0.66);
+    --shadow-pop: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px rgba(0, 0, 0, 0.45);
+    --ring: 0 0 0 3px rgba(130, 144, 255, 0.35);
+    color-scheme: dark;
+  }
+}
+:root[data-theme='dark'] {
+  --bg: #0b0f19;
+  --surface: #141a26;
+  --surface-2: #1b2231;
+  --surface-3: #232c3e;
+  --line: #252e40;
+  --line-strong: #364258;
+  --ink: #f4f6fa;
+  --ink-2: #a3aec2;
+  --ink-3: #8b97ad;
+  --accent: #8290ff;
+  --accent-hover: #9aa6ff;
+  --accent-text: #a4aeff;
+  --accent-ink: #0b0f19;
+  --accent-soft: #1c2244;
+  --accent-line: #2f3a75;
+  --good: #4fd39a;
+  --good-soft: #11291f;
+  --warn: #f0b955;
+  --warn-soft: #2e2410;
+  --bad: #f58682;
+  --bad-soft: #331817;
+  --stage-0: #252e40;
+  --stage-1: #2b3566;
+  --stage-2: #3f4ca0;
+  --stage-3: #5a69d9;
+  --stage-4: #8290ff;
+  --stage-5: #c6ccff;
+  --series-1: #8290ff;
+  --series-2: #e67f41;
+  --series-3: #25b3a4;
+  --scrim: rgba(3, 5, 10, 0.66);
+  --shadow-pop: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px rgba(0, 0, 0, 0.45);
+  --ring: 0 0 0 3px rgba(130, 144, 255, 0.35);
+  color-scheme: dark;
+}

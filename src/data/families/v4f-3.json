@@ -1,0 +1,933 @@
+[
+ {
+  "id": "saturate",
+  "base": "saturate",
+  "lists": [
+   "ielts",
+   "science",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "science",
+   "healthcare"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Saturate is the action: to make something completely wet, or to fill something so completely that no more can be added. Saturation is the noun for this state of being completely full. Saturated is the adjective: completely wet or completely full. Unsaturated is the negative, used mainly for a kind of fat or for a chemical solution that could still take more.",
+  "root": {
+   "form": "satur",
+   "origin": "Latin",
+   "meaning": "full; having had enough (saturare: to fill completely)"
+  },
+  "usage": {
+   "basic": "There are already so many coffee shops in the city center that a new one will not easily find customers.",
+   "improved": "The market for coffee shops in the city center is saturated, so a new one will struggle to find customers.",
+   "target": "saturated",
+   "why": "\"Saturated\" says in one word that a market is completely full: the possible customers are already served, so nothing more can be added. It is the standard business term.",
+   "avoid": "Do not use \"saturated\" for a person who has eaten enough or for a full bus. \"I am saturated\" after dinner is wrong; say \"I am full\". \"The bus was saturated\" is also wrong; say \"packed\" or \"full\". Use it for liquids, markets, colors and fats."
+  },
+  "related": [
+   {
+    "word": "soak",
+    "note": "To make something very wet, or to leave it in liquid. The everyday word; saturate is more formal and means wet right through."
+   },
+   {
+    "word": "drench",
+    "note": "To make someone or something completely wet, usually with rain or thrown water."
+   },
+   {
+    "word": "flood",
+    "note": "To fill a place or a market with too much of something: flood the market with cheap goods."
+   }
+  ],
+  "members": [
+   {
+    "word": "saturate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To make something completely wet; to fill something so completely that no more can be added.",
+    "bn": "সম্পূর্ণ ভিজিয়ে দেওয়া; পরিপূর্ণ করে ফেলা; (বাজার) ছেয়ে ফেলা",
+    "ipa": "/ˈsætʃəreɪt/",
+    "say": "SACH-uh-rayt",
+    "ex": {
+     "everyday": "Heavy rain saturated the ground, and the football field turned to mud.",
+     "professional": "Cheap imports have saturated the market, so local producers are cutting prices.",
+     "speaking": "When I water my plants, I saturate the soil and then leave it for a week.",
+     "writing": "Once advertisers saturate every public space with messages, people simply stop noticing them."
+    },
+    "syn": [
+     "soak",
+     "drench",
+     "fill",
+     "flood"
+    ],
+    "ant": [
+     "dry",
+     "drain"
+    ],
+    "col": [
+     "saturate the market",
+     "saturate the soil",
+     "saturate the ground",
+     "saturate something with water",
+     "completely saturate"
+    ],
+    "grammar": "Transitive verb: saturate something (with something). Very often passive: the towel was saturated with water; the market is saturated with cheap phones.",
+    "mistakes": "The preposition is \"with\", not \"of\", for the thing that fills: \"the air was saturated with smoke\", not \"saturated of smoke\". And do not use saturate for making a person full of food.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Latin satur meant \"full\". Think of a sponge that has drunk so much water that it cannot take one more drop: it is saturated.",
+    "formation": "From Latin saturare (to fill completely), from satur (full). The verb ending is -ate.",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "saturates",
+     "saturated",
+     "saturating"
+    ]
+   },
+   {
+    "word": "saturation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The state of being completely full or completely wet, so that nothing more can be added.",
+    "bn": "সম্পৃক্তি; পরিপূর্ণতা",
+    "ipa": "/ˌsætʃəˈreɪʃən/",
+    "say": "sach-uh-RAY-shun",
+    "ex": {
+     "everyday": "After a week of rain, the garden had reached saturation and water lay on the grass.",
+     "professional": "Sales have slowed because the market for smartphones is close to saturation.",
+     "speaking": "I think I've reached saturation point with social media; I can't take in any more news.",
+     "writing": "When a labor market reaches saturation, even well-qualified graduates may struggle to find work."
+    },
+    "syn": [
+     "fullness"
+    ],
+    "ant": [],
+    "col": [
+     "saturation point",
+     "market saturation",
+     "reach saturation",
+     "saturation coverage",
+     "oxygen saturation",
+     "color saturation"
+    ],
+    "grammar": "Uncountable noun. Common in \"saturation point\" (the stage at which no more can be added or accepted) and after another noun: market saturation, oxygen saturation, color saturation.",
+    "mistakes": "Say \"reach saturation\" or \"reach saturation point\", not \"arrive to saturation\". After \"be\", use the adjective: \"the market is saturated\", not \"the market is saturation\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "saturate + ion. At saturation point a sponge, a market or a tired brain says the same thing: no more, I am full.",
+    "formation": "saturate (verb) + -ion → saturation (noun). The final e is dropped.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": []
+   },
+   {
+    "word": "saturated",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Completely wet; completely full, so that nothing more can be added. Saturated fat is the kind found in butter, cheese and fatty meat.",
+    "bn": "সম্পৃক্ত; পুরোপুরি ভেজা; পরিপূর্ণ",
+    "ipa": "/ˈsætʃəreɪtɪd/",
+    "say": "SACH-uh-ray-tid",
+    "ex": {
+     "everyday": "My shoes were saturated after ten minutes in the storm.",
+     "professional": "Entering a saturated market requires a product that is clearly different from the rest.",
+     "speaking": "I try to eat less saturated fat, so I cook with oil and not with butter.",
+     "writing": "When a profession is already saturated with graduates, practical experience often matters more than an additional degree."
+    },
+    "syn": [
+     "soaked",
+     "drenched",
+     "full"
+    ],
+    "ant": [
+     "dry",
+     "unsaturated"
+    ],
+    "col": [
+     "saturated fat",
+     "a saturated market",
+     "saturated with water",
+     "saturated soil",
+     "a saturated solution",
+     "saturated colors"
+    ],
+    "grammar": "Adjective, before a noun (saturated fat, a saturated market) or after \"be\", often with \"with\": the cloth was saturated with oil. It is the past participle of saturate used as an adjective.",
+    "mistakes": "Saturated is an absolute idea, like full, so \"very saturated\" is unusual for markets and liquids; say \"completely saturated\" or \"almost saturated\". (For colors, \"highly saturated\" is normal.)",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A saturated sponge drips when you lift it. A saturated market is the same: anything new that you add simply falls out.",
+    "formation": "saturate (verb) + -d → saturated (adjective): the past participle used as an adjective.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unsaturated",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "(Of fats and oils) of the kind found mostly in plants and fish, usually liquid at room temperature; (of a solution) able to take in more of a substance.",
+    "bn": "অসম্পৃক্ত",
+    "ipa": "/ʌnˈsætʃəreɪtɪd/",
+    "say": "un-SACH-uh-ray-tid",
+    "ex": {
+     "everyday": "The label says that this oil is high in unsaturated fat.",
+     "professional": "The dietitian advised the patient to replace butter with unsaturated oils.",
+     "speaking": "I've read that unsaturated fats are a better choice, so I eat nuts and fish quite often.",
+     "writing": "Public health campaigns often encourage people to choose unsaturated fats over saturated ones."
+    },
+    "syn": [],
+    "ant": [
+     "saturated"
+    ],
+    "col": [
+     "unsaturated fat",
+     "unsaturated oils",
+     "unsaturated fatty acids",
+     "an unsaturated solution",
+     "high in unsaturated fat"
+    ],
+    "grammar": "Adjective, almost always before a noun: unsaturated fat, unsaturated oils. It is a term from food science and chemistry; it is not the general opposite of saturated in its other meanings.",
+    "mistakes": "Do not use unsaturated for something that is simply dry or not full. A dry towel is \"dry\", not \"unsaturated\", and for a market with space for new sellers it is more natural to say \"there is still room in the market\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "un- (not) + saturated. On a food label the two words sit side by side: saturated fat and unsaturated fat.",
+    "formation": "un- (not) + saturated (adjective) → unsaturated (adjective).",
+    "affixes": [
+     "un-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "savage",
+  "base": "savage",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "crime",
+   "culture"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Savage is the adjective: very violent, cruel or fierce. Savagely is the adverb: in a very violent or cruel way. Savagery is the noun for extreme violence and cruelty. Savage is also a verb: to attack someone violently, or to criticize someone or something very strongly.",
+  "root": {
+   "form": "silvaticus",
+   "origin": "Latin",
+   "meaning": "of the woods, wild (from silva, a forest)"
+  },
+  "usage": {
+   "basic": "The reviewers said very cruel things about his first novel.",
+   "improved": "The reviewers made a savage attack on his first novel.",
+   "target": "savage",
+   "why": "\"Savage\" shows that the criticism was not just negative but fierce and meant to hurt. One word carries the strength of the attack.",
+   "avoid": "Do not call a person or a group of people \"a savage\" or \"savages\". This old noun was used to insult people from other cultures and is offensive today. Also, in formal writing avoid the slang use of \"savage\" as praise (\"That reply was savage!\")."
+  },
+  "related": [
+   {
+    "word": "brutal",
+    "note": "Violent and cruel, with no pity. Very close in meaning; \"savage\" adds the idea of wild, uncontrolled force."
+   },
+   {
+    "word": "fierce",
+    "note": "Strong, angry and ready to attack. Fierce can be positive (fierce loyalty); savage almost never is."
+   },
+   {
+    "word": "vicious",
+    "note": "Cruel and meant to hurt: a vicious dog, a vicious rumor."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "salvage",
+    "note": "To save something from damage or loss (salvage goods from a fire). One extra letter, and almost the opposite idea."
+   }
+  ],
+  "members": [
+   {
+    "word": "savage",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Very violent, cruel or fierce; causing great harm or pain.",
+    "bn": "হিংস্র; নির্মম; বর্বর",
+    "ipa": "/ˈsævɪdʒ/",
+    "say": "SAV-ij",
+    "ex": {
+     "everyday": "A savage storm tore the roofs off several houses in the village.",
+     "professional": "The company announced savage cuts to its training budget.",
+     "speaking": "I once saw a savage fight between two street dogs, and it really frightened me.",
+     "writing": "Savage reductions in public spending often hurt the poorest families most."
+    },
+    "syn": [
+     "brutal",
+     "fierce",
+     "vicious",
+     "ferocious"
+    ],
+    "ant": [
+     "gentle",
+     "mild"
+    ],
+    "col": [
+     "a savage attack",
+     "savage cuts",
+     "a savage dog",
+     "savage criticism",
+     "a savage storm",
+     "a savage beating"
+    ],
+    "grammar": "Adjective, before a noun (a savage attack) or after \"be\" (the criticism was savage). The old noun \"a savage\" for a person is offensive and should not be used.",
+    "mistakes": "Do not confuse savage with salvage. To salvage something is to save it from damage: \"They salvaged the furniture from the flood\", not \"They savaged the furniture\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Savage comes from a Latin word for \"forest\". Think of a wild animal from the forest: fierce and dangerous.",
+    "formation": "From Old French sauvage (wild), from Latin silvaticus (of the woods). Savage is the base word of this family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "savagely",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a very violent, cruel or fierce way.",
+    "bn": "হিংস্রভাবে; নির্মমভাবে",
+    "ipa": "/ˈsævɪdʒli/",
+    "say": "SAV-ij-lee",
+    "ex": {
+     "everyday": "The wind blew savagely all night and kept us awake.",
+     "professional": "The plan was savagely criticized at the board meeting.",
+     "speaking": "I remember a film that was savagely attacked by critics, but I actually enjoyed it.",
+     "writing": "Budgets for the arts were savagely reduced during the economic crisis."
+    },
+    "syn": [
+     "brutally",
+     "fiercely",
+     "viciously"
+    ],
+    "ant": [
+     "gently"
+    ],
+    "col": [
+     "savagely attacked",
+     "savagely beaten",
+     "savagely criticized",
+     "savagely cut",
+     "savagely funny"
+    ],
+    "grammar": "Adverb. Usually before a past participle (savagely attacked, savagely beaten) or after a verb (the dog bit him savagely).",
+    "mistakes": "Spelling: savage + -ly keeps the e: savagely, not \"savagly\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "savage + ly. Imagine an angry dog pulling savagely at its chain.",
+    "formation": "savage (adjective) + -ly → savagely (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "savagery",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Extreme violence and cruelty.",
+    "bn": "বর্বরতা; নৃশংসতা; হিংস্রতা",
+    "ipa": "/ˈsævɪdʒri/",
+    "say": "SAV-ij-ree",
+    "ex": {
+     "everyday": "The savagery of the storm shocked everyone on the island.",
+     "professional": "The reporter described the savagery of the fighting in careful, calm language.",
+     "speaking": "I avoid war films because I find the savagery on screen hard to watch.",
+     "writing": "History shows that the savagery of war harms ordinary people far more than their leaders."
+    },
+    "syn": [
+     "brutality",
+     "cruelty",
+     "barbarity"
+    ],
+    "ant": [
+     "gentleness",
+     "kindness"
+    ],
+    "col": [
+     "the savagery of war",
+     "an act of savagery",
+     "sheer savagery",
+     "the savagery of the attack"
+    ],
+    "grammar": "Uncountable noun: no \"a\" and normally no plural. Common pattern: the savagery of + noun (the savagery of the attack).",
+    "mistakes": "The usual noun is savagery. \"Savageness\" exists but is rare, and \"savagity\" is not a word. Say \"the savagery of the attack\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "-ry makes a noun for a kind of behavior (bravery, slavery). Savagery is savage behavior.",
+    "formation": "savage (adjective) + -ry → savagery (noun).",
+    "affixes": [
+     "-ry"
+    ],
+    "forms": []
+   },
+   {
+    "word": "savage",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To attack a person or an animal violently; also, to criticize someone or something very strongly.",
+    "bn": "হিংস্রভাবে আক্রমণ করা; তীব্র সমালোচনা করা",
+    "ipa": "/ˈsævɪdʒ/",
+    "say": "SAV-ij",
+    "ex": {
+     "everyday": "A neighbor's sheep was savaged by a loose dog last week.",
+     "professional": "The new policy was savaged by staff at the open meeting.",
+     "speaking": "My favorite band's last album was savaged by reviewers, but I still listen to it.",
+     "writing": "Proposals that are savaged in the press are sometimes quietly improved and accepted later."
+    },
+    "syn": [
+     "maul",
+     "attack",
+     "tear into"
+    ],
+    "ant": [
+     "praise"
+    ],
+    "col": [
+     "savaged by a dog",
+     "savaged by critics",
+     "savaged in the press",
+     "be badly savaged"
+    ],
+    "grammar": "Transitive verb: savage + object. Very often passive: be savaged by a dog, be savaged by critics. It is most common in news writing.",
+    "mistakes": "Do not use it for mild criticism. \"My teacher savaged my essay\" means the teacher attacked it fiercely. For normal feedback say \"criticized\" or \"corrected\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "A savage dog savages; a savage review savages a film. The adjective and the verb share the same fierce picture.",
+    "formation": "savage (adjective) → savage (verb): the same form used as a verb, with no ending added.",
+    "affixes": [],
+    "forms": [
+     "savages",
+     "savaged",
+     "savaging"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "scandal",
+  "base": "scandal",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "politics",
+   "society",
+   "crime"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Scandal is the noun: behavior or an event that people think is morally wrong and shocking, and the public anger and talk that follow. Scandalous is the adjective: shocking and wrong. Scandalize is the verb: to shock people by doing something they think is wrong.",
+  "root": {
+   "form": "skandalon",
+   "origin": "Greek",
+   "meaning": "a trap; something that makes a person fall"
+  },
+  "usage": {
+   "basic": "The minister left his job after the bad story about the missing money became public.",
+   "improved": "The minister resigned after a scandal over the missing money.",
+   "target": "scandal",
+   "why": "\"Scandal\" names the whole situation in one word: the wrong behavior, the public shock and the damage to a reputation.",
+   "avoid": "Do not use \"scandal\" for a small problem or an ordinary mistake. \"There was a scandal because the bus was late\" sounds wrong; say \"people were annoyed\". A scandal involves behavior that many people find shocking or dishonest."
+  },
+  "related": [
+   {
+    "word": "controversy",
+    "note": "Strong public disagreement about something. A controversy needs no wrongdoing; a scandal does."
+   },
+   {
+    "word": "disgrace",
+    "note": "The loss of respect that follows bad behavior. A scandal often ends in disgrace."
+   },
+   {
+    "word": "corruption",
+    "note": "Dishonest use of power, for example taking bribes. It is a common cause of political scandals."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "sandal",
+    "note": "A light open shoe for hot weather. Only one letter is missing, so check your spelling."
+   }
+  ],
+  "members": [
+   {
+    "word": "scandal",
+    "pos": "noun",
+    "role": "base",
+    "def": "Behavior or an event that many people think is shocking and morally wrong, and the public anger and talk that it causes.",
+    "bn": "কেলেঙ্কারি; কলঙ্ক",
+    "ipa": "/ˈskændəl/",
+    "say": "SKAN-dul",
+    "ex": {
+     "everyday": "The whole town was talking about the scandal at the local football club.",
+     "professional": "The firm lost several clients after a scandal involving false invoices.",
+     "speaking": "I think a scandal spreads much faster now, because everyone shares news on their phones.",
+     "writing": "Repeated financial scandals have reduced public trust in large institutions."
+    },
+    "syn": [
+     "disgrace",
+     "outrage"
+    ],
+    "ant": [],
+    "col": [
+     "a political scandal",
+     "a financial scandal",
+     "a corruption scandal",
+     "a scandal breaks",
+     "be involved in a scandal",
+     "cause a scandal"
+    ],
+    "grammar": "Countable noun for an event (a scandal, several scandals); uncountable for shocked talk (a life full of scandal). Patterns: a scandal over / about / involving something. \"It is a scandal that...\" means that something is shockingly wrong.",
+    "mistakes": "When the story becomes public, say \"the scandal broke\", not \"the scandal opened\" or \"the scandal came\". Remember the article for one event: \"It was a scandal\", not \"It was scandal\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "The Greek root meant a trap that makes you fall. A scandal makes a well-known person fall from a high position.",
+    "formation": "From Greek skandalon (a trap, something that makes a person fall), through Latin scandalum. Scandal is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "scandals"
+    ]
+   },
+   {
+    "word": "scandalous",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Shocking and morally wrong; so bad that people feel angry.",
+    "bn": "কলঙ্কজনক; লজ্জাজনক; নিন্দনীয়",
+    "ipa": "/ˈskændələs/",
+    "say": "SKAN-duh-lus",
+    "ex": {
+     "everyday": "It is scandalous that the lift in our building has been broken for six months.",
+     "professional": "The auditors found a scandalous waste of public money.",
+     "speaking": "Honestly, I think the price of rent in my city is scandalous.",
+     "writing": "Many people consider it scandalous when public money is spent on luxury offices."
+    },
+    "syn": [
+     "shocking",
+     "disgraceful",
+     "outrageous",
+     "shameful"
+    ],
+    "ant": [
+     "respectable",
+     "decent"
+    ],
+    "col": [
+     "scandalous behavior",
+     "a scandalous waste",
+     "a scandalous story",
+     "scandalous rumors",
+     "it is scandalous that"
+    ],
+    "grammar": "Adjective. Before a noun (scandalous behavior) or after \"be\". Common pattern: It is scandalous that + clause.",
+    "mistakes": "Spelling: keep the -al of the noun and add -ous: scandalous, not \"scandalus\" or \"scandelous\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ous means \"full of\" (dangerous = full of danger). Scandalous = full of scandal.",
+    "formation": "scandal (noun) + -ous → scandalous (adjective).",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "scandalize",
+    "alt": [
+     "scandalise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To shock people by doing or saying something that they think is morally wrong.",
+    "bn": "(অশোভন আচরণে) স্তম্ভিত করা; মর্মাহত করা",
+    "ipa": "/ˈskændəlaɪz/",
+    "say": "SKAN-duh-lyze",
+    "ex": {
+     "everyday": "My grandmother was scandalized when my cousin wore jeans to the wedding.",
+     "professional": "The manager's rude joke scandalized several visitors at the conference.",
+     "speaking": "My parents were scandalized when I told them how much I had paid for my phone.",
+     "writing": "Art that scandalizes one generation is often admired by the next."
+    },
+    "syn": [
+     "shock",
+     "outrage",
+     "appall"
+    ],
+    "ant": [],
+    "col": [
+     "be scandalized by",
+     "scandalize the neighbors",
+     "scandalize society",
+     "deeply scandalized",
+     "scandalize public opinion"
+    ],
+    "grammar": "Transitive verb: scandalize + person. Very often passive: be scandalized by / at something; be scandalized that + clause.",
+    "mistakes": "The person who feels the shock is the object, not the subject. Say \"His behavior scandalized the guests\" or \"The guests were scandalized\", not \"The guests scandalized at his behavior\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ize means \"to cause\". To scandalize people is to cause a feeling of scandal in them.",
+    "formation": "scandal (noun) + -ize → scandalize (verb).",
+    "affixes": [
+     "-ize"
+    ],
+    "forms": [
+     "scandalizes",
+     "scandalized",
+     "scandalizing",
+     "scandalises",
+     "scandalised",
+     "scandalising"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "scarce",
+  "base": "scarce",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "economy",
+   "environment"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Scarce is the adjective: there is not enough of something, so it is hard to find or get. Scarcity is the noun: a situation in which something is scarce. Scarcely is the adverb, but its meaning has moved: it means \"almost not\" or \"only just\", like \"hardly\".",
+  "usage": {
+   "basic": "In the dry season there is not enough clean water in many villages.",
+   "improved": "In the dry season clean water is scarce in many villages.",
+   "target": "scarce",
+   "why": "\"Scarce\" says in one word that something people need is hard to get because there is too little of it. It is the usual word for resources such as water, food, jobs and land.",
+   "avoid": "Do not use \"scarce\" for things that are unusual but that nobody needs in large amounts. \"A scarce painting\" sounds wrong; say \"a rare painting\". Scarce is for things that people normally need or expect to find in good supply."
+  },
+  "related": [
+   {
+    "word": "rare",
+    "note": "Not often seen or found, and often valuable: a rare bird, a rare stamp. Scarce is about supply that is too small for the need."
+   },
+   {
+    "word": "shortage",
+    "note": "A noun for a situation in which there is not enough of something: a water shortage. Close to scarcity, but more everyday."
+   },
+   {
+    "word": "hardly",
+    "note": "Almost not. It means the same as scarcely and is more common in everyday speech."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "scare",
+    "note": "To frighten someone. \"Scares\" and \"scarce\" look alike, but scarce has nothing to do with fear."
+   }
+  ],
+  "members": [
+   {
+    "word": "scarce",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Not enough to meet people's needs, and so hard to find or get.",
+    "bn": "দুষ্প্রাপ্য; অপ্রতুল; দুর্লভ",
+    "ipa": "/skɛrs/",
+    "say": "SKAIRS",
+    "ex": {
+     "everyday": "Fresh vegetables are scarce in the market after the floods.",
+     "professional": "Skilled engineers are scarce, so the company trains its own staff.",
+     "speaking": "Good jobs are scarce in my hometown, so many young people move to the capital.",
+     "writing": "Governments must decide how to share scarce resources among competing needs."
+    },
+    "syn": [
+     "in short supply",
+     "limited",
+     "insufficient"
+    ],
+    "ant": [
+     "plentiful",
+     "abundant"
+    ],
+    "col": [
+     "scarce resources",
+     "scarce water",
+     "become scarce",
+     "increasingly scarce",
+     "jobs are scarce",
+     "scarce land"
+    ],
+    "grammar": "Adjective. Often after \"be\" or \"become\" (food became scarce), and before a noun in phrases such as \"scarce resources\". Comparative: scarcer; superlative: scarcest. The informal phrase \"make yourself scarce\" means to go away in order to avoid trouble.",
+    "mistakes": "Do not use scarce for \"rare\". Say \"a rare bird\" (few exist), but \"food is scarce\" (there is not enough). Also say \"Water is scarce here\", not \"Water is scarcely here\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "When something is scarce, people get SCAREd that it will run out. Scarce = a scary shortage.",
+    "formation": "Borrowed in the Middle Ages from a northern French word meaning \"small in amount\". Scarce is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "scarcer",
+     "scarcest"
+    ]
+   },
+   {
+    "word": "scarcely",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Almost not; only just. It has nearly the same meaning as \"hardly\".",
+    "bn": "প্রায় না; বলতে গেলে না-ই; সবেমাত্র",
+    "ipa": "/ˈskɛrsli/",
+    "say": "SKAIRS-lee",
+    "ex": {
+     "everyday": "I was so tired that I could scarcely keep my eyes open.",
+     "professional": "The office had scarcely opened when the first complaint arrived.",
+     "speaking": "I scarcely knew anyone when I started university, so the first weeks were hard.",
+     "writing": "There is scarcely any area of modern life that technology has not changed."
+    },
+    "syn": [
+     "hardly",
+     "barely",
+     "only just"
+    ],
+    "ant": [],
+    "col": [
+     "can scarcely believe",
+     "scarcely any",
+     "scarcely ever",
+     "scarcely enough",
+     "scarcely had ... when"
+    ],
+    "grammar": "Adverb, placed before the main verb or after the first helping verb (could scarcely move). It is already negative, so do not add \"not\". Formal pattern with the verb before the subject: Scarcely had we sat down when the phone rang.",
+    "mistakes": "No double negative: say \"I could scarcely hear him\", not \"I couldn't scarcely hear him\". And scarcely does not mean \"in small supply\": say \"Water is scarce\", not \"Water is scarcely\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Scarcely = hardly. If money is scarce, you can scarcely pay the rent: a scarce amount makes things scarcely possible.",
+    "formation": "scarce (adjective) + -ly → scarcely (adverb). The meaning has changed to \"almost not\".",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "scarcity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A situation in which there is not enough of something that people need.",
+    "bn": "অভাব; ঘাটতি; দুষ্প্রাপ্যতা",
+    "ipa": "/ˈskɛrsəti/",
+    "say": "SKAIR-suh-tee",
+    "ex": {
+     "everyday": "The scarcity of parking spaces makes shopping in the city center stressful.",
+     "professional": "A scarcity of trained nurses is slowing the opening of the new clinic.",
+     "speaking": "In my area the main problem in summer is the scarcity of clean drinking water.",
+     "writing": "Water scarcity could become a serious source of tension between neighboring regions."
+    },
+    "syn": [
+     "shortage",
+     "lack",
+     "insufficiency"
+    ],
+    "ant": [
+     "abundance",
+     "plenty"
+    ],
+    "col": [
+     "water scarcity",
+     "food scarcity",
+     "scarcity of resources",
+     "a scarcity of jobs",
+     "a time of scarcity"
+    ],
+    "grammar": "Usually uncountable; sometimes \"a scarcity of + noun\". The plural scarcities is rare. Patterns: (a) scarcity of something; noun + scarcity (water scarcity).",
+    "mistakes": "Use \"of\", not \"in\" or \"for\": \"a scarcity of water\", not \"a scarcity in water\". Spelling: drop the e of scarce before -ity: scarcity.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ity makes a noun from an adjective (real → reality). Scarce → scarcity: the state of being scarce.",
+    "formation": "scarce (adjective) + -ity → scarcity (noun). The final e is dropped.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": [
+     "scarcities"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sculpture",
+  "base": "sculpture",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "culture"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Sculpture is the noun: a work of art made by shaping stone, wood, metal or clay, and also the art of making such works. A sculptor is the artist who makes sculptures. Sculpt is the verb: to make a sculpture, or to shape something carefully.",
+  "root": {
+   "form": "sculpere",
+   "origin": "Latin",
+   "meaning": "to carve: to cut a shape out of stone or wood"
+  },
+  "usage": {
+   "basic": "There is a large stone figure of a horse in front of the museum.",
+   "improved": "There is a large stone sculpture of a horse in front of the museum.",
+   "target": "sculpture",
+   "why": "\"Sculpture\" tells the listener that the object is a work of art made by shaping a solid material. \"Figure\" is vaguer and could be a toy or a drawing.",
+   "avoid": "Do not use \"sculpture\" for flat art. A painting, drawing or photograph is never a sculpture, even when it shows a person. A sculpture always has a solid form that you can walk around or touch."
+  },
+  "related": [
+   {
+    "word": "statue",
+    "note": "A sculpture of a person or an animal, often large and in a public place. Every statue is a sculpture, but a sculpture can have any shape."
+   },
+   {
+    "word": "carve",
+    "note": "To cut wood or stone into a shape. Carving is one way to sculpt; a sculptor may also work with clay or metal."
+   },
+   {
+    "word": "monument",
+    "note": "A structure built to remember a person or an event. It may include sculpture."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "scripture",
+    "note": "The holy writings of a religion. The spelling is close, but the meaning has nothing to do with art."
+   }
+  ],
+  "members": [
+   {
+    "word": "sculpture",
+    "pos": "noun",
+    "role": "base",
+    "def": "A work of art made by shaping a solid material such as stone, wood, metal or clay; also the art of making such works.",
+    "bn": "ভাস্কর্য",
+    "ipa": "/ˈskʌlptʃər/",
+    "say": "SKULP-chur",
+    "ex": {
+     "everyday": "The children made small sculptures of animals from clay.",
+     "professional": "The hotel ordered a bronze sculpture for its main entrance.",
+     "speaking": "There is a tall metal sculpture near my university, and people often meet beside it.",
+     "writing": "Public sculpture can give a city a sense of identity and history."
+    },
+    "syn": [
+     "statue",
+     "carving",
+     "figure"
+    ],
+    "ant": [],
+    "col": [
+     "a bronze sculpture",
+     "a stone sculpture",
+     "modern sculpture",
+     "a sculpture garden",
+     "a piece of sculpture",
+     "an ice sculpture"
+    ],
+    "grammar": "Countable for one work (a sculpture, three sculptures); uncountable for the art form (she studied sculpture). Pattern: a sculpture of + person or thing.",
+    "mistakes": "Sculpture is the work; the person is a sculptor. Say \"He is a sculptor\", not \"He is a sculpture\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A picture is flat; a sculpture is a shape you can walk around. Both words end in -ture.",
+    "formation": "From Latin sculptura, from sculpere (to carve). Sculpture is the base word of this family.",
+    "affixes": [
+     "-ure"
+    ],
+    "forms": [
+     "sculptures"
+    ]
+   },
+   {
+    "word": "sculptor",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An artist who makes sculptures.",
+    "bn": "ভাস্কর",
+    "ipa": "/ˈskʌlptər/",
+    "say": "SKULP-tur",
+    "ex": {
+     "everyday": "My neighbor is a sculptor who works with old pieces of metal.",
+     "professional": "The council hired a local sculptor to design the memorial.",
+     "speaking": "If I had the talent, I would love to be a sculptor and work with wood.",
+     "writing": "A sculptor must understand both the material and the space in which the work will stand."
+    },
+    "syn": [
+     "artist",
+     "carver"
+    ],
+    "ant": [],
+    "col": [
+     "a local sculptor",
+     "a talented sculptor",
+     "a sculptor's studio",
+     "work as a sculptor",
+     "a well-known sculptor"
+    ],
+    "grammar": "Countable noun for a person, used for men and women. The old word \"sculptress\" for a woman is rarely used now.",
+    "mistakes": "Spelling: the ending is -or, not -er: sculptor, not \"sculpter\". Do not mix it up with sculpture, which is the work of art.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-or is a person who does something: actor, doctor, sculptor.",
+    "formation": "sculpt- (the stem of sculpture) + -or (a person who does something) → sculptor (noun, a person).",
+    "affixes": [
+     "-or"
+    ],
+    "forms": [
+     "sculptors"
+    ]
+   },
+   {
+    "word": "sculpt",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make a work of art by shaping stone, wood, clay or metal; also, to give something a shape with great care.",
+    "bn": "ভাস্কর্য গড়া; খোদাই করে আকার দেওয়া",
+    "ipa": "/skʌlpt/",
+    "say": "SKULPT",
+    "ex": {
+     "everyday": "My aunt sculpts small birds out of soap as a hobby.",
+     "professional": "The artist sculpted the figure from a single block of marble.",
+     "speaking": "I tried sculpting with clay at school, and I was surprised by how relaxing it was.",
+     "writing": "Over thousands of years, wind and water have sculpted the rocks along the coast into strange shapes."
+    },
+    "syn": [
+     "carve",
+     "shape",
+     "model"
+    ],
+    "ant": [],
+    "col": [
+     "sculpt a figure",
+     "sculpt in clay",
+     "sculpt from marble",
+     "sculpted by the wind",
+     "beautifully sculpted"
+    ],
+    "grammar": "Verb, with or without an object. Patterns: sculpt something from / out of a material (sculpt a head from stone); sculpt in a material (sculpt in bronze). The activity is called sculpture or sculpting.",
+    "mistakes": "Use \"from\" or \"out of\" for the material: \"sculpted from wood\", not \"sculpted by wood\". \"By\" names the maker: \"sculpted by a local artist\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Sculpt is sculpture cut short: the action that produces a sculpture.",
+    "formation": "sculpture (noun) and sculptor (noun), with the ending removed → sculpt (verb). The verb was made later than the two nouns.",
+    "affixes": [],
+    "forms": [
+     "sculpts",
+     "sculpted",
+     "sculpting"
+    ]
+   }
+  ]
+ }
+]

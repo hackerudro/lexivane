@@ -1,0 +1,1089 @@
+[
+ {
+  "id": "forge",
+  "base": "forge",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "crime",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Forge is the verb. It has two main meanings: to make an illegal copy of a document, signature or banknote in order to cheat people; and to build something strong, such as a friendship or an agreement, through effort. Forgery is the crime of making illegal copies, or the false copy itself. A forger is a person who makes them.",
+  "root": {
+   "form": "fabrica",
+   "origin": "Latin (through Old French forge)",
+   "meaning": "a workshop, a place where things are made"
+  },
+  "usage": {
+   "basic": "He made a false copy of his manager's signature on the form.",
+   "improved": "He forged his manager's signature on the form.",
+   "target": "forged",
+   "why": "\"Forge\" is the exact verb for making a false copy of a signature, document or banknote in order to cheat. It carries the idea of a crime in one word.",
+   "avoid": "Use \"forge\" for documents, signatures, money and works of art. For cheap copies of branded goods, people usually say \"fake\" or \"counterfeit\": \"a fake watch\", not \"a forged watch\"."
+  },
+  "related": [
+   {
+    "word": "fake",
+    "note": "The everyday word, as noun, adjective and verb: a fake passport, the watch is a fake. Less formal than forge and forgery."
+   },
+   {
+    "word": "counterfeit",
+    "note": "Used mainly for false money and false branded goods: counterfeit banknotes, counterfeit medicines."
+   },
+   {
+    "word": "fraud",
+    "note": "The wider crime of cheating people to get money. Forgery is often one part of a fraud."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "forget",
+    "note": "To be unable to remember. It ends in t and has the past forms forgot, forgotten. Forge is regular: forged."
+   },
+   {
+    "word": "forgo",
+    "note": "To decide not to have or do something that you would like: forgo a holiday to save money."
+   }
+  ],
+  "members": [
+   {
+    "word": "forge",
+    "pos": "verb",
+    "role": "base",
+    "def": "To make an illegal copy of something, such as a signature or a document, in order to cheat people.",
+    "bn": "জাল করা; নকল করা",
+    "ipa": "/fɔːrdʒ/",
+    "say": "FORJ",
+    "ex": {
+     "everyday": "The boy forged his father's signature on the school letter.",
+     "professional": "The bank discovered that someone had forged the documents used for the loan.",
+     "speaking": "I think it's getting harder to forge certificates now that employers can check them online.",
+     "writing": "Strict checks are needed because criminals can forge identity papers with cheap modern equipment."
+    },
+    "syn": [
+     "fake",
+     "counterfeit",
+     "falsify"
+    ],
+    "ant": [],
+    "col": [
+     "forge a signature",
+     "forge a document",
+     "forge a passport",
+     "forge a relationship",
+     "forge links",
+     "forge ahead"
+    ],
+    "grammar": "Transitive: forge + noun (forge a signature). In the second meaning: forge a relationship, links or an alliance with someone. Forge ahead (no object) = to move forward quickly or make strong progress. As a noun, a forge is the workshop where a blacksmith heats and shapes metal.",
+    "mistakes": "Do not confuse forge with forget. \"I forged my keys\" is wrong; say \"I forgot my keys\". Forge is regular (forged, forged); forget is not (forgot, forgotten).",
+    "cefr": "C1",
+    "senses": [
+     {
+      "id": "forge|verb#2",
+      "def": "To build something strong and lasting, such as a relationship or an agreement, through effort.",
+      "bn": "গড়ে তোলা (সম্পর্ক বা বন্ধন)",
+      "ex": "The two schools forged close links through a student exchange program."
+     },
+     {
+      "id": "forge|verb#3",
+      "def": "To shape metal by heating it and hammering it.",
+      "bn": "ধাতু তাতিয়ে পিটিয়ে গড়া",
+      "ex": "The blacksmith forged a horseshoe from a bar of iron."
+     }
+    ],
+    "freq": "medium",
+    "memory": "A forge is the hot workshop where a blacksmith hammers metal into shape. To forge a signature is to \"hammer out\" a false one; to forge a friendship is to build it with hard work.",
+    "formation": "From Old French forge, which goes back to Latin fabrica (a workshop). The verb first meant to shape metal by heating and hammering it.",
+    "affixes": [],
+    "forms": [
+     "forges",
+     "forged",
+     "forging"
+    ]
+   },
+   {
+    "word": "forgery",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The crime of making illegal copies of documents, money or art; also a false copy made in this way.",
+    "bn": "জালিয়াতি; জাল জিনিস",
+    "ipa": "/ˈfɔːrdʒəri/",
+    "say": "FOR-juh-ree",
+    "ex": {
+     "everyday": "The painting that he bought at the market turned out to be a forgery.",
+     "professional": "Two employees were dismissed for forgery after they changed the dates on the invoices.",
+     "speaking": "I once read a novel about an art forgery that fooled the experts for years, and I found it fascinating.",
+     "writing": "New security features on banknotes are designed to make forgery more difficult."
+    },
+    "syn": [
+     "fake",
+     "counterfeit",
+     "copy"
+    ],
+    "ant": [
+     "original"
+    ],
+    "col": [
+     "a clever forgery",
+     "commit forgery",
+     "be charged with forgery",
+     "forgery of documents",
+     "an obvious forgery",
+     "art forgery"
+    ],
+    "grammar": "Uncountable for the crime (he was charged with forgery); countable for a false object (the letter is a forgery; two forgeries). Pattern: forgery of + noun.",
+    "mistakes": "Do not mix up the person and the thing. \"He is a forgery\" is wrong: the person is a forger; the false document is a forgery, and the crime is also forgery.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "forgER = the person; forgERY = the crime and the false copy, like robber and robbery.",
+    "formation": "forge (verb) + -ery → forgery (noun). One e is dropped. The same pattern: rob → robbery.",
+    "affixes": [
+     "-ery"
+    ],
+    "forms": [
+     "forgeries"
+    ]
+   },
+   {
+    "word": "forger",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who makes illegal copies of documents, money or works of art.",
+    "bn": "জালিয়াত",
+    "ipa": "/ˈfɔːrdʒər/",
+    "say": "FOR-jer",
+    "ex": {
+     "everyday": "The police arrested a forger who had been selling false driving licenses.",
+     "professional": "The museum asked an expert to explain how the forger had copied the artist's style.",
+     "speaking": "I once watched a film about a forger who painted fake masterpieces in his kitchen.",
+     "writing": "Digital tools may have made the work of forgers easier, but they have also improved the methods used to catch them."
+    },
+    "syn": [
+     "counterfeiter"
+    ],
+    "ant": [],
+    "col": [
+     "a skilled forger",
+     "an art forger",
+     "a master forger",
+     "a forger of documents",
+     "catch a forger"
+    ],
+    "grammar": "Countable noun for a person: a forger, forgers. Patterns: a forger of + noun (a forger of passports), or noun + forger (an art forger).",
+    "mistakes": "Forger has nothing to do with forgetting. A person who often forgets things is \"forgetful\", not \"a forger\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-er is the person who does the action: a teacher teaches, a forger forges.",
+    "formation": "forge (verb) + -er (a person who does it) → forger (noun). Only r is added, because forge already ends in e.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "forgers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "form",
+  "base": "form",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "education",
+   "society",
+   "science"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Form is the noun: a type or kind of something, the shape of something, or a printed paper with spaces to fill in. Form is also the verb: to make something, or to come into being and take shape. Formation is the process of forming, or a thing that has been formed. Formative describes a time or experience that has a strong effect on how a person develops.",
+  "root": {
+   "form": "forma",
+   "origin": "Latin",
+   "meaning": "shape, appearance"
+  },
+  "usage": {
+   "basic": "Walking is a good kind of exercise for older people.",
+   "improved": "Walking is a good form of exercise for older people.",
+   "target": "form",
+   "why": "\"A form of\" is the natural, slightly more formal way to say \"a kind of\" in writing. It fits well with nouns like exercise, transport, energy, art and communication.",
+   "avoid": "Do not use \"a form of\" for a model or brand of a product. Say \"What kind of phone do you have?\", not \"What form of phone do you have?\" \"A form of\" suits general things: a form of energy, a form of art."
+  },
+  "related": [
+   {
+    "word": "shape",
+    "note": "The outside line or outline of a thing: a round shape. Form can mean shape, but it is more formal and also means \"kind\"."
+   },
+   {
+    "word": "kind",
+    "note": "The everyday word for a group of similar things: a kind of fruit. \"A form of\" is a more formal choice for activities and systems."
+   },
+   {
+    "word": "create",
+    "note": "To make something new. You create a new product, but you form a team, a habit or an opinion."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "from",
+    "note": "The preposition (\"a letter from my aunt\"). The same four letters in a different order, and a very common typing mistake."
+   },
+   {
+    "word": "formal",
+    "note": "Serious and official in style (formal clothes, a formal letter). It grew from the same Latin root but has its own meaning and its own family."
+   }
+  ],
+  "members": [
+   {
+    "word": "form",
+    "pos": "noun",
+    "role": "base",
+    "def": "A type or kind of something; the way in which a thing exists or appears.",
+    "bn": "ধরন; রূপ; আকার",
+    "ipa": "/fɔːrm/",
+    "say": "FORM",
+    "ex": {
+     "everyday": "Cycling is my favorite form of exercise.",
+     "professional": "Please send your comments in written form by Friday.",
+     "speaking": "For me, music is the best form of relaxation after a long day.",
+     "writing": "Online learning is a form of education that suits adults who work full time."
+    },
+    "syn": [
+     "type",
+     "kind",
+     "shape"
+    ],
+    "ant": [],
+    "col": [
+     "a form of",
+     "in the form of",
+     "take the form of",
+     "in written form",
+     "fill in a form",
+     "an application form"
+    ],
+    "grammar": "Countable noun. A form of + noun (a form of transport). In the form of + noun (help in the form of money). Take the form of + noun. For the paper: fill in, fill out or complete a form.",
+    "mistakes": "Do not type \"form\" when you mean \"from\": \"I come form Dhaka\" is a typing mistake. Also note that \"fill up a form\" is common in South Asian English, while the usual international phrases are \"fill in a form\" (British) and \"fill out a form\" (American).",
+    "cefr": "A2",
+    "senses": [
+     {
+      "id": "form|noun#2",
+      "def": "A printed or online document with spaces where you write information.",
+      "bn": "ফরম",
+      "ex": "You need to fill in this form to open an account."
+     },
+     {
+      "id": "form|noun#3",
+      "def": "The shape of someone or something.",
+      "bn": "আকৃতি; অবয়ব",
+      "ex": "The cake was made in the form of a football."
+     }
+    ],
+    "freq": "high",
+    "memory": "One word, three pictures: a FORM to fill in, the FORM (shape) of a cloud, and a FORM (kind) of transport. All three are about the shape that something takes.",
+    "formation": "From Latin forma (shape), through Old French.",
+    "affixes": [],
+    "forms": [
+     "forms"
+    ]
+   },
+   {
+    "word": "form",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make something or bring it into being; to begin to exist and take shape.",
+    "bn": "গঠন করা; গড়ে তোলা; তৈরি হওয়া",
+    "ipa": "/fɔːrm/",
+    "say": "FORM",
+    "ex": {
+     "everyday": "Ice formed on the windows during the cold night.",
+     "professional": "We formed a small team to deal with customer complaints.",
+     "speaking": "I formed the habit of reading before bed when I was a teenager.",
+     "writing": "Children form their first ideas about right and wrong at home."
+    },
+    "syn": [
+     "create",
+     "make",
+     "establish",
+     "develop"
+    ],
+    "ant": [
+     "dissolve"
+    ],
+    "col": [
+     "form a group",
+     "form an opinion",
+     "form a habit",
+     "form a relationship",
+     "form part of",
+     "form a line"
+    ],
+    "grammar": "Transitive: form a committee, form an opinion. Intransitive: clouds formed; a queue formed outside. Form part of or form the basis of + noun = to be that thing. Passive: be formed from or of + material.",
+    "mistakes": "Do not use form for ordinary making. \"I formed tea\" and \"She formed a mistake\" are wrong; say \"made\". Use form for groups, shapes, opinions, habits and relationships.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Clouds form, queues form, friendships form: things slowly take shape. When people do it on purpose, they form a team or a plan.",
+    "formation": "form (noun) → form (verb), with no change in spelling.",
+    "affixes": [],
+    "forms": [
+     "forms",
+     "formed",
+     "forming"
+    ]
+   },
+   {
+    "word": "formation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The process of making something or of coming into being; also a thing that has been formed, or a particular arrangement.",
+    "bn": "গঠন; সৃষ্টি; বিন্যাস",
+    "ipa": "/fɔːrˈmeɪʃən/",
+    "say": "for-MAY-shun",
+    "ex": {
+     "everyday": "The guide showed us a strange rock formation near the waterfall.",
+     "professional": "The formation of a new sales team took three months.",
+     "speaking": "I think family plays the biggest role in the formation of a child's character.",
+     "writing": "The formation of good study habits in primary school helps pupils later in life."
+    },
+    "syn": [
+     "creation",
+     "development",
+     "establishment",
+     "arrangement"
+    ],
+    "ant": [
+     "destruction"
+    ],
+    "col": [
+     "the formation of",
+     "rock formation",
+     "habit formation",
+     "cloud formation",
+     "in formation",
+     "the formation of a government"
+    ],
+    "grammar": "Uncountable for the process: the formation of + noun (the formation of a committee). Countable for a thing or an arrangement: rock formations; the planes flew in formation.",
+    "mistakes": "Do not confuse formation with information. \"Thank you for the formation\" is wrong; say \"information\". Formation is about how something is made or arranged.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "form + ation = the action of forming. Rock formations are shapes that took thousands of years to form.",
+    "formation": "form (verb) + -ation → formation (noun).",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": [
+     "formations"
+    ]
+   },
+   {
+    "word": "formative",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having a strong and lasting effect on how a person or thing develops.",
+    "bn": "গঠনকালীন; চরিত্র গঠনে প্রভাব ফেলে এমন",
+    "ipa": "/ˈfɔːrmətɪv/",
+    "say": "FOR-muh-tiv",
+    "ex": {
+     "everyday": "He spent his formative years in a small fishing village.",
+     "professional": "The teacher uses short formative tests during the term to see what students still need to learn.",
+     "speaking": "Living away from home at eighteen was a formative experience for me; it taught me to depend on myself.",
+     "writing": "Early childhood is a formative period, so the quality of care in those years deserves public attention."
+    },
+    "syn": [
+     "influential",
+     "shaping",
+     "developmental"
+    ],
+    "ant": [],
+    "col": [
+     "formative years",
+     "a formative experience",
+     "a formative influence",
+     "a formative period",
+     "formative assessment",
+     "a formative stage"
+    ],
+    "grammar": "Adjective, almost always before a noun: formative years, a formative influence. In education, formative assessment means checking during a course in order to help learning, in contrast to a final test.",
+    "mistakes": "Formative does not mean formal. \"A formative letter\" is wrong if you mean a letter in serious, official style; say \"a formal letter\". Formative is about shaping development.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Your formative years are the years that FORM you: they give your character its shape.",
+    "formation": "form (verb) + -ative → formative (adjective).",
+    "affixes": [
+     "-ative"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "frame",
+  "base": "frame",
+  "lists": [
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "research",
+   "government",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Frame is the noun: the border that holds a picture, window or door, or the basic structure that gives something its shape. Frame is also the verb: to put a picture in a frame, or to express an idea or question in a chosen way. A framework is a basic structure, or a set of rules and ideas that guides plans and decisions. To reframe is to describe a problem or situation in a new way, so that people see it differently.",
+  "usage": {
+   "basic": "The government has made a set of rules and ideas to guide how schools use technology.",
+   "improved": "The government has created a framework to guide how schools use technology.",
+   "target": "framework",
+   "why": "\"Framework\" is the exact academic word for a set of rules, ideas or principles that gives structure to plans and decisions.",
+   "avoid": "Do not use \"framework\" for the border of a picture or window. Say \"a picture frame\" and \"a window frame\", not \"a picture framework\"."
+  },
+  "related": [
+   {
+    "word": "structure",
+    "note": "The way the parts of something are arranged and joined. A frame or framework gives a thing its structure."
+   },
+   {
+    "word": "border",
+    "note": "The edge or line around something. A frame is a solid border that holds a picture or window in place."
+   },
+   {
+    "word": "outline",
+    "note": "A short plan that gives only the main points. An outline is simpler and looser than a framework."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "flame",
+    "note": "The hot, bright, moving part of a fire. Only one letter is different (l, not r), so say and spell the two words carefully."
+   }
+  ],
+  "members": [
+   {
+    "word": "frame",
+    "pos": "noun",
+    "role": "base",
+    "def": "A strong border that holds a picture, window or door in place; also the basic structure that supports something.",
+    "bn": "ফ্রেম; কাঠামো; চৌকাঠ",
+    "ipa": "/freɪm/",
+    "say": "FRAYM",
+    "ex": {
+     "everyday": "I bought a wooden frame for my graduation photo.",
+     "professional": "The steel frame of the new warehouse was finished in six weeks.",
+     "speaking": "I chose glasses with light frames, because heavy ones hurt my nose.",
+     "writing": "A clear time frame makes it easier to judge whether a public project has succeeded."
+    },
+    "syn": [
+     "border",
+     "structure",
+     "skeleton"
+    ],
+    "ant": [],
+    "col": [
+     "a picture frame",
+     "a window frame",
+     "a door frame",
+     "a time frame",
+     "a steel frame",
+     "frame of mind"
+    ],
+    "grammar": "Countable noun. Noun + frame: a picture frame, a bicycle frame. Fixed phrases: a time frame (the period planned for something), a frame of mind (a mood), a frame of reference. For glasses the word is usually plural: frames.",
+    "mistakes": "Say \"the photo is in a frame\", not \"on a frame\". Also keep frame and framework apart: a frame is usually a physical border or structure; a framework is usually a set of ideas or rules.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "A frame holds a picture in place. Remember that picture and the other meanings follow: a frame gives shape and support to whatever is inside it.",
+    "formation": "An old English word, not built from smaller parts. The noun and the verb have the same form.",
+    "affixes": [],
+    "forms": [
+     "frames"
+    ]
+   },
+   {
+    "word": "frame",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To put a picture in a frame; also to express a question, idea or problem in a particular way.",
+    "bn": "ফ্রেমে বাঁধানো; নির্দিষ্টভাবে উপস্থাপন করা",
+    "ipa": "/freɪm/",
+    "say": "FRAYM",
+    "ex": {
+     "everyday": "We framed our daughter's first drawing and hung it in the hall.",
+     "professional": "The way you frame the question will affect the answers you get from customers.",
+     "speaking": "I try to frame my criticism politely, so people don't feel attacked.",
+     "writing": "The debate is often framed as a choice between economic growth and environmental protection."
+    },
+    "syn": [
+     "mount",
+     "express",
+     "word",
+     "present"
+    ],
+    "ant": [],
+    "col": [
+     "frame a picture",
+     "frame a question",
+     "frame the debate",
+     "frame an issue",
+     "carefully framed",
+     "be framed as"
+    ],
+    "grammar": "Transitive. Frame + noun: frame a photo, frame a question. Often passive with \"as\": the issue is framed as + noun. Informal: frame someone (for a crime) = to make an innocent person look guilty.",
+    "mistakes": "Use \"as\" after the passive: \"The problem was framed as a question of cost\", not \"framed like a question of cost\".",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "frame|verb#2",
+      "def": "To make an innocent person seem guilty of a crime by giving false evidence.",
+      "bn": "মিথ্যা প্রমাণ দিয়ে ফাঁসানো",
+      "ex": "He told the court that he had been framed by his business partner."
+     }
+    ],
+    "freq": "medium",
+    "memory": "A frame decides how much of a picture you see and where it ends. To frame a question is to choose what people will see of the problem.",
+    "formation": "frame (noun) and frame (verb) share one form; no ending is added.",
+    "affixes": [],
+    "forms": [
+     "frames",
+     "framed",
+     "framing"
+    ]
+   },
+   {
+    "word": "framework",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A set of rules, ideas or principles that gives structure to a plan, a system or a decision; also the structure that supports a building or object.",
+    "bn": "কাঠামো; রূপরেখা",
+    "ipa": "/ˈfreɪmwɜːrk/",
+    "say": "FRAYM-wurk",
+    "ex": {
+     "everyday": "The tent has a light metal framework that folds into a small bag.",
+     "professional": "The policy provides a framework for dealing with complaints fairly.",
+     "speaking": "I like to have a basic framework for my week, but I leave the weekends free.",
+     "writing": "A strong legal framework is necessary to protect people's personal data online."
+    },
+    "syn": [
+     "structure",
+     "system",
+     "outline",
+     "skeleton"
+    ],
+    "ant": [],
+    "col": [
+     "a legal framework",
+     "a framework for",
+     "within the framework of",
+     "provide a framework",
+     "a theoretical framework",
+     "a policy framework"
+    ],
+    "grammar": "Countable noun. A framework for + noun or -ing (a framework for discussion); within the framework of + noun (within the framework of the law). Common in academic and official writing.",
+    "mistakes": "Write it as one word: framework, not \"frame work\". And use \"for\", not \"of\", for the purpose: \"a framework for cooperation\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "frame + work. The steel frame of a building holds everything up; a legal framework holds a system of rules together.",
+    "formation": "frame (noun) + work (noun) → framework (noun), a compound written as one word.",
+    "affixes": [],
+    "forms": [
+     "frameworks"
+    ]
+   },
+   {
+    "word": "reframe",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To think about or describe a problem or situation in a new way, so that it looks different.",
+    "bn": "নতুনভাবে উপস্থাপন করা; ভিন্ন দৃষ্টিতে দেখা",
+    "ipa": "/ˌriːˈfreɪm/",
+    "say": "ree-FRAYM",
+    "ex": {
+     "everyday": "I try to reframe a bad day as a lesson, not a failure.",
+     "professional": "The manager reframed the budget cut as a chance to simplify our work.",
+     "speaking": "When I feel nervous before an exam, I reframe the feeling as excitement, and it really helps.",
+     "writing": "Campaigners have tried to reframe the debate on public transport as a question of fairness, not cost."
+    },
+    "syn": [
+     "rethink",
+     "restate",
+     "recast"
+    ],
+    "ant": [],
+    "col": [
+     "reframe the debate",
+     "reframe the question",
+     "reframe the problem",
+     "reframe an issue",
+     "reframe your thinking",
+     "reframe something as"
+    ],
+    "grammar": "Transitive: reframe + noun (reframe the problem). Reframe something as + noun (reframe a failure as a lesson). Common in psychology, business and talk about public debate.",
+    "mistakes": "Reframe does not mean \"repeat\". To reframe a question is to put it in a new way so that people see it differently, not to ask the same question again.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "re- (again) + frame. Put the same picture in a new frame and it looks different; reframe a problem and it feels different.",
+    "formation": "re- (again) + frame (verb) → reframe (verb).",
+    "affixes": [
+     "re-"
+    ],
+    "forms": [
+     "reframes",
+     "reframed",
+     "reframing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "frank",
+  "base": "frank",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "psychology"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Frank is the adjective: honest and direct in what you say, even when the truth is not pleasant. Frankly is the adverb: in an honest and direct way; it is also used at the start of a sentence to show that you are about to give your true opinion. Frankness is the noun for the quality of being frank.",
+  "root": {
+   "form": "francus",
+   "origin": "Medieval Latin",
+   "meaning": "free: at first a free man among the Franks, later free and open in speech"
+  },
+  "usage": {
+   "basic": "We had an honest talk about the problems in the team, and nobody hid anything.",
+   "improved": "We had a frank discussion about the problems in the team.",
+   "target": "frank",
+   "why": "\"Frank\" means honest and direct, and it suggests that unpleasant things were said openly. \"A frank discussion\" is a very natural pair of words.",
+   "avoid": "Do not use \"frank\" to mean that a person does not steal or cheat. For that say \"honest\": \"an honest shopkeeper\", not \"a frank shopkeeper\". Frank is only about speaking openly."
+  },
+  "related": [
+   {
+    "word": "honest",
+    "note": "The general word: telling the truth and not cheating. Frank is narrower: saying openly what you think."
+   },
+   {
+    "word": "candid",
+    "note": "A more formal word with almost the same meaning as frank: a candid interview."
+   },
+   {
+    "word": "blunt",
+    "note": "Direct in a way that may hurt, with no effort to be polite. Frank is neutral or positive; blunt can be a criticism."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "franc",
+    "note": "The money used in Switzerland and some other countries. It sounds the same as frank but ends in c."
+   }
+  ],
+  "members": [
+   {
+    "word": "frank",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Honest and direct in what you say, even when the truth is unpleasant.",
+    "bn": "অকপট; খোলাখুলি; স্পষ্টভাষী",
+    "ipa": "/fræŋk/",
+    "say": "FRANK",
+    "ex": {
+     "everyday": "To be frank, I didn't enjoy the movie at all.",
+     "professional": "She gave me frank feedback on my presentation, and it helped me improve.",
+     "speaking": "I appreciate friends who are frank with me, even if their opinion hurts a little.",
+     "writing": "A frank exchange of views between employers and workers can prevent more serious conflict."
+    },
+    "syn": [
+     "honest",
+     "candid",
+     "direct",
+     "open"
+    ],
+    "ant": [
+     "evasive",
+     "insincere"
+    ],
+    "col": [
+     "a frank discussion",
+     "to be frank",
+     "frank about",
+     "frank with someone",
+     "a frank admission",
+     "a frank exchange of views"
+    ],
+    "grammar": "Adjective. Be frank with + person; be frank about + topic: She was frank with me about the risks. Fixed phrase: to be frank (used before an honest opinion). Comparative: franker or more frank.",
+    "mistakes": "Prepositions: frank with a person, frank about a subject. Not \"He was frank to me\"; say \"He was frank with me\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Frank is also a man's name. Imagine a friend called Frank who always tells you the truth to your face.",
+    "formation": "From the name of the Franks, a people of early Europe. In their lands the word came to mean \"free\", and later \"free and open in speech\".",
+    "affixes": [],
+    "forms": [
+     "franker",
+     "frankest"
+    ]
+   },
+   {
+    "word": "frankly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In an honest and direct way; also used to show that you are giving your true opinion, which may not please the listener.",
+    "bn": "অকপটে; খোলাখুলিভাবে; সত্যি বলতে",
+    "ipa": "/ˈfræŋkli/",
+    "say": "FRANK-lee",
+    "ex": {
+     "everyday": "Frankly, I think the red shirt looks better on you.",
+     "professional": "The director spoke frankly about the mistakes the company had made.",
+     "speaking": "Quite frankly, I prefer studying alone, because groups distract me.",
+     "writing": "Leaders who admit their errors frankly may find it easier to keep the trust of the public."
+    },
+    "syn": [
+     "honestly",
+     "candidly",
+     "openly"
+    ],
+    "ant": [],
+    "col": [
+     "quite frankly",
+     "speak frankly",
+     "frankly speaking",
+     "admit frankly",
+     "talk frankly",
+     "discuss frankly"
+    ],
+    "grammar": "Adverb. After a verb of speaking (speak frankly, admit frankly), or at the start of a sentence, followed by a comma, as a comment: Frankly, I disagree. \"Quite frankly\" makes it stronger.",
+    "mistakes": "At the start of a sentence, frankly often introduces criticism, so it can sound rude if you use it too often. In a formal essay, avoid \"Frankly, I think\"; write \"In my view\" or simply state the opinion.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "\"Frankly\" at the start of a sentence is a warning light: an honest opinion is coming.",
+    "formation": "frank (adjective) + -ly → frankly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "frankness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being honest and direct in what you say.",
+    "bn": "অকপটতা; স্পষ্টবাদিতা",
+    "ipa": "/ˈfræŋknəs/",
+    "say": "FRANK-nus",
+    "ex": {
+     "everyday": "I was surprised by the frankness of his answer.",
+     "professional": "The team valued the frankness of the new manager during the review meeting.",
+     "speaking": "I admire my sister's frankness; she always tells me what she really thinks.",
+     "writing": "Frankness between doctors and patients is essential if people are to make informed choices about treatment."
+    },
+    "syn": [
+     "honesty",
+     "candor",
+     "openness",
+     "directness"
+    ],
+    "ant": [
+     "evasiveness"
+    ],
+    "col": [
+     "with frankness",
+     "surprising frankness",
+     "refreshing frankness",
+     "complete frankness",
+     "the frankness of",
+     "appreciate someone's frankness"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Patterns: the frankness of + noun; with + adjective + frankness (She spoke with surprising frankness).",
+    "mistakes": "Not \"a frankness\" and not \"franknesses\". It is uncountable: \"I appreciate your frankness.\" Keep the k before -ness: frankness.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ness turns an adjective into the name of a quality: kind → kindness, frank → frankness.",
+    "formation": "frank (adjective) + -ness → frankness (noun).",
+    "affixes": [
+     "-ness"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "front",
+  "base": "front",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "research",
+   "economy"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Front is the noun: the part or side of something that faces forward, or the position ahead of others. Front is also an adjective before a noun: at or on the front (the front door). Frontal is a more formal or technical adjective: at, from or aimed at the front (a frontal attack). The forefront is the leading or most important position in an activity. Upfront means paid in advance, or honest and open from the start.",
+  "root": {
+   "form": "frons (front-)",
+   "origin": "Latin",
+   "meaning": "the forehead; the front part"
+  },
+  "usage": {
+   "basic": "The university is one of the leaders in research on clean energy.",
+   "improved": "The university is at the forefront of research on clean energy.",
+   "target": "forefront",
+   "why": "\"At the forefront of\" is a strong, natural phrase for being among the leaders in a field. It suits essays about science, technology and progress.",
+   "avoid": "Do not use \"forefront\" for the physical front of a room, a line or a building. Say \"We sat at the front of the hall\", not \"at the forefront of the hall\"."
+  },
+  "related": [
+   {
+    "word": "back",
+    "note": "The opposite of front: the back of the house, the back seat, the back door."
+   },
+   {
+    "word": "ahead",
+    "note": "In front, or further forward in space or time: the road ahead, ahead of the others."
+   },
+   {
+    "word": "leading",
+    "note": "Most important or most successful: a leading expert. A leading company is at the forefront of its field."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "frontier",
+    "note": "The border between two countries, or the limit of what is known (the frontiers of science). It is longer and has its own meaning."
+   },
+   {
+    "word": "font",
+    "note": "A set of printed letters in one style. Without the r it is a different word."
+   }
+  ],
+  "members": [
+   {
+    "word": "front",
+    "pos": "noun",
+    "role": "base",
+    "def": "The part or side of something that faces forward, or the position that is ahead of the others.",
+    "bn": "সামনের অংশ; সম্মুখভাগ",
+    "ipa": "/frʌnt/",
+    "say": "FRUNT",
+    "ex": {
+     "everyday": "There is a small garden at the front of the house.",
+     "professional": "Please write your name on the front of the envelope.",
+     "speaking": "I always sit at the front of the class, because I can hear the teacher better there.",
+     "writing": "A warning on the front of the packet may discourage young people from smoking."
+    },
+    "syn": [
+     "face",
+     "head"
+    ],
+    "ant": [
+     "back",
+     "rear"
+    ],
+    "col": [
+     "in front of",
+     "at the front of",
+     "on the front of",
+     "the front of the building",
+     "the front of the line",
+     "up front"
+    ],
+    "grammar": "Usually singular with \"the\": the front of + noun. In front of = outside something and ahead of it (a car parked in front of the house). At or in the front of = inside it, in the forward part (a seat in the front of the bus).",
+    "mistakes": "\"In front of\" and \"opposite\" are different. If the bank is on the other side of the street and faces the school, say \"The bank is opposite the school\", not \"in front of the school\".",
+    "cefr": "A2",
+    "senses": [
+     {
+      "id": "front|noun#2",
+      "def": "One particular area of activity, especially in phrases like \"on the jobs front\".",
+      "bn": "ক্ষেত্র; দিক",
+      "ex": "There is good news on the jobs front this month."
+     },
+     {
+      "id": "front|noun#3",
+      "def": "In a war, the line where two armies face each other.",
+      "bn": "রণাঙ্গন; যুদ্ধের সম্মুখসারি",
+      "ex": "Thousands of soldiers were sent to the front."
+     }
+    ],
+    "freq": "high",
+    "memory": "The front is the side with the face. Your face is at the front of your head; the front door is the face of the house.",
+    "formation": "From Latin frons (the forehead), through Old French. The forehead is the front of the head, and the word spread to the front of anything.",
+    "affixes": [],
+    "forms": [
+     "fronts"
+    ]
+   },
+   {
+    "word": "front",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "At, on or in the front of something.",
+    "bn": "সামনের; সম্মুখের",
+    "ipa": "/frʌnt/",
+    "say": "FRUNT",
+    "ex": {
+     "everyday": "Someone is knocking at the front door.",
+     "professional": "The story was on the front page of every local newspaper.",
+     "speaking": "I get carsick, so I always ask to sit in the front seat.",
+     "writing": "Shops often place sweets near the front entrance, where children are most likely to notice them."
+    },
+    "syn": [
+     "forward"
+    ],
+    "ant": [
+     "back",
+     "rear"
+    ],
+    "col": [
+     "the front door",
+     "the front seat",
+     "the front page",
+     "the front row",
+     "a front tooth",
+     "the front desk"
+    ],
+    "grammar": "Adjective, only before a noun: the front door, the front row. It has no comparative, and it cannot follow \"be\": not \"the door is front\"; say \"the door is at the front\".",
+    "mistakes": "Do not use front after \"be\". Not \"My seat was front\"; say \"My seat was at the front\" or \"I had a front seat\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Front door, front seat, front page, front row: four everyday pairs. Learn them as fixed pairs and the adjective is yours.",
+    "formation": "front (noun) used before another noun as an adjective: the front of the house → the front door. No ending is added.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "frontal",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "At, from or aimed at the front of something; direct.",
+    "bn": "সম্মুখ; সম্মুখভাগের; সামনাসামনি",
+    "ipa": "/ˈfrʌntəl/",
+    "say": "FRUN-tul",
+    "ex": {
+     "everyday": "The car was badly damaged in a frontal crash, but the driver was not hurt.",
+     "professional": "The safety report compares frontal and side impacts for each model.",
+     "speaking": "I don't think a frontal attack on someone's opinion works; I prefer to ask questions first.",
+     "writing": "A frontal attack on corruption is unlikely to succeed unless the courts are independent."
+    },
+    "syn": [
+     "head-on",
+     "direct"
+    ],
+    "ant": [
+     "rear",
+     "indirect"
+    ],
+    "col": [
+     "a frontal attack",
+     "a frontal assault",
+     "a frontal impact",
+     "the frontal lobe",
+     "a frontal view"
+    ],
+    "grammar": "Adjective, only before a noun, and mostly formal or technical: a frontal impact, the frontal lobe (the front part of the brain). For ordinary things use front: the front door, not \"the frontal door\".",
+    "mistakes": "Do not replace front with frontal in everyday phrases. \"The frontal seat\" and \"the frontal page\" are wrong; say \"the front seat\" and \"the front page\". Frontal belongs to technical, medical and military language.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "front + al. A frontal attack comes straight at the front, with no attempt to go around.",
+    "formation": "front (noun) + -al → frontal (adjective).",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "forefront",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The leading or most important position in an activity or field.",
+    "bn": "পুরোভাগ; অগ্রভাগ; সামনের সারি",
+    "ipa": "/ˈfɔːrfrʌnt/",
+    "say": "FOR-frunt",
+    "ex": {
+     "everyday": "Our town has been at the forefront of the campaign to save the river.",
+     "professional": "The firm wants to stay at the forefront of battery technology.",
+     "speaking": "Health is at the forefront of my mind these days, so I've started cooking at home.",
+     "writing": "Education should be at the forefront of any plan to reduce poverty."
+    },
+    "syn": [
+     "lead",
+     "cutting edge",
+     "vanguard"
+    ],
+    "ant": [
+     "background"
+    ],
+    "col": [
+     "at the forefront of",
+     "in the forefront of",
+     "come to the forefront",
+     "bring something to the forefront",
+     "remain at the forefront",
+     "at the forefront of research"
+    ],
+    "grammar": "Singular noun, always with \"the\": at the forefront of + noun or -ing. \"In the forefront of\" is also used. There is no plural.",
+    "mistakes": "Use \"at\" (or \"in\") before it and \"of\" after it: \"at the forefront of medical research\". Not \"on the forefront\", and not \"a forefront\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "fore (before, as in forehead and forecast) + front = the front of the front, the very first place.",
+    "formation": "fore- (before, at the front) + front (noun) → forefront (noun).",
+    "affixes": [
+     "fore-"
+    ],
+    "forms": []
+   },
+   {
+    "word": "upfront",
+    "alt": [
+     "up-front"
+    ],
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Paid or asked for in advance, before the work or service; also honest and open about something from the start.",
+    "bn": "অগ্রিম; খোলাখুলি",
+    "ipa": "/ˌʌpˈfrʌnt/",
+    "say": "up-FRUNT",
+    "ex": {
+     "everyday": "The landlord asked for an upfront payment of two months' rent.",
+     "professional": "Solar panels save money over time, but the upfront cost is high.",
+     "speaking": "I like people who are upfront about their plans, so I always know where I stand.",
+     "writing": "High upfront costs prevent many low-income families from buying energy-saving equipment."
+    },
+    "syn": [
+     "advance",
+     "initial",
+     "open",
+     "honest"
+    ],
+    "ant": [
+     "secretive"
+    ],
+    "col": [
+     "upfront cost",
+     "upfront payment",
+     "upfront fee",
+     "upfront investment",
+     "be upfront about",
+     "be upfront with someone"
+    ],
+    "grammar": "Adjective. Before a noun for money (an upfront fee). After be for honesty: be upfront about + topic; be upfront with + person. As an adverb it is usually written as two words: pay 500 dollars up front.",
+    "mistakes": "Upfront costs are costs paid at the start, not costs that are easy to see. For honesty, the pattern is \"upfront about\": \"She was upfront about the delay\", not \"upfront of the delay\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "An upfront fee stands at the front of the line: you pay it before anything else happens. An upfront person puts the truth first, too.",
+    "formation": "up (adverb) + front (noun) → upfront (adjective). The two-word phrase \"up front\" became one word when used as an adjective.",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,610 @@
+[
+  {
+    "id": "anxious",
+    "base": "anxious",
+    "lists": ["healthcare", "ielts", "oxford3000"],
+    "topics": ["healthcare", "society", "education", "employment"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Anxious is the adjective: it describes a person who feels worried and nervous. Anxiety is the noun: the feeling itself, or a medical condition. Anxiously describes how someone does something when they are worried (wait anxiously).",
+    "root": { "form": "angere → anxius", "origin": "Latin", "meaning": "to squeeze or choke; troubled in mind" },
+    "usage": {
+      "basic": "Many students feel very worried and nervous before exams.",
+      "improved": "Many students feel anxious before exams.",
+      "target": "anxious",
+      "why": "\"Anxious\" joins worry and nervousness in one word and suggests an uncomfortable feeling about something that has not happened yet. It is more exact than \"worried\" and more formal than \"nervous\".",
+      "avoid": "Do not use \"anxious\" for a small, passing worry. \"I am anxious that we have no milk\" sounds too strong — say \"I am a bit worried\"."
+    },
+    "related": [
+      { "word": "worried", "note": "The everyday word. You are worried about a real, clear problem; anxious is a stronger and more general uneasy feeling." },
+      { "word": "nervous", "note": "Afraid or shaky just before something, such as a speech or an interview. Usually short-lived." },
+      { "word": "eager", "note": "Wanting something very much, in a happy way. \"Anxious to help\" is close to \"eager to help\" but carries a little worry." }
+    ],
+    "members": [
+      {
+        "word": "anxious",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Feeling worried and nervous about something that may happen; also, wanting something very much.",
+        "bn": "উদ্বিগ্ন, দুশ্চিন্তাগ্রস্ত",
+        "ipa": "/ˈæŋkʃəs/",
+        "say": "ANGK-shus",
+        "ex": {
+          "everyday": "I always get anxious when my phone battery is almost dead.",
+          "professional": "Parents are often anxious about their child's test results, so explain them clearly.",
+          "speaking": "I felt quite anxious before my first job interview because I did not know what to expect.",
+          "writing": "Young people who spend many hours on social media are more likely to feel anxious and isolated."
+        },
+        "syn": ["worried", "nervous", "uneasy"],
+        "ant": ["calm", "relaxed", "confident"],
+        "col": ["feel anxious", "anxious about the future", "anxious to help", "an anxious wait", "anxious parents", "increasingly anxious"],
+        "grammar": "Adjective. anxious ABOUT something (worried); anxious FOR someone's safety; anxious TO do something (wanting to). Before a noun: an anxious moment.",
+        "mistakes": "Do not say \"anxious for the exam\". Say \"anxious ABOUT the exam\". The x is said \"ksh\": ANGK-shus, not \"an-zee-us\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "The x in anXious is like two crossed arms, held tight when you are worried.",
+        "formation": "From Latin anxius (troubled). The ending -ious marks an adjective.",
+        "affixes": ["-ious"],
+        "forms": []
+      },
+      {
+        "word": "anxiety",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A feeling of worry and fear about what might happen; also a medical condition in which this feeling is very strong.",
+        "bn": "উদ্বেগ, দুশ্চিন্তা",
+        "ipa": "/æŋˈzaɪəti/",
+        "say": "ang-ZY-uh-tee",
+        "ex": {
+          "everyday": "Deep breathing helps me control my anxiety.",
+          "professional": "The patient reports severe anxiety and difficulty sleeping.",
+          "speaking": "I used to suffer from exam anxiety, but regular practice tests helped me a lot.",
+          "writing": "Job insecurity is a major cause of anxiety among young workers in modern economies."
+        },
+        "syn": ["worry", "nervousness", "unease"],
+        "ant": ["calm", "calmness", "peace of mind"],
+        "col": ["suffer from anxiety", "reduce anxiety", "cause anxiety", "anxiety about the future", "anxiety disorder", "exam anxiety"],
+        "grammar": "Usually uncountable (a lot of anxiety). Countable for separate worries (the anxieties of modern life). Pattern: anxiety ABOUT / OVER something.",
+        "mistakes": "Pronunciation changes: ANGK-shus (anxious) but ang-ZY-uh-tee (anxiety). Do not say \"I have an anxiety\" — say \"I have anxiety\" or \"I suffer from anxiety\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "The stress moves: ANX-ious but anx-I-ety. The \"I\" in the middle is loud — as loud as worry feels.",
+        "formation": "anxious → anxi- + -ety (noun ending), like various → variety.",
+        "affixes": ["-ety"],
+        "forms": ["anxieties"]
+      },
+      {
+        "word": "anxiously",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a worried and nervous way.",
+        "bn": "উদ্বিগ্নভাবে",
+        "ipa": "/ˈæŋkʃəsli/",
+        "say": "ANGK-shus-lee",
+        "ex": {
+          "everyday": "She looked anxiously at the clock every few minutes.",
+          "professional": "Relatives waited anxiously outside the operating room.",
+          "speaking": "I remember waiting anxiously for my university results all morning.",
+          "writing": "Many families are anxiously watching food prices rise faster than their incomes."
+        },
+        "syn": ["nervously", "worriedly", "uneasily"],
+        "ant": ["calmly"],
+        "col": ["wait anxiously", "look anxiously", "ask anxiously", "anxiously awaited"],
+        "grammar": "Adverb of manner. After the verb (wait anxiously) or before it (anxiously waited). \"Anxiously awaited\" before a noun: the anxiously awaited results.",
+        "mistakes": "Use the adverb with action verbs, the adjective with \"feel\": \"I waited anxiously\" but \"I felt anxious\" (not \"I felt anxiously\").",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "The fixed pair is \"wait anxiously\" — picture someone staring at a phone.",
+        "formation": "anxious (adjective) + -ly → anxiously (adverb).",
+        "affixes": ["-ious", "-ly"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "depress",
+    "base": "depress",
+    "lists": ["awl", "healthcare", "ielts", "oxford5000"],
+    "topics": ["healthcare", "society", "economy"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Depress is the action: to make someone sad, or to push something down. Depression is the illness of deep, lasting sadness, or a long period of economic trouble. Depressed describes the person who feels it. Depressing describes the thing that causes it. An antidepressant is a medicine used to treat depression.",
+    "root": { "form": "de- + premere", "origin": "Latin", "meaning": "to press down" },
+    "usage": {
+      "basic": "He has been extremely sad for months and cannot enjoy anything.",
+      "improved": "He has been suffering from depression for months.",
+      "target": "depression",
+      "why": "\"Depression\" names a real medical condition, not just a sad mood. Using it shows that the problem is serious, lasts a long time and may need treatment.",
+      "avoid": "Do not use \"depressed\" or \"depression\" for small disappointments. \"I am depressed because the shop was closed\" sounds careless — say \"I am annoyed\" or \"disappointed\"."
+    },
+    "related": [
+      { "word": "sad", "note": "A normal feeling that passes. Depressed is deeper and lasts much longer." },
+      { "word": "recession", "note": "A period when the economy shrinks. A depression is a much longer and more serious recession." },
+      { "word": "miserable", "note": "Very unhappy or uncomfortable. Strong, but an everyday word, not a medical one." }
+    ],
+    "lookalikes": [
+      { "word": "suppress", "note": "To stop something from growing or being seen (suppress a cough, suppress a protest)." },
+      { "word": "oppress", "note": "To treat a group of people in a cruel and unfair way." },
+      { "word": "compress", "note": "To press something into a smaller space (compress a file)." }
+    ],
+    "members": [
+      {
+        "word": "depress",
+        "pos": "verb",
+        "role": "base",
+        "def": "To make someone feel very sad and without hope; also, to make prices or activity go down.",
+        "bn": "মন খারাপ করে দেওয়া, বিষণ্ণ করা; নামিয়ে দেওয়া",
+        "ipa": "/dɪˈprɛs/",
+        "say": "dih-PRESS",
+        "ex": {
+          "everyday": "Long, dark winters depress me.",
+          "professional": "Cheap imports have depressed prices in the local market.",
+          "speaking": "It really depresses me when I see so much plastic on our beaches.",
+          "writing": "High unemployment depresses consumer spending and slows economic growth."
+        },
+        "syn": ["sadden", "discourage", "lower"],
+        "ant": ["cheer up", "encourage", "raise"],
+        "col": ["depress someone", "depress prices", "depress wages", "depress the economy", "depress demand"],
+        "grammar": "Transitive verb: something depresses a person. Common pattern: It depresses me TO see / THAT.... In economics: depress prices, wages, demand.",
+        "mistakes": "Do not say \"I depress\" to mean you feel sad. Say \"I feel depressed\" or \"It depresses me\". The thing causing the feeling is the subject.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "de- (down) + press: sadness PRESSes you DOWN.",
+        "formation": "de- (down) + press (to push) → depress.",
+        "affixes": ["de-"],
+        "forms": ["depresses", "depressed", "depressing"]
+      },
+      {
+        "word": "depression",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A medical condition in which a person feels very sad and hopeless for a long time; also a long period when the economy is very weak.",
+        "bn": "বিষণ্ণতা; অর্থনৈতিক মহামন্দা",
+        "ipa": "/dɪˈprɛʃən/",
+        "say": "dih-PRESH-un",
+        "ex": {
+          "everyday": "After losing his job, he fell into a deep depression.",
+          "professional": "The clinic offers counseling for patients with depression and anxiety.",
+          "speaking": "A close friend of mine struggled with depression at university, so I take mental health seriously.",
+          "writing": "Loneliness among elderly people is closely linked to depression and poor physical health."
+        },
+        "syn": ["sadness", "despair", "low mood"],
+        "ant": ["happiness", "cheerfulness", "boom"],
+        "col": ["suffer from depression", "severe depression", "treat depression", "fall into depression", "economic depression", "symptoms of depression"],
+        "grammar": "Uncountable for the illness (suffer from depression). Countable for one period of it or for an economic slump (a deep depression, the Great Depression).",
+        "mistakes": "Do not say \"He has a depression\" for the illness. Say \"He has depression\" or \"He suffers FROM depression\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "A depression is also a low place in the ground — and depression is a low place in your mood.",
+        "formation": "depress (verb) + -ion (noun ending) → depression.",
+        "affixes": ["de-", "-ion"],
+        "forms": ["depressions"]
+      },
+      {
+        "word": "depressed",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Feeling very sad and without hope, often for a long time.",
+        "bn": "বিষণ্ণ, মনমরা",
+        "ipa": "/dɪˈprɛst/",
+        "say": "dih-PREST",
+        "ex": {
+          "everyday": "She felt depressed for weeks after her dog died.",
+          "professional": "Depressed patients may lose interest in food and daily activities.",
+          "speaking": "I get a little depressed when I stay indoors for too many days.",
+          "writing": "People who feel depressed often avoid asking for help because of social stigma."
+        },
+        "syn": ["sad", "miserable", "low"],
+        "ant": ["cheerful", "happy", "hopeful"],
+        "col": ["feel depressed", "become depressed", "deeply depressed", "clinically depressed", "depressed about something", "a depressed area"],
+        "grammar": "Adjective for the PERSON who feels the emotion. depressed ABOUT / BY something. \"A depressed area / economy\" means one with little money or work.",
+        "mistakes": "-ed for the person, -ing for the cause. \"I am depressed\" (I feel it), not \"I am depressing\" (that means I make other people sad).",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "-ED = how I fEEL. I am borED, tirED, depressED.",
+        "formation": "depress (verb) + -ed → depressed (past participle used as an adjective).",
+        "affixes": ["de-", "-ed"],
+        "forms": []
+      },
+      {
+        "word": "depressing",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Making you feel sad and without hope.",
+        "bn": "মন খারাপ করে দেয় এমন, হতাশাজনক",
+        "ipa": "/dɪˈprɛsɪŋ/",
+        "say": "dih-PRESS-ing",
+        "ex": {
+          "everyday": "That movie was so depressing that I could not sleep afterward.",
+          "professional": "The latest sales figures are depressing, but the trend can be reversed.",
+          "speaking": "I find gray, rainy weather quite depressing, so I prefer the summer.",
+          "writing": "It is depressing that millions of children still have no access to clean water."
+        },
+        "syn": ["sad", "gloomy", "discouraging"],
+        "ant": ["cheerful", "uplifting", "encouraging"],
+        "col": ["depressing news", "a depressing thought", "find something depressing", "deeply depressing", "a depressing place"],
+        "grammar": "Adjective for the THING or situation that causes the feeling. Patterns: It is depressing TO see... / It is depressing THAT...; find something depressing.",
+        "mistakes": "Do not say \"I feel depressing\". The news is depressing; you feel depressed.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "-ING = the thING that causes the feeling. A borING film, a depressING day.",
+        "formation": "depress (verb) + -ing → depressing (present participle used as an adjective).",
+        "affixes": ["de-", "-ing"],
+        "forms": []
+      },
+      {
+        "word": "antidepressant",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A medicine used to treat depression.",
+        "bn": "বিষণ্ণতা-রোধী ওষুধ",
+        "ipa": "/ˌæntidɪˈprɛsənt/",
+        "say": "an-tee-dih-PRESS-unt",
+        "ex": {
+          "everyday": "Her doctor suggested an antidepressant together with regular exercise.",
+          "professional": "The patient has been taking an antidepressant for six months with good results.",
+          "speaking": "I think antidepressants can help, but talking to someone you trust is important too.",
+          "writing": "The use of antidepressants has risen sharply, which suggests that mental illness is now taken more seriously."
+        },
+        "syn": ["medication"],
+        "ant": [],
+        "col": ["take an antidepressant", "prescribe antidepressants", "be on antidepressants", "antidepressant medication", "a course of antidepressants"],
+        "grammar": "Countable noun, often plural: be ON antidepressants. Verbs: take, prescribe, stop. Also used before a noun: antidepressant drugs.",
+        "mistakes": "Do not say \"eat antidepressants\". In English you TAKE medicine. Spelling ends in -ant, written as one word with no hyphen.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "anti- means \"against\": an ANTI-depress-ant fights AGAINST depression.",
+        "formation": "anti- (against) + depress + -ant (a substance that does something) → antidepressant.",
+        "affixes": ["anti-", "de-", "-ant"],
+        "forms": ["antidepressants"]
+      }
+    ]
+  },
+  {
+    "id": "stress",
+    "base": "stress",
+    "lists": ["awl", "healthcare", "ielts", "business", "oxford3000"],
+    "topics": ["healthcare", "employment", "education", "society"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Stress (noun) is the pressure and worry you feel when life or work is difficult. Stress (verb) means to say that something is especially important. Stressful describes the situation that causes the pressure. Stressed describes the person who feels it.",
+    "root": { "form": "stringere → distress", "origin": "Latin, through Old French", "meaning": "to pull tight" },
+    "usage": {
+      "basic": "My job has too much pressure and it makes me worried and tired.",
+      "improved": "My job is very stressful.",
+      "target": "stressful",
+      "why": "\"Stressful\" packs the whole idea — pressure, worry and tiredness caused by a situation — into a single adjective. It is natural in both speaking and formal writing.",
+      "avoid": "Do not use \"stressful\" for a person. \"I am stressful\" means you cause stress to other people. For your own feeling say \"I am stressed\"."
+    },
+    "related": [
+      { "word": "pressure", "note": "The demands placed on you from outside (pressure from your boss). Stress is what you feel inside as a result." },
+      { "word": "tension", "note": "A tight, nervous feeling, or an unfriendly feeling between people or countries." },
+      { "word": "emphasize", "note": "A synonym of the verb stress: to show that something is especially important. Slightly more formal." },
+      { "word": "burnout", "note": "Complete tiredness of body and mind after too much stress at work for too long." }
+    ],
+    "lookalikes": [
+      { "word": "distress", "note": "Strong pain, sadness or danger (a ship in distress). Much more serious than everyday stress." },
+      { "word": "strength", "note": "The quality of being strong. Similar first letters, unrelated meaning." }
+    ],
+    "members": [
+      {
+        "word": "stress",
+        "pos": "noun",
+        "role": "base",
+        "def": "A feeling of worry and pressure caused by problems or too much work; also, special importance given to something.",
+        "bn": "মানসিক চাপ; বিশেষ গুরুত্ব",
+        "ipa": "/strɛs/",
+        "say": "STRESS",
+        "ex": {
+          "everyday": "Exercise is a good way to get rid of stress.",
+          "professional": "Nurses on night shifts work under a great deal of stress.",
+          "speaking": "I deal with stress by going for a long walk without my phone.",
+          "writing": "Work-related stress costs employers billions each year in lost productivity."
+        },
+        "syn": ["pressure", "tension", "strain"],
+        "ant": ["relaxation", "calm"],
+        "col": ["be under stress", "reduce stress", "cope with stress", "cause stress", "stress levels", "work-related stress"],
+        "grammar": "Usually uncountable (a lot of stress). Countable for separate pressures (the stresses of city life). Patterns: be UNDER stress; put / lay stress ON something (give it importance).",
+        "mistakes": "Do not say \"I have many stress\" or \"I am in stress\". Say \"I have a lot of stress\" or \"I am under stress\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Stress is the short form of di-STRESS: a smaller, everyday version of the same tight feeling.",
+        "formation": "A shortened form of distress. The base noun of the family.",
+        "affixes": [],
+        "forms": ["stresses"]
+      },
+      {
+        "word": "stress",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To say or show that something is especially important.",
+        "bn": "জোর দিয়ে বলা, গুরুত্ব আরোপ করা",
+        "ipa": "/strɛs/",
+        "say": "STRESS",
+        "ex": {
+          "everyday": "My mother always stressed the value of being on time.",
+          "professional": "I want to stress that these results are only preliminary.",
+          "speaking": "My teachers always stressed the importance of reading, and I am grateful for that now.",
+          "writing": "It should be stressed that technology alone cannot solve the problem of inequality in education."
+        },
+        "syn": ["emphasize", "highlight", "underline"],
+        "ant": ["play down", "understate"],
+        "col": ["stress the importance of", "stress the need for", "stress that", "it should be stressed that", "stress a point"],
+        "grammar": "Transitive verb: stress + noun (stress the need for change) or stress + THAT clause. No preposition. Informal phrasal verb: stress (someone) out = make someone feel stressed.",
+        "mistakes": "Do not say \"stress on the importance\". The verb takes no preposition: \"stress the importance\". (The noun does: \"put stress ON\".)",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "When you stress a word, you say it LOUDER. When you stress an idea, you make it louder in the reader's mind.",
+        "formation": "The noun stress used as a verb with no change in form.",
+        "affixes": [],
+        "forms": ["stresses", "stressed", "stressing"]
+      },
+      {
+        "word": "stressful",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Causing a lot of worry and pressure.",
+        "bn": "চাপপূর্ণ, মানসিক চাপ তৈরি করে এমন",
+        "ipa": "/ˈstrɛsfəl/",
+        "say": "STRESS-ful",
+        "ex": {
+          "everyday": "Moving to a new house is always stressful.",
+          "professional": "Working in an emergency department can be extremely stressful.",
+          "speaking": "The most stressful period of my life was my final year at university.",
+          "writing": "Long commutes make urban life more stressful and leave less time for family."
+        },
+        "syn": ["demanding", "tense", "pressured"],
+        "ant": ["relaxing", "calm", "stress-free"],
+        "col": ["stressful job", "stressful situation", "stressful day", "extremely stressful", "find something stressful", "stressful time"],
+        "grammar": "Adjective for a situation, job, event or time — not for a person's feeling. Patterns: a stressful week; I find exams stressful; It is stressful TO do something.",
+        "mistakes": "Do not say \"I am stressful\". Say \"I am stressed\" (my feeling) and \"My job is stressful\" (the cause). One l at the end: stressful, not \"stressfull\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "stress + ful = FULL of stress. A stressful day is full of it.",
+        "formation": "stress (noun) + -ful (full of) → stressful.",
+        "affixes": ["-ful"],
+        "forms": []
+      },
+      {
+        "word": "stressed",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Feeling worried and unable to relax because of pressure.",
+        "bn": "মানসিক চাপে থাকা",
+        "ipa": "/strɛst/",
+        "say": "STREST",
+        "ex": {
+          "everyday": "I am too stressed to think about dinner right now.",
+          "professional": "Stressed employees make more mistakes and take more sick days.",
+          "speaking": "When I feel stressed, I usually call my sister because she always makes me laugh.",
+          "writing": "Students who are constantly stressed tend to perform worse, not better, in examinations."
+        },
+        "syn": ["tense", "anxious", "under pressure"],
+        "ant": ["relaxed", "calm"],
+        "col": ["feel stressed", "get stressed", "stressed out", "stressed about work", "look stressed", "highly stressed"],
+        "grammar": "Adjective for the person who feels stress, mostly after be / feel / get. stressed ABOUT something. \"Stressed out\" is common in informal speech.",
+        "mistakes": "Do not say \"I am stress\" or \"I feel stress about it\". Say \"I am stressed\" or \"I feel stressed about it\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "-ED = how I fEEL: tired, worried, stressed. (Fun fact: \"stressed\" backward is \"desserts\".)",
+        "formation": "stress + -ed → stressed (participle used as an adjective).",
+        "affixes": ["-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "emotion",
+    "base": "emotion",
+    "lists": ["ielts", "healthcare", "everyday", "oxford3000"],
+    "topics": ["healthcare", "society", "culture", "education"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Emotion is a strong feeling such as love, fear or anger. Emotional describes a person, moment or problem full of feeling. Emotionally describes how something happens in terms of feelings. Unemotional describes someone who shows little or no feeling.",
+    "root": { "form": "e- + movere", "origin": "Latin", "meaning": "to move out, to stir up" },
+    "usage": {
+      "basic": "The illness was hard for her body and also for her feelings.",
+      "improved": "The illness was hard for her both physically and emotionally.",
+      "target": "emotionally",
+      "why": "\"Emotionally\" lets you name the feelings side of a situation in one word, and it pairs neatly with \"physically\", \"financially\" or \"mentally\". This kind of pairing is typical of high-band writing.",
+      "avoid": "Do not use \"emotional\" as a compliment meaning \"kind\" or \"sensitive to others\". \"She is very emotional\" usually means she cries or gets upset easily. For the positive idea say \"caring\" or \"sensitive\"."
+    },
+    "related": [
+      { "word": "feeling", "note": "The everyday word. A feeling can be physical too (a feeling of cold); an emotion is always in the mind and heart." },
+      { "word": "mood", "note": "The way you feel for a period of time, such as a morning or a day (in a good mood). An emotion is a reaction to something specific." },
+      { "word": "sentimental", "note": "Showing soft feelings about the past or about love, sometimes too much." }
+    ],
+    "lookalikes": [
+      { "word": "motion", "note": "Movement. Emotion once meant a \"moving\" of the feelings, but today the two words are separate." },
+      { "word": "emotive", "note": "Causing strong feelings in other people (an emotive issue). An emotional person feels; an emotive topic makes others feel." }
+    ],
+    "members": [
+      {
+        "word": "emotion",
+        "pos": "noun",
+        "role": "base",
+        "def": "A strong feeling such as love, anger, fear or joy.",
+        "bn": "আবেগ, অনুভূতি",
+        "ipa": "/ɪˈmoʊʃən/",
+        "say": "ih-MOH-shun",
+        "ex": {
+          "everyday": "He finds it hard to talk about his emotions.",
+          "professional": "A good manager does not let emotion decide who gets promoted.",
+          "speaking": "Music helps me express emotions that I cannot easily put into words.",
+          "writing": "Advertisers appeal to emotion rather than reason in order to influence consumers."
+        },
+        "syn": ["feeling", "passion", "sentiment"],
+        "ant": ["reason", "logic"],
+        "col": ["show emotion", "express emotions", "control your emotions", "strong emotion", "mixed emotions", "full of emotion"],
+        "grammar": "Countable for particular feelings (mixed emotions). Uncountable for feeling in general (a voice full of emotion).",
+        "mistakes": "Do not say \"I have an emotion for her\". Say \"I have feelings for her\". Use \"emotion\" for the general idea or for named feelings like anger and joy.",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "e-MOTION: a feeling that MOVES you.",
+        "formation": "From Latin emovere (to move out, to stir). The base noun of the family.",
+        "affixes": ["-ion"],
+        "forms": ["emotions"]
+      },
+      {
+        "word": "emotional",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with feelings, or showing strong feelings openly.",
+        "bn": "আবেগপ্রবণ; আবেগ-সংক্রান্ত",
+        "ipa": "/ɪˈmoʊʃənəl/",
+        "say": "ih-MOH-shuh-nul",
+        "ex": {
+          "everyday": "My father got emotional when he saw his old school again.",
+          "professional": "Nurses provide emotional support as well as medical care.",
+          "speaking": "Leaving home for the first time was a very emotional moment for me and my parents.",
+          "writing": "Children need emotional security at home in order to succeed at school."
+        },
+        "syn": ["sensitive", "moving", "passionate"],
+        "ant": ["unemotional", "cold", "rational"],
+        "col": ["emotional support", "emotional needs", "emotional intelligence", "get emotional", "an emotional moment", "emotional problems"],
+        "grammar": "Adjective. Before a noun it usually means \"about feelings\" (emotional support). After be / get it usually means \"showing strong feelings\" (She got emotional).",
+        "mistakes": "Do not confuse emotional (having or showing feelings) with emotive (causing feelings in others). \"An emotional speaker\" but \"an emotive subject\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "emotion + al, like nation → national.",
+        "formation": "emotion (noun) + -al (adjective ending) → emotional.",
+        "affixes": ["-ion", "-al"],
+        "forms": []
+      },
+      {
+        "word": "emotionally",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that is connected with feelings, or with strong feeling.",
+        "bn": "আবেগের দিক থেকে; আবেগভরে",
+        "ipa": "/ɪˈmoʊʃənəli/",
+        "say": "ih-MOH-shuh-nuh-lee",
+        "ex": {
+          "everyday": "Looking after a sick parent is emotionally tiring.",
+          "professional": "Staff in intensive care need to be emotionally strong.",
+          "speaking": "I am quite emotionally attached to my hometown, so moving abroad was not easy.",
+          "writing": "Children who are emotionally neglected often struggle to form relationships as adults."
+        },
+        "syn": ["mentally", "passionately"],
+        "ant": ["rationally", "physically"],
+        "col": ["emotionally attached", "emotionally involved", "emotionally draining", "emotionally stable", "emotionally intelligent", "react emotionally"],
+        "grammar": "Adverb. Mostly before an adjective or participle (emotionally draining). Can start a sentence: Emotionally, it was a difficult year.",
+        "mistakes": "Spelling: emotional + ly = emotionally, with double l. Not \"emotionaly\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Pair it with its twin: \"physically and emotionally\" — body and heart.",
+        "formation": "emotional (adjective) + -ly → emotionally (adverb).",
+        "affixes": ["-ion", "-al", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "unemotional",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not showing feelings; calm and controlled.",
+        "bn": "আবেগহীন, নির্বিকার",
+        "ipa": "/ˌʌnɪˈmoʊʃənəl/",
+        "say": "un-ih-MOH-shuh-nul",
+        "ex": {
+          "everyday": "He gave the bad news in a flat, unemotional voice.",
+          "professional": "Investors should take an unemotional view of short-term losses.",
+          "speaking": "People think I am unemotional, but actually I just keep my feelings to myself.",
+          "writing": "Judges are expected to remain unemotional and base their decisions on evidence alone."
+        },
+        "syn": ["cold", "detached", "calm"],
+        "ant": ["emotional", "passionate"],
+        "col": ["unemotional voice", "unemotional tone", "remain unemotional", "cool and unemotional", "an unemotional approach"],
+        "grammar": "Adjective. Before a noun (an unemotional tone) or after be / seem / remain. Can be neutral or slightly negative, depending on context.",
+        "mistakes": "The negative is \"unemotional\", not \"inemotional\" or \"non-emotional\". \"Emotionless\" also exists but is stronger: it suggests no feelings at all.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "un- = not: unhappy, unkind, unemotional.",
+        "formation": "un- (not) + emotional (adjective) → unemotional.",
+        "affixes": ["un-", "-ion", "-al"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "physical",
+    "base": "physical",
+    "lists": ["awl", "healthcare", "ielts", "essential", "oxford3000"],
+    "topics": ["healthcare", "education", "society", "employment"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Physical is the adjective: connected with the body, or with real things you can touch. Physically is the adverb: in a way that involves the body. Be careful: physics (a science) and physician (a doctor) look like family members but are separate words with their own meanings.",
+    "root": { "form": "physis", "origin": "Greek", "meaning": "nature, the natural world" },
+    "usage": {
+      "basic": "Children need to move their bodies and exercise every day.",
+      "improved": "Children need physical activity every day.",
+      "target": "physical",
+      "why": "\"Physical activity\" is the standard expression in health advice and academic writing. It covers sport, play, walking and any movement of the body in two neat words.",
+      "avoid": "Do not use \"physical\" when you simply mean \"real\" or \"true\". \"That is a physical problem for our company\" sounds wrong — say \"a real problem\". Use \"physical\" only for the body or for things you can touch (a physical store, a physical copy)."
+    },
+    "related": [
+      { "word": "bodily", "note": "Of the body. More formal and much less common than physical (bodily harm)." },
+      { "word": "mental", "note": "The usual opposite: of the mind. Physical and mental health are very often named together." },
+      { "word": "material", "note": "Made of real matter; connected with things and money rather than the mind or spirit." }
+    ],
+    "lookalikes": [
+      { "word": "physics", "note": "The science of energy, force, light and movement. A school subject — it is not about the human body." },
+      { "word": "physician", "note": "A formal word for a medical doctor, used mainly in American English. A physician is NOT a physics expert." },
+      { "word": "physicist", "note": "A scientist who studies physics. Compare: physician = doctor, physicist = scientist." },
+      { "word": "physique", "note": "The shape and size of a person's body (an athletic physique). Said fih-ZEEK." }
+    ],
+    "members": [
+      {
+        "word": "physical",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Connected with the body rather than the mind; also, real and able to be touched or seen.",
+        "bn": "শারীরিক; বস্তুগত",
+        "ipa": "/ˈfɪzɪkəl/",
+        "say": "FIZ-ih-kul",
+        "ex": {
+          "everyday": "Farming is hard physical work.",
+          "professional": "The doctor found no physical cause for the patient's headaches.",
+          "speaking": "I try to do some physical exercise every morning, even if it is only a short walk.",
+          "writing": "Regular physical activity reduces the risk of heart disease and improves mental health."
+        },
+        "syn": ["bodily", "material", "real"],
+        "ant": ["mental", "spiritual", "virtual"],
+        "col": ["physical activity", "physical health", "physical exercise", "physical education", "physical contact", "physical appearance"],
+        "grammar": "Adjective, mostly before a noun (physical health). As a noun, \"a physical\" means a full medical check of the body (American English).",
+        "mistakes": "Do not confuse physical (of the body) with physics (the science) or physician (a doctor). Spelling: ph- at the start, said \"f\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "PHYSical = the PHYSique, the body. Mental = the mind.",
+        "formation": "From Greek physis (nature) + -ical (adjective ending).",
+        "affixes": ["-ical"],
+        "forms": []
+      },
+      {
+        "word": "physically",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that is connected with the body or with real things.",
+        "bn": "শারীরিকভাবে",
+        "ipa": "/ˈfɪzɪkli/",
+        "say": "FIZ-ik-lee",
+        "ex": {
+          "everyday": "I was physically tired after carrying all those boxes.",
+          "professional": "Nursing is a physically demanding job.",
+          "speaking": "I want to stay physically active when I am older, so I have started swimming.",
+          "writing": "Employees who are physically fit tend to take fewer days off work."
+        },
+        "syn": ["bodily"],
+        "ant": ["mentally", "emotionally"],
+        "col": ["physically active", "physically fit", "physically demanding", "physically impossible", "physically and mentally", "physically present"],
+        "grammar": "Adverb. Usually before an adjective (physically active) or a verb (physically attacked). \"Physically impossible\" = cannot happen in the real world.",
+        "mistakes": "Spelling: physical + ly = physically, with double l. It is said in three syllables: FIZ-ik-lee, not \"fiz-ih-kal-lee\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Health advice in two words: stay \"physically active\".",
+        "formation": "physical (adjective) + -ly → physically (adverb).",
+        "affixes": ["-ical", "-ly"],
+        "forms": []
+      }
+    ]
+  }
+]

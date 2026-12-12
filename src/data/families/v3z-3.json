@@ -1,0 +1,985 @@
+[
+ {
+  "id": "escalate",
+  "base": "escalate",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "politics",
+   "society",
+   "economy"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Escalate is the action: to become, or to make something, more serious, more intense or bigger, often step by step. Escalation is the noun for this growth. De-escalate is the opposite action: to make a tense situation calmer. An escalator is a moving staircase; the verb escalate was in fact made from this noun, with the idea of going up step by step.",
+  "root": {
+   "form": "scala",
+   "origin": "Latin",
+   "meaning": "ladder, steps: something you climb. It reached these words through escalator, a trade name made around 1900"
+  },
+  "usage": {
+   "basic": "The argument between the two neighbors got worse and worse until the police came.",
+   "improved": "The argument between the two neighbors escalated until the police came.",
+   "target": "escalated",
+   "why": "\"Escalate\" shows in one word that a problem grew more serious step by step. It is the usual verb for conflicts, tension and costs that climb.",
+   "avoid": "Do not use \"escalate\" for good things that simply grow. \"My English escalated this year\" sounds wrong; say \"My English improved this year\"."
+  },
+  "related": [
+   {
+    "word": "intensify",
+    "note": "To become stronger or more extreme. It is neutral: rain, effort and competition can intensify. Escalate is mostly for trouble."
+   },
+   {
+    "word": "worsen",
+    "note": "To become worse. It says only that things are worse, without the idea of climbing step by step."
+   },
+   {
+    "word": "defuse",
+    "note": "To make a tense situation less dangerous: defuse a crisis. It is close in meaning to de-escalate."
+   }
+  ],
+  "members": [
+   {
+    "word": "escalate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To become more serious, more intense or bigger, often step by step; or to make something do this.",
+    "bn": "তীব্রতর হওয়া; ক্রমশ বেড়ে যাওয়া; বাড়িয়ে তোলা",
+    "ipa": "/ˈɛskəleɪt/",
+    "say": "ES-kuh-layt",
+    "ex": {
+     "everyday": "A small disagreement about parking escalated into a shouting match.",
+     "professional": "Costs escalated after the project was delayed for a second time.",
+     "speaking": "I try to stay calm in arguments, because raising my voice only escalates the problem.",
+     "writing": "Without early talks, a local dispute can quickly escalate into a wider conflict."
+    },
+    "syn": [
+     "intensify",
+     "worsen",
+     "mount",
+     "grow"
+    ],
+    "ant": [
+     "de-escalate",
+     "ease",
+     "subside"
+    ],
+    "col": [
+     "escalate into violence",
+     "escalate quickly",
+     "escalate a conflict",
+     "escalate tensions",
+     "escalating costs",
+     "escalate a complaint"
+    ],
+    "grammar": "Verb, with or without an object. Without: The crisis escalated. With: The speech escalated the tension. A common pattern is escalate into + noun (escalate into a fight). The -ing form is often used before a noun: escalating prices.",
+    "mistakes": "Escalate is mostly for bad or worrying things: conflicts, costs, tension, violence. Do not say \"My confidence escalated\"; say \"My confidence grew\". Do not add \"up\": say \"The fight escalated\", not \"The fight escalated up\".",
+    "cefr": "C1",
+    "senses": [
+     {
+      "id": "escalate|verb#2",
+      "def": "To pass a problem or complaint to a person with more authority, because it could not be solved at a lower level.",
+      "bn": "ঊর্ধ্বতন কর্তৃপক্ষের কাছে পাঠানো",
+      "ex": "The support agent escalated my case to a senior engineer."
+     }
+    ],
+    "freq": "medium",
+    "memory": "Think of an escalator: it carries you up step by step. When a problem escalates, it climbs step by step too.",
+    "formation": "A back-formation: escalator (noun) without -or → escalate (verb), first used in the 1920s. The meaning \"become more serious\" came later.",
+    "affixes": [],
+    "forms": [
+     "escalates",
+     "escalated",
+     "escalating"
+    ]
+   },
+   {
+    "word": "escalation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A rise in how serious, intense or large something is, especially a conflict, a danger or a cost.",
+    "bn": "তীব্রতা বৃদ্ধি; ক্রমবৃদ্ধি",
+    "ipa": "/ˌɛskəˈleɪʃən/",
+    "say": "es-kuh-LAY-shun",
+    "ex": {
+     "everyday": "Nobody wanted an escalation of the quarrel, so we changed the subject.",
+     "professional": "The manager warned of a sharp escalation in transport costs next year.",
+     "speaking": "In my view, shouting back just leads to an escalation, so I prefer to walk away for a while.",
+     "writing": "Patient diplomacy is usually cheaper and safer than any escalation of a military conflict."
+    },
+    "syn": [
+     "intensification",
+     "increase",
+     "rise"
+    ],
+    "ant": [
+     "de-escalation",
+     "reduction"
+    ],
+    "col": [
+     "an escalation of violence",
+     "a sharp escalation",
+     "an escalation in costs",
+     "the risk of escalation",
+     "avoid further escalation",
+     "a dangerous escalation"
+    ],
+    "grammar": "Countable or uncountable. Patterns: an escalation of + noun (of the conflict) and an escalation in + noun (in prices, in tension). The opposite noun is de-escalation.",
+    "mistakes": "Use it for things that grow worse or more intense, not for normal progress: say \"an improvement in my grades\", not \"an escalation of my grades\". Spelling: the final -e of escalate is dropped before -ion.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "escalate + ion. An escalation is one more step up the ladder of trouble.",
+    "formation": "escalate (verb) + -ion → escalation (noun). The final -e is dropped.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "escalations"
+    ]
+   },
+   {
+    "word": "de-escalate",
+    "alt": [
+     "deescalate"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make a tense or dangerous situation calmer and less serious; to become calmer.",
+    "bn": "উত্তেজনা প্রশমিত করা; পরিস্থিতি শান্ত করা",
+    "ipa": "/ˌdiːˈɛskəleɪt/",
+    "say": "dee-ES-kuh-layt",
+    "ex": {
+     "everyday": "My sister de-escalated the argument by making everyone laugh.",
+     "professional": "Security staff are trained to de-escalate a tense situation before it turns violent.",
+     "speaking": "When a customer is angry, I try to de-escalate things by listening first and speaking slowly.",
+     "writing": "Both governments should take practical steps to de-escalate the crisis at the border."
+    },
+    "syn": [
+     "defuse",
+     "calm",
+     "ease"
+    ],
+    "ant": [
+     "escalate",
+     "inflame",
+     "aggravate"
+    ],
+    "col": [
+     "de-escalate a situation",
+     "de-escalate tensions",
+     "de-escalate a conflict",
+     "de-escalate a crisis",
+     "try to de-escalate"
+    ],
+    "grammar": "Verb, usually with an object: de-escalate a conflict, de-escalate the situation. It can also be used without one: Tensions de-escalated. It is normally written with a hyphen. The noun is de-escalation.",
+    "mistakes": "Use it for tense situations, not for simple numbers: say \"reduce the price\", not \"de-escalate the price\". Do not add \"down\": the prefix de- already carries that idea.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "de- means reverse, as in defrost and deactivate. To de-escalate is to walk the trouble back down the stairs.",
+    "formation": "de- (reverse) + escalate (verb) → de-escalate (verb).",
+    "affixes": [
+     "de-"
+    ],
+    "forms": [
+     "de-escalates",
+     "de-escalated",
+     "de-escalating"
+    ]
+   },
+   {
+    "word": "escalator",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A moving staircase that carries people up or down between the floors of a building.",
+    "bn": "চলন্ত সিঁড়ি; এসকেলেটর",
+    "ipa": "/ˈɛskəleɪtər/",
+    "say": "ES-kuh-lay-tur",
+    "ex": {
+     "everyday": "Take the escalator to the second floor; the shoe shop is on the left.",
+     "professional": "The escalators at the main entrance will be closed for repairs on Sunday.",
+     "speaking": "I usually take the stairs rather than the escalator, because it gives me a little exercise.",
+     "writing": "Stations with escalators and elevators are far easier for elderly passengers to use."
+    },
+    "syn": [
+     "moving staircase"
+    ],
+    "ant": [],
+    "col": [
+     "take the escalator",
+     "ride the escalator",
+     "go up the escalator",
+     "the down escalator",
+     "at the top of the escalator"
+    ],
+    "grammar": "Countable noun. You take, ride or use an escalator, and you go up or down it. People stand on an escalator but in an elevator.",
+    "mistakes": "Do not confuse it with elevator (British: lift), which is a small room that moves up and down. Say \"on the escalator\", not \"in the escalator\". Spelling: it ends in -or, not -er.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "An EScalator has moving Stairs; an ELevator Lifts you in a box.",
+    "formation": "First a trade name, made around 1900 from escalade (climbing a wall with ladders) and elevator. In this family the noun is the older word: escalate (verb) was made from escalator (noun), not the other way round.",
+    "affixes": [
+     "-or"
+    ],
+    "forms": [
+     "escalators"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "esteem",
+  "base": "esteem",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "psychology",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Esteem is the noun: great respect and admiration for a person. Esteemed is the adjective for someone or something that is greatly respected. Self-esteem is the respect and good opinion that you have of yourself.",
+  "root": {
+   "form": "aestimare",
+   "origin": "Latin",
+   "meaning": "to judge the value of something"
+  },
+  "usage": {
+   "basic": "All the teachers at the school respect her very much.",
+   "improved": "All the teachers at the school hold her in high esteem.",
+   "target": "esteem",
+   "why": "\"Hold someone in high esteem\" is a fixed, formal phrase. It shows deep and lasting respect, and it sounds more polished than \"respect very much\".",
+   "avoid": "Esteem is formal. In casual talk about a friend, \"I hold him in high esteem\" sounds stiff; say \"I really respect him\". Do not use it for things you simply like, such as food or films."
+  },
+  "related": [
+   {
+    "word": "respect",
+    "note": "The everyday word. Esteem is stronger and more formal: respect mixed with admiration."
+   },
+   {
+    "word": "admiration",
+    "note": "The warm feeling that someone is very good at something or has fine qualities."
+   },
+   {
+    "word": "self-confidence",
+    "note": "Belief that you can do things well. Self-esteem is wider: the feeling that you have value as a person."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "estimate",
+    "note": "To guess a number, size or cost. It comes from the same Latin word, but in modern English it is a separate family: estimate is about calculating, esteem is about respect."
+   }
+  ],
+  "members": [
+   {
+    "word": "esteem",
+    "pos": "noun",
+    "role": "base",
+    "def": "Great respect and admiration for someone, because of their character or what they have done.",
+    "bn": "শ্রদ্ধা; সম্মান; সমাদর",
+    "ipa": "/ɪˈstiːm/",
+    "say": "ih-STEEM",
+    "ex": {
+     "everyday": "My grandfather was held in great esteem by everyone in the village.",
+     "professional": "As a sign of our esteem, the team would like to present you with this award.",
+     "speaking": "I have great esteem for nurses, because they stay kind even when they are exhausted.",
+     "writing": "Teachers deserve higher pay and greater esteem than they receive in many countries."
+    },
+    "syn": [
+     "respect",
+     "admiration",
+     "regard"
+    ],
+    "ant": [
+     "contempt",
+     "disrespect",
+     "scorn"
+    ],
+    "col": [
+     "hold someone in high esteem",
+     "great esteem",
+     "a mark of esteem",
+     "public esteem",
+     "rise in someone's esteem",
+     "a token of esteem"
+    ],
+    "grammar": "Uncountable noun, formal. The main pattern is hold someone in (high / great) esteem, often in the passive: She is held in high esteem. Also esteem for someone. There is a formal verb with the same form (She is esteemed by her students), used mostly in the passive.",
+    "mistakes": "Say \"I hold him in high esteem\" or \"I have great esteem for him\", not \"I have high esteem to him\". There is no plural: not \"esteems\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Esteem and estimate come from the same old word for judging value. If you hold people in high esteem, you judge their worth to be very high.",
+    "formation": "From Latin aestimare (to judge the value of something), through Old French estimer. The noun and the formal verb have the same form.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "esteemed",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Greatly respected and admired; often used in formal, polite speech about a person.",
+    "bn": "শ্রদ্ধেয়; সম্মানিত; শ্রদ্ধাভাজন",
+    "ipa": "/ɪˈstiːmd/",
+    "say": "ih-STEEMD",
+    "ex": {
+     "everyday": "The ceremony was led by an esteemed elder of the community.",
+     "professional": "Please welcome our esteemed colleague, who has led the design team for twenty years.",
+     "speaking": "My physics teacher was a highly esteemed man in our town, and I still remember his lessons.",
+     "writing": "Even the most esteemed experts can be wrong, so their claims should still be tested."
+    },
+    "syn": [
+     "respected",
+     "admired",
+     "honored",
+     "distinguished"
+    ],
+    "ant": [
+     "despised"
+    ],
+    "col": [
+     "highly esteemed",
+     "an esteemed colleague",
+     "an esteemed guest",
+     "an esteemed scholar",
+     "esteemed members"
+    ],
+    "grammar": "Adjective, formal, usually before a noun: an esteemed professor. It is very often used with highly: a highly esteemed doctor. After be it can take by or for: She is esteemed by her students; he is esteemed for his honesty.",
+    "mistakes": "Esteemed is formal and is used for people, their work and institutions, not for objects: not \"an esteemed phone\". The usual adverb is highly, not very: \"a highly esteemed writer\". In a modern email, \"Dear Mr. Rahman\" is the normal opening; \"Esteemed Sir\" sounds old-fashioned.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "esteem + ed: a person who has been given a lot of esteem is esteemed.",
+    "formation": "esteem (noun and formal verb) + -ed → esteemed (adjective). It is the past participle of the verb, used as an adjective.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "self-esteem",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The feeling that you are a person of value who deserves respect; your good opinion of yourself.",
+    "bn": "আত্মমর্যাদা; আত্মসম্মানবোধ",
+    "ipa": "/ˌsɛlf ɪˈstiːm/",
+    "say": "self-ih-STEEM",
+    "ex": {
+     "everyday": "Learning to swim at forty did wonders for my aunt's self-esteem.",
+     "professional": "Regular, honest praise from a manager can raise the self-esteem of new employees.",
+     "speaking": "When I was a teenager I had quite low self-esteem, and joining the debate club really helped me.",
+     "writing": "Children who are constantly compared with others may grow up with low self-esteem."
+    },
+    "syn": [
+     "self-respect",
+     "self-worth"
+    ],
+    "ant": [
+     "self-doubt",
+     "insecurity"
+    ],
+    "col": [
+     "low self-esteem",
+     "high self-esteem",
+     "build self-esteem",
+     "boost someone's self-esteem",
+     "damage someone's self-esteem",
+     "a lack of self-esteem"
+    ],
+    "grammar": "Uncountable noun, written with a hyphen. Use low or high with it: low self-esteem. Common verbs: build, boost, raise, damage, lose self-esteem.",
+    "mistakes": "Say \"low self-esteem\", not \"small self-esteem\" or \"weak self-esteem\". Do not add an article: \"He has low self-esteem\", not \"He has a low self-esteem\". Self-esteem is how much you value yourself; self-confidence is how sure you are that you can do something.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "self + esteem: the esteem that you give to yourself.",
+    "formation": "self (yourself) + esteem (noun) → self-esteem (noun), a compound written with a hyphen.",
+    "affixes": [
+     "self-"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "evade",
+  "base": "evade",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "crime",
+   "government",
+   "economy"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Evade is the action: to escape from or avoid something, often by being clever or dishonest. Evasion is the noun for this act. Evasive describes a person or an answer that avoids being clear or direct. Evasively is the adverb: in an evasive way.",
+  "root": {
+   "form": "e- + vadere",
+   "origin": "Latin",
+   "meaning": "out + to go: to go out, to escape"
+  },
+  "usage": {
+   "basic": "The minister did not give a clear answer to the question about the budget.",
+   "improved": "The minister evaded the question about the budget.",
+   "target": "evaded",
+   "why": "\"Evade\" shows that the person avoided the question on purpose, in a clever way. It says much more than \"did not answer\".",
+   "avoid": "Evade suggests cleverness or dishonesty, so do not use it for sensible, honest avoiding. \"I evade sugar\" sounds wrong; say \"I avoid sugar\"."
+  },
+  "related": [
+   {
+    "word": "avoid",
+    "note": "The general, neutral word: avoid traffic, avoid sugar. Evade adds the idea of escaping from something you should face."
+   },
+   {
+    "word": "dodge",
+    "note": "A more informal word for the same idea: dodge a question, dodge the fare."
+   },
+   {
+    "word": "elude",
+    "note": "To escape from someone who is chasing you, or to be impossible to find or remember: The name eludes me."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "invade",
+    "note": "To enter a country or place by force. Same Latin root, opposite direction: in- (into), not e- (out)."
+   }
+  ],
+  "members": [
+   {
+    "word": "evade",
+    "pos": "verb",
+    "role": "base",
+    "def": "To escape from someone or avoid something, especially a duty, a question or a law, by being clever or dishonest.",
+    "bn": "এড়িয়ে যাওয়া; ফাঁকি দেওয়া",
+    "ipa": "/ɪˈveɪd/",
+    "say": "ih-VAYD",
+    "ex": {
+     "everyday": "The cat evaded us for an hour before we finally got it into the basket.",
+     "professional": "The company was fined because it had tried to evade safety rules.",
+     "speaking": "When my parents ask about my marks, I sometimes evade the question by talking about something else.",
+     "writing": "Wealthy individuals who evade taxes place a heavier burden on ordinary workers."
+    },
+    "syn": [
+     "avoid",
+     "dodge",
+     "escape",
+     "elude"
+    ],
+    "ant": [
+     "face",
+     "confront"
+    ],
+    "col": [
+     "evade taxes",
+     "evade the question",
+     "evade capture",
+     "evade responsibility",
+     "evade arrest",
+     "evade the law"
+    ],
+    "grammar": "Transitive verb: it needs an object (evade taxes, evade the police). It can be followed by an -ing form: He evaded paying the fine. It is not followed by \"from\".",
+    "mistakes": "Do not say \"evade from the police\"; say \"evade the police\". Do not use evade for simple, honest avoiding: \"I avoid fried food\", not \"I evade fried food\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "e- means out, as in exit. To evade is to slip OUT: out of a duty, out of a question, out of the hands of the police.",
+    "formation": "From Latin evadere: e- (out) + vadere (to go). The same -vade is in invade (to go in).",
+    "affixes": [
+     "e-"
+    ],
+    "forms": [
+     "evades",
+     "evaded",
+     "evading"
+    ]
+   },
+   {
+    "word": "evasion",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of avoiding something that you should do or face, such as paying tax or answering a question.",
+    "bn": "ফাঁকি; এড়িয়ে যাওয়া",
+    "ipa": "/ɪˈveɪʒən/",
+    "say": "ih-VAY-zhun",
+    "ex": {
+     "everyday": "After ten minutes of evasion, my brother finally admitted that he had broken the window.",
+     "professional": "The accountant was accused of helping clients with tax evasion.",
+     "speaking": "I don't like evasion in a friendship; I would rather hear an honest no.",
+     "writing": "Tax evasion deprives governments of money that could be spent on schools and hospitals."
+    },
+    "syn": [
+     "avoidance",
+     "dodging"
+    ],
+    "ant": [
+     "compliance"
+    ],
+    "col": [
+     "tax evasion",
+     "fare evasion",
+     "evasion of responsibility",
+     "evasion of duty",
+     "be charged with tax evasion"
+    ],
+    "grammar": "Usually uncountable (tax evasion); countable for one evasive statement or act (His answers were full of evasions). Pattern: evasion of + noun.",
+    "mistakes": "Tax evasion is illegal: it means hiding income to pay less tax. Tax avoidance means using legal ways to pay less. Do not mix them up. Spelling: the d of evade changes to s: evasion.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "decide → decision, invade → invasion, evade → evasion: -de becomes -sion.",
+    "formation": "evade (verb) + -ion → evasion (noun). The -de changes to -s-, like invade → invasion.",
+    "affixes": [
+     "e-",
+     "-ion"
+    ],
+    "forms": [
+     "evasions"
+    ]
+   },
+   {
+    "word": "evasive",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Not willing to give a clear or direct answer; done in order to avoid something.",
+    "bn": "পাশ কাটানো; এড়িয়ে যাওয়া ধরনের",
+    "ipa": "/ɪˈveɪsɪv/",
+    "say": "ih-VAY-siv",
+    "ex": {
+     "everyday": "He became evasive when I asked where he had been all evening.",
+     "professional": "The supplier gave evasive answers about the delivery date, so we looked for another one.",
+     "speaking": "If someone is evasive about simple things, I find it hard to trust them.",
+     "writing": "Evasive replies from officials tend to reduce public trust in government."
+    },
+    "syn": [
+     "vague",
+     "indirect",
+     "cagey"
+    ],
+    "ant": [
+     "direct",
+     "frank",
+     "straightforward"
+    ],
+    "col": [
+     "an evasive answer",
+     "an evasive reply",
+     "be evasive about something",
+     "take evasive action",
+     "deliberately evasive"
+    ],
+    "grammar": "Adjective. Before a noun (an evasive reply) or after be, become or seem (She was evasive). Pattern: evasive about + noun. Fixed phrase: take evasive action = move quickly to avoid a danger.",
+    "mistakes": "Say \"evasive about the price\", not \"evasive for the price\". Evasive does not mean shy: a shy person may want to answer but feel nervous, while an evasive person chooses not to answer clearly.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "An evasive answer evades the question: many words, no real answer.",
+    "formation": "evade (verb) + -ive → evasive (adjective). The -de changes to -s-, as in evasion.",
+    "affixes": [
+     "e-",
+     "-ive"
+    ],
+    "forms": []
+   },
+   {
+    "word": "evasively",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that avoids giving a clear or direct answer.",
+    "bn": "এড়িয়ে গিয়ে; পাশ কাটিয়ে",
+    "ipa": "/ɪˈveɪsɪvli/",
+    "say": "ih-VAY-siv-lee",
+    "ex": {
+     "everyday": "\"We'll see,\" my father said evasively when I asked about the trip.",
+     "professional": "The spokesperson answered evasively and promised more details next week.",
+     "speaking": "I once asked a seller about a phone's battery, and he replied so evasively that I decided not to buy it.",
+     "writing": "When leaders respond evasively to direct questions, citizens begin to suspect that something is being hidden."
+    },
+    "syn": [
+     "vaguely",
+     "indirectly"
+    ],
+    "ant": [
+     "directly",
+     "frankly",
+     "openly"
+    ],
+    "col": [
+     "answer evasively",
+     "reply evasively",
+     "respond evasively",
+     "say something evasively",
+     "smile evasively"
+    ],
+    "grammar": "Adverb of manner. It usually comes after a verb of speaking: answer evasively, reply evasively.",
+    "mistakes": "Do not use it where the adjective is needed: \"an evasive answer\", but \"He answered evasively\". Spelling: keep the e of evasive before -ly: evasively.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "evasive + ly: the way an evasive person speaks.",
+    "formation": "evasive (adjective) + -ly → evasively (adverb).",
+    "affixes": [
+     "e-",
+     "-ive",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "evoke",
+  "base": "evoke",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "culture",
+   "literature",
+   "psychology"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Evoke is the action: to bring a feeling, a memory or a picture into someone's mind. Evocative is the adjective for something that does this strongly. Evocation is the formal noun for the act of evoking, or for a piece of writing, music or art that brings something to mind.",
+  "root": {
+   "form": "e- + vocare",
+   "origin": "Latin",
+   "meaning": "out + to call: to call out, to call up"
+  },
+  "usage": {
+   "basic": "The smell of rain on dry ground makes me remember my childhood in the village.",
+   "improved": "The smell of rain on dry ground evokes memories of my childhood in the village.",
+   "target": "evokes",
+   "why": "\"Evoke\" is the exact verb for bringing a memory or feeling gently into the mind. It is a favorite word for describing what music, smells, places and art do to us.",
+   "avoid": "Evoke is fairly formal and is about feelings, memories and pictures in the mind. Do not use it for physical results: \"The rain evoked a flood\" is wrong; say \"The rain caused a flood\". In casual talk, \"reminds me of\" is more natural."
+  },
+  "related": [
+   {
+    "word": "remind",
+    "note": "The everyday choice: The song reminds me of school. Evoke is more formal and more literary."
+   },
+   {
+    "word": "recall",
+    "note": "To remember something. A person recalls a memory; a smell or a song evokes it."
+   },
+   {
+    "word": "arouse",
+    "note": "To cause a feeling or reaction such as interest, anger or suspicion."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "invoke",
+    "note": "To use a law, a rule or a right as your reason or support: invoke a rule. You evoke a memory, but you invoke a law."
+   },
+   {
+    "word": "provoke",
+    "note": "To cause a strong reaction, often anger, sometimes on purpose: provoke an argument."
+   },
+   {
+    "word": "revoke",
+    "note": "To cancel something officially: revoke a license."
+   }
+  ],
+  "members": [
+   {
+    "word": "evoke",
+    "pos": "verb",
+    "role": "base",
+    "def": "To bring a feeling, a memory or a picture into someone's mind.",
+    "bn": "জাগিয়ে তোলা; মনে করিয়ে দেওয়া; উদ্রেক করা",
+    "ipa": "/ɪˈvoʊk/",
+    "say": "ih-VOHK",
+    "ex": {
+     "everyday": "That old song always evokes memories of long bus rides to school.",
+     "professional": "The new packaging is designed to evoke a feeling of freshness and trust.",
+     "speaking": "For me, the smell of frying onions evokes my mother's kitchen more than any photograph could.",
+     "writing": "A well-written novel can evoke sympathy for people whose lives are very different from the reader's."
+    },
+    "syn": [
+     "arouse",
+     "stir",
+     "call up",
+     "bring to mind"
+    ],
+    "ant": [],
+    "col": [
+     "evoke memories",
+     "evoke a feeling",
+     "evoke sympathy",
+     "evoke a response",
+     "evoke images of something",
+     "evoke a sense of something"
+    ],
+    "grammar": "Transitive verb: something evokes a feeling, a memory or an image (in someone). The subject is usually a thing such as a smell, a song or a place, not a person. Often passive: memories evoked by the music.",
+    "mistakes": "Do not confuse evoke with invoke: you evoke a memory or a feeling, but you invoke a law or a right. The thing evokes the memory in you: say \"The photo evoked happy memories\", not \"I evoked the photo\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Hear the VOICE in eVOKe: a smell or a song calls out to an old memory, and the memory comes.",
+    "formation": "From Latin evocare: e- (out) + vocare (to call). The same root gives voice and vocal.",
+    "affixes": [
+     "e-"
+    ],
+    "forms": [
+     "evokes",
+     "evoked",
+     "evoking"
+    ]
+   },
+   {
+    "word": "evocative",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Bringing strong feelings, memories or pictures into your mind.",
+    "bn": "স্মৃতি-জাগানিয়া; অনুভূতি জাগিয়ে তোলে এমন",
+    "ipa": "/ɪˈvɑːkətɪv/",
+    "say": "ih-VAH-kuh-tiv",
+    "ex": {
+     "everyday": "The smell of wood smoke is so evocative of winter evenings at my uncle's house.",
+     "professional": "The hotel chose an evocative name that suggests calm water and open sky.",
+     "speaking": "I find old black-and-white photos very evocative, because they make me imagine my grandparents' lives.",
+     "writing": "The poet uses simple but evocative language to describe the loss of a family home."
+    },
+    "syn": [
+     "vivid",
+     "moving",
+     "atmospheric"
+    ],
+    "ant": [],
+    "col": [
+     "evocative of something",
+     "an evocative description",
+     "evocative music",
+     "an evocative image",
+     "an evocative name",
+     "highly evocative"
+    ],
+    "grammar": "Adjective. Before a noun (an evocative photograph) or after be (The music is evocative). Pattern: evocative of + noun: a smell evocative of the sea. Common adverbs: highly, deeply, richly.",
+    "mistakes": "Use of, not to or for: \"a taste evocative of childhood\". Pronunciation: the stressed vowel changes. Evoke has the sound of \"oh\" (ih-VOHK), but evocative has the sound of \"ah\" (ih-VAH-kuh-tiv).",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ative means \"tending to do it\", as in talkative. An evocative photo tends to evoke: it calls up feelings easily.",
+    "formation": "evoke (verb) + -ative → evocative (adjective). The final -e is dropped and k changes to c.",
+    "affixes": [
+     "e-",
+     "-ative"
+    ],
+    "forms": []
+   },
+   {
+    "word": "evocation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of bringing a feeling, a memory or a picture into the mind; also a piece of writing, music or art that does this.",
+    "bn": "জাগিয়ে তোলা; স্মৃতি বা অনুভূতির উদ্রেক",
+    "ipa": "/ˌiːvoʊˈkeɪʃən/",
+    "say": "ee-voh-KAY-shun",
+    "ex": {
+     "everyday": "The film is a gentle evocation of village life fifty years ago.",
+     "professional": "The architect's design is an evocation of the old port, with brick walls and wide wooden doors.",
+     "speaking": "My favorite painting is an evocation of a rainy street at night, and it always makes me feel calm.",
+     "writing": "The novel's evocation of poverty is powerful because it avoids exaggeration."
+    },
+    "syn": [
+     "portrayal",
+     "re-creation"
+    ],
+    "ant": [],
+    "col": [
+     "an evocation of something",
+     "a vivid evocation",
+     "a powerful evocation",
+     "a nostalgic evocation",
+     "the evocation of memories"
+    ],
+    "grammar": "Formal noun, countable or uncountable, nearly always followed by of: an evocation of childhood. It is used mainly in writing about books, films, music and art.",
+    "mistakes": "Evocation is a formal, literary word. In everyday speech, \"This song is an evocation of my school days\" sounds too heavy; say \"This song reminds me of my school days\". Do not confuse it with vocation (work that you feel called to do).",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "evoke → evocation, like provoke → provocation: the k becomes c before -ation.",
+    "formation": "evoke (verb) + -ation → evocation (noun). The final -e is dropped and k changes to c.",
+    "affixes": [
+     "e-",
+     "-ation"
+    ],
+    "forms": [
+     "evocations"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "excavate",
+  "base": "excavate",
+  "lists": [
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "science",
+   "research",
+   "culture"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Excavate is the action: to dig carefully in the ground, either to find old objects or to make a hole for a building. Excavation is the noun for this work, or for the place where it is done. An excavator is a large digging machine, or sometimes a person who excavates.",
+  "root": {
+   "form": "ex- + cavare",
+   "origin": "Latin",
+   "meaning": "out + to make hollow (from cavus, hollow): to hollow out"
+  },
+  "usage": {
+   "basic": "Archaeologists dug carefully in the ground at the site and found an old city wall.",
+   "improved": "Archaeologists excavated the site and found an old city wall.",
+   "target": "excavated",
+   "why": "\"Excavate\" means to dig in a careful, planned way in order to uncover something. One exact verb replaces \"dug carefully in the ground\".",
+   "avoid": "Do not use \"excavate\" for small, ordinary digging. \"I excavated a hole to plant a rose\" sounds like a joke; say \"I dug a hole\"."
+  },
+  "related": [
+   {
+    "word": "dig",
+    "note": "The everyday word for making a hole in the ground. Excavate is the formal word for large or careful digging."
+   },
+   {
+    "word": "unearth",
+    "note": "To find something by digging, or to discover a hidden fact: unearth a coin, unearth the truth."
+   },
+   {
+    "word": "archaeology",
+    "note": "The study of the past through old objects and buildings found in the ground. Its workers excavate sites."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "evacuate",
+    "note": "To move people out of a dangerous place. The letters are similar, but evacuate is about people leaving, and excavate is about digging."
+   }
+  ],
+  "members": [
+   {
+    "word": "excavate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To dig in the ground carefully, in order to find old objects or to make a hole for a building, a road or a tunnel.",
+    "bn": "খনন করা; খুঁড়ে বের করা",
+    "ipa": "/ˈɛkskəveɪt/",
+    "say": "EKS-kuh-vayt",
+    "ex": {
+     "everyday": "Workers are excavating the street outside our house to repair a water pipe.",
+     "professional": "The builders must excavate the site to a depth of three meters before laying the foundations.",
+     "speaking": "Near my hometown, a team excavated an old temple, and I visited it with my school.",
+     "writing": "Ancient settlements should be excavated carefully before any new road is built over them."
+    },
+    "syn": [
+     "dig",
+     "dig up",
+     "unearth"
+    ],
+    "ant": [
+     "bury",
+     "fill in"
+    ],
+    "col": [
+     "excavate a site",
+     "excavate a tunnel",
+     "excavate the remains",
+     "excavate the foundations",
+     "carefully excavate",
+     "newly excavated"
+    ],
+    "grammar": "Usually transitive. The object can be the place (excavate a site), the thing found (excavate a statue) or the hole made (excavate a tunnel). Often passive: The tomb was excavated last year.",
+    "mistakes": "Do not confuse excavate with evacuate: workers excavate the ground, but the police evacuate a building (they move the people out). For a small job, say \"dig a hole in the garden\", not \"excavate a hole in the garden\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "There is a CAV in exCAVate, as in cave and cavity. To excavate is to make a cave-like hole by taking the earth out.",
+    "formation": "From Latin excavare: ex- (out) + cavare (to make hollow), from cavus (hollow). The same root gives cave and cavity.",
+    "affixes": [
+     "ex-",
+     "-ate"
+    ],
+    "forms": [
+     "excavates",
+     "excavated",
+     "excavating"
+    ]
+   },
+   {
+    "word": "excavation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The work of digging carefully in the ground, or a place where this digging is done.",
+    "bn": "খনন; খননকাজ; খননস্থল",
+    "ipa": "/ˌɛkskəˈveɪʃən/",
+    "say": "eks-kuh-VAY-shun",
+    "ex": {
+     "everyday": "The excavation for the new shopping center has left a huge hole beside the main road.",
+     "professional": "Excavation will begin on Monday, so the access road must be kept clear for trucks.",
+     "speaking": "I once watched an excavation near a river, where students were slowly brushing soil off old pots.",
+     "writing": "Excavations at such sites give historians direct evidence of how ordinary people once lived."
+    },
+    "syn": [
+     "dig",
+     "digging"
+    ],
+    "ant": [],
+    "col": [
+     "an archaeological excavation",
+     "excavation work",
+     "carry out an excavation",
+     "an excavation site",
+     "excavations at the site",
+     "during the excavation"
+    ],
+    "grammar": "Uncountable for the activity (Excavation took two years); countable for one project or place (an excavation, the excavations at the old fort). Common verbs: carry out, begin, lead an excavation.",
+    "mistakes": "Do not confuse excavation (digging) with evacuation (moving people out of danger). Spelling: there is a c after ex-: excavation, not \"exavation\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "excavate + ion. An excavation leaves a hollow place in the ground and, with luck, something old for a museum.",
+    "formation": "excavate (verb) + -ion → excavation (noun). The final -e is dropped.",
+    "affixes": [
+     "ex-",
+     "-ion"
+    ],
+    "forms": [
+     "excavations"
+    ]
+   },
+   {
+    "word": "excavator",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A large machine with a long arm and a bucket, used for digging and moving earth; also a person who digs to find old objects.",
+    "bn": "খননযন্ত্র; খননকারী",
+    "ipa": "/ˈɛkskəveɪtər/",
+    "say": "EKS-kuh-vay-tur",
+    "ex": {
+     "everyday": "The children stood at the fence and watched the excavator fill a truck with soil.",
+     "professional": "We will need to hire an excavator and an operator for at least two weeks.",
+     "speaking": "There is building work near my apartment, and the noise of the excavators wakes me up early every day.",
+     "writing": "Machines such as the excavator have greatly reduced the amount of hard physical labor on building sites."
+    },
+    "syn": [
+     "digger"
+    ],
+    "ant": [],
+    "col": [
+     "a mechanical excavator",
+     "hire an excavator",
+     "an excavator operator",
+     "operate an excavator",
+     "a hydraulic excavator"
+    ],
+    "grammar": "Countable noun. Most often it means the machine; in British English the machine is often called a digger. For a person, archaeologist is more common than excavator.",
+    "mistakes": "Do not call this machine a crane: a crane lifts heavy things on a cable, while an excavator digs with a bucket. Spelling: the ending is -or, not -er.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-or names the doer, as in actor and elevator: the excavator is the thing that excavates.",
+    "formation": "excavate (verb) + -or → excavator (noun, a machine or a person). The final -e is dropped.",
+    "affixes": [
+     "ex-",
+     "-or"
+    ],
+    "forms": [
+     "excavators"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,959 @@
+[
+ {
+  "id": "hierarchy",
+  "base": "hierarchy",
+  "lists": [
+   "awl",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "society",
+   "employment",
+   "government"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "A hierarchy is a system in which people or things are arranged in levels, from the most important at the top to the least important at the bottom. Hierarchical describes an organization or system that is arranged in this way. Hierarchically is the adverb: in levels, one above another.",
+  "root": {
+   "form": "hieros + arkhein",
+   "origin": "Greek",
+   "meaning": "sacred + to rule: at first used for religious ranks"
+  },
+  "usage": {
+   "basic": "In this company there are many levels of bosses, so decisions come slowly from the top.",
+   "improved": "This company has a strict hierarchy, so decisions come slowly from the top.",
+   "target": "hierarchy",
+   "why": "\"Hierarchy\" names the whole system of levels in one word, and \"strict\" tells the reader that the levels really matter. It is the normal word in essays about work, society and government.",
+   "avoid": "Do not use \"hierarchy\" for a simple order with no levels of power or importance. \"The hierarchy of people in the queue\" is wrong; say \"the order of people in the queue\"."
+  },
+  "related": [
+   {
+    "word": "rank",
+    "note": "A person's level inside a hierarchy, especially in the army or the police. A hierarchy is the whole ladder; a rank is one step on it."
+   },
+   {
+    "word": "status",
+    "note": "A person's social or professional position compared with others. People near the top of a hierarchy have high status."
+   },
+   {
+    "word": "bureaucracy",
+    "note": "A system of government or management with many officials and rules. Bureaucracies are usually arranged as hierarchies."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "anarchy",
+    "note": "A situation with no government, rules or order. It shares the ending -archy (rule), but the meaning is almost the opposite of a strict hierarchy."
+   }
+  ],
+  "members": [
+   {
+    "word": "hierarchy",
+    "pos": "noun",
+    "role": "base",
+    "def": "A system in which people or things are arranged in levels, with the most powerful or important at the top.",
+    "bn": "পদক্রম; স্তরবিন্যাস",
+    "ipa": "/ˈhaɪərɑːrki/",
+    "say": "HY-uh-rar-kee",
+    "ex": {
+     "everyday": "Even among the children on our street there is a clear hierarchy, with the oldest boy at the top.",
+     "professional": "She rose quickly through the company hierarchy and became a director at thirty-five.",
+     "speaking": "In my culture there is a strong family hierarchy, so we usually follow what our elders decide.",
+     "writing": "A rigid social hierarchy limits opportunity, because a person's position is largely fixed at birth."
+    },
+    "syn": [
+     "ranking",
+     "pecking order",
+     "chain of command"
+    ],
+    "ant": [],
+    "col": [
+     "social hierarchy",
+     "a strict hierarchy",
+     "a rigid hierarchy",
+     "the company hierarchy",
+     "rise through the hierarchy",
+     "at the top of the hierarchy"
+    ],
+    "grammar": "Countable noun. Patterns: a hierarchy of something; in / within a hierarchy; at the top / bottom of the hierarchy. \"The hierarchy\" can also mean the group of people who control an organization.",
+    "mistakes": "Spelling: h-i-e-r-a-r-c-h-y, with i before e and two r's. Do not write \"heirarchy\" or \"hierachy\". It has four syllables with the stress on the first: HY-uh-rar-kee.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "\"Hier\" sounds like \"higher\": the HIGHER you stand in the HIERarchy, the more power you have.",
+    "formation": "Base word, from Greek hieros (sacred) + arkhein (to rule). The ending -archy means \"rule\", as in monarchy.",
+    "affixes": [
+     "-archy"
+    ],
+    "forms": [
+     "hierarchies"
+    ]
+   },
+   {
+    "word": "hierarchical",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Arranged in levels of importance or power, one above another.",
+    "bn": "স্তরভিত্তিক; পদক্রমভিত্তিক",
+    "ipa": "/ˌhaɪəˈrɑːrkɪkəl/",
+    "say": "hy-uh-RAR-kih-kul",
+    "ex": {
+     "everyday": "Our school was very hierarchical: younger students had to stand up when older ones came in.",
+     "professional": "The firm replaced its hierarchical structure with small teams that make their own decisions.",
+     "speaking": "I'd prefer to work in a less hierarchical office, where I can talk to the manager directly.",
+     "writing": "Highly hierarchical organizations tend to respond slowly to change, since every decision must pass through several levels."
+    },
+    "syn": [
+     "ranked",
+     "tiered",
+     "top-down"
+    ],
+    "ant": [
+     "flat",
+     "equal"
+    ],
+    "col": [
+     "a hierarchical structure",
+     "a hierarchical organization",
+     "a hierarchical society",
+     "a hierarchical system",
+     "highly hierarchical",
+     "strictly hierarchical"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\". It can be graded: very / highly / less hierarchical.",
+    "mistakes": "Use the adjective before a noun: not \"a hierarchy structure\" but \"a hierarchical structure\". The stress moves: HY-uh-rar-kee, but hy-uh-RAR-kih-kul.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Think of an office building: the higher the floor, the bigger the boss. That company is hierarchical.",
+    "formation": "hierarchy (noun) + -ical → hierarchical (adjective). The y is dropped: hierarch- + -ical.",
+    "affixes": [
+     "-ical"
+    ],
+    "forms": []
+   },
+   {
+    "word": "hierarchically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In levels of importance or power, one above another.",
+    "bn": "পদক্রম অনুযায়ী; স্তরে স্তরে",
+    "ipa": "/ˌhaɪəˈrɑːrkɪkli/",
+    "say": "hy-uh-RAR-kik-lee",
+    "ex": {
+     "everyday": "The files on my computer are arranged hierarchically, with folders inside folders.",
+     "professional": "The data is stored hierarchically so that each department sees only its own records.",
+     "speaking": "My last company was organized very hierarchically, and I hardly ever spoke to anyone above my team leader.",
+     "writing": "Traditional bureaucracies are structured hierarchically, with authority concentrated at the top."
+    },
+    "syn": [
+     "in levels",
+     "by rank"
+    ],
+    "ant": [],
+    "col": [
+     "hierarchically organized",
+     "hierarchically structured",
+     "hierarchically arranged",
+     "hierarchically ordered",
+     "ranked hierarchically"
+    ],
+    "grammar": "Adverb, mostly with verbs of arranging: organize, structure, arrange, order, rank. It comes before or after the past participle: hierarchically organized / organized hierarchically.",
+    "mistakes": "Spelling: hierarchical + -ly = hierarchically, with -ally at the end. Do not write \"hierarchicly\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "Folders inside folders inside folders: your computer stores files hierarchically.",
+    "formation": "hierarchical (adjective) + -ly → hierarchically (adverb).",
+    "affixes": [
+     "-ical",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "hinder",
+  "base": "hinder",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "economy",
+   "education",
+   "government"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Hinder is the action: to make it difficult for someone to do something, or for something to develop. A hindrance is a person or thing that hinders. Unhindered describes someone or something that is not stopped or slowed down by anything.",
+  "root": {
+   "form": "hindrian",
+   "origin": "Old English",
+   "meaning": "to hold back, to harm"
+  },
+  "usage": {
+   "basic": "Bad roads make it hard for the region's economy to grow.",
+   "improved": "Poor roads hinder the region's economic growth.",
+   "target": "hinder",
+   "why": "\"Hinder\" is a precise, formal verb for \"make something slower or more difficult\" without stopping it completely. It lets you name the cause and the damage in one short clause.",
+   "avoid": "It is too formal for small daily problems. \"The rain hindered me from going to the shop\" sounds stiff; say \"I couldn't go to the shop because of the rain\". Also, do not use it when something is stopped completely; that is \"prevent\"."
+  },
+  "related": [
+   {
+    "word": "prevent",
+    "note": "To stop something from happening at all. Hinder is weaker: the thing still happens, but more slowly or with more difficulty."
+   },
+   {
+    "word": "hamper",
+    "note": "To make movement or progress difficult. Almost the same meaning as hinder, and just as formal."
+   },
+   {
+    "word": "obstacle",
+    "note": "Something that stands in your way. It is a more common word than hindrance for the same idea."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "hindsight",
+    "note": "The understanding of an event that you only have after it has happened. It is built from hind (back) + sight and is not a form of the verb hinder."
+   }
+  ],
+  "members": [
+   {
+    "word": "hinder",
+    "pos": "verb",
+    "role": "base",
+    "def": "To make it difficult for someone to do something, or for something to develop or move forward.",
+    "bn": "বাধা দেওয়া; ব্যাহত করা",
+    "ipa": "/ˈhɪndər/",
+    "say": "HIN-dur",
+    "ex": {
+     "everyday": "Our heavy bags hindered us as we tried to hurry through the crowded station.",
+     "professional": "Out-of-date software is hindering the team's ability to meet its deadlines.",
+     "speaking": "I think my fear of making mistakes hinders my speaking more than my grammar does.",
+     "writing": "A lack of reliable electricity continues to hinder industrial development in many rural areas."
+    },
+    "syn": [
+     "hamper",
+     "obstruct",
+     "hold back",
+     "impede"
+    ],
+    "ant": [
+     "help",
+     "assist",
+     "facilitate"
+    ],
+    "col": [
+     "hinder progress",
+     "hinder development",
+     "hinder growth",
+     "hinder efforts",
+     "seriously hinder",
+     "help or hinder"
+    ],
+    "grammar": "Transitive verb, formal: hinder something / someone. The pattern \"hinder someone from doing something\" exists but is less common; when an action is stopped completely, \"prevent someone from doing\" is the usual choice.",
+    "mistakes": "Do not follow hinder with \"to + verb\". Not \"The noise hindered me to study\" but \"The noise hindered my studies\" or \"The noise made it hard for me to study\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "HINDer keeps you beHIND: when something hinders you, you fall behind.",
+    "formation": "Base word, from Old English hindrian (to hold back).",
+    "affixes": [],
+    "forms": [
+     "hinders",
+     "hindered",
+     "hindering"
+    ]
+   },
+   {
+    "word": "hindrance",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person or thing that makes it more difficult for you to do something.",
+    "bn": "বাধা; অন্তরায়; প্রতিবন্ধক",
+    "ipa": "/ˈhɪndrəns/",
+    "say": "HIN-druns",
+    "ex": {
+     "everyday": "My little cousin wanted to help with the cooking, but honestly he was more of a hindrance.",
+     "professional": "The lack of a shared calendar was a real hindrance to planning meetings.",
+     "speaking": "My poor handwriting used to be a hindrance in exams, so I practiced until it became clearer.",
+     "writing": "High tuition fees remain a major hindrance to social mobility for students from low-income families."
+    },
+    "syn": [
+     "obstacle",
+     "barrier",
+     "obstruction"
+    ],
+    "ant": [
+     "help",
+     "aid",
+     "advantage"
+    ],
+    "col": [
+     "a hindrance to progress",
+     "a major hindrance",
+     "more of a hindrance than a help",
+     "a help or a hindrance",
+     "without hindrance"
+    ],
+    "grammar": "Usually countable: a hindrance to something. Uncountable in the formal phrase \"without hindrance\" (freely, with nothing in the way).",
+    "mistakes": "Spelling: there is no e after the d. Write \"hindrance\", not \"hinderance\". The usual preposition is \"to\": a hindrance to growth.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Help or hindrance? The two H-words are opposites and often travel together: \"more of a hindrance than a help\".",
+    "formation": "hinder (verb) + -ance → hindrance (noun). The e of hinder is dropped: hindr- + -ance.",
+    "affixes": [
+     "-ance"
+    ],
+    "forms": [
+     "hindrances"
+    ]
+   },
+   {
+    "word": "unhindered",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not stopped, slowed down or made difficult by anything.",
+    "bn": "অবাধ; বাধাহীন",
+    "ipa": "/ʌnˈhɪndərd/",
+    "say": "un-HIN-durd",
+    "ex": {
+     "everyday": "With the gate open, the children ran unhindered across the field.",
+     "professional": "Inspectors must have unhindered access to every part of the factory.",
+     "speaking": "I study best early in the morning, when I can work unhindered by phone calls and messages.",
+     "writing": "A free press depends on the unhindered flow of information between the state and its citizens."
+    },
+    "syn": [
+     "free",
+     "unrestricted",
+     "unobstructed"
+    ],
+    "ant": [
+     "restricted",
+     "blocked"
+    ],
+    "col": [
+     "unhindered access",
+     "unhindered by",
+     "unhindered movement",
+     "continue unhindered",
+     "pass unhindered",
+     "the unhindered flow of"
+    ],
+    "grammar": "Adjective, formal. Before a noun (unhindered access) or after a verb (continue / pass / work unhindered). Often followed by \"by\": unhindered by rules.",
+    "mistakes": "The preposition is \"by\". Not \"unhindered from traffic\" but \"unhindered by traffic\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "un + hindered = nothing holds you behind: an empty road at dawn lets you drive unhindered.",
+    "formation": "un- (not) + hinder (verb) + -ed → unhindered (adjective).",
+    "affixes": [
+     "un-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "humiliate",
+  "base": "humiliate",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "psychology",
+   "society",
+   "education"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Humiliate is the action: to make someone feel ashamed and stupid, especially in front of other people. Humiliation is the strong feeling of shame, or an event that causes it. Humiliating describes the event or treatment that causes this feeling. Humiliated describes the person who feels it. Humble and humility come from the same Latin root but have their own family.",
+  "root": {
+   "form": "humilis",
+   "origin": "Latin",
+   "meaning": "low, close to the ground"
+  },
+  "usage": {
+   "basic": "The teacher made the boy feel very ashamed by reading his low marks to the whole class.",
+   "improved": "The teacher humiliated the boy by reading his low marks to the whole class.",
+   "target": "humiliated",
+   "why": "\"Humiliate\" is the exact verb for taking away a person's dignity in front of others. It is much stronger than \"embarrass\" and shows that real harm was done.",
+   "avoid": "It is too strong for small awkward moments. \"I was humiliated when I spilled my tea\" is an exaggeration; say \"I was embarrassed when I spilled my tea\"."
+  },
+  "related": [
+   {
+    "word": "embarrass",
+    "note": "To make someone feel shy or uncomfortable in front of others. It is much weaker and usually passes quickly; humiliation hurts for a long time."
+   },
+   {
+    "word": "humble",
+    "note": "Not proud; not thinking you are better than others. It shares the Latin root meaning \"low\", but it is a good quality."
+   },
+   {
+    "word": "insult",
+    "note": "To say or do something rude to a person. An insult attacks you with words; humiliation takes away your dignity, often in public."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "humility",
+    "note": "The good quality of not being proud. It is easy to confuse with humiliation, which is painful shame: accept a prize with humility, not with humiliation."
+   }
+  ],
+  "members": [
+   {
+    "word": "humiliate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To make someone feel ashamed, stupid or without dignity, especially in front of other people.",
+    "bn": "অপমান করা; হেয় করা; অপদস্থ করা",
+    "ipa": "/hjuːˈmɪlieɪt/",
+    "say": "hyoo-MIL-ee-ayt",
+    "ex": {
+     "everyday": "A good parent never humiliates a child in front of guests.",
+     "professional": "Managers should correct mistakes in private and never humiliate staff in meetings.",
+     "speaking": "I had a coach who humiliated players when they lost, and it made me want to quit the team.",
+     "writing": "Punishments that humiliate students are likely to damage their confidence without improving their behavior."
+    },
+    "syn": [
+     "shame",
+     "degrade",
+     "disgrace"
+    ],
+    "ant": [
+     "honor",
+     "respect",
+     "praise"
+    ],
+    "col": [
+     "publicly humiliate",
+     "humiliate someone in front of others",
+     "deliberately humiliate",
+     "humiliate an opponent",
+     "humiliate yourself"
+    ],
+    "grammar": "Transitive verb: humiliate someone. Often passive: be humiliated by someone or something. Also with a reflexive pronoun: humiliate yourself.",
+    "mistakes": "No preposition before the person. Not \"He humiliated to me in front of my friends\" but \"He humiliated me in front of my friends\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The root means \"low\", as in humble. To humiliate someone is to push them down low while others watch.",
+    "formation": "From Latin humiliare (to make low), from humilis (low). The ending -ate marks the verb.",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "humiliates",
+     "humiliated",
+     "humiliating"
+    ]
+   },
+   {
+    "word": "humiliation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A strong feeling of shame and lost dignity; also an event that makes you feel this.",
+    "bn": "অপমান; লাঞ্ছনা; অবমাননা",
+    "ipa": "/hjuːˌmɪliˈeɪʃən/",
+    "say": "hyoo-mil-ee-AY-shun",
+    "ex": {
+     "everyday": "He never forgot the humiliation of being laughed at by the whole class.",
+     "professional": "Losing the contract to a much smaller rival was a humiliation for the firm.",
+     "speaking": "I still remember the humiliation of forgetting my lines in a school play when I was ten.",
+     "writing": "Poverty brings not only material hardship but also the daily humiliation of depending on others."
+    },
+    "syn": [
+     "shame",
+     "disgrace",
+     "embarrassment"
+    ],
+    "ant": [
+     "honor",
+     "pride",
+     "dignity"
+    ],
+    "col": [
+     "public humiliation",
+     "suffer humiliation",
+     "a sense of humiliation",
+     "the humiliation of defeat",
+     "face humiliation",
+     "a final humiliation"
+    ],
+    "grammar": "Uncountable for the feeling (deep humiliation); countable for an event (a humiliation, daily humiliations). Pattern: the humiliation of + noun / -ing.",
+    "mistakes": "Do not confuse humiliation with humility. Not \"She accepted the prize with great humiliation\" but \"She accepted the prize with great humility\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "humiliate + ion: the action becomes the feeling it leaves behind.",
+    "formation": "humiliate (verb) + -ion → humiliation (noun). The final e is dropped.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "humiliations"
+    ]
+   },
+   {
+    "word": "humiliating",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Making you feel ashamed and stupid, especially in front of other people.",
+    "bn": "অপমানজনক; লজ্জাজনক",
+    "ipa": "/hjuːˈmɪlieɪtɪŋ/",
+    "say": "hyoo-MIL-ee-ay-ting",
+    "ex": {
+     "everyday": "It was humiliating to be told off by the shopkeeper in front of my friends.",
+     "professional": "The company suffered a humiliating defeat in court and had to pay all the costs.",
+     "speaking": "Failing my driving test three times was a bit humiliating, but I can laugh about it now.",
+     "writing": "Being asked to prove one's poverty in order to receive help can be a humiliating experience."
+    },
+    "syn": [
+     "embarrassing",
+     "degrading",
+     "shameful"
+    ],
+    "ant": [],
+    "col": [
+     "a humiliating defeat",
+     "a humiliating experience",
+     "deeply humiliating",
+     "humiliating treatment",
+     "find something humiliating"
+    ],
+    "grammar": "Adjective for the event or situation, before a noun or after \"be\". Pattern: It is humiliating to + verb. The person who feels the shame is humiliated.",
+    "mistakes": "Do not use humiliating for your own feeling. Not \"I felt humiliating\" but \"I felt humiliated\"; the experience was humiliating.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Like boring / bored: the defeat is humiliating, and the losing team feels humiliated.",
+    "formation": "humiliate (verb) + -ing → humiliating (adjective). The final e is dropped.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "humiliated",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Feeling very ashamed and stupid because of something that happened in front of other people.",
+    "bn": "অপমানিত; লাঞ্ছিত",
+    "ipa": "/hjuːˈmɪlieɪtɪd/",
+    "say": "hyoo-MIL-ee-ay-tid",
+    "ex": {
+     "everyday": "She felt humiliated when her card was refused at the checkout.",
+     "professional": "The humiliated director resigned the day after the report was published.",
+     "speaking": "I felt completely humiliated when the teacher read my wrong answer out to everyone.",
+     "writing": "Citizens who feel humiliated by officials are unlikely to trust public institutions."
+    },
+    "syn": [
+     "ashamed",
+     "mortified",
+     "shamed"
+    ],
+    "ant": [
+     "proud",
+     "honored"
+    ],
+    "col": [
+     "feel humiliated",
+     "deeply humiliated",
+     "publicly humiliated",
+     "utterly humiliated",
+     "humiliated by"
+    ],
+    "grammar": "Adjective, usually after feel / be / look. Patterns: humiliated by something; humiliated that + clause; humiliated to + verb.",
+    "mistakes": "The preposition is \"by\", not \"of\". Not \"I was humiliated of my mistake\" but \"I was humiliated by my mistake\" (or \"I was ashamed of my mistake\").",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ed is for the person who receives the feeling: he humiliated me, so I felt humiliated.",
+    "formation": "humiliate (verb) + -ed → humiliated (adjective). Only d is added, because the verb already ends in e.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "hypnosis",
+  "base": "hypnosis",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "psychology",
+   "healthcare"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Hypnosis is a sleep-like state in which a person is very relaxed and open to suggestions, and also the practice of putting someone into this state. To hypnotize is to put a person into this state. A hypnotist is a person who does this. Hypnotic describes something connected with hypnosis, or a sound or movement so regular that it holds your attention and makes you feel sleepy.",
+  "root": {
+   "form": "hypnos",
+   "origin": "Greek",
+   "meaning": "sleep"
+  },
+  "usage": {
+   "basic": "The sound of the rain was so regular and calming that I could not stop listening to it.",
+   "improved": "The steady sound of the rain was hypnotic.",
+   "target": "hypnotic",
+   "why": "\"Hypnotic\" is one adjective for a regular sound or movement that holds your attention and makes you feel calm and dreamy. It replaces a whole clause.",
+   "avoid": "Do not use \"hypnotic\" when you only mean boring or tiring. \"The lecture was hypnotic\" suggests that it held you like a spell; if it just made you sleepy, say \"The lecture was dull\"."
+  },
+  "related": [
+   {
+    "word": "trance",
+    "note": "A state in which you seem to be asleep but can still hear and move. A person under hypnosis is in a trance."
+   },
+   {
+    "word": "mesmerize",
+    "note": "To hold someone's attention completely. It is used in the same wider way as hypnotize: mesmerized by the dancers."
+   },
+   {
+    "word": "meditation",
+    "note": "The practice of calming the mind by sitting quietly and focusing. You do it yourself; hypnosis is usually guided by another person."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "hypothesis",
+    "note": "An idea that you suggest as a possible explanation and then test. It begins with a different Greek part, hypo- (under), not hypnos (sleep)."
+   }
+  ],
+  "members": [
+   {
+    "word": "hypnosis",
+    "pos": "noun",
+    "role": "base",
+    "def": "A sleep-like state in which a person is very relaxed and easily follows suggestions; also the practice of putting someone into this state.",
+    "bn": "সম্মোহন; সম্মোহিত অবস্থা",
+    "ipa": "/hɪpˈnoʊsɪs/",
+    "say": "hip-NOH-sis",
+    "ex": {
+     "everyday": "My uncle tried hypnosis to help him stop smoking.",
+     "professional": "The clinic offers hypnosis alongside counseling for patients who are afraid of flying.",
+     "speaking": "I've never tried hypnosis, but I'd be curious to see whether it could help me relax before exams.",
+     "writing": "Hypnosis is sometimes used to help patients manage pain and anxiety, although opinions differ about how well it works."
+    },
+    "syn": [
+     "hypnotism",
+     "trance"
+    ],
+    "ant": [],
+    "col": [
+     "under hypnosis",
+     "undergo hypnosis",
+     "use hypnosis",
+     "a state of hypnosis",
+     "a hypnosis session",
+     "self-hypnosis"
+    ],
+    "grammar": "Uncountable noun: no \"a\" and no plural in normal use. \"Under hypnosis\" means while hypnotized. Hypnotism is another word for the practice.",
+    "mistakes": "The preposition is \"under\". Not \"She remembered the day in hypnosis\" but \"She remembered the day under hypnosis\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Hypnos was the Greek god of sleep. Hypnosis looks like sleep, although the person can still hear and answer.",
+    "formation": "From Greek hypnos (sleep) + -osis (a state or condition) → hypnosis: a sleep-like state.",
+    "affixes": [
+     "-osis"
+    ],
+    "forms": []
+   },
+   {
+    "word": "hypnotic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having a regular, repeated sound or movement that holds your attention and makes you feel calm or sleepy; also, connected with hypnosis.",
+    "bn": "সম্মোহনী; মোহাবিষ্ট করার মতো",
+    "ipa": "/hɪpˈnɑːtɪk/",
+    "say": "hip-NOT-ik",
+    "ex": {
+     "everyday": "The hypnotic sound of the waves soon sent the baby to sleep.",
+     "professional": "The designer chose a slow, hypnotic animation for the loading screen.",
+     "speaking": "I find the rhythm of a train quite hypnotic, so I nearly always fall asleep on long journeys.",
+     "writing": "The hypnotic rhythm of the poem draws the reader into the speaker's dreamlike state of mind."
+    },
+    "syn": [
+     "mesmerizing",
+     "spellbinding",
+     "soothing"
+    ],
+    "ant": [],
+    "col": [
+     "a hypnotic rhythm",
+     "a hypnotic effect",
+     "a hypnotic voice",
+     "a hypnotic trance",
+     "a hypnotic state",
+     "almost hypnotic"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\". Two uses: the exact one (a hypnotic trance, a hypnotic state) and the wider one for sounds and movements (hypnotic music). In medicine, \"a hypnotic\" is also a noun for a drug that causes sleep.",
+    "mistakes": "The adjective is hypnotic, not \"hypnotical\". And it describes the thing, not the person: not \"I was hypnotic by the music\" but \"I was hypnotized by the music\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "The tick-tock of a clock is hypnoTIC: listen long enough and your eyes begin to close.",
+    "formation": "hypnosis (noun) → hypnotic (adjective). The ending -osis changes to -otic, as in neurosis → neurotic.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "hypnotize",
+    "alt": [
+     "hypnotise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To put someone into a sleep-like state in which they easily follow suggestions; also, to hold someone's attention so completely that they cannot look away.",
+    "bn": "সম্মোহিত করা; মোহাবিষ্ট করা",
+    "ipa": "/ˈhɪpnətaɪz/",
+    "say": "HIP-nuh-tyze",
+    "ex": {
+     "everyday": "The performer hypnotized a volunteer and told him he was a famous singer.",
+     "professional": "The therapist asked whether I was willing to be hypnotized before the session began.",
+     "speaking": "As a child I was hypnotized by the fish in my uncle's aquarium, and I could watch them for hours.",
+     "writing": "Critics argue that screens hypnotize young children, holding their attention without teaching them anything."
+    },
+    "syn": [
+     "mesmerize",
+     "entrance",
+     "fascinate"
+    ],
+    "ant": [],
+    "col": [
+     "hypnotize a patient",
+     "be hypnotized by",
+     "hypnotize an audience",
+     "easily hypnotized",
+     "hypnotize someone into doing something"
+    ],
+    "grammar": "Transitive verb: hypnotize someone. Often passive: be hypnotized by someone or something. British spelling: hypnotise.",
+    "mistakes": "The verb is hypnotize, with t. Do not write \"hypnosize\" or use \"hypnosis\" as a verb: not \"He hypnosised me\" but \"He hypnotized me\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "hypnoTIZE sounds like TIES: the hypnotist ties your attention to his voice.",
+    "formation": "hypnot- (the stem of hypnotic) + -ize (to cause) → hypnotize (verb).",
+    "affixes": [
+     "-ize"
+    ],
+    "forms": [
+     "hypnotizes",
+     "hypnotized",
+     "hypnotizing",
+     "hypnotises",
+     "hypnotised",
+     "hypnotising"
+    ]
+   },
+   {
+    "word": "hypnotist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who hypnotizes people, as a treatment or as entertainment.",
+    "bn": "সম্মোহনকারী; সম্মোহনবিদ",
+    "ipa": "/ˈhɪpnətɪst/",
+    "say": "HIP-nuh-tist",
+    "ex": {
+     "everyday": "A stage hypnotist performed at the wedding and made all the guests laugh.",
+     "professional": "The hypnotist begins each session by asking clients what they hope to change.",
+     "speaking": "I once saw a hypnotist on stage, and I still can't decide whether the volunteers were acting.",
+     "writing": "Whether a hypnotist can truly recover lost memories remains a matter of debate among psychologists."
+    },
+    "syn": [
+     "hypnotherapist"
+    ],
+    "ant": [],
+    "col": [
+     "a stage hypnotist",
+     "a trained hypnotist",
+     "a professional hypnotist",
+     "visit a hypnotist",
+     "the hypnotist's voice"
+    ],
+    "grammar": "Countable noun for a person. A hypnotherapist is a person who uses hypnosis as a treatment; hypnotist is the general word and also covers stage performers.",
+    "mistakes": "The usual word for the person is hypnotist. \"Hypnotizer\" is rare, and \"hypnosist\" is not a word.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-ist is the ending for a person with a skill: artist, dentist, hypnotist.",
+    "formation": "hypnot- (the stem of hypnotic and hypnotize) + -ist (a person who does something) → hypnotist (noun).",
+    "affixes": [
+     "-ist"
+    ],
+    "forms": [
+     "hypnotists"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hypocrisy",
+  "base": "hypocrisy",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "politics",
+   "society",
+   "philosophy"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Hypocrisy is the behavior of claiming to have certain beliefs or standards while acting against them. A hypocrite is a person who behaves in this way. Hypocritical describes such a person, action or statement.",
+  "root": {
+   "form": "hypokrisis",
+   "origin": "Greek",
+   "meaning": "acting a part on the stage; pretending"
+  },
+  "usage": {
+   "basic": "He tells everyone to save water, but he washes his car every day, so he does not do what he says.",
+   "improved": "It is hypocritical of him to tell everyone to save water while he washes his car every day.",
+   "target": "hypocritical",
+   "why": "\"Hypocritical\" names the exact fault: asking others to follow a standard that you do not follow yourself. One word replaces the whole explanation.",
+   "avoid": "Do not use these words for someone who simply changes an opinion or fails by honest mistake. A friend who promised to come but fell ill is not a hypocrite. They are also strong accusations, so in formal writing show the gap between words and actions, not just the label."
+  },
+  "related": [
+   {
+    "word": "insincere",
+    "note": "Not really meaning what you say. Hypocrisy is a special kind of insincerity: preaching one thing and doing another."
+   },
+   {
+    "word": "double standard",
+    "note": "A rule that is applied strictly to some people and not to others. A common, less personal way to describe hypocrisy."
+   },
+   {
+    "word": "integrity",
+    "note": "The quality of being honest and keeping to your principles. It is the opposite of hypocrisy."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "hypercritical",
+    "note": "Too ready to find faults in everything (hyper- = too much). One letter away from hypocritical, but a different meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "hypocrisy",
+    "pos": "noun",
+    "role": "base",
+    "def": "Behavior in which someone claims to have certain beliefs or standards but acts in a way that goes against them.",
+    "bn": "ভণ্ডামি; কপটতা",
+    "ipa": "/hɪˈpɑːkrəsi/",
+    "say": "hih-POK-ruh-see",
+    "ex": {
+     "everyday": "It is pure hypocrisy to complain about litter and then drop your own wrappers on the street.",
+     "professional": "Staff noticed the hypocrisy of a manager who demanded punctuality but arrived late every day.",
+     "speaking": "What I really dislike is hypocrisy, like when people criticize others for something they do themselves.",
+     "writing": "Voters quickly lose trust when they see hypocrisy in leaders who ignore the rules they impose on others."
+    },
+    "syn": [
+     "insincerity",
+     "double standards",
+     "pretense"
+    ],
+    "ant": [
+     "sincerity",
+     "honesty",
+     "integrity"
+    ],
+    "col": [
+     "sheer hypocrisy",
+     "pure hypocrisy",
+     "accuse someone of hypocrisy",
+     "the hypocrisy of",
+     "expose the hypocrisy",
+     "political hypocrisy"
+    ],
+    "grammar": "Usually an uncountable noun. Pattern: the hypocrisy of + noun / -ing. The stress is on the second syllable: hih-POK-ruh-see.",
+    "mistakes": "Spelling: it ends in -isy, not -acy. Write \"hypocrisy\", not \"hypocracy\" (it is not like democracy), and begin with hypo-, not \"hippo-\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "In ancient Greece a hypokrites was a stage actor. Hypocrisy is acting in real life: wearing a mask of goodness.",
+    "formation": "Base word, from Greek hypokrisis (acting a part, pretending).",
+    "affixes": [],
+    "forms": [
+     "hypocrisies"
+    ]
+   },
+   {
+    "word": "hypocrite",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who says they have certain beliefs or standards but behaves in a way that goes against them.",
+    "bn": "ভণ্ড; কপট ব্যক্তি",
+    "ipa": "/ˈhɪpəkrɪt/",
+    "say": "HIP-uh-krit",
+    "ex": {
+     "everyday": "Don't be a hypocrite: you can't tell me to stop eating sweets with a chocolate bar in your hand.",
+     "professional": "The director was called a hypocrite for cutting staff pay while raising his own.",
+     "speaking": "I'd feel like a hypocrite if I told my younger brother to study hard while I wasted my own time.",
+     "writing": "A politician who praises public schools but avoids them for his own children is easily seen as a hypocrite."
+    },
+    "syn": [
+     "fraud",
+     "pretender",
+     "phony"
+    ],
+    "ant": [],
+    "col": [
+     "a complete hypocrite",
+     "a total hypocrite",
+     "call someone a hypocrite",
+     "feel like a hypocrite",
+     "a bunch of hypocrites"
+    ],
+    "grammar": "Countable noun for a person; strong and critical. The final e is silent and the last syllable is short: it sounds like \"grit\", not like \"write\".",
+    "mistakes": "Hypocrite is a noun, not an adjective. Not \"He is very hypocrite\" but \"He is very hypocritical\" or \"He is a real hypocrite\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A hypocrite is two people in one: the preacher you hear and the person you see.",
+    "formation": "From Greek hypokrites (an actor). It shares the stem hypocri- with hypocrisy: hypocrisy is the behavior, and a hypocrite is the person.",
+    "affixes": [],
+    "forms": [
+     "hypocrites"
+    ]
+   },
+   {
+    "word": "hypocritical",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Claiming to have beliefs or standards that your own behavior does not match.",
+    "bn": "ভণ্ডামিপূর্ণ; কপট",
+    "ipa": "/ˌhɪpəˈkrɪtɪkəl/",
+    "say": "hip-uh-KRIT-ih-kul",
+    "ex": {
+     "everyday": "It would be hypocritical of me to criticize your driving when I have had two accidents myself.",
+     "professional": "Customers find it hypocritical when a brand talks about the environment but uses far too much packaging.",
+     "speaking": "I think it's hypocritical when adults tell children not to lie and then lie in front of them.",
+     "writing": "It would be hypocritical for wealthy nations to demand emission cuts from poorer countries while failing to reduce their own."
+    },
+    "syn": [
+     "insincere",
+     "two-faced",
+     "false"
+    ],
+    "ant": [
+     "sincere",
+     "genuine",
+     "consistent"
+    ],
+    "col": [
+     "it is hypocritical to",
+     "hypocritical of someone",
+     "a hypocritical attitude",
+     "deeply hypocritical",
+     "sound hypocritical",
+     "a hypocritical stance"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\". Pattern: It is hypocritical (of someone) to + verb. The adverb is hypocritically.",
+    "mistakes": "Do not confuse hypocritical with hypercritical (finding too many faults). Not \"My boss is hypocritical about small typing errors\" but \"My boss is hypercritical about small typing errors\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A hypocritical person is CRITICAL of others for the very thing he does himself: hypo-CRITICAL.",
+    "formation": "hypocrite (noun) + -ical → hypocritical (adjective). The final e is dropped.",
+    "affixes": [
+     "-ical"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

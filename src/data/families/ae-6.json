@@ -1,0 +1,288 @@
+[
+  {
+    "id": "thank",
+    "base": "thank",
+    "lists": ["essential", "everyday", "oxford3000", "ielts"],
+    "topics": ["society", "culture"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Thank is the action: to tell someone that you are pleased about what they did or gave. Thanks is the noun: the words or the feeling of being grateful. Thankful describes a person who feels glad and relieved. Thankfully means \"fortunately\", or \"in a grateful way\". Thankless describes a job that is hard and brings no praise.",
+    "root": { "form": "thancian", "origin": "Old English", "meaning": "to give thanks; related to \"think\" (a kind thought)" },
+    "usage": {
+      "basic": "Luckily, and I am very glad about it, nobody was hurt in the accident.",
+      "improved": "Thankfully, nobody was hurt in the accident.",
+      "target": "thankfully",
+      "why": "\"Thankfully\" tells the listener that the result was good and that you feel relieved, all in one word at the start of the sentence.",
+      "avoid": "\"Thanks\" is informal; in a formal letter write \"Thank you for...\" or \"I am grateful for...\". Do not answer \"Thank you\" with \"Mention not\" or just \"Welcome\"; say \"You're welcome\" or \"No problem\". And it is \"Thank God\", never \"Thanks God\"."
+    },
+    "related": [
+      { "word": "grateful", "note": "Feeling thanks toward a person for their kindness. Grateful is the best word for people; thankful is often about relief." },
+      { "word": "gratitude", "note": "The formal noun for the feeling of being grateful: \"express my gratitude\"." },
+      { "word": "appreciate", "note": "To be thankful for something and to see its value: \"I really appreciate your help\". Very useful in professional emails." }
+    ],
+    "lookalikes": [
+      { "word": "tank", "note": "A large container for liquid, or a military vehicle. Thank begins with the soft \"th\" sound (tongue between the teeth), not with \"t\"." }
+    ],
+    "members": [
+      {
+        "word": "thank",
+        "pos": "verb",
+        "role": "base",
+        "def": "To tell someone that you are pleased and grateful for something they did or gave you.",
+        "bn": "ধন্যবাদ দেওয়া, কৃতজ্ঞতা জানানো",
+        "ipa": "/θæŋk/",
+        "say": "THANGK",
+        "ex": {
+          "everyday": "I must thank my neighbor for watering my plants while I was away.",
+          "professional": "I would like to thank everyone for attending today's meeting.",
+          "speaking": "I always thank the bus driver when I get off, because it costs nothing to be polite.",
+          "writing": "Societies rarely thank the low-paid workers who keep cities clean and safe."
+        },
+        "syn": ["express gratitude", "show appreciation"],
+        "ant": ["blame"],
+        "col": ["thank you for coming", "thank someone for their help", "thank you very much", "thank God", "I would like to thank"],
+        "grammar": "Transitive verb: thank + person + FOR + noun / -ing. \"Thank you\" is a fixed phrase (short for \"I thank you\"). No preposition before the person.",
+        "mistakes": "Do not say \"thank to you\" or \"thank you for help me\". Say \"thank you\" and \"thank you for helping me\". After for, use a noun or the -ing form.",
+        "cefr": "A1",
+        "freq": "high",
+        "memory": "THANK and THINK are cousins: to thank someone is to think of them kindly.",
+        "formation": "Base word of the family, from Old English thancian.",
+        "affixes": [],
+        "forms": ["thanks", "thanked", "thanking"]
+      },
+      {
+        "word": "thanks",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Words or actions that show you are grateful; also an informal way to say \"thank you\".",
+        "bn": "ধন্যবাদ, কৃতজ্ঞতা",
+        "ipa": "/θæŋks/",
+        "say": "THANGKS",
+        "ex": {
+          "everyday": "Thanks for the lift; you saved me a long walk.",
+          "professional": "Please pass on my thanks to the whole support team.",
+          "speaking": "Thanks to my English teacher, I became confident enough to speak in public.",
+          "writing": "Thanks to advances in medicine, people in most countries now live far longer than their grandparents did."
+        },
+        "syn": ["gratitude", "appreciation"],
+        "ant": ["ingratitude"],
+        "col": ["many thanks", "thanks to", "thanks a lot", "express my thanks", "a letter of thanks", "thanks for coming"],
+        "grammar": "Plural noun with no singular form: \"many thanks\", not \"a thank\". Thanks FOR + noun / -ing. \"Thanks to + noun\" means \"because of\", normally for a good result.",
+        "mistakes": "Do not say \"a thanks\" or \"many thank\". Do not use \"thanks to\" for a bad result in formal writing; write \"due to\" or \"because of\": \"The flight was delayed due to fog\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "\"Thanks to\" = \"because of\" with a smile: Thanks to you, we finished on time.",
+        "formation": "thank + -s → thanks. The noun is always plural.",
+        "affixes": ["-s"],
+        "forms": []
+      },
+      {
+        "word": "thankful",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Glad and relieved about something good, or about something bad that did not happen.",
+        "bn": "কৃতজ্ঞ; স্বস্তি পাওয়া",
+        "ipa": "/ˈθæŋkfəl/",
+        "say": "THANGK-ful",
+        "ex": {
+          "everyday": "I'm thankful that the rain stopped before the picnic.",
+          "professional": "We are thankful for the support our partners gave us during a difficult year.",
+          "speaking": "I'm thankful to my parents for letting me choose my own career.",
+          "writing": "People who are thankful for what they have tend to report higher levels of happiness."
+        },
+        "syn": ["grateful", "relieved", "appreciative"],
+        "ant": ["ungrateful", "thankless"],
+        "col": ["thankful for small things", "thankful that", "truly thankful", "be thankful to someone", "something to be thankful for"],
+        "grammar": "Adjective, normally after be / feel. Patterns: thankful FOR + thing; thankful TO + person; thankful THAT + clause.",
+        "mistakes": "Do not say \"thankful of\" or \"I am thankful you\". Say \"thankful for your help\" and \"thankful to you\". Spelling: one l at the end.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "thank + full: a thankful heart is FULL of thanks.",
+        "formation": "thank + -ful (full of) → thankful.",
+        "affixes": ["-ful"],
+        "forms": []
+      },
+      {
+        "word": "thankfully",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "Used to say that you are glad something happened or did not happen; fortunately.",
+        "bn": "সৌভাগ্যক্রমে, ভাগ্যিস; কৃতজ্ঞচিত্তে",
+        "ipa": "/ˈθæŋkfəli/",
+        "say": "THANGK-fuh-lee",
+        "ex": {
+          "everyday": "Thankfully, I had saved the file before the power went out.",
+          "professional": "Thankfully, the error was found before the report reached the client.",
+          "speaking": "I once left my wallet in a restaurant, but thankfully the waiter kept it safe for me.",
+          "writing": "Thankfully, public awareness of mental health has improved considerably in recent years."
+        },
+        "syn": ["fortunately", "luckily", "happily"],
+        "ant": ["unfortunately", "sadly"],
+        "col": ["thankfully, nobody was hurt", "but thankfully", "thankfully, the weather", "thankfully for us"],
+        "grammar": "Most often a sentence adverb at the start of a clause, followed by a comma: Thankfully, + good news. Less often an adverb of manner: She smiled thankfully (= in a grateful way).",
+        "mistakes": "Spelling: thankful + ly = thankfully, with two l's. It does not mean \"with many thanks\" in a letter; do not end an email with \"Thankfully\". Write \"With thanks\" or \"Kind regards\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "Thankfully = fortunately. If you can replace it with \"luckily\", you are using it correctly.",
+        "formation": "thankful (adjective) + -ly → thankfully (adverb).",
+        "affixes": ["-ful", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "thankless",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Difficult or unpleasant, and not likely to bring any praise or thanks.",
+        "bn": "যে কাজে প্রশংসা বা স্বীকৃতি মেলে না",
+        "ipa": "/ˈθæŋkləs/",
+        "say": "THANGK-lus",
+        "ex": {
+          "everyday": "Cleaning up after a party is a thankless job.",
+          "professional": "Running the complaints desk can be a thankless task, yet it is vital to the business.",
+          "speaking": "I think being a referee is a thankless job, because both teams blame you.",
+          "writing": "Caring for elderly relatives is often a thankless task performed mainly by women."
+        },
+        "syn": ["unrewarding", "unappreciated"],
+        "ant": ["rewarding", "satisfying"],
+        "col": ["a thankless task", "a thankless job", "a thankless role", "thankless work"],
+        "grammar": "Adjective used before a noun, almost always with task, job, role or work. It describes the work, not a person.",
+        "mistakes": "For a person who does not say thank you, use \"ungrateful\", not \"thankless\": \"an ungrateful guest\" but \"a thankless job\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "-less = without: a thankLESS task is work without thanks.",
+        "formation": "thank + -less (without) → thankless.",
+        "affixes": ["-less"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "astonish",
+    "base": "astonish",
+    "lists": ["everyday", "ielts"],
+    "topics": ["culture", "science"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Astonish is the action: to surprise someone so much that they can hardly believe it. Astonished describes the PERSON who feels this great surprise. Astonishing describes the THING that causes it. Astonishment is the noun for the feeling.",
+    "root": { "form": "ex- + tonare", "origin": "Latin, through Old French estoner", "meaning": "to strike as if with thunder" },
+    "usage": {
+      "basic": "The country's economy grew very, very fast, and this surprised everyone a lot.",
+      "improved": "The country's economy grew at an astonishing rate.",
+      "target": "astonishing",
+      "why": "\"At an astonishing rate\" is a strong, compact phrase for describing change. It gives the speed and your reaction to it together.",
+      "avoid": "Do not use it for small surprises: \"I was astonished that the bus was two minutes late\" sounds silly. Do not say \"very astonished\"; say \"absolutely astonished\". In relaxed conversation, \"amazed\" or \"really surprised\" is more natural."
+    },
+    "related": [
+      { "word": "amaze", "note": "Very close in meaning. Amaze is warmer and more common in speech; astonish is a little more formal and can be used for bad surprises too." },
+      { "word": "astound", "note": "Even stronger than astonish, and from the same old root. Astounding results are almost impossible to believe." },
+      { "word": "surprise", "note": "The general, weaker word. Astonish = surprise very greatly." },
+      { "word": "stun", "note": "To surprise or shock someone so much that they cannot react for a moment." }
+    ],
+    "members": [
+      {
+        "word": "astonish",
+        "pos": "verb",
+        "role": "base",
+        "def": "To surprise someone very greatly.",
+        "bn": "বিস্ময়ে হতবাক করা, তাক লাগিয়ে দেওয়া",
+        "ipa": "/əˈstɑːnɪʃ/",
+        "say": "uh-STAH-nish",
+        "ex": {
+          "everyday": "It astonishes me that he can eat so much and stay so thin.",
+          "professional": "The young designer astonished the judges with her original ideas.",
+          "speaking": "It still astonishes me how my grandmother can remember every family story in detail.",
+          "writing": "The speed with which smartphones have spread across the world would astonish earlier generations."
+        },
+        "syn": ["amaze", "astound", "stun"],
+        "ant": ["bore"],
+        "col": ["it astonishes me that", "astonish the world", "astonish everyone", "never fail to astonish", "astonish the audience"],
+        "grammar": "Transitive verb: something astonishes someone. Common pattern: It astonishes me that / how + clause. Not normally used in the continuous.",
+        "mistakes": "Do not say \"I astonished to see it\". Say \"It astonished me\" or \"I was astonished to see it\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "The root means \"thunder\": to be astonished is to stand still as if thunder had just struck.",
+        "formation": "Base word of the family, from Old French estoner, with the verb ending -ish (as in finish).",
+        "affixes": ["-ish"],
+        "forms": ["astonishes", "astonished", "astonishing"]
+      },
+      {
+        "word": "astonished",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Very greatly surprised.",
+        "bn": "বিস্ময়ে হতবাক, অত্যন্ত বিস্মিত",
+        "ipa": "/əˈstɑːnɪʃt/",
+        "say": "uh-STAH-nisht",
+        "ex": {
+          "everyday": "We were astonished at the size of the crowd.",
+          "professional": "The board was astonished to learn that costs had doubled in a year.",
+          "speaking": "I was astonished by how clean and quiet the streets were when I visited Bhutan.",
+          "writing": "Visitors from a century ago would be astonished at the technology people now carry in their pockets."
+        },
+        "syn": ["amazed", "astounded", "stunned"],
+        "ant": ["unsurprised", "unimpressed"],
+        "col": ["astonished at the result", "astonished by the news", "astonished to learn", "astonished that", "absolutely astonished"],
+        "grammar": "Adjective for a person's feeling. Patterns: astonished AT / BY + noun; astonished TO see / learn / find; astonished THAT + clause. Strengthen it with absolutely or utterly, not very.",
+        "mistakes": "The person is astonished; the thing is astonishing. Do not say \"I was astonishing at the price\". Say \"I was astonished at the price\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "-ed = the feeling insidE the person: astonishED, standing with an open mouth.",
+        "formation": "astonish (verb) + -ed → astonished (adjective).",
+        "affixes": ["-ed"],
+        "forms": []
+      },
+      {
+        "word": "astonishing",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Very surprising; difficult to believe.",
+        "bn": "বিস্ময়কর, তাক লাগানো",
+        "ipa": "/əˈstɑːnɪʃɪŋ/",
+        "say": "uh-STAH-nish-ing",
+        "ex": {
+          "everyday": "It is astonishing how quickly the baby has grown.",
+          "professional": "The company reported an astonishing increase in online sales.",
+          "speaking": "The view from the mountain was astonishing; I could see three valleys at once.",
+          "writing": "It is astonishing that, despite modern farming, millions of people still do not have enough to eat."
+        },
+        "syn": ["amazing", "astounding", "remarkable"],
+        "ant": ["ordinary", "unremarkable", "predictable"],
+        "col": ["an astonishing rate", "an astonishing achievement", "an astonishing number", "truly astonishing", "it is astonishing that"],
+        "grammar": "Adjective for a fact, a number, a speed or an achievement. Patterns: It is astonishing that / how + clause; at an astonishing rate / speed. The adverb is astonishingly (astonishingly cheap).",
+        "mistakes": "Do not use it for your own feeling: \"I am astonishing\" means that you surprise other people. Say \"I am astonished\". Do not add very; say \"truly astonishing\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "-ing = the thING that causes the feeling. An astonishING result leaves everyone astonishED.",
+        "formation": "astonish (verb) + -ing → astonishing (adjective).",
+        "affixes": ["-ing"],
+        "forms": []
+      },
+      {
+        "word": "astonishment",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A feeling of very great surprise.",
+        "bn": "প্রচণ্ড বিস্ময়",
+        "ipa": "/əˈstɑːnɪʃmənt/",
+        "say": "uh-STAH-nish-munt",
+        "ex": {
+          "everyday": "She stared at the huge bill in astonishment.",
+          "professional": "To the astonishment of the market, the small firm won the national contract.",
+          "speaking": "To my astonishment, my shy little brother stood up and sang in front of two hundred people.",
+          "writing": "Early travelers wrote with astonishment about the wealth of the cities they visited."
+        },
+        "syn": ["amazement", "wonder", "surprise"],
+        "ant": ["indifference", "calm"],
+        "col": ["in astonishment", "to my astonishment", "stare in astonishment", "a look of astonishment", "express astonishment"],
+        "grammar": "Uncountable noun. Fixed patterns: verb + IN astonishment (stare in astonishment); TO my / everyone's astonishment at the start of a sentence; astonishment AT + noun.",
+        "mistakes": "Do not say \"for my astonishment\" or \"an astonishment\". Say \"to my astonishment\" and \"great astonishment\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "-ment makes the noun: amaze → amazement, astonish → astonishment. Both follow \"to my...\".",
+        "formation": "astonish (verb) + -ment (noun ending) → astonishment.",
+        "affixes": ["-ment"],
+        "forms": []
+      }
+    ]
+  }
+]

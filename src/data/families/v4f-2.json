@@ -1,0 +1,992 @@
+[
+ {
+  "id": "rotate",
+  "base": "rotate",
+  "lists": [
+   "ielts",
+   "science",
+   "oxford5000"
+  ],
+  "topics": [
+   "science",
+   "technology",
+   "employment"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Rotate is the action: to turn around a central point, or to take turns doing something in a regular order. Rotation is the noun for this movement or system of turns. Rotational is the adjective for things connected with rotation. Rotary describes a machine or part that works by turning; it comes from the same Latin word for a wheel.",
+  "root": {
+   "form": "rota",
+   "origin": "Latin",
+   "meaning": "a wheel (rotare: to turn like a wheel)"
+  },
+  "usage": {
+   "basic": "The four of us take turns doing the cooking, so each person does it every fourth day.",
+   "improved": "The four of us rotate the cooking, so nobody has to do it every day.",
+   "target": "rotate",
+   "why": "\"Rotate\" says in one word that a job passes from person to person in a regular order and then starts again. It is the usual word for shifts, duties and crops.",
+   "avoid": "Do not use \"rotate\" for simply turning your body, your head or a page. \"I rotated to look at her\" and \"rotate the page of the book\" sound mechanical; say \"I turned to look at her\" and \"turn the page\". (For a picture on a screen, \"rotate\" is correct.)"
+  },
+  "related": [
+   {
+    "word": "revolve",
+    "note": "To move in a circle around something else: the Earth revolves around the Sun. To rotate is to turn around your own center."
+   },
+   {
+    "word": "spin",
+    "note": "To turn around quickly. More everyday than rotate."
+   },
+   {
+    "word": "alternate",
+    "note": "To change between two things again and again. Rotate is used when there are several turns in a fixed order."
+   }
+  ],
+  "members": [
+   {
+    "word": "rotate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To turn around a central point, or to make something do this; to take turns doing a job in a regular order.",
+    "bn": "ঘোরা; ঘোরানো; পালা করে বদলানো",
+    "ipa": "/ˈroʊteɪt/",
+    "say": "ROH-tayt",
+    "ex": {
+     "everyday": "Rotate the baking tray halfway through, so the cake browns evenly.",
+     "professional": "Nurses on this ward rotate between day and night shifts every two weeks.",
+     "speaking": "In my apartment we rotate the cleaning jobs, so everyone does the bathroom once a month.",
+     "writing": "Farmers who rotate their crops can keep the soil healthy without heavy use of chemicals."
+    },
+    "syn": [
+     "turn",
+     "spin",
+     "revolve",
+     "take turns"
+    ],
+    "ant": [],
+    "col": [
+     "rotate slowly",
+     "rotate crops",
+     "rotate staff",
+     "rotate around an axis",
+     "rotate 90 degrees",
+     "rotate between"
+    ],
+    "grammar": "With or without an object: the wheel rotates; rotate the handle. For turns: rotate jobs, rotate staff, rotate between two posts. Prepositions: rotate around an axis (British English also \"round\"); rotate through different departments.",
+    "mistakes": "Do not confuse rotate with revolve when you write about space: the Earth rotates on its axis once a day, and it revolves around the Sun once a year. In American English the stress is on the first syllable: ROH-tayt.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Latin rota means wheel. A wheel is the simplest thing that rotates, and a rotating team goes round like a wheel: everyone gets a turn.",
+    "formation": "From Latin rotare (to turn like a wheel), from rota (a wheel).",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "rotates",
+     "rotated",
+     "rotating"
+    ]
+   },
+   {
+    "word": "rotation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The movement of something turning around a central point; a system in which people or things take turns in a regular order.",
+    "bn": "ঘূর্ণন; আবর্তন; পালাবদল",
+    "ipa": "/roʊˈteɪʃən/",
+    "say": "roh-TAY-shun",
+    "ex": {
+     "everyday": "One full rotation of the dial changes the temperature by ten degrees.",
+     "professional": "New trainees spend three months in each department as part of a job rotation program.",
+     "speaking": "At home we wash the dishes in rotation, so I only have to do it twice a week.",
+     "writing": "Crop rotation has been used for centuries to protect the quality of farmland."
+    },
+    "syn": [
+     "turning",
+     "spin",
+     "revolution",
+     "cycle"
+    ],
+    "ant": [],
+    "col": [
+     "crop rotation",
+     "job rotation",
+     "in rotation",
+     "the rotation of the Earth",
+     "a full rotation",
+     "staff rotation"
+    ],
+    "grammar": "Uncountable for the movement or system (the rotation of the Earth; crop rotation) and countable for one complete turn (two rotations per second). \"In rotation\" means one after another in a fixed order.",
+    "mistakes": "Rotation is the noun and rotate is the verb. Say \"the rotation of the Earth\" and \"the staff rotate every month\", not \"the rotate of the Earth\". Spelling: drop the e of rotate before -ion.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "rotate + ion. Night follows day because of the rotation of the Earth; your turn follows mine because of the rotation of duties.",
+    "formation": "rotate (verb) + -ion → rotation (noun). The final e is dropped.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "rotations"
+    ]
+   },
+   {
+    "word": "rotational",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with turning around a central point, or with a system of taking turns.",
+    "bn": "ঘূর্ণন-সংক্রান্ত; পালাক্রমিক",
+    "ipa": "/roʊˈteɪʃənəl/",
+    "say": "roh-TAY-shuh-nul",
+    "ex": {
+     "everyday": "The washing machine's rotational speed is highest at the end of the cycle.",
+     "professional": "The firm runs a rotational training scheme in which graduates try four different roles.",
+     "speaking": "My cousin works on a rotational basis: three weeks on the ship and three weeks at home.",
+     "writing": "Rotational grazing, in which animals are moved from field to field, allows grass to recover."
+    },
+    "syn": [
+     "turning",
+     "rotating"
+    ],
+    "ant": [],
+    "col": [
+     "rotational speed",
+     "rotational movement",
+     "rotational program",
+     "on a rotational basis",
+     "rotational grazing",
+     "rotational energy"
+    ],
+    "grammar": "Adjective, used before a noun: rotational speed, a rotational program. A technical and business word.",
+    "mistakes": "Do not use rotational for a thing that is turning right now; use rotating: \"a rotating fan\", not \"a rotational fan\". Rotational means \"of rotation\": rotational speed is the speed of the rotation.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "rotation + al = of rotation. Rotational speed tells you how fast the rotation is.",
+    "formation": "rotation (noun) + -al → rotational (adjective).",
+    "affixes": [
+     "-ion",
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "rotary",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "(Of a machine or a part) working by turning around a central point; moving in a circle.",
+    "bn": "ঘূর্ণায়মান; ঘুরে ঘুরে চলে এমন",
+    "ipa": "/ˈroʊtəri/",
+    "say": "ROH-tuh-ree",
+    "ex": {
+     "everyday": "My grandmother still has an old rotary phone with a dial that you turn with your finger.",
+     "professional": "The workshop replaced its hand tools with a rotary cutter that is faster and safer.",
+     "speaking": "I'd like a rotary clothesline for our yard, because it turns in the wind and dries clothes quickly.",
+     "writing": "The invention of rotary printing presses made newspapers cheap enough for ordinary readers."
+    },
+    "syn": [
+     "rotating",
+     "revolving",
+     "turning"
+    ],
+    "ant": [],
+    "col": [
+     "rotary motion",
+     "rotary engine",
+     "rotary phone",
+     "rotary blade",
+     "rotary cutter",
+     "rotary press"
+    ],
+    "grammar": "Adjective, used before a noun: a rotary engine, rotary motion. It is used for machines and tools, not for people or duties (for duties use rotating or rotational). In parts of the United States, a rotary is also a noun for a circular road junction.",
+    "mistakes": "Do not use rotary for taking turns. Say \"a rotating chairperson\" or \"a rotational program\", not \"a rotary chairperson\". Rotary is for machine parts that go round.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "A rotary phone has a dial that rotates. If a machine works by going round, it is rotary.",
+    "formation": "From Medieval Latin rotarius, from Latin rota (a wheel); the English ending is -ary. Rotary is not formed from the verb rotate; both grew from the same Latin word rota.",
+    "affixes": [
+     "-ary"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "ruthless",
+  "base": "ruthless",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "politics",
+   "crime",
+   "economy"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Ruthless is the adjective: showing no pity for other people when trying to get what you want. Ruthlessly is the adverb: in a way that shows no pity. Ruthlessness is the noun for this hard quality.",
+  "root": {
+   "form": "ruth + -less",
+   "origin": "Middle English",
+   "meaning": "pity + without: without pity (ruth is an old word, related to the verb rue)"
+  },
+  "usage": {
+   "basic": "The new owner was very hard and did not care about people: he fired half the staff in his first week.",
+   "improved": "The new owner was ruthless: he fired half the staff in his first week.",
+   "target": "ruthless",
+   "why": "\"Ruthless\" joins two ideas in one word: the person is determined to reach a goal and feels no pity for anyone who is hurt on the way. \"Hard\" and \"did not care\" are weaker and less exact.",
+   "avoid": "Do not use \"ruthless\" for someone who is only strict or serious. As a plain description of a careful teacher who checks every piece of homework, it is too strong; say \"strict\". Ruthless normally suggests that people get hurt."
+  },
+  "related": [
+   {
+    "word": "merciless",
+    "note": "Showing no mercy. Very close in meaning; often used for attacks, heat or criticism."
+   },
+   {
+    "word": "cruel",
+    "note": "Enjoying or not minding other people's pain. A ruthless person may not enjoy it; they simply do not let it stop them."
+   },
+   {
+    "word": "relentless",
+    "note": "Never stopping or getting weaker: relentless pressure. It is about not stopping, not about a lack of pity."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "reckless",
+    "note": "Not caring about danger: reckless driving. Ruthless is about having no pity for others; reckless is about taking no care."
+   }
+  ],
+  "members": [
+   {
+    "word": "ruthless",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Having or showing no pity for other people; ready to hurt others in order to get what you want.",
+    "bn": "নির্মম; নির্দয়; নিষ্ঠুর",
+    "ipa": "/ˈruːθləs/",
+    "say": "ROOTH-lus",
+    "ex": {
+     "everyday": "She is ruthless at board games and never lets even the children win.",
+     "professional": "In such a ruthless market, small shops survive only by offering something special.",
+     "speaking": "I admire ambitious people, but I don't like it when they become ruthless and step on others.",
+     "writing": "A ruthless ruler may hold power for many years, yet fear is not the same as lasting respect."
+    },
+    "syn": [
+     "merciless",
+     "pitiless",
+     "cruel",
+     "heartless"
+    ],
+    "ant": [
+     "merciful",
+     "compassionate",
+     "kind"
+    ],
+    "col": [
+     "a ruthless dictator",
+     "ruthless ambition",
+     "ruthless competition",
+     "ruthless efficiency",
+     "a ruthless killer",
+     "ruthless in"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\". Patterns: ruthless in doing something (ruthless in cutting costs); ruthless with something (ruthless with her own first drafts). It can be half positive when it means \"very firm\": ruthless efficiency, be ruthless with your old clothes.",
+    "mistakes": "There is no modern opposite \"ruthful\", and \"ruth\" alone is not used today. For the opposite, say merciful, kind or compassionate. Also, do not confuse ruthless (no pity) with reckless (no care about danger).",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "RUTH was an old word for pity. Ruth-LESS = pity-less. The word ruth has died, but ruthless lives on.",
+    "formation": "ruth (an old noun meaning pity, no longer used) + -less (without) → ruthless (adjective).",
+    "affixes": [
+     "-less"
+    ],
+    "forms": []
+   },
+   {
+    "word": "ruthlessly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that shows no pity; in a very firm and determined way, without letting feelings stop you.",
+    "bn": "নির্মমভাবে; নির্দয়ভাবে",
+    "ipa": "/ˈruːθləsli/",
+    "say": "ROOTH-lus-lee",
+    "ex": {
+     "everyday": "Before we moved house, I ruthlessly threw away everything we had not used for a year.",
+     "professional": "The editor ruthlessly cut the report from forty pages to twelve.",
+     "speaking": "When I revise an essay, I try to ruthlessly remove every sentence that adds nothing.",
+     "writing": "Natural resources that are ruthlessly exploited for short-term profit cannot easily be replaced."
+    },
+    "syn": [
+     "mercilessly",
+     "pitilessly",
+     "without mercy"
+    ],
+    "ant": [
+     "mercifully",
+     "gently"
+    ],
+    "col": [
+     "ruthlessly efficient",
+     "ruthlessly exploit",
+     "ruthlessly suppress",
+     "ruthlessly cut",
+     "ruthlessly pursue",
+     "ruthlessly honest"
+    ],
+    "grammar": "Adverb. Before a verb or past participle (ruthlessly cut, ruthlessly exploited) or before an adjective (ruthlessly efficient, ruthlessly honest).",
+    "mistakes": "Spelling: ruthless + -ly keeps both s letters: ruthlessly, not \"ruthlesly\". And use the adverb, not the adjective, with a verb: \"he ruthlessly cut costs\", not \"he ruthless cut costs\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "ruthless + ly. An editor who cuts ruthlessly feels no pity for the words that have to go.",
+    "formation": "ruthless (adjective) + -ly → ruthlessly (adverb).",
+    "affixes": [
+     "-less",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "ruthlessness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of having no pity and of letting nothing stop you from getting what you want.",
+    "bn": "নির্মমতা; নির্দয়তা; নিষ্ঠুরতা",
+    "ipa": "/ˈruːθləsnəs/",
+    "say": "ROOTH-lus-nus",
+    "ex": {
+     "everyday": "The ruthlessness of the landlord, who put the family out in winter, shocked the whole street.",
+     "professional": "Rivals feared the ruthlessness with which the firm cut its prices to win customers.",
+     "speaking": "I don't think success requires ruthlessness; some of the most successful people I know are very kind.",
+     "writing": "The ruthlessness of unregulated competition is one argument for laws that protect workers."
+    },
+    "syn": [
+     "mercilessness",
+     "cruelty",
+     "hardness"
+    ],
+    "ant": [
+     "mercy",
+     "compassion",
+     "kindness"
+    ],
+    "col": [
+     "the ruthlessness of",
+     "sheer ruthlessness",
+     "cold ruthlessness",
+     "a reputation for ruthlessness",
+     "the ruthlessness with which"
+    ],
+    "grammar": "Uncountable noun: no plural. Common patterns: the ruthlessness of someone or something; the ruthlessness with which someone acts.",
+    "mistakes": "Use the noun after \"his\", \"her\" or \"the\": \"his ruthlessness surprised everyone\", not \"his ruthless surprised everyone\". Both -less and -ness keep their double s: ruthlessness.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "ruthless + ness (the ending for a quality). Ruthlessness is the quality of a ruthless person.",
+    "formation": "ruthless (adjective) + -ness → ruthlessness (noun).",
+    "affixes": [
+     "-less",
+     "-ness"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "sabotage",
+  "base": "sabotage",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "crime",
+   "politics",
+   "employment"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Sabotage (noun) is the act of damaging or spoiling something on purpose, usually in secret, so that it cannot work or succeed. Sabotage (verb) is the action: to damage or spoil something in this way. A saboteur is a person who does it.",
+  "root": {
+   "form": "saboter",
+   "origin": "French",
+   "meaning": "to do a job badly; to wreck (from sabot, a wooden shoe)"
+  },
+  "usage": {
+   "basic": "Someone damaged the machines on purpose so that the factory could not open.",
+   "improved": "The factory could not open because of sabotage.",
+   "target": "sabotage",
+   "why": "\"Sabotage\" tells the reader three things at once: the damage was deliberate, it was probably secret, and its aim was to stop something from working or succeeding.",
+   "avoid": "Do not use \"sabotage\" for an accident or an honest mistake. \"I sabotaged the cake by forgetting the sugar\" works only as a joke; say \"I ruined the cake\". Sabotage needs an intention to cause failure."
+  },
+  "related": [
+   {
+    "word": "undermine",
+    "note": "To make something weaker little by little, often quietly. Less direct than sabotage."
+   },
+   {
+    "word": "vandalism",
+    "note": "Damaging property for no clear purpose. Sabotage has a purpose: to make something fail."
+   },
+   {
+    "word": "disrupt",
+    "note": "To stop something from continuing normally. It may be done openly, and it may not be deliberate."
+   }
+  ],
+  "members": [
+   {
+    "word": "sabotage",
+    "pos": "noun",
+    "role": "base",
+    "def": "The act of damaging or spoiling something on purpose, often secretly, so that it cannot work or succeed.",
+    "bn": "নাশকতা; অন্তর্ঘাত",
+    "ipa": "/ˈsæbətɑːʒ/",
+    "say": "SAB-uh-tahzh",
+    "ex": {
+     "everyday": "The cut wires were clearly an act of sabotage, not an accident.",
+     "professional": "Investigators have not ruled out sabotage as the cause of the power failure.",
+     "speaking": "Staying up late before an exam is a kind of self-sabotage, and I'm afraid I used to do it a lot.",
+     "writing": "Industrial sabotage can cost a company far more than the price of the damaged equipment."
+    },
+    "syn": [
+     "deliberate damage",
+     "wrecking"
+    ],
+    "ant": [],
+    "col": [
+     "an act of sabotage",
+     "industrial sabotage",
+     "economic sabotage",
+     "commit sabotage",
+     "self-sabotage",
+     "suspect sabotage"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". For one event say \"an act of sabotage\". Verbs: commit sabotage, carry out sabotage, suspect sabotage.",
+    "mistakes": "Do not say \"a sabotage\" or \"sabotages\" for the noun. Say \"an act of sabotage\" or \"acts of sabotage\". The last sound is soft, like the s in \"measure\": SAB-uh-tahzh.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A sabot is a French wooden shoe. An old story, probably not true, says that angry workers threw their shoes into the machines. True or not, the picture is easy to remember: something thrown into the works to stop them.",
+    "formation": "From French sabotage, from the verb saboter (to do a job badly, to wreck), from sabot (a wooden shoe).",
+    "affixes": [
+     "-age"
+    ],
+    "forms": []
+   },
+   {
+    "word": "sabotage",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To damage or spoil something on purpose, often secretly, so that it does not work or succeed.",
+    "bn": "নাশকতা করা; ইচ্ছা করে ভণ্ডুল করা; বানচাল করা",
+    "ipa": "/ˈsæbətɑːʒ/",
+    "say": "SAB-uh-tahzh",
+    "ex": {
+     "everyday": "My little brother tried to sabotage the surprise party by telling Mom about it.",
+     "professional": "A former employee sabotaged the database by deleting thousands of records.",
+     "speaking": "I sometimes sabotage my own plans by spending too long on small details.",
+     "writing": "Peace talks are easily sabotaged by small groups that benefit from continued conflict."
+    },
+    "syn": [
+     "wreck",
+     "undermine",
+     "ruin",
+     "disrupt"
+    ],
+    "ant": [
+     "support",
+     "help"
+    ],
+    "col": [
+     "sabotage a plan",
+     "sabotage the talks",
+     "sabotage someone's efforts",
+     "sabotage equipment",
+     "deliberately sabotage",
+     "sabotage your own chances"
+    ],
+    "grammar": "Transitive verb: sabotage something. The object is usually a thing (a machine, a plan, a process, someone's chances), not a person. Often passive: the talks were sabotaged.",
+    "mistakes": "The verb takes a direct object with no preposition: \"they sabotaged the project\", not \"they sabotaged against the project\" or \"they did sabotage to the project\". Spelling of the forms: sabotaged, sabotaging (drop the e before -ing).",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "To sabotage is to put a stick in the wheel on purpose: it is not bad luck, because you are the one who stopped it.",
+    "formation": "sabotage (noun) → sabotage (verb): the same form is used as a verb, with no ending added.",
+    "affixes": [
+     "-age"
+    ],
+    "forms": [
+     "sabotages",
+     "sabotaged",
+     "sabotaging"
+    ]
+   },
+   {
+    "word": "saboteur",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who damages or spoils something on purpose so that it cannot work or succeed.",
+    "bn": "নাশকতাকারী; অন্তর্ঘাতক",
+    "ipa": "/ˌsæbəˈtɜːr/",
+    "say": "sab-uh-TUR",
+    "ex": {
+     "everyday": "In the film, the saboteur turns out to be the friendly old gardener.",
+     "professional": "Security staff are trained to notice the kind of small changes a saboteur might make.",
+     "speaking": "I was the saboteur of my own diet, because I kept buying chocolate for guests who never came.",
+     "writing": "A single saboteur with access to a computer network may now cause more damage than a large group could in the past."
+    },
+    "syn": [
+     "wrecker"
+    ],
+    "ant": [],
+    "col": [
+     "a suspected saboteur",
+     "enemy saboteurs",
+     "the work of a saboteur",
+     "catch a saboteur",
+     "a saboteur within the team"
+    ],
+    "grammar": "Countable noun for a person: a saboteur, two saboteurs. Often used for wartime agents, and in a lighter way for anyone who spoils a plan from the inside.",
+    "mistakes": "The ending is the French -eur, pronounced \"ur\" and stressed: sab-uh-TUR. Do not write \"sabotager\" or \"saboter\"; English borrowed the French word saboteur.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "Words for people that came from French often end in -eur: entrepreneur, amateur, saboteur. The saboteur is the person behind the sabotage.",
+    "formation": "From French saboteur: saboter (to wreck) + -eur (a person who does something). It is the person noun that goes with sabotage.",
+    "affixes": [
+     "-eur"
+    ],
+    "forms": [
+     "saboteurs"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sanitary",
+  "base": "sanitary",
+  "lists": [
+   "ielts",
+   "healthcare"
+  ],
+  "topics": [
+   "healthcare",
+   "urbanization",
+   "environment"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Sanitary is the adjective: connected with keeping places clean and free from things that cause disease. Sanitation is the noun for the systems that do this, such as clean water, toilets and waste removal. Sanitize is the action: to make something clean and free from germs. A sanitizer is a product that does this. Unsanitary is the negative: dirty and likely to cause disease.",
+  "root": {
+   "form": "sanitas",
+   "origin": "Latin",
+   "meaning": "health (from sanus, healthy)"
+  },
+  "usage": {
+   "basic": "Many people in the camp became ill because there were no clean toilets and no safe way to remove waste.",
+   "improved": "Many people in the camp became ill because of poor sanitation.",
+   "target": "sanitation",
+   "why": "\"Sanitation\" is the exact word for the whole system of toilets, drains and waste removal that protects public health. It replaces a long list with one clear noun.",
+   "avoid": "Do not use \"sanitary\" as a general word for a tidy room or a clean shirt. \"Your desk is very sanitary\" sounds strange; say \"clean\" or \"tidy\". Sanitary is about health and disease, mostly in public or official contexts."
+  },
+  "related": [
+   {
+    "word": "hygiene",
+    "note": "The practice of keeping yourself and your surroundings clean to stay healthy. Hygiene is mostly about personal habits; sanitation is about public systems."
+   },
+   {
+    "word": "sterile",
+    "note": "Completely free from germs, as in a hospital operating room. Stronger than sanitary."
+   },
+   {
+    "word": "disinfect",
+    "note": "To kill germs on a surface with a chemical. Close in meaning to sanitize."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "sanity",
+    "note": "The state of having a healthy mind. It goes back to the same Latin root, but it is about the mind, not about cleanliness."
+   }
+  ],
+  "members": [
+   {
+    "word": "sanitary",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Connected with keeping places clean and protecting people's health, especially by removing human waste; clean and not likely to cause disease.",
+    "bn": "স্বাস্থ্যসম্মত; পরিচ্ছন্নতা ও স্বাস্থ্যরক্ষা-সংক্রান্ত",
+    "ipa": "/ˈsænəteri/",
+    "say": "SAN-uh-ter-ee",
+    "ex": {
+     "everyday": "The campsite was cheap, but the sanitary facilities were clean and well looked after.",
+     "professional": "Inspectors check that every restaurant kitchen meets basic sanitary standards.",
+     "speaking": "When I travel, I always check that the hotel bathroom is sanitary before I unpack.",
+     "writing": "Poor sanitary conditions in crowded housing allow diseases to spread quickly."
+    },
+    "syn": [
+     "hygienic",
+     "clean",
+     "germ-free"
+    ],
+    "ant": [
+     "unsanitary",
+     "dirty",
+     "unhygienic"
+    ],
+    "col": [
+     "sanitary conditions",
+     "sanitary facilities",
+     "sanitary standards",
+     "sanitary products",
+     "sanitary inspector",
+     "sanitary pad"
+    ],
+    "grammar": "Adjective. Before a noun it usually means \"connected with public health and waste\": sanitary conditions, sanitary facilities. After \"be\" it means \"clean enough to be safe\": the kitchen was not sanitary.",
+    "mistakes": "Do not confuse sanitary with sanity (a healthy mind). And do not use it for one person's habits: say \"she has good personal hygiene\", not \"she is a sanitary person\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Latin sanus meant healthy. Sanitary conditions are conditions that keep people healthy: clean water, clean toilets, no waste in the street.",
+    "formation": "From Latin sanitas (health), through French sanitaire. The ending -ary makes the adjective.",
+    "affixes": [
+     "-ary"
+    ],
+    "forms": []
+   },
+   {
+    "word": "sanitation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The systems that keep places clean and protect health, especially clean water, toilets and the removal of waste.",
+    "bn": "পয়ঃনিষ্কাশন ও পরিচ্ছন্নতা ব্যবস্থা; স্যানিটেশন",
+    "ipa": "/ˌsænɪˈteɪʃən/",
+    "say": "san-ih-TAY-shun",
+    "ex": {
+     "everyday": "The village finally has proper sanitation, so children no longer play beside open drains.",
+     "professional": "The city council has doubled its budget for water supply and sanitation.",
+     "speaking": "I think sanitation is one of the biggest problems in fast-growing cities like mine.",
+     "writing": "Investment in sanitation should be a priority for any government that wants to improve public health."
+    },
+    "syn": [
+     "public hygiene",
+     "waste disposal"
+    ],
+    "ant": [],
+    "col": [
+     "poor sanitation",
+     "basic sanitation",
+     "improved sanitation",
+     "water and sanitation",
+     "sanitation facilities",
+     "sanitation workers"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Often paired with water: access to clean water and sanitation. Used before other nouns: sanitation system, sanitation worker.",
+    "mistakes": "Do not say \"a sanitation\" or \"sanitations\". And do not use it for one person's cleanliness: say \"personal hygiene\", not \"personal sanitation\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "saniTATION ends like STATION: think of the water and waste stations that keep a whole city healthy.",
+    "formation": "sanitary (adjective) → sanitation (noun): -ary is replaced by -ation, on the pattern of other nouns in -ation.",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": []
+   },
+   {
+    "word": "sanitize",
+    "alt": [
+     "sanitise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make something clean and free from germs.",
+    "bn": "জীবাণুমুক্ত করা",
+    "ipa": "/ˈsænɪtaɪz/",
+    "say": "SAN-ih-tyze",
+    "ex": {
+     "everyday": "Please sanitize your hands before you touch the baby.",
+     "professional": "Staff must sanitize all work surfaces at the end of every shift.",
+     "speaking": "I always sanitize my phone screen after a long journey on public transport.",
+     "writing": "Hospitals that fail to sanitize equipment properly put their weakest patients at risk."
+    },
+    "syn": [
+     "disinfect",
+     "sterilize",
+     "clean"
+    ],
+    "ant": [
+     "contaminate"
+    ],
+    "col": [
+     "sanitize your hands",
+     "sanitize surfaces",
+     "sanitize equipment",
+     "sanitize thoroughly",
+     "a sanitized version"
+    ],
+    "grammar": "Transitive verb: sanitize something. In its second meaning (see the other sense) it is usually critical and often used as an adjective: a sanitized version of events. British spelling: sanitise.",
+    "mistakes": "Sanitize is stronger than wash or clean: it means killing germs, usually with heat or a chemical. Do not say \"I sanitized the floor with a broom\"; say \"I swept the floor\".",
+    "cefr": null,
+    "senses": [
+     {
+      "id": "sanitize|verb#2",
+      "def": "To change a story, report or picture so that the unpleasant or shocking parts are removed.",
+      "bn": "অপ্রিয় অংশ বাদ দিয়ে নিরীহ করে দেখানো",
+      "ex": "The official report sanitized the accident and did not mention the safety failures."
+     }
+    ],
+    "freq": "medium",
+    "memory": "A hand sanitizer is the bottle; to sanitize is what you do with it: you make your hands safe from germs.",
+    "formation": "sanit- (the stem of sanitary) + -ize (to make) → sanitize (verb).",
+    "affixes": [
+     "-ize"
+    ],
+    "forms": [
+     "sanitizes",
+     "sanitized",
+     "sanitizing"
+    ]
+   },
+   {
+    "word": "sanitizer",
+    "alt": [
+     "sanitiser"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "A liquid, gel or other product that kills germs on hands or surfaces.",
+    "bn": "জীবাণুনাশক; স্যানিটাইজার",
+    "ipa": "/ˈsænɪtaɪzər/",
+    "say": "SAN-ih-ty-zer",
+    "ex": {
+     "everyday": "I keep a small bottle of sanitizer in my bag for when there is no soap.",
+     "professional": "The clinic has placed a sanitizer dispenser beside every door.",
+     "speaking": "I started carrying hand sanitizer a few years ago, and now it's just a habit.",
+     "writing": "Providing sanitizer in public buildings is a cheap measure, but it cannot replace clean water and proper toilets."
+    },
+    "syn": [
+     "disinfectant",
+     "antiseptic"
+    ],
+    "ant": [],
+    "col": [
+     "hand sanitizer",
+     "a bottle of sanitizer",
+     "sanitizer dispenser",
+     "alcohol-based sanitizer",
+     "use sanitizer",
+     "sanitizer gel"
+    ],
+    "grammar": "Usually uncountable for the substance (some sanitizer, a bottle of sanitizer); countable for types or products (alcohol-based sanitizers). British spelling: sanitiser.",
+    "mistakes": "When you mean some of the substance, say \"some sanitizer\" or \"a drop of sanitizer\", not \"a sanitizer\". The stress is on the first syllable: SAN-ih-ty-zer.",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "A cleaner cleans, a freezer freezes, and a sanitizer sanitizes.",
+    "formation": "sanitize (verb) + -er → sanitizer (noun, a thing that does the action). Only -r is added because the verb ends in e.",
+    "affixes": [
+     "-ize",
+     "-er"
+    ],
+    "forms": [
+     "sanitizers"
+    ]
+   },
+   {
+    "word": "unsanitary",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Dirty and likely to cause disease.",
+    "bn": "অস্বাস্থ্যকর; নোংরা",
+    "ipa": "/ʌnˈsænəteri/",
+    "say": "un-SAN-uh-ter-ee",
+    "ex": {
+     "everyday": "We left the cafe at once, because the kitchen looked unsanitary.",
+     "professional": "The inspector closed the food stall because of unsanitary storage of raw meat.",
+     "speaking": "The public toilets near my old school were so unsanitary that nobody wanted to use them.",
+     "writing": "Families who are forced to live in unsanitary housing face a much higher risk of illness."
+    },
+    "syn": [
+     "unhygienic",
+     "dirty",
+     "filthy"
+    ],
+    "ant": [
+     "sanitary",
+     "hygienic",
+     "clean"
+    ],
+    "col": [
+     "unsanitary conditions",
+     "unsanitary housing",
+     "unsanitary practices",
+     "unsanitary toilets",
+     "live in unsanitary conditions"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\": unsanitary conditions; the kitchen was unsanitary. Rather formal; in conversation people often say \"dirty\" or \"filthy\". British English also uses insanitary with the same meaning.",
+    "mistakes": "Do not confuse unsanitary with insane. Unsanitary is about dirt and disease; insane is about the mind. Use unsanitary for places, conditions and practices, not as a description of a person.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "un- (not) + sanitary. If a place is not sanitary, it is unsanitary: a risk to health.",
+    "formation": "un- (not) + sanitary (adjective) → unsanitary (adjective).",
+    "affixes": [
+     "un-",
+     "-ary"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "sarcasm",
+  "base": "sarcasm",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "psychology"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Sarcasm is the noun: saying the opposite of what you mean in order to make fun of someone or to show that you are annoyed. Sarcastic is the adjective for a person, remark or tone that uses sarcasm. Sarcastically is the adverb: in a sarcastic way.",
+  "root": {
+   "form": "sarkazein",
+   "origin": "Greek",
+   "meaning": "to tear flesh; to speak bitterly (from sarx, flesh)"
+  },
+  "usage": {
+   "basic": "When I arrived an hour late, she said \"Nice of you to come\" in a way that meant the opposite and was meant to hurt a little.",
+   "improved": "When I arrived an hour late, she said \"Nice of you to come\" with heavy sarcasm.",
+   "target": "sarcasm",
+   "why": "\"Sarcasm\" names exactly this way of speaking: the words are polite, but the tone shows that the speaker means the opposite and wants you to feel it.",
+   "avoid": "Do not use \"sarcasm\" for any joke or for friendly teasing. If a friend laughs with you about your terrible singing, that is teasing or humor. Sarcasm says the opposite of what is meant and usually has a sharp edge. Avoid sarcasm itself in formal emails and essays, where the reader cannot hear your tone."
+  },
+  "related": [
+   {
+    "word": "irony",
+    "note": "A wider word: a difference between what is said and what is meant, or between what is expected and what happens. Sarcasm is irony used to mock or hurt."
+   },
+   {
+    "word": "mockery",
+    "note": "Making fun of someone in an unkind way, with or without saying the opposite of what you mean."
+   },
+   {
+    "word": "satire",
+    "note": "Writing or comedy that criticizes people or society through humor. It is a kind of art, not a single remark."
+   }
+  ],
+  "members": [
+   {
+    "word": "sarcasm",
+    "pos": "noun",
+    "role": "base",
+    "def": "A way of speaking in which you say the opposite of what you mean, to make fun of someone or to show that you are annoyed.",
+    "bn": "ব্যঙ্গ; বিদ্রূপ; শ্লেষ",
+    "ipa": "/ˈsɑːrkæzəm/",
+    "say": "SAR-kaz-um",
+    "ex": {
+     "everyday": "\"Lovely weather,\" he said with sarcasm, as the rain poured down on our picnic.",
+     "professional": "Sarcasm in a work email is risky, because the reader cannot hear your tone of voice.",
+     "speaking": "My friends and I use a lot of sarcasm with each other, but we never mean any harm.",
+     "writing": "Teachers who rely on sarcasm to control a class may damage the confidence of quieter students."
+    },
+    "syn": [
+     "irony",
+     "mockery",
+     "ridicule"
+    ],
+    "ant": [
+     "sincerity"
+    ],
+    "col": [
+     "heavy sarcasm",
+     "a hint of sarcasm",
+     "biting sarcasm",
+     "with sarcasm",
+     "a note of sarcasm",
+     "dripping with sarcasm"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". For one example say \"a sarcastic remark\". Common patterns: with sarcasm; a hint, note or trace of sarcasm in someone's voice.",
+    "mistakes": "Do not say \"a sarcasm\" or \"he told a sarcasm\". Say \"he made a sarcastic remark\" or \"there was sarcasm in his voice\". Sarcasm is the quality, not one sentence.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The Greek word behind sarcasm meant \"to tear flesh\". A sarcastic remark smiles on the surface, but it bites.",
+    "formation": "From Greek sarkasmos, from sarkazein (to tear flesh, to speak bitterly), through Latin and French.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "sarcastic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Using words that mean the opposite of what you really think, to make fun of someone or to show that you are annoyed.",
+    "bn": "ব্যঙ্গাত্মক; বিদ্রূপাত্মক; শ্লেষপূর্ণ",
+    "ipa": "/sɑːrˈkæstɪk/",
+    "say": "sar-KAS-tik",
+    "ex": {
+     "everyday": "\"Oh, great, another meeting,\" she said in a sarcastic voice.",
+     "professional": "His sarcastic comments during the presentation made the new trainee very nervous.",
+     "speaking": "I can be a bit sarcastic when I'm tired, and I'm trying to change that.",
+     "writing": "A sarcastic tone is rarely appropriate in academic writing, where arguments should be stated plainly."
+    },
+    "syn": [
+     "mocking",
+     "ironic",
+     "biting"
+    ],
+    "ant": [
+     "sincere",
+     "genuine"
+    ],
+    "col": [
+     "a sarcastic remark",
+     "a sarcastic comment",
+     "a sarcastic tone",
+     "a sarcastic smile",
+     "sarcastic about",
+     "be sarcastic"
+    ],
+    "grammar": "Adjective, before a noun (a sarcastic remark) or after \"be\" (don't be sarcastic). Preposition: sarcastic about something. Comparative: more sarcastic.",
+    "mistakes": "The adjective is sarcastic, not \"sarcasmic\" or \"sarcastical\". Also, sarcastic does not simply mean funny or rude: a sarcastic remark says the opposite of what the speaker means.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "When someone drops a plate and you say \"Well done!\", you are being sarcastic: nice words, opposite meaning.",
+    "formation": "sarcasm (noun) → sarcastic (adjective): -asm changes to -astic, as in enthusiasm → enthusiastic.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "sarcastically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that says the opposite of what you mean, to make fun of someone or to show that you are annoyed.",
+    "bn": "ব্যঙ্গ করে; বিদ্রূপের সুরে",
+    "ipa": "/sɑːrˈkæstɪkli/",
+    "say": "sar-KAS-tik-lee",
+    "ex": {
+     "everyday": "\"Thanks for all your help,\" my sister said sarcastically, after I had watched her carry every box.",
+     "professional": "The client asked sarcastically whether the delivery would arrive this year or next.",
+     "speaking": "When my brother saw my burnt toast, he clapped sarcastically and called me a great chef.",
+     "writing": "The phrase \"a great success\" was used sarcastically by critics, who believed that the project had failed completely."
+    },
+    "syn": [
+     "mockingly",
+     "ironically"
+    ],
+    "ant": [
+     "sincerely"
+    ],
+    "col": [
+     "say sarcastically",
+     "ask sarcastically",
+     "reply sarcastically",
+     "laugh sarcastically",
+     "smile sarcastically"
+    ],
+    "grammar": "Adverb, usually after a verb of speaking: say, ask, reply, add sarcastically. It can also go before the verb: he sarcastically thanked us.",
+    "mistakes": "Spelling: sarcastic + -ally, not \"sarcasticly\". Adjectives ending in -ic add -ally (basically, automatically), although the ending is pronounced \"ik-lee\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "In stories, look for it after \"said\": the words inside the quotation marks are nice, and \"sarcastically\" tells you they are not meant.",
+    "formation": "sarcastic (adjective) + -ally → sarcastically (adverb).",
+    "affixes": [
+     "-ic",
+     "-ally"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,923 @@
+[
+ {
+  "id": "bias",
+  "base": "bias",
+  "lists": [
+   "awl",
+   "ielts",
+   "oxford5000",
+   "science"
+  ],
+  "topics": [
+   "society",
+   "science",
+   "employment"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Bias is the unfair leaning itself. Biased describes a person, report or result that has this unfair leaning. Unbiased is the opposite: fair, and not leaning to any side.",
+  "usage": {
+   "basic": "The report is not fair because it only shows one side.",
+   "improved": "The report is biased because it only shows one side.",
+   "target": "biased",
+   "why": "\"Biased\" says exactly what kind of unfairness you mean: the writer leans toward one side. \"Not fair\" is much more general.",
+   "avoid": "Do not use \"bias\" for a simple, harmless preference. \"I have a bias for tea\" sounds too serious — say \"I prefer tea\"."
+  },
+  "related": [
+   {
+    "word": "prejudice",
+    "note": "A strong, unfair dislike of a group of people. Stronger and more negative than bias."
+   },
+   {
+    "word": "neutral",
+    "note": "Not supporting any side. Close in meaning to unbiased."
+   },
+   {
+    "word": "objective",
+    "note": "Based on facts, not on feelings. Often used together with unbiased."
+   }
+  ],
+  "members": [
+   {
+    "word": "bias",
+    "pos": "noun",
+    "role": "base",
+    "def": "An unfair feeling for or against a person, group or idea, which is not based on facts.",
+    "bn": "পক্ষপাত",
+    "ipa": "/ˈbaɪəs/",
+    "say": "BY-us",
+    "ex": {
+     "everyday": "My mother has a clear bias toward my younger brother.",
+     "professional": "We removed names from the applications to reduce bias in hiring.",
+     "speaking": "I try to read news from different sources because every channel has some bias.",
+     "writing": "Gender bias in the workplace still prevents many talented women from reaching senior positions."
+    },
+    "syn": [
+     "prejudice",
+     "favoritism",
+     "partiality"
+    ],
+    "ant": [
+     "fairness",
+     "neutrality",
+     "objectivity"
+    ],
+    "col": [
+     "gender bias",
+     "political bias",
+     "bias against women",
+     "bias toward",
+     "show bias",
+     "reduce bias"
+    ],
+    "grammar": "Countable or uncountable noun. Patterns: bias AGAINST someone (unfair dislike), bias TOWARD / IN FAVOR OF someone (unfair support). It can also be a verb (to bias the results), but the noun is far more common.",
+    "mistakes": "Do not say \"The article is bias\". Bias is the noun; the adjective is biased: \"The article is biased\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Think of a judge who always says BYE to one side before listening: BY-us = bias.",
+    "formation": "Base noun, from French \"biais\" (a slope or slanting line). A bias makes your opinion lean to one side.",
+    "affixes": [],
+    "forms": [
+     "biases"
+    ]
+   },
+   {
+    "word": "biased",
+    "alt": [
+     "biassed"
+    ],
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Unfairly supporting or opposing one person, group or idea.",
+    "bn": "পক্ষপাতদুষ্ট",
+    "ipa": "/ˈbaɪəst/",
+    "say": "BY-ust",
+    "ex": {
+     "everyday": "Of course she thinks her son is the best player; she is biased.",
+     "professional": "The survey questions were biased, so the results cannot be trusted.",
+     "speaking": "I may be biased, but I think my hometown has the best food in the country.",
+     "writing": "Biased media coverage can mislead the public and weaken trust in democratic institutions."
+    },
+    "syn": [
+     "one-sided",
+     "prejudiced",
+     "partial"
+    ],
+    "ant": [
+     "unbiased",
+     "fair",
+     "impartial"
+    ],
+    "col": [
+     "biased opinion",
+     "biased report",
+     "heavily biased",
+     "biased against",
+     "biased toward",
+     "politically biased"
+    ],
+    "grammar": "Adjective. Used before a noun (a biased report) or after be (The judge was biased). Patterns: biased AGAINST / TOWARD / IN FAVOR OF someone.",
+    "mistakes": "Do not drop the -ed: \"He is bias\" is wrong. Say \"He is biased\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "\"I may be biased, but...\" is a very common way to admit that your opinion is not neutral.",
+    "formation": "bias (noun / verb) + -ed → biased (adjective).",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unbiased",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Fair, and not influenced by personal feelings or by one side.",
+    "bn": "নিরপেক্ষ; পক্ষপাতহীন",
+    "ipa": "/ʌnˈbaɪəst/",
+    "say": "un-BY-ust",
+    "ex": {
+     "everyday": "I asked a stranger for an unbiased opinion about my haircut.",
+     "professional": "We hired an outside company to give us an unbiased review of the project.",
+     "speaking": "Before I buy anything expensive, I look for unbiased reviews online.",
+     "writing": "Citizens need access to unbiased information in order to make sensible political decisions."
+    },
+    "syn": [
+     "impartial",
+     "neutral",
+     "objective",
+     "fair"
+    ],
+    "ant": [
+     "biased",
+     "one-sided",
+     "prejudiced"
+    ],
+    "col": [
+     "unbiased opinion",
+     "unbiased advice",
+     "unbiased information",
+     "unbiased view",
+     "completely unbiased"
+    ],
+    "grammar": "Adjective. Used before a noun (unbiased advice) or after be (The report is unbiased). Use \"an\" before it: an unbiased opinion.",
+    "mistakes": "Do not say \"non-biased\" or \"not bias\" in formal writing. The standard word is \"unbiased\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "un- (not) + biased: a referee must be UNbiased, not on any team's side.",
+    "formation": "un- (not) + biased (adjective) → unbiased.",
+    "affixes": [
+     "un-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "capacity",
+  "base": "capacity",
+  "lists": [
+   "awl",
+   "ielts",
+   "oxford3000",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "employment",
+   "urbanization",
+   "transportation"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Capacity is the amount something can hold or produce, or the ability to do something. Incapacitate is the action of taking that ability away, so a person or system cannot work normally.",
+  "root": {
+   "form": "capax / capere",
+   "origin": "Latin",
+   "meaning": "able to hold; to take or hold"
+  },
+  "usage": {
+   "basic": "The hall can hold 500 people.",
+   "improved": "The hall has a seating capacity of 500.",
+   "target": "capacity",
+   "why": "\"Capacity\" is the exact noun for the largest amount a place, container or system can hold or produce. It makes the sentence sound precise and professional.",
+   "avoid": "Do not use \"capacity\" for a person's ordinary skill. \"She has the capacity to speak French\" sounds too heavy — say \"She can speak French\" or \"She is able to speak French\"."
+  },
+  "related": [
+   {
+    "word": "capable",
+    "note": "Able to do something well. It comes from the same Latin root, but it has its own family (capable, capability, incapable)."
+   },
+   {
+    "word": "ability",
+    "note": "The skill or power to do something. More general and more common than capacity for people."
+   },
+   {
+    "word": "volume",
+    "note": "The amount of space something takes up or contains. Capacity is the maximum volume it can hold."
+   }
+  ],
+  "members": [
+   {
+    "word": "capacity",
+    "pos": "noun",
+    "role": "base",
+    "def": "The largest amount that something can hold or produce; also the ability to do or understand something.",
+    "bn": "ধারণক্ষমতা; সামর্থ্য",
+    "ipa": "/kəˈpæsəti/",
+    "say": "kuh-PASS-uh-tee",
+    "ex": {
+     "everyday": "The stadium was filled to capacity for the final match.",
+     "professional": "The factory is already working at full capacity, so we cannot accept new orders.",
+     "speaking": "My phone has a storage capacity of 128 gigabytes, which is enough for all my photos.",
+     "writing": "Many cities lack the capacity to provide housing and transport for their rapidly growing populations."
+    },
+    "syn": [
+     "volume",
+     "size",
+     "ability",
+     "capability"
+    ],
+    "ant": [
+     "inability"
+    ],
+    "col": [
+     "storage capacity",
+     "seating capacity",
+     "full capacity",
+     "production capacity",
+     "filled to capacity",
+     "capacity to learn"
+    ],
+    "grammar": "Countable or uncountable noun. Patterns: a capacity OF 500 (amount), the capacity TO do something or capacity FOR something (ability), work AT full capacity, filled TO capacity. Formal: in my capacity AS manager = in my role as manager.",
+    "mistakes": "Do not say \"capacity of doing\". Say \"the capacity to do\": \"Children have a great capacity to learn languages\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "A CAP on a bottle shows where it is full: CAPacity is how much fits before you close the cap.",
+    "formation": "From Latin capax (able to hold) + -ity (noun ending). The same root gives capable.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": [
+     "capacities"
+    ]
+   },
+   {
+    "word": "incapacitate",
+    "pos": "verb",
+    "role": "negative",
+    "def": "To make a person or thing unable to work, move or act normally.",
+    "bn": "অক্ষম করে দেওয়া; অচল করে দেওয়া",
+    "ipa": "/ˌɪnkəˈpæsɪteɪt/",
+    "say": "in-kuh-PASS-ih-tayt",
+    "ex": {
+     "everyday": "A bad back injury incapacitated my uncle for nearly two months.",
+     "professional": "The cyberattack incapacitated the company's payment system for a whole day.",
+     "speaking": "Last winter I was incapacitated by a terrible flu and could not leave my bed for a week.",
+     "writing": "A serious epidemic can incapacitate a large part of the workforce and damage the national economy."
+    },
+    "syn": [
+     "disable",
+     "paralyze",
+     "immobilize"
+    ],
+    "ant": [
+     "enable",
+     "strengthen"
+    ],
+    "col": [
+     "incapacitated by illness",
+     "incapacitated by injury",
+     "temporarily incapacitated",
+     "physically incapacitated",
+     "incapacitate a system"
+    ],
+    "grammar": "Transitive verb, formal. Very often passive: be incapacitated BY an illness / an injury / an attack. The past participle \"incapacitated\" is also used like an adjective.",
+    "mistakes": "This is a formal word for serious cases. For a small problem do not say \"A headache incapacitated me\" — say \"I could not work because of a headache\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "in- (not) + capacity + -ate: to take away someone's capacity to act.",
+    "formation": "in- (not) + capacity (noun) + -ate (verb ending) → incapacitate. The -y of capacity is dropped.",
+    "affixes": [
+     "in-",
+     "-ate"
+    ],
+    "forms": [
+     "incapacitates",
+     "incapacitated",
+     "incapacitating"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cease",
+  "base": "cease",
+  "lists": [
+   "awl",
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "government",
+   "economy",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Cease is the action: to stop. Cessation is the formal noun for the stopping. A ceasefire is an agreement to stop fighting. Ceaseless describes something that never stops.",
+  "root": {
+   "form": "cessare",
+   "origin": "Latin",
+   "meaning": "to stop, to delay"
+  },
+  "usage": {
+   "basic": "The company will stop making this model next year.",
+   "improved": "The company will cease production of this model next year.",
+   "target": "cease",
+   "why": "\"Cease\" is the formal word for a planned or official stop. It fits business reports, news and essays better than \"stop\".",
+   "avoid": "Do not use \"cease\" in casual conversation. \"Please cease talking\" sounds cold or funny — say \"Please stop talking\"."
+  },
+  "related": [
+   {
+    "word": "halt",
+    "note": "To stop suddenly or completely. Often used for work, traffic or production."
+   },
+   {
+    "word": "discontinue",
+    "note": "To stop making or offering a product or service."
+   },
+   {
+    "word": "incessant",
+    "note": "Never stopping, in an annoying way (incessant noise). It comes from the same Latin root but is built differently."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "seize",
+    "note": "To take something quickly and with force. It sounds similar (SEEZ) but ends with a z sound; cease ends with an s sound."
+   }
+  ],
+  "members": [
+   {
+    "word": "cease",
+    "pos": "verb",
+    "role": "base",
+    "def": "To stop happening, or to stop doing something.",
+    "bn": "বন্ধ করা; থেমে যাওয়া",
+    "ipa": "/siːs/",
+    "say": "SEESS",
+    "ex": {
+     "everyday": "The rain finally ceased, and we walked home.",
+     "professional": "The supplier ceased trading in March, so we had to find a new partner.",
+     "speaking": "My grandmother's energy never ceases to amaze me; she still cooks for the whole family.",
+     "writing": "If governments cease to invest in public transport, cities will become even more congested."
+    },
+    "syn": [
+     "stop",
+     "end",
+     "halt",
+     "discontinue"
+    ],
+    "ant": [
+     "begin",
+     "start",
+     "continue"
+    ],
+    "col": [
+     "cease to exist",
+     "cease production",
+     "cease trading",
+     "cease operations",
+     "never ceases to amaze",
+     "cease fire"
+    ],
+    "grammar": "Formal verb, transitive or intransitive. Patterns: cease + noun (cease production), cease TO do something (cease to exist), cease doing something (cease trading). Fixed phrase: It never ceases to amaze me.",
+    "mistakes": "Pronounce the final sound as s, not z: SEESS. With a z sound it becomes \"seize\", a different word.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Soldiers shout \"CEASE fire!\" when the shooting must stop. Cease = stop.",
+    "formation": "Base verb, from Latin cessare (to stop) through French cesser.",
+    "affixes": [],
+    "forms": [
+     "ceases",
+     "ceased",
+     "ceasing"
+    ]
+   },
+   {
+    "word": "cessation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The stopping or ending of something. A formal word.",
+    "bn": "অবসান; বন্ধ হওয়া",
+    "ipa": "/sɛˈseɪʃən/",
+    "say": "seh-SAY-shun",
+    "ex": {
+     "everyday": "The doctor gave my father some leaflets about smoking cessation.",
+     "professional": "The contract allows for the cessation of services if payments are late.",
+     "speaking": "I read that smoking cessation programs really help people who want to quit.",
+     "writing": "A complete cessation of logging is necessary to protect the remaining rainforest."
+    },
+    "syn": [
+     "end",
+     "stopping",
+     "termination",
+     "halt"
+    ],
+    "ant": [
+     "start",
+     "beginning",
+     "continuation"
+    ],
+    "col": [
+     "smoking cessation",
+     "cessation of hostilities",
+     "cessation of activity",
+     "complete cessation",
+     "temporary cessation"
+    ],
+    "grammar": "Uncountable or countable noun, very formal. Pattern: the cessation OF something. Most often seen in medical, legal and political texts.",
+    "mistakes": "The spelling changes: cease → cessation (double s, no \"ea\"). Not \"ceasation\". In normal speech say \"the end of\" instead.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "\"Smoking cessation\" on a clinic door simply means help to stop smoking.",
+    "formation": "From Latin cessatio. cease (verb) → cess- + -ation (noun ending).",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": []
+   },
+   {
+    "word": "ceasefire",
+    "alt": [
+     "cease-fire"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "An agreement between two sides in a war to stop fighting for a time.",
+    "bn": "যুদ্ধবিরতি",
+    "ipa": "/ˈsiːsfaɪər/",
+    "say": "SEESS-fire",
+    "ex": {
+     "everyday": "The news said that the two countries had agreed to a ceasefire.",
+     "professional": "Aid agencies are using the ceasefire to deliver food and medicine.",
+     "speaking": "I remember feeling relieved when I heard that a ceasefire had been announced.",
+     "writing": "A ceasefire is only the first step; lasting peace requires long negotiation and compromise."
+    },
+    "syn": [
+     "truce",
+     "armistice"
+    ],
+    "ant": [],
+    "col": [
+     "agree to a ceasefire",
+     "declare a ceasefire",
+     "break the ceasefire",
+     "temporary ceasefire",
+     "ceasefire agreement",
+     "call for a ceasefire"
+    ],
+    "grammar": "Countable noun. Verbs used with it: agree to / declare / call for / break / violate a ceasefire.",
+    "mistakes": "As a noun it is one word (a ceasefire) or, mainly in American English, hyphenated (a cease-fire). The two separate words \"cease fire\" are the order given to soldiers.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "cease (stop) + fire (shooting) = stop the shooting.",
+    "formation": "Compound: cease (verb) + fire (noun) → ceasefire (noun).",
+    "affixes": [],
+    "forms": [
+     "ceasefires",
+     "cease-fires"
+    ]
+   },
+   {
+    "word": "ceaseless",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Continuing for a long time without stopping.",
+    "bn": "অবিরাম; বিরামহীন",
+    "ipa": "/ˈsiːsləs/",
+    "say": "SEESS-lus",
+    "ex": {
+     "everyday": "The ceaseless noise from the building site gives me a headache.",
+     "professional": "Thanks to the team's ceaseless efforts, the hospital opened on time.",
+     "speaking": "What I dislike about my city is the ceaseless traffic, even late at night.",
+     "writing": "The ceaseless growth of cities places enormous pressure on water and energy supplies."
+    },
+    "syn": [
+     "constant",
+     "endless",
+     "continuous",
+     "nonstop"
+    ],
+    "ant": [
+     "occasional",
+     "brief"
+    ],
+    "col": [
+     "ceaseless efforts",
+     "ceaseless noise",
+     "ceaseless activity",
+     "ceaseless rain",
+     "ceaseless struggle"
+    ],
+    "grammar": "Adjective, formal or literary. Almost always used before a noun: ceaseless efforts. The adverb ceaselessly exists but is less common.",
+    "mistakes": "It sounds literary. In everyday speech \"constant\" or \"nonstop\" is more natural: \"constant noise\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "cease + less = without stopping, like \"endless\" = without an end.",
+    "formation": "cease (verb) + -less (without) → ceaseless (adjective).",
+    "affixes": [
+     "-less"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "challenge",
+  "base": "challenge",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "awl",
+   "ielts",
+   "business",
+   "leadership"
+  ],
+  "topics": [
+   "education",
+   "employment",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A challenge (noun) is a difficult task that tests you. To challenge (verb) is to test someone or to question something. Challenging describes a task that is hard but interesting. A challenger is a person who competes against a champion or leader. Unchallenged means nobody questioned or opposed it.",
+  "usage": {
+   "basic": "My new job is hard, but I like it.",
+   "improved": "My new job is challenging, but I like it.",
+   "target": "challenging",
+   "why": "\"Challenging\" means difficult in a positive way: it tests your ability and helps you grow. \"Hard\" only says that it is difficult.",
+   "avoid": "Do not use \"challenge\" for something that is simply sad or painful. \"My grandfather's death was a challenge\" sounds cold — say \"was very hard for me\"."
+  },
+  "related": [
+   {
+    "word": "difficulty",
+    "note": "A problem that makes something hard. More negative than challenge."
+   },
+   {
+    "word": "obstacle",
+    "note": "Something that blocks your way and must be removed or passed."
+   },
+   {
+    "word": "demanding",
+    "note": "Needing a lot of time, effort or skill. Close to challenging, but less positive."
+   }
+  ],
+  "members": [
+   {
+    "word": "challenge",
+    "pos": "noun",
+    "role": "base",
+    "def": "Something new and difficult that tests your skill, strength or ability.",
+    "bn": "কঠিন কাজ বা সমস্যা; চ্যালেঞ্জ",
+    "ipa": "/ˈtʃælɪndʒ/",
+    "say": "CHAL-inj",
+    "ex": {
+     "everyday": "Cooking for twenty guests was a real challenge.",
+     "professional": "Our biggest challenge this year is keeping experienced staff.",
+     "speaking": "Learning to speak English fluently has been the greatest challenge of my life.",
+     "writing": "Climate change is one of the most serious challenges facing humanity today."
+    },
+    "syn": [
+     "difficulty",
+     "problem",
+     "test",
+     "obstacle"
+    ],
+    "ant": [],
+    "col": [
+     "face a challenge",
+     "meet a challenge",
+     "pose a challenge",
+     "major challenge",
+     "rise to the challenge",
+     "accept a challenge"
+    ],
+    "grammar": "Countable noun. Patterns: a challenge FOR someone, a challenge TO something (a challenge to her authority), the challenge OF doing something. Verbs: face / meet / pose / present a challenge.",
+    "mistakes": "Do not say \"I have many challenges to face with\". Say \"I face many challenges\". There is no preposition after \"face\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "In a video game, each new level is a CHALLENGE: harder, but exciting to try.",
+    "formation": "Base noun, from Old French chalenge. The same form is used as a verb.",
+    "affixes": [],
+    "forms": [
+     "challenges"
+    ]
+   },
+   {
+    "word": "challenge",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To question whether something is right or true; also to test someone's ability, or to invite someone to compete.",
+    "bn": "প্রশ্ন তোলা; চ্যালেঞ্জ করা",
+    "ipa": "/ˈtʃælɪndʒ/",
+    "say": "CHAL-inj",
+    "ex": {
+     "everyday": "My brother challenged me to a game of chess.",
+     "professional": "Good managers encourage their staff to challenge old ways of working.",
+     "speaking": "I like teachers who challenge me to think for myself.",
+     "writing": "Young people today are more willing to challenge traditional ideas about marriage and career."
+    },
+    "syn": [
+     "question",
+     "dispute",
+     "test",
+     "dare"
+    ],
+    "ant": [
+     "accept",
+     "agree with"
+    ],
+    "col": [
+     "challenge a decision",
+     "challenge an idea",
+     "challenge the view",
+     "challenge someone to a game",
+     "challenge authority",
+     "seriously challenge"
+    ],
+    "grammar": "Transitive verb. Patterns: challenge + noun (challenge a decision), challenge someone TO something (to a race), challenge someone TO do something (challenged me to explain).",
+    "mistakes": "Do not say \"challenge with someone\". Say \"challenge someone\": \"He challenged his boss\", not \"He challenged with his boss\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "A lawyer in court stands up and CHALLENGES what the other side says: \"Is that really true?\"",
+    "formation": "The noun challenge used as a verb, with no change in form.",
+    "affixes": [],
+    "forms": [
+     "challenges",
+     "challenged",
+     "challenging"
+    ]
+   },
+   {
+    "word": "challenging",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Difficult in a way that tests your ability, and often interesting because of this.",
+    "bn": "কষ্টসাধ্য অথচ আগ্রহ জাগায় এমন; চ্যালেঞ্জিং",
+    "ipa": "/ˈtʃælɪndʒɪŋ/",
+    "say": "CHAL-in-jing",
+    "ex": {
+     "everyday": "The hike was more challenging than we expected, but the view was worth it.",
+     "professional": "This is a challenging role that requires strong communication skills.",
+     "speaking": "I found the listening section the most challenging part of the test.",
+     "writing": "Teaching large classes with few resources is a challenging task for any teacher."
+    },
+    "syn": [
+     "demanding",
+     "difficult",
+     "tough",
+     "testing"
+    ],
+    "ant": [
+     "easy",
+     "simple",
+     "undemanding"
+    ],
+    "col": [
+     "challenging task",
+     "challenging job",
+     "challenging time",
+     "challenging environment",
+     "find something challenging",
+     "particularly challenging"
+    ],
+    "grammar": "Adjective. Used before a noun (a challenging job) or after be / find (I find math challenging). It describes the task, not the person.",
+    "mistakes": "Do not say \"I am challenging\" when you mean you feel tested. Say \"I feel challenged\" or \"The work is challenging\". This is the adjective; \"is challenging the decision\" is the verb.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "In interviews, \"challenging\" is the polite, positive word for \"hard\".",
+    "formation": "challenge (verb) + -ing → challenging (adjective). Drop the final -e before -ing.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "challenger",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person or group that tries to win against a champion, a leader or a stronger competitor.",
+    "bn": "প্রতিদ্বন্দ্বী",
+    "ipa": "/ˈtʃælɪndʒər/",
+    "say": "CHAL-in-jer",
+    "ex": {
+     "everyday": "The young challenger surprised everyone by beating the champion.",
+     "professional": "Several low-cost challengers have entered the banking market this year.",
+     "speaking": "In the last election, the challenger was a young doctor from my district.",
+     "writing": "When a market has no serious challengers, the leading company has little reason to lower prices."
+    },
+    "syn": [
+     "rival",
+     "competitor",
+     "opponent",
+     "contender"
+    ],
+    "ant": [
+     "champion",
+     "defender"
+    ],
+    "col": [
+     "main challenger",
+     "serious challenger",
+     "leading challenger",
+     "challenger for the title",
+     "election challenger"
+    ],
+    "grammar": "Countable noun for a person, team or company. Pattern: a challenger FOR the title / TO the champion.",
+    "mistakes": "A challenger is someone who competes against the current winner or leader. Do not use it for any ordinary participant — say \"competitor\" or \"player\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-er is a person who does the action: teach → teacher, challenge → challenger.",
+    "formation": "challenge (verb) + -er (a person who does something) → challenger. Only -r is added because the verb ends in -e.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "challengers"
+    ]
+   },
+   {
+    "word": "unchallenged",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not questioned or opposed by anyone; accepted without doubt.",
+    "bn": "অপ্রতিদ্বন্দ্বী; যা নিয়ে কেউ প্রশ্ন তোলেনি",
+    "ipa": "/ʌnˈtʃælɪndʒd/",
+    "say": "un-CHAL-injd",
+    "ex": {
+     "everyday": "I could not let such a rude comment go unchallenged.",
+     "professional": "For ten years the company was the unchallenged leader in the mobile phone market.",
+     "speaking": "In my family, my grandfather's decisions usually went unchallenged.",
+     "writing": "False information should not be allowed to spread unchallenged on social media."
+    },
+    "syn": [
+     "undisputed",
+     "unquestioned",
+     "unopposed"
+    ],
+    "ant": [
+     "disputed",
+     "contested",
+     "challenged"
+    ],
+    "col": [
+     "go unchallenged",
+     "remain unchallenged",
+     "unchallenged leader",
+     "unchallenged authority",
+     "unchallenged assumption"
+    ],
+    "grammar": "Adjective. Often used after the verbs go and remain (The claim went unchallenged) or before a noun (the unchallenged leader).",
+    "mistakes": "It does not mean \"easy\" or \"not challenging\". A job with no difficulty is \"undemanding\", not \"unchallenged\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "un- + challenged: nobody stood up and said \"I disagree\".",
+    "formation": "un- (not) + challenged (past participle of challenge) → unchallenged.",
+    "affixes": [
+     "un-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "circumstance",
+  "base": "circumstance",
+  "lists": [
+   "awl",
+   "ielts",
+   "oxford3000"
+  ],
+  "topics": [
+   "society",
+   "crime",
+   "economy"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Circumstances are the facts and conditions around a situation or a person's life. Circumstantial describes something, especially evidence, that depends on those surrounding facts and not on direct proof.",
+  "root": {
+   "form": "circum + stare",
+   "origin": "Latin",
+   "meaning": "to stand around"
+  },
+  "usage": {
+   "basic": "Because of the way things are in his family, he had to leave school.",
+   "improved": "Because of his family circumstances, he had to leave school.",
+   "target": "circumstances",
+   "why": "\"Circumstances\" packs \"the way things are\" into one exact noun. It is the natural word in formal writing for the conditions that affect a person or decision.",
+   "avoid": "Do not use \"circumstance\" for a single event or a place. \"I was in a funny circumstance yesterday\" is wrong — say \"a funny situation\"."
+  },
+  "related": [
+   {
+    "word": "situation",
+    "note": "What is happening at a certain time and place. More general and more common in speech."
+   },
+   {
+    "word": "condition",
+    "note": "The state of something, or something that must be true first. Living conditions = the physical quality of where people live."
+   },
+   {
+    "word": "context",
+    "note": "The background that helps you understand an event or a word."
+   }
+  ],
+  "members": [
+   {
+    "word": "circumstance",
+    "pos": "noun",
+    "role": "base",
+    "def": "A fact or condition that affects a situation, an action or a person's life.",
+    "bn": "পরিস্থিতি; অবস্থা",
+    "ipa": "/ˈsɜːrkəmstæns/",
+    "say": "SUR-kum-stanss",
+    "ex": {
+     "everyday": "Under normal circumstances, I would walk, but today it is raining too hard.",
+     "professional": "Due to circumstances beyond our control, the delivery will be delayed.",
+     "speaking": "My parents did their best for us even though their financial circumstances were difficult.",
+     "writing": "Under no circumstances should children be allowed to work in dangerous conditions."
+    },
+    "syn": [
+     "situation",
+     "condition",
+     "factor"
+    ],
+    "ant": [],
+    "col": [
+     "under the circumstances",
+     "under no circumstances",
+     "family circumstances",
+     "financial circumstances",
+     "circumstances beyond our control",
+     "exceptional circumstances"
+    ],
+    "grammar": "Countable noun, nearly always plural: circumstances. Preposition: UNDER or IN the circumstances. \"Under no circumstances\" at the start of a sentence needs inverted word order: Under no circumstances SHOULD you open the door.",
+    "mistakes": "Do not say \"in this circumstance\" for one situation; say \"in this situation\" or \"in these circumstances\". Also, not \"on the circumstances\" — use \"under\" or \"in\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "CIRCUM = around (like circle) + STANCE = standing: the things standing around you are your circumstances.",
+    "formation": "From Latin circum (around) + stare (to stand) → circumstantia. English noun ending -ance.",
+    "affixes": [
+     "circum-",
+     "-ance"
+    ],
+    "forms": [
+     "circumstances"
+    ]
+   },
+   {
+    "word": "circumstantial",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Based on facts that suggest something is true but do not prove it directly.",
+    "bn": "পারিপার্শ্বিক; পরোক্ষ (প্রমাণ)",
+    "ipa": "/ˌsɜːrkəmˈstænʃəl/",
+    "say": "sur-kum-STAN-shul",
+    "ex": {
+     "everyday": "The police only had circumstantial evidence, so they let the man go.",
+     "professional": "The auditors found circumstantial signs of fraud but no direct proof.",
+     "speaking": "I watched a crime series where the whole case was built on circumstantial evidence.",
+     "writing": "Courts should be careful when a conviction depends only on circumstantial evidence."
+    },
+    "syn": [
+     "indirect",
+     "inferred"
+    ],
+    "ant": [
+     "direct",
+     "conclusive"
+    ],
+    "col": [
+     "circumstantial evidence",
+     "purely circumstantial",
+     "largely circumstantial",
+     "circumstantial case"
+    ],
+    "grammar": "Adjective. Used before a noun, almost always \"evidence\" or \"case\", or after be (The evidence is purely circumstantial).",
+    "mistakes": "It does not mean \"depending on the situation\". For that meaning say \"It depends on the circumstances\", not \"It is circumstantial\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "Wet shoes at the door are circumstantial evidence that someone went out in the rain: a strong hint, not proof.",
+    "formation": "circumstance (noun) → circumstant- + -ial (adjective ending). The c changes to t.",
+    "affixes": [
+     "circum-",
+     "-ial"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,1100 @@
+[
+ {
+  "id": "foot",
+  "base": "foot",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "A2",
+  "priority": 1,
+  "relation": "A foot is the part of the body at the end of the leg; the plural is feet. A footstep is the sound of one step. A footprint is the mark that a foot or a shoe leaves on the ground. Barefoot means with no shoes or socks on. A footpath is a narrow path for people who are walking. Football is the game in which players kick a ball with their feet.",
+  "root": {
+   "form": "fot",
+   "origin": "Old English",
+   "meaning": "foot"
+  },
+  "usage": {
+   "basic": "The children ran on the beach with no shoes on.",
+   "improved": "The children ran barefoot on the beach.",
+   "target": "barefoot",
+   "why": "One word replaces \"with no shoes or socks on\". It is the normal word in both speech and writing.",
+   "avoid": "Do not use \"barefoot\" for a person who has taken off only their shoes and is still wearing socks; say \"in his socks\". And do not add a preposition: not \"with barefoot\"."
+  },
+  "related": [
+   {
+    "word": "leg",
+    "note": "The long part of the body between the hip and the foot. The foot is only the end part that touches the ground."
+   },
+   {
+    "word": "step",
+    "note": "One movement of the foot in walking, or one level of a staircase."
+   },
+   {
+    "word": "sidewalk",
+    "note": "The American word for the hard path beside a street. British English says \"pavement\"."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "food",
+    "note": "What people and animals eat. It has a long vowel (FOOD) and ends in a d sound; foot has a short vowel (FUUT) and ends in t."
+   }
+  ],
+  "members": [
+   {
+    "word": "foot",
+    "pos": "noun",
+    "role": "base",
+    "def": "The part of your body at the end of your leg, which you stand and walk on.",
+    "bn": "পা; পায়ের পাতা",
+    "ipa": "/fʊt/",
+    "say": "FUUT",
+    "ex": {
+     "everyday": "I hurt my left foot playing with the children, so I am walking slowly today.",
+     "professional": "Shop assistants are on their feet for most of the day, so comfortable shoes matter.",
+     "speaking": "I usually go to the market on foot because it is only ten minutes from my house.",
+     "writing": "If more short journeys were made on foot, city streets would be quieter and the air would be cleaner."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "on foot",
+     "left foot",
+     "right foot",
+     "be on your feet",
+     "bare feet",
+     "at the foot of the stairs"
+    ],
+    "grammar": "Countable noun with an irregular plural: one foot, two feet (never \"foots\"). \"On foot\" means by walking: go on foot. As a unit of length the plural is also feet (six feet tall), but before a noun we use foot: a six-foot wall. \"At the foot of\" means at the bottom of: at the foot of the stairs.",
+    "mistakes": "The usual phrase is \"on foot\": \"I go to college on foot\" (or simply \"I walk to college\"). \"By foot\" is much less common, and \"by walk\" is not English. Remember the plural: \"My feet hurt\", not \"My foots hurt\".",
+    "cefr": "A1",
+    "senses": [
+     {
+      "id": "foot|noun#2",
+      "def": "A unit of length equal to 12 inches, which is about 30 centimeters.",
+      "bn": "ফুট (দৈর্ঘ্যের একক)",
+      "ex": "The room is twelve feet long and ten feet wide."
+     },
+     {
+      "id": "foot|noun#3",
+      "def": "The lowest part of something, such as a mountain, a page or the stairs.",
+      "bn": "পাদদেশ; নিচের অংশ",
+      "ex": "They built a small hotel at the foot of the mountain."
+     }
+    ],
+    "freq": "high",
+    "memory": "One foot, two feet: the double o changes to double e, just as in tooth and teeth.",
+    "formation": "A basic English word, from Old English fot. The plural feet is irregular: the vowel changes and no -s is added.",
+    "affixes": [],
+    "forms": [
+     "feet"
+    ]
+   },
+   {
+    "word": "footstep",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The sound that a person's foot makes each time it touches the ground in walking.",
+    "bn": "পায়ের শব্দ; পদশব্দ",
+    "ipa": "/ˈfʊtstɛp/",
+    "say": "FUUT-step",
+    "ex": {
+     "everyday": "I heard footsteps on the stairs and knew that my brother was home.",
+     "professional": "The security guard followed the sound of footsteps to the back of the warehouse.",
+     "speaking": "I live alone, so at night I notice every footstep in the corridor outside my flat.",
+     "writing": "In a silent library, even quiet footsteps can disturb readers who are trying to concentrate."
+    },
+    "syn": [
+     "step"
+    ],
+    "ant": [],
+    "col": [
+     "hear footsteps",
+     "heavy footsteps",
+     "the sound of footsteps",
+     "footsteps on the stairs",
+     "follow in someone's footsteps"
+    ],
+    "grammar": "Countable noun, nearly always plural: footsteps. \"Follow in someone's footsteps\" means to do the same job, or live the same kind of life, as an older person, often a parent.",
+    "mistakes": "Do not confuse footstep and footprint. Footsteps are mostly something you hear; footprints are marks you see on the ground. \"I heard his footsteps in the hall\", but \"I saw his footprints in the mud\".",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "footstep|noun#2",
+      "def": "In the phrase \"follow in someone's footsteps\": the same job or way of life that an older person chose before you.",
+      "bn": "(কারও) পদাঙ্ক অনুসরণ",
+      "ex": "She followed in her mother's footsteps and became a teacher."
+     }
+    ],
+    "freq": "medium",
+    "memory": "foot + step: each step of your foot makes a sound. Footsteps are for the ears, footprints are for the eyes.",
+    "formation": "foot (noun) + step (noun) → footstep (noun).",
+    "affixes": [],
+    "forms": [
+     "footsteps"
+    ]
+   },
+   {
+    "word": "footprint",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The mark that a foot or a shoe leaves on the ground or on a floor.",
+    "bn": "পায়ের ছাপ; পদচিহ্ন",
+    "ipa": "/ˈfʊtprɪnt/",
+    "say": "FUUT-print",
+    "ex": {
+     "everyday": "The dog left muddy footprints all over the clean kitchen floor.",
+     "professional": "The police photographed a footprint in the soft earth outside the broken window.",
+     "speaking": "When I walk on a beach, I like to look back and see my footprints in the wet sand.",
+     "writing": "Visitors to the protected forest are asked to stay on the marked route and to leave nothing behind except footprints."
+    },
+    "syn": [
+     "track",
+     "print"
+    ],
+    "ant": [],
+    "col": [
+     "leave footprints",
+     "muddy footprints",
+     "footprints in the sand",
+     "carbon footprint",
+     "reduce your carbon footprint",
+     "environmental footprint"
+    ],
+    "grammar": "Countable noun: a footprint, footprints. In talk about the environment, a \"carbon footprint\" is the amount of carbon dioxide that the activities of a person, a company or a country produce. In that phrase it is usually singular: reduce your carbon footprint.",
+    "mistakes": "Write footprint as one word, and keep \"carbon\" singular: \"our carbon footprint\", not \"our carbons footprint\" or \"carbon foot print\". Use verbs such as reduce, cut or shrink with it: \"reduce our carbon footprint\".",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "footprint|noun#2",
+      "def": "The amount of harm that a person, a company or an activity does to the environment, especially the amount of carbon dioxide it produces (a carbon footprint).",
+      "bn": "পরিবেশের ওপর প্রভাবের পরিমাণ (কার্বন ফুটপ্রিন্ট)",
+      "ex": "People can reduce their carbon footprint by flying less often and by wasting less food."
+     }
+    ],
+    "freq": "medium",
+    "memory": "foot + print: your foot prints its shape on soft ground, the way a stamp prints on paper.",
+    "formation": "foot (noun) + print (noun, a mark made by pressing) → footprint (noun).",
+    "affixes": [],
+    "forms": [
+     "footprints"
+    ]
+   },
+   {
+    "word": "barefoot",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "With no shoes or socks on your feet.",
+    "bn": "খালি পায়ে",
+    "ipa": "/ˈbɛrfʊt/",
+    "say": "BAIR-fuut",
+    "ex": {
+     "everyday": "The children ran barefoot across the warm sand.",
+     "professional": "Staff must never walk barefoot in the kitchen, even for a moment.",
+     "speaking": "At home I always walk around barefoot because I find shoes uncomfortable in the house.",
+     "writing": "In some poor rural areas, children still walk barefoot to school because their families cannot afford shoes."
+    },
+    "syn": [
+     "without shoes"
+    ],
+    "ant": [],
+    "col": [
+     "walk barefoot",
+     "run barefoot",
+     "go barefoot",
+     "stand barefoot",
+     "barefoot on the grass"
+    ],
+    "grammar": "Adverb, used after a verb of movement or position: walk barefoot, stand barefoot. The same word is also an adjective: barefoot children; she was barefoot. No preposition is needed.",
+    "mistakes": "Do not add a preposition. Say \"He walked barefoot\", not \"He walked with barefoot\" or \"in barefoot\". Another correct way to say it is \"in bare feet\" (two words, plural).",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "bare (with nothing on) + foot. Bare hands have no gloves; bare feet have no shoes: barefoot.",
+    "formation": "bare (adjective, not covered) + foot (noun) → barefoot (adverb and adjective).",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "footpath",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A narrow path for people to walk on, especially in the countryside.",
+    "bn": "পায়ে চলার পথ; ফুটপাত",
+    "ipa": "/ˈfʊtpæθ/",
+    "say": "FUUT-path",
+    "ex": {
+     "everyday": "We followed a footpath through the fields to the river.",
+     "professional": "The council has closed the footpath for a week while workers repair the bridge.",
+     "speaking": "There is a quiet footpath behind my house where I walk every evening.",
+     "writing": "Wide, well-lit footpaths encourage residents to walk instead of using their cars for short trips."
+    },
+    "syn": [
+     "path",
+     "trail",
+     "track"
+    ],
+    "ant": [],
+    "col": [
+     "a public footpath",
+     "a narrow footpath",
+     "follow a footpath",
+     "along the footpath",
+     "a coastal footpath"
+    ],
+    "grammar": "Countable noun: a footpath, footpaths. It is mainly British. Americans usually say \"path\" or \"trail\" for the countryside and \"sidewalk\" for the hard strip beside a street. British English calls that strip the \"pavement\"; in South Asia and Australia it is often called the \"footpath\".",
+    "mistakes": "In Bangladesh and India, \"footpath\" usually means the hard strip beside a city street. That use is normal there, but American readers say \"sidewalk\" and British readers say \"pavement\", and for them a footpath is usually a path in the countryside.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "foot + path: a path for feet, not for wheels.",
+    "formation": "foot (noun) + path (noun) → footpath (noun).",
+    "affixes": [],
+    "forms": [
+     "footpaths"
+    ]
+   },
+   {
+    "word": "football",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A game played by two teams of eleven players who try to kick a round ball into the other team's goal.",
+    "bn": "ফুটবল; ফুটবল খেলা",
+    "ipa": "/ˈfʊtbɔl/",
+    "say": "FUUT-bawl",
+    "ex": {
+     "everyday": "The boys play football in the field behind the school every afternoon.",
+     "professional": "The club hired a new coach to train its young football players.",
+     "speaking": "I am not very good at football, but I love watching big matches with my friends.",
+     "writing": "Team sports such as football can teach children to cooperate and to accept defeat."
+    },
+    "syn": [
+     "soccer"
+    ],
+    "ant": [],
+    "col": [
+     "play football",
+     "watch football",
+     "a football match",
+     "a football team",
+     "a football player",
+     "a football fan"
+    ],
+    "grammar": "Uncountable as the name of the game: play football (no \"the\"). Countable for the ball itself: a football. In the United States and Canada, \"football\" means American football, a different game in which the ball is mostly carried and thrown; there the game with the round ball is called \"soccer\".",
+    "mistakes": "Do not put \"the\" or \"a\" before the name of a sport: \"I play football\", not \"I play the football\". When you talk to Americans, say \"soccer\" if you mean the game with the round ball.",
+    "cefr": "A1",
+    "senses": [
+     {
+      "id": "football|noun#2",
+      "def": "The ball that is used in this game.",
+      "bn": "ফুটবল (বল)",
+      "ex": "He kicked the football over the wall."
+     }
+    ],
+    "freq": "high",
+    "memory": "foot + ball: the game in which the foot moves the ball.",
+    "formation": "foot (noun) + ball (noun) → football (noun).",
+    "affixes": [],
+    "forms": [
+     "footballs"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tooth",
+  "base": "tooth",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "A tooth is one of the hard white parts in your mouth that you bite with; the plural is teeth. A toothache is a pain in a tooth. A toothbrush is the small brush that you clean your teeth with. Toothpaste is the soft paste that you put on the toothbrush.",
+  "root": {
+   "form": "toth",
+   "origin": "Old English",
+   "meaning": "tooth"
+  },
+  "usage": {
+   "basic": "One of my teeth hurts a lot, so I am going to the dentist.",
+   "improved": "I have a bad toothache, so I am going to the dentist.",
+   "target": "toothache",
+   "why": "\"Toothache\" is the ready-made word for a pain in a tooth, and \"have a toothache\" is the usual pattern, just like \"have a headache\".",
+   "avoid": "\"Toothache\" is only for pain in a tooth. For the soft pink part around the teeth, say \"My gums hurt\" or \"I have sore gums\"."
+  },
+  "related": [
+   {
+    "word": "dentist",
+    "note": "A doctor whose job is to look after people's teeth."
+   },
+   {
+    "word": "bite",
+    "note": "To cut into something with your teeth."
+   },
+   {
+    "word": "chew",
+    "note": "To break food into small pieces with your teeth before you swallow it."
+   }
+  ],
+  "members": [
+   {
+    "word": "tooth",
+    "pos": "noun",
+    "role": "base",
+    "def": "One of the hard white parts in your mouth that you use to bite and chew food.",
+    "bn": "দাঁত",
+    "ipa": "/tuθ/",
+    "say": "TOOTH",
+    "ex": {
+     "everyday": "My little sister lost her first tooth yesterday and showed it to everyone.",
+     "professional": "The dentist said that one back tooth needed a small filling.",
+     "speaking": "I brush my teeth twice a day, once after breakfast and once before I go to sleep.",
+     "writing": "Parents are often advised to limit sweets, because sugar can damage children's teeth."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "brush your teeth",
+     "a front tooth",
+     "a back tooth",
+     "a loose tooth",
+     "lose a tooth",
+     "have a sweet tooth"
+    ],
+    "grammar": "Countable noun with an irregular plural: one tooth, two teeth (never \"tooths\"). We brush or clean our teeth. A dentist fills a tooth or pulls it out. \"Have a sweet tooth\" means to like sweet food very much.",
+    "mistakes": "Use tooth for one and teeth for more than one: \"One tooth is loose\" (not \"one teeth\"), but \"I brush my teeth\" (not \"my tooths\" or \"my tooth\"). Also say \"brush\" or \"clean\" your teeth; \"wash my teeth\" sounds unnatural in English.",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "One tooth, two teeth: oo becomes ee, the same change as in foot and feet.",
+    "formation": "A basic English word, from Old English toth. The plural teeth is irregular: the vowel changes and no -s is added.",
+    "affixes": [],
+    "forms": [
+     "teeth"
+    ]
+   },
+   {
+    "word": "toothache",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A pain in one of your teeth.",
+    "bn": "দাঁতের ব্যথা; দাঁতব্যথা",
+    "ipa": "/ˈtuθeɪk/",
+    "say": "TOOTH-ayk",
+    "ex": {
+     "everyday": "I could not sleep last night because of a terrible toothache.",
+     "professional": "The patient came to the clinic with a toothache that had lasted three days.",
+     "speaking": "The worst pain I remember is a toothache that I had during my final exams.",
+     "writing": "A simple toothache can keep a child away from school, which is one reason why dental care should be affordable."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "have a toothache",
+     "get a toothache",
+     "a bad toothache",
+     "a terrible toothache",
+     "relieve a toothache"
+    ],
+    "grammar": "American English treats it as countable: I have a toothache. British English often leaves out the article: I have toothache. Both are correct. The plural toothaches is not common.",
+    "mistakes": "Pronunciation: the \"ch\" is a k sound (TOOTH-ayk), as in headache. Do not say \"tooth-aitch\". And say \"I have a toothache\" or \"My tooth hurts\", not \"My tooth is aching me\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "tooth + ache, built exactly like headache: the part of the body + ache.",
+    "formation": "tooth (noun) + ache (noun, a steady pain) → toothache (noun).",
+    "affixes": [],
+    "forms": [
+     "toothaches"
+    ]
+   },
+   {
+    "word": "toothbrush",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A small brush with a long handle that you use to clean your teeth.",
+    "bn": "দাঁত মাজার ব্রাশ; টুথব্রাশ",
+    "ipa": "/ˈtuθbrʌʃ/",
+    "say": "TOOTH-brush",
+    "ex": {
+     "everyday": "I forgot my toothbrush, so I had to buy one at the station.",
+     "professional": "The hotel gives each guest a toothbrush and a small bar of soap.",
+     "speaking": "I change my toothbrush every few months, when it starts to look old.",
+     "writing": "Teaching young children to use a toothbrush properly is a cheap and simple way to protect their health."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "an electric toothbrush",
+     "a soft toothbrush",
+     "a new toothbrush",
+     "change your toothbrush",
+     "toothbrush and toothpaste"
+    ],
+    "grammar": "Countable noun: a toothbrush, two toothbrushes (add -es after sh). It is written as one word.",
+    "mistakes": "The word uses the singular tooth, although you clean all your teeth: a toothbrush, not a \"teethbrush\". In English compounds the first noun normally stays singular (a shoe shop, a bookshelf).",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "tooth + brush: the brush for your teeth. It works together with toothpaste.",
+    "formation": "tooth (noun) + brush (noun) → toothbrush (noun).",
+    "affixes": [],
+    "forms": [
+     "toothbrushes"
+    ]
+   },
+   {
+    "word": "toothpaste",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A soft, thick substance that you put on a toothbrush to clean your teeth.",
+    "bn": "দাঁতের মাজন; টুথপেস্ট",
+    "ipa": "/ˈtuθpeɪst/",
+    "say": "TOOTH-payst",
+    "ex": {
+     "everyday": "We have run out of toothpaste, so please buy a tube on your way home.",
+     "professional": "The shop keeps toothpaste, soap and other basic items near the checkout.",
+     "speaking": "I prefer toothpaste with a mint flavor because it makes my mouth feel fresh.",
+     "writing": "Advertisements for products such as toothpaste often show people in white coats to make their claims seem scientific."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a tube of toothpaste",
+     "squeeze the toothpaste",
+     "mint toothpaste",
+     "fluoride toothpaste",
+     "run out of toothpaste"
+    ],
+    "grammar": "Uncountable noun: some toothpaste, a little toothpaste. For one container say \"a tube of toothpaste\". The plural toothpastes is used only for different kinds.",
+    "mistakes": "For one container, say \"a tube of toothpaste\", not \"a toothpaste\". Like toothbrush, the word is formed with the singular tooth: not \"teethpaste\".",
+    "cefr": "A2",
+    "freq": "medium",
+    "memory": "tooth + paste. A paste is something soft and thick, like tomato paste. Toothpaste is the paste for your teeth.",
+    "formation": "tooth (noun) + paste (noun, a soft thick mixture) → toothpaste (noun).",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "face",
+  "base": "face",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "A2",
+  "priority": 1,
+  "relation": "A face is the front of the head, with the eyes, nose and mouth. To face something is to have a difficult thing in front of you and deal with it, or to be turned toward something. Facial describes anything that is connected with the face.",
+  "root": {
+   "form": "facies",
+   "origin": "Latin, through Old French",
+   "meaning": "form, appearance, face"
+  },
+  "usage": {
+   "basic": "The new government has many economic problems.",
+   "improved": "The new government faces many economic problems.",
+   "target": "faces",
+   "why": "\"Face a problem\" shows that the problem is right in front of you and must be dealt with. It is a strong, common verb in essays and in news writing.",
+   "avoid": "Do not use the verb \"face\" for small, pleasant or ordinary things. \"I faced a nice lunch\" sounds strange. The verb is for something difficult, such as a problem, a danger or a hard choice."
+  },
+  "related": [
+   {
+    "word": "confront",
+    "note": "A more formal verb: to meet a difficult person or problem directly."
+   },
+   {
+    "word": "expression",
+    "note": "The look on a person's face that shows a feeling: a worried expression."
+   },
+   {
+    "word": "deal with",
+    "note": "To take action about a problem. You first face a problem, and then you deal with it."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "phase",
+    "note": "One stage in a process: the first phase of the project. It ends with a z sound (FAYZ) and is spelled with ph; it has no connection with face."
+   }
+  ],
+  "members": [
+   {
+    "word": "face",
+    "pos": "noun",
+    "role": "base",
+    "def": "The front part of your head, where your eyes, nose and mouth are.",
+    "bn": "মুখ; মুখমণ্ডল; চেহারা",
+    "ipa": "/feɪs/",
+    "say": "FAYS",
+    "ex": {
+     "everyday": "Wash your face with cold water and you will feel more awake.",
+     "professional": "The receptionist greets every visitor with a friendly face and a smile.",
+     "speaking": "I am bad at remembering names, but I never forget a face.",
+     "writing": "Meeting face to face often builds more trust than exchanging messages online."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "wash your face",
+     "a smiling face",
+     "a familiar face",
+     "face to face",
+     "the look on someone's face",
+     "a round face"
+    ],
+    "grammar": "Countable noun: a face, faces. Use a possessive word: \"She washed her face\". \"Face to face\" means together in the same place, looking at each other. With hyphens it goes before a noun: a face-to-face interview.",
+    "mistakes": "Use \"on\" for a thing that you can see there: \"a smile on her face\", \"a scar on his face\", not \"in her face\". Also remember that the Bengali word \"মুখ\" covers both the face and the mouth; in English these are two different words.",
+    "cefr": "A1",
+    "senses": [
+     {
+      "id": "face|noun#2",
+      "def": "The front or the surface of something, such as a clock, a building or a mountain.",
+      "bn": "সামনের দিক; পৃষ্ঠ",
+      "ex": "The numbers on the face of the old clock are hard to read."
+     }
+    ],
+    "freq": "high",
+    "memory": "Face to face means my face in front of your face: we are together in the same room.",
+    "formation": "A basic word. It came into English from Old French face, which goes back to Latin facies (form, appearance).",
+    "affixes": [],
+    "forms": [
+     "faces"
+    ]
+   },
+   {
+    "word": "face",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To have a difficult situation in front of you that you must accept and deal with.",
+    "bn": "মুখোমুখি হওয়া; সম্মুখীন হওয়া; মোকাবিলা করা",
+    "ipa": "/feɪs/",
+    "say": "FAYS",
+    "ex": {
+     "everyday": "You have to face the fact that the old car cannot be repaired.",
+     "professional": "Small shops face strong competition from online sellers.",
+     "speaking": "The biggest problem I faced at university was managing my time.",
+     "writing": "Many developing countries are facing serious difficulties in supplying clean water to their growing cities."
+    },
+    "syn": [
+     "confront",
+     "deal with",
+     "meet"
+    ],
+    "ant": [
+     "avoid"
+    ],
+    "col": [
+     "face a problem",
+     "face a challenge",
+     "face difficulties",
+     "face the facts",
+     "be faced with a choice",
+     "face the window"
+    ],
+    "grammar": "It takes an object with no preposition: face a problem, face the truth. The passive uses \"with\": be faced with a difficult choice. \"Face up to\" something means to accept it bravely. \"Let's face it\" introduces an unpleasant truth. In the second meaning, a person, a room or a building faces something: The house faces south.",
+    "mistakes": "Do not put \"with\" or \"to\" after the active verb. Say \"We face many problems\", not \"We face with many problems\" or \"We face to many problems\". \"With\" belongs only in the passive: \"We are faced with many problems\".",
+    "cefr": "B1",
+    "senses": [
+     {
+      "id": "face|verb#2",
+      "def": "To have the front turned toward something; to look toward it.",
+      "bn": "(কোনো কিছুর) দিকে মুখ করে থাকা",
+      "ex": "My desk faces the window, so I get plenty of light."
+     }
+    ],
+    "freq": "high",
+    "memory": "When you face a problem, you turn your face toward it and do not look away.",
+    "formation": "face (noun) → face (verb). The noun is used as a verb with no change in form.",
+    "affixes": [],
+    "forms": [
+     "faces",
+     "faced",
+     "facing"
+    ]
+   },
+   {
+    "word": "facial",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with the face, or on the face.",
+    "bn": "মুখের; মুখমণ্ডলের",
+    "ipa": "/ˈfeɪʃəl/",
+    "say": "FAY-shul",
+    "ex": {
+     "everyday": "He has a lot of facial hair now, so I hardly recognized him.",
+     "professional": "The phone uses facial recognition to unlock the screen.",
+     "speaking": "I can usually tell how my mother feels from her facial expression, even before she speaks.",
+     "writing": "Facial expressions such as a smile are understood in many cultures, even where people share no language."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "facial expression",
+     "facial hair",
+     "facial features",
+     "facial recognition",
+     "facial injuries",
+     "facial muscles"
+    ],
+    "grammar": "Adjective, used only before a noun: facial expression, facial hair. We do not say \"His hair is facial\". As a noun, \"a facial\" is a beauty treatment for the skin of the face.",
+    "mistakes": "Pronunciation: the letters \"ci\" make a \"sh\" sound, FAY-shul, as in special and social. Do not say \"FAY-see-al\". In simple speech, \"the look on her face\" is often more natural than \"her facial expression\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "face + -ial. Compare race and racial: the same ending and the same \"sh\" sound in the middle.",
+    "formation": "face (noun) + -ial → facial (adjective). The final e of face is dropped before the ending.",
+    "affixes": [
+     "-ial"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "bed",
+  "base": "bed",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "A2",
+  "priority": 1,
+  "relation": "A bed is the piece of furniture that you sleep on. A bedroom is a room for sleeping in. Bedtime is the time when you usually go to bed. The bedside is the area next to a bed. Bedding is the sheets, blankets and covers that go on a bed.",
+  "root": {
+   "form": "bedd",
+   "origin": "Old English",
+   "meaning": "bed: a place to sleep"
+  },
+  "usage": {
+   "basic": "The children's time for going to sleep is nine o'clock.",
+   "improved": "The children's bedtime is nine o'clock.",
+   "target": "bedtime",
+   "why": "One word names the usual time for going to bed. It is short and it is what parents really say.",
+   "avoid": "Bedtime is a point in time, not a length of time. Do not say \"I need eight hours of bedtime\"; say \"I need eight hours of sleep\"."
+  },
+  "related": [
+   {
+    "word": "sleep",
+    "note": "The rest that your body takes at night. You go to bed first, and then you go to sleep."
+   },
+   {
+    "word": "mattress",
+    "note": "The thick, soft part of a bed that you lie on."
+   },
+   {
+    "word": "pillow",
+    "note": "The soft thing on which you rest your head in bed."
+   },
+   {
+    "word": "blanket",
+    "note": "A thick cover that keeps you warm in bed. It is one kind of bedding."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "bad",
+    "note": "The opposite of good. Its vowel is more open (as in cat); bed has the vowel of \"red\". Many learners pronounce the two words in the same way."
+   }
+  ],
+  "members": [
+   {
+    "word": "bed",
+    "pos": "noun",
+    "role": "base",
+    "def": "A piece of furniture that you lie on when you sleep.",
+    "bn": "বিছানা; খাট",
+    "ipa": "/bɛd/",
+    "say": "BED",
+    "ex": {
+     "everyday": "I was so tired that I went to bed straight after dinner.",
+     "professional": "The hospital needs more beds for patients during the winter months.",
+     "speaking": "On weekends I love staying in bed late with a cup of tea and a book.",
+     "writing": "People who use their phones in bed often report that they find it harder to fall asleep."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "go to bed",
+     "stay in bed",
+     "get out of bed",
+     "make the bed",
+     "a single bed",
+     "a double bed"
+    ],
+    "grammar": "Countable noun: a bed, two beds. In the fixed phrases go to bed, be in bed, stay in bed and get out of bed there is no \"the\" or \"my\", because they are about sleeping or resting, not about the piece of furniture. \"Make the bed\" means to arrange the sheets and covers neatly after you get up.",
+    "mistakes": "Say \"I go to bed at eleven\", not \"I go to the bed\". Use \"in bed\" for a person who is resting or sleeping: \"She is still in bed\". \"On the bed\" means on top of the covers: \"Your clean clothes are on the bed\".",
+    "cefr": "A1",
+    "senses": [
+     {
+      "id": "bed|noun#2",
+      "def": "The ground at the bottom of a river, a lake or the sea.",
+      "bn": "নদী বা সমুদ্রের তলদেশ",
+      "ex": "In the dry season you can walk across the bed of the river."
+     },
+     {
+      "id": "bed|noun#3",
+      "def": "A piece of ground in a garden where flowers or vegetables are grown.",
+      "bn": "ফুল বা সবজির কেয়ারি",
+      "ex": "She planted roses in the bed beside the gate."
+     }
+    ],
+    "freq": "high",
+    "memory": "The word bed looks like a bed: the tall letters b and d are the two ends, and the e lies in the middle.",
+    "formation": "A basic English word, from Old English bedd. It is not built from smaller parts.",
+    "affixes": [],
+    "forms": [
+     "beds"
+    ]
+   },
+   {
+    "word": "bedroom",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A room that is used for sleeping in.",
+    "bn": "শোবার ঘর; শয়নকক্ষ",
+    "ipa": "/ˈbɛdrum/",
+    "say": "BED-room",
+    "ex": {
+     "everyday": "My bedroom is small, but it gets the morning sun.",
+     "professional": "The agent showed us a three-bedroom apartment near the station.",
+     "speaking": "I share a bedroom with my younger brother, so I do most of my studying in the library.",
+     "writing": "When teenagers keep a computer in the bedroom, parents may find it harder to limit screen time."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a spare bedroom",
+     "the main bedroom",
+     "share a bedroom",
+     "a two-bedroom apartment",
+     "a bedroom window"
+    ],
+    "grammar": "Countable noun: a bedroom, bedrooms. With a number before another noun, use a hyphen and no -s: a two-bedroom house.",
+    "mistakes": "Not \"a three bedrooms flat\": before a noun the form is singular, with a hyphen: \"a three-bedroom flat\". And \"sleeping room\" is not the usual English word; say bedroom.",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "bed + room: the room where the bed is.",
+    "formation": "bed (noun) + room (noun) → bedroom (noun).",
+    "affixes": [],
+    "forms": [
+     "bedrooms"
+    ]
+   },
+   {
+    "word": "bedtime",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The time when a person usually goes to bed.",
+    "bn": "ঘুমাতে যাওয়ার সময়; শোবার সময়",
+    "ipa": "/ˈbɛdtaɪm/",
+    "say": "BED-tyme",
+    "ex": {
+     "everyday": "It is past your bedtime, so turn off the light now.",
+     "professional": "The nurse gives the patient his medicine at bedtime every evening.",
+     "speaking": "My usual bedtime is around eleven, but during exams it gets much later.",
+     "writing": "A regular bedtime is widely believed to help children feel rested and ready to learn the next day."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a regular bedtime",
+     "a bedtime story",
+     "a bedtime routine",
+     "at bedtime",
+     "before bedtime",
+     "past your bedtime"
+    ],
+    "grammar": "Countable or uncountable noun. Use \"at\": at bedtime. Also: before bedtime, past bedtime. It is often used before another noun: a bedtime story, a bedtime routine.",
+    "mistakes": "Use \"at\", not \"in\" or \"on\": \"Take one tablet at bedtime\", not \"in bedtime\". Write it as one word, not \"bed time\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "bed + time: the time for bed. Children ask for one more bedtime story to make it come later.",
+    "formation": "bed (noun) + time (noun) → bedtime (noun).",
+    "affixes": [],
+    "forms": [
+     "bedtimes"
+    ]
+   },
+   {
+    "word": "bedside",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The area right next to a bed.",
+    "bn": "বিছানার পাশ; শয্যাপাশ",
+    "ipa": "/ˈbɛdsaɪd/",
+    "say": "BED-syde",
+    "ex": {
+     "everyday": "I keep a glass of water and my glasses on the bedside table.",
+     "professional": "The doctor spent a few minutes at each patient's bedside during the morning round.",
+     "speaking": "When my grandmother was ill, someone from the family sat at her bedside all night.",
+     "writing": "A doctor with a kind bedside manner can make patients feel calmer and more willing to follow advice."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a bedside table",
+     "a bedside lamp",
+     "a bedside clock",
+     "at someone's bedside",
+     "a good bedside manner"
+    ],
+    "grammar": "Noun, usually singular. It has two main uses: (1) before another noun: a bedside table, a bedside lamp; (2) in the phrase \"at someone's bedside\", which means staying near the bed of a sick person. A doctor's \"bedside manner\" is the way he or she talks to patients.",
+    "mistakes": "For the ordinary position of a thing, say \"beside the bed\" or \"next to the bed\": \"My shoes are beside the bed\", not \"My shoes are at the bedside\". \"At the bedside\" is mostly about caring for a sick person.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "bed + side: the side of the bed. The small table there is the bedside table.",
+    "formation": "bed (noun) + side (noun) → bedside (noun).",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "bedding",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The sheets, blankets and covers that you put on a bed.",
+    "bn": "বিছানাপত্র; চাদর-কম্বল ইত্যাদি",
+    "ipa": "/ˈbɛdɪŋ/",
+    "say": "BED-ing",
+    "ex": {
+     "everyday": "We wash all the bedding on Saturday and dry it in the sun.",
+     "professional": "The hotel changes the bedding in every room before a new guest arrives.",
+     "speaking": "When I moved into my flat, the first things I bought were a mattress and some bedding.",
+     "writing": "After the flood, the families needed clean water, dry bedding and basic medicines more than anything else."
+    },
+    "syn": [
+     "bedclothes",
+     "bed linen"
+    ],
+    "ant": [],
+    "col": [
+     "clean bedding",
+     "fresh bedding",
+     "warm bedding",
+     "change the bedding",
+     "wash the bedding",
+     "a set of bedding"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Say \"some bedding\" or \"a set of bedding\". The verb is singular: The bedding is clean. Dry grass or straw for animals to sleep on is also called bedding.",
+    "mistakes": "Not \"beddings\" or \"a bedding\". Say \"We need some new bedding\" and \"The bedding is in the cupboard\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "bed + -ing, with a double d. Like clothing (all your clothes), bedding is all the soft things on a bed.",
+    "formation": "bed (noun) + -ing → bedding (noun). The final d is doubled before the ending.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "bath",
+  "base": "bath",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "A2",
+  "priority": 1,
+  "relation": "A bath is the act of washing your body while you sit or lie in water. To bathe is to wash yourself or another person in water; it is spelled with a final e and has a different sound. A bathroom is the room where you wash. A bathtub is the long container that you fill with water and sit in.",
+  "root": {
+   "form": "bæth",
+   "origin": "Old English",
+   "meaning": "bath: washing the body in water"
+  },
+  "usage": {
+   "basic": "The nurse washes the baby in warm water every morning.",
+   "improved": "The nurse bathes the baby in warm water every morning.",
+   "target": "bathes",
+   "why": "\"Bathe\" means to wash the whole body in water, so it is more exact than \"wash\", which could mean only the hands or the face.",
+   "avoid": "In ordinary conversation about yourself, \"I bathe every morning\" can sound a little formal. People more often say \"I take a bath\" or \"I take a shower\". And do not use \"bathe\" for washing your hands, the dishes or your clothes."
+  },
+  "related": [
+   {
+    "word": "shower",
+    "note": "Washing your body while you stand under running water. A bath means sitting or lying in water."
+   },
+   {
+    "word": "wash",
+    "note": "The general verb for cleaning something with water: wash your hands, wash the car."
+   },
+   {
+    "word": "restroom",
+    "note": "The polite American word for a room with a toilet in a public building."
+   }
+  ],
+  "members": [
+   {
+    "word": "bath",
+    "pos": "noun",
+    "role": "base",
+    "def": "The act of washing your whole body while you sit or lie in water.",
+    "bn": "গোসল; স্নান",
+    "ipa": "/bæθ/",
+    "say": "BATH",
+    "ex": {
+     "everyday": "I am going to take a hot bath and go to bed early.",
+     "professional": "The care worker gives the old man a bath three times a week.",
+     "speaking": "After a long day I like to take a warm bath because it helps me relax.",
+     "writing": "A warm bath in the evening is often recommended as a simple way to relax after a stressful day."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "take a bath",
+     "have a bath",
+     "a hot bath",
+     "a warm bath",
+     "give the baby a bath",
+     "run a bath"
+    ],
+    "grammar": "Countable noun: a bath, baths. American English says \"take a bath\"; British English usually says \"have a bath\". In British English \"the bath\" is also the container that you sit in, which Americans call the bathtub. \"Run a bath\" means to fill the bathtub with water.",
+    "mistakes": "Bath is the noun and bathe is the verb, and they do not sound the same. Say \"I took a bath\", not \"I took a bathe\". Also, a bath means sitting or lying in water. If you wash while standing under running water, the usual English phrase is \"take a shower\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "Bath is short, like its vowel: the quick \"a\" of cat. Add an e and you get the verb bathe, with the long sound of day.",
+    "formation": "A basic English word, from Old English bæth. It is not built from smaller parts.",
+    "affixes": [],
+    "forms": [
+     "baths"
+    ]
+   },
+   {
+    "word": "bathe",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To wash your body, or another person's body, in water.",
+    "bn": "গোসল করা; স্নান করা; গোসল করানো",
+    "ipa": "/beɪð/",
+    "say": "BAYDH",
+    "ex": {
+     "everyday": "She bathes the baby in warm water every evening before putting him to sleep.",
+     "professional": "The nurses bathed the patient and changed his bandages.",
+     "speaking": "In summer I bathe twice a day because the weather in my city is so hot and sticky.",
+     "writing": "In many villages, people still bathe and wash their clothes in the same river that supplies their drinking water."
+    },
+    "syn": [
+     "wash",
+     "take a bath"
+    ],
+    "ant": [],
+    "col": [
+     "bathe the baby",
+     "bathe every day",
+     "bathe in the river",
+     "bathe in warm water",
+     "bathe a wound"
+    ],
+    "grammar": "Regular verb: bathe, bathes, bathed, bathing. With an object: bathe a baby; bathe a cut (wash it gently). Without an object: I bathe every morning (mainly American). The -ing form is bathing: the e is dropped, but the long sound stays (BAY-dhing). British English also uses \"bath\" as a verb for washing someone in a bathtub: bath the baby.",
+    "mistakes": "Keep the pair apart. Bath (noun): the short \"a\" of cat and the soft th of \"thin\". Bathe (verb): the long \"ay\" of day and the buzzing th of \"this\" and \"mother\". The final e changes both sounds. Write \"I bathe the baby\" and \"I take a bath\", not \"I take a bathe\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "The extra e in bathe makes the vowel longer: bath (short) becomes bathe (long). Breath and breathe work in the same way: noun without e, verb with e.",
+    "formation": "bath (noun) → bathe (verb). Both come from the same Old English root. In modern English the verb is spelled with a final e, has a long vowel, and ends in the buzzing th of \"this\".",
+    "affixes": [],
+    "forms": [
+     "bathes",
+     "bathed",
+     "bathing"
+    ]
+   },
+   {
+    "word": "bathroom",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A room with a bathtub or a shower, a sink and often a toilet.",
+    "bn": "গোসলখানা; স্নানঘর; বাথরুম",
+    "ipa": "/ˈbæθrum/",
+    "say": "BATH-room",
+    "ex": {
+     "everyday": "Someone is in the bathroom, so you will have to wait a few minutes.",
+     "professional": "The apartment has two bedrooms, one bathroom and a small kitchen.",
+     "speaking": "The bathroom in my flat is tiny, but it has a good shower, so I do not complain.",
+     "writing": "Every school should have clean bathrooms with running water, because basic hygiene affects both health and attendance."
+    },
+    "syn": [
+     "restroom",
+     "washroom"
+    ],
+    "ant": [],
+    "col": [
+     "go to the bathroom",
+     "use the bathroom",
+     "clean the bathroom",
+     "a shared bathroom",
+     "the bathroom door",
+     "a bathroom mirror"
+    ],
+    "grammar": "Countable noun: a bathroom, bathrooms. In American English, \"bathroom\" is also the polite everyday word for a room with a toilet, even when there is no bath in it: \"Where is the bathroom?\" In a public building Americans also say \"restroom\". British speakers usually say \"toilet\".",
+    "mistakes": "In the United States, \"Where is the toilet?\" can sound too direct, because \"toilet\" there usually means the object itself. Ask \"Where is the bathroom?\" or \"Where is the restroom?\". In Britain, \"Where is the toilet?\" is normal and polite.",
+    "cefr": "A1",
+    "senses": [
+     {
+      "id": "bathroom|noun#2",
+      "def": "A room with a toilet (American English, polite).",
+      "bn": "শৌচাগার; টয়লেট",
+      "ex": "Excuse me, may I use your bathroom?"
+     }
+    ],
+    "freq": "high",
+    "memory": "bath + room: the room for a bath. In America it is also the polite name for the toilet, bath or no bath.",
+    "formation": "bath (noun) + room (noun) → bathroom (noun).",
+    "affixes": [],
+    "forms": [
+     "bathrooms"
+    ]
+   },
+   {
+    "word": "bathtub",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A long, deep container that you fill with water and sit or lie in to wash your body.",
+    "bn": "গোসলের টব; বাথটাব",
+    "ipa": "/ˈbæθtʌb/",
+    "say": "BATH-tub",
+    "ex": {
+     "everyday": "The children played with plastic boats in the bathtub for almost an hour.",
+     "professional": "The plumber fitted a new bathtub and replaced the old taps.",
+     "speaking": "My flat has only a shower, but I would love to have a bathtub one day.",
+     "writing": "Replacing a bathtub with a shower is one simple way for a household to use less water."
+    },
+    "syn": [
+     "tub"
+    ],
+    "ant": [],
+    "col": [
+     "fill the bathtub",
+     "get into the bathtub",
+     "soak in the bathtub",
+     "clean the bathtub",
+     "a deep bathtub"
+    ],
+    "grammar": "Countable noun: a bathtub, bathtubs. It is mainly American, and Americans also say \"tub\" for short. In British English the same object is usually just called \"the bath\".",
+    "mistakes": "You are \"in\" the bathtub, not \"on\" it: \"The baby is in the bathtub\". And do not mix up the object and the action: \"I took a bath\" (the action), not \"I took a bathtub\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "bath + tub. A tub is a big open container, so the bathtub is the tub for your bath.",
+    "formation": "bath (noun) + tub (noun, a large open container) → bathtub (noun).",
+    "affixes": [],
+    "forms": [
+     "bathtubs"
+    ]
+   }
+  ]
+ }
+]

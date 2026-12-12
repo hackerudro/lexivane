@@ -1,0 +1,109 @@
+[
+  {
+    "id": "fundamental",
+    "base": "fundamental",
+    "lists": ["awl", "ielts", "oxford3000", "science"],
+    "topics": ["education", "government", "society", "science"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Fundamental (adjective) describes something that is the base of everything else — so basic and important that other things depend on it. Fundamentally is the adverb: \"in the most basic and important way\". The fundamentals (noun, almost always plural) are the basic rules or parts of a subject that you must learn first.",
+    "root": { "form": "fundamentum (from fundus)", "origin": "Latin", "meaning": "foundation; the bottom on which something is built" },
+    "usage": {
+      "basic": "Access to clean water is a very basic and important human right.",
+      "improved": "Access to clean water is a fundamental human right.",
+      "target": "fundamental",
+      "why": "\"Fundamental\" means more than \"important\": it says that other things are built on this one, like a house on its foundation. It is a strong, precise word for rights, principles, changes and differences.",
+      "avoid": "Do not use \"fundamental\" for things that are only useful or nice to have. \"A fundamental cup of tea\" or \"It is fundamental to bring an umbrella\" sounds wrong — say \"important\" or \"a good idea\". Also do not write \"very fundamental\" or \"most fundamental thing\" too often; the word is already strong."
+    },
+    "related": [
+      { "word": "basic", "note": "Simple and forming the starting point. Basic can also mean \"simple, not advanced\"; fundamental always means \"deeply important\"." },
+      { "word": "essential", "note": "Completely necessary. Essential = you cannot do without it; fundamental = everything else is built on it." },
+      { "word": "foundation", "note": "The base on which something is built. It comes from the same Latin root (fundus = bottom) but belongs to a different family." },
+      { "word": "core", "note": "The central, most important part: core values, core subjects." }
+    ],
+    "lookalikes": [
+      { "word": "fundamentalist", "note": "A person who follows the oldest rules of a religion very strictly. It is built from fundamental, but it has a narrow, special meaning — do not use it to mean \"a basic thinker\"." },
+      { "word": "fund", "note": "An amount of money kept for a purpose. It shares the old root, but the meaning today is about money, not about being basic." }
+    ],
+    "members": [
+      {
+        "word": "fundamental",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Forming the base of something; so basic and important that other things depend on it.",
+        "bn": "মৌলিক, বুনিয়াদি",
+        "ipa": "/ˌfʌndəˈmentəl/",
+        "say": "fun-duh-MEN-tul",
+        "ex": {
+          "everyday": "There is a fundamental difference between wanting something and needing it.",
+          "professional": "Trust is fundamental to a good relationship with our clients.",
+          "speaking": "I think honesty is the most fundamental quality in a good friend.",
+          "writing": "Education is a fundamental right that every child should enjoy, regardless of family income."
+        },
+        "syn": ["basic", "essential", "key", "central", "primary"],
+        "ant": ["secondary", "minor", "unimportant"],
+        "col": ["fundamental right", "fundamental change", "fundamental difference", "fundamental principle", "fundamental problem", "fundamental to success"],
+        "grammar": "Adjective. Before a noun (a fundamental change) or after be with TO: fundamental TO something (Sleep is fundamental to good health). Often with \"of fundamental importance\".",
+        "mistakes": "Say \"fundamental TO success\", not \"fundamental for success\" in careful writing. Do not use it for small everyday matters.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "FUNDAmental and FOUNDAtion share a root: the fundamental things are the foundation of the house.",
+        "formation": "From Latin fundamentum (foundation) + -al (adjective ending).",
+        "affixes": ["-ment", "-al"],
+        "forms": []
+      },
+      {
+        "word": "fundamentally",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In the most basic and important way; completely, at the deepest level.",
+        "bn": "মৌলিকভাবে, মূলগতভাবে",
+        "ipa": "/ˌfʌndəˈmentəli/",
+        "say": "fun-duh-MEN-tuh-lee",
+        "ex": {
+          "everyday": "My sister and I are fundamentally different people, but we get along well.",
+          "professional": "The internet has fundamentally changed the way we do business.",
+          "speaking": "I believe people are fundamentally good, even though the news is often negative.",
+          "writing": "The argument that prisons reduce crime is fundamentally flawed, because many prisoners offend again."
+        },
+        "syn": ["basically", "essentially", "at heart", "completely"],
+        "ant": ["superficially", "slightly"],
+        "col": ["fundamentally different", "fundamentally change", "fundamentally wrong", "fundamentally flawed", "fundamentally important", "fundamentally alter"],
+        "grammar": "Adverb. Before an adjective (fundamentally different), before a main verb (has fundamentally changed), or at the start of a sentence to give your basic point: \"Fundamentally, the plan is sound.\"",
+        "mistakes": "Spelling: fundamental + ly = fundamentally (double l). Not \"fundamentaly\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Strong essay chunks: \"fundamentally different\", \"fundamentally flawed\", \"fundamentally changed\".",
+        "formation": "fundamental (adjective) + -ly → fundamentally (adverb).",
+        "affixes": ["-al", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "fundamental",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A basic rule, fact or skill of a subject that you must learn before anything else (normally plural: the fundamentals).",
+        "bn": "মূলনীতি, মৌলিক বিষয়",
+        "ipa": "/ˌfʌndəˈmentəl/",
+        "say": "fun-duh-MEN-tul",
+        "ex": {
+          "everyday": "Before you buy an expensive camera, learn the fundamentals of photography.",
+          "professional": "The first week of training covers the fundamentals of project management.",
+          "speaking": "My first teacher taught me the fundamentals of English grammar, and I am still grateful to her.",
+          "writing": "Primary schools must ensure that every child masters the fundamentals of reading and mathematics."
+        },
+        "syn": ["basics", "essentials", "principles", "foundations"],
+        "ant": ["details"],
+        "col": ["the fundamentals of", "learn the fundamentals", "master the fundamentals", "teach the fundamentals", "economic fundamentals", "back to fundamentals"],
+        "grammar": "Countable noun, almost always plural with \"the\": the fundamentals OF a subject. In economics: \"the fundamentals\" = the basic facts about an economy or company.",
+        "mistakes": "Do not say \"the fundamental of grammar\". Use the plural: \"the fundamentals of grammar\". In casual speech, \"the basics\" is more natural.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "The fundamentals = the basics in formal clothes: the basics of cooking → the fundamentals of cooking.",
+        "formation": "The adjective fundamental used as a noun, normally with -s: the fundamentals.",
+        "affixes": ["-ment", "-al"],
+        "forms": ["fundamentals"]
+      }
+    ]
+  }
+]

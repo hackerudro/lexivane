@@ -1,0 +1,83 @@
+{
+  "batch": "22",
+  "reviewed": [
+    "collect", "combine", "complain", "complete", "continue", "correct", "deliver",
+    "depart", "disturb", "divide", "enter", "exist", "fail", "forget", "forgive",
+    "grow", "guide", "hesitate", "hope", "injure", "invite", "judge", "lose",
+    "marry", "move", "obey", "permit", "prepare"
+  ],
+  "patches": [
+    {
+      "family": "enter",
+      "field": "lookalike:entire",
+      "old": "Means whole (the entire day). Same first four letters, no connection.",
+      "new": "Means whole (the entire day). Same first three letters, no connection.",
+      "category": "other",
+      "reason": "Enter and entire share only the first three letters (e-n-t); the fourth letter is e in one and i in the other."
+    },
+    {
+      "family": "enter", "word": "enter", "pos": "verb",
+      "field": "memory",
+      "old": "The ENTER key on a keyboard sends your words IN. Enter already contains \"in\", so no extra \"into\" is needed.",
+      "new": "The ENTER key on a keyboard sends your words IN. Enter already means \"go in\", so no extra \"into\" is needed.",
+      "category": "other",
+      "reason": "The word enter does not contain the letters \"in\"; the point is that its meaning already includes \"in\"."
+    },
+    {
+      "family": "lose",
+      "field": "usage.why",
+      "old": "\"Make a loss\" is the standard business phrase and the direct opposite of \"make a profit\". Four words replace nine.",
+      "new": "\"Make a loss\" is the standard business phrase and the direct opposite of \"make a profit\". Three words replace six.",
+      "category": "other",
+      "reason": "The word count is wrong: \"made a loss\" (3 words) replaces \"spent more money than it earned\" (6 words)."
+    },
+    {
+      "family": "forgive", "word": "forgiveness", "pos": "noun",
+      "field": "formation",
+      "old": "forgive (verb) + -ness → forgiveness (noun). Unusual: -ness is normally added to adjectives, but here it is added to the verb.",
+      "new": "forgive (verb) + -ness → forgiveness (noun). Unusual: -ness is normally added to adjectives. In Old English it was added to the participle \"forgiven\", and the n was later lost.",
+      "category": "etymology",
+      "reason": "Forgiveness was not built on the bare verb; it comes from Old English forgiefen (forgiven) + -ness, later shortened."
+    },
+    {
+      "family": "invite", "word": "invite", "pos": "verb",
+      "field": "col",
+      "old": "invite someone to a party; invite someone to do something; invite guests; be invited for an interview; invite questions; kindly invite",
+      "new": "invite someone to a party; invite someone to do something; invite guests; be invited for an interview; invite questions; cordially invite",
+      "category": "collocation",
+      "reason": "\"Kindly invite\" is not a standard collocation; the established adverb partner in formal invitations is \"cordially invite\"."
+    }
+  ],
+  "flags": [
+    {
+      "family": "lose", "word": "loser", "pos": "noun", "field": "syn",
+      "category": "other",
+      "issue": "The only synonym given is \"runner-up\", which means the person who finishes second and is usually a positive word; it is not a true synonym of loser. I would remove it or replace it with a neutral phrase such as \"the defeated side\"."
+    },
+    {
+      "family": "judge", "word": "judge", "pos": "noun", "field": "syn",
+      "category": "other",
+      "issue": "The synonym list includes \"referee\", but the mistakes note of the same member tells learners not to use judge for sports and to say referee instead. The two fields contradict each other; I would drop \"referee\" from syn. The mistakes note is also slightly too broad (\"Do not use judge for sports matches\"), since boxing, gymnastics and diving do have judges; \"football or cricket matches\" would be safer."
+    },
+    {
+      "family": "obey", "word": "disobedience", "pos": "noun", "field": "ex.speaking",
+      "category": "example",
+      "issue": "The example names a real person (\"...Gandhi used civil disobedience...\"). The fact is accurate, but if the house rule is no named real people in examples, replace it with something like: \"I learned at school that civil disobedience was used to protest peacefully against unfair laws.\""
+    },
+    {
+      "family": "marry", "word": "marry", "pos": "verb", "field": "say",
+      "category": "pronunciation",
+      "issue": "IPA and respelling do not match exactly across this family: ipa uses /æ/ (/ˈmæri/, /ˈmærɪdʒ/, /ˈmærid/, /ˌʌnˈmærid/, /ˈmærɪtəl/) but say uses the merged American vowel (MAIR-ee, MAIR-ij, MAIR-eed, un-MAIR-eed, MAIR-ih-tul). Both are real pronunciations, so I did not patch; decide whether to keep the merged respelling or change say to MARR-ee, MARR-ij, etc. The same applies to preparatory in the prepare family (/prɪˈpærətɔːri/ vs prih-PAIR-uh-tor-ee)."
+    },
+    {
+      "family": "forget", "field": "usage.avoid",
+      "category": "grammar",
+      "issue": "The note (and the verb's mistakes note) says \"I forgot my keys at home\" is wrong. This is the traditional textbook rule and \"left\" is the safer choice, but forget + place is widely used by native speakers, especially in American English. Consider softening \"is wrong\" to \"is best avoided in careful English\"."
+    },
+    {
+      "family": "complain", "word": "complaint", "pos": "noun", "field": "formation",
+      "category": "etymology",
+      "issue": "\"complain (verb) + -t → complaint\" describes the spelling only; -t is not an English suffix. The noun was borrowed separately from Old French complainte. Harmless as a learner note, but a short etymological remark could be added, as was done for injury and judicial."
+    }
+  ]
+}

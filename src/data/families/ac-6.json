@@ -1,0 +1,213 @@
+[
+  {
+    "id": "scholar",
+    "base": "scholar",
+    "lists": ["ielts", "oxford5000"],
+    "topics": ["education"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "A scholar is a person who studies a subject deeply. A scholarship is money given to a student to pay for their studies; it also means serious academic study. Scholarly describes careful academic work, or a person who loves study.",
+    "root": { "form": "schola", "origin": "Latin, from Greek", "meaning": "school; originally free time used for learning" },
+    "usage": {
+      "basic": "She received money from the university to pay for her studies.",
+      "improved": "She received a scholarship from the university.",
+      "target": "scholarship",
+      "why": "\"Scholarship\" tells the listener that the money was an award for ability or need and does not have to be paid back. One word replaces the whole explanation.",
+      "avoid": "Do not use \"scholar\" for an ordinary student. \"There are forty scholars in my class\" is wrong — say \"forty students\". A scholar is an expert who has studied a subject for many years."
+    },
+    "related": [
+      { "word": "grant", "note": "Money given by a government or organization for a special purpose, such as research. A scholarship is for a student's education." },
+      { "word": "expert", "note": "A person with great knowledge or skill in any area. A scholar is an expert in an academic subject." },
+      { "word": "student loan", "note": "Money for study that must be paid back later. A scholarship does not have to be repaid." }
+    ],
+    "lookalikes": [
+      { "word": "school", "note": "It comes from the same Latin root, but it is an everyday word for a place. A scholar is not simply \"a person at school\"." }
+    ],
+    "members": [
+      {
+        "word": "scholar",
+        "pos": "noun",
+        "role": "base",
+        "def": "A person who has studied a subject for a long time and knows a lot about it.",
+        "bn": "পণ্ডিত; বিদ্বান ব্যক্তি; গবেষক",
+        "ipa": "/ˈskɑːlər/",
+        "say": "SKOL-ur",
+        "ex": {
+          "everyday": "My uncle is a respected scholar of Bengali literature.",
+          "professional": "The conference brought together scholars from more than thirty countries.",
+          "speaking": "I admire scholars who can explain difficult ideas in simple language.",
+          "writing": "Many scholars argue that early childhood education has the greatest effect on later success."
+        },
+        "syn": ["academic", "expert", "intellectual"],
+        "ant": [],
+        "col": ["a leading scholar", "a legal scholar", "a religious scholar", "a scholar of history", "a visiting scholar", "a distinguished scholar"],
+        "grammar": "Countable noun. Pattern: a scholar OF a subject. It can also mean a student who holds a scholarship: a Fulbright scholar.",
+        "mistakes": "The letters \"sch\" sound like \"sk\": SKOL-ur, not \"shol-ar\". Do not use it for an ordinary pupil; say \"student\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "SCHOLar and SCHOOL begin the same way: a scholar never really leaves school.",
+        "formation": "From Latin schola (school) + -ar (a person connected with something) → scholar.",
+        "affixes": ["-ar"],
+        "forms": ["scholars"]
+      },
+      {
+        "word": "scholarship",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Money given to a student to help pay for their education; also serious academic study.",
+        "bn": "বৃত্তি; পাণ্ডিত্য",
+        "ipa": "/ˈskɑːlərʃɪp/",
+        "say": "SKOL-ur-ship",
+        "ex": {
+          "everyday": "My cousin won a scholarship to study in Japan.",
+          "professional": "The foundation offers ten scholarships for students from rural areas.",
+          "speaking": "I'm hoping to get a full scholarship because studying abroad is very expensive.",
+          "writing": "Governments should provide more scholarships so that talented students from poor families can attend university."
+        },
+        "syn": ["grant", "award", "funding"],
+        "ant": [],
+        "col": ["win a scholarship", "a full scholarship", "apply for a scholarship", "award a scholarship", "a scholarship to study abroad", "on a scholarship"],
+        "grammar": "Countable for the money: a scholarship TO a university, a scholarship TO study medicine, a scholarship FOR poor students. Uncountable for academic work: a book of great scholarship.",
+        "mistakes": "Do not say \"I got scholarship\". Say \"I got a scholarship\". Say \"I am studying ON a scholarship\", not \"in a scholarship\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "A scholarSHIP is the ship that carries a good student to university without paying the fare.",
+        "formation": "scholar (noun) + -ship (noun ending for a state or position) → scholarship.",
+        "affixes": ["-ship"],
+        "forms": ["scholarships"]
+      },
+      {
+        "word": "scholarly",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with serious academic study; spending a lot of time studying and knowing a lot.",
+        "bn": "পাণ্ডিত্যপূর্ণ; গবেষণাধর্মী; বিদ্যানুরাগী",
+        "ipa": "/ˈskɑːlərli/",
+        "say": "SKOL-ur-lee",
+        "ex": {
+          "everyday": "He is a quiet, scholarly man who spends his evenings reading.",
+          "professional": "The report refers to more than fifty scholarly articles.",
+          "speaking": "My history teacher was very scholarly, but she explained things in a simple way.",
+          "writing": "Students should support their arguments with evidence from scholarly sources rather than social media."
+        },
+        "syn": ["academic", "learned", "intellectual"],
+        "ant": ["popular", "unscholarly"],
+        "col": ["scholarly articles", "scholarly journals", "scholarly research", "scholarly work", "scholarly sources", "a scholarly approach"],
+        "grammar": "Adjective, although it ends in -ly. Before a noun (a scholarly book) or after be (He is very scholarly). It is not an adverb.",
+        "mistakes": "Do not say \"He writes scholarly\". Because it is an adjective, say \"He writes in a scholarly way\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Like friendly and lovely, scholarly is an adjective with -ly: noun + ly = adjective.",
+        "formation": "scholar (noun) + -ly (adjective ending, as in friendly) → scholarly.",
+        "affixes": ["-ly"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "curriculum",
+    "base": "curriculum",
+    "lists": ["ielts", "oxford5000"],
+    "topics": ["education"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "A curriculum is the set of subjects taught in a school or on a course. Curricular describes things that belong to that program. Extracurricular describes activities done outside normal lessons, such as sports and clubs.",
+    "root": { "form": "curriculum", "origin": "Latin", "meaning": "a running, a course (from currere = to run)" },
+    "usage": {
+      "basic": "The government has changed the list of subjects that all schools must teach.",
+      "improved": "The government has changed the national curriculum.",
+      "target": "curriculum",
+      "why": "\"Curriculum\" is the exact education word for everything that schools teach. It is one of the most useful words for IELTS essays on education.",
+      "avoid": "Do not use \"curriculum\" for your daily plan of classes. \"My curriculum today is math and then English\" is wrong — say \"my timetable\" or \"my schedule\". For the list of topics in one single course, use \"syllabus\"."
+    },
+    "related": [
+      { "word": "syllabus", "note": "The list of topics for one subject or one course. The curriculum is the whole program of all subjects." },
+      { "word": "timetable", "note": "The plan that shows when each class happens (American English: schedule)." },
+      { "word": "subject", "note": "One area of study, such as history or physics. A curriculum is made of many subjects." }
+    ],
+    "lookalikes": [
+      { "word": "curriculum vitae", "note": "A CV: a document that lists your education and jobs when you apply for work. It uses the same Latin word but is a different thing from a school curriculum." }
+    ],
+    "members": [
+      {
+        "word": "curriculum",
+        "pos": "noun",
+        "role": "base",
+        "def": "All the subjects that are taught in a school, college or course.",
+        "bn": "পাঠ্যক্রম; শিক্ষাক্রম",
+        "ipa": "/kəˈrɪkjələm/",
+        "say": "kuh-RIK-yuh-lum",
+        "ex": {
+          "everyday": "Coding is now part of the school curriculum.",
+          "professional": "We updated the training curriculum to include data security.",
+          "speaking": "I think the curriculum in my country focuses too much on memorizing facts.",
+          "writing": "Financial education should be included in the national curriculum so that young people learn to manage money."
+        },
+        "syn": ["program of study", "course of study"],
+        "ant": [],
+        "col": ["the school curriculum", "the national curriculum", "curriculum development", "design a curriculum", "a broad curriculum", "part of the curriculum"],
+        "grammar": "Countable noun. Plural: curricula (Latin plural, more formal) or curriculums. British English says ON the curriculum; American English says IN the curriculum.",
+        "mistakes": "\"Curricula\" is plural. Do not say \"The curricula is old\" — say \"The curriculum is old\" or \"The curricula are old\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Latin \"currere\" = to run. A curriculum is the course a student must run from the first class to the last.",
+        "formation": "A Latin noun taken into English without change. Plural: curriculum → curricula.",
+        "affixes": ["-um"],
+        "forms": ["curricula", "curriculums"]
+      },
+      {
+        "word": "curricular",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with the subjects and lessons of a school or course.",
+        "bn": "পাঠ্যক্রম-সংক্রান্ত; পাঠ্যক্রমভুক্ত",
+        "ipa": "/kəˈrɪkjələr/",
+        "say": "kuh-RIK-yuh-lur",
+        "ex": {
+          "everyday": "The school explained the curricular changes to parents at the meeting.",
+          "professional": "The committee reviews all curricular materials every three years.",
+          "speaking": "At my school, curricular subjects always came first, and sports were seen as less important.",
+          "writing": "Curricular reform is necessary if schools are to prepare students for a rapidly changing job market."
+        },
+        "syn": ["academic"],
+        "ant": ["extracurricular"],
+        "col": ["curricular activities", "curricular changes", "curricular reform", "curricular materials", "curricular goals"],
+        "grammar": "Formal adjective, used only before a noun. In daily speech people more often use the noun as a modifier: curriculum changes.",
+        "mistakes": "Do not confuse the spelling with the noun: curriculUM (noun) but curriculAR (adjective). \"Co-curricular activities\" is common in South Asia; most other countries say \"extracurricular activities\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "-um → -ar: curriculum (the thing) becomes curricular (about the thing).",
+        "formation": "curriculum → curricul- + -ar (adjective ending) → curricular.",
+        "affixes": ["-ar"],
+        "forms": []
+      },
+      {
+        "word": "extracurricular",
+        "alt": ["extra-curricular"],
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Done at school or college but outside the normal lessons, such as sports, music and clubs.",
+        "bn": "পাঠ্যক্রম-বহির্ভূত; সহশিক্ষা কার্যক্রম-সংক্রান্ত",
+        "ipa": "/ˌekstrəkəˈrɪkjələr/",
+        "say": "ek-struh-kuh-RIK-yuh-lur",
+        "ex": {
+          "everyday": "My daughter's extracurricular activities include dancing and debating.",
+          "professional": "Employers often ask about extracurricular activities because they show teamwork and leadership.",
+          "speaking": "At university I took part in several extracurricular activities, such as the debate club.",
+          "writing": "Extracurricular activities help children to develop social skills that cannot be taught in the classroom."
+        },
+        "syn": ["after-school", "non-academic"],
+        "ant": ["curricular", "academic"],
+        "col": ["extracurricular activities", "extracurricular clubs", "extracurricular interests", "extracurricular programs", "extracurricular sports"],
+        "grammar": "Adjective, used before a noun. Almost always seen in the phrase \"extracurricular activities\".",
+        "mistakes": "Do not say \"extra curriculum activities\". The adjective form is needed: \"extracurricular activities\", usually written as one word.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "extra- = outside. Extracurricular = outside the curriculum, like extraordinary = outside the ordinary.",
+        "formation": "extra- (outside) + curricular (adjective) → extracurricular.",
+        "affixes": ["extra-", "-ar"],
+        "forms": []
+      }
+    ]
+  }
+]

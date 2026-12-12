@@ -1,0 +1,1214 @@
+[
+ {
+  "id": "migrate",
+  "base": "migrate",
+  "lists": [
+   "awl",
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "society",
+   "globalization",
+   "employment",
+   "urbanization"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Migrate is the action of moving to another place to live or work. Migration is the movement itself. A migrant is a person who moves. With the prefix im- (in), an immigrant is a person who comes INTO a country to live, and immigration is that process. With the prefix e- (out), emigrate means to LEAVE your own country to live in another.",
+  "root": {
+   "form": "migrare",
+   "origin": "Latin",
+   "meaning": "to move from one place to another"
+  },
+  "usage": {
+   "basic": "Many people from villages go to live in cities to find jobs.",
+   "improved": "Many people migrate from villages to cities to find jobs.",
+   "target": "migrate",
+   "why": "\"Migrate\" means to move your home and life to a new place, usually for work or safety. \"Go to live in\" needs four words and does not sound academic.",
+   "avoid": "Do not use \"migrate\" for a short visit or a holiday. \"I migrated to my uncle's house for Eid\" is wrong — say \"I went to my uncle's house for Eid\"."
+  },
+  "related": [
+   {
+    "word": "relocate",
+    "note": "To move your home or business to a new place. Often used for jobs and companies."
+   },
+   {
+    "word": "refugee",
+    "note": "A person who is forced to leave their country because of war or danger. A migrant usually chooses to move; a refugee has no choice."
+   },
+   {
+    "word": "expatriate",
+    "note": "A person who lives outside their own country, often for a well-paid job. Informally: expat."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "migraine",
+    "note": "A very bad headache. It starts with migra- but has no link to moving."
+   }
+  ],
+  "members": [
+   {
+    "word": "migrate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To move from one place or country to another to live or work; (of birds and animals) to travel to another area when the season changes.",
+    "bn": "বসবাস বা কাজের জন্য অন্য জায়গায় চলে যাওয়া; অভিবাসন করা",
+    "ipa": "/ˈmaɪɡreɪt/",
+    "say": "MY-grayt",
+    "ex": {
+     "everyday": "Thousands of birds migrate to our wetlands every winter.",
+     "professional": "Many skilled nurses have migrated to countries that pay higher salaries.",
+     "speaking": "My father migrated from a small village to Dhaka when he was eighteen.",
+     "writing": "People migrate to cities mainly in search of better jobs and education."
+    },
+    "syn": [
+     "move",
+     "relocate",
+     "resettle"
+    ],
+    "ant": [
+     "stay",
+     "remain",
+     "settle"
+    ],
+    "col": [
+     "migrate to cities",
+     "migrate from rural areas",
+     "migrate abroad",
+     "migrate in search of work",
+     "birds migrate"
+    ],
+    "grammar": "Intransitive verb: migrate FROM a place TO a place. No object.",
+    "mistakes": "Do not say \"migrate a country\". Say \"migrate TO a country\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Think of birds flying south in winter: they MIGRATE. People do the same for work.",
+    "formation": "From Latin migrare (to move). Base verb of the family.",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "migrates",
+     "migrated",
+     "migrating"
+    ]
+   },
+   {
+    "word": "migration",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The movement of people or animals from one place to another to live there.",
+    "bn": "অভিবাসন; স্থানান্তর",
+    "ipa": "/maɪˈɡreɪʃən/",
+    "say": "my-GRAY-shun",
+    "ex": {
+     "everyday": "The migration of birds is a beautiful sight in winter.",
+     "professional": "The report studies labor migration from South Asia to the Middle East.",
+     "speaking": "Migration to the capital is very common in my country, because most good jobs are there.",
+     "writing": "Rural-to-urban migration is one of the main causes of overcrowding in large cities."
+    },
+    "syn": [
+     "movement",
+     "relocation"
+    ],
+    "ant": [],
+    "col": [
+     "mass migration",
+     "rural-to-urban migration",
+     "labor migration",
+     "migration to cities",
+     "illegal migration",
+     "economic migration"
+    ],
+    "grammar": "Usually uncountable. Pattern: migration FROM ... TO ...; the migration OF people / birds.",
+    "mistakes": "Migration is the general movement in any direction. Use immigration only when you look at people coming INTO a country.",
+    "cefr": "C1",
+    "freq": "high",
+    "memory": "The stress moves: MY-grayt (verb) → my-GRAY-shun (noun).",
+    "formation": "migrate (verb) + -ion → migration (noun). The final -e is dropped.",
+    "affixes": [
+     "-ate",
+     "-ion"
+    ],
+    "forms": [
+     "migrations"
+    ]
+   },
+   {
+    "word": "migrant",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who moves from one place or country to another, especially to find work.",
+    "bn": "অভিবাসী; কাজের খোঁজে অন্য জায়গায় যাওয়া ব্যক্তি",
+    "ipa": "/ˈmaɪɡrənt/",
+    "say": "MY-grunt",
+    "ex": {
+     "everyday": "My cousin is a migrant worker in Malaysia.",
+     "professional": "Money sent home by migrants is a major source of income for the country.",
+     "speaking": "Many migrant workers from my country send money home to their families every month.",
+     "writing": "Migrants often accept difficult jobs that local workers are unwilling to do."
+    },
+    "syn": [
+     "immigrant",
+     "newcomer",
+     "settler"
+    ],
+    "ant": [
+     "native",
+     "local"
+    ],
+    "col": [
+     "migrant worker",
+     "economic migrant",
+     "migrant labor",
+     "migrant families",
+     "rural migrants"
+    ],
+    "grammar": "Countable noun. Often used before another noun like an adjective: migrant workers, migrant families.",
+    "mistakes": "A migrant may move inside one country or between countries. An immigrant has come from another country to stay.",
+    "cefr": null,
+    "freq": "high",
+    "memory": "-ant is a person who does it: assistant, applicant, migrANT.",
+    "formation": "migrate (verb) → migr- + -ant (a person who does something) → migrant.",
+    "affixes": [
+     "-ant"
+    ],
+    "forms": [
+     "migrants"
+    ]
+   },
+   {
+    "word": "immigrant",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who has come into a foreign country to live there permanently.",
+    "bn": "অভিবাসী (অন্য দেশ থেকে স্থায়ীভাবে থাকতে আসা ব্যক্তি)",
+    "ipa": "/ˈɪmɪɡrənt/",
+    "say": "IM-ih-grunt",
+    "ex": {
+     "everyday": "The restaurant is run by an immigrant family from Syria.",
+     "professional": "The company hires many skilled immigrants in its engineering team.",
+     "speaking": "My uncle is an immigrant in Canada, and he has lived there for twenty years.",
+     "writing": "Immigrants contribute to the economy by filling jobs and paying taxes."
+    },
+    "syn": [
+     "newcomer",
+     "settler",
+     "migrant"
+    ],
+    "ant": [
+     "native",
+     "emigrant"
+    ],
+    "col": [
+     "illegal immigrant",
+     "immigrant family",
+     "immigrant community",
+     "skilled immigrants",
+     "first-generation immigrant"
+    ],
+    "grammar": "Countable noun. Pattern: an immigrant FROM a country; an immigrant IN / TO a country.",
+    "mistakes": "Spelling: double m, one g — immigrant. The same person is an emigrant from the old country and an immigrant in the new one.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "IMmigrant comes IN. Emigrant Exits.",
+    "formation": "im- (in, into) + migrant → immigrant. The verb is immigrate.",
+    "affixes": [
+     "im-",
+     "-ant"
+    ],
+    "forms": [
+     "immigrants"
+    ]
+   },
+   {
+    "word": "immigration",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The process of coming into a foreign country to live there; the place at an airport or border where passports are checked.",
+    "bn": "অভিবাসন (অন্য দেশে স্থায়ীভাবে বসবাস করতে আসা); ইমিগ্রেশন",
+    "ipa": "/ˌɪmɪˈɡreɪʃən/",
+    "say": "im-ih-GRAY-shun",
+    "ex": {
+     "everyday": "It took us an hour to get through immigration at the airport.",
+     "professional": "Our lawyer explained the new immigration rules for foreign staff.",
+     "speaking": "Immigration is a hot topic in the country where I want to study.",
+     "writing": "Controlled immigration can help countries with aging populations to fill gaps in the workforce."
+    },
+    "syn": [
+     "migration"
+    ],
+    "ant": [
+     "emigration"
+    ],
+    "col": [
+     "immigration policy",
+     "illegal immigration",
+     "immigration control",
+     "immigration officer",
+     "go through immigration",
+     "immigration laws"
+    ],
+    "grammar": "Uncountable noun. Often used before another noun: immigration policy, immigration officer.",
+    "mistakes": "Do not say \"the immigrations\". It has no plural. Also, immigration is into a country; emigration is out of one.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "At the airport you walk IN through IMmigration.",
+    "formation": "im- (in, into) + migration → immigration.",
+    "affixes": [
+     "im-",
+     "-ate",
+     "-ion"
+    ],
+    "forms": []
+   },
+   {
+    "word": "emigrate",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To leave your own country and go to live permanently in another one.",
+    "bn": "নিজ দেশ ছেড়ে অন্য দেশে স্থায়ীভাবে চলে যাওয়া; দেশান্তরী হওয়া",
+    "ipa": "/ˈemɪɡreɪt/",
+    "say": "EM-ih-grayt",
+    "ex": {
+     "everyday": "Our neighbors emigrated to Australia last year.",
+     "professional": "Many young doctors emigrate soon after they finish their training.",
+     "speaking": "Some of my classmates want to emigrate, but I would rather build my career at home.",
+     "writing": "When highly educated people emigrate, their home country loses valuable skills."
+    },
+    "syn": [
+     "move abroad",
+     "leave",
+     "relocate"
+    ],
+    "ant": [
+     "immigrate",
+     "return"
+    ],
+    "col": [
+     "emigrate to Canada",
+     "emigrate from Bangladesh",
+     "emigrate with family",
+     "decide to emigrate",
+     "emigrate abroad"
+    ],
+    "grammar": "Intransitive verb: emigrate FROM your country TO another country.",
+    "mistakes": "Spelling: one m — emigrate (e + migrate). Compare immigrate with double m (im + migrate). Emigrate looks at the country you leave; immigrate looks at the country you enter.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Emigrate = Exit. Immigrate = come In.",
+    "formation": "e- (out) + migrate → emigrate.",
+    "affixes": [
+     "e-",
+     "-ate"
+    ],
+    "forms": [
+     "emigrates",
+     "emigrated",
+     "emigrating"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "consume",
+  "base": "consume",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "environment",
+   "globalization"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Consume is the action of using something up, eating it or buying it. A consumer is a person who buys and uses things. Consumption is the amount used, or the act of using. Consumerism is the idea that buying more and more things is good. Time-consuming describes something that uses up a lot of time.",
+  "root": {
+   "form": "con- + sumere",
+   "origin": "Latin",
+   "meaning": "to take up completely"
+  },
+  "usage": {
+   "basic": "Rich countries use too much energy.",
+   "improved": "Rich countries consume too much energy.",
+   "target": "consume",
+   "why": "\"Consume\" means to use something up so that it is gone. It is the exact verb for energy, fuel, water, food and resources, and it links to the nouns consumer and consumption.",
+   "avoid": "Do not use \"consume\" for tools you use again and again, or for a normal meal. \"I consume my phone every day\" is wrong (say \"use\"), and \"I consumed rice for lunch\" sounds like a science report (say \"I had rice\")."
+  },
+  "related": [
+   {
+    "word": "use",
+    "note": "The general word. You use a pen and it is still there; you consume fuel and it is gone."
+   },
+   {
+    "word": "customer",
+    "note": "A person who buys from a particular shop or company. Consumer is the general word for anyone who buys and uses goods."
+   },
+   {
+    "word": "purchase",
+    "note": "A formal word for buy. Purchasing is one step; consuming also includes using."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "assume",
+    "note": "To believe something is true without proof. It also ends in -sume, but the meaning is different."
+   },
+   {
+    "word": "resume",
+    "note": "To start again after a stop. Another -sume verb with a separate meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "consume",
+    "pos": "verb",
+    "role": "base",
+    "def": "To use up fuel, energy, time or materials; to eat or drink something; to buy and use goods.",
+    "bn": "ব্যবহার করে শেষ করা; ভোগ করা; খাওয়া বা পান করা",
+    "ipa": "/kənˈsuːm/",
+    "say": "kun-SOOM",
+    "ex": {
+     "everyday": "This old fridge consumes a lot of electricity.",
+     "professional": "The new servers consume thirty percent less power.",
+     "speaking": "I try not to consume too much sugar, but I find it hard to give up sweet tea.",
+     "writing": "People in wealthy countries consume far more resources than the planet can replace."
+    },
+    "syn": [
+     "use up",
+     "eat",
+     "spend"
+    ],
+    "ant": [
+     "produce",
+     "save",
+     "conserve"
+    ],
+    "col": [
+     "consume energy",
+     "consume resources",
+     "consume food",
+     "consume less",
+     "consume a large amount of"
+    ],
+    "grammar": "Transitive verb: consume + noun. Formal when it means eat or drink. \"Be consumed BY / WITH a feeling\" means the feeling fills your whole mind.",
+    "mistakes": "Do not use it for ordinary eating in conversation. Say \"I ate dinner\", not \"I consumed dinner\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "con-SUME: a fire conSUMEs wood — it takes it all, and nothing is left.",
+    "formation": "From Latin consumere: con- (completely) + sumere (to take).",
+    "affixes": [
+     "con-"
+    ],
+    "forms": [
+     "consumes",
+     "consumed",
+     "consuming"
+    ]
+   },
+   {
+    "word": "consumer",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who buys goods or uses services.",
+    "bn": "ভোক্তা",
+    "ipa": "/kənˈsuːmər/",
+    "say": "kun-SOO-mer",
+    "ex": {
+     "everyday": "As a consumer, I always check the expiry date before I buy food.",
+     "professional": "Consumer demand for electric scooters is rising quickly.",
+     "speaking": "I think I am a careful consumer, because I compare prices online before buying anything.",
+     "writing": "Consumers have the power to influence companies by choosing environmentally friendly products."
+    },
+    "syn": [
+     "buyer",
+     "customer",
+     "shopper"
+    ],
+    "ant": [
+     "producer",
+     "seller"
+    ],
+    "col": [
+     "consumer goods",
+     "consumer demand",
+     "consumer rights",
+     "consumer protection",
+     "consumer behavior",
+     "consumer spending"
+    ],
+    "grammar": "Countable noun. Very often used before another noun: consumer goods, consumer rights.",
+    "mistakes": "In a shop you are a customer, not a consumer: \"The shop has many customers\". Use consumer when you talk about buyers in general.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Producers make, consumERs take.",
+    "formation": "consume (verb) + -er (one who does something) → consumer.",
+    "affixes": [
+     "con-",
+     "-er"
+    ],
+    "forms": [
+     "consumers"
+    ]
+   },
+   {
+    "word": "consumption",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of using energy, food or materials, or the amount that is used.",
+    "bn": "ভোগ; ব্যবহার; খরচ",
+    "ipa": "/kənˈsʌmpʃən/",
+    "say": "kun-SUMP-shun",
+    "ex": {
+     "everyday": "We cut our electricity consumption by switching to LED bulbs.",
+     "professional": "Fuel consumption is the biggest cost for our delivery fleet.",
+     "speaking": "I am trying to reduce my consumption of fast food because it makes me feel tired.",
+     "writing": "Reducing the consumption of fossil fuels is essential to slow down global warming."
+    },
+    "syn": [
+     "use",
+     "usage",
+     "intake"
+    ],
+    "ant": [
+     "production",
+     "conservation"
+    ],
+    "col": [
+     "energy consumption",
+     "fuel consumption",
+     "reduce consumption",
+     "consumption of meat",
+     "water consumption",
+     "mass consumption"
+    ],
+    "grammar": "Uncountable noun. Pattern: the consumption OF something.",
+    "mistakes": "The noun is not \"consumation\" or \"consuming\". The spelling changes: consume → consumption (with -mpt-).",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Same pattern as assume → assumption: consume → consumption.",
+    "formation": "From the Latin stem consumpt- + -ion. The -me of consume changes to -mpt-.",
+    "affixes": [
+     "con-",
+     "-ion"
+    ],
+    "forms": []
+   },
+   {
+    "word": "consumerism",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The belief or habit in a society that it is good to buy and own more and more things.",
+    "bn": "ভোগবাদ",
+    "ipa": "/kənˈsuːmərɪzəm/",
+    "say": "kun-SOO-muh-riz-um",
+    "ex": {
+     "everyday": "Big shopping festivals are a clear sign of consumerism.",
+     "professional": "The brand positions itself against consumerism by offering free repairs.",
+     "speaking": "I feel that consumerism is growing in my country, especially among young people who follow online trends.",
+     "writing": "Consumerism encourages people to replace products long before they stop working."
+    },
+    "syn": [
+     "materialism"
+    ],
+    "ant": [
+     "minimalism"
+    ],
+    "col": [
+     "modern consumerism",
+     "rise of consumerism",
+     "culture of consumerism",
+     "reject consumerism",
+     "mass consumerism"
+    ],
+    "grammar": "Uncountable noun. Usually used in a critical way.",
+    "mistakes": "Do not confuse consumerism (an attitude in society) with consumption (the act or amount of using).",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "-ism names a belief or system: consumerISM = the \"buy more\" belief.",
+    "formation": "consumer (noun) + -ism (a belief or system) → consumerism.",
+    "affixes": [
+     "con-",
+     "-er",
+     "-ism"
+    ],
+    "forms": []
+   },
+   {
+    "word": "time-consuming",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Taking a lot of time to do.",
+    "bn": "সময়সাপেক্ষ",
+    "ipa": "/ˈtaɪm kənˌsuːmɪŋ/",
+    "say": "TIME-kun-soo-ming",
+    "ex": {
+     "everyday": "Cooking biryani at home is tasty but time-consuming.",
+     "professional": "Entering the data by hand is a time-consuming process.",
+     "speaking": "Commuting is the most time-consuming part of my day; it takes almost three hours.",
+     "writing": "Although learning a second language is time-consuming, the benefits last for a lifetime."
+    },
+    "syn": [
+     "slow",
+     "lengthy",
+     "long"
+    ],
+    "ant": [
+     "quick",
+     "fast"
+    ],
+    "col": [
+     "time-consuming process",
+     "time-consuming task",
+     "very time-consuming",
+     "time-consuming and expensive",
+     "extremely time-consuming"
+    ],
+    "grammar": "Adjective. Before a noun (a time-consuming task) or after be (It is time-consuming). Always written with a hyphen.",
+    "mistakes": "Do not say \"time-consumed\" or \"time-wasting\" when you only mean slow. Time-consuming is neutral; time-wasting means the time is lost for nothing.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "It CONSUMES (eats up) your TIME.",
+    "formation": "time (noun) + consuming (from consume + -ing) → time-consuming, a compound adjective.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "reside",
+  "base": "reside",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "urbanization",
+   "society",
+   "government"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Reside is a formal verb meaning to live in a place. A resident is a person who lives there. A residence is the home or building where someone lives. Residential describes an area or building that is used for living, not for business.",
+  "root": {
+   "form": "re- + sedere",
+   "origin": "Latin",
+   "meaning": "to sit back, to stay settled"
+  },
+  "usage": {
+   "basic": "The people who live in this area are complaining about the noise.",
+   "improved": "Local residents are complaining about the noise.",
+   "target": "residents",
+   "why": "\"Residents\" replaces the long phrase \"the people who live in this area\" with one exact noun. It is the standard word in news reports and essays about cities and housing.",
+   "avoid": "The verb \"reside\" is too formal for conversation. In the Speaking test, \"I reside with my parents\" sounds stiff — say \"I live with my parents\". Keep \"reside\" for forms and official writing."
+  },
+  "related": [
+   {
+    "word": "inhabit",
+    "note": "To live in a place. Used for groups of people and animals; an inhabitant is like a resident."
+   },
+   {
+    "word": "citizen",
+    "note": "A person who legally belongs to a country. A resident lives in a place but may be a citizen of another country."
+   },
+   {
+    "word": "tenant",
+    "note": "A person who pays rent to live in a house or flat."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "residue",
+    "note": "A small amount that is left after the main part has gone. Same old root, different meaning."
+   },
+   {
+    "word": "resign",
+    "note": "To leave your job officially. It starts with resi- but is not connected."
+   },
+   {
+    "word": "president",
+    "note": "The leader of a country or organization. P-resident contains \"resident\", but it is a different word."
+   }
+  ],
+  "members": [
+   {
+    "word": "reside",
+    "pos": "verb",
+    "role": "base",
+    "def": "To live in a particular place (formal).",
+    "bn": "বসবাস করা",
+    "ipa": "/rɪˈzaɪd/",
+    "say": "rih-ZYDE",
+    "ex": {
+     "everyday": "The form asks how long you have resided at your current address.",
+     "professional": "Applicants must reside within thirty kilometers of the office.",
+     "speaking": "On official forms I have to write where I currently reside, which is my uncle's flat in Dhaka.",
+     "writing": "More than half of the world's population now resides in urban areas."
+    },
+    "syn": [
+     "live",
+     "dwell",
+     "stay"
+    ],
+    "ant": [],
+    "col": [
+     "reside in a city",
+     "reside abroad",
+     "reside permanently",
+     "reside at an address",
+     "currently reside"
+    ],
+    "grammar": "Intransitive verb: reside IN a city / country; reside AT an address. Formal.",
+    "mistakes": "Do not say \"reside a place\". Say \"reside IN a place\". In everyday speech use \"live\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "re-SIDE: you stay on your SIDE of town — that is where you reside.",
+    "formation": "From Latin residere: re- (back) + sedere (to sit).",
+    "affixes": [
+     "re-"
+    ],
+    "forms": [
+     "resides",
+     "resided",
+     "residing"
+    ]
+   },
+   {
+    "word": "resident",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who lives in a particular place.",
+    "bn": "বাসিন্দা",
+    "ipa": "/ˈrezɪdənt/",
+    "say": "REZ-ih-dunt",
+    "ex": {
+     "everyday": "Residents of our building share the cost of the night guard.",
+     "professional": "The parking spaces are for residents only.",
+     "speaking": "I have been a resident of Chattogram all my life, so I know every corner of the city.",
+     "writing": "Local residents should be consulted before any major building project begins."
+    },
+    "syn": [
+     "inhabitant",
+     "local",
+     "occupant"
+    ],
+    "ant": [
+     "visitor",
+     "outsider"
+    ],
+    "col": [
+     "local residents",
+     "residents of the area",
+     "permanent resident",
+     "city residents",
+     "elderly residents"
+    ],
+    "grammar": "Countable noun. Pattern: a resident OF a place. Can also be an adjective in formal English (be resident in a country).",
+    "mistakes": "Do not confuse resident (a person) with residence (a home). \"The residents are angry\", not \"The residences are angry\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "residenT = the person (T for \"tenant\"); residenCE = the place.",
+    "formation": "reside (verb) + -ent (a person who does something) → resident.",
+    "affixes": [
+     "re-",
+     "-ent"
+    ],
+    "forms": [
+     "residents"
+    ]
+   },
+   {
+    "word": "residence",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A house or other place where someone lives (formal); the state of living in a place.",
+    "bn": "বাসস্থান; বাসভবন",
+    "ipa": "/ˈrezɪdəns/",
+    "say": "REZ-ih-duns",
+    "ex": {
+     "everyday": "The police are standing outside the minister's residence.",
+     "professional": "Please write your country of residence on the form.",
+     "speaking": "During my first year at university I stayed in a hall of residence, and I loved it.",
+     "writing": "Foreign workers should be able to apply for permanent residence after several years of paying taxes."
+    },
+    "syn": [
+     "home",
+     "house",
+     "dwelling"
+    ],
+    "ant": [],
+    "col": [
+     "place of residence",
+     "country of residence",
+     "permanent residence",
+     "official residence",
+     "private residence",
+     "hall of residence"
+    ],
+    "grammar": "Countable for a building (a private residence). Uncountable for the state of living somewhere (permanent residence).",
+    "mistakes": "Do not use it for your own home in conversation. \"Come to my residence\" sounds too grand — say \"Come to my place\" or \"my house\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ence is a thing or state: differENCE, residENCE — the place where you reside.",
+    "formation": "reside (verb) + -ence → residence (noun).",
+    "affixes": [
+     "re-",
+     "-ence"
+    ],
+    "forms": [
+     "residences"
+    ]
+   },
+   {
+    "word": "residential",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Used for homes and living, not for offices, shops or factories.",
+    "bn": "আবাসিক",
+    "ipa": "/ˌrezɪˈdenʃəl/",
+    "say": "rez-ih-DEN-shul",
+    "ex": {
+     "everyday": "We live in a quiet residential area with very little traffic.",
+     "professional": "The developer builds both residential and commercial properties.",
+     "speaking": "My neighborhood is mainly residential, so there are no big shops nearby.",
+     "writing": "Factories should not be built close to residential areas because of the health risks."
+    },
+    "syn": [
+     "housing",
+     "domestic"
+    ],
+    "ant": [
+     "commercial",
+     "industrial"
+    ],
+    "col": [
+     "residential area",
+     "residential building",
+     "residential neighborhood",
+     "residential property",
+     "residential street"
+    ],
+    "grammar": "Adjective used mostly before a noun: a residential area.",
+    "mistakes": "Do not say \"resident area\" or \"residence area\". Say \"residential area\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Three kinds of city zones: residential (homes), commercial (shops), industrial (factories).",
+    "formation": "residence (noun) → resident- + -ial → residential (adjective).",
+    "affixes": [
+     "re-",
+     "-ial"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "transport",
+  "base": "transport",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "transportation",
+   "urbanization",
+   "environment",
+   "economy"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Transport (verb) is the action of carrying people or goods from one place to another. Transport (noun) and transportation both name the system or vehicles used for this. American English prefers \"transportation\"; British English prefers \"transport\". IELTS accepts both.",
+  "root": {
+   "form": "trans- + portare",
+   "origin": "Latin",
+   "meaning": "to carry across"
+  },
+  "usage": {
+   "basic": "The city needs better buses and trains for everybody.",
+   "improved": "The city needs better public transportation.",
+   "target": "transportation",
+   "why": "\"Public transportation\" (British: public transport) covers buses, trains, metros and ferries in one term. It is the key phrase for any essay about traffic or cities.",
+   "avoid": "Do not use \"transportation\" for your own single vehicle. \"My transportation is broken\" sounds odd — say \"My bike is broken\". And do not say \"a transport\" for one bus or truck."
+  },
+  "related": [
+   {
+    "word": "commute",
+    "note": "To travel regularly between home and work or school."
+   },
+   {
+    "word": "transit",
+    "note": "The movement of people or goods from one place to another. \"Public transit\" is another American term for public transportation."
+   },
+   {
+    "word": "vehicle",
+    "note": "A machine such as a car, bus or truck that carries people or goods."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "transfer",
+    "note": "To move something or someone from one place, job or account to another. You transfer money, but you transport goods."
+   },
+   {
+    "word": "transparent",
+    "note": "Clear enough to see through. It starts with trans- but is not about carrying."
+   }
+  ],
+  "members": [
+   {
+    "word": "transport",
+    "pos": "verb",
+    "role": "base",
+    "def": "To carry people or goods from one place to another in a vehicle.",
+    "bn": "পরিবহন করা; এক জায়গা থেকে অন্য জায়গায় বহন করে নেওয়া",
+    "ipa": "/trænˈspɔːrt/",
+    "say": "trans-PORT",
+    "ex": {
+     "everyday": "A van transported our furniture to the new flat.",
+     "professional": "We transport fresh vegetables to the capital every night.",
+     "speaking": "In my area, boats are still used to transport goods along the river.",
+     "writing": "Goods that are transported by rail produce far less pollution than those sent by road."
+    },
+    "syn": [
+     "carry",
+     "move",
+     "ship",
+     "deliver"
+    ],
+    "ant": [],
+    "col": [
+     "transport goods",
+     "transport passengers",
+     "transport by road",
+     "transport by rail",
+     "transport to market"
+    ],
+    "grammar": "Transitive verb: transport something FROM a place TO a place; transport BY road / rail / sea / air. The stress is on the second part: trans-PORT.",
+    "mistakes": "Stress: the verb is trans-PORT; the noun is TRANS-port. Also, do not use it for carrying by hand: \"I carried my bag\", not \"I transported my bag\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "trans (across) + port (carry): a PORTer carries bags; to transPORT is to carry across.",
+    "formation": "From Latin transportare: trans- (across) + portare (to carry). The same root is in import, export and portable.",
+    "affixes": [
+     "trans-"
+    ],
+    "forms": [
+     "transports",
+     "transported",
+     "transporting"
+    ]
+   },
+   {
+    "word": "transport",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A system or method of carrying people or goods from place to place (the usual British word).",
+    "bn": "পরিবহন; যানবাহন ব্যবস্থা",
+    "ipa": "/ˈtrænspɔːrt/",
+    "say": "TRANS-port",
+    "ex": {
+     "everyday": "Is there any public transport from the airport to the city?",
+     "professional": "Transport costs have doubled because of the rise in fuel prices.",
+     "speaking": "I usually use public transport, because parking in the city center is almost impossible.",
+     "writing": "Investing in public transport is the most effective way to reduce traffic congestion."
+    },
+    "syn": [
+     "transportation",
+     "transit",
+     "travel"
+    ],
+    "ant": [],
+    "col": [
+     "public transport",
+     "means of transport",
+     "transport system",
+     "transport costs",
+     "transport links",
+     "air transport"
+    ],
+    "grammar": "Uncountable noun. Say \"a means of transport\" or \"a form of transport\" for one type. The stress is on the first part: TRANS-port.",
+    "mistakes": "Do not say \"a transport\" or \"transports\" for vehicles. Say \"a means of transport\" or \"public transport\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Noun = stress first (TRANS-port); verb = stress last (trans-PORT). The same rule works for REcord / reCORD.",
+    "formation": "The verb transport used as a noun, with the stress moved to the first syllable.",
+    "affixes": [
+     "trans-"
+    ],
+    "forms": []
+   },
+   {
+    "word": "transportation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A system or method of carrying people or goods from place to place (the usual American word).",
+    "bn": "পরিবহন; পরিবহন ব্যবস্থা",
+    "ipa": "/ˌtrænspərˈteɪʃən/",
+    "say": "trans-per-TAY-shun",
+    "ex": {
+     "everyday": "The hotel offers free transportation to the airport.",
+     "professional": "Transportation is the largest part of our delivery budget.",
+     "speaking": "Public transportation in my city is cheap, but the buses are usually overcrowded.",
+     "writing": "Cities that invest in clean public transportation enjoy better air quality."
+    },
+    "syn": [
+     "transport",
+     "transit",
+     "shipping"
+    ],
+    "ant": [],
+    "col": [
+     "public transportation",
+     "means of transportation",
+     "transportation system",
+     "transportation costs",
+     "mode of transportation",
+     "mass transportation"
+    ],
+    "grammar": "Uncountable noun. Say \"a means / mode of transportation\" for one type.",
+    "mistakes": "Do not say \"transportations\" or \"a transportation\". Also choose one style and keep it: do not mix \"public transport\" and \"public transportation\" in the same essay.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "America likes the longer word: transportATION. Britain keeps it short: transport.",
+    "formation": "transport (verb) + -ation → transportation (noun).",
+    "affixes": [
+     "trans-",
+     "-ation"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "crime",
+  "base": "crime",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "crime",
+   "society",
+   "government"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Crime is an action that breaks the law, or illegal activity in general. A criminal is a person who commits a crime. Criminal as an adjective describes things connected with crime. Criminalize is the action of making something illegal by law.",
+  "root": {
+   "form": "crimen",
+   "origin": "Latin",
+   "meaning": "an accusation, an offense"
+  },
+  "usage": {
+   "basic": "Young people who do bad things against the law often come from poor areas.",
+   "improved": "Young people who commit crimes often come from poor areas.",
+   "target": "crimes",
+   "why": "\"Commit a crime\" is the correct fixed expression. It is precise and formal, while \"do bad things against the law\" is vague and childish.",
+   "avoid": "Do not call small mistakes or broken school rules a \"crime\", except as a joke. \"Coming late to class is a crime\" is wrong in a serious sentence — say \"is against the rules\"."
+  },
+  "related": [
+   {
+    "word": "offense",
+    "note": "An illegal act. More formal and legal than crime; often used for smaller ones (a traffic offense). British spelling: offence."
+   },
+   {
+    "word": "illegal",
+    "note": "Not allowed by law. Illegal describes the act; criminal describes the act or the person."
+   },
+   {
+    "word": "delinquency",
+    "note": "Bad or criminal behavior, especially by young people (juvenile delinquency)."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "discriminate",
+    "note": "To treat a person or group unfairly. It contains \"crimin\" but is not connected with crime in meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "crime",
+    "pos": "noun",
+    "role": "base",
+    "def": "An action that breaks the law; illegal activity in general.",
+    "bn": "অপরাধ",
+    "ipa": "/kraɪm/",
+    "say": "KRYME",
+    "ex": {
+     "everyday": "There is very little crime in our neighborhood.",
+     "professional": "The bank uses new software to detect financial crime.",
+     "speaking": "I feel safe in my hometown because the crime rate is quite low.",
+     "writing": "Poverty and unemployment are two of the main causes of crime."
+    },
+    "syn": [
+     "offense",
+     "lawbreaking",
+     "wrongdoing"
+    ],
+    "ant": [],
+    "col": [
+     "commit a crime",
+     "crime rate",
+     "violent crime",
+     "fight crime",
+     "prevent crime",
+     "serious crime"
+    ],
+    "grammar": "Uncountable for illegal activity in general (Crime is rising). Countable for one illegal act (a serious crime, two crimes).",
+    "mistakes": "Do not say \"do a crime\" or \"make a crime\". The verb is commit: \"commit a crime\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Crime rhymes with time: \"Do the crime, do the time\" (go to prison).",
+    "formation": "From Latin crimen (accusation). Base noun of the family.",
+    "affixes": [],
+    "forms": [
+     "crimes"
+    ]
+   },
+   {
+    "word": "criminal",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who has committed a crime.",
+    "bn": "অপরাধী",
+    "ipa": "/ˈkrɪmɪnəl/",
+    "say": "KRIM-ih-nul",
+    "ex": {
+     "everyday": "The police caught the criminal two days after the robbery.",
+     "professional": "Criminals are using fake emails to steal company passwords.",
+     "speaking": "I believe some young criminals can change if they get education and support.",
+     "writing": "Some people argue that criminals should be educated in prison rather than simply punished."
+    },
+    "syn": [
+     "offender",
+     "lawbreaker",
+     "crook"
+    ],
+    "ant": [
+     "victim"
+    ],
+    "col": [
+     "convicted criminal",
+     "dangerous criminal",
+     "violent criminals",
+     "catch a criminal",
+     "career criminal"
+    ],
+    "grammar": "Countable noun for a person.",
+    "mistakes": "A person is a criminal only after a court finds them guilty. Before that, say \"suspect\". Pronunciation: the first vowel is short — KRIM, not \"KRYME-inal\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "The vowel changes: crIme (long i, like \"time\") → crIminal (short i, like \"him\").",
+    "formation": "Latin crimin- (stem of crimen) + -al → criminal.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": [
+     "criminals"
+    ]
+   },
+   {
+    "word": "criminal",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with crime or with the laws that deal with crime.",
+    "bn": "অপরাধমূলক; ফৌজদারি",
+    "ipa": "/ˈkrɪmɪnəl/",
+    "say": "KRIM-ih-nul",
+    "ex": {
+     "everyday": "Driving that fast near a school is criminal.",
+     "professional": "The company checks whether job applicants have a criminal record.",
+     "speaking": "I think selling fake medicine is a criminal act that deserves a long prison sentence.",
+     "writing": "A criminal record makes it extremely difficult for former prisoners to find work."
+    },
+    "syn": [
+     "illegal",
+     "unlawful"
+    ],
+    "ant": [
+     "legal",
+     "lawful"
+    ],
+    "col": [
+     "criminal record",
+     "criminal activity",
+     "criminal justice system",
+     "criminal offense",
+     "criminal law",
+     "criminal behavior"
+    ],
+    "grammar": "Adjective used mostly before a noun: criminal activity. After be, it can informally mean \"very wrong\".",
+    "mistakes": "Do not say \"crime record\" or \"crime activity\". Use the adjective: \"criminal record\", \"criminal activity\". (But \"crime rate\" and \"crime scene\" use the noun.)",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Learn the set phrase \"criminal record\" — the official list of a person's crimes.",
+    "formation": "Latin crimin- + -al → criminal (adjective). The same form is also a noun.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "criminalize",
+    "alt": [
+     "criminalise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make an activity illegal by passing a law against it.",
+    "bn": "(কোনো কাজকে) আইনত অপরাধ হিসেবে গণ্য করা",
+    "ipa": "/ˈkrɪmɪnəlaɪz/",
+    "say": "KRIM-ih-nuh-lyze",
+    "ex": {
+     "everyday": "The city has criminalized dumping trash in the river.",
+     "professional": "The new act criminalizes the sharing of customers' private data.",
+     "speaking": "I do not think begging should be criminalized, because poor people need help, not punishment.",
+     "writing": "Rather than criminalizing drug users, some countries offer them medical treatment."
+    },
+    "syn": [
+     "outlaw",
+     "ban",
+     "prohibit"
+    ],
+    "ant": [
+     "decriminalize",
+     "legalize"
+    ],
+    "col": [
+     "criminalize an activity",
+     "criminalize drug use",
+     "criminalize behavior",
+     "law criminalizing"
+    ],
+    "grammar": "Transitive verb: criminalize + noun or -ing form (criminalize begging).",
+    "mistakes": "Criminalize means to make a law against an activity. For one case in court, say \"The court punished him\", not \"The court criminalized him\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-ize = make: legalize = make legal; criminalize = make it a crime.",
+    "formation": "criminal (adjective) + -ize → criminalize (verb). British spelling: criminalise.",
+    "affixes": [
+     "-al",
+     "-ize"
+    ],
+    "forms": [
+     "criminalizes",
+     "criminalized",
+     "criminalizing"
+    ]
+   }
+  ]
+ }
+]

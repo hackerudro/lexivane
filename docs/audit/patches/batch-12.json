@@ -1,0 +1,133 @@
+{
+  "batch": "12",
+  "reviewed": [
+    "comfort",
+    "confident",
+    "decide",
+    "appreciate",
+    "apply",
+    "expect",
+    "prefer",
+    "flexible",
+    "adapt",
+    "solve",
+    "consequence",
+    "approach",
+    "available",
+    "aware",
+    "capable",
+    "categorize",
+    "complex",
+    "concentrate",
+    "consider",
+    "context",
+    "correspond",
+    "differ",
+    "exclude",
+    "include",
+    "generate",
+    "imply",
+    "initiate",
+    "integrate"
+  ],
+  "patches": [
+    {
+      "family": "aware",
+      "field": "usage.why",
+      "old": "\"Aware of\" means the fact has not yet reached people's attention. It is the usual expression in essays about health, the environment and social problems.",
+      "new": "\"Not aware of\" means the fact has not yet reached people's attention. \"Aware of\" is the usual expression in essays about health, the environment and social problems.",
+      "category": "definition",
+      "reason": "The note gives \"aware of\" the meaning of its negative; being aware means the fact HAS reached your attention."
+    },
+    {
+      "family": "comfort",
+      "word": "comfort",
+      "pos": "noun",
+      "field": "forms",
+      "old": "comforts; comforted; comforting",
+      "new": "comforts",
+      "category": "inflection",
+      "reason": "\"comforted\" and \"comforting\" are verb inflections; the only inflection of the noun is the plural \"comforts\"."
+    },
+    {
+      "family": "differ",
+      "word": "differentiate",
+      "pos": "verb",
+      "field": "formation",
+      "old": "different (adjective) + -iate → differentiate (verb).",
+      "new": "From Latin differentia (difference) + -ate (verb ending) → differentiate. In English it looks like different + -iate.",
+      "category": "etymology",
+      "reason": "\"-iate\" is not a suffix; the verb is built on Latin differentia with -ate, which is also what the affixes field (-ate) says."
+    },
+    {
+      "family": "available",
+      "field": "related:avail",
+      "old": "The old verb behind this family. It is rare and formal today (to no avail = without success). Do not say \"avail the offer\"; say \"use the offer\" or \"take the offer\".",
+      "new": "The old verb behind this family. It is rare and formal today; as a noun it survives in \"to no avail\" (= without success). Do not say \"avail the offer\"; say \"use the offer\" or \"take the offer\".",
+      "category": "pos",
+      "reason": "\"To no avail\" is given as an example of the verb, but \"avail\" is a noun in that phrase."
+    }
+  ],
+  "flags": [
+    {
+      "family": "comfort",
+      "word": "comfort",
+      "pos": "noun",
+      "field": "member",
+      "category": "pos",
+      "issue": "The noun entry also carries the verb (its grammar and formation notes mention it, and its forms listed verb inflections). The verb \"comfort\" (comforts, comforted, comforting; bn: সান্ত্বনা দেওয়া) has no member of its own. I would add a separate verb member rather than keep verb forms on the noun."
+    },
+    {
+      "family": "apply",
+      "field": "usage.target",
+      "category": "pos",
+      "issue": "The target \"applied\" is the past tense of the verb in \"I applied to three universities\", but the family also has an adjective member \"applied\" (applied science) with an unrelated sense. If the app links the target to a member by spelling, it will open the wrong entry; it should point to apply (verb)."
+    },
+    {
+      "family": "apply",
+      "word": "apply",
+      "pos": "verb",
+      "field": "memory",
+      "category": "other",
+      "issue": "The memory line names a real company (\"I applied TO Google FOR a job\"). If the no-real-organizations rule covers memory notes, replace it with a generic one, for example \"I applied TO a bank FOR a job.\""
+    },
+    {
+      "family": "expect",
+      "word": "expectation",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "grammar",
+      "issue": "The warned-against phrase \"fulfill the expectations up\" is not a mistake learners actually make and reads like a garbled blend with \"live up to\"; it may also make learners think \"fulfil expectations\" is wrong, which it is not. I would replace it with a real error such as \"live up the expectations\" (missing \"to\")."
+    },
+    {
+      "family": "adapt",
+      "word": "adapter",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "definition",
+      "issue": "The note says an adapter \"only makes two things fit\" and is different from a charger, but the entry's own collocation \"power adapter\" and its writing example (adapters thrown away with phone chargers) use the word for the power-supply unit. The definition and note should allow for that sense or the example should change."
+    },
+    {
+      "family": "consequence",
+      "word": "consequently",
+      "pos": "adverb",
+      "field": "col",
+      "category": "collocation",
+      "issue": "\"consequently lead to\" and \"consequently suffer\" are not established partnerships (the first is close to redundant), and \"consequently, ...\" is a punctuation pattern rather than a collocation. Only \"and consequently\" is a natural fixed pairing; I would cut the list down or replace the weak items with patterns such as \"and was consequently\"."
+    },
+    {
+      "family": "categorize",
+      "word": "category",
+      "pos": "noun",
+      "field": "member",
+      "category": "derivation",
+      "issue": "\"category\" is labelled role=derived, but it is the source word: categorize is formed from category + -ize, as the entry's own formation notes say. The role label (or the choice of base for the family) is the wrong way round."
+    },
+    {
+      "family": "integrate",
+      "field": "lookalike:disintegrate",
+      "category": "derivation",
+      "issue": "\"disintegrate\" is listed as a lookalike, but it is a direct derivative of the base (dis- + integrate), not merely a similar-looking word. The note itself is accurate; consider moving it to related words or making it a member."
+    }
+  ]
+}

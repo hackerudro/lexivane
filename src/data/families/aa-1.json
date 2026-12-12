@@ -1,0 +1,846 @@
+[
+ {
+  "id": "climate",
+  "base": "climate",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "science",
+   "essential"
+  ],
+  "topics": [
+   "environment",
+   "science",
+   "government"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Climate is the usual weather of a place over many years. Climatic describes things connected with climate. To acclimate (or acclimatize) is to get used to a new climate or a new situation.",
+  "root": {
+   "form": "klima",
+   "origin": "Greek",
+   "meaning": "slope, zone of the earth"
+  },
+  "usage": {
+   "basic": "The weather of the whole world is getting hotter, and this is a big problem.",
+   "improved": "Climate change is one of the most serious problems facing the world.",
+   "target": "Climate",
+   "why": "\"Weather\" is what happens today or this week. \"Climate\" is the usual pattern over many years, so it is the exact word for long-term changes to the planet.",
+   "avoid": "Do not use \"climate\" for one day or one week. \"The climate is nice today\" is wrong — say \"The weather is nice today\"."
+  },
+  "related": [
+   {
+    "word": "weather",
+    "note": "The sun, rain, wind and temperature at one time. Weather changes every day; climate changes over many years."
+   },
+   {
+    "word": "atmosphere",
+    "note": "The layer of gases around the earth. Also the feeling of a place (a friendly atmosphere)."
+   },
+   {
+    "word": "global warming",
+    "note": "The slow rise in the earth's temperature. It is one part of climate change."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "climax",
+    "note": "The most exciting or important point of a story or event. Its meaning has nothing to do with climate."
+   },
+   {
+    "word": "climb",
+    "note": "To go up something. It looks similar at the start but has a different origin and meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "climate",
+    "pos": "noun",
+    "role": "base",
+    "def": "The usual weather of a place over a long time; also the general feeling or situation in a place at a certain time.",
+    "bn": "জলবায়ু",
+    "ipa": "/ˈklaɪmət/",
+    "say": "KLY-mut",
+    "ex": {
+     "everyday": "I like the climate here because the winters are short and mild.",
+     "professional": "In the current economic climate, many companies are careful about hiring new staff.",
+     "speaking": "My country has a hot and humid climate, so I am used to heavy rain in the summer.",
+     "writing": "Climate change will affect poor farming communities far more than wealthy cities."
+    },
+    "syn": [
+     "weather conditions",
+     "environment"
+    ],
+    "ant": [],
+    "col": [
+     "climate change",
+     "a warm climate",
+     "a tropical climate",
+     "the economic climate",
+     "the political climate",
+     "climate crisis"
+    ],
+    "grammar": "Countable or uncountable noun. Use adjective + climate (a dry climate). It is often used before another noun: climate change, climate policy, climate scientist. \"Climate change\" has no article: Climate change is a threat.",
+    "mistakes": "Do not say \"the climate change is dangerous\". Say \"Climate change is dangerous\". Do not use climate for today's weather.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Weather is what you get today; CLIMATE is what you expect every year. Climate = a long TIME (both have \"im\").",
+    "formation": "Base noun, from a Greek word for a zone of the earth.",
+    "affixes": [],
+    "forms": [
+     "climates"
+    ]
+   },
+   {
+    "word": "climatic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with the climate of a place.",
+    "bn": "জলবায়ুগত",
+    "ipa": "/klaɪˈmætɪk/",
+    "say": "kly-MAT-ik",
+    "ex": {
+     "everyday": "The farmers say the climatic conditions were perfect for mangoes this year.",
+     "professional": "The report studies how climatic changes could affect our supply of raw cotton.",
+     "speaking": "I think climatic conditions shape people's lifestyle; for example, we eat lighter food in hot regions.",
+     "writing": "Extreme climatic events such as cyclones are becoming more frequent in coastal countries."
+    },
+    "syn": [
+     "weather-related",
+     "meteorological"
+    ],
+    "ant": [],
+    "col": [
+     "climatic conditions",
+     "climatic changes",
+     "climatic zones",
+     "climatic factors",
+     "extreme climatic events"
+    ],
+    "grammar": "Adjective. Almost always used before a noun (climatic conditions). It is formal and scientific; it is not used after \"be\".",
+    "mistakes": "Do not confuse \"climatic\" (about climate) with \"climactic\" (about a climax, the most exciting moment). \"A climactic scene\" is in a film; \"climatic conditions\" are about weather patterns.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "climatIC = scientIFIC. It is the science-report form of climate.",
+    "formation": "climate (noun) − e + -ic → climatic (adjective). The stress moves to the second syllable: kly-MAT-ik.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "acclimate",
+    "alt": [
+     "acclimatize",
+     "acclimatise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To slowly get used to a new climate, place or situation.",
+    "bn": "নতুন পরিবেশের সঙ্গে খাপ খাইয়ে নেওয়া",
+    "ipa": "/ˈækləmeɪt/",
+    "say": "AK-luh-mayt",
+    "ex": {
+     "everyday": "It took me two weeks to acclimate to the cold after I moved north.",
+     "professional": "New employees usually need a month to acclimate to our working culture.",
+     "speaking": "When I traveled to the mountains, I rested for a day so my body could acclimatize to the thin air.",
+     "writing": "International students often need time and support to acclimatize to a different academic system."
+    },
+    "syn": [
+     "adjust",
+     "adapt",
+     "get used to"
+    ],
+    "ant": [],
+    "col": [
+     "acclimate to the heat",
+     "acclimate to a new environment",
+     "acclimate quickly",
+     "fully acclimated",
+     "acclimatize to the altitude"
+    ],
+    "grammar": "Usually intransitive: acclimate TO something. Also acclimate yourself to something. American English uses both \"acclimate\" and \"acclimatize\"; British English prefers \"acclimatise / acclimatize\" (uh-KLY-muh-tyze).",
+    "mistakes": "Do not say \"acclimate with the weather\". Say \"acclimate to the weather\". In everyday speech \"get used to\" is more natural.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "You can see CLIMATE inside acCLIMATE: your body learns the new climate.",
+    "formation": "ac- (to, toward) + climate → acclimate (verb). The longer form adds -ize: acclimatize.",
+    "affixes": [
+     "ac-",
+     "-ize"
+    ],
+    "forms": [
+     "acclimates",
+     "acclimated",
+     "acclimating",
+     "acclimatizes",
+     "acclimatized",
+     "acclimatizing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "coast",
+  "base": "coast",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "environment",
+   "transportation",
+   "urbanization"
+  ],
+  "level": "A2",
+  "priority": 2,
+  "relation": "The coast is the land next to the sea. Coastal describes places and things near the coast. The coastline is the shape or line of the land where it meets the sea.",
+  "root": {
+   "form": "costa",
+   "origin": "Latin",
+   "meaning": "rib, side"
+  },
+  "usage": {
+   "basic": "Many people who live in places near the sea may lose their homes when the water rises.",
+   "improved": "Rising sea levels threaten millions of people living in coastal areas.",
+   "target": "coastal",
+   "why": "\"Coastal\" replaces the long phrase \"places near the sea\" with one exact adjective. It is the standard word in geography and environmental writing.",
+   "avoid": "Do not use \"coast\" for the edge of a river or lake — say \"bank\" (river) or \"shore\" (lake). For the sandy place where you relax, say \"beach\", not \"coast\"."
+  },
+  "related": [
+   {
+    "word": "shore",
+    "note": "The land along the edge of a sea or lake, seen from the water or close to it. Coast is the larger area on a map."
+   },
+   {
+    "word": "beach",
+    "note": "An area of sand or small stones beside the sea where people walk and swim."
+   },
+   {
+    "word": "bank",
+    "note": "The land along the side of a river. Say riverbank, not river coast."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "cost",
+    "note": "The money you pay for something. One letter different, and the sound is different too: cost has a short vowel."
+   },
+   {
+    "word": "coaster",
+    "note": "A small mat under a glass, or a roller coaster ride. It comes from the verb \"coast\" (to move smoothly), not from the seaside meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "coast",
+    "pos": "noun",
+    "role": "base",
+    "def": "The land beside or near the sea.",
+    "bn": "উপকূল",
+    "ipa": "/koʊst/",
+    "say": "KOHST",
+    "ex": {
+     "everyday": "We spent the weekend in a small town on the coast.",
+     "professional": "The company ships its products from a port on the east coast.",
+     "speaking": "My favorite holiday was a trip to the coast, where we watched the sunrise over the sea.",
+     "writing": "Cities built along the coast are especially exposed to storms and rising sea levels."
+    },
+    "syn": [
+     "shore",
+     "seaside",
+     "seashore"
+    ],
+    "ant": [
+     "interior",
+     "inland"
+    ],
+    "col": [
+     "on the coast",
+     "off the coast",
+     "along the coast",
+     "the east coast",
+     "from coast to coast",
+     "a rocky coast"
+    ],
+    "grammar": "Countable noun, usually with \"the\". Prepositions: a town ON the coast; an island OFF the coast (in the sea near the land); drive ALONG the coast. There is also a verb \"coast\": to keep moving without using power (The bike coasted down the hill).",
+    "mistakes": "Do not say \"in the coast\". Say \"on the coast\". \"Off the coast\" means in the sea, not on the land.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "The COAST is where you get the MOST sea view — coast and most have the same sound.",
+    "formation": "Base noun. From Latin costa, \"side\": the coast is the side of the land.",
+    "affixes": [],
+    "forms": [
+     "coasts"
+    ]
+   },
+   {
+    "word": "coastal",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "On or near the coast.",
+    "bn": "উপকূলীয়",
+    "ipa": "/ˈkoʊstəl/",
+    "say": "KOHS-tul",
+    "ex": {
+     "everyday": "My uncle lives in a coastal village and catches fish for a living.",
+     "professional": "Our hotel group is planning two new resorts in coastal towns.",
+     "speaking": "I grew up in a coastal district, so cyclone warnings were a normal part of my childhood.",
+     "writing": "Governments should invest in stronger sea walls to protect coastal communities from flooding."
+    },
+    "syn": [
+     "seaside",
+     "shoreline"
+    ],
+    "ant": [
+     "inland"
+    ],
+    "col": [
+     "coastal areas",
+     "coastal regions",
+     "coastal communities",
+     "coastal erosion",
+     "coastal towns",
+     "coastal waters"
+    ],
+    "grammar": "Adjective used only before a noun: coastal areas. Do not say \"the area is coastal\"; say \"the area is on the coast\".",
+    "mistakes": "Spelling: coast + al = coastal, not \"coastel\". Do not say \"coast areas\"; use the adjective: \"coastal areas\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Add -al to make the adjective, like nation → national, coast → coastal.",
+    "formation": "coast (noun) + -al → coastal (adjective).",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "coastline",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The line or shape of the land along the edge of the sea, especially as seen on a map or from far away.",
+    "bn": "উপকূলরেখা",
+    "ipa": "/ˈkoʊstlaɪn/",
+    "say": "KOHST-lyne",
+    "ex": {
+     "everyday": "From the plane window we could see the whole coastline.",
+     "professional": "The survey team mapped fifty kilometers of coastline for the new port project.",
+     "speaking": "My country has a long coastline, and one of its beaches is among the longest in the world.",
+     "writing": "Mangrove forests protect the coastline by reducing the force of waves during storms."
+    },
+    "syn": [
+     "shoreline",
+     "seaboard"
+    ],
+    "ant": [],
+    "col": [
+     "a long coastline",
+     "a rocky coastline",
+     "along the coastline",
+     "protect the coastline",
+     "miles of coastline"
+    ],
+    "grammar": "Countable or uncountable noun. It is one word. Use it for length and shape: a 700-kilometer coastline, a beautiful stretch of coastline.",
+    "mistakes": "Do not write \"coast line\" as two words. Use \"coast\" for the area where people live and \"coastline\" for its line or shape.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "coast + line: imagine drawing a LINE on the map where the land ends.",
+    "formation": "Compound noun: coast + line → coastline.",
+    "affixes": [],
+    "forms": [
+     "coastlines"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "desert",
+  "base": "desert",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "environment",
+   "science"
+  ],
+  "level": "A2",
+  "priority": 2,
+  "relation": "A desert is a large, very dry area of land. Desertification is the process by which good land slowly becomes desert. Deserted describes a place with no people in it; it comes from the verb desert (to leave a place or person), which is spelled the same but stressed differently.",
+  "root": {
+   "form": "deserere",
+   "origin": "Latin",
+   "meaning": "to leave, to abandon"
+  },
+  "usage": {
+   "basic": "In some dry countries, good farm land is slowly turning into dry, useless land.",
+   "improved": "In some dry countries, desertification is destroying valuable farmland.",
+   "target": "desertification",
+   "why": "\"Desertification\" names the whole process in one academic word. It shows you know the precise environmental term, which examiners notice in Task 2 essays.",
+   "avoid": "Do not write \"desert\" when you mean the sweet food after a meal — that is \"dessert\" with double s. Do not use \"deserted\" for a place that is only quiet; it means there is nobody there at all."
+  },
+  "related": [
+   {
+    "word": "drought",
+    "note": "A long time with little or no rain. A drought is temporary; a desert is permanent."
+   },
+   {
+    "word": "arid",
+    "note": "A formal adjective for land or a climate that is very dry: arid regions."
+   },
+   {
+    "word": "abandon",
+    "note": "To leave a person, place or thing and not return. A more common word for the verb desert."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "dessert",
+    "note": "Sweet food eaten at the end of a meal (dih-ZURT). Two s letters: remember \"Strawberry Shortcake\" or \"so sweet\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "desert",
+    "pos": "noun",
+    "role": "base",
+    "def": "A large area of very dry land with little rain and few plants.",
+    "bn": "মরুভূমি",
+    "ipa": "/ˈdezərt/",
+    "say": "DEZ-urt",
+    "ex": {
+     "everyday": "It is very hot in the desert during the day but cold at night.",
+     "professional": "The company is building a huge solar farm in the desert.",
+     "speaking": "I have never visited a desert, but I would love to ride a camel across the sand one day.",
+     "writing": "As the planet becomes warmer, deserts are expected to spread into areas that are now used for farming."
+    },
+    "syn": [
+     "wasteland",
+     "dry land"
+    ],
+    "ant": [
+     "oasis"
+    ],
+    "col": [
+     "the Sahara Desert",
+     "in the desert",
+     "desert sand",
+     "desert climate",
+     "a desert island",
+     "cross the desert"
+    ],
+    "grammar": "Countable noun: a desert, the desert. Used before nouns: desert plants, desert regions. The verb \"desert\" (dih-ZURT) means to leave someone or something: He deserted his family. Same spelling, different stress.",
+    "mistakes": "Do not write \"dessert\" for the dry place. One s = sand (desert); two s = sweets (dessert). The noun is stressed on the first syllable: DEZ-urt.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "DESERT has one S, like Sand and Sahara. DESSERT has two, because you always want a second serving.",
+    "formation": "Base noun, from a Latin word meaning \"a place that has been left empty\".",
+    "affixes": [],
+    "forms": [
+     "deserts"
+    ]
+   },
+   {
+    "word": "desertification",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The process by which land that was good for plants becomes dry and turns into desert.",
+    "bn": "মরুকরণ",
+    "ipa": "/dɪˌzɜːrtɪfɪˈkeɪʃən/",
+    "say": "dih-zur-tih-fih-KAY-shun",
+    "ex": {
+     "everyday": "The documentary showed how desertification forced a whole village to move.",
+     "professional": "Our organization funds tree-planting projects that slow desertification in dry regions.",
+     "speaking": "I read that desertification is a serious problem in parts of Africa, where the soil is losing its water.",
+     "writing": "Overgrazing and the cutting of trees are two major causes of desertification."
+    },
+    "syn": [
+     "land degradation"
+    ],
+    "ant": [],
+    "col": [
+     "combat desertification",
+     "the spread of desertification",
+     "causes of desertification",
+     "prevent desertification",
+     "the threat of desertification"
+    ],
+    "grammar": "Uncountable noun, no plural and usually no article: Desertification is increasing. It is a formal, scientific word.",
+    "mistakes": "Do not say \"a desertification\". It is uncountable. Use it only for land becoming desert, not for a place becoming empty of people.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Break it up: desert + ify (make) + cation (process) = the process of making a desert.",
+    "formation": "desert (noun) + -ify (to make) + -ation (process) → desertification.",
+    "affixes": [
+     "-ify",
+     "-ation"
+    ],
+    "forms": []
+   },
+   {
+    "word": "deserted",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Empty, with no people there; or left alone by someone.",
+    "bn": "জনশূন্য",
+    "ipa": "/dɪˈzɜːrtɪd/",
+    "say": "dih-ZUR-tid",
+    "ex": {
+     "everyday": "The streets were completely deserted at five in the morning.",
+     "professional": "After the factory closed, the industrial area was left deserted for years.",
+     "speaking": "During the long holiday, my city feels almost deserted because everyone goes back to their village.",
+     "writing": "When young people move to cities, many rural villages become deserted and their schools close."
+    },
+    "syn": [
+     "empty",
+     "abandoned",
+     "uninhabited"
+    ],
+    "ant": [
+     "crowded",
+     "busy"
+    ],
+    "col": [
+     "deserted streets",
+     "a deserted beach",
+     "a deserted village",
+     "completely deserted",
+     "almost deserted"
+    ],
+    "grammar": "Adjective, before a noun (a deserted road) or after be (The station was deserted). It comes from the verb desert (to leave). It is not a gradable adjective: say \"completely deserted\", not \"very deserted\".",
+    "mistakes": "\"Deserted\" does not mean \"like a desert\" or \"dry\". A deserted street is a street with no people. Stress the second syllable: dih-ZUR-tid.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Everyone has deserted (left) the place, so the place is deserted (empty).",
+    "formation": "desert (verb: to leave) + -ed → deserted (adjective).",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "emit",
+  "base": "emit",
+  "lists": [
+   "oxford5000",
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "environment",
+   "science",
+   "transportation",
+   "technology"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Emit is the action of sending out gas, light, heat or sound. An emission is the gas (or other thing) that is sent out, or the act of sending it out. An emitter is a country, company or machine that emits something.",
+  "root": {
+   "form": "e- + mittere",
+   "origin": "Latin",
+   "meaning": "to send out"
+  },
+  "usage": {
+   "basic": "Cars and factories put a lot of bad gases into the air.",
+   "improved": "Cars and factories are responsible for a large share of carbon emissions.",
+   "target": "emissions",
+   "why": "\"Emissions\" is the exact environmental word for gases sent into the air. \"Bad gases\" sounds childish in an essay; \"carbon emissions\" sounds informed.",
+   "avoid": "Do not use \"emit\" for people speaking or giving things. \"He emitted his opinion\" is wrong — say \"He gave his opinion\". Emit is for gas, light, heat, smell, sound or signals."
+  },
+  "related": [
+   {
+    "word": "release",
+    "note": "To let something out. More general than emit: release gas, release a film, release a prisoner."
+   },
+   {
+    "word": "discharge",
+    "note": "To send out liquid or waste, especially into water: The factory discharges waste into the river."
+   },
+   {
+    "word": "give off",
+    "note": "An everyday phrasal verb with the same meaning: The fire gives off a lot of heat."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "omit",
+    "note": "To leave something out: omit a name from the list. Emit = send out; omit = leave out."
+   },
+   {
+    "word": "admit",
+    "note": "To agree that something is true, or to allow someone to enter. Same Latin root but a different family."
+   }
+  ],
+  "members": [
+   {
+    "word": "emit",
+    "pos": "verb",
+    "role": "base",
+    "def": "To send out gas, light, heat, sound or a smell.",
+    "bn": "নির্গত করা",
+    "ipa": "/iˈmɪt/",
+    "say": "ih-MIT",
+    "ex": {
+     "everyday": "My old motorbike emits a lot of black smoke.",
+     "professional": "The new engines emit thirty percent less carbon dioxide than the previous model.",
+     "speaking": "I prefer the metro because trains emit far less pollution than thousands of private cars.",
+     "writing": "Factories that emit harmful gases should be required to pay for the damage they cause."
+    },
+    "syn": [
+     "release",
+     "give off",
+     "discharge"
+    ],
+    "ant": [
+     "absorb"
+    ],
+    "col": [
+     "emit carbon dioxide",
+     "emit greenhouse gases",
+     "emit light",
+     "emit heat",
+     "emit a sound",
+     "emit radiation"
+    ],
+    "grammar": "Transitive verb: emit + noun (emit smoke). Double the t before endings: emitted, emitting. Often passive: Gases are emitted by vehicles.",
+    "mistakes": "Spelling: \"emitted\" and \"emitting\" have double t. Do not write \"emited\". Do not say \"emit out\"; \"emit\" already means \"send out\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "E = exit, MIT = send (as in transMIT). To emit is to send something out through the exit.",
+    "formation": "From Latin e- (out) + mittere (to send). The same root gives transmit, submit and admit.",
+    "affixes": [
+     "e-"
+    ],
+    "forms": [
+     "emits",
+     "emitted",
+     "emitting"
+    ]
+   },
+   {
+    "word": "emission",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Gas or other matter that is sent out into the air; also the act of sending it out.",
+    "bn": "নির্গমন",
+    "ipa": "/iˈmɪʃən/",
+    "say": "ih-MISH-un",
+    "ex": {
+     "everyday": "Electric cars produce no emissions while you are driving them.",
+     "professional": "Our factory has cut its emissions by a quarter since it installed new filters.",
+     "speaking": "I think the best way to lower emissions in my city is to improve the bus service.",
+     "writing": "Reducing carbon emissions requires cooperation between governments, businesses and individuals."
+    },
+    "syn": [
+     "discharge",
+     "release",
+     "output"
+    ],
+    "ant": [
+     "absorption"
+    ],
+    "col": [
+     "carbon emissions",
+     "greenhouse gas emissions",
+     "reduce emissions",
+     "cut emissions",
+     "emission levels",
+     "vehicle emissions"
+    ],
+    "grammar": "Countable or uncountable noun; usually plural when it means gases: carbon emissions. Pattern: emissions OF carbon dioxide; emissions FROM cars. Before a noun use the singular or plural: emission standards / emissions targets.",
+    "mistakes": "Spelling: one m and double s — emission, not \"emmision\". Say \"reduce / cut emissions\", not \"decrease down emissions\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "emit → emission, like permit → permission and admit → admission. The t changes to ss.",
+    "formation": "emit (verb) → emiss- + -ion → emission (noun). The t changes to ss.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "emissions"
+    ]
+   },
+   {
+    "word": "emitter",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A country, company or machine that sends gas, light or heat into the air.",
+    "bn": "নিঃসরণকারী",
+    "ipa": "/iˈmɪtər/",
+    "say": "ih-MIT-ur",
+    "ex": {
+     "everyday": "The news said that power stations are the biggest emitters of smoke in our region.",
+     "professional": "As a major emitter, the steel industry is under pressure to adopt cleaner technology.",
+     "speaking": "I believe the largest emitters should pay more, because small countries did not create this problem.",
+     "writing": "The world's largest emitters of greenhouse gases have a moral duty to support vulnerable nations."
+    },
+    "syn": [
+     "polluter",
+     "source"
+    ],
+    "ant": [],
+    "col": [
+     "the largest emitters",
+     "a major emitter",
+     "a carbon emitter",
+     "emitters of greenhouse gases",
+     "heavy emitters"
+    ],
+    "grammar": "Countable noun. Pattern: an emitter OF something (an emitter of carbon dioxide). Mostly used in news and reports about climate.",
+    "mistakes": "Double t: emitter, not \"emiter\". Use it for countries, industries and machines, not usually for one person.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-er is the doer: teacher teaches, emitter emits.",
+    "formation": "emit (verb) + t + -er (the one that does it) → emitter. The t is doubled.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "emitters"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erode",
+  "base": "erode",
+  "lists": [
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "environment",
+   "science",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Erode is the action: water, wind or time slowly wears something away. Erosion is the process or the result. Both words are also used for things you cannot touch, such as trust, rights or savings.",
+  "root": {
+   "form": "e- + rodere",
+   "origin": "Latin",
+   "meaning": "to eat away, to chew off"
+  },
+  "usage": {
+   "basic": "Every year the river slowly takes away more land from the village.",
+   "improved": "Every year the river erodes more land from the village.",
+   "target": "erodes",
+   "why": "\"Erodes\" tells us the land is being worn away little by little by a natural force. \"Takes away\" does not show that slow, steady process.",
+   "avoid": "Do not use \"erode\" for sudden destruction. An earthquake or bomb destroys a building; it does not erode it. Erode always means slowly, bit by bit."
+  },
+  "related": [
+   {
+    "word": "wear away",
+    "note": "An everyday phrasal verb with the same meaning: The steps have worn away over the years."
+   },
+   {
+    "word": "corrode",
+    "note": "To be slowly destroyed by a chemical action, especially metal by rust. Rock erodes; iron corrodes."
+   },
+   {
+    "word": "undermine",
+    "note": "To make something weaker little by little, especially confidence or authority."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "explode",
+    "note": "To burst suddenly with a loud noise. Similar ending, opposite speed: erosion is slow, an explosion is sudden."
+   }
+  ],
+  "members": [
+   {
+    "word": "erode",
+    "pos": "verb",
+    "role": "base",
+    "def": "To slowly wear something away or make it weaker, little by little.",
+    "bn": "ধীরে ধীরে ক্ষয় করা",
+    "ipa": "/ɪˈroʊd/",
+    "say": "ih-ROHD",
+    "ex": {
+     "everyday": "The sea has eroded the cliff, and the path is no longer safe.",
+     "professional": "Rising costs are eroding our profit margins this year.",
+     "speaking": "In my district the river erodes its banks every monsoon, and many families lose their land.",
+     "writing": "Repeated scandals erode public trust in government institutions."
+    },
+    "syn": [
+     "wear away",
+     "wear down",
+     "weaken"
+    ],
+    "ant": [
+     "build up",
+     "strengthen"
+    ],
+    "col": [
+     "erode the soil",
+     "erode the coastline",
+     "erode trust",
+     "erode confidence",
+     "slowly erode",
+     "be eroded by"
+    ],
+    "grammar": "Transitive or intransitive: The river erodes the bank / The bank is eroding. Often passive: The rocks were eroded by wind. Also \"erode away\".",
+    "mistakes": "Do not use it for quick damage. Say \"The flood destroyed the bridge\", but \"Over many years the river eroded the bank\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A RODEnt (a rat or mouse) chews things away bit by bit. eRODE has the same root: to eat away slowly.",
+    "formation": "From Latin e- (away) + rodere (to chew). The same root gives \"rodent\".",
+    "affixes": [
+     "e-"
+    ],
+    "forms": [
+     "erodes",
+     "eroded",
+     "eroding"
+    ]
+   },
+   {
+    "word": "erosion",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The slow wearing away of land by water or wind; also a slow loss of something good.",
+    "bn": "ক্ষয়",
+    "ipa": "/ɪˈroʊʒən/",
+    "say": "ih-ROH-zhun",
+    "ex": {
+     "everyday": "River erosion took away my grandfather's rice field many years ago.",
+     "professional": "The gradual erosion of customer loyalty is a warning sign for the brand.",
+     "speaking": "Riverbank erosion is a huge issue in my country, and it pushes many rural families into the cities.",
+     "writing": "Planting trees on hillsides is an effective way to prevent soil erosion."
+    },
+    "syn": [
+     "wearing away",
+     "decline",
+     "weakening"
+    ],
+    "ant": [
+     "growth",
+     "strengthening"
+    ],
+    "col": [
+     "soil erosion",
+     "coastal erosion",
+     "river erosion",
+     "prevent erosion",
+     "the erosion of trust",
+     "gradual erosion"
+    ],
+    "grammar": "Uncountable noun. Pattern: the erosion OF something (the erosion of the coastline, the erosion of rights). Often has a noun before it: soil erosion.",
+    "mistakes": "Do not say \"an erosion\" or \"erosions\" for land. Spelling: erode → erosion (d changes to s), not \"erodion\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "erode → erosion, like explode → explosion and decide → decision: d becomes s.",
+    "formation": "erode (verb) → eros- + -ion → erosion (noun). The d changes to s.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

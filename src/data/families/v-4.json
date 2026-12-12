@@ -1,0 +1,634 @@
+[
+  {
+    "id": "number",
+    "base": "number",
+    "lists": ["essential", "oxford3000", "everyday", "ielts", "science"],
+    "topics": ["science", "education", "economy"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "A number is a word or sign that shows an amount, or the amount itself. Numerous means \"many\". Numerical describes something expressed in numbers. Outnumber is the action of being more in number than another group. Innumerable means too many to count. All of them grow from the Latin root numer-.",
+    "root": { "form": "numerus", "origin": "Latin", "meaning": "a number, a quantity" },
+    "usage": {
+      "basic": "The new airport has many, many good points for the local economy.",
+      "improved": "The new airport has numerous advantages for the local economy.",
+      "target": "numerous",
+      "why": "\"Numerous\" is a formal, single-word way to say \"many\". It lifts the level of an essay and avoids repeating \"many\" and \"a lot of\".",
+      "avoid": "Do not use \"numerous\" in relaxed conversation; \"I have numerous friends\" sounds like a report. Say \"lots of friends\". And never use it with uncountable nouns: not \"numerous information\" or \"numerous traffic\"."
+    },
+    "related": [
+      { "word": "figure", "note": "A number in official information: sales figures, unemployment figures. Also one written digit." },
+      { "word": "amount", "note": "Used with uncountable nouns: a large amount of water. Use \"number\" with countable nouns: a large number of bottles." },
+      { "word": "digit", "note": "Any single sign from 0 to 9. The number 250 has three digits." },
+      { "word": "numeracy", "note": "The basic ability to work with numbers, like literacy for reading. A formal education word from the same root." }
+    ],
+    "lookalikes": [
+      { "word": "numb", "note": "Unable to feel anything: my fingers were numb with cold. The b is silent (NUM). \"Number\" can also be the comparative of numb, pronounced NUM-er, but this is rare." }
+    ],
+    "members": [
+      {
+        "word": "number",
+        "pos": "noun",
+        "role": "base",
+        "def": "A word or sign such as 3 or 50 that shows an amount; also how many people or things there are.",
+        "bn": "সংখ্যা",
+        "ipa": "/ˈnʌmbər/",
+        "say": "NUM-ber",
+        "ex": {
+          "everyday": "Can you give me your phone number?",
+          "professional": "The number of complaints has fallen by half since January.",
+          "speaking": "A large number of my classmates want to study abroad after graduation.",
+          "writing": "The number of people living in cities is expected to rise sharply over the next thirty years."
+        },
+        "syn": ["figure", "quantity", "total"],
+        "ant": [],
+        "col": ["the number of", "a number of", "a large number of", "a growing number of", "phone number", "in large numbers"],
+        "grammar": "Countable noun. Two key patterns: THE number of + plural noun + SINGULAR verb (The number of cars IS rising). A number of + plural noun + PLURAL verb (A number of cars ARE parked outside; = several). Also a verb: \"The crowd numbered 5,000\"; \"Number the pages.\"",
+        "mistakes": "Do not say \"the number of cars are increasing\"; say \"the number of cars is increasing\". Do not use number with uncountable nouns: not \"a number of money\" but \"an amount of money\". Say \"a large number\", not \"a big number of\" in formal writing.",
+        "cefr": "A1",
+        "freq": "high",
+        "memory": "THE number = one figure → singular verb. A number = several things → plural verb.",
+        "formation": "From Latin numerus through French nombre. The b was added in French; the other family words keep the Latin form numer-.",
+        "affixes": [],
+        "forms": ["numbers"]
+      },
+      {
+        "word": "numerous",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Many; existing in large numbers.",
+        "bn": "অসংখ্য, বহু",
+        "ipa": "/ˈnuːmərəs/",
+        "say": "NOO-muh-rus",
+        "ex": {
+          "everyday": "I have called the office on numerous occasions, but nobody answers.",
+          "professional": "We have received numerous requests for a mobile version of the software.",
+          "speaking": "There are numerous reasons why I chose this university, but the main one is its location.",
+          "writing": "Numerous studies have shown that regular exercise improves mental health."
+        },
+        "syn": ["many", "several", "countless"],
+        "ant": ["few"],
+        "col": ["numerous studies", "numerous occasions", "numerous examples", "numerous benefits", "numerous attempts", "too numerous to mention"],
+        "grammar": "Adjective. Used before PLURAL countable nouns (numerous problems). Formal. After be it means \"large in number\": \"The advantages are numerous.\"",
+        "mistakes": "Do not use it with uncountable nouns: not \"numerous research\" or \"numerous advice\". Say \"numerous studies\", \"a great deal of research\". Do not say \"numerous of people\"; say \"numerous people\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "NUMERous = large in NUMber. \"Numerous studies have shown ...\" is a ready-made essay opening.",
+        "formation": "Latin numer- (number) + -ous (full of) → numerous: full of number, so \"many\".",
+        "affixes": ["-ous"],
+        "forms": []
+      },
+      {
+        "word": "numerical",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Related to numbers, or shown in numbers.",
+        "bn": "সংখ্যাগত, সাংখ্যিক",
+        "ipa": "/nuːˈmerɪkəl/",
+        "say": "noo-MER-ih-kul",
+        "ex": {
+          "everyday": "The files are in numerical order, so number 20 comes after number 19.",
+          "professional": "The role requires strong numerical skills and attention to detail.",
+          "speaking": "I am better at numerical subjects like accounting than at subjects that need a lot of writing.",
+          "writing": "Numerical data alone cannot explain why people behave as they do."
+        },
+        "syn": ["numeric", "mathematical", "statistical"],
+        "ant": ["verbal", "alphabetical"],
+        "col": ["numerical order", "numerical data", "numerical value", "numerical skills", "numerical analysis", "numerical advantage"],
+        "grammar": "Adjective, only before a noun. \"Numeric\" is a shorter form used mainly in computing (a numeric keypad).",
+        "mistakes": "Do not confuse numerical (about numbers) with numerous (many). \"Numerical problems\" are problems with numbers in them; \"numerous problems\" are many problems.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Alphabetical order: A, B, C. NUMERICAL order: 1, 2, 3.",
+        "formation": "Latin numer- (number) + -ical (adjective ending) → numerical.",
+        "affixes": ["-ical"],
+        "forms": []
+      },
+      {
+        "word": "outnumber",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To be more in number than another group.",
+        "bn": "সংখ্যায় ছাড়িয়ে যাওয়া",
+        "ipa": "/ˌaʊtˈnʌmbər/",
+        "say": "owt-NUM-ber",
+        "ex": {
+          "everyday": "In my family, the girls outnumber the boys three to one.",
+          "professional": "Online orders now outnumber orders placed in our shops.",
+          "speaking": "In my class, science students far outnumber arts students.",
+          "writing": "In several countries, people over sixty will soon outnumber children under fifteen."
+        },
+        "syn": ["exceed", "be more than"],
+        "ant": [],
+        "col": ["far outnumber", "greatly outnumber", "outnumber someone two to one", "be heavily outnumbered", "outnumbered by"],
+        "grammar": "Transitive verb: A outnumbers B. Often passive: \"We were outnumbered.\" Ratios follow with \"by\" or directly: outnumber men (by) two to one.",
+        "mistakes": "Do not add \"than\": not \"Women outnumber than men\". Say \"Women outnumber men\". Do not say \"more outnumber\"; use \"far outnumber\" or \"greatly outnumber\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "OUT- = more than: outnumber (more in number), outlive (live longer), outperform (perform better).",
+        "formation": "out- (more than, beyond) + number → outnumber.",
+        "affixes": ["out-"],
+        "forms": ["outnumbers", "outnumbered", "outnumbering"]
+      },
+      {
+        "word": "innumerable",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Too many to be counted; very, very many.",
+        "bn": "অগণিত, অসংখ্য",
+        "ipa": "/ɪˈnuːmərəbəl/",
+        "say": "ih-NOO-mer-uh-bul",
+        "ex": {
+          "everyday": "On a clear night in the village you can see innumerable stars.",
+          "professional": "The new system has saved us innumerable hours of manual work.",
+          "speaking": "My mother has helped me in innumerable ways, and I can never repay her.",
+          "writing": "The internet has created innumerable opportunities for small businesses to reach global markets."
+        },
+        "syn": ["countless", "numerous", "endless"],
+        "ant": ["few", "limited"],
+        "col": ["innumerable times", "innumerable examples", "innumerable ways", "innumerable problems", "innumerable benefits"],
+        "grammar": "Adjective, before plural countable nouns. Formal and quite strong. The prefix in- means \"not\" (not able to be numbered), but the word is not an opposite of numerous; it is a stronger form of it.",
+        "mistakes": "Do not confuse it with \"innumerate\" (unable to do basic math). Do not use it for small quantities or with uncountable nouns. \"Countless\" means the same and is more common in speech.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "IN (not) + NUMER (number) + ABLE (can) = cannot be numbered = too many to count.",
+        "formation": "in- (not) + numer- (number) + -able (can be) → innumerable.",
+        "affixes": ["in-", "-able"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "space",
+    "base": "space",
+    "lists": ["essential", "oxford3000", "everyday", "ielts", "science"],
+    "topics": ["urbanization", "science", "environment"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Space is an empty area that can be used, or the area beyond the Earth. Spacious describes a place that has a lot of space. Spatial is a technical adjective for anything connected with space, position and size.",
+    "root": { "form": "spatium", "origin": "Latin", "meaning": "room, area, distance" },
+    "usage": {
+      "basic": "Their new flat is big and has a lot of room inside.",
+      "improved": "Their new flat is spacious.",
+      "target": "spacious",
+      "why": "\"Spacious\" says \"large and with plenty of room\" in one positive word. It is the natural adjective for homes, rooms, offices and cars.",
+      "avoid": "Do not use \"spacious\" for outdoor areas, objects or abstract things: \"a spacious field\", \"a spacious problem\" and \"a spacious table\" are wrong. Say \"a large field\", \"a big table\". Spacious is for places you can be inside."
+    },
+    "related": [
+      { "word": "room", "note": "As an uncountable noun, \"room\" means enough space for something: Is there room for me? Slightly more informal than space." },
+      { "word": "area", "note": "A part of a place or a measured surface: a play area; an area of 50 square meters." },
+      { "word": "gap", "note": "A small empty space between two things." }
+    ],
+    "lookalikes": [
+      { "word": "special", "note": "Not ordinary; better or different. Learners often confuse \"special\" with \"spatial\" because they sound close: SPESH-ul and SPAY-shul." },
+      { "word": "spice", "note": "A powder or seed that gives flavor to food. One letter different from space." }
+    ],
+    "members": [
+      {
+        "word": "space",
+        "pos": "noun",
+        "role": "base",
+        "def": "An empty area that is available to use; also the area beyond the Earth where the stars and planets are.",
+        "bn": "জায়গা, স্থান; মহাকাশ",
+        "ipa": "/speɪs/",
+        "say": "SPAYS",
+        "ex": {
+          "everyday": "There is not enough space in my room for a second bed.",
+          "professional": "We need more storage space on the company server.",
+          "speaking": "What I like about my neighborhood is that it has a lot of green space.",
+          "writing": "Cities should protect public spaces such as parks, because they improve residents' quality of life."
+        },
+        "syn": ["room", "area", "capacity"],
+        "ant": [],
+        "col": ["green space", "public space", "living space", "parking space", "storage space", "outer space", "space for"],
+        "grammar": "Uncountable when it means room in general (enough space) and when it means the universe (travel in space — no article). Countable for a particular area (a parking space, open spaces). Pattern: space FOR something. Also a verb: \"Space the chairs evenly.\"",
+        "mistakes": "Do not say \"in the space\" for the universe; say \"in space\": \"The first man in space\". Do not say \"a place for my books\" when you mean room; say \"space for my books\". \"Place\" is a particular location; \"space\" is empty room.",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "The SPACE bar on your keyboard makes an empty area between words. Space = empty area.",
+        "formation": "From Latin spatium (room, distance) through Old French espace.",
+        "affixes": [],
+        "forms": ["spaces"]
+      },
+      {
+        "word": "spacious",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Large inside, with plenty of room to move around.",
+        "bn": "প্রশস্ত, খোলামেলা",
+        "ipa": "/ˈspeɪʃəs/",
+        "say": "SPAY-shus",
+        "ex": {
+          "everyday": "The kitchen is spacious enough for a dining table.",
+          "professional": "Our new office is far more spacious than the old one.",
+          "speaking": "My dream home would be a spacious flat with a big balcony.",
+          "writing": "Spacious, well-lit classrooms help students to concentrate for longer."
+        },
+        "syn": ["roomy", "large", "generous"],
+        "ant": ["cramped", "small", "narrow"],
+        "col": ["spacious room", "spacious apartment", "spacious living room", "spacious interior", "light and spacious"],
+        "grammar": "Adjective. Before a noun (a spacious hall) or after be (The car is spacious). A positive word used for rooms, buildings and vehicles.",
+        "mistakes": "Spelling: the c of space stays and takes -ious: spacious, not \"spaceous\" or \"spatious\". Do not use it for people or open land.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Property adverts love it: \"a light and SPACIOUS two-bedroom flat\".",
+        "formation": "space − e + -ious (full of) → spacious: full of space.",
+        "affixes": ["-ious"],
+        "forms": []
+      },
+      {
+        "word": "spatial",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with space and with the position, size and shape of things in it.",
+        "bn": "স্থানিক, স্থান-সংক্রান্ত",
+        "ipa": "/ˈspeɪʃəl/",
+        "say": "SPAY-shul",
+        "ex": {
+          "everyday": "Jigsaw puzzles are good for a child's spatial skills.",
+          "professional": "The map shows the spatial distribution of our customers across the region.",
+          "speaking": "I have poor spatial awareness, so parking a car is really hard for me.",
+          "writing": "Urban planners study the spatial patterns of poverty in order to place services where they are needed."
+        },
+        "syn": ["physical", "geographical"],
+        "ant": ["temporal"],
+        "col": ["spatial awareness", "spatial skills", "spatial distribution", "spatial patterns", "spatial planning", "spatial data"],
+        "grammar": "Adjective, only before a noun. A technical word used in geography, planning, psychology and design. It never means \"having a lot of space\".",
+        "mistakes": "Do not confuse it with \"spacious\" (roomy) or \"special\". Spelling: here the c of space changes to t: spaTial (following the Latin spatium).",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "spaCious = lots of spaCe (a compliment). spaTial = abouT space (a science word).",
+        "formation": "Latin spatium (space) + -al (adjective ending) → spatial. This is why it is spelled with t, not c.",
+        "affixes": ["-ial"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "speed",
+    "base": "speed",
+    "lists": ["essential", "oxford3000", "everyday", "ielts", "technology"],
+    "topics": ["transportation", "technology", "crime"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Speed (noun) is how fast something moves or happens. Speed (verb) is the action of moving fast or, with \"up\", of making something go faster. Speedy describes something that happens quickly, without delay.",
+    "usage": {
+      "basic": "The new software makes the work of preparing invoices go much faster.",
+      "improved": "The new software speeds up the preparation of invoices.",
+      "target": "speeds up",
+      "why": "The phrasal verb \"speed up\" replaces \"make ... go faster\" with one clear action. It is natural in both spoken and business English.",
+      "avoid": "Do not use \"speedy\" for vehicles, machines or the internet: \"a speedy car\" and \"speedy internet\" sound wrong. Say \"a fast car\", \"fast / high-speed internet\". Speedy is for actions and results: a speedy reply, a speedy recovery."
+    },
+    "related": [
+      { "word": "fast", "note": "The everyday adjective and adverb for high speed: a fast car, drive fast." },
+      { "word": "pace", "note": "The speed at which something happens or someone walks: the pace of change." },
+      { "word": "accelerate", "note": "A formal verb meaning to go faster or to make something happen sooner. Close to \"speed up\"." },
+      { "word": "velocity", "note": "The scientific word for speed in a particular direction." }
+    ],
+    "lookalikes": [
+      { "word": "spend", "note": "To use money or time. \"Spend\" and \"speed\" look alike, and so do their past forms: spent and sped." }
+    ],
+    "members": [
+      {
+        "word": "speed",
+        "pos": "noun",
+        "role": "base",
+        "def": "How fast something moves or happens.",
+        "bn": "গতি, দ্রুততা",
+        "ipa": "/spiːd/",
+        "say": "SPEED",
+        "ex": {
+          "everyday": "The bus was traveling at a very high speed.",
+          "professional": "Customers value the speed of our delivery service.",
+          "speaking": "The internet speed in my area is quite slow in the evenings.",
+          "writing": "Lower speed limits in residential areas would reduce the number of road accidents."
+        },
+        "syn": ["pace", "rate", "velocity"],
+        "ant": ["slowness"],
+        "col": ["speed limit", "high speed", "at a speed of", "top speed", "internet speed", "pick up speed", "at full speed"],
+        "grammar": "Countable or uncountable noun. Patterns: AT a speed of 80 km an hour; AT high speed; the speed OF something. Verbs: gain / pick up / reduce speed.",
+        "mistakes": "The preposition is \"at\": not \"in a high speed\" or \"with high speed\" but \"at high speed\". Speeds are \"high\" or \"low\", not \"fast\" or \"quick\": \"a high speed\", not \"a fast speed\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "Road signs show the SPEED limit. You travel AT a speed, just as you arrive AT a time.",
+        "formation": "A basic Old English noun (at first it meant success). The same word is used as a verb.",
+        "affixes": [],
+        "forms": ["speeds"]
+      },
+      {
+        "word": "speed",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To move or happen fast; with \"up\", to make something go or happen faster.",
+        "bn": "দ্রুত ছোটা; গতি বাড়ানো",
+        "ipa": "/spiːd/",
+        "say": "SPEED",
+        "ex": {
+          "everyday": "An ambulance sped past us with its lights on.",
+          "professional": "Automation will speed up the approval process.",
+          "speaking": "I was once fined for speeding on the highway, and I have driven carefully ever since.",
+          "writing": "Investment in digital services can speed up access to healthcare in remote areas."
+        },
+        "syn": ["hurry", "race", "accelerate"],
+        "ant": ["slow down", "delay"],
+        "col": ["speed up", "speed up the process", "speed past", "speed along", "be fined for speeding", "speed things up"],
+        "grammar": "Past forms: \"sped\" for moving fast (The car sped away), but \"speeded up\" for the phrasal verb (We speeded up the process). \"Speed up\" is transitive or intransitive; its opposite is \"slow down\". \"Speeding\" is also a noun for the offense of driving above the speed limit.",
+        "mistakes": "Do not say \"fast up the work\" or \"speed the work\" for making something quicker; say \"speed up the work\". The opposite is \"slow down\", not \"speed down\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Speed UP, slow DOWN: like turning a volume button up and down.",
+        "formation": "The noun speed used as a verb with no change (conversion). Irregular past: sped.",
+        "affixes": [],
+        "forms": ["speeds", "sped", "speeded", "speeding"]
+      },
+      {
+        "word": "speedy",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Happening or done quickly, without delay.",
+        "bn": "দ্রুত, ত্বরিত",
+        "ipa": "/ˈspiːdi/",
+        "say": "SPEE-dee",
+        "ex": {
+          "everyday": "We all wish you a speedy recovery.",
+          "professional": "Thank you for your speedy reply to my email.",
+          "speaking": "I chose that bank because of its speedy service; I never wait more than five minutes.",
+          "writing": "A speedy response from the authorities can limit the damage caused by natural disasters."
+        },
+        "syn": ["quick", "rapid", "prompt"],
+        "ant": ["slow", "delayed"],
+        "col": ["speedy recovery", "speedy reply", "speedy response", "speedy service", "speedy delivery", "speedy resolution"],
+        "grammar": "Adjective, usually before a noun. Used for actions, services and results, not for machines or vehicles. The adverb \"speedily\" exists but \"quickly\" is far more common.",
+        "mistakes": "Do not say \"a speedy train\" or \"speedy internet\"; say \"a fast train\", \"fast internet\". \"Get well soon\" in a card can be written formally as \"I wish you a speedy recovery\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "The fixed wish for a sick person: \"a SPEEDY recovery\". Learn the pair together.",
+        "formation": "speed (noun) + -y (adjective ending) → speedy.",
+        "affixes": ["-y"],
+        "forms": ["speedier", "speediest"]
+      }
+    ]
+  },
+  {
+    "id": "count",
+    "base": "count",
+    "lists": ["essential", "oxford3000", "everyday", "ielts"],
+    "topics": ["education", "science"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Count (verb) is the action of finding out how many there are. A count (noun) is the act of counting or the total you reach. Countable describes things that can be counted, and uncountable describes things that cannot; both are important grammar terms. Countless means so many that you cannot count them.",
+    "root": { "form": "computare", "origin": "Latin (through Old French conter)", "meaning": "to calculate, to add up" },
+    "usage": {
+      "basic": "I have told him so many times that I cannot even say how many.",
+      "improved": "I have told him countless times.",
+      "target": "countless",
+      "why": "\"Countless\" expresses \"too many to count\" in a single strong word. It is more vivid than \"many\" and suitable for both speaking and writing.",
+      "avoid": "\"Countless\" does not mean \"cannot be counted\" in the grammar sense. \"Water is a countless noun\" is wrong; say \"Water is an uncountable noun\". And do not use countless with uncountable nouns: not \"countless information\"."
+    },
+    "related": [
+      { "word": "calculate", "note": "To find an answer using mathematics. More than simple counting: calculate the cost." },
+      { "word": "number", "note": "The result of counting. Its family gives \"numerous\" and \"innumerable\", close in meaning to countless." },
+      { "word": "tally", "note": "A record of a count that grows over time: keep a tally of the votes." }
+    ],
+    "lookalikes": [
+      { "word": "account", "note": "A record of money, a bank arrangement, or a description of an event. It has its own family (accountant, accountable) and is not treated as a form of count." },
+      { "word": "discount", "note": "A reduction in price. It contains \"count\" but is a separate word." },
+      { "word": "counter", "note": "The long flat table in a shop or bank where you are served. As a prefix, counter- means \"against\" (counterattack). Neither is about counting in modern English." },
+      { "word": "county", "note": "An area of a country with its own local government. Not related to counting." }
+    ],
+    "members": [
+      {
+        "word": "count",
+        "pos": "verb",
+        "role": "base",
+        "def": "To say numbers in order, or to find out how many people or things there are; also, to be important.",
+        "bn": "গোনা, গণনা করা",
+        "ipa": "/kaʊnt/",
+        "say": "KOWNT",
+        "ex": {
+          "everyday": "My little niece can count to twenty in English.",
+          "professional": "Please count the boxes before you sign the delivery note.",
+          "speaking": "I know I can always count on my elder sister when I have a problem.",
+          "writing": "In a democracy, every vote counts, regardless of the voter's wealth or status."
+        },
+        "syn": ["add up", "total", "matter"],
+        "ant": [],
+        "col": ["count the money", "count to ten", "count on someone", "count the votes", "count as", "every second counts"],
+        "grammar": "Transitive (count the chairs) and intransitive (count to ten). Other meanings: \"count\" = be important (Experience counts); \"count on\" = depend on; \"count as\" = be considered as; \"count someone in / out\" = include / not include.",
+        "mistakes": "Do not say \"count on to him\" or \"count with him\"; say \"count on him\". Do not say \"count the price\"; say \"calculate / work out the price\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "COUNT the people you can COUNT ON: your closest friends fit on one hand.",
+        "formation": "From Old French conter, from Latin computare (to calculate). The word \"compute\" has the same origin.",
+        "affixes": [],
+        "forms": ["counts", "counted", "counting"]
+      },
+      {
+        "word": "count",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of counting, or the total number that you get when you count.",
+        "bn": "গণনা, মোট সংখ্যা",
+        "ipa": "/kaʊnt/",
+        "say": "KOWNT",
+        "ex": {
+          "everyday": "I have watched that film so many times that I have lost count.",
+          "professional": "At the last count, we had 412 active customers.",
+          "speaking": "I tried to keep count of the countries I have visited, and I think it is nine.",
+          "writing": "A regular count of the population helps governments to plan schools and hospitals."
+        },
+        "syn": ["total", "tally", "calculation"],
+        "ant": [],
+        "col": ["lose count", "keep count", "at the last count", "head count", "word count", "blood count"],
+        "grammar": "Countable noun, usually singular. Phrases: keep / lose count OF something; at the last count; a word count; a head count (the number of people present).",
+        "mistakes": "Do not say \"I lost the count\" or \"I lost counting\"; the phrase is \"I lost count\" (no article). In IELTS, check your \"word count\", not your \"words count\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "IELTS writers watch the WORD COUNT: at least 250 words for Task 2.",
+        "formation": "The verb count used as a noun with no change (conversion).",
+        "affixes": [],
+        "forms": ["counts"]
+      },
+      {
+        "word": "countable",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Able to be counted. In grammar, a countable noun has a plural form and can be used with a / an.",
+        "bn": "গণনাযোগ্য",
+        "ipa": "/ˈkaʊntəbəl/",
+        "say": "KOWN-tuh-bul",
+        "ex": {
+          "everyday": "\"Chair\" is a countable noun, so you can say \"two chairs\".",
+          "professional": "Our style guide reminds writers that \"equipment\" is not countable.",
+          "speaking": "I still make mistakes with countable nouns, especially when I forget the article.",
+          "writing": "Learners must know whether a noun is countable before they can choose the correct verb form."
+        },
+        "syn": [],
+        "ant": ["uncountable"],
+        "col": ["countable noun", "countable and uncountable", "a countable form", "countable items"],
+        "grammar": "Adjective. Used almost only as a grammar term: a countable noun. Dictionaries mark such nouns [C]. Use many / few / a number of with countable nouns.",
+        "mistakes": "Do not confuse it with \"accountable\" (responsible for your actions). Remember: countable nouns take \"many\" and \"fewer\", not \"much\" and \"less\".",
+        "cefr": "B1",
+        "freq": "medium",
+        "memory": "count + ABLE = you are ABLE to count it: one apple, two apples.",
+        "formation": "count (verb) + -able (can be) → countable.",
+        "affixes": ["-able"],
+        "forms": []
+      },
+      {
+        "word": "uncountable",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not able to be counted. In grammar, an uncountable noun has no plural and is not used with a / an.",
+        "bn": "অগণনীয়, গণনার অযোগ্য",
+        "ipa": "/ʌnˈkaʊntəbəl/",
+        "say": "un-KOWN-tuh-bul",
+        "ex": {
+          "everyday": "\"Rice\" is uncountable, so we say \"some rice\", not \"a rice\".",
+          "professional": "Remember that \"feedback\" is uncountable, so do not write \"feedbacks\" in the report.",
+          "speaking": "Words like \"advice\" and \"information\" are uncountable in English, which is different from my language.",
+          "writing": "Errors with uncountable nouns such as \"research\" and \"knowledge\" are common in academic essays."
+        },
+        "syn": ["non-count"],
+        "ant": ["countable"],
+        "col": ["uncountable noun", "countable and uncountable", "an uncountable form", "treated as uncountable"],
+        "grammar": "Adjective. A grammar term: uncountable nouns take a singular verb, no a / an, and no plural -s. Use much / little / an amount of with them. Dictionaries mark them [U].",
+        "mistakes": "The classic uncountable traps: advice, information, furniture, equipment, luggage, news, research, knowledge, homework. Never add -s and never say \"an advice\"; say \"a piece of advice\".",
+        "cefr": "B1",
+        "freq": "medium",
+        "memory": "UNcountable = UNable to take a number: you cannot say \"three furnitures\".",
+        "formation": "un- (not) + countable → uncountable.",
+        "affixes": ["un-", "-able"],
+        "forms": []
+      },
+      {
+        "word": "countless",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Very many; too many to be counted.",
+        "bn": "অসংখ্য, অগণিত",
+        "ipa": "/ˈkaʊntləs/",
+        "say": "KOWNT-lus",
+        "ex": {
+          "everyday": "I have watched this film countless times and it still makes me laugh.",
+          "professional": "The new tool has saved the team countless hours of data entry.",
+          "speaking": "My parents made countless sacrifices so that I could get a good education.",
+          "writing": "Vaccines have saved countless lives over the past century."
+        },
+        "syn": ["innumerable", "endless", "numerous"],
+        "ant": ["few", "limited"],
+        "col": ["countless times", "countless hours", "countless lives", "countless examples", "countless people", "countless others"],
+        "grammar": "Adjective, only before plural countable nouns. It is an emphatic word; it cannot be compared (not \"more countless\") or used after be.",
+        "mistakes": "Here -less does not mean \"zero\". Countless does not mean \"no count\" or \"none\"; it means \"so many that counting is impossible\". Do not say \"countless of times\"; say \"countless times\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "count + LESS = counting is useLESS because there are too many. Think of stars in the sky.",
+        "formation": "count (verb) + -less (without; here \"beyond\") → countless: beyond counting.",
+        "affixes": ["-less"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "multiply",
+    "base": "multiply",
+    "lists": ["oxford3000", "ielts", "science"],
+    "topics": ["science", "education"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Multiply is the action of adding a number to itself several times, or of growing greatly in number. Multiplication is the name of that process. Multiple describes something that has many parts or happens many times.",
+    "root": { "form": "multi- + plicare", "origin": "Latin", "meaning": "many + to fold: to fold many times" },
+    "usage": {
+      "basic": "The delay happened because of many different reasons at the same time.",
+      "improved": "The delay happened for multiple reasons.",
+      "target": "multiple",
+      "why": "\"Multiple\" means \"more than one, and of different kinds\". It is shorter and more professional than \"many different\", and very common in business and academic English.",
+      "avoid": "Do not use \"multiple\" for a simple large number in casual talk; \"I ate multiple biscuits\" sounds like a police report. Say \"several\" or \"a lot of\". And \"multiply\" is not a general word for \"increase\": prices rise or increase; they do not \"multiply\" unless they become several times bigger."
+    },
+    "related": [
+      { "word": "several", "note": "More than two but not many. The friendlier everyday choice instead of multiple." },
+      { "word": "increase", "note": "To become larger in amount. Multiply is stronger: to increase many times over." },
+      { "word": "divide", "note": "The opposite operation in mathematics: 20 divided by 4 is 5." },
+      { "word": "multitude", "note": "A very large number of people or things: a multitude of problems. It uses the same prefix multi- (many)." }
+    ],
+    "members": [
+      {
+        "word": "multiply",
+        "pos": "verb",
+        "role": "base",
+        "def": "To add a number to itself a certain number of times; also, to increase greatly in number.",
+        "bn": "গুণ করা; বহুগুণে বেড়ে যাওয়া",
+        "ipa": "/ˈmʌltɪplaɪ/",
+        "say": "MUL-tih-ply",
+        "ex": {
+          "everyday": "If you multiply six by seven, you get forty-two.",
+          "professional": "To find the total cost, multiply the unit price by the number of items.",
+          "speaking": "Since I started working full time, my responsibilities have multiplied.",
+          "writing": "Bacteria multiply rapidly in warm conditions, which is why food safety rules are essential."
+        },
+        "syn": ["increase", "grow"],
+        "ant": ["divide", "decrease"],
+        "col": ["multiply by", "multiply rapidly", "multiply the number", "problems multiply", "multiply two numbers"],
+        "grammar": "Transitive: multiply A BY B (multiply 4 by 5). Intransitive: increase a lot in number (Problems multiplied; rabbits multiply quickly).",
+        "mistakes": "The preposition is \"by\": not \"multiply 4 with 5\" or \"multiply 4 into 5\". Say \"multiply 4 by 5\". In speech people also say \"4 times 5\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "MULTI = many (multicolor, multimedia). To multiPLY is to make many layers, like PLYwood.",
+        "formation": "Latin multi- (many) + plicare (to fold) → multiply: to fold many times.",
+        "affixes": ["multi-"],
+        "forms": ["multiplies", "multiplied", "multiplying"]
+      },
+      {
+        "word": "multiple",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Many; having or involving more than one person, part or thing.",
+        "bn": "একাধিক, বহু",
+        "ipa": "/ˈmʌltɪpəl/",
+        "say": "MUL-tih-pul",
+        "ex": {
+          "everyday": "The test has thirty multiple-choice questions.",
+          "professional": "The software can be installed on multiple devices with one license.",
+          "speaking": "I have tried multiple times to learn the guitar, but I always give up.",
+          "writing": "Poverty has multiple causes, so no single policy can remove it."
+        },
+        "syn": ["several", "many", "various"],
+        "ant": ["single", "sole"],
+        "col": ["multiple choice", "multiple times", "multiple reasons", "multiple sources", "multiple factors", "multiple injuries"],
+        "grammar": "Adjective, only before a plural noun (multiple options). Also a countable noun in mathematics: 12 is a multiple OF 3.",
+        "mistakes": "Do not say \"multiples reasons\" or \"multiple reason\"; the adjective has no -s and the noun after it is plural: \"multiple reasons\". Do not pronounce it like \"multiply\": it ends in -pul, not -ply.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "A MULTIPLE-choice question gives you many answers to choose from.",
+        "formation": "Latin multi- (many) + -plex / -ple (fold) → multiple: many-fold. Compare double and triple.",
+        "affixes": ["multi-"],
+        "forms": []
+      },
+      {
+        "word": "multiplication",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The process of multiplying numbers, or a great increase in number.",
+        "bn": "গুণ, গুণন",
+        "ipa": "/ˌmʌltɪplɪˈkeɪʃən/",
+        "say": "mul-tih-plih-KAY-shun",
+        "ex": {
+          "everyday": "My son is learning multiplication at school this year.",
+          "professional": "The spreadsheet does the multiplication for you automatically.",
+          "speaking": "I remember reciting the multiplication tables aloud every morning in primary school.",
+          "writing": "The rapid multiplication of online news sources has made it harder to judge what is true."
+        },
+        "syn": ["increase", "growth"],
+        "ant": ["division"],
+        "col": ["multiplication table", "multiplication sign", "simple multiplication", "the multiplication of", "addition and multiplication"],
+        "grammar": "Uncountable noun. The four basic operations are addition, subtraction, multiplication and division. Pattern for growth: the multiplication OF something.",
+        "mistakes": "Do not say \"multiplying table\"; say \"multiplication table\" (or \"times table\"). The y of multiply changes to i: multiplication, not \"multiplycation\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "multiplY → multiplIcation, just like applY → applIcation.",
+        "formation": "multiply (y → i) + -cation (noun ending) → multiplication.",
+        "affixes": ["multi-", "-ation"],
+        "forms": []
+      }
+    ]
+  }
+]

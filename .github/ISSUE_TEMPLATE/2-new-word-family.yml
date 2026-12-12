@@ -1,0 +1,66 @@
+name: New word family proposal
+description: Propose a base word and its real family members for the library.
+title: "New family: "
+labels: ["new-family"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propose first, write second: this avoids work on a family that already exists or does not fit.
+        Please check that the word is not already in the library (search the Explorer in the app, or `src/data/families/`). `docs/COVERAGE.md` shows where the library is thin. The whole process is in `docs/CONTENT-PIPELINE.md`.
+  - type: input
+    id: base
+    attributes:
+      label: Base word
+      placeholder: "persuade"
+    validations:
+      required: true
+  - type: textarea
+    id: members
+    attributes:
+      label: Family members
+      description: |
+        The real, common words formed from the base, each with its part of speech. Do not list inflected forms (plurals, -s, -ed, -ing) as members, and do not add rare or invented forms to fill a slot. Two members is fine when that is the truth.
+      placeholder: |
+        persuade (verb)
+        persuasion (noun)
+        persuasive (adjective)
+        persuasively (adverb)
+    validations:
+      required: true
+  - type: input
+    id: level
+    attributes:
+      label: Estimated level
+      description: Your own estimate (A2, B1, B2, C1, C2), or "not sure". Levels in Lexivane are editorial estimates, not official ratings.
+  - type: input
+    id: categories
+    attributes:
+      label: Pathway lists and topics
+      description: The ids are listed in `docs/SCHEMA.md`.
+      placeholder: "lists: ielts, business. topics: society, politics"
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this family is useful to learners
+    validations:
+      required: true
+  - type: dropdown
+    id: write
+    attributes:
+      label: Will you write the entries?
+      options:
+        - "Yes, I will write them and open a pull request"
+        - "I can help, but not write all of it"
+        - "No, this is a suggestion only"
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the library and this base word is not already a family or a member of another family.
+          required: true
+        - label: I understand that every definition and example must be original text, never copied from a dictionary.
+          required: true

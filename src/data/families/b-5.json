@@ -1,0 +1,658 @@
+[
+  {
+    "id": "accurate",
+    "base": "accurate",
+    "lists": ["awl", "oxford3000", "ielts", "science", "business"],
+    "topics": ["science", "technology", "education"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Accurate describes something that is correct in every detail. Accuracy is the quality of being correct. Accurately describes how an action is done. Inaccurate is the opposite adjective, and an inaccuracy is a mistake or the state of not being correct.",
+    "root": { "form": "ad- + cura", "origin": "Latin", "meaning": "done with care" },
+    "usage": {
+      "basic": "The weather report was right in every small detail.",
+      "improved": "The weather report was completely accurate.",
+      "target": "accurate",
+      "why": "\"Accurate\" means correct and exact in the details, which is what we want from information, numbers and measurements. \"Right\" is more general.",
+      "avoid": "Do not use \"accurate\" for moral or personal choices. \"You made the accurate decision\" is wrong — say \"the right decision\". Accurate is for information, numbers and descriptions."
+    },
+    "related": [
+      { "word": "precise", "note": "Exact and detailed. A watch can be precise (shows seconds) but not accurate (shows the wrong time)." },
+      { "word": "correct", "note": "Without mistakes. The everyday word; accurate adds the idea of careful, exact detail." },
+      { "word": "exact", "note": "Completely correct in every detail, with nothing more and nothing less: the exact amount." }
+    ],
+    "lookalikes": [
+      { "word": "adequate", "note": "Enough or good enough. Similar rhythm and ending, but it is about quantity or quality, not correctness." }
+    ],
+    "members": [
+      {
+        "word": "accurate",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Correct and true in every detail.",
+        "bn": "নির্ভুল; সঠিক",
+        "ipa": "/ˈækjərət/",
+        "say": "AK-yuh-rut",
+        "ex": {
+          "everyday": "Is the clock in the kitchen accurate? My phone shows a different time.",
+          "professional": "We need accurate sales figures before we can plan next year's budget.",
+          "speaking": "I do not think online reviews always give an accurate picture of a restaurant.",
+          "writing": "Governments need accurate data on population growth in order to plan public services."
+        },
+        "syn": ["correct", "precise", "exact", "reliable"],
+        "ant": ["inaccurate", "wrong", "incorrect"],
+        "col": ["accurate information", "accurate description", "accurate data", "an accurate picture", "highly accurate", "reasonably accurate"],
+        "grammar": "Adjective. Before a noun (accurate records) or after be (The figures are accurate). Comparative: more accurate.",
+        "mistakes": "Spelling: double c, one r — accurate. Do not say \"accurater\"; say \"more accurate\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "ACCurate work is done with CARE (the root \"cura\" means care) — careful work has no mistakes.",
+        "formation": "From Latin accuratus (done with care): ad- (to) + cura (care). The ending -ate here marks an adjective.",
+        "affixes": ["-ate"],
+        "forms": []
+      },
+      {
+        "word": "accuracy",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The quality of being correct and without mistakes.",
+        "bn": "নির্ভুলতা",
+        "ipa": "/ˈækjərəsi/",
+        "say": "AK-yuh-ruh-see",
+        "ex": {
+          "everyday": "I doubt the accuracy of this old map.",
+          "professional": "Please check the accuracy of the figures before you submit the report.",
+          "speaking": "When I write in English, I focus on accuracy first and then on speed.",
+          "writing": "The accuracy of information on social media is often impossible to confirm."
+        },
+        "syn": ["correctness", "precision", "exactness"],
+        "ant": ["inaccuracy", "error"],
+        "col": ["check the accuracy of", "with great accuracy", "improve accuracy", "grammatical accuracy", "a high degree of accuracy", "historical accuracy"],
+        "grammar": "Uncountable noun: no \"an\", no plural. Patterns: the accuracy OF something; with accuracy.",
+        "mistakes": "Do not say \"an accuracy\" or \"accuracies\". Not \"accurateness\" — the noun is \"accuracy\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "IELTS examiners mark \"grammatical range and ACCURACY\" — accuracy = how few mistakes you make.",
+        "formation": "accurate (adjective) → accura- + -cy (noun ending for a quality) → accuracy. The -te changes to -cy.",
+        "affixes": ["-cy"],
+        "forms": []
+      },
+      {
+        "word": "accurately",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a correct and exact way.",
+        "bn": "নির্ভুলভাবে; সঠিকভাবে",
+        "ipa": "/ˈækjərətli/",
+        "say": "AK-yuh-rut-lee",
+        "ex": {
+          "everyday": "This app accurately counts how many steps I walk each day.",
+          "professional": "All expenses must be recorded accurately.",
+          "speaking": "I want to speak English fluently and accurately, not just quickly.",
+          "writing": "It is difficult to predict accurately how technology will change the job market."
+        },
+        "syn": ["correctly", "precisely", "exactly"],
+        "ant": ["inaccurately", "wrongly"],
+        "col": ["accurately predict", "accurately measure", "accurately describe", "accurately reflect", "record accurately"],
+        "grammar": "Adverb of manner. Before the verb (accurately describes) or after the verb and object (measure the room accurately).",
+        "mistakes": "Do not use the adjective as an adverb: \"measure it accurate\" is wrong. Say \"measure it accurately\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "accurate + ly — simply add -ly and keep the e.",
+        "formation": "accurate (adjective) + -ly → accurately (adverb).",
+        "affixes": ["-ly"],
+        "forms": []
+      },
+      {
+        "word": "inaccurate",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not completely correct; containing mistakes.",
+        "bn": "ভুল; সঠিক নয় এমন",
+        "ipa": "/ɪnˈækjərət/",
+        "say": "in-AK-yuh-rut",
+        "ex": {
+          "everyday": "The directions he gave me were inaccurate, and I got lost.",
+          "professional": "The report was rejected because it contained inaccurate data.",
+          "speaking": "I think a lot of the health advice on the internet is inaccurate.",
+          "writing": "Inaccurate reporting by the media can lead the public to form false opinions."
+        },
+        "syn": ["incorrect", "wrong", "imprecise", "false"],
+        "ant": ["accurate", "correct"],
+        "col": ["inaccurate information", "inaccurate data", "wildly inaccurate", "factually inaccurate", "inaccurate reporting"],
+        "grammar": "Adjective. Before a noun (inaccurate figures) or after be (The story is inaccurate).",
+        "mistakes": "The prefix is in-, not un-: \"inaccurate\", never \"unaccurate\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "in- = not. INaccurate = NOT accurate. Same prefix as incorrect and incomplete.",
+        "formation": "in- (not) + accurate → inaccurate.",
+        "affixes": ["in-"],
+        "forms": []
+      },
+      {
+        "word": "inaccuracy",
+        "pos": "noun",
+        "role": "negative",
+        "def": "A mistake in a piece of information; also, the fact of not being correct.",
+        "bn": "ভুলত্রুটি; নির্ভুলতার অভাব",
+        "ipa": "/ɪnˈækjərəsi/",
+        "say": "in-AK-yuh-ruh-see",
+        "ex": {
+          "everyday": "The movie is exciting, but it is full of historical inaccuracies.",
+          "professional": "We found several inaccuracies in the customer database.",
+          "speaking": "I noticed a few inaccuracies in the article, so I stopped trusting that website.",
+          "writing": "Even small inaccuracies in official statistics can lead to poor policy decisions."
+        },
+        "syn": ["error", "mistake", "imprecision"],
+        "ant": ["accuracy"],
+        "col": ["factual inaccuracies", "historical inaccuracies", "contain inaccuracies", "minor inaccuracies", "correct an inaccuracy"],
+        "grammar": "Countable for single mistakes (several inaccuracies); uncountable for the general quality (the inaccuracy of the report).",
+        "mistakes": "Unlike \"accuracy\", this noun is often plural: \"The book contains many inaccuracies.\"",
+        "cefr": null,
+        "freq": "low",
+        "memory": "Accuracy has no plural, but mistakes can be counted — so \"inaccuracies\" is common.",
+        "formation": "in- (not) + accuracy → inaccuracy.",
+        "affixes": ["in-", "-cy"],
+        "forms": ["inaccuracies"]
+      }
+    ]
+  },
+  {
+    "id": "logic",
+    "base": "logic",
+    "lists": ["awl", "oxford5000", "ielts", "science", "technology"],
+    "topics": ["education", "science", "technology"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Logic is a sensible way of thinking in clear steps. Logical describes thinking, a person or a result that follows this way. Logically describes how something is done or arranged. Illogical is the opposite: it does not make sense.",
+    "root": { "form": "logos", "origin": "Greek", "meaning": "word, reason" },
+    "usage": {
+      "basic": "Her plan makes sense, and each step follows from the one before.",
+      "improved": "Her plan is logical.",
+      "target": "logical",
+      "why": "\"Logical\" means exactly that: sensible, with each step following from the last. One adjective replaces a whole sentence.",
+      "avoid": "Do not use \"logical\" for feelings or tastes. \"It is logical that I love my mother\" sounds cold and strange — say \"It is natural that I love my mother\"."
+    },
+    "related": [
+      { "word": "reason", "note": "The power to think and make sensible judgments; also a cause. \"Logic\" is the system; \"reason\" is the ability." },
+      { "word": "rational", "note": "Based on reason, not on feelings. Very close to logical, and often used for people and decisions." },
+      { "word": "sensible", "note": "Showing good judgment in everyday life. Less formal than logical." }
+    ],
+    "lookalikes": [
+      { "word": "logistics", "note": "The practical organization needed to move goods or people. It looks like logic but belongs to business and transport." }
+    ],
+    "members": [
+      {
+        "word": "logic",
+        "pos": "noun",
+        "role": "base",
+        "def": "A sensible way of thinking in which each idea follows from the one before.",
+        "bn": "যুক্তি; যুক্তিবিদ্যা",
+        "ipa": "/ˈlɑːdʒɪk/",
+        "say": "LAH-jik",
+        "ex": {
+          "everyday": "I do not see the logic in driving to a shop that is two minutes away.",
+          "professional": "Can you explain the logic behind this pricing decision?",
+          "speaking": "I enjoy puzzles and math because they are based on logic.",
+          "writing": "The logic behind raising the retirement age is that people now live much longer."
+        },
+        "syn": ["reason", "reasoning", "sense"],
+        "ant": ["nonsense"],
+        "col": ["the logic behind", "the logic of", "follow the logic", "simple logic", "no logic in", "flawed logic"],
+        "grammar": "Uncountable noun: no \"a\", no plural. Patterns: the logic OF / BEHIND something; there is no logic IN doing something.",
+        "mistakes": "Do not say \"a logic\" or \"logics\". Do not use \"logic\" as an adjective: \"a logic answer\" is wrong — say \"a logical answer\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "LOGic and bioLOGy share \"logos\" (reason, study): logic is the study of good reasoning.",
+        "formation": "From Greek logos (word, reason). Base noun of the family.",
+        "affixes": [],
+        "forms": []
+      },
+      {
+        "word": "logical",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Sensible and reasonable; following clear steps of thinking.",
+        "bn": "যৌক্তিক; যুক্তিসঙ্গত",
+        "ipa": "/ˈlɑːdʒɪkəl/",
+        "say": "LAH-jih-kul",
+        "ex": {
+          "everyday": "It seemed logical to take an umbrella, because the sky was very dark.",
+          "professional": "Promoting her was the logical choice after such a successful year.",
+          "speaking": "I am a logical person, so I usually make a list of pros and cons before I decide.",
+          "writing": "A good essay presents its ideas in a logical order."
+        },
+        "syn": ["rational", "reasonable", "sensible", "coherent"],
+        "ant": ["illogical", "irrational"],
+        "col": ["logical order", "logical explanation", "logical conclusion", "logical step", "logical thinking", "perfectly logical"],
+        "grammar": "Adjective. Before a noun (a logical order) or after be / seem (It seems logical to wait).",
+        "mistakes": "Do not say \"logic order\" or \"logic thinking\". The adjective is \"logical\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "IELTS band descriptors ask for ideas in a LOGICAL order: each point leads to the next.",
+        "formation": "logic (noun) + -al (adjective ending) → logical.",
+        "affixes": ["-al"],
+        "forms": []
+      },
+      {
+        "word": "logically",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a sensible way that follows clear steps of thinking.",
+        "bn": "যৌক্তিকভাবে",
+        "ipa": "/ˈlɑːdʒɪkli/",
+        "say": "LAH-jik-lee",
+        "ex": {
+          "everyday": "Try to think logically: where did you last use your keys?",
+          "professional": "The report is clearly written and logically organized.",
+          "speaking": "When I have a problem, I try to think about it logically instead of panicking.",
+          "writing": "Logically, a rise in the price of cigarettes should lead to a fall in smoking."
+        },
+        "syn": ["rationally", "sensibly", "reasonably"],
+        "ant": ["illogically", "irrationally"],
+        "col": ["think logically", "logically organized", "follow logically", "argue logically", "logically speaking"],
+        "grammar": "Adverb. After a verb (think logically), before a past participle (logically organized), or at the start of a sentence (Logically, …).",
+        "mistakes": "Spelling: logical + ly = logically (two l's), not \"logicly\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "logical + ly: keep the -al- in the middle, like magical → magically.",
+        "formation": "logical (adjective) + -ly → logically (adverb).",
+        "affixes": ["-al", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "illogical",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not sensible; not following clear steps of thinking.",
+        "bn": "অযৌক্তিক",
+        "ipa": "/ɪˈlɑːdʒɪkəl/",
+        "say": "ih-LAH-jih-kul",
+        "ex": {
+          "everyday": "It is illogical to complain about being tired and then stay up until 3 a.m.",
+          "professional": "The current filing system is illogical and wastes everyone's time.",
+          "speaking": "I know my fear of flying is illogical, but I still get nervous on planes.",
+          "writing": "It seems illogical to cut funding for education while expecting the economy to grow."
+        },
+        "syn": ["irrational", "unreasonable", "senseless"],
+        "ant": ["logical", "rational"],
+        "col": ["completely illogical", "seem illogical", "illogical fear", "illogical argument", "illogical decision"],
+        "grammar": "Adjective. Before a noun (an illogical argument) or after be / seem (It seems illogical to…).",
+        "mistakes": "The prefix is il- (in- changes to il- before l): \"illogical\", not \"unlogical\" or \"inlogical\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "Before L, the \"not\" prefix becomes IL-: illegal, illiterate, illogical.",
+        "formation": "il- (not; a form of in- used before l) + logical → illogical.",
+        "affixes": ["il-", "-al"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "evident",
+    "base": "evident",
+    "lists": ["awl", "oxford3000", "ielts", "science"],
+    "topics": ["science", "crime", "education"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Evident describes something that is easy to see or understand. Evidence is the facts or signs that show something is true. Evidently is the adverb: \"clearly\" or \"it seems\".",
+    "root": { "form": "e- + videre", "origin": "Latin", "meaning": "out + to see: easy to see" },
+    "usage": {
+      "basic": "There are many facts that show us that smoking is bad for the lungs.",
+      "improved": "There is strong evidence that smoking damages the lungs.",
+      "target": "evidence",
+      "why": "\"Evidence\" is the exact academic word for facts that support a claim. \"Strong evidence\" is shorter and more convincing than \"many facts that show us\".",
+      "avoid": "Do not use \"evidence\" as a countable noun. \"There are many evidences\" is wrong — say \"There is a lot of evidence\" or \"There are many pieces of evidence\"."
+    },
+    "related": [
+      { "word": "obvious", "note": "Very easy to see or understand. The everyday word; evident is more formal." },
+      { "word": "apparent", "note": "Easy to see, or seeming to be true (but perhaps not). \"For no apparent reason.\"" },
+      { "word": "proof", "note": "Facts that show something is definitely true. Evidence supports a claim; proof settles it." }
+    ],
+    "lookalikes": [
+      { "word": "eminent", "note": "Famous and respected in a profession (an eminent scientist). It sounds a little like evident but is not related." }
+    ],
+    "members": [
+      {
+        "word": "evident",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Clear and easy to see or understand.",
+        "bn": "স্পষ্ট; সহজেই বোঝা যায় এমন",
+        "ipa": "/ˈevɪdənt/",
+        "say": "EV-ih-dunt",
+        "ex": {
+          "everyday": "It was evident from her smile that she had passed the test.",
+          "professional": "It is evident that our customers prefer the new design.",
+          "speaking": "It is evident to me that people in my city are much busier than they were ten years ago.",
+          "writing": "It is evident that technology has changed the way people communicate."
+        },
+        "syn": ["obvious", "clear", "apparent", "plain"],
+        "ant": ["unclear", "hidden", "doubtful"],
+        "col": ["it is evident that", "become evident", "clearly evident", "evident from", "evident in", "self-evident"],
+        "grammar": "Adjective, usually after be / become. Patterns: It is evident THAT…; evident FROM the data; evident IN her work; evident TO everyone.",
+        "mistakes": "Evident is an adjective, evidence is a noun. \"It is evidence that…\" is wrong — say \"It is evident that…\" or \"There is evidence that…\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "e-VID-ent: VID as in VIDeo — something you can clearly SEE.",
+        "formation": "Latin e- (out) + videre (to see) + -ent (adjective ending) → evident.",
+        "affixes": ["-ent"],
+        "forms": []
+      },
+      {
+        "word": "evidence",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Facts, signs or objects that make you believe something is true.",
+        "bn": "প্রমাণ; সাক্ষ্যপ্রমাণ",
+        "ipa": "/ˈevɪdəns/",
+        "say": "EV-ih-duns",
+        "ex": {
+          "everyday": "The empty plates were evidence that everyone had enjoyed the meal.",
+          "professional": "We need more evidence before we change our marketing plan.",
+          "speaking": "From what I have seen, there is plenty of evidence that people read less than they used to.",
+          "writing": "There is growing evidence that regular exercise improves mental health."
+        },
+        "syn": ["proof", "sign", "indication", "data"],
+        "ant": [],
+        "col": ["strong evidence", "scientific evidence", "evidence that", "evidence of", "provide evidence", "a piece of evidence", "growing evidence"],
+        "grammar": "Uncountable noun: no plural, no \"an\". Use: some evidence, a piece of evidence. Patterns: evidence OF / FOR something; evidence THAT + clause.",
+        "mistakes": "Never \"evidences\" or \"an evidence\". Say \"a lot of evidence\", \"little evidence\", \"a piece of evidence\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Evidence is like water — uncountable. You can have \"a lot of\" it but never \"two evidences\".",
+        "formation": "evident (adjective) → eviden- + -ce (noun ending) → evidence. The -t changes to -ce (like different → difference).",
+        "affixes": ["-ence"],
+        "forms": []
+      },
+      {
+        "word": "evidently",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "Clearly, in a way that is easy to see; also, as it seems from what you know.",
+        "bn": "স্পষ্টতই; দেখে যা মনে হচ্ছে",
+        "ipa": "/ˈevɪdəntli/",
+        "say": "EV-ih-dunt-lee",
+        "ex": {
+          "everyday": "The lights are off, so evidently nobody is home.",
+          "professional": "The client was evidently pleased with the presentation.",
+          "speaking": "My neighbor was evidently in a hurry, because he left his front door wide open.",
+          "writing": "The policy has evidently failed, as traffic levels are higher than ever."
+        },
+        "syn": ["clearly", "obviously", "apparently", "seemingly"],
+        "ant": [],
+        "col": ["evidently pleased", "evidently not", "quite evidently", "evidently failed", "evidently true"],
+        "grammar": "Adverb. Before an adjective or main verb (evidently pleased), or at the start of a sentence with a comma (Evidently, …).",
+        "mistakes": "It can mean \"clearly\" or \"it seems (I am not fully sure)\". Do not use it when you have no sign or reason at all for what you say.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "Evidently = \"judging from the EVIDENCE I can see\".",
+        "formation": "evident (adjective) + -ly → evidently (adverb).",
+        "affixes": ["-ent", "-ly"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "persuade",
+    "base": "persuade",
+    "lists": ["oxford3000", "ielts", "business", "leadership"],
+    "topics": ["society", "government", "culture"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Persuade is the action of making someone agree to do or believe something. Persuasion is the act or skill of doing this. Persuasive describes a person or an argument that is good at it. Persuasively describes how someone speaks or writes.",
+    "root": { "form": "per- + suadere", "origin": "Latin", "meaning": "to advise or urge strongly" },
+    "usage": {
+      "basic": "I talked to my father for a long time and in the end he agreed to see a doctor.",
+      "improved": "I persuaded my father to see a doctor.",
+      "target": "persuaded",
+      "why": "\"Persuaded\" includes both the effort (giving reasons) and the result (he agreed). One verb tells the whole story.",
+      "avoid": "Do not use \"persuade\" when the attempt failed. \"I persuaded him, but he refused\" is a contradiction — say \"I tried to persuade him\" or \"I urged him\"."
+    },
+    "related": [
+      { "word": "convince", "note": "To make someone believe that something is true. Traditionally: convince someone THAT (belief), persuade someone TO (action)." },
+      { "word": "influence", "note": "To have an effect on what someone thinks or does, often without direct argument." },
+      { "word": "dissuade", "note": "The opposite: to persuade someone NOT to do something. \"I dissuaded him from quitting.\"" }
+    ],
+    "lookalikes": [
+      { "word": "pursue", "note": "To follow or try to achieve something (pursue a career). Similar letters and sound, but no connection in meaning." }
+    ],
+    "members": [
+      {
+        "word": "persuade",
+        "pos": "verb",
+        "role": "base",
+        "def": "To make someone agree to do something or believe something by giving them good reasons.",
+        "bn": "বুঝিয়ে রাজি করানো; বিশ্বাস করানো",
+        "ipa": "/pərˈsweɪd/",
+        "say": "per-SWAYD",
+        "ex": {
+          "everyday": "I finally persuaded my sister to lend me her car for the weekend.",
+          "professional": "We need to persuade investors that the project is worth the risk.",
+          "speaking": "My friends persuaded me to join the gym, and now I go three times a week.",
+          "writing": "Advertising persuades people to buy products that they do not really need."
+        },
+        "syn": ["convince", "talk into", "win over", "influence"],
+        "ant": ["dissuade", "discourage", "deter"],
+        "col": ["persuade someone to do", "persuade someone that", "try to persuade", "manage to persuade", "easily persuaded", "persuade voters"],
+        "grammar": "persuade + person + TO + verb (action). persuade + person + THAT clause (belief). persuade someone OF something (formal).",
+        "mistakes": "Do not forget the person: \"I persuaded him to come\", not \"I persuaded to come\". Not \"persuade him for coming\" — use to + verb.",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "perSUAde → think \"SWAY\": you sway someone to your side.",
+        "formation": "Latin per- (thoroughly) + suadere (to advise, to urge) → persuade.",
+        "affixes": ["per-"],
+        "forms": ["persuades", "persuaded", "persuading"]
+      },
+      {
+        "word": "persuasion",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act or skill of making someone agree to do or believe something.",
+        "bn": "বুঝিয়ে রাজি করানো; প্ররোচনা",
+        "ipa": "/pərˈsweɪʒən/",
+        "say": "per-SWAY-zhun",
+        "ex": {
+          "everyday": "After a little persuasion, my grandfather agreed to try a smartphone.",
+          "professional": "Good salespeople rely on persuasion, not pressure.",
+          "speaking": "It took a lot of persuasion to get my parents to let me study abroad.",
+          "writing": "Public health campaigns should rely on persuasion rather than punishment."
+        },
+        "syn": ["convincing", "influence", "encouragement"],
+        "ant": ["force", "pressure"],
+        "col": ["powers of persuasion", "gentle persuasion", "a little persuasion", "the art of persuasion", "take some persuasion"],
+        "grammar": "Uncountable noun in this meaning. Common phrases: powers of persuasion; after much persuasion; need / take some persuasion.",
+        "mistakes": "Spelling: persuaSion with s, not \"persuation\". Pronounce the s as zh: per-SWAY-zhun.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Verbs in -ade make nouns in -asion: invade → invasion, persuade → persuasion.",
+        "formation": "persuade (verb) → persuas- + -ion (noun ending) → persuasion. The -de changes to -sion.",
+        "affixes": ["per-", "-sion"],
+        "forms": []
+      },
+      {
+        "word": "persuasive",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Good at making people agree with you or believe something.",
+        "bn": "রাজি করাতে সক্ষম; জোরালো ও বিশ্বাসযোগ্য",
+        "ipa": "/pərˈsweɪsɪv/",
+        "say": "per-SWAY-siv",
+        "ex": {
+          "everyday": "The salesman was so persuasive that I bought two phones instead of one.",
+          "professional": "She gave a persuasive presentation and won the contract.",
+          "speaking": "My older brother is very persuasive; he can talk our parents into almost anything.",
+          "writing": "The most persuasive argument for free public transport is that it would reduce air pollution."
+        },
+        "syn": ["convincing", "compelling", "forceful"],
+        "ant": ["unconvincing", "weak"],
+        "col": ["persuasive argument", "persuasive speaker", "persuasive evidence", "highly persuasive", "persuasive essay", "persuasive case"],
+        "grammar": "Adjective. Before a noun (a persuasive argument) or after be (He can be very persuasive).",
+        "mistakes": "Do not say \"persuading argument\" or \"persuadable argument\". An argument that works is \"persuasive\" or \"convincing\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A persuasIVE speaker is effectIVE — you end up saying yes.",
+        "formation": "persuade → persuas- + -ive (adjective ending) → persuasive.",
+        "affixes": ["per-", "-ive"],
+        "forms": []
+      },
+      {
+        "word": "persuasively",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that makes people agree or believe.",
+        "bn": "বিশ্বাসযোগ্যভাবে; জোরালো যুক্তি দিয়ে",
+        "ipa": "/pərˈsweɪsɪvli/",
+        "say": "per-SWAY-siv-lee",
+        "ex": {
+          "everyday": "She spoke so persuasively that we all agreed to help her move house.",
+          "professional": "You need to present your proposal clearly and persuasively.",
+          "speaking": "I would like to learn to speak more persuasively in meetings.",
+          "writing": "The author argues persuasively that cities should be designed for people rather than for cars."
+        },
+        "syn": ["convincingly", "compellingly"],
+        "ant": ["unconvincingly"],
+        "col": ["argue persuasively", "speak persuasively", "write persuasively", "present persuasively"],
+        "grammar": "Adverb of manner. Usually after the verb: argue / speak / write persuasively.",
+        "mistakes": "Do not use the adjective after an action verb: \"He argued persuasive\" is wrong. Say \"He argued persuasively\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "\"Argues persuasively that…\" is a useful phrase for praising a writer's point.",
+        "formation": "persuasive (adjective) + -ly → persuasively (adverb).",
+        "affixes": ["per-", "-ive", "-ly"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "explain",
+    "base": "explain",
+    "lists": ["oxford3000", "essential", "ielts", "everyday"],
+    "topics": ["education", "science"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Explain is the action of making something clear or giving a reason for it. An explanation is the statement or reason that makes it clear. Explanatory describes something that is meant to explain. Unexplained describes something for which no reason has been found or given.",
+    "root": { "form": "ex- + planus", "origin": "Latin", "meaning": "to make flat and plain, to make clear" },
+    "usage": {
+      "basic": "The teacher gave no reason for why the exam was canceled.",
+      "improved": "The teacher gave no explanation for canceling the exam.",
+      "target": "explanation",
+      "why": "\"Explanation\" is the exact noun for \"a reason that makes something clear\". \"No explanation for\" is tighter than \"no reason for why\".",
+      "avoid": "Do not use \"explain\" when you only give information with no reason or detail. \"He explained me his name\" is wrong twice — say \"He told me his name\"."
+    },
+    "related": [
+      { "word": "describe", "note": "To say what something is like. Describe = what; explain = how or why." },
+      { "word": "clarify", "note": "To make something clearer after there is confusion." },
+      { "word": "account for", "note": "A formal phrase: to be or give the reason for something. \"How do you account for the delay?\"" }
+    ],
+    "lookalikes": [
+      { "word": "explore", "note": "To travel around or look into something to learn about it. Same ex- start, different meaning." },
+      { "word": "exclaim", "note": "To say something suddenly and loudly because of surprise or strong feeling. Not connected with making things clear." }
+    ],
+    "members": [
+      {
+        "word": "explain",
+        "pos": "verb",
+        "role": "base",
+        "def": "To make something clear or easy to understand; to give the reason for something.",
+        "bn": "ব্যাখ্যা করা; বুঝিয়ে বলা",
+        "ipa": "/ɪkˈspleɪn/",
+        "say": "ik-SPLAYN",
+        "ex": {
+          "everyday": "Can you explain how this washing machine works?",
+          "professional": "She explained the new process to the whole team.",
+          "speaking": "Let me explain why I chose to study engineering.",
+          "writing": "Several factors explain why young people are moving away from rural areas."
+        },
+        "syn": ["clarify", "describe", "make clear", "account for"],
+        "ant": ["confuse"],
+        "col": ["explain how", "explain why", "explain something to someone", "explain the reason", "explain clearly", "explain the difference"],
+        "grammar": "explain + noun / how / why / that clause. With a person, always use TO: explain something TO someone.",
+        "mistakes": "Do not say \"explain me the rule\". Say \"explain the rule TO me\". And not \"explain about the problem\" — say \"explain the problem\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "ex-PLAIN: you make it PLAIN (simple and clear) for someone.",
+        "formation": "Latin ex- (out) + planus (flat, clear) → explain: to lay something out flat so it is clear.",
+        "affixes": ["ex-"],
+        "forms": ["explains", "explained", "explaining"]
+      },
+      {
+        "word": "explanation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The words or reasons you give to make something clear or to say why it happened.",
+        "bn": "ব্যাখ্যা",
+        "ipa": "/ˌekspləˈneɪʃən/",
+        "say": "ek-spluh-NAY-shun",
+        "ex": {
+          "everyday": "He left the party early without any explanation.",
+          "professional": "The manager asked for a full explanation of the delay.",
+          "speaking": "My teacher always gave clear explanations, which is why I enjoyed her classes.",
+          "writing": "One possible explanation for the rise in obesity is the low price of fast food."
+        },
+        "syn": ["reason", "account", "clarification", "description"],
+        "ant": [],
+        "col": ["give an explanation", "clear explanation", "possible explanation", "explanation for", "explanation of", "without explanation", "detailed explanation"],
+        "grammar": "Countable or uncountable. an explanation FOR something (the reason why); an explanation OF something (how it works).",
+        "mistakes": "Spelling: the i of explain disappears — explanation, NOT \"explaination\". Say \"give an explanation\", not \"say an explanation\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "explAIN but explANation: the noun has a PLAN in it — exPLANation.",
+        "formation": "explain (verb) → explan- + -ation (noun ending) → explanation. The i is dropped.",
+        "affixes": ["ex-", "-ation"],
+        "forms": ["explanations"]
+      },
+      {
+        "word": "explanatory",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Giving information that helps people understand something.",
+        "bn": "ব্যাখ্যামূলক",
+        "ipa": "/ɪkˈsplænətɔːri/",
+        "say": "ik-SPLAN-uh-tor-ee",
+        "ex": {
+          "everyday": "The instructions are self-explanatory, so you will not need any help.",
+          "professional": "Please read the explanatory notes at the end of the contract.",
+          "speaking": "The app I use for studying is self-explanatory, so I learned it in five minutes.",
+          "writing": "Statistics should always be published with explanatory notes so that readers can understand them correctly."
+        },
+        "syn": ["descriptive", "illustrative"],
+        "ant": [],
+        "col": ["explanatory notes", "self-explanatory", "explanatory text", "explanatory leaflet", "explanatory power"],
+        "grammar": "Formal adjective, usually before a noun (explanatory notes). The compound \"self-explanatory\" (= easy to understand without help) is much more common in everyday use.",
+        "mistakes": "Not \"explainatory\". Like explanation, it has no i after the a: explanatory.",
+        "cefr": null,
+        "freq": "low",
+        "memory": "\"Self-explanatory\" = it explains itself. A good sign or button needs no extra words.",
+        "formation": "explain → explanat- + -ory (adjective ending) → explanatory. The i is dropped.",
+        "affixes": ["ex-", "-ory"],
+        "forms": []
+      },
+      {
+        "word": "unexplained",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "With no reason given or known.",
+        "bn": "যার কারণ জানা যায়নি; অব্যাখ্যাত",
+        "ipa": "/ˌʌnɪkˈspleɪnd/",
+        "say": "un-ik-SPLAYND",
+        "ex": {
+          "everyday": "There is an unexplained charge of twenty dollars on my phone bill.",
+          "professional": "Three unexplained absences in one month will lead to a meeting with HR.",
+          "speaking": "I love documentaries about unexplained mysteries, like ships that disappeared at sea.",
+          "writing": "The sudden fall in bird numbers remains unexplained, despite several years of research."
+        },
+        "syn": ["mysterious", "unknown", "unaccounted for"],
+        "ant": ["explained", "understood"],
+        "col": ["unexplained reason", "remain unexplained", "unexplained absence", "unexplained mystery", "unexplained weight loss", "unexplained delay"],
+        "grammar": "Adjective. Before a noun (an unexplained delay) or after remain / be (The cause remains unexplained).",
+        "mistakes": "Do not confuse with \"inexplicable\" (impossible to explain). Unexplained = not explained yet; an explanation may still be found.",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "un- = not. UNexplained = nobody has explained it — yet.",
+        "formation": "un- (not) + explained (past participle of explain) → unexplained.",
+        "affixes": ["un-", "ex-", "-ed"],
+        "forms": []
+      }
+    ]
+  }
+]

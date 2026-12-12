@@ -1,0 +1,687 @@
+[
+  {
+    "id": "export",
+    "base": "export",
+    "lists": ["oxford3000", "business", "ielts"],
+    "topics": ["economy", "globalization"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Export (verb) is the action of selling goods to another country. Export (noun) is that business, or a product sold abroad. An exporter is the person, company or country that does it.",
+    "root": { "form": "ex- + portare", "origin": "Latin", "meaning": "to carry out" },
+    "usage": {
+      "basic": "Bangladesh sells a lot of clothes to other countries.",
+      "improved": "Bangladesh exports a lot of clothes.",
+      "target": "exports",
+      "why": "\"Export\" already means \"sell to other countries\", so one exact verb replaces a whole phrase. It is the standard word in economics.",
+      "avoid": "Do not use \"export\" when one person sends something abroad. \"I exported a gift to my cousin in London\" is wrong — say \"I sent a gift\"."
+    },
+    "related": [
+      { "word": "import", "note": "The opposite: to buy and bring in goods from another country." },
+      { "word": "ship", "note": "To send goods to a customer, by any kind of transport. It can be inside one country." },
+      { "word": "tariff", "note": "A tax that a government puts on goods coming into or leaving the country." }
+    ],
+    "lookalikes": [
+      { "word": "expert", "note": "A person with special knowledge. Only one letter is different, so read carefully." }
+    ],
+    "members": [
+      {
+        "word": "export",
+        "pos": "verb",
+        "role": "base",
+        "def": "To sell and send goods or services to another country.",
+        "bn": "রপ্তানি করা",
+        "ipa": "/ɪkˈspɔːrt/",
+        "say": "ik-SPORT",
+        "ex": {
+          "everyday": "This farm exports most of its mangoes to Europe.",
+          "professional": "We plan to export our software to three new markets next year.",
+          "speaking": "My country exports a huge amount of clothing, and many people work in that industry.",
+          "writing": "Nations that export only raw materials remain weak when world prices fall."
+        },
+        "syn": ["sell abroad", "ship overseas"],
+        "ant": ["import"],
+        "col": ["export goods", "export oil", "export to Europe", "export products", "export worldwide"],
+        "grammar": "Transitive verb: export something TO a country. The stress is on the second syllable (ik-SPORT). In computing: export data / a file.",
+        "mistakes": "Use to for the place: not \"export in Europe\" but \"export to Europe\". Stress: the verb is exPORT, the noun is EXport.",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "EX = out (exit) + PORT (where ships leave): goods go OUT through the PORT.",
+        "formation": "ex- (out) + port (carry) → export. The noun has the same spelling but a different stress.",
+        "affixes": ["ex-"],
+        "forms": ["exports", "exported", "exporting"]
+      },
+      {
+        "word": "export",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The business of selling goods to other countries; a product that is sold abroad.",
+        "bn": "রপ্তানি, রপ্তানি পণ্য",
+        "ipa": "/ˈekspɔːrt/",
+        "say": "EK-sport",
+        "ex": {
+          "everyday": "Tea is one of the oldest exports of this region.",
+          "professional": "Exports rose by twelve percent in the last quarter.",
+          "speaking": "Clothing is the main export of my country, so it matters a lot to our economy.",
+          "writing": "A country that depends on a single export is easily hurt by changes in demand."
+        },
+        "syn": ["foreign sales"],
+        "ant": ["import"],
+        "col": ["main export", "export market", "export earnings", "export of goods", "boost exports", "ban on exports"],
+        "grammar": "Countable (a major export; exports fell) or uncountable (the export of rice). Pattern: the export OF something TO a place. Often used before a noun: export market.",
+        "mistakes": "The noun is stressed on the first syllable: EK-sport. Say \"the export of rice\", not \"the export for rice\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Noun = stress first (EXport), verb = stress last (exPORT) — the same rule as record and present.",
+        "formation": "The same spelling as the verb export; only the stress moves to the first syllable.",
+        "affixes": ["ex-"],
+        "forms": ["exports"]
+      },
+      {
+        "word": "exporter",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person, company or country that sells goods to other countries.",
+        "bn": "রপ্তানিকারক",
+        "ipa": "/ɪkˈspɔːrtər/",
+        "say": "ik-SPOR-ter",
+        "ex": {
+          "everyday": "My neighbor is a fish exporter and travels abroad very often.",
+          "professional": "The firm has become the leading exporter of leather goods in the region.",
+          "speaking": "My country is one of the world's biggest exporters of ready-made clothes.",
+          "writing": "Major oil exporters gain great political influence when energy prices rise."
+        },
+        "syn": ["seller", "supplier"],
+        "ant": ["importer"],
+        "col": ["leading exporter", "major exporter", "oil exporter", "exporter of rice", "world's largest exporter"],
+        "grammar": "Countable noun. Pattern: an exporter OF something. Used for people, companies and whole countries.",
+        "mistakes": "Use of: not \"an exporter for tea\" but \"an exporter of tea\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "-er is the one who does it: the exportER exports.",
+        "formation": "export (verb) + -er (a person or thing that does something) → exporter.",
+        "affixes": ["ex-", "-er"],
+        "forms": ["exporters"]
+      }
+    ]
+  },
+  {
+    "id": "import",
+    "base": "import",
+    "lists": ["oxford3000", "business", "ielts"],
+    "topics": ["economy", "globalization"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Import (verb) is the action of buying goods from another country and bringing them in. Import (noun) is that business, or a product brought in from abroad. An importer is the person, company or country that does it.",
+    "root": { "form": "in- + portare", "origin": "Latin", "meaning": "to carry in" },
+    "usage": {
+      "basic": "The country buys most of its oil from other countries.",
+      "improved": "The country imports most of its oil.",
+      "target": "imports",
+      "why": "\"Import\" already means \"buy from other countries and bring in\", so the sentence becomes shorter and more exact.",
+      "avoid": "Do not use \"import\" for your own online shopping. \"I imported shoes from a website\" sounds odd — say \"I ordered shoes from abroad\"."
+    },
+    "related": [
+      { "word": "export", "note": "The opposite: to sell and send goods to another country." },
+      { "word": "tariff", "note": "A tax on goods that are brought into a country." },
+      { "word": "foreign", "note": "From another country. Imported goods are foreign goods." }
+    ],
+    "lookalikes": [
+      { "word": "important", "note": "Having great value or effect. It looks like import + ant, but in modern English it is not about trade." }
+    ],
+    "members": [
+      {
+        "word": "import",
+        "pos": "verb",
+        "role": "base",
+        "def": "To buy goods or services from another country and bring them into your own.",
+        "bn": "আমদানি করা",
+        "ipa": "/ɪmˈpɔːrt/",
+        "say": "im-PORT",
+        "ex": {
+          "everyday": "This shop imports cheese from Italy and France.",
+          "professional": "We import most of our raw materials from China.",
+          "speaking": "My country imports a lot of fuel, so petrol prices change quite often.",
+          "writing": "Countries that import most of their food are at risk when global prices rise."
+        },
+        "syn": ["bring in", "buy from abroad"],
+        "ant": ["export"],
+        "col": ["import goods", "import oil", "import from China", "import food", "import cars"],
+        "grammar": "Transitive verb: import something FROM a country (INTO a country). The stress is on the second syllable (im-PORT). In computing: import data / a file.",
+        "mistakes": "Use from for the source: not \"import of China\" but \"import from China\". Stress: the verb is imPORT, the noun is IMport.",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "IM = in + PORT: goods come INto the country through the PORT.",
+        "formation": "im- (a form of in-, meaning \"into\") + port (carry) → import. in- becomes im- before p.",
+        "affixes": ["im-"],
+        "forms": ["imports", "imported", "importing"]
+      },
+      {
+        "word": "import",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The business of bringing goods in from other countries; a product that comes from abroad.",
+        "bn": "আমদানি, আমদানি পণ্য",
+        "ipa": "/ˈɪmpɔːrt/",
+        "say": "IM-port",
+        "ex": {
+          "everyday": "Cheap imports have filled the local markets.",
+          "professional": "The new rules will raise the cost of imports from Asia.",
+          "speaking": "Most of the phones in my country are imports, because we don't produce many ourselves.",
+          "writing": "Higher taxes on imports may protect local industries but also raise prices for consumers."
+        },
+        "syn": ["foreign goods"],
+        "ant": ["export"],
+        "col": ["cheap imports", "import tax", "import duty", "food imports", "ban on imports", "import of goods"],
+        "grammar": "Countable (cheap imports) or uncountable (the import of weapons). Pattern: the import OF something FROM a place. Often used before a noun: import duty.",
+        "mistakes": "The noun is stressed on the first syllable: IM-port. Say \"imports from Japan\", not \"imports of Japan\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Noun = stress first (IMport), verb = stress last (imPORT) — exactly like export.",
+        "formation": "The same spelling as the verb import; only the stress moves to the first syllable.",
+        "affixes": ["im-"],
+        "forms": ["imports"]
+      },
+      {
+        "word": "importer",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person, company or country that buys goods from other countries to sell or use.",
+        "bn": "আমদানিকারক",
+        "ipa": "/ɪmˈpɔːrtər/",
+        "say": "im-POR-ter",
+        "ex": {
+          "everyday": "His father is a car importer with a showroom in the city.",
+          "professional": "We work with a local importer who handles all the customs paperwork.",
+          "speaking": "My country is a big importer of oil, so world prices affect us directly.",
+          "writing": "Large food importers suffer most when harvests fail in other parts of the world."
+        },
+        "syn": ["buyer"],
+        "ant": ["exporter"],
+        "col": ["major importer", "oil importer", "importer of cars", "net importer", "largest importer"],
+        "grammar": "Countable noun. Pattern: an importer OF something. Used for people, companies and whole countries.",
+        "mistakes": "Use of: not \"an importer for wheat\" but \"an importer of wheat\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "-er is the one who does it: the importER imports.",
+        "formation": "import (verb) + -er (a person or thing that does something) → importer.",
+        "affixes": ["im-", "-er"],
+        "forms": ["importers"]
+      }
+    ]
+  },
+  {
+    "id": "fund",
+    "base": "fund",
+    "lists": ["awl", "oxford3000", "business", "ielts"],
+    "topics": ["economy", "government", "education"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "A fund is money collected and kept for a special purpose. To fund something is to provide the money for it. Funding is the money that is provided. Fundraising is the activity of collecting money for a cause. Underfunded describes something that does not receive enough money.",
+    "root": { "form": "fundus", "origin": "Latin", "meaning": "bottom, base — the base of money that something stands on" },
+    "usage": {
+      "basic": "The government gives the money for this research project.",
+      "improved": "The government funds this research project.",
+      "target": "funds",
+      "why": "\"Fund\" means \"provide the money for\" in one word. It is the normal verb for projects, schools, research and public services.",
+      "avoid": "Do not use \"fund\" for small personal payments. \"My father funded my lunch\" sounds strange — say \"My father paid for my lunch\"."
+    },
+    "related": [
+      { "word": "grant", "note": "Money given by a government or organization for a special purpose, which you do not pay back." },
+      { "word": "sponsor", "note": "To pay for an event or a person, often to advertise your own name." },
+      { "word": "budget", "note": "A plan for how available money will be used." }
+    ],
+    "lookalikes": [
+      { "word": "refund", "note": "Money given back to you. It looks like re- + fund, but it comes from a different Latin word meaning \"to pour back\"." },
+      { "word": "found", "note": "To start an organization (found a company). Different from fund, which is about money." },
+      { "word": "fundamental", "note": "Basic and very important. It shares the old root \"bottom\", but it is not about money." }
+    ],
+    "members": [
+      {
+        "word": "fund",
+        "pos": "noun",
+        "role": "base",
+        "def": "An amount of money that is collected and kept for a special purpose.",
+        "bn": "তহবিল",
+        "ipa": "/fʌnd/",
+        "say": "FUND",
+        "ex": {
+          "everyday": "Our family keeps a small fund for medical emergencies.",
+          "professional": "The project was delayed because of a lack of funds.",
+          "speaking": "My classmates and I set up a fund to help a friend whose house was flooded.",
+          "writing": "A special fund should be created to support victims of natural disasters."
+        },
+        "syn": ["reserve", "pool", "money"],
+        "ant": [],
+        "col": ["raise funds", "set up a fund", "pension fund", "emergency fund", "lack of funds", "public funds"],
+        "grammar": "Countable: a fund FOR something. The plural funds also means money in general: We ran out of funds.",
+        "mistakes": "Say \"raise funds\", not \"rise funds\" or \"collect fund\". For money in general use the plural: \"public funds\", not \"public fund\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "A fund is the FOUNDation of money under a project — both words come from \"bottom\".",
+        "formation": "A base noun from Latin fundus (bottom, base). The verb has the same form.",
+        "affixes": [],
+        "forms": ["funds"]
+      },
+      {
+        "word": "fund",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To provide the money that something needs.",
+        "bn": "অর্থায়ন করা, টাকা জোগানো",
+        "ipa": "/fʌnd/",
+        "say": "FUND",
+        "ex": {
+          "everyday": "She funded her studies by working in a café at weekends.",
+          "professional": "The expansion will be funded by a bank loan.",
+          "speaking": "My parents funded my first year at university, and after that I got a part-time job.",
+          "writing": "Museums and libraries should be funded by the state because they educate the public."
+        },
+        "syn": ["finance", "pay for", "sponsor"],
+        "ant": [],
+        "col": ["fund a project", "fund research", "publicly funded", "privately funded", "fully funded", "fund education"],
+        "grammar": "Transitive verb: fund + project / research / program. Very often passive, with by: funded BY the government. Common compounds: state-funded, well-funded.",
+        "mistakes": "Do not add a preposition: not \"fund for the project\" but \"fund the project\". Do not confuse with found (to start an organization).",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "To fund a project is to put FUNDS under it so that it can stand.",
+        "formation": "The same form as the noun fund; no ending is added.",
+        "affixes": [],
+        "forms": ["funds", "funded", "funding"]
+      },
+      {
+        "word": "funding",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Money that a government or organization gives for a special purpose.",
+        "bn": "অর্থায়ন, বরাদ্দ অর্থ",
+        "ipa": "/ˈfʌndɪŋ/",
+        "say": "FUN-ding",
+        "ex": {
+          "everyday": "The local sports club lost its funding and had to close.",
+          "professional": "We have applied for funding to hire two more researchers.",
+          "speaking": "I believe schools in my area need more funding for science labs.",
+          "writing": "Increased funding for public transport would reduce both traffic and pollution."
+        },
+        "syn": ["financing", "money", "support"],
+        "ant": [],
+        "col": ["government funding", "research funding", "apply for funding", "funding cuts", "lack of funding", "secure funding"],
+        "grammar": "Uncountable noun. Patterns: funding FOR something; funding FROM an organization. Never \"a funding\" or \"fundings\".",
+        "mistakes": "Not \"many fundings\" but \"a lot of funding\". Use for: \"funding for schools\", not \"funding to schools\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Funding is uncountable, like money: more funding, less funding — no -s.",
+        "formation": "fund (verb) + -ing → funding (noun).",
+        "affixes": ["-ing"],
+        "forms": []
+      },
+      {
+        "word": "fundraising",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The activity of collecting money for a charity, a cause or an organization.",
+        "bn": "তহবিল সংগ্রহ",
+        "ipa": "/ˈfʌndreɪzɪŋ/",
+        "say": "FUND-ray-zing",
+        "ex": {
+          "everyday": "The school held a fundraising dinner to buy new books.",
+          "professional": "She manages fundraising for a large children's charity.",
+          "speaking": "At university I helped with fundraising for flood victims, which taught me a lot.",
+          "writing": "Hospitals should not have to depend on fundraising to buy essential equipment."
+        },
+        "syn": ["money collection", "appeal"],
+        "ant": [],
+        "col": ["fundraising event", "fundraising campaign", "fundraising target", "charity fundraising", "fundraising efforts"],
+        "grammar": "Uncountable noun, written as one word. Very often used before another noun: a fundraising event.",
+        "mistakes": "The verb phrase is \"raise funds\" (two words); the noun is \"fundraising\" (one word). Not \"do a fundraise\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "fund + raising: you RAISE FUNDS, so the activity is FUNDRAISING.",
+        "formation": "fund (noun) + raising (from the verb raise) → fundraising, a compound noun.",
+        "affixes": ["-ing"],
+        "forms": []
+      },
+      {
+        "word": "underfunded",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Not given enough money to work well.",
+        "bn": "প্রয়োজনের তুলনায় কম অর্থ বরাদ্দ পাওয়া",
+        "ipa": "/ˌʌndərˈfʌndɪd/",
+        "say": "un-der-FUN-did",
+        "ex": {
+          "everyday": "The village clinic is badly underfunded and has only one nurse.",
+          "professional": "The marketing team has been underfunded for years.",
+          "speaking": "In my opinion, public schools in my area are seriously underfunded.",
+          "writing": "Underfunded hospitals cannot provide the quality of care that patients deserve."
+        },
+        "syn": ["short of money", "under-resourced"],
+        "ant": ["well-funded"],
+        "col": ["seriously underfunded", "chronically underfunded", "underfunded schools", "underfunded hospitals", "badly underfunded"],
+        "grammar": "Adjective. Before a noun (underfunded schools) or after be (The service is underfunded). Used for organizations and services, not for people.",
+        "mistakes": "Do not use it for a person: not \"I am underfunded this month\" but \"I am short of money this month\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "under- = too little: underfunded = funded UNDER the level that is needed.",
+        "formation": "under- (too little) + fund (verb) + -ed → underfunded.",
+        "affixes": ["under-", "-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "inflate",
+    "base": "inflate",
+    "lists": ["ielts", "business"],
+    "topics": ["economy"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Inflate is the verb: to fill something with air, or to make a number or price bigger than it should be. Inflation is the general rise in prices in an economy. Inflationary describes something that causes inflation. Inflated describes a price or number that is higher than it should be. Deflation is the opposite of inflation: a general fall in prices.",
+    "root": { "form": "in- + flare", "origin": "Latin", "meaning": "to blow into" },
+    "usage": {
+      "basic": "Prices keep going up, so people can buy less with the same money.",
+      "improved": "Because of inflation, people can buy less with the same money.",
+      "target": "inflation",
+      "why": "\"Inflation\" is the exact economic term for a general rise in prices. One noun replaces a whole clause and sounds academic.",
+      "avoid": "Inflation is about prices in the whole economy, not one bill. Do not say \"the inflation of my phone bill\" — say \"the increase in my phone bill\"."
+    },
+    "related": [
+      { "word": "cost of living", "note": "The amount of money people need for food, housing and other basic things. Inflation raises it." },
+      { "word": "recession", "note": "A period when the economy becomes smaller and many people lose their jobs." },
+      { "word": "exaggerate", "note": "To make something sound bigger or better than it is. Close to the \"make bigger\" meaning of inflate." }
+    ],
+    "lookalikes": [
+      { "word": "inflame", "note": "To make someone very angry, or to make a part of the body red and swollen. Not about air or prices." },
+      { "word": "inflict", "note": "To make someone suffer something bad (inflict pain). Only the first letters are the same." }
+    ],
+    "members": [
+      {
+        "word": "inflate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To fill something with air; to make a price or number higher than it should be.",
+        "bn": "ফোলানো; (দাম বা সংখ্যা) কৃত্রিমভাবে বাড়ানো",
+        "ipa": "/ɪnˈfleɪt/",
+        "say": "in-FLAYT",
+        "ex": {
+          "everyday": "We need to inflate the tires before the long drive.",
+          "professional": "The manager was accused of inflating the sales figures.",
+          "speaking": "I think some shops inflate their prices just before a festival.",
+          "writing": "Heavy demand from investors can inflate house prices far beyond the reach of ordinary buyers."
+        },
+        "syn": ["blow up", "pump up", "exaggerate"],
+        "ant": ["deflate", "reduce"],
+        "col": ["inflate a tire", "inflate prices", "inflate the figures", "inflate a balloon", "artificially inflate"],
+        "grammar": "Transitive (inflate a balloon) or intransitive (The life jacket inflates by itself). For prices and numbers it is usually transitive.",
+        "mistakes": "For ordinary price rises use rise or increase: not \"Prices inflated last year\" but \"Prices rose last year\". Inflate suggests that something was pushed up unfairly.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "A balloon inFLATEs when you blow INto it — prices can be blown up in the same way.",
+        "formation": "in- (into) + flate (from Latin flare, to blow) → inflate.",
+        "affixes": ["in-"],
+        "forms": ["inflates", "inflated", "inflating"]
+      },
+      {
+        "word": "inflation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A general rise in the prices of goods and services over time, so that money buys less.",
+        "bn": "মূল্যস্ফীতি",
+        "ipa": "/ɪnˈfleɪʃən/",
+        "say": "in-FLAY-shun",
+        "ex": {
+          "everyday": "Because of inflation, our weekly shopping costs much more than before.",
+          "professional": "Salaries have not kept up with inflation for three years.",
+          "speaking": "Inflation has been quite high in my country recently, so people are spending carefully.",
+          "writing": "High inflation hurts the poor most because they spend most of their income on food."
+        },
+        "syn": ["rising prices", "price increases"],
+        "ant": ["deflation"],
+        "col": ["high inflation", "rate of inflation", "control inflation", "rising inflation", "keep up with inflation", "inflation rate"],
+        "grammar": "Uncountable noun. No article in general statements: Inflation is rising. Patterns: the rate OF inflation; inflation OF five percent.",
+        "mistakes": "Inflation is high or low, not \"expensive\" or \"big\". Do not say \"inflations\". Say \"Inflation rose\", not \"Inflation increased up\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Prices swell up like a balloon being inFLATed — that is inFLATion.",
+        "formation": "inflate (verb) → inflat- + -ion → inflation (noun). The final e is dropped.",
+        "affixes": ["in-", "-ion"],
+        "forms": []
+      },
+      {
+        "word": "inflationary",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Causing prices to rise, or connected with rising prices.",
+        "bn": "মূল্যস্ফীতি সৃষ্টিকারী, মূল্যস্ফীতিজনিত",
+        "ipa": "/ɪnˈfleɪʃəneri/",
+        "say": "in-FLAY-shuh-ner-ee",
+        "ex": {
+          "everyday": "The news said that higher fuel costs would have an inflationary effect on food.",
+          "professional": "The central bank raised interest rates to reduce inflationary pressure.",
+          "speaking": "I read that printing too much money is inflationary, which makes sense to me.",
+          "writing": "Large wage increases without higher output can have inflationary consequences."
+        },
+        "syn": ["price-raising"],
+        "ant": ["deflationary"],
+        "col": ["inflationary pressure", "inflationary effect", "inflationary policy", "inflationary spiral", "inflationary period"],
+        "grammar": "Adjective, formal and mostly used in economics. Nearly always before a noun: inflationary pressure.",
+        "mistakes": "Do not use it to mean \"expensive\". Not \"an inflationary phone\" but \"an expensive phone\". It describes causes and effects in the economy.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "inflation + -ary = belonging to inflation, like revolution → revolutionary.",
+        "formation": "inflation (noun) + -ary → inflationary (adjective).",
+        "affixes": ["in-", "-ary"],
+        "forms": []
+      },
+      {
+        "word": "inflated",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Higher or bigger than is reasonable or true; filled with air.",
+        "bn": "অস্বাভাবিক বেশি, অতিরঞ্জিত; ফোলানো",
+        "ipa": "/ɪnˈfleɪtɪd/",
+        "say": "in-FLAY-tid",
+        "ex": {
+          "everyday": "Tourists often pay inflated prices near the main square.",
+          "professional": "The report was based on inflated estimates of future demand.",
+          "speaking": "I avoid buying tickets at the last minute because the prices are usually inflated.",
+          "writing": "Inflated property values make it almost impossible for young people to buy a home."
+        },
+        "syn": ["excessive", "exaggerated", "overpriced"],
+        "ant": ["reasonable", "deflated"],
+        "col": ["inflated prices", "inflated figures", "inflated salary", "inflated ego", "grossly inflated"],
+        "grammar": "Adjective made from the past participle of inflate. Before a noun (inflated prices) or after be. As a verb form: The balloon was inflated (action); as an adjective: inflated prices (a state).",
+        "mistakes": "Inflated means \"too high, unfairly high\", not just \"high\". A fair but high price is not an inflated price.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "An inflated price is a price with too much air in it — blown up beyond its real size.",
+        "formation": "inflate (verb) + -ed → inflated (adjective).",
+        "affixes": ["in-", "-ed"],
+        "forms": []
+      },
+      {
+        "word": "deflation",
+        "pos": "noun",
+        "role": "negative",
+        "def": "A general fall in the prices of goods and services in an economy.",
+        "bn": "মূল্যসংকোচন, মূল্যহ্রাস",
+        "ipa": "/dɪˈfleɪʃən/",
+        "say": "dih-FLAY-shun",
+        "ex": {
+          "everyday": "The teacher explained that deflation means prices are falling everywhere.",
+          "professional": "The central bank cut interest rates to prevent deflation.",
+          "speaking": "I used to think deflation was good news, but I learned it can cause job losses.",
+          "writing": "Deflation may seem attractive to consumers, yet it discourages spending and investment."
+        },
+        "syn": ["falling prices"],
+        "ant": ["inflation"],
+        "col": ["risk of deflation", "period of deflation", "prevent deflation", "fear of deflation", "fall into deflation"],
+        "grammar": "Uncountable noun used in economics. No article in general statements: Deflation is rare. The verb is deflate (to let air out; to make prices fall).",
+        "mistakes": "Deflation is not simply \"low inflation\". Low inflation means prices rise slowly; deflation means prices actually fall.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "de- = down or away: DEflation lets the air out, and prices go DOWN.",
+        "formation": "The prefix in- of inflation is replaced by de- (down, away) → deflation. Verb: deflate.",
+        "affixes": ["de-", "-ion"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "insure",
+    "base": "insure",
+    "lists": ["oxford3000", "business", "healthcare", "everyday"],
+    "topics": ["economy", "healthcare"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Insure is the action: to arrange for a company to pay you if something bad happens. Insurance is that arrangement. An insurer is the company that provides it. Insured describes a person or thing that has insurance. Uninsured describes one that does not.",
+    "root": { "form": "en- + sure", "origin": "Old French", "meaning": "to make safe or certain" },
+    "usage": {
+      "basic": "We pay a company every year so that we get money if our house is damaged.",
+      "improved": "We have home insurance in case our house is damaged.",
+      "target": "insurance",
+      "why": "\"Insurance\" names the whole arrangement in one word, so you do not need to explain how it works.",
+      "avoid": "Do not use \"insure\" to mean \"make sure\". \"Please insure that the door is locked\" is wrong — write \"Please ensure that the door is locked\"."
+    },
+    "related": [
+      { "word": "cover", "note": "The protection that insurance gives you: This policy gives full cover for theft." },
+      { "word": "premium", "note": "The money you pay regularly for insurance." },
+      { "word": "protect", "note": "To keep someone or something safe. Insurance protects you from a big financial loss." }
+    ],
+    "lookalikes": [
+      { "word": "ensure", "note": "To make sure that something happens. It sounds almost the same as insure but has nothing to do with money." },
+      { "word": "assure", "note": "To tell someone something confidently so that they stop worrying: I assure you it is safe." }
+    ],
+    "members": [
+      {
+        "word": "insure",
+        "pos": "verb",
+        "role": "base",
+        "def": "To pay a company regularly so that it will give you money if you lose something, get ill or have an accident.",
+        "bn": "বিমা করা",
+        "ipa": "/ɪnˈʃʊr/",
+        "say": "in-SHOOR",
+        "ex": {
+          "everyday": "We insured the new car before driving it home.",
+          "professional": "All company laptops are insured against theft and damage.",
+          "speaking": "I always insure my luggage when I travel abroad, just to be safe.",
+          "writing": "Farmers should be encouraged to insure their crops against floods and drought."
+        },
+        "syn": ["cover", "protect"],
+        "ant": [],
+        "col": ["insure a car", "insure against theft", "insure your home", "fully insured", "insure for a million"],
+        "grammar": "Transitive verb. Patterns: insure something AGAINST a risk; insure something FOR an amount; insure something WITH a company.",
+        "mistakes": "Do not confuse insure (buy insurance) with ensure (make sure). Not \"insure for theft\" but \"insure against theft\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "INsure = INsurance = INcome protected. For \"make sure\", use Ensure with an E.",
+        "formation": "A spelling variant of ensure that took the special money meaning. Base verb of the family.",
+        "affixes": [],
+        "forms": ["insures", "insured", "insuring"]
+      },
+      {
+        "word": "insurance",
+        "pos": "noun",
+        "role": "derived",
+        "def": "An arrangement in which you pay a company, and it pays the costs if you have an accident, illness or loss.",
+        "bn": "বিমা",
+        "ipa": "/ɪnˈʃʊrəns/",
+        "say": "in-SHOOR-uns",
+        "ex": {
+          "everyday": "Does your insurance cover a broken phone screen?",
+          "professional": "The job offer includes health insurance for the whole family.",
+          "speaking": "I bought travel insurance for my last trip, and luckily I didn't need it.",
+          "writing": "In countries without public health care, medical insurance is essential for every family."
+        },
+        "syn": ["cover", "protection"],
+        "ant": [],
+        "col": ["health insurance", "travel insurance", "insurance company", "insurance policy", "take out insurance", "life insurance"],
+        "grammar": "Uncountable noun. Patterns: insurance AGAINST fire; insurance ON a car; take out insurance. Often used before a noun: insurance company.",
+        "mistakes": "Not \"an insurance\" or \"insurances\": say \"insurance\" or \"an insurance policy\". Say \"take out insurance\", not \"make an insurance\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Insurance is an umbrella you pay for on sunny days so that you stay dry on the rainy one.",
+        "formation": "insure (verb) → insur- + -ance → insurance (noun). The final e is dropped.",
+        "affixes": ["-ance"],
+        "forms": []
+      },
+      {
+        "word": "insurer",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A company that sells insurance and pays when something goes wrong.",
+        "bn": "বিমা কোম্পানি, বিমাকারী",
+        "ipa": "/ɪnˈʃʊrər/",
+        "say": "in-SHOOR-er",
+        "ex": {
+          "everyday": "My insurer paid for the repairs after the storm.",
+          "professional": "Please inform your insurer within 24 hours of the accident.",
+          "speaking": "I changed my insurer last year because the old one was too slow to pay.",
+          "writing": "Private insurers often refuse to cover people who already have serious illnesses."
+        },
+        "syn": ["insurance company", "underwriter"],
+        "ant": [],
+        "col": ["health insurer", "private insurer", "contact your insurer", "major insurer", "car insurer"],
+        "grammar": "Countable noun. It normally means a company, not a single person. Often with a possessive: your insurer.",
+        "mistakes": "The insurer is the company that pays; the insured is the customer who is protected. Do not mix them up.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "-er is the one who does it: the insurER insures you.",
+        "formation": "insure (verb) + -er → insurer. Only -r is added because the verb already ends in e.",
+        "affixes": ["-er"],
+        "forms": ["insurers"]
+      },
+      {
+        "word": "insured",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Protected by insurance.",
+        "bn": "বিমাকৃত, বিমার আওতাভুক্ত",
+        "ipa": "/ɪnˈʃʊrd/",
+        "say": "in-SHOORD",
+        "ex": {
+          "everyday": "Luckily the bike was insured, so we got a new one.",
+          "professional": "Only insured drivers may use the company vehicles.",
+          "speaking": "I feel much calmer when I travel because I know I am fully insured.",
+          "writing": "Insured patients receive faster treatment than those who must pay from their own pockets."
+        },
+        "syn": ["covered", "protected"],
+        "ant": ["uninsured"],
+        "col": ["fully insured", "insured driver", "insured against fire", "insured person", "properly insured"],
+        "grammar": "Adjective made from the past participle of insure. After be (Are you insured?) or before a noun (an insured vehicle). \"The insured\" is a formal noun for the person who has the policy.",
+        "mistakes": "Say \"I am insured\", not \"I have insured\" when you mean you have insurance. Use against: insured against theft.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "insurED = protectED: the job is already done, so you are safe.",
+        "formation": "insure (verb) + -d → insured (adjective).",
+        "affixes": ["-ed"],
+        "forms": []
+      },
+      {
+        "word": "uninsured",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not protected by insurance.",
+        "bn": "বিমাহীন, বিমার বাইরে",
+        "ipa": "/ˌʌnɪnˈʃʊrd/",
+        "say": "un-in-SHOORD",
+        "ex": {
+          "everyday": "The other driver was uninsured, so we had to pay for the damage ourselves.",
+          "professional": "Uninsured losses from the fire reached two million dollars.",
+          "speaking": "Most people in my village are uninsured, so a serious illness can ruin a family.",
+          "writing": "Uninsured workers often delay medical treatment until their condition becomes dangerous."
+        },
+        "syn": ["unprotected", "not covered"],
+        "ant": ["insured", "covered"],
+        "col": ["uninsured driver", "uninsured patients", "uninsured losses", "remain uninsured", "the uninsured"],
+        "grammar": "Adjective. Before a noun (uninsured drivers) or after be. \"The uninsured\" (plural meaning) = people who have no insurance.",
+        "mistakes": "The prefix is un-: uninsured, not \"non-insured\" or \"disinsured\" in normal English.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "un- = not: UNinsured = NOT insured, standing in the rain with no umbrella.",
+        "formation": "un- (not) + insured → uninsured.",
+        "affixes": ["un-", "-ed"],
+        "forms": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,896 @@
+[
+ {
+  "id": "morbid",
+  "base": "morbid",
+  "lists": [
+   "ielts",
+   "healthcare"
+  ],
+  "topics": [
+   "healthcare",
+   "psychology"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Morbid is the adjective: too interested in death, disease and other unpleasant things; in medicine it means connected with disease. Morbidly is the adverb: in a morbid way, or (in medicine) to a degree that harms health. Morbidity is the medical noun: the state of being ill, or how common an illness is in a group.",
+  "root": {
+   "form": "morbus",
+   "origin": "Latin",
+   "meaning": "disease; morbidus meant diseased, sick"
+  },
+  "usage": {
+   "basic": "He has a strange and unhealthy interest in accidents and death.",
+   "improved": "He has a morbid interest in accidents and death.",
+   "target": "morbid",
+   "why": "\"Morbid\" is the exact word for an interest in death or disaster that is stronger than is healthy. One word replaces \"strange and unhealthy\".",
+   "avoid": "Do not use \"morbid\" for a person who is only quiet or sad, and do not use it about someone who has just lost a family member. \"She has been morbid since her father died\" is wrong and unkind; say \"She has been very sad\"."
+  },
+  "related": [
+   {
+    "word": "gloomy",
+    "note": "Sad and without hope, or dark. A gloomy person feels low; a morbid person keeps turning to the subject of death."
+   },
+   {
+    "word": "gruesome",
+    "note": "Very unpleasant and shocking, usually because of death or injury: a gruesome accident. Gruesome describes the thing; morbid describes the interest in it."
+   },
+   {
+    "word": "unhealthy",
+    "note": "A simpler word that often fits: an unhealthy interest in other people's problems."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "mortality",
+    "note": "Death, or the number of deaths in a group. It comes from a different Latin word, mors (death). Morbidity is about illness, not death."
+   }
+  ],
+  "members": [
+   {
+    "word": "morbid",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Having or showing too much interest in death, disease and other unpleasant things.",
+    "bn": "মৃত্যু বা অপ্রীতিকর বিষয়ে অস্বাভাবিক আগ্রহী; বিকারগ্রস্ত",
+    "ipa": "/ˈmɔːrbɪd/",
+    "say": "MOR-bid",
+    "ex": {
+     "everyday": "My brother has a morbid habit of reading about plane crashes before every flight.",
+     "professional": "The editor cut the photos of the accident because they would only feed readers' morbid curiosity.",
+     "speaking": "I don't want to sound morbid, but I have already told my family what to do with my savings when I die.",
+     "writing": "Some critics argue that crime programs encourage a morbid interest in violence among viewers."
+    },
+    "syn": [
+     "dark",
+     "unhealthy",
+     "gloomy"
+    ],
+    "ant": [
+     "cheerful"
+    ],
+    "col": [
+     "morbid curiosity",
+     "a morbid fascination",
+     "a morbid interest",
+     "morbid thoughts",
+     "a morbid sense of humor",
+     "a morbid fear"
+    ],
+    "grammar": "Adjective, before a noun (morbid curiosity) or after a verb (Don't be so morbid). In medical English it also means \"connected with disease\", as in morbid obesity; in this sense it is used only before a noun.",
+    "mistakes": "Morbid does not simply mean \"sad\" or \"depressed\". Say \"I feel sad today\", not \"I feel morbid today\". Morbid is about an unhealthy interest in death and other dark subjects.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A MORbid mind wants to know MORe about death and disaster than is good for it.",
+    "formation": "From Latin morbidus (diseased), from morbus (disease). The everyday meaning, an unhealthy interest in death, grew from the idea of a sick mind. It is the base word of this family.",
+    "affixes": [],
+    "forms": [],
+    "senses": [
+     {
+      "id": "morbid|adjective#2",
+      "def": "(Medical) connected with disease, or caused by it.",
+      "bn": "রোগসংক্রান্ত; রোগজনিত",
+      "ex": "The doctor explained that morbid obesity puts a heavy strain on the heart."
+     }
+    ]
+   },
+   {
+    "word": "morbidly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that shows too much interest in death or unpleasant things; in medical use, to a degree that is dangerous to health.",
+    "bn": "অস্বাভাবিক বা অসুস্থ আগ্রহ নিয়ে; (চিকিৎসায়) বিপজ্জনক মাত্রায়",
+    "ipa": "/ˈmɔːrbɪdli/",
+    "say": "MOR-bid-lee",
+    "ex": {
+     "everyday": "The children were morbidly fascinated by the dead bird in the garden.",
+     "professional": "The clinic runs a special program for patients who are morbidly obese.",
+     "speaking": "I'm morbidly curious about true crime stories, although they sometimes keep me awake at night.",
+     "writing": "News reports that dwell morbidly on the details of a tragedy do little to inform the public."
+    },
+    "syn": [
+     "unhealthily"
+    ],
+    "ant": [],
+    "col": [
+     "morbidly obese",
+     "morbidly curious",
+     "morbidly fascinated",
+     "morbidly afraid",
+     "dwell morbidly on something"
+    ],
+    "grammar": "Adverb, mostly before an adjective: morbidly curious, morbidly obese. \"Morbidly obese\" is a fixed medical phrase for a person whose weight is a serious danger to health.",
+    "mistakes": "In \"morbidly obese\" the word does not mean \"interested in death\"; it has the medical sense, \"to a degree that causes disease\". Do not use morbidly as a general word for \"very\": say \"extremely tired\", not \"morbidly tired\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "morbid + ly. If you cannot stop looking at something horrible, you are morbidly curious.",
+    "formation": "morbid (adjective) + -ly → morbidly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "morbidity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The state of being ill or having a disease; also how often a disease appears in a group of people.",
+    "bn": "অসুস্থতা; রোগগ্রস্ততা; রোগের হার",
+    "ipa": "/mɔːrˈbɪdəti/",
+    "say": "mor-BID-uh-tee",
+    "ex": {
+     "everyday": "The nurse explained that morbidity means illness, while mortality means death.",
+     "professional": "The health department tracks morbidity from diabetes in every district.",
+     "speaking": "I learned the word morbidity from my cousin, who is a doctor and talks about hospital figures all the time.",
+     "writing": "Clean water and vaccination are widely seen as effective ways to reduce childhood morbidity."
+    },
+    "syn": [
+     "illness",
+     "disease"
+    ],
+    "ant": [],
+    "col": [
+     "morbidity rate",
+     "morbidity and mortality",
+     "reduce morbidity",
+     "maternal morbidity",
+     "a major cause of morbidity"
+    ],
+    "grammar": "Usually an uncountable noun, used in medical and public health writing: morbidity from malaria, morbidity among older people. It often stands beside mortality (death): morbidity and mortality. Doctors also use the related word comorbidity for a second illness that a patient has at the same time.",
+    "mistakes": "Do not confuse morbidity with mortality. Morbidity is about illness; mortality is about death. A disease can have high morbidity (many people fall ill) but low mortality (few die). In everyday talk, say \"illness\", not \"morbidity\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "morBIDity = illness; morTALity = death (like mortal). The two words often travel together in health reports.",
+    "formation": "morbid (adjective, in its medical sense) + -ity → morbidity (noun).",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "mutate",
+  "base": "mutate",
+  "lists": [
+   "science",
+   "healthcare",
+   "ielts"
+  ],
+  "topics": [
+   "science",
+   "healthcare",
+   "research"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Mutate is the action: to change into a new form, especially when the genes of a living thing change. A mutation is the change itself, or the process. A mutant is a living thing that carries such a change.",
+  "root": {
+   "form": "mutare",
+   "origin": "Latin",
+   "meaning": "to change"
+  },
+  "usage": {
+   "basic": "The virus changed into a new form that spreads more easily.",
+   "improved": "The virus mutated into a form that spreads more easily.",
+   "target": "mutated",
+   "why": "\"Mutated\" tells the reader what kind of change it was: a change in the genes of the virus, not a change in the weather or in people's behavior.",
+   "avoid": "Do not use \"mutate\" for ordinary changes that people make on purpose. \"The company mutated its logo\" is wrong; say \"changed\" or \"redesigned\". Outside science, mutate suggests a change that nobody controls and that is usually unwelcome."
+  },
+  "related": [
+   {
+    "word": "evolve",
+    "note": "To develop slowly over a long time. Mutations are one of the things that allow living things to evolve."
+   },
+   {
+    "word": "variant",
+    "note": "A form that is slightly different from the usual one: a new variant of a virus. A variant appears after a virus mutates."
+   },
+   {
+    "word": "transform",
+    "note": "To change completely in form or character. It is a general word and says nothing about genes."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "mute",
+    "note": "Silent, or to turn the sound off. One letter shorter than mutate and not connected with it."
+   },
+   {
+    "word": "mutilate",
+    "note": "To damage a body badly, for example by cutting off a part. It has nothing to do with genes."
+   }
+  ],
+  "members": [
+   {
+    "word": "mutate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To change into a new form; in biology, to change because of a change in the genes.",
+    "bn": "জিনগত পরিবর্তন ঘটা; রূপ বদলে নতুন রূপ নেওয়া",
+    "ipa": "/ˈmjuːteɪt/",
+    "say": "MYOO-tayt",
+    "ex": {
+     "everyday": "The doctor on the radio said that cold viruses mutate all the time.",
+     "professional": "The laboratory is studying how quickly the bacteria mutate when they are exposed to the drug.",
+     "speaking": "As far as I know, flu viruses mutate quickly, so I get a new vaccine every winter.",
+     "writing": "Because viruses can mutate rapidly, public health systems must be ready to change their response."
+    },
+    "syn": [
+     "change",
+     "transform",
+     "evolve"
+    ],
+    "ant": [],
+    "col": [
+     "mutate rapidly",
+     "mutate into something",
+     "a virus mutates",
+     "genes mutate",
+     "mutate over time",
+     "cause cells to mutate"
+    ],
+    "grammar": "Usually intransitive: The virus mutated. For the new form use \"into\": The cells mutated into a more dangerous form. It can be transitive in science writing: Radiation can mutate genes. Outside science it is sometimes used, often with a negative tone, for something that slowly turns into something else: The debate mutated into a quarrel. In British English the stress is often on the second syllable.",
+    "mistakes": "Do not use mutate for a normal, planned change. Say \"We changed the timetable\", not \"We mutated the timetable\". For the new form the preposition is \"into\": \"mutated into a new strain\", not \"mutated to a new strain\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "In films, mutants are people whose bodies have changed in strange ways. To mutate is to change like that: a new form appears.",
+    "formation": "From Latin mutare (to change). The verb mutate was formed in English from the older noun mutation. It is the base word of this family.",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "mutates",
+     "mutated",
+     "mutating"
+    ]
+   },
+   {
+    "word": "mutation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A change in the genes of a living thing that can be passed on to its young, or the process of this change.",
+    "bn": "জিনগত পরিবর্তন; পরিব্যক্তি",
+    "ipa": "/mjuːˈteɪʃn/",
+    "say": "myoo-TAY-shun",
+    "ex": {
+     "everyday": "The guide told us that the white tiger's color comes from a rare mutation.",
+     "professional": "The test shows whether a patient carries the mutation that is linked to the disease.",
+     "speaking": "I find it amazing that one tiny mutation can change the color of an animal's eyes.",
+     "writing": "Over many generations, useful mutations may spread through a population, which is one way in which species change."
+    },
+    "syn": [
+     "change",
+     "alteration",
+     "variation"
+    ],
+    "ant": [],
+    "col": [
+     "a genetic mutation",
+     "a random mutation",
+     "a mutation in a gene",
+     "carry a mutation",
+     "cause a mutation",
+     "a harmful mutation"
+    ],
+    "grammar": "Countable for one change (a mutation, two mutations); uncountable for the process (change by mutation). Patterns: a mutation in a gene; a mutation of a virus.",
+    "mistakes": "Not every change is a mutation. In science the word is for changes in genes. For ordinary things say \"change\": \"a change in the plan\", not \"a mutation in the plan\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "muTATION ends like variATION. A mutation is a variation written into the genes.",
+    "formation": "mutate (verb) + -ion → mutation (noun). The final -e of mutate is dropped. Historically the noun is older: it came from Latin mutatio (a changing), and the verb was made from it later.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "mutations"
+    ]
+   },
+   {
+    "word": "mutant",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A living thing that is different from others of its kind because of a change in its genes.",
+    "bn": "জিনগত পরিবর্তনে ভিন্ন রূপ পাওয়া জীব; পরিব্যক্ত জীব",
+    "ipa": "/ˈmjuːtnt/",
+    "say": "MYOO-tunt",
+    "ex": {
+     "everyday": "My son loves cartoons about mutants with strange powers.",
+     "professional": "The researchers grew the mutants in a separate room so that they could not mix with the normal plants.",
+     "speaking": "I enjoy science fiction films about mutants, although I know that real genetics is far less dramatic.",
+     "writing": "Many mutants do not survive, but a few have a feature that helps them in a new environment."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a mutant strain",
+     "a mutant gene",
+     "a mutant form",
+     "mutant creatures",
+     "a mutant virus"
+    ],
+    "grammar": "Countable noun. It is very often used before another noun, like an adjective: a mutant gene, a mutant strain of the virus. In stories and films, a mutant is a person or animal with a strange body or special powers.",
+    "mistakes": "Do not call a person a mutant because of an illness or an unusual appearance; it is offensive. In science the word is used for cells, genes, plants and animals in a study. Do not confuse mutant (the living thing) with mutation (the change).",
+    "cefr": null,
+    "freq": "low",
+    "memory": "A mutANT is the living thing; a mutATION is the change that made it. An ant is a creature, and so is a mutANT.",
+    "formation": "mutate (verb) → mutant (noun): the stem mut- + -ant, from Latin mutant- (changing). The ending -ant marks a thing that does or shows the action.",
+    "affixes": [
+     "-ant"
+    ],
+    "forms": [
+     "mutants"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mutiny",
+  "base": "mutiny",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "politics",
+   "government"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "A mutiny is a refusal by soldiers, sailors or a crew to obey their leaders, often with an attempt to take control. Mutinous is the adjective: taking part in a mutiny, or in a mood to disobey. A mutineer is a person who takes part in a mutiny.",
+  "root": {
+   "form": "mutin",
+   "origin": "French",
+   "meaning": "rebellious; English first borrowed it as mutine (to rebel)"
+  },
+  "usage": {
+   "basic": "The sailors refused to obey the captain and took control of the ship.",
+   "improved": "The sailors staged a mutiny and took control of the ship.",
+   "target": "mutiny",
+   "why": "\"Mutiny\" is the exact name for a revolt by people who are under command, such as a crew or an army unit. It tells the reader at once what kind of revolt it was.",
+   "avoid": "Do not use \"mutiny\" when ordinary citizens rise against a government; that is a rebellion, a revolt or an uprising. For a team that simply disagrees with its manager, \"mutiny\" is possible only as a joke."
+  },
+  "related": [
+   {
+    "word": "rebellion",
+    "note": "An organized fight against a government or a leader. It is the general word; a mutiny is a rebellion by soldiers or sailors against their officers."
+   },
+   {
+    "word": "revolt",
+    "note": "A sudden refusal to accept authority, often violent. It can be used for citizens, workers or soldiers."
+   },
+   {
+    "word": "uprising",
+    "note": "A situation in which many ordinary people fight against those in power."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "mutation",
+    "note": "A change in the genes of a living thing. It comes from a Latin word for change and has no connection with mutiny."
+   }
+  ],
+  "members": [
+   {
+    "word": "mutiny",
+    "pos": "noun",
+    "role": "base",
+    "def": "A situation in which soldiers, sailors or other people under orders refuse to obey their leaders and try to take control.",
+    "bn": "সেনা বা নাবিকদের বিদ্রোহ; হুকুম অমান্য করে বিদ্রোহ",
+    "ipa": "/ˈmjuːtəni/",
+    "say": "MYOO-tuh-nee",
+    "ex": {
+     "everyday": "The film is about a mutiny on an old sailing ship.",
+     "professional": "The manager faced a small mutiny when she asked the whole team to work on the holiday weekend.",
+     "speaking": "I once read a novel about a mutiny at sea, and I couldn't put it down.",
+     "writing": "Soldiers who are unpaid and badly treated are far more likely to turn to mutiny."
+    },
+    "syn": [
+     "rebellion",
+     "revolt",
+     "uprising"
+    ],
+    "ant": [
+     "obedience",
+     "loyalty"
+    ],
+    "col": [
+     "a mutiny on board",
+     "lead a mutiny",
+     "put down a mutiny",
+     "a mutiny against the captain",
+     "a mutiny breaks out",
+     "crush a mutiny"
+    ],
+    "grammar": "Countable or uncountable noun: a mutiny broke out; the crew was close to mutiny. Pattern: a mutiny against somebody. Mutiny is also a verb (The crew mutinied against the captain), but the noun is more common.",
+    "mistakes": "Mutiny is for people under command, such as soldiers, sailors or a crew. When ordinary citizens rise against a government, say rebellion, revolt or uprising, not mutiny. Spelling of the plural: mutinies.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "A crew in MUTiny will not stay MUTE: they shout \"No!\" at the captain.",
+    "formation": "From an older English word mutine (to rebel), from French mutin (rebellious), + -y. It is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "mutinies"
+    ]
+   },
+   {
+    "word": "mutinous",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Refusing to obey the people in charge, or showing that you feel like refusing.",
+    "bn": "বিদ্রোহী; অবাধ্য; বিদ্রোহের মনোভাবাপন্ন",
+    "ipa": "/ˈmjuːtənəs/",
+    "say": "MYOO-tuh-nus",
+    "ex": {
+     "everyday": "The children gave me a mutinous look when I switched off the television.",
+     "professional": "After the third late night in a row, the whole team was in a mutinous mood.",
+     "speaking": "I felt quite mutinous when my boss canceled my leave at the last minute.",
+     "writing": "The general lost control of the fort when his mutinous troops refused to fire."
+    },
+    "syn": [
+     "rebellious",
+     "defiant",
+     "disobedient"
+    ],
+    "ant": [
+     "obedient",
+     "loyal"
+    ],
+    "col": [
+     "mutinous soldiers",
+     "a mutinous crew",
+     "a mutinous mood",
+     "a mutinous look",
+     "mutinous troops"
+    ],
+    "grammar": "Adjective, before a noun (mutinous sailors) or after a verb (The crew grew mutinous). It can be serious (soldiers who take part in a mutiny) or light (children or workers who look ready to refuse).",
+    "mistakes": "Spelling: the -y of mutiny disappears before -ous: mutinous, not \"mutinyous\" or \"mutinious\". The stress stays on the first syllable: MYOO-tuh-nus.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "mutin(y) + ous = full of mutiny. A mutinous face says \"I will not do it\" without a word.",
+    "formation": "mutiny (noun) → mutinous (adjective): the stem mutin- + -ous (full of). Historically it was made from the older word mutine, the same source as mutiny.",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "mutineer",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who takes part in a mutiny.",
+    "bn": "বিদ্রোহী সেনা বা নাবিক; বিদ্রোহে অংশগ্রহণকারী",
+    "ipa": "/ˌmjuːtəˈnɪr/",
+    "say": "myoo-tuh-NEER",
+    "ex": {
+     "everyday": "In the story, the mutineers lock the captain in his cabin.",
+     "professional": "The court heard that the mutineers had seized the ship's radio room first.",
+     "speaking": "I felt sorry for the mutineers in the film, because the officers had treated them so badly.",
+     "writing": "The mutineers were punished severely, although many of their complaints were later judged to be fair."
+    },
+    "syn": [
+     "rebel"
+    ],
+    "ant": [
+     "loyalist"
+    ],
+    "col": [
+     "the leader of the mutineers",
+     "a group of mutineers",
+     "punish the mutineers",
+     "join the mutineers",
+     "the mutineers seized the ship"
+    ],
+    "grammar": "Countable noun for a person, usually plural: the mutineers. It is used mostly in history, news and stories about ships and armies.",
+    "mistakes": "The stress is on the last syllable: myoo-tuh-NEER, not MYOO-tuh-neer. Spelling: one t and -eer at the end, like engineer and volunteer.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "-eer names a person who does something: an engineer works with engines, and a mutineer takes part in a mutiny.",
+    "formation": "mutiny (noun) → mutineer (noun, a person): the stem mutin- + -eer (a person connected with something). It came into English from French mutinier.",
+    "affixes": [
+     "-eer"
+    ],
+    "forms": [
+     "mutineers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mystic",
+  "base": "mystic",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "philosophy",
+   "literature"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "A mystic is a person who looks for God or for deep truth through inner experience. Mystical is the adjective for such experiences and powers. Mysticism is the belief and practice of mystics. Mystique is a cousin that came through French: it has the same origin, but it means the attractive air of mystery around a person or thing, and it is not a religious word.",
+  "root": {
+   "form": "mystikos",
+   "origin": "Greek",
+   "meaning": "secret; connected with secret religious ceremonies"
+  },
+  "usage": {
+   "basic": "Standing alone in the old temple at dawn felt deeply spiritual and very hard to explain.",
+   "improved": "Standing alone in the old temple at dawn was an almost mystical experience.",
+   "target": "mystical",
+   "why": "\"Mystical\" names a spiritual feeling that goes beyond ordinary understanding. It says in one word what \"deeply spiritual and very hard to explain\" says in seven.",
+   "avoid": "Do not use \"mystical\" when you only mean that something is strange and not yet explained. \"A mystical noise in the engine\" is wrong; say \"a mysterious noise\" or \"a strange noise\"."
+  },
+  "related": [
+   {
+    "word": "mystery",
+    "note": "Something that cannot be explained or understood. It comes from the same Greek root and has its own family (mysterious, mysteriously)."
+   },
+   {
+    "word": "spiritual",
+    "note": "Connected with the human spirit or with religion. It is the wider, simpler word; mystical is stronger and suggests direct experience of something holy."
+   },
+   {
+    "word": "meditation",
+    "note": "The practice of sitting quietly and calming the mind. Many mystics use meditation, but people also do it only to relax."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "mythical",
+    "note": "Existing only in old stories (myths): a mythical creature. Mystical is about spiritual experience; mythical is about stories that are not real."
+   }
+  ],
+  "members": [
+   {
+    "word": "mystic",
+    "pos": "noun",
+    "role": "base",
+    "def": "A person who tries to come close to God or to a deep truth through prayer, silence and inner experience, not through study or argument.",
+    "bn": "মরমি সাধক; অতীন্দ্রিয়বাদী; আধ্যাত্মিক সাধক",
+    "ipa": "/ˈmɪstɪk/",
+    "say": "MIS-tik",
+    "ex": {
+     "everyday": "My grandfather loved the songs of the old village mystics.",
+     "professional": "The museum's new exhibition presents the letters and poems of a medieval mystic.",
+     "speaking": "I'm not very religious, but I enjoy reading poems written by mystics, because they are so calm.",
+     "writing": "In many cultures, mystics have been respected as teachers who stand outside ordinary religious authority."
+    },
+    "syn": [
+     "spiritual seeker"
+    ],
+    "ant": [],
+    "col": [
+     "a Sufi mystic",
+     "a medieval mystic",
+     "a religious mystic",
+     "mystics and poets",
+     "a great mystic",
+     "the writings of the mystics"
+    ],
+    "grammar": "Countable noun for a person. Mystic is also an adjective in literary English (mystic rites, mystic powers), but the usual adjective today is mystical.",
+    "mistakes": "In careful English a mystic is not a magician or a fortune-teller. If you mean a person who claims to tell your future, say \"fortune-teller\". A mystic is a deeply spiritual person.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "A MYSTic lives close to the MYSTery of God. Both words begin with myst-, the part that carries the idea of something hidden.",
+    "formation": "From Greek mystikos (secret; connected with secret religious ceremonies), through Latin mysticus. It is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "mystics"
+    ]
+   },
+   {
+    "word": "mystical",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with spiritual experiences or powers that are beyond ordinary understanding.",
+    "bn": "মরমি; অতীন্দ্রিয়; আধ্যাত্মিক",
+    "ipa": "/ˈmɪstɪkl/",
+    "say": "MIS-tih-kul",
+    "ex": {
+     "everyday": "Watching the sun rise over the mountains was an almost mystical experience.",
+     "professional": "The travel brochure sells the island as a mystical place of temples and morning mist.",
+     "speaking": "For me, there is something mystical about being alone in a forest early in the morning.",
+     "writing": "Many religious traditions contain a mystical strand that values direct experience above rules and teaching."
+    },
+    "syn": [
+     "spiritual",
+     "otherworldly"
+    ],
+    "ant": [
+     "worldly"
+    ],
+    "col": [
+     "a mystical experience",
+     "mystical powers",
+     "a mystical tradition",
+     "mystical poetry",
+     "almost mystical",
+     "a mystical quality"
+    ],
+    "grammar": "Adjective, usually before a noun: a mystical experience. Also after a verb: The place felt mystical. The adverb mystically exists but is not common.",
+    "mistakes": "Do not use mystical when you only mean \"strange and not explained\". Say \"a mysterious noise in the engine\", not \"a mystical noise\". Mystical is about spiritual feeling; mysterious is about something you cannot explain.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "MYSTIC + al: like the experience of a mystic. A mystical moment feels holy and is hard to put into words.",
+    "formation": "mystic (noun) + -al → mystical (adjective).",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "mysticism",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The belief that people can know God or deep truth directly through prayer, silence and inner experience; the practice of living by this belief.",
+    "bn": "মরমিবাদ; অতীন্দ্রিয়বাদ",
+    "ipa": "/ˈmɪstɪsɪzəm/",
+    "say": "MIS-tih-siz-um",
+    "ex": {
+     "everyday": "She became interested in mysticism after a long stay in a mountain monastery.",
+     "professional": "The publisher is planning a series of short books on mysticism in the world's religions.",
+     "speaking": "I don't know much about mysticism, but I like the idea of looking for peace inside yourself.",
+     "writing": "Mysticism appears in almost every major religion, although its forms differ greatly from one culture to another."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "religious mysticism",
+     "Sufi mysticism",
+     "Eastern mysticism",
+     "a tradition of mysticism",
+     "mysticism and poetry"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". It names a belief and a way of life, like other words ending in -ism.",
+    "mistakes": "Do not use mysticism for something that is simply hard to understand. \"The mysticism of the tax system\" is wrong; say \"the mystery\" or \"the complexity\". A person who practices mysticism is a mystic, not a \"mysticist\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "-ism is the ending for a belief or a way of thinking (realism, optimism). Mysticism is the mystic's way.",
+    "formation": "mystic (noun) + -ism → mysticism (noun).",
+    "affixes": [
+     "-ism"
+    ],
+    "forms": []
+   },
+   {
+    "word": "mystique",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A special quality that makes a person or thing seem mysterious, exciting and a little out of reach.",
+    "bn": "রহস্যময় আকর্ষণ; রহস্যের আবহ",
+    "ipa": "/mɪˈstiːk/",
+    "say": "mis-TEEK",
+    "ex": {
+     "everyday": "Once I saw how the famous cake was made, it lost its mystique.",
+     "professional": "The brand has built a certain mystique by never advertising and never explaining its prices.",
+     "speaking": "I think old film stars had more mystique, because we knew so little about their private lives.",
+     "writing": "Part of the mystique of some professions comes from the long training that outsiders never see."
+    },
+    "syn": [
+     "aura",
+     "glamour"
+    ],
+    "ant": [],
+    "col": [
+     "an air of mystique",
+     "the mystique of something",
+     "lose its mystique",
+     "add to the mystique",
+     "the mystique surrounding somebody",
+     "a certain mystique"
+    ],
+    "grammar": "Uncountable or singular noun: the mystique of the stage; a certain mystique. It is not used in the plural. Patterns: the mystique of something; the mystique surrounding somebody.",
+    "mistakes": "Mystique is not the same as mystery. A mystery is something you cannot explain (Where the money went is a mystery). Mystique is an attractive quality (The old hotel has a mystique of its own). The stress is on the last syllable: mis-TEEK.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "MystIQUE ends like unIQUE and boutIQUE: a French ending, said \"eek\". Something with mystique seems unique and a little secret.",
+    "formation": "Mystique is not made from mystic + an ending. It is the French word mystique (mystic, mystical), borrowed into English later with a new meaning: an attractive air of mystery. French mystique and English mystic come from the same Latin and Greek word.",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "naive",
+  "base": "naive",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "psychology",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Naive is the adjective: trusting too easily and expecting things to be simple, because of little experience. Naively is the adverb: in a naive way. Naivety is the noun: the quality of being naive.",
+  "root": {
+   "form": "nativus",
+   "origin": "Latin (through French naïf, naïve)",
+   "meaning": "born, natural: as simple as a person is at birth"
+  },
+  "usage": {
+   "basic": "It is too simple and trusting to think that the company will fix the problem without any pressure.",
+   "improved": "It would be naive to think that the company will fix the problem without any pressure.",
+   "target": "naive",
+   "why": "\"Naive\" joins two ideas in one word: too trusting, and without enough experience of how things really work. \"It would be naive to think\" is a common, polite way to reject an idea in formal writing.",
+   "avoid": "Do not use \"naive\" when you only mean \"new\" or \"untrained\". \"She is naive in accounting\" is wrong; say \"She is new to accounting\" or \"inexperienced\". Remember too that it is a criticism: telling a colleague \"Your idea is naive\" is quite harsh."
+  },
+  "related": [
+   {
+    "word": "innocent",
+    "note": "Not guilty, or without knowledge of the bad side of life. It is a kinder word than naive and can be praise."
+   },
+   {
+    "word": "gullible",
+    "note": "Very easy to trick. It is stronger and more negative than naive."
+   },
+   {
+    "word": "inexperienced",
+    "note": "Without much practice or knowledge of a job or activity. It is neutral and does not suggest that the person trusts too easily."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "native",
+    "note": "Connected with the place where you were born: a native speaker. It comes from the same Latin word, but the meaning is quite different. Only one letter, t, separates the two spellings."
+   }
+  ],
+  "members": [
+   {
+    "word": "naive",
+    "alt": [
+     "naïve"
+    ],
+    "pos": "adjective",
+    "role": "base",
+    "def": "Too ready to believe that people are honest and that things will be easy, because you do not have enough experience of life.",
+    "bn": "সরলমনা; অনভিজ্ঞ; সহজে বিশ্বাস করে এমন",
+    "ipa": "/naɪˈiːv/",
+    "say": "ny-EEV",
+    "ex": {
+     "everyday": "I was naive enough to lend him money without asking when he would pay it back.",
+     "professional": "It would be naive to expect the supplier to lower the price without any negotiation.",
+     "speaking": "When I started my first job, I was quite naive and believed everything my manager promised.",
+     "writing": "It is naive to assume that technology alone can solve the problems of poor schools."
+    },
+    "syn": [
+     "innocent",
+     "trusting",
+     "gullible",
+     "inexperienced"
+    ],
+    "ant": [
+     "experienced",
+     "worldly",
+     "cynical"
+    ],
+    "col": [
+     "politically naive",
+     "a naive belief",
+     "a naive assumption",
+     "hopelessly naive",
+     "young and naive",
+     "it would be naive to think"
+    ],
+    "grammar": "Adjective, before a noun (a naive question) or after a verb (Don't be so naive). Common patterns: it is naive to do something; naive of somebody to do something; naive about something (naive about money). It can be written with two dots, naïve, but naive is normal today.",
+    "mistakes": "Naive is a criticism, not a kind word for \"simple\" or \"pure\". To praise someone, say innocent, sincere or trusting. Pronunciation: two syllables with the stress on the second, ny-EEV, not \"nave\" and not \"NAY-iv\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The word comes from a Latin word for \"born\". A naive person is like someone newly born into the adult world: they still believe every promise.",
+    "formation": "From French naïve (natural, simple), from Latin nativus (born, natural). It is the base word of this family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "naively",
+    "alt": [
+     "naïvely"
+    ],
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that shows too much trust and too little experience.",
+    "bn": "সরল বিশ্বাসে; না বুঝে; অনভিজ্ঞের মতো",
+    "ipa": "/naɪˈiːvli/",
+    "say": "ny-EEV-lee",
+    "ex": {
+     "everyday": "I naively thought the repair would take ten minutes; it took the whole afternoon.",
+     "professional": "The first plan naively assumed that every customer would pay on time.",
+     "speaking": "I naively believed the advertisement and bought the cheapest phone, which broke within a month.",
+     "writing": "Policy makers sometimes naively assume that a new law will change behavior overnight."
+    },
+    "syn": [
+     "innocently",
+     "trustingly"
+    ],
+    "ant": [
+     "cynically"
+    ],
+    "col": [
+     "naively believe",
+     "naively assume",
+     "naively think",
+     "naively trust",
+     "naively expect",
+     "rather naively"
+    ],
+    "grammar": "Adverb, usually before the verb: I naively believed him. It can also come first, with a comma, to comment on the whole sentence: Naively, we signed without reading the contract.",
+    "mistakes": "Spelling: naive + -ly keeps the e: naively, not \"naivly\". It has three syllables: ny-EEV-lee.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "naive + ly. \"I naively thought...\" is how people begin a story about a lesson they learned the hard way.",
+    "formation": "naive (adjective) + -ly → naively (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "naivety",
+    "alt": [
+     "naivete",
+     "naïveté"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being naive: a lack of experience that makes you trust people and plans too easily.",
+    "bn": "সরলতা; অনভিজ্ঞতা; সহজবিশ্বাস",
+    "ipa": "/naɪˈiːvəti/",
+    "say": "ny-EEV-uh-tee",
+    "ex": {
+     "everyday": "He took advantage of her naivety and sold her a car that barely ran.",
+     "professional": "The report blames the losses on the naivety of managers who had never worked abroad.",
+     "speaking": "Looking back, I laugh at my own naivety, because I thought university would be easy.",
+     "writing": "To believe that wealth automatically brings happiness shows a certain naivety about human nature."
+    },
+    "syn": [
+     "innocence",
+     "inexperience",
+     "gullibility"
+    ],
+    "ant": [
+     "experience",
+     "cynicism"
+    ],
+    "col": [
+     "political naivety",
+     "youthful naivety",
+     "sheer naivety",
+     "the naivety of youth",
+     "show naivety",
+     "naivety about money"
+    ],
+    "grammar": "Uncountable noun. Patterns: naivety about something; the naivety of somebody. The spelling naivety is the usual one in British English. American writers more often use the French form naivete (also written naïveté), usually pronounced nah-eev-TAY. All of these are correct.",
+    "mistakes": "The spelling is naivety, not \"naivity\". Like naive, it is a criticism: \"her naivety\" does not mean \"her sweet nature\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "naive + ty, like safe → safety. Naivety is the state of being naive.",
+    "formation": "naive (adjective) + -ty → naivety (noun). The other form, naivete, is the French noun naïveté borrowed whole.",
+    "affixes": [
+     "-ty"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

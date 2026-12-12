@@ -1,0 +1,75 @@
+{
+  "batch": "24",
+  "reviewed": [
+    "anger", "beauty", "brave", "calm", "clear", "common", "cruel", "delicate",
+    "difficult", "eager", "easy", "elegant", "familiar", "fame", "fortune", "friend",
+    "generous", "gentle", "grateful", "guilt", "humble", "ideal", "important", "innocent",
+    "jealous", "lazy", "local", "loyal"
+  ],
+  "patches": [
+    {
+      "family": "common", "word": "commonly", "pos": "adverb", "field": "memory",
+      "old": "\"Commonly known as ...\" introduces a nickname: vitamin C, commonly known as ascorbic acid.",
+      "new": "\"Commonly known as ...\" introduces the everyday name: ascorbic acid, commonly known as vitamin C.",
+      "category": "other",
+      "reason": "The example was reversed: vitamin C is the common name and ascorbic acid is the technical one."
+    },
+    {
+      "family": "difficult", "word": "difficulty", "pos": "noun", "field": "formation",
+      "old": "difficult (adjective) + -y → difficulty (noun).",
+      "new": "From Latin difficultas, through French difficulté. The adjective difficult was made later from this noun, so today the pair looks like difficult + -y.",
+      "category": "etymology",
+      "reason": "It contradicted the base entry, which correctly says the adjective was formed from the noun difficulty, not the other way round."
+    },
+    {
+      "family": "important", "field": "lookalike:impotent",
+      "old": "Having no power to change things. One letter different from important — check your spelling.",
+      "new": "Having no power to change things. It looks like important without the r and with -ent instead of -ant — check your spelling.",
+      "category": "spelling",
+      "reason": "Impotent and important differ by more than one letter (missing r, and -ent versus -ant)."
+    },
+    {
+      "family": "brave", "word": "bravery", "pos": "noun", "field": "formation",
+      "old": "brave (adjective) + -ry (noun ending for a quality) → bravery.",
+      "new": "brave (adjective) + -ery (noun ending for a quality) → bravery. The e of brave is dropped.",
+      "category": "derivation",
+      "reason": "The suffix is given as -ery in the affixes and memory fields of the same entry; formation said -ry."
+    },
+    {
+      "family": "ideal", "word": "ideal", "pos": "adjective", "field": "forms",
+      "old": "ideals",
+      "new": "",
+      "category": "inflection",
+      "reason": "\"Ideals\" is the plural of the noun, not a form of the adjective; the adjective has no inflected forms (no comparative, as its own grammar note says)."
+    },
+    {
+      "family": "local", "word": "local", "pos": "adjective", "field": "forms",
+      "old": "locals",
+      "new": "",
+      "category": "inflection",
+      "reason": "\"Locals\" is the plural of the noun, not a form of the adjective; the adjective has no inflected forms."
+    }
+  ],
+  "flags": [
+    {
+      "family": "fame", "word": "famously", "pos": "adverb", "field": "ex.writing",
+      "category": "example",
+      "issue": "The example names a real person and attributes a quotation to him (\"Einstein famously said that imagination is more important than knowledge\"). If the house rule against named real people applies to stored examples, replace it with a neutral sentence such as \"The city is famously difficult to cross during rush hour.\""
+    },
+    {
+      "family": "easy", "word": "easy", "pos": "adjective", "field": "formation",
+      "category": "etymology",
+      "issue": "\"ease (noun) + -y → easy\" is a simplified analysis: easy came from Old French aisié (the past participle of aisier, to put at ease), not from English ease plus the suffix -y. Also, ease (noun) is marked role=derived while its own formation calls it the root of easy. Harmless as a memory aid, but consider rewording to \"From Old French aisié (comfortable), related to ease\" and reviewing the -y affix tag."
+    },
+    {
+      "family": "common", "word": "uncommon", "pos": "adjective", "field": "bn",
+      "category": "translation",
+      "issue": "The second gloss অস্বাভাবিক means abnormal/unnatural and carries a negative sense that uncommon does not have. I would replace it with অপ্রচলিত or simply drop it (বিরল; সচরাচর দেখা যায় না এমন are accurate)."
+    },
+    {
+      "family": "ideal", "word": "ideal", "pos": "adjective", "field": "member",
+      "category": "pos",
+      "issue": "Ideal (noun: a perfect standard, plural ideals) and local (noun: a local, the locals) are only mentioned inside the adjective entries' grammar notes, and their plural forms were stored on the adjectives. If the empty-list patches for forms cannot be applied, simply delete the forms field for both adjectives; consider whether the noun senses deserve their own members."
+    }
+  ]
+}

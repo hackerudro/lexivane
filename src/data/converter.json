@@ -1,0 +1,813 @@
+[
+  {
+    "id": "make-better",
+    "basic": "make better",
+    "category": "change",
+    "basicExample": "We need to make the process better.",
+    "alternatives": [
+      { "word": "improve", "when": "General and safe in every context.", "example": "We need to improve the process." },
+      { "word": "enhance", "when": "When something is already good and you add extra quality or value.", "example": "New photos will enhance the product page." },
+      { "word": "refine", "when": "When you make small, careful changes to something that is almost finished.", "example": "We refined the design after testing it with users." }
+    ],
+    "keepSimple": "In casual talk, 'make it better' is warm and natural: 'This soup is good, but a little salt would make it better.' You would not say 'enhance the soup' at the dinner table."
+  },
+  {
+    "id": "make-easier",
+    "basic": "make easier",
+    "category": "change",
+    "basicExample": "The app makes shopping easier.",
+    "alternatives": [
+      { "word": "simplify", "when": "When you remove steps or complicated parts.", "example": "The new form simplifies the application process." },
+      { "word": "facilitate", "when": "Formal. When a process or activity is helped to happen smoothly. The object is a process, not a person.", "example": "The platform facilitates communication between teachers and parents." },
+      { "word": "streamline", "when": "Business English. When a system becomes faster and simpler because unnecessary steps are removed.", "example": "We streamlined hiring from six steps to three." },
+      { "word": "ease", "when": "When you reduce pressure, pain, or a difficulty.", "example": "The new road will ease traffic in the city center." }
+    ],
+    "keepSimple": "'Make it easier' is perfect in speech and friendly emails: 'Can I do anything to make it easier for you?' 'Facilitate' would sound cold there."
+  },
+  {
+    "id": "find-out",
+    "basic": "find out",
+    "category": "thinking",
+    "basicExample": "I need to find out why sales fell.",
+    "alternatives": [
+      { "word": "discover", "when": "When you learn something new, often by surprise or after searching.", "example": "Researchers discovered a link between sleep and memory." },
+      { "word": "determine", "when": "Formal. When you find the exact answer by checking facts or calculating.", "example": "Engineers are trying to determine the cause of the failure." },
+      { "word": "identify", "when": "When you find and name which person or thing it is.", "example": "We identified three main reasons for the drop in sales." }
+    ],
+    "keepSimple": "'Find out' is the natural choice in conversation: 'Can you find out what time the train leaves?' 'Determine what time the train leaves' sounds like a police report."
+  },
+  {
+    "id": "deal-with",
+    "basic": "deal with",
+    "category": "problems",
+    "basicExample": "The manager has to deal with customer complaints.",
+    "alternatives": [
+      { "word": "handle", "when": "Neutral. When someone manages a situation or task successfully.", "example": "She handled the complaint calmly." },
+      { "word": "address", "when": "Formal. When you start giving serious attention to a problem.", "example": "The report addresses the issue of rising costs." },
+      { "word": "tackle", "when": "When you make a determined effort against a difficult problem.", "example": "The government promised to tackle youth unemployment." },
+      { "word": "resolve", "when": "When the problem or disagreement is actually ended.", "example": "We resolved the dispute within a week." }
+    ],
+    "keepSimple": "'Deal with' is fine in everyday speech and when the exact action is not important: 'Don't worry, I'll deal with it tomorrow.'"
+  },
+  {
+    "id": "make-faster",
+    "basic": "make faster",
+    "category": "change",
+    "basicExample": "We want to make delivery faster.",
+    "alternatives": [
+      { "word": "speed up", "when": "Neutral and natural in speech and writing.", "example": "The new software speeds up data entry." },
+      { "word": "accelerate", "when": "Formal. For growth, progress, change, and processes.", "example": "Lower interest rates could accelerate economic growth." },
+      { "word": "expedite", "when": "Business or official English. When one specific request, order, or process should be finished sooner.", "example": "Could you expedite my visa application?" }
+    ],
+    "keepSimple": "In conversation, 'make it faster' or 'speed it up' is best. 'Expedite' sounds strange outside business and official requests."
+  },
+  {
+    "id": "make-less-harmful",
+    "basic": "make less harmful",
+    "category": "problems",
+    "basicExample": "Trees can make the effects of heat less harmful.",
+    "alternatives": [
+      { "word": "mitigate", "when": "Formal. For a risk, an impact, or a bad effect that becomes less serious but does not disappear.", "example": "Trees can mitigate the effects of extreme heat." },
+      { "word": "alleviate", "when": "For pain, suffering, poverty, or pressure that becomes easier to bear.", "example": "The medicine alleviates the symptoms but does not cure the disease." },
+      { "word": "reduce", "when": "Simple and safe when a risk or amount of harm becomes smaller.", "example": "Seat belts reduce the risk of serious injury." }
+    ],
+    "keepSimple": "When you speak, 'reduce the damage' or 'make it less harmful' is clearer. 'Mitigate' belongs in reports and essays, mainly with the words risk, impact, and effect."
+  },
+  {
+    "id": "explain-further",
+    "basic": "explain further",
+    "category": "communication",
+    "basicExample": "Could you explain your idea further?",
+    "alternatives": [
+      { "word": "elaborate (on)", "when": "When you want more detail about something already said.", "example": "Could you elaborate on your second point?" },
+      { "word": "clarify", "when": "When something was confusing and needs to be made clear.", "example": "Let me clarify what I meant." },
+      { "word": "expand on", "when": "When you add more information or ideas to a point, often in writing.", "example": "In the next section, I will expand on this argument." }
+    ],
+    "keepSimple": "'Can you explain a bit more?' is friendlier in class or with friends. 'Could you elaborate?' can sound like a job interview."
+  },
+  {
+    "id": "make-more-efficient",
+    "basic": "make more efficient",
+    "category": "work",
+    "basicExample": "We should make our workflow more efficient.",
+    "alternatives": [
+      { "word": "streamline", "when": "When you remove unnecessary steps from a process.", "example": "The bank streamlined its loan approval process." },
+      { "word": "optimize", "when": "Technical or business English. When you adjust something to get the best possible result.", "example": "We optimized the website to load faster on phones." },
+      { "word": "improve the efficiency of", "when": "A neutral, formal phrase for reports and essays.", "example": "The new machines improved the efficiency of the factory." }
+    ],
+    "keepSimple": "If you only mean 'waste less time', say it simply: 'Let's find a quicker way to do this.' 'Optimize' sounds strange for small everyday tasks like washing dishes."
+  },
+  {
+    "id": "get",
+    "basic": "get",
+    "category": "work",
+    "basicExample": "I got a letter from the bank.",
+    "alternatives": [
+      { "word": "receive", "when": "Formal. When something is given or sent to you.", "example": "I received a letter from the bank." },
+      { "word": "obtain", "when": "Formal. When you get something by effort or by asking, such as permission, a visa, or information.", "example": "You must obtain a permit before you start building." },
+      { "word": "acquire", "when": "When you gain a skill or knowledge over time, or buy something valuable.", "example": "Children acquire language naturally." },
+      { "word": "gain", "when": "When you gradually get more of something useful, such as experience or confidence.", "example": "She gained confidence after her first presentation." }
+    ],
+    "keepSimple": "'Get' is the most natural word in speech: 'Did you get my message?', 'I'll get some milk.' If you replace every 'get', you will sound like a robot."
+  },
+  {
+    "id": "give",
+    "basic": "give",
+    "category": "people",
+    "basicExample": "The teacher gave us information about the exam.",
+    "alternatives": [
+      { "word": "provide", "when": "Formal. When something needed is made available. Pattern: provide someone with something.", "example": "The school provides students with free lunches." },
+      { "word": "offer", "when": "When you say you are willing to give, and the other person can accept or refuse.", "example": "They offered me a job." },
+      { "word": "donate", "when": "When money or goods are given to a charity or good cause.", "example": "She donated her old books to the library." },
+      { "word": "grant", "when": "Formal. When an authority officially gives permission, a right, or money.", "example": "The university granted him a scholarship." }
+    ],
+    "keepSimple": "For everyday objects between people, use 'give': 'Give me a minute', 'She gave me a pen.' 'She provided me with a pen' sounds unnatural."
+  },
+  {
+    "id": "show",
+    "basic": "show",
+    "category": "communication",
+    "basicExample": "The graph shows that prices went up.",
+    "alternatives": [
+      { "word": "illustrate", "when": "When a chart, picture, or example makes an idea clear.", "example": "The chart illustrates the change in population." },
+      { "word": "demonstrate", "when": "When there is clear proof, or when someone shows how to do something.", "example": "The study demonstrates that exercise improves mood." },
+      { "word": "indicate", "when": "When the evidence suggests something but does not prove it.", "example": "The results indicate that more research is needed." },
+      { "word": "reveal", "when": "When something unknown or surprising becomes known.", "example": "The survey revealed that half of the staff felt stressed." }
+    ],
+    "keepSimple": "'Show' is never wrong, even in IELTS Writing Task 1. And when you really let someone see something, only 'show' works: 'Show me your photos.'"
+  },
+  {
+    "id": "a-lot-of",
+    "basic": "a lot of",
+    "category": "quantity",
+    "basicExample": "A lot of people use social media.",
+    "alternatives": [
+      { "word": "many / much", "when": "Neutral to formal. 'Many' with countable nouns; 'much' with uncountable nouns, mostly in negatives and questions.", "example": "Many people use social media every day." },
+      { "word": "numerous", "when": "Formal. With countable nouns, to stress a large number.", "example": "There are numerous reasons for this trend." },
+      { "word": "a great deal of", "when": "Formal. With uncountable nouns.", "example": "The project required a great deal of time." },
+      { "word": "a significant number of", "when": "Academic. With countable nouns, when the number is large enough to matter.", "example": "A significant number of students work part-time." }
+    ],
+    "keepSimple": "'A lot of' is completely correct and natural in speech and friendly writing. Avoid it only in formal essays and reports."
+  },
+  {
+    "id": "very-important",
+    "basic": "very important",
+    "category": "opinion",
+    "basicExample": "Sleep is very important for health.",
+    "alternatives": [
+      { "word": "essential", "when": "When something is completely necessary.", "example": "Sleep is essential for good health." },
+      { "word": "crucial", "when": "When success or failure depends on it.", "example": "The first year is crucial for a new business." },
+      { "word": "vital", "when": "When something is necessary for life or for success. Strong.", "example": "Clean water is vital for every community." },
+      { "word": "significant", "when": "When an effect or role is large enough to matter. It does not mean 'necessary'.", "example": "Education plays a significant role in reducing poverty." }
+    ],
+    "keepSimple": "'Very important' is fine in speech. If something is only important, not necessary, keep 'important'. And never say 'very essential' or 'very crucial' — these words already contain the idea of 'very'."
+  },
+  {
+    "id": "very-big",
+    "basic": "very big",
+    "category": "quantity",
+    "basicExample": "The city has a very big population.",
+    "alternatives": [
+      { "word": "huge", "when": "Neutral to informal. For size, amounts, and success.", "example": "The concert was a huge success." },
+      { "word": "enormous", "when": "When something is much bigger than normal or expected.", "example": "The project cost an enormous amount of money." },
+      { "word": "massive", "when": "When something is big and also heavy, solid, or powerful.", "example": "A massive storm hit the coast." },
+      { "word": "substantial", "when": "Formal. For amounts, numbers, and changes in reports and essays.", "example": "The company made a substantial profit." }
+    ],
+    "keepSimple": "For ordinary things in conversation, 'really big' is natural: 'They live in a really big house.' 'A substantial house' sounds like an advertisement."
+  },
+  {
+    "id": "think-about",
+    "basic": "think about",
+    "category": "thinking",
+    "basicExample": "I will think about your offer.",
+    "alternatives": [
+      { "word": "consider", "when": "When you think carefully before making a decision.", "example": "I will consider your offer." },
+      { "word": "reflect on", "when": "When you think deeply about something that has already happened.", "example": "After the exam, she reflected on her mistakes." },
+      { "word": "contemplate", "when": "When you think for a long time about something serious or about a possible future action.", "example": "He is contemplating a move abroad." }
+    ],
+    "keepSimple": "'Think about' is best in conversation: 'I was thinking about you yesterday.' You cannot say 'I was considering you yesterday' with the same meaning."
+  },
+  {
+    "id": "talk-about",
+    "basic": "talk about",
+    "category": "communication",
+    "basicExample": "In the meeting we talked about the budget.",
+    "alternatives": [
+      { "word": "discuss", "when": "More formal. No 'about' after it: discuss something.", "example": "We discussed the budget in the meeting." },
+      { "word": "address", "when": "Formal. When a speaker or writer gives attention to a topic or question.", "example": "The speaker addressed the question of climate change." },
+      { "word": "mention", "when": "When something is said briefly, without details.", "example": "She mentioned the price only once." },
+      { "word": "explore", "when": "In essays and reports, when a topic is examined from several sides.", "example": "This essay explores the causes of urban poverty." }
+    ],
+    "keepSimple": "With friends you 'talk about' things: 'We talked about football all night.' 'We discussed football' sounds like a business meeting."
+  },
+  {
+    "id": "look-into",
+    "basic": "look into",
+    "category": "thinking",
+    "basicExample": "The police are looking into the case.",
+    "alternatives": [
+      { "word": "investigate", "when": "When there is an official or careful search for facts.", "example": "The police are investigating the case." },
+      { "word": "examine", "when": "When something is looked at closely and in detail.", "example": "The doctor examined the X-ray." },
+      { "word": "explore", "when": "When you consider ideas or possibilities with an open mind.", "example": "We are exploring new ways to cut costs." }
+    ],
+    "keepSimple": "'I'll look into it' is the natural, polite office reply when someone reports a small problem. 'I will investigate it' sounds too heavy."
+  },
+  {
+    "id": "set-up",
+    "basic": "set up",
+    "category": "work",
+    "basicExample": "They set up a new company last year.",
+    "alternatives": [
+      { "word": "establish", "when": "Formal. For organizations, systems, and rules that are meant to last.", "example": "The university was established in 1921." },
+      { "word": "found", "when": "When someone starts an organization or institution (past: founded).", "example": "She founded a charity for street children." },
+      { "word": "launch", "when": "When a product, campaign, or business is started publicly.", "example": "The company launched a new app in May." },
+      { "word": "install", "when": "For equipment or software that is put in place and made ready to use.", "example": "A technician installed the new printer." }
+    ],
+    "keepSimple": "For meetings, equipment, and everyday arrangements, 'set up' is the normal word: 'Can you set up a meeting for Monday?' You cannot 'establish a meeting'."
+  },
+  {
+    "id": "carry-out",
+    "basic": "carry out",
+    "category": "work",
+    "basicExample": "They carried out a survey.",
+    "alternatives": [
+      { "word": "conduct", "when": "For research, surveys, interviews, and experiments.", "example": "The team conducted a survey of 500 customers." },
+      { "word": "perform", "when": "For tasks, duties, and operations that need skill.", "example": "The surgeon performed the operation." },
+      { "word": "implement", "when": "When a plan, policy, or system is put into action.", "example": "The school implemented a new attendance policy." },
+      { "word": "execute", "when": "Business and technical English. When a plan or order is carried out exactly.", "example": "The team executed the plan perfectly." }
+    ],
+    "keepSimple": "'Carry out' is already quite formal and perfectly good in essays. Change it only when 'conduct' or 'implement' is more exact, not just to sound clever."
+  },
+  {
+    "id": "go-up",
+    "basic": "go up",
+    "category": "quantity",
+    "basicExample": "Prices went up last year.",
+    "alternatives": [
+      { "word": "increase", "when": "Neutral and safe for any number or amount.", "example": "Prices increased by 5% last year." },
+      { "word": "rise", "when": "When something goes up by itself (no object).", "example": "Temperatures rose sharply in June." },
+      { "word": "climb", "when": "When the rise is steady and gradual.", "example": "Unemployment climbed to 8%." },
+      { "word": "soar", "when": "When the rise is very fast and very large.", "example": "House prices soared after the new bridge opened." }
+    ],
+    "keepSimple": "'Go up' is natural in speech: 'Rent has gone up again!' Use 'soar' only when the rise is really fast and large — not for a 2% change."
+  },
+  {
+    "id": "go-down",
+    "basic": "go down",
+    "category": "quantity",
+    "basicExample": "Sales went down in winter.",
+    "alternatives": [
+      { "word": "decrease", "when": "Neutral and formal, for any number or amount.", "example": "Sales decreased by 10% in winter." },
+      { "word": "fall", "when": "Very common for describing data; no object.", "example": "The number of visitors fell to 2,000." },
+      { "word": "decline", "when": "Formal. When the fall is gradual and continues for a long time.", "example": "The birth rate has declined steadily since 1990." },
+      { "word": "plummet", "when": "When the fall is sudden and very large.", "example": "Share prices plummeted overnight." }
+    ],
+    "keepSimple": "Say 'go down' in conversation: 'Has the price gone down yet?' Save 'plummet' for dramatic falls."
+  },
+  {
+    "id": "get-worse",
+    "basic": "get worse",
+    "category": "change",
+    "basicExample": "The traffic problem is getting worse.",
+    "alternatives": [
+      { "word": "worsen", "when": "Neutral to formal; works for most situations.", "example": "The traffic problem worsened after the bridge closed." },
+      { "word": "deteriorate", "when": "When health, quality, conditions, or relationships slowly become worse.", "example": "Her health deteriorated over the winter." },
+      { "word": "decline", "when": "When a standard or level of quality becomes lower.", "example": "The quality of service has declined." },
+      { "word": "escalate", "when": "When a conflict or crisis becomes more serious.", "example": "The dispute escalated into a strike." }
+    ],
+    "keepSimple": "In speech, 'My cough is getting worse' is the most natural sentence. 'My cough is deteriorating' sounds like a medical report."
+  },
+  {
+    "id": "get-rid-of",
+    "basic": "get rid of",
+    "category": "problems",
+    "basicExample": "We must get rid of old files.",
+    "alternatives": [
+      { "word": "remove", "when": "When something is taken away from a place.", "example": "Please remove your shoes at the door." },
+      { "word": "eliminate", "when": "When something is removed completely, so that none is left: problems, risks, waste.", "example": "The new system eliminates the need for paper forms." },
+      { "word": "eradicate", "when": "When something bad and widespread, such as a disease or poverty, is destroyed completely.", "example": "Doctors hope to eradicate the disease within ten years." },
+      { "word": "dispose of", "when": "When waste or unwanted things are thrown away properly.", "example": "Please dispose of used batteries safely." }
+    ],
+    "keepSimple": "'Get rid of' is natural for everyday things: 'I need to get rid of these old clothes.' You cannot 'eradicate' old clothes."
+  },
+  {
+    "id": "come-up-with",
+    "basic": "come up with",
+    "category": "thinking",
+    "basicExample": "She came up with a good idea.",
+    "alternatives": [
+      { "word": "devise", "when": "When someone invents a clever plan, method, or system.", "example": "They devised a simple way to store rainwater." },
+      { "word": "propose", "when": "When a plan is formally suggested for others to consider.", "example": "The committee proposed a new timetable." },
+      { "word": "develop", "when": "When something is created and improved over time.", "example": "The team developed a new strategy." },
+      { "word": "generate", "when": "When many ideas or options are produced.", "example": "The workshop generated dozens of new ideas." }
+    ],
+    "keepSimple": "'Come up with' is friendly and very common, even at work: 'Great idea — who came up with it?' Keep it in speech."
+  },
+  {
+    "id": "put-off",
+    "basic": "put off",
+    "category": "time",
+    "basicExample": "They put off the meeting until Friday.",
+    "alternatives": [
+      { "word": "postpone", "when": "When an event is planned again for a later time.", "example": "The match was postponed because of rain." },
+      { "word": "delay", "when": "When something is made late, often without planning.", "example": "Heavy fog delayed our flight." },
+      { "word": "defer", "when": "Formal. When there is an official decision to do something later: a payment, a decision, a university place.", "example": "She deferred her university place for one year." },
+      { "word": "procrastinate", "when": "When a person keeps delaying work because they do not want to do it. No object.", "example": "I always procrastinate when I have to write reports." }
+    ],
+    "keepSimple": "'Put off' is normal in conversation: 'Don't put it off — call the dentist today.' 'Defer' is only for official decisions."
+  },
+  {
+    "id": "point-out",
+    "basic": "point out",
+    "category": "communication",
+    "basicExample": "He pointed out a mistake in the report.",
+    "alternatives": [
+      { "word": "highlight", "when": "When special attention is drawn to something important.", "example": "The report highlights the need for more nurses." },
+      { "word": "note", "when": "In formal writing, when a fact is mentioned as worth attention.", "example": "The author notes that the data is ten years old." },
+      { "word": "emphasize", "when": "When someone says that something is especially important.", "example": "The doctor emphasized the importance of exercise." }
+    ],
+    "keepSimple": "'Point out' is clear and polite in any context: 'Thanks for pointing that out.' It is not informal, so you rarely need to replace it."
+  },
+  {
+    "id": "find-a-solution",
+    "basic": "find a solution",
+    "category": "problems",
+    "basicExample": "We need to find a solution to this problem.",
+    "alternatives": [
+      { "word": "solve", "when": "Direct and neutral: the problem is ended.", "example": "We need to solve this problem quickly." },
+      { "word": "resolve", "when": "For disputes, conflicts, complaints, and issues between people.", "example": "The two companies resolved their dispute." },
+      { "word": "address", "when": "When you start to deal with a problem, although it may not be fully solved yet.", "example": "The plan addresses the housing shortage." },
+      { "word": "work out", "when": "Informal. When an answer is found by thinking or talking.", "example": "Don't worry, we'll work something out." }
+    ],
+    "keepSimple": "'Find a solution' is already good, natural English, in essays too. With friends, 'We'll figure it out' is best."
+  },
+  {
+    "id": "start",
+    "basic": "start",
+    "category": "time",
+    "basicExample": "The company started a new project.",
+    "alternatives": [
+      { "word": "begin", "when": "Slightly more formal; same meaning.", "example": "The ceremony will begin at ten." },
+      { "word": "commence", "when": "Very formal: legal, official, or ceremonial language.", "example": "Construction will commence in March." },
+      { "word": "launch", "when": "When something big and public starts: a product, a campaign, an attack.", "example": "The government launched a health campaign." },
+      { "word": "initiate", "when": "Formal. When someone causes an official process to begin.", "example": "The bank initiated an investigation." }
+    ],
+    "keepSimple": "For machines, cars, and daily life, only 'start' works: 'The car won't start.' 'Let's start!' Never say 'Let's commence' to friends."
+  },
+  {
+    "id": "end",
+    "basic": "end",
+    "category": "time",
+    "basicExample": "The meeting ended at five.",
+    "alternatives": [
+      { "word": "finish", "when": "When you reach the end of a task you were doing.", "example": "I finished the report last night." },
+      { "word": "conclude", "when": "Formal. When a speech, meeting, or essay is brought to an end.", "example": "The chairman concluded the meeting with a short speech." },
+      { "word": "complete", "when": "When the whole of something is done and nothing is missing.", "example": "The bridge was completed in 2022." },
+      { "word": "terminate", "when": "Formal or legal. For contracts, employment, and services.", "example": "The company terminated his contract." }
+    ],
+    "keepSimple": "'End' is natural for films, stories, roads, and relationships: 'How does the movie end?' 'Conclude' or 'terminate' would sound strange there."
+  },
+  {
+    "id": "help",
+    "basic": "help",
+    "category": "people",
+    "basicExample": "The program helps poor families.",
+    "alternatives": [
+      { "word": "assist", "when": "Formal. When someone helps by doing part of the work.", "example": "A guide will assist you with your luggage." },
+      { "word": "support", "when": "When help with money, encouragement, or approval continues over time.", "example": "The program supports low-income families." },
+      { "word": "aid", "when": "Formal. Often for organizations and countries helping people in need.", "example": "International agencies aided the flood victims." },
+      { "word": "contribute to", "when": "When something is one of the causes of a good (or bad) result. Useful in essays.", "example": "Regular exercise contributes to better sleep." }
+    ],
+    "keepSimple": "'Help' is one of the best words in English and is right almost everywhere: 'Can you help me?' Never say 'Can you assist me?' to a friend."
+  },
+  {
+    "id": "need",
+    "basic": "need",
+    "category": "work",
+    "basicExample": "The job needs good computer skills.",
+    "alternatives": [
+      { "word": "require", "when": "Formal. For rules, jobs, and official conditions.", "example": "The job requires good computer skills." },
+      { "word": "demand", "when": "When a lot of effort, skill, or time is needed.", "example": "Nursing demands patience and energy." },
+      { "word": "call for", "when": "When a situation makes a particular action necessary.", "example": "The crisis calls for immediate action." }
+    ],
+    "keepSimple": "For personal needs, always say 'need': 'I need a coffee', 'I need to go.' 'I require a coffee' sounds like a joke."
+  },
+  {
+    "id": "use",
+    "basic": "use",
+    "category": "work",
+    "basicExample": "We use solar energy to heat water.",
+    "alternatives": [
+      { "word": "utilize", "when": "Formal. When something is put to practical use, often for a purpose it was not made for.", "example": "The factory utilizes waste heat to warm the offices." },
+      { "word": "employ", "when": "Formal. For a method, technique, or skill.", "example": "The researchers employed two different methods." },
+      { "word": "apply", "when": "When knowledge, a rule, or a method is used in a real situation.", "example": "Students should apply what they learn in class." },
+      { "word": "consume", "when": "When fuel, energy, or time is used up.", "example": "This fridge consumes very little electricity." }
+    ],
+    "keepSimple": "'Use' is almost always the best choice. Many style guides say 'utilize' is just a longer 'use'. Say 'Can I use your phone?', never 'Can I utilize your phone?'"
+  },
+  {
+    "id": "buy",
+    "basic": "buy",
+    "category": "work",
+    "basicExample": "The company bought new computers.",
+    "alternatives": [
+      { "word": "purchase", "when": "Formal. For business, legal, and official contexts.", "example": "Customers can purchase tickets online." },
+      { "word": "acquire", "when": "Formal. When a company, property, or valuable object is bought.", "example": "The firm acquired a smaller rival for $2 million." },
+      { "word": "invest in", "when": "When you buy something because it will be useful or valuable in the future.", "example": "The school invested in new laboratory equipment." }
+    ],
+    "keepSimple": "In daily life, 'buy' is the only natural word: 'I bought some bread.' 'I purchased some bread' sounds like a police statement."
+  },
+  {
+    "id": "tell",
+    "basic": "tell",
+    "category": "communication",
+    "basicExample": "Please tell me about any changes.",
+    "alternatives": [
+      { "word": "inform", "when": "Formal. When facts are given officially. Pattern: inform someone of/about something.", "example": "Please inform us of any changes to your address." },
+      { "word": "notify", "when": "When someone is told officially, often in writing and because a rule requires it.", "example": "You must notify the bank if you lose your card." },
+      { "word": "instruct", "when": "Formal. When someone is told to do something.", "example": "The manager instructed staff to lock the doors." }
+    ],
+    "keepSimple": "With people you know, 'tell' is right: 'Tell me what happened.' 'Inform me what happened' is stiff and also wrong grammar."
+  },
+  {
+    "id": "ask-for",
+    "basic": "ask for",
+    "category": "communication",
+    "basicExample": "I asked for more time.",
+    "alternatives": [
+      { "word": "request", "when": "Polite and formal. No 'for' after the verb.", "example": "I requested an extension of the deadline." },
+      { "word": "demand", "when": "When someone asks very strongly, as if it is their right. Not polite.", "example": "The customers demanded a refund." },
+      { "word": "seek", "when": "Formal. For advice, help, permission, or approval.", "example": "You should seek medical advice." },
+      { "word": "apply for", "when": "When you ask formally in writing for a job, visa, loan, or place.", "example": "She applied for a student visa." }
+    ],
+    "keepSimple": "'Ask for' is natural everywhere in speech: 'Let's ask for the bill.' Be careful: 'demand' is not polite, so do not use it for normal requests."
+  },
+  {
+    "id": "say-no-to",
+    "basic": "say no to",
+    "category": "communication",
+    "basicExample": "She said no to the job offer.",
+    "alternatives": [
+      { "word": "decline", "when": "Polite and formal. For invitations and offers.", "example": "She politely declined the invitation." },
+      { "word": "refuse", "when": "Strong. When someone clearly says they will not do or accept something.", "example": "He refused to answer the question." },
+      { "word": "reject", "when": "When an idea, application, or offer is not accepted, often because it is not good enough.", "example": "The bank rejected his loan application." },
+      { "word": "turn down", "when": "Neutral phrasal verb, natural in speech and writing.", "example": "She turned down the job offer." }
+    ],
+    "keepSimple": "'Say no' is direct and clear in everyday talk: 'It's OK to say no sometimes.' That sentence is better than any formal version."
+  },
+  {
+    "id": "agree-with",
+    "basic": "agree with",
+    "category": "opinion",
+    "basicExample": "I agree with this plan.",
+    "alternatives": [
+      { "word": "support", "when": "When you want a plan, person, or idea to succeed.", "example": "Most residents support the new park." },
+      { "word": "approve of", "when": "When you think that something is good or right.", "example": "Her parents did not approve of the plan." },
+      { "word": "endorse", "when": "When someone supports something publicly or officially.", "example": "Several doctors endorsed the campaign." },
+      { "word": "share (a view)", "when": "When you have the same opinion or feeling as someone else.", "example": "I share your concern about safety." }
+    ],
+    "keepSimple": "In IELTS and in conversation, 'I agree with...' is clear and correct. 'I concur' sounds old-fashioned and unnatural."
+  },
+  {
+    "id": "because-of",
+    "basic": "because of",
+    "category": "cause-effect",
+    "basicExample": "The flight was late because of bad weather.",
+    "alternatives": [
+      { "word": "due to", "when": "Formal. Very common after the verb 'be'.", "example": "The delay was due to bad weather." },
+      { "word": "owing to", "when": "Formal. Often at the start of a sentence.", "example": "Owing to heavy rain, the match was canceled." },
+      { "word": "as a result of", "when": "When you want to stress the consequence.", "example": "Many people lost their jobs as a result of the closure." },
+      { "word": "thanks to", "when": "When the cause is something good.", "example": "Thanks to her help, we finished early." }
+    ],
+    "keepSimple": "'Because of' is correct in every style, essays included. In speech it is the most natural choice: 'I stayed home because of the rain.'"
+  },
+  {
+    "id": "so-result",
+    "basic": "so (result)",
+    "category": "cause-effect",
+    "basicExample": "It rained, so we stayed home.",
+    "alternatives": [
+      { "word": "therefore", "when": "Formal. For a logical result. It starts a new sentence or follows a semicolon.", "example": "The road was closed. Therefore, we took a different route." },
+      { "word": "as a result", "when": "When a real event follows from another event.", "example": "The factory closed. As a result, 300 workers lost their jobs." },
+      { "word": "consequently", "when": "Formal. Often for a serious or negative result.", "example": "He did not study. Consequently, he failed the exam." }
+    ],
+    "keepSimple": "In speech and friendly messages, 'so' is the only natural choice: 'I was tired, so I went to bed.' 'Therefore' in conversation sounds like a lecture."
+  },
+  {
+    "id": "but-contrast",
+    "basic": "but (contrast)",
+    "category": "opinion",
+    "basicExample": "The plan is cheap, but it is risky.",
+    "alternatives": [
+      { "word": "however", "when": "Formal. It starts a new sentence and is followed by a comma.", "example": "The plan is cheap. However, it is risky." },
+      { "word": "although", "when": "When you join two contrasting ideas in one sentence.", "example": "Although the plan is cheap, it is risky." },
+      { "word": "nevertheless", "when": "Formal. When the second fact is surprising after the first.", "example": "The task was hard. Nevertheless, she finished on time." },
+      { "word": "whereas", "when": "When you compare two different facts side by side.", "example": "Rural areas are quiet, whereas cities are noisy." }
+    ],
+    "keepSimple": "'But' is fine in the middle of a sentence in essays, and it is the natural word in speech. Do not use 'although' and 'but' together, and do not start every second sentence with 'However'."
+  },
+  {
+    "id": "also",
+    "basic": "also",
+    "category": "communication",
+    "basicExample": "The city is clean. It is also safe.",
+    "alternatives": [
+      { "word": "in addition", "when": "Formal. At the start of a sentence, to add a new point.", "example": "In addition, the city has excellent public transport." },
+      { "word": "furthermore", "when": "Formal. When you add a stronger point to an argument. 'Moreover' is used the same way.", "example": "Furthermore, public transport reduces pollution." },
+      { "word": "as well", "when": "Informal to neutral. At the end of a sentence.", "example": "She speaks French as well." }
+    ],
+    "keepSimple": "'Also' is correct in formal and informal English. Using 'moreover' and 'furthermore' in every paragraph sounds memorized; one or two in an essay is enough."
+  },
+  {
+    "id": "in-my-opinion",
+    "basic": "in my opinion",
+    "category": "opinion",
+    "basicExample": "In my opinion, children should play outside more.",
+    "alternatives": [
+      { "word": "I believe (that)", "when": "Personal and confident.", "example": "I believe that children should spend more time outdoors." },
+      { "word": "in my view", "when": "Slightly formal; good for essays.", "example": "In my view, the benefits outweigh the costs." },
+      { "word": "I would argue that", "when": "Academic. When you expect that some people will disagree.", "example": "I would argue that online learning is less effective for young children." },
+      { "word": "it seems to me that", "when": "Softer and more careful.", "example": "It seems to me that the rule is unfair." }
+    ],
+    "keepSimple": "'I think' is the most natural phrase in speaking, including IELTS Speaking. Avoid 'In my humble opinion', and never write 'According to me' — it is not natural English."
+  },
+  {
+    "id": "big-problem",
+    "basic": "big problem",
+    "category": "problems",
+    "basicExample": "Air pollution is a big problem in the city.",
+    "alternatives": [
+      { "word": "serious problem / major issue", "when": "Neutral and formal; safe in any essay.", "example": "Air pollution is a serious problem in many cities." },
+      { "word": "major challenge", "when": "When the difficulty is hard but can be overcome.", "example": "Finding skilled workers is a major challenge for small firms." },
+      { "word": "crisis", "when": "When the situation is dangerous and needs urgent action.", "example": "The country faces a water crisis." },
+      { "word": "obstacle", "when": "When something blocks progress toward a goal.", "example": "Cost is the main obstacle to studying abroad." }
+    ],
+    "keepSimple": "'Big problem' is natural in speech: 'We have a big problem — the printer is broken.' Do not call a small difficulty a 'crisis'."
+  },
+  {
+    "id": "good-for",
+    "basic": "good (for)",
+    "category": "opinion",
+    "basicExample": "Exercise is good for your health.",
+    "alternatives": [
+      { "word": "beneficial", "when": "Formal. When something has a helpful effect. Pattern: beneficial for/to.", "example": "Regular exercise is beneficial for mental health." },
+      { "word": "advantageous", "when": "When something gives you an advantage over others or in a situation.", "example": "Speaking two languages is advantageous in the job market." },
+      { "word": "valuable", "when": "When something is very useful or important.", "example": "The internship gave her valuable experience." },
+      { "word": "suitable", "when": "When something is right for a person or purpose. Pattern: suitable for.", "example": "This film is suitable for children." }
+    ],
+    "keepSimple": "'Good for you' is natural and friendly: 'Vegetables are good for you.' 'Vegetables are beneficial for you' sounds like a textbook."
+  },
+  {
+    "id": "bad-for",
+    "basic": "bad (for)",
+    "category": "opinion",
+    "basicExample": "Smoking is bad for your lungs.",
+    "alternatives": [
+      { "word": "harmful", "when": "When something causes damage. Pattern: harmful to.", "example": "Smoking is harmful to your lungs." },
+      { "word": "detrimental", "when": "Formal. Pattern: detrimental to.", "example": "Lack of sleep is detrimental to learning." },
+      { "word": "damaging", "when": "For harm to a reputation, the environment, or the economy.", "example": "The scandal was damaging to the company's reputation." },
+      { "word": "adverse", "when": "Formal. Used before a noun: adverse effects, adverse conditions.", "example": "The drug has few adverse effects." }
+    ],
+    "keepSimple": "In speech, 'bad for' is perfect: 'Too much coffee is bad for you.' 'Detrimental' is for essays and reports only."
+  },
+  {
+    "id": "keep",
+    "basic": "keep",
+    "category": "work",
+    "basicExample": "It is hard to keep the same weight.",
+    "alternatives": [
+      { "word": "maintain", "when": "When something stays at the same level or in good condition.", "example": "It is hard to maintain a healthy weight." },
+      { "word": "retain", "when": "Formal. When you keep something and do not lose it: staff, customers, heat, information.", "example": "The company struggles to retain young employees." },
+      { "word": "preserve", "when": "When something is protected from damage or change: nature, buildings, traditions, food.", "example": "We must preserve our historic buildings." },
+      { "word": "store", "when": "When something is put in a place to be used later.", "example": "Store the medicine in a cool place." }
+    ],
+    "keepSimple": "For everyday objects, 'keep' is the natural verb: 'Keep the change', 'Where do you keep the sugar?' You cannot 'retain the sugar' in the cupboard."
+  },
+  {
+    "id": "stop",
+    "basic": "stop",
+    "category": "change",
+    "basicExample": "The new law will stop illegal fishing.",
+    "alternatives": [
+      { "word": "prevent", "when": "When something is stopped before it happens.", "example": "Vaccines prevent many diseases." },
+      { "word": "cease", "when": "Formal. When an activity comes to an end.", "example": "The factory ceased production in 2019." },
+      { "word": "halt", "when": "When something is stopped suddenly, often for a time.", "example": "Work was halted because of the storm." },
+      { "word": "discontinue", "when": "When a company stops making a product or providing a service.", "example": "The company discontinued the old model." }
+    ],
+    "keepSimple": "'Stop' is the natural word for people and vehicles: 'Stop talking', 'The bus stops here.' 'Cease talking' sounds like an old movie."
+  },
+  {
+    "id": "check",
+    "basic": "check",
+    "category": "work",
+    "basicExample": "Please check the report before sending it.",
+    "alternatives": [
+      { "word": "verify", "when": "When you confirm that something is true or correct.", "example": "Please verify your email address." },
+      { "word": "inspect", "when": "When someone looks closely and officially for faults in buildings, equipment, or goods.", "example": "Officers inspect the kitchens twice a year." },
+      { "word": "review", "when": "When you look at something again to judge or improve it.", "example": "Please review the report before sending it." },
+      { "word": "monitor", "when": "When something is watched regularly over a period of time.", "example": "Nurses monitor the patient's heart rate." }
+    ],
+    "keepSimple": "'Check' is right for quick, everyday looks: 'Check your phone', 'Let me check.' 'Let me verify' is fine at a bank but strange with friends."
+  },
+  {
+    "id": "change",
+    "basic": "change",
+    "category": "change",
+    "basicExample": "They changed the plan.",
+    "alternatives": [
+      { "word": "modify", "when": "When parts of something are changed to improve it or make it fit a purpose.", "example": "We modified the plan to save money." },
+      { "word": "adjust", "when": "When a small change makes something more suitable or accurate: settings, levels, positions.", "example": "You can adjust the height of the chair." },
+      { "word": "revise", "when": "When a document, plan, or estimate is changed after you look at it again.", "example": "The author revised the final chapter." },
+      { "word": "transform", "when": "When the change is complete.", "example": "Mobile phones have transformed communication." }
+    ],
+    "keepSimple": "'Change' is always safe. Use it for clothes, money, trains, and minds: 'I changed my mind', 'Change at the next station.' None of the alternatives work there."
+  },
+  {
+    "id": "cause",
+    "basic": "cause",
+    "category": "cause-effect",
+    "basicExample": "Heavy rain caused floods in the city.",
+    "alternatives": [
+      { "word": "lead to", "when": "When the result comes after a process or a series of steps.", "example": "A poor diet can lead to health problems." },
+      { "word": "result in", "when": "When you want to stress the final outcome.", "example": "The accident resulted in three injuries." },
+      { "word": "trigger", "when": "When something suddenly starts a reaction or event.", "example": "The news triggered protests across the country." },
+      { "word": "contribute to", "when": "When something is only one of several causes.", "example": "Stress contributes to heart disease." }
+    ],
+    "keepSimple": "'Cause' is clear and formal enough for any essay. Keep it when one thing directly produces another, especially something bad: 'The storm caused a lot of damage.'"
+  },
+  {
+    "id": "try",
+    "basic": "try",
+    "category": "work",
+    "basicExample": "She tried to fix the computer.",
+    "alternatives": [
+      { "word": "attempt", "when": "Formal. Often for something difficult that may fail.", "example": "He attempted to climb the mountain alone." },
+      { "word": "strive", "when": "When someone tries very hard for a long time to reach a goal.", "example": "We strive to give every customer excellent service." },
+      { "word": "seek to", "when": "Formal. For stating aims in reports and research.", "example": "The study seeks to explain why prices rose." },
+      { "word": "endeavor", "when": "Very formal, mostly in business letters and official statements.", "example": "We will endeavor to reply within two days." }
+    ],
+    "keepSimple": "'Try' is the natural word in daily life: 'Try this cake!', 'I'll try to come.' You cannot say 'Attempt this cake', because here 'try' means 'taste or test'."
+  },
+  {
+    "id": "think-believe",
+    "basic": "think (believe)",
+    "category": "opinion",
+    "basicExample": "I think the plan will work.",
+    "alternatives": [
+      { "word": "believe", "when": "Stronger; shows that you are fairly sure.", "example": "I believe the plan will succeed." },
+      { "word": "assume", "when": "When you accept something as true without checking.", "example": "I assumed the shop was open, but it was closed." },
+      { "word": "suspect", "when": "When you think something is probably true, often something bad, but you have no proof.", "example": "I suspect he forgot the meeting." },
+      { "word": "argue", "when": "Academic. When someone gives an opinion with reasons.", "example": "Some experts argue that taxes should be higher." }
+    ],
+    "keepSimple": "'I think' is the most natural way to give an opinion in conversation and in IELTS Speaking. Use it freely; just do not start every sentence with it."
+  },
+  {
+    "id": "make-sure",
+    "basic": "make sure",
+    "category": "work",
+    "basicExample": "Make sure the door is locked.",
+    "alternatives": [
+      { "word": "ensure", "when": "The formal form of 'make sure'.", "example": "Please ensure that all doors are locked." },
+      { "word": "confirm", "when": "When you check and then say that something is definitely true or arranged.", "example": "Please confirm your booking by email." },
+      { "word": "verify", "when": "When you check that something is true by using evidence.", "example": "The bank verified her identity." },
+      { "word": "guarantee", "when": "When you promise that something will certainly happen.", "example": "We cannot guarantee delivery before Friday." }
+    ],
+    "keepSimple": "'Make sure' is natural in speech and friendly instructions: 'Make sure you eat something.' 'Ensure you eat something' sounds like a sign on a wall."
+  },
+  {
+    "id": "more-and-more",
+    "basic": "more and more",
+    "category": "quantity",
+    "basicExample": "More and more people work from home.",
+    "alternatives": [
+      { "word": "increasingly", "when": "An adverb used before an adjective or verb.", "example": "Working from home is increasingly common." },
+      { "word": "a growing number of", "when": "With countable nouns, in essays and reports.", "example": "A growing number of people work from home." },
+      { "word": "progressively", "when": "When something changes gradually, step by step.", "example": "The exercises become progressively harder." }
+    ],
+    "keepSimple": "'More and more' is fine in speech and adds feeling: 'It's getting more and more expensive!' In essays, 'increasingly' is tidier."
+  },
+  {
+    "id": "enough",
+    "basic": "enough",
+    "category": "quantity",
+    "basicExample": "We have enough food for everyone.",
+    "alternatives": [
+      { "word": "sufficient", "when": "Formal; the same meaning as 'enough'.", "example": "The school does not have sufficient funds." },
+      { "word": "adequate", "when": "When something is enough in amount or quality for a purpose, but not more.", "example": "The room was small but adequate for two people." },
+      { "word": "ample", "when": "When there is more than enough.", "example": "There is ample parking behind the hotel." }
+    ],
+    "keepSimple": "'Enough' is natural everywhere: 'That's enough, thanks.' 'Have you had enough to eat?' 'Sufficient' sounds cold at the dinner table."
+  },
+  {
+    "id": "look-at",
+    "basic": "look at",
+    "category": "thinking",
+    "basicExample": "This essay looks at the causes of pollution.",
+    "alternatives": [
+      { "word": "examine", "when": "When something is studied closely and in detail.", "example": "This essay examines the causes of pollution." },
+      { "word": "analyze", "when": "When something is broken into parts in order to understand it.", "example": "We analyzed the sales data by region." },
+      { "word": "observe", "when": "When you watch something carefully to learn about it.", "example": "The scientists observed the birds for three months." }
+    ],
+    "keepSimple": "When you really use your eyes, say 'look at': 'Look at this photo!' 'Examine this photo' means study it very carefully."
+  },
+  {
+    "id": "pay-attention-to",
+    "basic": "pay attention to",
+    "category": "thinking",
+    "basicExample": "Drivers must pay attention to road signs.",
+    "alternatives": [
+      { "word": "focus on", "when": "When you give most of your attention to one thing. 'Concentrate on' is similar.", "example": "Let's focus on the main problem first." },
+      { "word": "note", "when": "Formal. When you want someone to notice and remember a fact.", "example": "Please note that the office closes at 4 p.m." },
+      { "word": "take into account", "when": "When something is included in your thinking before you decide.", "example": "We must take the cost into account." },
+      { "word": "heed", "when": "Formal. When someone listens to advice or a warning and acts on it.", "example": "He did not heed the doctor's warning." }
+    ],
+    "keepSimple": "'Pay attention' is the normal phrase in class and at home: 'Pay attention, please!' It is also fine in essays."
+  },
+  {
+    "id": "make-bigger",
+    "basic": "make bigger",
+    "category": "change",
+    "basicExample": "They want to make the airport bigger.",
+    "alternatives": [
+      { "word": "expand", "when": "When something grows in size, range, or activity.", "example": "They plan to expand the airport." },
+      { "word": "enlarge", "when": "When something is made physically bigger: a photo, a room, an opening.", "example": "Can you enlarge this photo?" },
+      { "word": "extend", "when": "When something is made longer in space or time, or something is added to it.", "example": "The library extended its opening hours." }
+    ],
+    "keepSimple": "In casual speech 'make it bigger' is perfectly natural: 'Can you make the text bigger?' is what people really say."
+  },
+  {
+    "id": "make-smaller",
+    "basic": "make smaller",
+    "category": "change",
+    "basicExample": "We need to make the budget smaller.",
+    "alternatives": [
+      { "word": "reduce", "when": "General and safe for size, amount, and number.", "example": "We need to reduce the budget." },
+      { "word": "cut", "when": "Neutral, common in news and business: costs, jobs, prices.", "example": "The airline cut 200 jobs." },
+      { "word": "shrink", "when": "When something becomes smaller in size: clothes, markets, economies.", "example": "The wool sweater shrank in the wash." },
+      { "word": "minimize", "when": "When something is reduced to the lowest possible level.", "example": "Keep the windows closed to minimize noise." }
+    ],
+    "keepSimple": "'Make it smaller' is natural for size on a screen or page: 'Can you make the picture smaller?' 'Reduce the picture' is less natural in speech."
+  },
+  {
+    "id": "bring-together",
+    "basic": "bring together",
+    "category": "people",
+    "basicExample": "The festival brings together people from many cultures.",
+    "alternatives": [
+      { "word": "unite", "when": "When people join for a shared purpose or feeling.", "example": "The team's victory united the whole country." },
+      { "word": "combine", "when": "When two or more things are mixed or joined into one.", "example": "The course combines theory and practice." },
+      { "word": "integrate", "when": "When a part is fitted into a larger whole so that they work together.", "example": "The school integrates technology into every lesson." },
+      { "word": "merge", "when": "When two organizations, files, or roads become one.", "example": "The two banks merged in 2020." }
+    ],
+    "keepSimple": "'Bring together' is warm and natural, especially for people: 'Food brings people together.' Keep it when you want a human, friendly tone."
+  },
+  {
+    "id": "get-better",
+    "basic": "get better",
+    "category": "change",
+    "basicExample": "Her English is getting better.",
+    "alternatives": [
+      { "word": "improve", "when": "General and safe for skills, quality, and situations.", "example": "Her English is improving quickly." },
+      { "word": "recover", "when": "When health or an economy returns to normal after an illness or a bad period.", "example": "He recovered from the flu in a week." },
+      { "word": "progress", "when": "When someone moves forward in learning or development.", "example": "The students are progressing well." }
+    ],
+    "keepSimple": "'Get better' is the kind, natural phrase for health: 'I hope you get better soon.' 'I hope you recover' is correct but colder."
+  },
+  {
+    "id": "leave-out",
+    "basic": "leave out",
+    "category": "communication",
+    "basicExample": "You left out an important detail.",
+    "alternatives": [
+      { "word": "omit", "when": "Formal. When something is not included, on purpose or by mistake.", "example": "Please do not omit any details from the form." },
+      { "word": "exclude", "when": "When something or someone is kept out on purpose.", "example": "The price excludes delivery costs." },
+      { "word": "skip", "when": "Informal. When you do not do or read one part.", "example": "You can skip the first chapter." }
+    ],
+    "keepSimple": "'Leave out' is natural in speech: 'Don't leave anything out — tell me everything.'"
+  },
+  {
+    "id": "go-on",
+    "basic": "go on",
+    "category": "time",
+    "basicExample": "The meeting went on for three hours.",
+    "alternatives": [
+      { "word": "continue", "when": "Neutral and safe in any context.", "example": "The talks will continue tomorrow." },
+      { "word": "last", "when": "When you say how long something takes.", "example": "The meeting lasted three hours." },
+      { "word": "proceed", "when": "Formal. When you move forward to the next step, often after a pause or permission.", "example": "After the break, we proceeded to the next topic." },
+      { "word": "persist", "when": "When something unwanted continues, or someone keeps trying in spite of difficulty.", "example": "If the pain persists, see a doctor." }
+    ],
+    "keepSimple": "'Go on' is natural in conversation: 'Go on, I'm listening.' 'Proceed, I'm listening' sounds like a judge."
+  },
+  {
+    "id": "work-together",
+    "basic": "work together",
+    "category": "people",
+    "basicExample": "The two schools work together on science projects.",
+    "alternatives": [
+      { "word": "collaborate", "when": "When people or organizations work jointly to create or produce something.", "example": "The two universities collaborated on the research." },
+      { "word": "cooperate", "when": "When people help each other or do what is asked so that things go smoothly.", "example": "The witnesses cooperated with the police." },
+      { "word": "partner with", "when": "Business English. When two organizations form a formal working relationship.", "example": "The bank partnered with a tech company to build the app." }
+    ],
+    "keepSimple": "'Work together' is clear, friendly, and correct in every context: 'Let's work together on this.' In spoken English it is often better than 'collaborate'."
+  }
+]

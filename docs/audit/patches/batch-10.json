@@ -1,0 +1,140 @@
+{
+  "batch": "10",
+  "reviewed": [
+    "legislate", "regulate", "politics", "society", "culture", "globe", "migrate",
+    "consume", "reside", "transport", "crime", "tradition", "ethic", "equal",
+    "tolerate", "diverse", "technology", "automate", "digital", "compute", "access",
+    "educate", "science", "experiment", "invent", "discover", "health", "medicine"
+  ],
+  "patches": [
+    {
+      "family": "legislate", "word": "legislation", "pos": "noun", "field": "formation",
+      "old": "legislate (verb) + -ion → legislation (noun). The final -e is dropped.",
+      "new": "From Latin legis latio (proposing a law). The noun is older than the verb: legislate was formed later from legislation and legislator.",
+      "category": "etymology",
+      "reason": "Contradicts the base entry, which correctly says legislate was back-formed from legislation; the noun was not built from the verb."
+    },
+    {
+      "family": "globe", "word": "globalize", "pos": "verb", "field": "ex.writing",
+      "old": "In a globalized economy, a crisis in one country can quickly affect many others.",
+      "new": "As national economies globalize, a crisis in one country can quickly affect many others.",
+      "category": "example",
+      "reason": "The example used \"globalized\" as an adjective before a noun, not the verb; the speaking example already covers that use."
+    },
+    {
+      "family": "reside", "word": "residential", "pos": "adjective", "field": "syn",
+      "old": "housing; domestic; suburban",
+      "new": "housing; domestic",
+      "category": "other",
+      "reason": "\"Suburban\" means in the suburbs, not used for living; it is not a synonym of residential."
+    },
+    {
+      "family": "tradition", "word": "tradition", "pos": "noun", "field": "mistakes",
+      "old": "Do not say \"a tradition to do\". The usual pattern is \"a tradition OF doing\": \"a tradition of giving gifts\".",
+      "new": "Do not say \"We have a tradition to give gifts\". After the noun, use OF + -ing: \"a tradition of giving gifts\". (But \"It is a tradition to give gifts\" is correct.)",
+      "category": "grammar",
+      "reason": "The blanket rule contradicts the entry's own correct everyday example (\"It is a tradition in our family to eat together\")."
+    },
+    {
+      "family": "diverse", "field": "lookalike:adverse",
+      "old": "Bad or harmful (adverse effects). It ends in -verse but is not connected.",
+      "new": "Bad or harmful (adverse effects). It ends in -verse and shares the old root for \"turn\", but its meaning is different.",
+      "category": "etymology",
+      "reason": "Adverse comes from Latin ad- + vertere, the same root as diverse, so \"not connected\" is false."
+    },
+    {
+      "family": "automate", "field": "usage.avoid",
+      "old": "Do not use \"automate\" when a person still does the work faster or more easily. \"I automated my homework by using a calculator\" is wrong — say \"I used a calculator to do my homework faster\".",
+      "new": "Do not use \"automate\" when a person still does the work and a tool only makes it faster or easier. \"I automated my homework by using a calculator\" is wrong — say \"I used a calculator to do my homework faster\".",
+      "category": "other",
+      "reason": "The first sentence was garbled and could be read as saying the opposite of what is meant."
+    },
+    {
+      "family": "automate", "word": "automation", "pos": "noun", "field": "formation",
+      "old": "automate (verb) − e + -ion → automation (noun).",
+      "new": "automatic → autom- + -ation → automation (noun). The verb automate was formed later from this noun.",
+      "category": "etymology",
+      "reason": "Contradicts the base entry, which correctly says automate was back-formed from automation; the noun was coined from automatic."
+    },
+    {
+      "family": "automate", "word": "automation", "pos": "noun", "field": "affixes",
+      "old": "auto-; -ion",
+      "new": "auto-; -ation",
+      "category": "etymology",
+      "reason": "Keeps the affix list consistent with the corrected formation (automatic + -ation)."
+    },
+    {
+      "family": "automate", "word": "automatically", "pos": "adverb", "field": "mistakes",
+      "old": "Spelling: automatic + ally = automatically. Not \"automaticly\". We say it with four clear beats: aw-tuh-MAT-ik-lee.",
+      "new": "Spelling: automatic + ally = automatically. Not \"automaticly\". We say it with five beats, and the -al- is not pronounced: aw-tuh-MAT-ik-lee.",
+      "category": "pronunciation",
+      "reason": "The respelling and the IPA both have five syllables, not four."
+    },
+    {
+      "family": "educate", "word": "education", "pos": "noun", "field": "grammar",
+      "old": "Usually uncountable (Education is important). Use \"a/an\" only with an adjective: a good education. Do not use a plural.",
+      "new": "Usually uncountable (Education is important). Use \"a/an\" for one person's schooling, usually with an adjective: a good education, get an education. Do not use a plural.",
+      "category": "grammar",
+      "reason": "\"Only with an adjective\" contradicts the entry's own correct collocation \"get an education\"."
+    },
+    {
+      "family": "science", "word": "science", "pos": "noun", "field": "mistakes",
+      "old": "Do not say \"the science is important\" for the general idea. Say \"Science is important\". Spelling: sc-ie-nce, the c is silent.",
+      "new": "Do not say \"the science is important\" for the general idea. Say \"Science is important\". Spelling: sc-ie-nce; the first c is silent.",
+      "category": "spelling",
+      "reason": "The word has two c's and only the first is silent; the second is pronounced /s/."
+    }
+  ],
+  "flags": [
+    {
+      "family": "legislate", "word": "legislator", "pos": "noun", "field": "formation",
+      "category": "etymology",
+      "issue": "Formation says \"legislate (verb) + -or\", and legislature says \"legislate (verb) + -ure\", but the base entry says legislate was back-formed from legislator. Historically legislator is Latin legis lator (proposer of a law) and legislature is legislator + -ure. I would reword both so they do not derive the older nouns from the newer verb."
+    },
+    {
+      "family": "legislate", "word": "legislature", "pos": "noun", "field": "ex.speaking",
+      "category": "example",
+      "issue": "The example names a real institution (the Jatiya Sangsad). It is accurate and useful for the target learner; keep it unless house style forbids named real organizations in examples."
+    },
+    {
+      "family": "politics", "word": "politics", "pos": "noun", "field": "mistakes",
+      "category": "grammar",
+      "issue": "\"Say 'Politics is ...', not 'Politics are ...'\" is too absolute: a plural verb is standard when politics means someone's political opinions (\"Her politics are quite conservative\"). I would add \"for the activity or subject\" to the rule."
+    },
+    {
+      "family": "globe", "word": "globalize", "pos": "verb", "field": "ex.speaking",
+      "category": "example",
+      "issue": "\"We live in a globalized world\" uses the participle as an adjective, not the verb. Left unchanged because the grammar note teaches this use, but consider adding a separate adjective member \"globalized\" or replacing the sentence with a true verb use."
+    },
+    {
+      "family": "migrate", "word": "emigrate", "pos": "verb", "field": "col",
+      "category": "collocation",
+      "issue": "\"emigrate abroad\" is redundant (emigrate already means to leave for another country). I would replace it with \"emigrate permanently\" or \"emigrate in search of work\"."
+    },
+    {
+      "family": "equal", "field": "related:equivalent",
+      "category": "other",
+      "issue": "The note gives an exchange rate (\"One dollar is equivalent to about 120 taka\"). It cannot be verified here and will go out of date; I would use a timeless example such as \"One kilometer is equivalent to 1,000 meters\"."
+    },
+    {
+      "family": "science", "word": "scientist", "pos": "noun", "field": "ex.speaking",
+      "category": "example",
+      "issue": "The example names a real person (Marie Curie). If house style forbids named real people in examples, replace it, e.g. \"If I could meet any scientist from history, I would choose one who worked on early vaccines.\""
+    },
+    {
+      "family": "invent", "field": "related:discover",
+      "category": "other",
+      "issue": "\"Edison invented the light bulb\" names a real person and simplifies a disputed history (several inventors made earlier electric lamps). I would use a neutral contrast such as \"People invented the telescope; they discovered new planets with it.\""
+    },
+    {
+      "family": "invent", "field": "lookalike:inventory",
+      "category": "etymology",
+      "issue": "\"Has nothing to do with inventing\" is true for the modern meaning, but inventory comes from the same Latin verb invenire (to find). I would say \"the meaning is not connected with inventing\" to avoid an etymology claim."
+    },
+    {
+      "family": "medicine", "word": "medication", "pos": "noun", "field": "affixes",
+      "category": "derivation",
+      "issue": "Affixes list \"-ation\" while the formation says \"medicate − e + -ion\"; parallel entries in the database (legislation, regulation, migration) use \"-ate; -ion\". Make the two fields agree."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "batch": "01",
+  "reviewed": [
+    "establish",
+    "significant",
+    "assess",
+    "evaluate",
+    "interpret",
+    "concept",
+    "define",
+    "indicate",
+    "require",
+    "vary",
+    "theory",
+    "method",
+    "research",
+    "derive",
+    "constitute",
+    "contribute",
+    "distribute",
+    "identify",
+    "occur",
+    "respond",
+    "specify",
+    "assume",
+    "benefit",
+    "consist",
+    "structure",
+    "climate",
+    "coast",
+    "desert"
+  ],
+  "patches": [
+    {
+      "family": "define",
+      "word": "definitely",
+      "pos": "adverb",
+      "field": "mistakes",
+      "old": "The most common spelling mistake in English: \"definately\" or \"defiantly\". Correct: definitely. In very formal writing, \"certainly\" or \"undoubtedly\" is often better.",
+      "new": "One of the most common spelling mistakes in English: \"definately\" or \"defiantly\". Correct: definitely. In very formal writing, \"certainly\" or \"undoubtedly\" is often better.",
+      "category": "other",
+      "reason": "The absolute claim \"the most common spelling mistake in English\" cannot be supported; soften it."
+    },
+    {
+      "family": "constitute",
+      "word": "constitute",
+      "pos": "verb",
+      "field": "formation",
+      "old": "From Latin constituere: con- (together) + statuere (to set up). The ending -ute makes the verb.",
+      "new": "From Latin constituere: con- (together) + statuere (to set up). The ending -ute comes from the Latin past participle constitutus.",
+      "category": "etymology",
+      "reason": "-ute is not a verb-forming suffix; it is the remains of the Latin participle stem (constitutus)."
+    },
+    {
+      "family": "climate",
+      "field": "lookalike:climax",
+      "old": "The most exciting or important point of a story or event. It is not connected with climate.",
+      "new": "The most exciting or important point of a story or event. Its meaning has nothing to do with climate.",
+      "category": "etymology",
+      "reason": "Climax and climate both go back to Greek klinein (to slope), so only the meaning is unconnected, not the origin."
+    },
+    {
+      "family": "desert",
+      "word": "deserted",
+      "pos": "adjective",
+      "field": "grammar",
+      "old": "Adjective, before a noun (a deserted road) or after be (The station was deserted). It comes from the verb desert (to leave). It is not a grade word: say \"completely deserted\", not \"very deserted\".",
+      "new": "Adjective, before a noun (a deserted road) or after be (The station was deserted). It comes from the verb desert (to leave). It is not a gradable adjective: say \"completely deserted\", not \"very deserted\".",
+      "category": "grammar",
+      "reason": "\"Grade word\" is not a grammar term; the intended term is \"gradable adjective\"."
+    },
+    {
+      "family": "occur",
+      "word": "occur",
+      "pos": "verb",
+      "field": "memory",
+      "old": "Double C, and double R when you add an ending: oCCur → oCCuRRed. \"It occurred to me\" = an idea RAN into my head.",
+      "new": "Double C, and double R when you add -ed, -ing or -ence: oCCur → oCCuRRed. \"It occurred to me\" = an idea RAN into my head.",
+      "category": "spelling",
+      "reason": "The r is not doubled before every ending (\"occurs\" has one r); name the endings that double it."
+    },
+    {
+      "family": "consist",
+      "word": "consist",
+      "pos": "verb",
+      "field": "syn",
+      "old": "be made up of; comprise; be composed of; include",
+      "new": "be made up of; comprise; be composed of",
+      "category": "other",
+      "reason": "\"Include\" names only some of the parts, while \"consist of\" names all of them, so it is not a synonym."
+    }
+  ],
+  "flags": [
+    {
+      "family": "climate",
+      "word": "acclimate",
+      "pos": "verb",
+      "field": "affixes",
+      "category": "derivation",
+      "issue": "Affixes list \"-ize\", which is not in the headword acclimate (only in the variant acclimatize); likewise `forms` mixes the inflections of acclimate with those of the variant acclimatize (and omits the British -ise forms). Either list affixes as \"ac-\" only and keep forms to acclimates/acclimated/acclimating, or make acclimatize its own member."
+    },
+    {
+      "family": "specify",
+      "word": "specific",
+      "pos": "adjective",
+      "field": "affixes",
+      "category": "etymology",
+      "issue": "Affixes say \"-ic\" but the entry's own formation note (correctly) analyses the word as speci- + -fic (making). Consider \"-fic\" here and in specifically, if the affix index allows it."
+    },
+    {
+      "family": "interpret",
+      "word": "interpreter",
+      "pos": "noun",
+      "field": "syn",
+      "category": "other",
+      "issue": "The only synonym given is \"translator\", yet the same entry's mistakes note and the family's related note teach that an interpreter and a translator are different jobs. Consider dropping the synonym or leaving the list empty."
+    }
+  ]
+}

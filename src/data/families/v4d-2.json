@@ -1,0 +1,930 @@
+[
+ {
+  "id": "meditate",
+  "base": "meditate",
+  "lists": [
+   "ielts",
+   "healthcare",
+   "oxford5000"
+  ],
+  "topics": [
+   "psychology",
+   "healthcare",
+   "culture"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Meditate is the action: to sit quietly and keep the mind calm and focused, or to think about something deeply for a long time. Meditation is the practice of doing this, or a period of it. Meditative describes a mood, a place or an activity that is calm, quiet and full of deep thought.",
+  "root": {
+   "form": "meditari",
+   "origin": "Latin",
+   "meaning": "to think over, to consider"
+  },
+  "usage": {
+   "basic": "Every morning she sits quietly for ten minutes and tries to keep her mind calm.",
+   "improved": "Every morning she meditates for ten minutes.",
+   "target": "meditates",
+   "why": "\"Meditate\" names the whole practice in one word: sitting still, breathing slowly and keeping the mind calm.",
+   "avoid": "Do not use \"meditate\" for ordinary, quick thinking. \"Let me meditate on which shirt to buy\" sounds like a joke; say \"Let me think about it\". And do not confuse it with \"mediate\" (to help two sides agree)."
+  },
+  "related": [
+   {
+    "word": "reflect",
+    "note": "To think carefully about something, usually something that has happened. It is the ordinary word for serious thinking: reflect on your mistakes."
+   },
+   {
+    "word": "contemplate",
+    "note": "To think about something for a long time, or to consider doing it. More formal, and not connected with a calming practice."
+   },
+   {
+    "word": "mindfulness",
+    "note": "The habit of paying calm attention to what is happening now. Many people practice mindfulness through meditation."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "mediate",
+    "note": "To help two people or groups who disagree to reach an agreement. It has no t in the middle and a completely different meaning."
+   },
+   {
+    "word": "medicate",
+    "note": "To give someone medicine. It has a c where meditate has a t."
+   }
+  ],
+  "members": [
+   {
+    "word": "meditate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To sit quietly and keep your mind calm and focused, or to think about something deeply for a long time.",
+    "bn": "ধ্যান করা; গভীরভাবে চিন্তা করা",
+    "ipa": "/ˈmedɪteɪt/",
+    "say": "MED-ih-tayt",
+    "ex": {
+     "everyday": "My father meditates on the balcony before the rest of the family wakes up.",
+     "professional": "The company gives staff a quiet room where they can meditate during breaks.",
+     "speaking": "I try to meditate for ten minutes before an exam, because it helps me to stay calm.",
+     "writing": "Many people meditate in the belief that a calm mind makes daily pressures easier to manage."
+    },
+    "syn": [
+     "reflect",
+     "contemplate",
+     "ponder"
+    ],
+    "ant": [],
+    "col": [
+     "meditate daily",
+     "meditate regularly",
+     "meditate for an hour",
+     "meditate on",
+     "learn to meditate",
+     "meditate in silence"
+    ],
+    "grammar": "Usually intransitive: meditate (for twenty minutes). Meditate on / upon something = think about it deeply (formal). In these meanings it does not take a direct object.",
+    "mistakes": "Do not say \"I meditate my future\". Say \"I meditate on my future\" or, more naturally, \"I think deeply about my future\". Remember that meditate has a t in the middle; mediate (help people agree) does not.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "MEDITate has a T for Thinking. MEDIate has no T and is about the MIDdle between two sides.",
+    "formation": "From Latin meditari (to think over). The ending -ate marks the verb.",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "meditates",
+     "meditated",
+     "meditating"
+    ]
+   },
+   {
+    "word": "meditation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The practice of sitting quietly and keeping the mind calm and focused; also, deep and serious thought about something.",
+    "bn": "ধ্যান; গভীর চিন্তা",
+    "ipa": "/ˌmedɪˈteɪʃən/",
+    "say": "med-ih-TAY-shun",
+    "ex": {
+     "everyday": "She starts each day with twenty minutes of meditation and a cup of tea.",
+     "professional": "The clinic offers a weekly meditation class for patients who feel under pressure.",
+     "speaking": "I started meditation last year, and I think it has made me more patient with my family.",
+     "writing": "Meditation, once seen mainly as a religious practice, is now widely used as a way of relaxing."
+    },
+    "syn": [
+     "reflection",
+     "contemplation"
+    ],
+    "ant": [],
+    "col": [
+     "practice meditation",
+     "daily meditation",
+     "a meditation class",
+     "a meditation technique",
+     "deep in meditation",
+     "meditation and yoga"
+    ],
+    "grammar": "Usually uncountable: practice meditation, twenty minutes of meditation. Countable in formal use for a piece of serious thinking or writing: a meditation on old age. Typical verbs: practice or do meditation; you can also simply say meditate.",
+    "mistakes": "Do not say \"make meditation\". Say \"practice meditation\", \"do meditation\" or just \"meditate\". And do not mix it up with mediation, which settles a disagreement.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "mediTation has a T for Thought and for Tranquil: quiet, calm thinking.",
+    "formation": "meditate (verb) + -ion → meditation (noun). The final e of meditate is dropped.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "meditations"
+    ]
+   },
+   {
+    "word": "meditative",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Calm, quiet and full of deep thought; connected with meditation.",
+    "bn": "ধ্যানমগ্ন; চিন্তামগ্ন",
+    "ipa": "/ˈmedɪteɪtɪv/",
+    "say": "MED-ih-tay-tiv",
+    "ex": {
+     "everyday": "Grandfather was in a meditative mood, sitting by the window and saying nothing.",
+     "professional": "The architect wanted the library to have a quiet, meditative atmosphere.",
+     "speaking": "I find long walks quite meditative, because my mind slows down and my worries seem smaller.",
+     "writing": "Slow, repeated activities such as gardening can have a meditative quality that many people find restful."
+    },
+    "syn": [
+     "thoughtful",
+     "reflective",
+     "contemplative"
+    ],
+    "ant": [
+     "restless"
+    ],
+    "col": [
+     "a meditative mood",
+     "a meditative state",
+     "a meditative silence",
+     "a meditative quality",
+     "meditative music",
+     "a meditative practice"
+    ],
+    "grammar": "Adjective. Before a noun (a meditative mood) or after be / find (I find knitting meditative). It describes moods, music, places and activities more often than people.",
+    "mistakes": "Stress the first syllable: MED-ih-tay-tiv, not med-ih-TAY-tiv. Also, do not use meditative for someone who is only quiet or shy; it means that the mind is calm and thinking deeply.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "meditate + ive: having the nature of meditation. Meditative music is music that slows your thoughts down.",
+    "formation": "meditate (verb) + -ive → meditative (adjective). The final e of meditate is dropped.",
+    "affixes": [
+     "-ive"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "melody",
+  "base": "melody",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "culture"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A melody is a tune: a line of musical notes that people hear as one piece and can sing or remember. Melodic describes music that has a clear, pleasant tune, or anything connected with the melody of a piece. Melodious describes a voice, a sound or music that is sweet and pleasant to hear.",
+  "root": {
+   "form": "melos + ōidē",
+   "origin": "Greek",
+   "meaning": "a song or tune + singing"
+  },
+  "usage": {
+   "basic": "I can't remember the words of the song, but I remember the tune.",
+   "improved": "I can't remember the words of the song, but I remember the melody.",
+   "target": "melody",
+   "why": "\"Tune\" is the everyday word. \"Melody\" is a little more exact and more formal: it is the word people use when they describe or discuss music.",
+   "avoid": "Do not use \"melody\" for a whole song with its words and instruments. \"I downloaded a new melody\" is odd; say \"a new song\". The melody is only the line of notes that you can hum."
+  },
+  "related": [
+   {
+    "word": "tune",
+    "note": "The everyday word for a melody, especially a short, simple one that is easy to remember."
+   },
+   {
+    "word": "harmony",
+    "note": "Notes played or sung together to support the main tune. The melody is the line you sing; the harmony fills out the sound around it."
+   },
+   {
+    "word": "rhythm",
+    "note": "The pattern of strong and weak beats in music. A melody is made of notes; rhythm is how they are spaced in time."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "melodramatic",
+    "note": "Showing much more emotion than a situation needs. It describes behavior, not a pleasant tune."
+   },
+   {
+    "word": "malady",
+    "note": "A formal, old-fashioned word for an illness or a serious problem. It sounds a little like melody, but the meaning is far away."
+   }
+  ],
+  "members": [
+   {
+    "word": "melody",
+    "pos": "noun",
+    "role": "base",
+    "def": "A tune: a line of musical notes that sounds like one complete piece and is easy to follow or remember.",
+    "bn": "সুর",
+    "ipa": "/ˈmelədi/",
+    "say": "MEL-uh-dee",
+    "ex": {
+     "everyday": "My mother hums the same old melody whenever she cooks.",
+     "professional": "The composer wrote a simple melody for the advertisement so that listeners would remember it.",
+     "speaking": "I usually fall in love with the melody of a song first, and only later listen to the words.",
+     "writing": "Folk songs often survive for generations because their melodies are simple enough to be passed on by ear."
+    },
+    "syn": [
+     "tune",
+     "theme"
+    ],
+    "ant": [],
+    "col": [
+     "a simple melody",
+     "a beautiful melody",
+     "a haunting melody",
+     "a familiar melody",
+     "hum a melody",
+     "play a melody"
+    ],
+    "grammar": "Countable for one tune (a melody, melodies); uncountable for the quality in general (music with little melody). Typical verbs: play, sing, hum, compose a melody.",
+    "mistakes": "Spelling: melody has one l and ends in -y; the plural is melodies. Do not write \"mellody\" or \"melodys\". And do not use it for a complete song with words: that is a song.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "The MELody is the part of a song you can still hum when you have forgotten everything else.",
+    "formation": "From Greek melōidia: melos (song, tune) + ōidē (singing). The noun is the base of the family.",
+    "affixes": [],
+    "forms": [
+     "melodies"
+    ]
+   },
+   {
+    "word": "melodic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having a clear, pleasant tune; or connected with the melody of a piece of music.",
+    "bn": "সুরেলা; সুর-সংক্রান্ত",
+    "ipa": "/məˈlɑːdɪk/",
+    "say": "muh-LAH-dik",
+    "ex": {
+     "everyday": "I prefer melodic songs that I can sing along to in the car.",
+     "professional": "The music teacher asked the students to write a short melodic line for the flute.",
+     "speaking": "I like older film songs because they are more melodic than much of the music I hear today.",
+     "writing": "The composer's later works are less melodic and place greater weight on rhythm."
+    },
+    "syn": [
+     "tuneful",
+     "musical"
+    ],
+    "ant": [
+     "tuneless"
+    ],
+    "col": [
+     "a melodic line",
+     "a melodic song",
+     "a melodic phrase",
+     "a melodic style",
+     "highly melodic",
+     "melodic and rhythmic"
+    ],
+    "grammar": "Adjective. Before a noun (a melodic line) or after be (the song is very melodic). It has a technical use (connected with melody: a melodic line) and a general use (having a pleasant tune).",
+    "mistakes": "Do not confuse melodic with melodramatic. Melodic is about a pleasant tune; melodramatic means showing far too much emotion: \"Stop being so melodramatic\", not \"so melodic\". Note the stress moves: MEL-uh-dee, but muh-LAH-dik.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Take the y off melody and add ic. A melodic song is one whose melody stays in your head.",
+    "formation": "melody (noun) + -ic → melodic (adjective). The final y of melody is dropped.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "melodious",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Sweet and pleasant to listen to, like music.",
+    "bn": "সুমধুর; শ্রুতিমধুর; সুরেলা",
+    "ipa": "/məˈloʊdiəs/",
+    "say": "muh-LOH-dee-us",
+    "ex": {
+     "everyday": "We woke to the melodious song of a bird outside the window.",
+     "professional": "The radio station chose the presenter partly for her warm, melodious voice.",
+     "speaking": "My grandmother has a melodious voice, and I loved it when she sang to us at bedtime.",
+     "writing": "The poem is admired for its melodious lines, which seem to have been written to be read aloud."
+    },
+    "syn": [
+     "tuneful",
+     "sweet-sounding",
+     "musical"
+    ],
+    "ant": [
+     "harsh",
+     "grating"
+    ],
+    "col": [
+     "a melodious voice",
+     "a melodious sound",
+     "a melodious song",
+     "a melodious laugh",
+     "melodious tones",
+     "soft and melodious"
+    ],
+    "grammar": "Adjective, slightly formal or literary. Before a noun (a melodious voice) or after be / sound. It is used for voices, birdsong, bells and languages as well as for music.",
+    "mistakes": "Melodic and melodious are close but not the same. Melodic is for music with a clear tune (a melodic song); melodious is for any sound that is sweet to hear (a melodious voice, a melodious laugh). \"A melodic laugh\" is less natural.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "melody + ous = full of melody. A melodious voice sounds as if it is full of little tunes.",
+    "formation": "melody (noun) + -ous → melodious (adjective). The y of melody changes to i.",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "menace",
+  "base": "menace",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "crime",
+   "society",
+   "environment"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "A menace is a person or thing that is likely to cause harm or danger; the word can also mean a threatening quality. To menace is to threaten someone or to be a danger to something. Menacing describes a look, a voice or a thing that seems likely to cause harm. Menacingly is the adverb: in a threatening way.",
+  "root": {
+   "form": "minacia",
+   "origin": "Latin, through Old French menace",
+   "meaning": "threats; from minax, threatening"
+  },
+  "usage": {
+   "basic": "Drivers who use their phones are a great danger to everyone on the road.",
+   "improved": "Drivers who use their phones are a menace to everyone on the road.",
+   "target": "menace",
+   "why": "\"A menace to\" is stronger than \"a danger to\". It shows that the person or thing actively puts others at risk, and it also shows the speaker's anger.",
+   "avoid": "Do not use \"menace\" for a spoken warning that you will hurt someone. \"He made a menace to hit me\" is wrong; say \"He made a threat\" or \"He threatened to hit me\". A menace is the dangerous person or thing itself, or a threatening quality."
+  },
+  "related": [
+   {
+    "word": "threat",
+    "note": "The ordinary word. A threat can be a danger (a threat to health) or a statement that you will harm someone (he made a threat). Menace is stronger and less common."
+   },
+   {
+    "word": "hazard",
+    "note": "Something that could cause an accident or damage, such as a wet floor. A hazard is a risk; a menace sounds more active and more frightening."
+   },
+   {
+    "word": "intimidate",
+    "note": "To frighten someone so that they do what you want. A menacing look is often meant to intimidate."
+   }
+  ],
+  "members": [
+   {
+    "word": "menace",
+    "pos": "noun",
+    "role": "base",
+    "def": "A person or thing that is likely to cause harm or danger; also, a feeling that something bad may happen.",
+    "bn": "বিপদ; হুমকি; উৎপাত",
+    "ipa": "/ˈmenəs/",
+    "say": "MEN-us",
+    "ex": {
+     "everyday": "The stray dogs near the market have become a menace to people walking at night.",
+     "professional": "The report describes online fraud as a growing menace to small businesses.",
+     "speaking": "In my city, motorbikes that ride on the sidewalk are a real menace, especially for older people.",
+     "writing": "Air pollution is a serious menace to public health in many rapidly growing cities."
+    },
+    "syn": [
+     "threat",
+     "danger",
+     "hazard"
+    ],
+    "ant": [],
+    "col": [
+     "a menace to society",
+     "a growing menace",
+     "a public menace",
+     "a serious menace",
+     "an air of menace",
+     "the menace of"
+    ],
+    "grammar": "Countable: a menace to somebody or something (a menace to society). Uncountable for a threatening quality: a voice full of menace, an air of menace. Informal: a person, often a child, who causes a lot of trouble (\"That boy is a little menace\").",
+    "mistakes": "The usual preposition is to: \"a menace to road users\" is much more natural than \"a menace for road users\". And a menace is not a spoken threat: say \"He made threats\", not \"He made menaces\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Menace sounds like tennis with an m. Picture a dog running onto a tennis court: it is a menace to the game.",
+    "formation": "From Old French menace, from Latin minacia (threats). The noun is the base of the family.",
+    "affixes": [],
+    "forms": [
+     "menaces"
+    ]
+   },
+   {
+    "word": "menace",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To threaten someone, or to be a possible cause of harm to something. A formal word.",
+    "bn": "হুমকির মুখে ফেলা; ভয় দেখানো",
+    "ipa": "/ˈmenəs/",
+    "say": "MEN-us",
+    "ex": {
+     "everyday": "A group of older boys menaced the younger children until a teacher arrived.",
+     "professional": "Rising sea levels are menacing several of the company's coastal warehouses.",
+     "speaking": "I grew up near a river that menaced our village with floods every rainy season.",
+     "writing": "Many traditional crafts are menaced by cheap factory goods and may soon disappear."
+    },
+    "syn": [
+     "threaten",
+     "endanger",
+     "intimidate"
+    ],
+    "ant": [
+     "protect"
+    ],
+    "col": [
+     "be menaced by",
+     "menace somebody with",
+     "menaced by floods",
+     "menace the safety of",
+     "continue to menace"
+    ],
+    "grammar": "Transitive verb, formal, often passive: be menaced by something. Pattern: menace somebody with something (a weapon, violence). In everyday English people say threaten.",
+    "mistakes": "Menace cannot be followed by to + verb. \"He menaced to leave\" is wrong; say \"He threatened to leave\". Menace needs a direct object: \"The storm menaced the coast.\"",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "To menace something = to be a menace to it. The storm that menaces the coast is a menace to the coast.",
+    "formation": "menace (noun) → menace (verb), with no change of spelling.",
+    "affixes": [],
+    "forms": [
+     "menaces",
+     "menaced",
+     "menacing"
+    ]
+   },
+   {
+    "word": "menacing",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Seeming likely to cause harm or danger; threatening.",
+    "bn": "ভীতিজনক; হুমকিপূর্ণ",
+    "ipa": "/ˈmenəsɪŋ/",
+    "say": "MEN-uh-sing",
+    "ex": {
+     "everyday": "Dark, menacing clouds gathered over the hills, so we hurried home.",
+     "professional": "Staff should report any menacing messages they receive from customers.",
+     "speaking": "I remember a big dog on my street that looked menacing but was actually very gentle.",
+     "writing": "The film uses low, menacing music to warn the audience that danger is near."
+    },
+    "syn": [
+     "threatening",
+     "frightening",
+     "intimidating"
+    ],
+    "ant": [
+     "friendly",
+     "reassuring"
+    ],
+    "col": [
+     "a menacing look",
+     "a menacing tone",
+     "a menacing voice",
+     "a menacing figure",
+     "menacing clouds",
+     "look menacing"
+    ],
+    "grammar": "Adjective. Before a noun (a menacing look) or after be / look / sound (The sky looked menacing). It is a full adjective, so it can take more and very: more menacing, very menacing.",
+    "mistakes": "Menacing describes how something seems, not what it has done. A dog that looks ready to bite is menacing; a dog that has bitten people is dangerous. Also, there is no word \"menaceful\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "menace + ing: giving off menace. Menacing clouds are clouds that seem to promise a storm.",
+    "formation": "menace (verb) + -ing → menacing (adjective). The final e of menace is dropped. It is the -ing form of the verb, now used as a full adjective.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "menacingly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that seems likely to cause harm; in a threatening way.",
+    "bn": "ভীতিজনকভাবে; হুমকির ভঙ্গিতে",
+    "ipa": "/ˈmenəsɪŋli/",
+    "say": "MEN-uh-sing-lee",
+    "ex": {
+     "everyday": "The dog growled menacingly when I reached for its bowl.",
+     "professional": "The guard reported that a man had stood menacingly close to the cashier.",
+     "speaking": "Once a stranger stared at me menacingly on a late bus, and I got off at the next stop.",
+     "writing": "Storm clouds hung menacingly over the coast as the fishing boats returned to harbor."
+    },
+    "syn": [
+     "threateningly"
+    ],
+    "ant": [],
+    "col": [
+     "growl menacingly",
+     "stare menacingly",
+     "loom menacingly",
+     "whisper menacingly",
+     "step forward menacingly",
+     "menacingly close"
+    ],
+    "grammar": "Adverb of manner. Usually after the verb (he stared menacingly) or before an adjective (menacingly close, menacingly quiet). Common in stories and descriptions.",
+    "mistakes": "Spelling: menacing + ly, with no e after the c. Do not write \"menacely\" or \"menaceingly\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "menacing + ly. In stories, dogs growl menacingly and clouds gather menacingly: something bad seems close.",
+    "formation": "menacing (adjective) + -ly → menacingly (adverb).",
+    "affixes": [
+     "-ing",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "mentor",
+  "base": "mentor",
+  "lists": [
+   "ielts",
+   "business",
+   "leadership",
+   "oxford5000"
+  ],
+  "topics": [
+   "education",
+   "employment"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A mentor is an experienced person who advises and helps someone with less experience over a period of time. To mentor someone is to give them this help. Mentorship is the help itself, or the relationship or period in which it is given. A mentee is the person who receives the help.",
+  "root": {
+   "form": "Mentor",
+   "origin": "Greek (a name in an ancient poem, the Odyssey)",
+   "meaning": "the wise friend who guides and advises the hero's young son"
+  },
+  "usage": {
+   "basic": "An older engineer gave me advice and helped me during my first two years in the company.",
+   "improved": "A senior engineer mentored me during my first two years in the company.",
+   "target": "mentored",
+   "why": "\"Mentor\" covers advice, support and a personal, long-term relationship in one verb. It is the usual word in workplaces and universities.",
+   "avoid": "Do not use \"mentor\" for one piece of advice or one lesson. \"The shop assistant mentored me on which phone to buy\" is wrong; say \"advised me\". A mentor helps you over months or years."
+  },
+  "related": [
+   {
+    "word": "coach",
+    "note": "A person who trains you in one skill, often for a short time and with a clear goal. A mentor gives wider advice about your work and life."
+   },
+   {
+    "word": "tutor",
+    "note": "A teacher who gives lessons in one subject to one student or a small group. A tutor teaches; a mentor guides."
+   },
+   {
+    "word": "role model",
+    "note": "A person you admire and try to copy. A role model may not even know you; a mentor works with you personally."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "monitor",
+    "note": "To watch and check something over time, or a screen. A manager may monitor your work without being your mentor."
+   }
+  ],
+  "members": [
+   {
+    "word": "mentor",
+    "pos": "noun",
+    "role": "base",
+    "def": "An experienced person who gives advice and help to someone with less experience over a period of time.",
+    "bn": "পরামর্শদাতা; পথপ্রদর্শক; গুরু",
+    "ipa": "/ˈmentɔːr/",
+    "say": "MEN-tor",
+    "ex": {
+     "everyday": "My older cousin has been a mentor to me ever since I started university.",
+     "professional": "Every new employee is given a mentor for the first six months.",
+     "speaking": "My first manager was a wonderful mentor, and I still call her when I have a difficult decision to make.",
+     "writing": "Young people who have a trusted mentor are better placed to make sensible choices about study and work."
+    },
+    "syn": [
+     "adviser",
+     "guide",
+     "counselor",
+     "coach"
+    ],
+    "ant": [],
+    "col": [
+     "a mentor to",
+     "act as a mentor",
+     "find a mentor",
+     "a trusted mentor",
+     "a mentor and friend",
+     "a lifelong mentor"
+    ],
+    "grammar": "Countable noun. A mentor to somebody (she was a mentor to many young writers); somebody's mentor. The activity is called mentoring (uncountable): \"The firm offers mentoring to new staff.\"",
+    "mistakes": "A mentor is not simply a teacher or a boss. Use the word only when one person gives personal advice and support over a long time. The person who is helped is a mentee, not a \"mentored\" or a \"mentoree\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "In an old Greek story, Mentor was the wise friend who looked after a young prince while his father was away. Any wise guide is now a mentor.",
+    "formation": "From Mentor, the name of a wise adviser in the Odyssey, an ancient Greek poem. The name became an ordinary noun. The noun is the base of the family.",
+    "affixes": [],
+    "forms": [
+     "mentors"
+    ]
+   },
+   {
+    "word": "mentor",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To advise and help someone with less experience over a period of time.",
+    "bn": "পরামর্শ ও দিকনির্দেশনা দেওয়া; পথ দেখানো",
+    "ipa": "/ˈmentɔːr/",
+    "say": "MEN-tor",
+    "ex": {
+     "everyday": "My sister mentors two schoolgirls in our neighborhood who want to become nurses.",
+     "professional": "Senior staff are expected to mentor at least one junior colleague each year.",
+     "speaking": "In the future I would like to mentor students from small towns, because someone did that for me.",
+     "writing": "Experienced teachers who mentor new colleagues help to keep talented people in the profession."
+    },
+    "syn": [
+     "guide",
+     "advise",
+     "coach",
+     "counsel"
+    ],
+    "ant": [],
+    "col": [
+     "mentor a student",
+     "mentor young people",
+     "mentor new staff",
+     "mentor a colleague",
+     "be mentored by",
+     "mentor the next generation"
+    ],
+    "grammar": "Transitive verb: mentor somebody. Often passive: be mentored by somebody. There is no preposition before the object. The -ing form is used as a noun for the activity: mentoring.",
+    "mistakes": "Do not add a preposition: \"She mentors me\", not \"She mentors to me\" or \"She mentors for me\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A mentor mentors: one word is both the person and the action, like a coach who coaches.",
+    "formation": "mentor (noun) → mentor (verb), with no change of spelling: to act as a mentor to someone.",
+    "affixes": [],
+    "forms": [
+     "mentors",
+     "mentored",
+     "mentoring"
+    ]
+   },
+   {
+    "word": "mentorship",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The help and advice that a mentor gives, or the relationship or period in which this happens.",
+    "bn": "অভিজ্ঞ ব্যক্তির পরামর্শ ও দিকনির্দেশনা; পরামর্শদান",
+    "ipa": "/ˈmentɔːrʃɪp/",
+    "say": "MEN-tor-ship",
+    "ex": {
+     "everyday": "Under her uncle's mentorship, she learned how to run the family shop.",
+     "professional": "The firm has started a mentorship program that pairs new graduates with senior managers.",
+     "speaking": "I was lucky to get a year of mentorship from a senior doctor, which gave me a lot of confidence.",
+     "writing": "Formal mentorship can help students from poorer families to enter professions in which they have no contacts."
+    },
+    "syn": [
+     "guidance",
+     "mentoring"
+    ],
+    "ant": [],
+    "col": [
+     "a mentorship program",
+     "under somebody's mentorship",
+     "provide mentorship",
+     "receive mentorship",
+     "mentorship and support",
+     "a mentorship scheme"
+    ],
+    "grammar": "Usually uncountable (provide mentorship); countable for one period or relationship (a two-year mentorship). Common pattern: under the mentorship of somebody.",
+    "mistakes": "The preposition is under: \"He improved quickly under her mentorship\", not \"by her mentorship\" or \"in her mentorship\". And the word is mentorship, not \"mentoringship\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ship names a relationship or a position (friendship, leadership). Mentorship is the relationship between a mentor and a learner.",
+    "formation": "mentor (noun) + -ship → mentorship (noun).",
+    "affixes": [
+     "-ship"
+    ],
+    "forms": [
+     "mentorships"
+    ]
+   },
+   {
+    "word": "mentee",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who receives advice and help from a mentor.",
+    "bn": "পরামর্শগ্রহীতা; শিষ্য",
+    "ipa": "/menˈtiː/",
+    "say": "men-TEE",
+    "ex": {
+     "everyday": "As a mentee, I met my mentor for coffee once a month and asked her everything.",
+     "professional": "Each mentor in the program is responsible for no more than three mentees.",
+     "speaking": "I was a mentee in my first job, and now I enjoy being on the other side as a mentor.",
+     "writing": "A mentoring scheme works best when mentees set clear goals for what they hope to learn."
+    },
+    "syn": [
+     "protégé"
+    ],
+    "ant": [
+     "mentor"
+    ],
+    "col": [
+     "mentor and mentee",
+     "a mentee in a program",
+     "match mentors with mentees",
+     "a mentee's goals",
+     "the mentor-mentee relationship"
+    ],
+    "grammar": "Countable noun, used mainly in workplaces, universities and organized programs. It is often paired with mentor: mentors and mentees.",
+    "mistakes": "The stress is on the last syllable: men-TEE, like employee and trainee. Also, mentee belongs to work and study programs; in a personal story it is more natural to say \"He was my mentor\" than \"I was his mentee\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-ee is the person who receives: an employer gives work to an employee, a trainer trains a trainee, and a mentor guides a mentee.",
+    "formation": "mentor (noun), with -or replaced by -ee → mentee (noun). A modern word made by treating mentor as if it were ment + -or, on the model of trainer and trainee. In its history mentor is a name, not a verb plus -or.",
+    "affixes": [
+     "-ee"
+    ],
+    "forms": [
+     "mentees"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mischief",
+  "base": "mischief",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "culture"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Mischief is playful bad behavior, especially by children, that causes small trouble but no serious harm. Mischievous describes a person, a look or an act that is full of this playful naughtiness. Mischievously is the adverb: in a playful, slightly naughty way.",
+  "root": {
+   "form": "meschief",
+   "origin": "Old French",
+   "meaning": "misfortune, a bad end: mes- (badly) + chief (head, end)"
+  },
+  "usage": {
+   "basic": "The children were too quiet, so I knew they were doing something a little bad.",
+   "improved": "The children were too quiet, so I knew they were up to mischief.",
+   "target": "mischief",
+   "why": "\"Up to mischief\" is the natural phrase for playful bad behavior that is annoying but not serious. \"Doing something bad\" could mean something much worse.",
+   "avoid": "Do not use \"mischief\" or \"mischievous\" for serious wrongdoing. A child who hides your shoes is mischievous; a person who steals your money is not mischievous but dishonest."
+  },
+  "related": [
+   {
+    "word": "naughty",
+    "note": "Badly behaved, used mostly about children. It is simpler and more common than mischievous, and it has less of the idea of fun."
+   },
+   {
+    "word": "prank",
+    "note": "A trick played on someone as a joke. A prank is one act; mischief is the behavior in general."
+   },
+   {
+    "word": "playful",
+    "note": "Full of fun and wanting to play. Playful has no idea of bad behavior; mischievous adds a little."
+   }
+  ],
+  "members": [
+   {
+    "word": "mischief",
+    "pos": "noun",
+    "role": "base",
+    "def": "Playful bad behavior, especially by children, that causes small trouble but no serious harm.",
+    "bn": "দুষ্টুমি; দুরন্তপনা",
+    "ipa": "/ˈmɪstʃɪf/",
+    "say": "MIS-chif",
+    "ex": {
+     "everyday": "The kitten gets into mischief whenever we leave it alone in the kitchen.",
+     "professional": "The teacher planned extra activities to keep the younger pupils out of mischief on the trip.",
+     "speaking": "When I was a child, my brother and I were always up to mischief during the school holidays.",
+     "writing": "Long school holidays with no organized activities leave some children free to drift into mischief."
+    },
+    "syn": [
+     "naughtiness",
+     "misbehavior",
+     "trouble"
+    ],
+    "ant": [],
+    "col": [
+     "get into mischief",
+     "be up to mischief",
+     "keep out of mischief",
+     "full of mischief",
+     "a look of mischief",
+     "make mischief"
+    ],
+    "grammar": "Uncountable noun: no \"a\" and no plural. Fixed phrases: be up to mischief, get into mischief, keep (somebody) out of mischief. \"Make mischief\" is different: to cause trouble between people on purpose. In formal and legal English mischief can also mean harm or damage.",
+    "mistakes": "Do not say \"a mischief\" or \"mischiefs\". Say \"some mischief\" or \"a piece of mischief\". In the common phrases the verb is not \"do\": say \"get into mischief\" or \"be up to mischief\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Picture a child with one hand in the cookie jar and a big smile. That smile is pure mischief.",
+    "formation": "From Old French meschief (misfortune): mes- (badly) + chief (head, end). In modern English the meaning has become much lighter. The noun is the base of the family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "mischievous",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Enjoying playful tricks and small bad behavior; showing that someone is planning a little fun or trouble.",
+    "bn": "দুষ্টু; দুষ্টুমিভরা",
+    "ipa": "/ˈmɪstʃɪvəs/",
+    "say": "MIS-chih-vus",
+    "ex": {
+     "everyday": "Our mischievous puppy has chewed every slipper in the house.",
+     "professional": "The nursery teacher has a calm way of dealing with mischievous children.",
+     "speaking": "I was quite a mischievous child, and I often hid my grandfather's glasses just to watch him search.",
+     "writing": "The author tells the story through the eyes of a mischievous boy who questions every rule of his village."
+    },
+    "syn": [
+     "naughty",
+     "playful",
+     "cheeky"
+    ],
+    "ant": [
+     "well-behaved",
+     "obedient"
+    ],
+    "col": [
+     "a mischievous smile",
+     "a mischievous grin",
+     "a mischievous look",
+     "a mischievous child",
+     "mischievous eyes",
+     "a mischievous sense of humor"
+    ],
+    "grammar": "Adjective. Before a noun (a mischievous smile) or after be (The twins are mischievous). In formal use it can also mean \"intended to cause trouble\": a mischievous rumor.",
+    "mistakes": "The standard word has three syllables with the stress on the first: MIS-chih-vus. Do not say or write \"mischievious\" (mis-CHEE-vee-us): there is no i after the v.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "mischief → mischievous: the f changes to v, as in leaf → leaves. Count three syllables only: MIS-chih-vus.",
+    "formation": "mischief (noun) + -ous → mischievous (adjective). The f changes to v.",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "mischievously",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a playful way that shows someone is enjoying a little trick or some secret fun.",
+    "bn": "দুষ্টুমি করে; দুষ্টুমির ভঙ্গিতে",
+    "ipa": "/ˈmɪstʃɪvəsli/",
+    "say": "MIS-chih-vus-lee",
+    "ex": {
+     "everyday": "\"I know where your present is hidden,\" she said mischievously.",
+     "professional": "The speaker mischievously asked the managers how many of them had read their own handbook.",
+     "speaking": "My nephew smiled mischievously at me, and then I noticed that my phone was missing.",
+     "writing": "The writer mischievously gives the proudest character in the novel the most foolish lines."
+    },
+    "syn": [
+     "playfully",
+     "naughtily"
+    ],
+    "ant": [],
+    "col": [
+     "smile mischievously",
+     "grin mischievously",
+     "wink mischievously",
+     "laugh mischievously",
+     "say mischievously",
+     "ask mischievously"
+    ],
+    "grammar": "Adverb of manner. Usually after the verb (she smiled mischievously) or before the main verb (he mischievously hid the keys). Very common with verbs of smiling, looking and speaking.",
+    "mistakes": "The spelling follows mischievous: mischievous + ly. Do not write \"mischieviously\" or \"mischiefly\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "mischievous + ly. A person who winks mischievously is telling you that a joke is coming.",
+    "formation": "mischievous (adjective) + -ly → mischievously (adverb).",
+    "affixes": [
+     "-ous",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

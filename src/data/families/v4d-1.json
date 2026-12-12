@@ -1,0 +1,1023 @@
+[
+ {
+  "id": "manifest",
+  "base": "manifest",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "politics",
+   "psychology",
+   "healthcare",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Manifest as a verb means to show a feeling, quality or problem clearly, or to appear in a form that people can see. Manifest as an adjective is a formal word for \"clear and easy to see\". A manifestation is a clear sign of something, or one of the forms in which it appears. Manifestly is the adverb: very clearly, obviously. A manifesto is a written public statement of what a party or group believes and plans to do; it reached English through Italian, from the same Latin word.",
+  "root": {
+   "form": "manifestus",
+   "origin": "Latin",
+   "meaning": "clear, plain, easy to see"
+  },
+  "usage": {
+   "basic": "His stress shows itself as headaches and bad sleep.",
+   "improved": "His stress manifests itself as headaches and poor sleep.",
+   "target": "manifests",
+   "why": "\"Manifest itself as\" is the exact phrase for a hidden feeling or problem that appears in a form people can see. It is common in writing about health, behavior and society.",
+   "avoid": "Do not use \"manifest\" for simply showing an object or a document. \"Please manifest your ticket\" is wrong; say \"Please show your ticket\". In casual talk the word sounds heavy: say \"It shows in his face\", not \"It manifests in his face\"."
+  },
+  "related": [
+   {
+    "word": "reveal",
+    "note": "To make known something that was secret or hidden. A person reveals a fact; a feeling or problem manifests itself."
+   },
+   {
+    "word": "evident",
+    "note": "Clear and easy to see. It is the more common adjective; manifest (adjective) is more formal and stronger."
+   },
+   {
+    "word": "symptom",
+    "note": "A sign of an illness or of a deeper problem. A symptom is one kind of manifestation."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "manifold",
+    "note": "A formal adjective meaning \"many and of different kinds\" (manifold problems). It begins like manifest but has no connection with showing or clearness."
+   }
+  ],
+  "members": [
+   {
+    "word": "manifest",
+    "pos": "verb",
+    "role": "base",
+    "def": "To show a feeling, quality or problem clearly, or to appear in a form that people can see.",
+    "bn": "প্রকাশ পাওয়া; স্পষ্টভাবে প্রকাশ করা",
+    "ipa": "/ˈmænɪfest/",
+    "say": "MAN-ih-fest",
+    "ex": {
+     "everyday": "Her worry manifested itself as a stream of small questions about the trip.",
+     "professional": "Faults in the software usually manifest only when many people use it at the same time.",
+     "speaking": "When I am nervous, it manifests in my voice, which becomes quieter and faster.",
+     "writing": "Social inequality manifests itself most clearly in unequal access to education and health care."
+    },
+    "syn": [
+     "show",
+     "display",
+     "reveal",
+     "appear"
+    ],
+    "ant": [
+     "hide",
+     "conceal"
+    ],
+    "col": [
+     "manifest itself",
+     "manifest as",
+     "manifest in",
+     "symptoms manifest",
+     "manifest symptoms",
+     "manifest an interest"
+    ],
+    "grammar": "Verb, formal. Three patterns: something manifests itself (in / as something); something manifests (in / as something); someone manifests a feeling or quality (transitive: he manifested no interest). A newer, informal meaning is \"to try to make a wish come true by thinking hard about it\"; keep that meaning out of formal writing.",
+    "mistakes": "Do not forget the preposition after \"itself\": write \"The illness manifests itself as a rash\" or \"The illness manifests as a rash\", not \"The illness manifests itself a rash\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "MANIFEST ends in FEST, like festival. At a festival nothing is hidden; everything is on show. When a problem manifests, it comes out on show.",
+    "formation": "From Latin manifestus (clear, easy to see). In English the adjective came first and the verb was made from it with no change of spelling; the verb is now the more common use.",
+    "affixes": [],
+    "forms": [
+     "manifests",
+     "manifested",
+     "manifesting"
+    ]
+   },
+   {
+    "word": "manifest",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Clear and easy to see or understand; obvious. A formal word.",
+    "bn": "সুস্পষ্ট; প্রকট",
+    "ipa": "/ˈmænɪfest/",
+    "say": "MAN-ih-fest",
+    "ex": {
+     "everyday": "His relief was manifest when the doctor said the test was clear.",
+     "professional": "The review found a manifest error in the way the bill had been calculated.",
+     "speaking": "It was manifest to everyone in my class that our teacher loved her subject.",
+     "writing": "It is a manifest injustice when two people receive different pay for the same work."
+    },
+    "syn": [
+     "obvious",
+     "clear",
+     "evident",
+     "plain"
+    ],
+    "ant": [
+     "hidden",
+     "unclear"
+    ],
+    "col": [
+     "a manifest error",
+     "a manifest injustice",
+     "a manifest failure",
+     "become manifest",
+     "make something manifest"
+    ],
+    "grammar": "Adjective, formal. Before a noun (a manifest error) or after be / become / make (the danger became manifest; make something manifest). In everyday speech people say obvious or clear.",
+    "mistakes": "Manifest already means \"completely clear\", so it is rarely used with \"very\". In conversation it also sounds too formal: say \"It was obvious that he was tired\" rather than \"It was manifest that he was tired\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "A manifest error is one you can almost put your hand on: it is right there in front of you.",
+    "formation": "The adjective manifest has the same spelling and sound as the verb manifest. Both come from Latin manifestus (clear, easy to see); the adjective is the older of the two in English.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "manifestation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A clear sign that something exists or is happening, or one of the forms in which something appears.",
+    "bn": "বহিঃপ্রকাশ; প্রকাশ",
+    "ipa": "/ˌmænɪfeˈsteɪʃən/",
+    "say": "man-ih-fes-TAY-shun",
+    "ex": {
+     "everyday": "The long line outside the bakery is a manifestation of how much people love its bread.",
+     "professional": "Late deliveries are only one manifestation of a deeper problem in our planning.",
+     "speaking": "For me, cooking for friends is a manifestation of affection, even if I never say it in words.",
+     "writing": "Rising rents are a visible manifestation of the shortage of housing in large cities."
+    },
+    "syn": [
+     "sign",
+     "expression",
+     "indication",
+     "display"
+    ],
+    "ant": [],
+    "col": [
+     "a manifestation of",
+     "a clear manifestation",
+     "a physical manifestation",
+     "an outward manifestation",
+     "a visible manifestation",
+     "the latest manifestation"
+    ],
+    "grammar": "Countable noun, usually followed by of: a manifestation of anger, different manifestations of the same illness. Formal.",
+    "mistakes": "The preposition is of, not for or about: \"a manifestation of stress\", not \"a manifestation for stress\". Also, manifestation is not the English word for a street protest; that is a demonstration.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "manifest + ation: what you get when something manifests. A fever is a manifestation of illness: the illness made visible.",
+    "formation": "manifest (verb) + -ation → manifestation (noun).",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": [
+     "manifestations"
+    ]
+   },
+   {
+    "word": "manifestly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is very clear and easy to see; obviously. A formal word.",
+    "bn": "স্পষ্টতই; সুস্পষ্টভাবে",
+    "ipa": "/ˈmænɪfestli/",
+    "say": "MAN-ih-fest-lee",
+    "ex": {
+     "everyday": "The old bridge is manifestly too narrow for the traffic it now carries.",
+     "professional": "The committee rejected the claim because it was manifestly unsupported by the documents.",
+     "speaking": "I stopped the course because it was manifestly not helping me to speak better.",
+     "writing": "A rule that punishes the poor more heavily than the rich is manifestly unfair."
+    },
+    "syn": [
+     "obviously",
+     "clearly",
+     "plainly",
+     "evidently"
+    ],
+    "ant": [],
+    "col": [
+     "manifestly unfair",
+     "manifestly false",
+     "manifestly wrong",
+     "manifestly unjust",
+     "manifestly inadequate",
+     "manifestly failed"
+    ],
+    "grammar": "Adverb, formal. Usually before an adjective (manifestly unfair) or between the auxiliary and the main verb (the plan has manifestly failed). It is common in legal and academic writing.",
+    "mistakes": "Do not use manifestly to mean \"openly\" or \"in public\". \"He spoke manifestly about his plans\" is wrong; say \"He spoke openly about his plans\". Manifestly means \"obviously\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "manifest + ly. If something is manifestly true, nobody needs a detective to see it.",
+    "formation": "manifest (adjective) + -ly → manifestly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "manifesto",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A written public statement in which a political party or a group explains what it believes and what it plans to do.",
+    "bn": "ইশতেহার; ঘোষণাপত্র",
+    "ipa": "/ˌmænɪˈfestoʊ/",
+    "say": "man-ih-FES-toh",
+    "ex": {
+     "everyday": "My cousin read every party's manifesto before deciding how to vote.",
+     "professional": "The new director opened the meeting with a short manifesto for how the team should work.",
+     "speaking": "Honestly, I rarely read a whole manifesto; I just look at the main promises on education and jobs.",
+     "writing": "Voters can judge a government fairly only by comparing its actions with the promises in its manifesto."
+    },
+    "syn": [
+     "platform",
+     "declaration"
+    ],
+    "ant": [],
+    "col": [
+     "an election manifesto",
+     "a party manifesto",
+     "publish a manifesto",
+     "launch a manifesto",
+     "a manifesto promise",
+     "a manifesto commitment"
+    ],
+    "grammar": "Countable noun. Plural: manifestos (manifestoes is also correct but less common). Typical verbs: publish, launch, issue a manifesto. In American politics the usual word for a party's program is platform.",
+    "mistakes": "Do not shorten manifesto to manifest. As a noun, a manifest is a list of the goods or passengers on a ship or plane, which is a different thing: \"The party published its manifesto\", not \"its manifest\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A manifesto makes a party's plans manifest, that is, clear for everyone to read.",
+    "formation": "Borrowed from Italian manifesto (a public notice), which comes from the same Latin word manifestus. It was not made inside English from manifest + a suffix; the two words are cousins with one origin.",
+    "affixes": [],
+    "forms": [
+     "manifestos",
+     "manifestoes"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "marine",
+  "base": "marine",
+  "lists": [
+   "ielts",
+   "science",
+   "oxford5000"
+  ],
+  "topics": [
+   "environment",
+   "science",
+   "transportation"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Marine is the adjective: connected with the sea and the animals and plants that live in it. A submarine is a ship that can travel under the sea (sub- means under). Maritime is a more formal adjective for ships, sea trade and places near the sea. A mariner is an old or literary word for a sailor. Maritime and mariner were not made in English from marine plus an ending; all these words go back to the same Latin word for the sea.",
+  "root": {
+   "form": "mare; marinus",
+   "origin": "Latin",
+   "meaning": "the sea; of the sea"
+  },
+  "usage": {
+   "basic": "Plastic waste is very harmful to the animals and plants that live in the sea.",
+   "improved": "Plastic waste is very harmful to marine life.",
+   "target": "marine",
+   "why": "\"Marine life\" says in two words what the basic sentence says in nine. It is the standard phrase in writing about the environment.",
+   "avoid": "Do not use \"marine\" for ordinary things at the seaside. \"We had a marine holiday\" sounds strange; say \"a seaside holiday\" or \"a holiday by the sea\"."
+  },
+  "related": [
+   {
+    "word": "aquatic",
+    "note": "Living in or connected with water of any kind, including rivers and lakes. Marine is only about the sea."
+   },
+   {
+    "word": "naval",
+    "note": "Connected with a country's navy, that is, its fighting ships. A naval base, but marine life."
+   },
+   {
+    "word": "coastal",
+    "note": "On or near the coast, the land beside the sea: a coastal town."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "marina",
+    "note": "A small harbor for private sailing boats and motor boats. It is a noun for a place, not an adjective."
+   },
+   {
+    "word": "marinate",
+    "note": "To leave meat or fish in a liquid with spices before cooking it. A kitchen word, not a sea word in modern English."
+   }
+  ],
+  "members": [
+   {
+    "word": "marine",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Connected with the sea and the animals and plants that live in it.",
+    "bn": "সামুদ্রিক; সমুদ্র-সংক্রান্ত",
+    "ipa": "/məˈriːn/",
+    "say": "muh-REEN",
+    "ex": {
+     "everyday": "The aquarium has a large tank full of colorful marine fish.",
+     "professional": "The company must study the effect of the new port on marine life before building starts.",
+     "speaking": "I would love to study marine biology, because I have always been curious about the deep sea.",
+     "writing": "Governments should create more protected areas in order to save marine ecosystems from overfishing."
+    },
+    "syn": [
+     "oceanic",
+     "aquatic"
+    ],
+    "ant": [
+     "terrestrial"
+    ],
+    "col": [
+     "marine life",
+     "marine biology",
+     "marine environment",
+     "marine ecosystem",
+     "marine pollution",
+     "marine species"
+    ],
+    "grammar": "Adjective, nearly always before a noun: marine life, marine animals. It is rare after be. As a noun, a marine is a soldier trained to fight both on land and from ships.",
+    "mistakes": "Learners sometimes write \"sea life animals\" or \"marine lives\". The fixed phrase is marine life, and it is uncountable: \"Oil spills kill marine life.\"",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "MARine comes from the Latin MARe (sea). A subMARine goes under the sea, and marine life lives in it.",
+    "formation": "From Latin marinus (of the sea), from mare (sea). The ending -ine means \"connected with\".",
+    "affixes": [
+     "-ine"
+    ],
+    "forms": []
+   },
+   {
+    "word": "submarine",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A ship that can travel under the surface of the sea.",
+    "bn": "ডুবোজাহাজ; সাবমেরিন",
+    "ipa": "/ˈsʌbməriːn/",
+    "say": "SUB-muh-reen",
+    "ex": {
+     "everyday": "The children were excited to walk through an old submarine at the museum.",
+     "professional": "The research team used a small submarine to film the sea floor.",
+     "speaking": "I don't think I could work on a submarine, because I would miss daylight too much.",
+     "writing": "Small research submarines have allowed scientists to explore parts of the ocean that divers cannot reach."
+    },
+    "syn": [
+     "sub"
+    ],
+    "ant": [],
+    "col": [
+     "a nuclear submarine",
+     "a research submarine",
+     "a submarine crew",
+     "on board a submarine",
+     "a fleet of submarines",
+     "a submarine cable"
+    ],
+    "grammar": "Countable noun. People travel or work on a submarine (also in a submarine). The short informal form is sub. Submarine is also an adjective meaning \"under the sea\": a submarine cable.",
+    "mistakes": "The noun is usually stressed on the first syllable (SUB-muh-reen), not on the last as in marine. Also, a submarine is a ship; a person who swims under water with an air tank is a diver.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "sub (under) + marine (of the sea): the ship that goes under the sea, as a subway goes under the street.",
+    "formation": "sub- (under) + marine (adjective) → submarine: first an adjective meaning \"under the sea\", then a noun for a ship that travels there.",
+    "affixes": [
+     "sub-"
+    ],
+    "forms": [
+     "submarines"
+    ]
+   },
+   {
+    "word": "maritime",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with ships, sea travel and sea trade, or with places near the sea.",
+    "bn": "সমুদ্র ও নৌ-চলাচল সংক্রান্ত; সমুদ্র উপকূলবর্তী",
+    "ipa": "/ˈmerɪtaɪm/",
+    "say": "MAIR-ih-tyme",
+    "ex": {
+     "everyday": "The town has a small maritime museum with model ships and old maps.",
+     "professional": "Our firm gives legal advice on maritime trade and shipping contracts.",
+     "speaking": "My home city has a long maritime history, so many families there have worked on ships.",
+     "writing": "Countries with long coasts often depend heavily on maritime trade for their income."
+    },
+    "syn": [
+     "nautical",
+     "seafaring",
+     "naval"
+    ],
+    "ant": [],
+    "col": [
+     "maritime trade",
+     "maritime law",
+     "maritime history",
+     "a maritime museum",
+     "a maritime boundary",
+     "a maritime nation"
+    ],
+    "grammar": "Adjective, usually before a noun: maritime law, maritime trade. Marine is about the sea itself and what lives in it; maritime is about people's activity on the sea, such as ships, trade and borders.",
+    "mistakes": "Do not use maritime for sea animals and plants: say \"marine life\", not \"maritime life\". Use maritime for ships, trade, law and history.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "MARI (sea) + TIME: think of the time when all trade between countries went by sea. That was maritime trade.",
+    "formation": "From Latin maritimus (of the sea, near the sea), from mare (sea). It is not marine + a suffix: maritime and marine are two separate adjectives that Latin made from the same word.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "mariner",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A sailor. An old or literary word, still used in some official and legal language.",
+    "bn": "নাবিক",
+    "ipa": "/ˈmerɪnər/",
+    "say": "MAIR-ih-ner",
+    "ex": {
+     "everyday": "The story is about an old mariner who had sailed around the world three times.",
+     "professional": "The harbor office sends weather warnings to mariners every morning.",
+     "speaking": "I love old sea stories, especially ones in which a lonely mariner is caught in a storm far from land.",
+     "writing": "For centuries, mariners relied on the stars to find their way across the open ocean."
+    },
+    "syn": [
+     "sailor",
+     "seaman",
+     "seafarer"
+    ],
+    "ant": [],
+    "col": [
+     "an experienced mariner",
+     "a skilled mariner",
+     "a master mariner",
+     "a warning to mariners",
+     "a notice to mariners"
+    ],
+    "grammar": "Countable noun. In ordinary modern English people say sailor; mariner appears in stories, in history and in some official phrases (a master mariner, a notice to mariners).",
+    "mistakes": "In everyday speech mariner sounds old-fashioned: say \"My brother is a sailor\" or \"works on a ship\". Do not confuse a mariner (any sailor) with a marine (a soldier who serves at sea and on land).",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "A mariner is a person of the sea, as a farmer is a person of the farm. Notice the different stress: MAIR-ih-ner, but muh-REEN.",
+    "formation": "From Old French marinier (sailor), which goes back to the same Latin word marinus (of the sea) as marine. English borrowed the whole word; today it looks like marine + -er with the final e dropped.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "mariners"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "martyr",
+  "base": "martyr",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "society",
+   "politics"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "A martyr is a person who is killed, or who suffers greatly, because of their beliefs or for their country. To martyr someone is to kill them for this reason; the verb is nearly always passive (was martyred). Martyrdom is the death or suffering of a martyr.",
+  "root": {
+   "form": "martys (martyr-)",
+   "origin": "Greek",
+   "meaning": "a witness: a person who shows that a belief is true, even by dying for it"
+  },
+  "usage": {
+   "basic": "Every year the country remembers the people who were killed because they fought for their language.",
+   "improved": "Every year the country honors the martyrs of the language movement.",
+   "target": "martyrs",
+   "why": "\"Martyr\" tells the reader in one word that these people died for a cause they believed in, and that others respect them for it. \"People who were killed\" does not carry that respect.",
+   "avoid": "Do not use \"martyr\" for someone who dies in an accident or from an illness. A martyr dies or suffers for a belief or a cause. \"He was a martyr of the road accident\" is wrong; say \"He was a victim of the road accident\"."
+  },
+  "related": [
+   {
+    "word": "victim",
+    "note": "A person who is hurt or killed by a crime, an accident or a disaster. A victim does not choose a cause; a martyr dies for one."
+   },
+   {
+    "word": "hero",
+    "note": "A person admired for great courage. Many martyrs are called heroes, but a hero does not have to die or suffer."
+   },
+   {
+    "word": "sacrifice",
+    "note": "Giving up something valuable, even your life, for something more important. A martyr makes the greatest sacrifice."
+   }
+  ],
+  "members": [
+   {
+    "word": "martyr",
+    "pos": "noun",
+    "role": "base",
+    "def": "A person who is killed, or who suffers greatly, because of their religious or political beliefs or for their country.",
+    "bn": "শহীদ",
+    "ipa": "/ˈmɑːrtər/",
+    "say": "MAR-ter",
+    "ex": {
+     "everyday": "A street in our town is named after a martyr of the independence war.",
+     "professional": "The museum is preparing a new exhibition about the martyrs of the independence struggle.",
+     "speaking": "In my country we honor the language martyrs every February, and I have gone to the ceremony since I was a child.",
+     "writing": "A nation that forgets its martyrs risks forgetting the values for which they died."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a martyr for the cause",
+     "die a martyr",
+     "honor the martyrs",
+     "the language martyrs",
+     "a martyrs' memorial",
+     "make a martyr of somebody"
+    ],
+    "grammar": "Countable noun. A martyr for or to a cause; the martyrs of a war or a movement. Informal second meaning: a person who makes a show of their suffering in order to get sympathy (\"Stop being such a martyr\"). British English also says \"a martyr to\" an illness, meaning someone who suffers from it a lot.",
+    "mistakes": "Spelling: martyr ends in -yr, not -er or -ar (not \"marter\" or \"martar\"). And use the word only for death or suffering for a cause: a person killed in a flood is a victim, not a martyr.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "In Greek a martyr was a witness. A martyr gives the strongest possible witness to a belief by being ready to die for it.",
+    "formation": "From Greek martys (witness), through Latin martyr. The noun is the base of the family.",
+    "affixes": [],
+    "forms": [
+     "martyrs"
+    ]
+   },
+   {
+    "word": "martyr",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To kill someone because of their religious or political beliefs. It is nearly always used in the passive.",
+    "bn": "শহীদ করা; (বিশ্বাস বা আদর্শের জন্য) হত্যা করা",
+    "ipa": "/ˈmɑːrtər/",
+    "say": "MAR-ter",
+    "ex": {
+     "everyday": "The plaque lists the names of the students who were martyred that day.",
+     "professional": "The documentary tells the story of a young teacher who was martyred for refusing to give up her beliefs.",
+     "speaking": "My grandmother often talks about a neighbor who was martyred during the war of independence.",
+     "writing": "Those who were martyred for freedom of speech are often remembered long after the rulers who silenced them."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "be martyred for",
+     "be martyred in",
+     "martyred for their faith",
+     "martyred for the cause",
+     "martyred during the war"
+    ],
+    "grammar": "Transitive verb, nearly always passive: be martyred (for a belief, in a war, by somebody). The active form (\"The soldiers martyred him\") is rare.",
+    "mistakes": "Do not say \"He martyred in the war\". The person who dies is the object of the verb, so use the passive: \"He was martyred in the war.\" You can also say \"He died a martyr\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "Remember the verb as \"was martyred\": the martyr does not do the action; it is done to the martyr.",
+    "formation": "martyr (noun) → martyr (verb), with no change of spelling: to make someone a martyr by killing them.",
+    "affixes": [],
+    "forms": [
+     "martyrs",
+     "martyred",
+     "martyring"
+    ]
+   },
+   {
+    "word": "martyrdom",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The death or great suffering of a person because of their beliefs or for their country.",
+    "bn": "শাহাদাত; শহীদের মৃত্যু; আত্মবলিদান",
+    "ipa": "/ˈmɑːrtərdəm/",
+    "say": "MAR-ter-dum",
+    "ex": {
+     "everyday": "Each year the village marks the anniversary of his martyrdom with prayers and songs.",
+     "professional": "The historian's new book examines how the martyrdom of a few students changed public opinion.",
+     "speaking": "I think the martyrdom of those young people is the reason we can use our own language freely today.",
+     "writing": "The martyrdom of peaceful protesters often strengthens the very movement that the authorities hoped to end."
+    },
+    "syn": [
+     "sacrifice"
+    ],
+    "ant": [],
+    "col": [
+     "suffer martyrdom",
+     "face martyrdom",
+     "the martyrdom of",
+     "the anniversary of his martyrdom",
+     "a symbol of martyrdom"
+    ],
+    "grammar": "Noun, usually uncountable: suffer martyrdom, the martyrdom of somebody. It is not used with \"a\" in general statements.",
+    "mistakes": "Do not use martyrdom for the person. \"He is a martyrdom of the war\" is wrong; say \"He is a martyr of the war\". The martyr is the person; martyrdom is the death or suffering.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "-dom makes the state of being something: free → freedom, king → kingdom, martyr → martyrdom.",
+    "formation": "martyr (noun) + -dom → martyrdom (noun): the state or fate of a martyr.",
+    "affixes": [
+     "-dom"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "marvel",
+  "base": "marvel",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "science",
+   "technology"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A marvel is a wonderful thing that fills people with surprise and admiration. To marvel is to look at or think about something with great surprise and admiration. Marvelous describes something extremely good or wonderful. Marvelously is the adverb: in a wonderful way.",
+  "root": {
+   "form": "merveille",
+   "origin": "Old French, from Latin mirabilia",
+   "meaning": "a wonderful thing: something to look at with wonder"
+  },
+  "usage": {
+   "basic": "We looked at the old temple and were very surprised by how well it was built.",
+   "improved": "We marveled at how well the old temple was built.",
+   "target": "marveled",
+   "why": "\"Marvel at\" joins looking, surprise and admiration in one verb. It shows a strong, positive feeling that \"were very surprised\" does not.",
+   "avoid": "Do not use \"marvel\" for ordinary or unpleasant surprise. \"I marveled at the high price\" sounds odd unless you are joking; say \"I was shocked at the price\". And \"marvelous\" is a warm, slightly old-fashioned word: in a formal report write \"excellent\" or \"impressive\"."
+  },
+  "related": [
+   {
+    "word": "wonder",
+    "note": "The feeling of surprise and admiration, and the more common word for a wonderful thing (the wonders of nature). You can also wonder at something, with the same meaning as marvel at."
+   },
+   {
+    "word": "miracle",
+    "note": "A wonderful event that seems impossible to explain. A marvel is wonderful but can be explained: a marvel of engineering."
+   },
+   {
+    "word": "admire",
+    "note": "To respect and like someone or something. Marvel is stronger: it adds surprise."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "marble",
+    "note": "A hard, smooth stone used for buildings and statues, or a small glass ball used in children's games. It differs from marvel by one letter and one sound (b, not v)."
+   }
+  ],
+  "members": [
+   {
+    "word": "marvel",
+    "pos": "noun",
+    "role": "base",
+    "def": "A wonderful thing or person that fills people with surprise and admiration.",
+    "bn": "বিস্ময়; বিস্ময়কর জিনিস",
+    "ipa": "/ˈmɑːrvəl/",
+    "say": "MAR-vul",
+    "ex": {
+     "everyday": "The old clock is a marvel: it has kept perfect time for over a hundred years.",
+     "professional": "The new bridge is a marvel of engineering and has already become a symbol of the city.",
+     "speaking": "To me, the human brain is a real marvel, because a child learns a language without any instruction book.",
+     "writing": "The marvels of modern medicine have made it possible to treat conditions that were once fatal."
+    },
+    "syn": [
+     "wonder",
+     "miracle",
+     "phenomenon"
+    ],
+    "ant": [],
+    "col": [
+     "a marvel of engineering",
+     "a technological marvel",
+     "an architectural marvel",
+     "the marvels of nature",
+     "the marvels of modern science",
+     "a marvel of design"
+    ],
+    "grammar": "Countable noun. Common pattern: a marvel of + noun (a marvel of engineering, a marvel of design). Plural in phrases such as the marvels of nature / science / technology.",
+    "mistakes": "A marvel is the wonderful thing itself, not the feeling. Do not say \"I felt a great marvel\"; say \"I felt great wonder\" or \"I was amazed\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "MARVEL is the first part of MARVELOUS. A marvel is simply a marvelous thing.",
+    "formation": "From Old French merveille (a wonderful thing), from Latin mirabilia (wonderful things). The noun is the base of the family.",
+    "affixes": [],
+    "forms": [
+     "marvels"
+    ]
+   },
+   {
+    "word": "marvel",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To look at or think about something with great surprise and admiration.",
+    "bn": "বিস্মিত হওয়া; মুগ্ধ বিস্ময়ে দেখা",
+    "ipa": "/ˈmɑːrvəl/",
+    "say": "MAR-vul",
+    "ex": {
+     "everyday": "The children marveled at the size of the whale skeleton.",
+     "professional": "Visitors to the factory often marvel at how few people are needed to run it.",
+     "speaking": "Whenever I watch my niece learning to talk, I marvel at how quickly children pick up words.",
+     "writing": "One can only marvel at the skill of builders who raised such monuments without modern machines."
+    },
+    "syn": [
+     "wonder",
+     "admire",
+     "be amazed"
+    ],
+    "ant": [],
+    "col": [
+     "marvel at",
+     "marvel that",
+     "marvel at the beauty",
+     "marvel at the skill",
+     "can only marvel",
+     "never cease to marvel"
+    ],
+    "grammar": "Intransitive verb: marvel at something, or marvel that + clause (I marveled that anyone could work so fast). American spelling: marveled, marveling. British spelling: marvelled, marvelling.",
+    "mistakes": "The preposition is at: \"We marveled at the view\", not \"We marveled the view\" or \"We marveled on the view\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "You marvel AT a marvel. The verb and the noun go together, and the little word \"at\" always comes with the verb.",
+    "formation": "marvel (noun) → marvel (verb), with no change of spelling: to feel that something is a marvel.",
+    "affixes": [],
+    "forms": [
+     "marvels",
+     "marveled",
+     "marveling",
+     "marvelled",
+     "marvelling"
+    ]
+   },
+   {
+    "word": "marvelous",
+    "alt": [
+     "marvellous"
+    ],
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Extremely good, pleasant or impressive; wonderful.",
+    "bn": "চমৎকার; অপূর্ব; বিস্ময়কর",
+    "ipa": "/ˈmɑːrvələs/",
+    "say": "MAR-vuh-lus",
+    "ex": {
+     "everyday": "We had a marvelous time at the wedding, and the food was delicious.",
+     "professional": "The volunteers did a marvelous job of organizing the event at short notice.",
+     "speaking": "My hometown has a marvelous view of the hills, especially early in the morning.",
+     "writing": "The printing press was a marvelous invention that placed books within the reach of ordinary people."
+    },
+    "syn": [
+     "wonderful",
+     "excellent",
+     "splendid",
+     "superb"
+    ],
+    "ant": [
+     "terrible",
+     "awful"
+    ],
+    "col": [
+     "a marvelous time",
+     "a marvelous idea",
+     "a marvelous job",
+     "a marvelous opportunity",
+     "a marvelous view",
+     "absolutely marvelous"
+    ],
+    "grammar": "Adjective. Before a noun (a marvelous idea) or after be / look / sound (That sounds marvelous). American spelling has one l; British spelling is marvellous.",
+    "mistakes": "Marvelous already means \"extremely good\", so \"very marvelous\" sounds unnatural. Say \"absolutely marvelous\" or \"really marvelous\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "marvel + ous = full of marvel, as dangerous = full of danger.",
+    "formation": "marvel (noun) + -ous → marvelous (adjective). British spelling doubles the l: marvellous.",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "marvelously",
+    "alt": [
+     "marvellously"
+    ],
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In an extremely good or impressive way; wonderfully.",
+    "bn": "চমৎকারভাবে; অপূর্বভাবে",
+    "ipa": "/ˈmɑːrvələsli/",
+    "say": "MAR-vuh-lus-lee",
+    "ex": {
+     "everyday": "The cake turned out marvelously, even though I had never baked one before.",
+     "professional": "The two departments worked together marvelously during the busy season.",
+     "speaking": "My grandmother is over eighty, but she still sings marvelously at family gatherings.",
+     "writing": "The novel is marvelously detailed in its picture of village life a century ago."
+    },
+    "syn": [
+     "wonderfully",
+     "superbly",
+     "beautifully",
+     "excellently"
+    ],
+    "ant": [
+     "terribly",
+     "badly"
+    ],
+    "col": [
+     "work marvelously",
+     "marvelously well",
+     "marvelously simple",
+     "marvelously clear",
+     "marvelously detailed"
+    ],
+    "grammar": "Adverb. After a verb (it worked marvelously) or before an adjective or adverb (marvelously simple, marvelously well). British spelling: marvellously.",
+    "mistakes": "Do not use the adjective where the adverb is needed: \"She sang marvelously\", not \"She sang marvelous\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "marvelous + ly. If a plan goes marvelously, the result is marvelous.",
+    "formation": "marvelous (adjective) + -ly → marvelously (adverb).",
+    "affixes": [
+     "-ous",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "mediate",
+  "base": "mediate",
+  "lists": [
+   "awl",
+   "ielts",
+   "business",
+   "leadership"
+  ],
+  "topics": [
+   "government",
+   "politics",
+   "employment",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Mediate is the action: to help two people or groups who disagree to reach an agreement, without taking either side. Mediation is the process of doing this. A mediator is the person or organization that does it.",
+  "root": {
+   "form": "medius",
+   "origin": "Latin",
+   "meaning": "middle: the person who mediates stands in the middle, between the two sides"
+  },
+  "usage": {
+   "basic": "A retired judge was asked to help the company and the workers reach an agreement.",
+   "improved": "A retired judge was asked to mediate between the company and the workers.",
+   "target": "mediate",
+   "why": "\"Mediate between\" shows that the judge is neutral and stands between the two sides. \"Help\" does not say what kind of help it is.",
+   "avoid": "Do not use \"mediate\" for passing on a message or giving a quick opinion; it means a serious, organized effort to end a disagreement. \"I mediated my friend's phone call\" is wrong. And do not confuse it with \"meditate\" (to think quietly and deeply)."
+  },
+  "related": [
+   {
+    "word": "negotiate",
+    "note": "To discuss something in order to reach an agreement. The two sides negotiate with each other; an outside person mediates between them."
+   },
+   {
+    "word": "arbitrate",
+    "note": "To end a disagreement by making a decision that both sides must accept. A person who mediates only helps the sides to agree and decides nothing."
+   },
+   {
+    "word": "intervene",
+    "note": "To step into a situation in order to change it. It is wider: you can intervene by force or by taking one side."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "meditate",
+    "note": "To sit quietly and keep the mind calm, or to think deeply. One extra letter t, and a completely different meaning."
+   },
+   {
+    "word": "media",
+    "note": "Newspapers, television, radio and the internet as a group. It goes back to the same Latin word for \"middle\", but it belongs to a different family (medium)."
+   }
+  ],
+  "members": [
+   {
+    "word": "mediate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To help two people or groups who disagree to talk and reach an agreement, without taking either side.",
+    "bn": "মধ্যস্থতা করা; সালিশ করা",
+    "ipa": "/ˈmiːdieɪt/",
+    "say": "MEE-dee-ayt",
+    "ex": {
+     "everyday": "My aunt often has to mediate when her two sons argue about the car.",
+     "professional": "An outside lawyer was hired to mediate between the two companies.",
+     "speaking": "At work I have sometimes mediated between colleagues, because I get along well with both teams.",
+     "writing": "International organizations are often asked to mediate in disputes between neighboring states."
+    },
+    "syn": [
+     "intervene",
+     "arbitrate",
+     "act as a go-between"
+    ],
+    "ant": [],
+    "col": [
+     "mediate between",
+     "mediate a dispute",
+     "mediate in a conflict",
+     "mediate a settlement",
+     "mediate an agreement",
+     "offer to mediate"
+    ],
+    "grammar": "Verb. Intransitive: mediate between A and B; mediate in a dispute. Transitive: mediate a dispute, mediate a settlement (help to produce it). In academic writing, \"mediated by\" can also mean \"carried or influenced by something in the middle\": the effect is mediated by income.",
+    "mistakes": "Do not write \"mediate the two sides\". The object is the dispute or the agreement, not the people: \"mediate between the two sides\" or \"mediate the dispute\". Check the spelling too: mediate (help people agree) is not meditate (think quietly).",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "MEDIate and MIDdle: the person who mediates stands in the middle, with one hand held out to each side.",
+    "formation": "From Latin mediare (to be in the middle), from medius (middle). The ending -ate marks the verb.",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "mediates",
+     "mediated",
+     "mediating"
+    ]
+   },
+   {
+    "word": "mediation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The process in which a neutral person helps two sides who disagree to reach an agreement.",
+    "bn": "মধ্যস্থতা; সালিশ",
+    "ipa": "/ˌmiːdiˈeɪʃən/",
+    "say": "mee-dee-AY-shun",
+    "ex": {
+     "everyday": "After months of arguing over the fence, the two neighbors agreed to try mediation.",
+     "professional": "Most complaints from staff are settled through mediation before they reach a court.",
+     "speaking": "I believe mediation is better than going to court, because both sides can keep some respect for each other.",
+     "writing": "Mediation offers a cheaper and faster way of settling family disputes than a full court hearing."
+    },
+    "syn": [
+     "arbitration",
+     "negotiation"
+    ],
+    "ant": [],
+    "col": [
+     "through mediation",
+     "mediation between",
+     "go to mediation",
+     "a mediation service",
+     "mediation efforts",
+     "family mediation"
+    ],
+    "grammar": "Uncountable noun: through mediation, go to mediation, mediation between A and B. It is not used with \"a\" for the process in general.",
+    "mistakes": "Do not confuse mediation with meditation. Mediation settles a disagreement; meditation is quiet, deep thinking. One letter changes the whole meaning: \"The dispute went to mediation\", not \"to meditation\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "mediate + ion: the process of standing in the middle. Mediation brings both sides to the middle of the table.",
+    "formation": "mediate (verb) + -ion → mediation (noun). The final e of mediate is dropped.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": []
+   },
+   {
+    "word": "mediator",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person or organization that helps two sides who disagree to reach an agreement, without taking either side.",
+    "bn": "মধ্যস্থতাকারী; সালিশকারী",
+    "ipa": "/ˈmiːdieɪtər/",
+    "say": "MEE-dee-ay-ter",
+    "ex": {
+     "everyday": "My grandfather was the mediator whenever two families in the village had a quarrel.",
+     "professional": "Both sides accepted an independent mediator chosen by the court.",
+     "speaking": "In my group of friends I am usually the mediator, because I hate it when people stop talking to each other.",
+     "writing": "A mediator can succeed only if both parties trust that he or she is neutral."
+    },
+    "syn": [
+     "go-between",
+     "intermediary",
+     "peacemaker",
+     "negotiator"
+    ],
+    "ant": [],
+    "col": [
+     "act as a mediator",
+     "an independent mediator",
+     "a neutral mediator",
+     "appoint a mediator",
+     "a trained mediator",
+     "a mediator between"
+    ],
+    "grammar": "Countable noun. Common patterns: act as (a) mediator; a mediator between A and B; a mediator in a dispute.",
+    "mistakes": "A mediator does not decide who is right. A judge or an arbitrator gives a decision; a mediator only helps the two sides to find their own agreement. So do not write \"The mediator ruled that the company must pay\". Spelling: the ending is -or, not -er.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-or is an ending for a person who does something (actor, editor). A mediator is the person who mediates.",
+    "formation": "mediate (verb) + -or → mediator (noun, a person). The final e of mediate is dropped.",
+    "affixes": [
+     "-or"
+    ],
+    "forms": [
+     "mediators"
+    ]
+   }
+  ]
+ }
+]

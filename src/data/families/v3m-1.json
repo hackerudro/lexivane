@@ -1,0 +1,1086 @@
+[
+ {
+  "id": "mine",
+  "base": "mine",
+  "lists": [
+   "ielts",
+   "oxford3000"
+  ],
+  "topics": [
+   "environment",
+   "economy",
+   "employment"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A mine is a place where people dig coal, gold or other valuable materials out of the ground. To mine is the action of digging them out. A miner is a person who works in a mine. A minefield is an area with hidden bombs (which are also called mines) in it, and the word is often used for a situation that is full of hidden problems.",
+  "usage": {
+   "basic": "Many men in the town work in the place where coal is dug out of the ground.",
+   "improved": "Many men in the town work in the local coal mine.",
+   "target": "mine",
+   "why": "\"Mine\" is the exact name for a place where coal, gold or other materials are dug out of the ground. One short word replaces a long description.",
+   "avoid": "Do not use this word for a place where stone is cut from the surface of the ground; that is usually a quarry. And do not mix it up with the pronoun: in \"That book is mine\", the word means \"belonging to me\" and has nothing to do with digging."
+  },
+  "related": [
+   {
+    "word": "quarry",
+    "note": "A place where stone or sand is cut out of the ground at the surface. A mine usually goes deep under the ground."
+   },
+   {
+    "word": "dig",
+    "note": "The simple, general verb: to make a hole in the ground. You dig a hole in the garden, but a company mines coal."
+   },
+   {
+    "word": "extract",
+    "note": "A more formal verb for taking a material out of the ground: to extract oil, gas or metal."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "minor",
+    "note": "It sounds the same as \"miner\", but it means small or not serious (a minor problem), or a person who is not yet an adult."
+   }
+  ],
+  "members": [
+   {
+    "word": "mine",
+    "pos": "noun",
+    "role": "base",
+    "def": "A place under the ground, or a very large hole in the ground, where people dig out coal, gold, salt or other valuable materials.",
+    "bn": "খনি",
+    "ipa": "/maɪn/",
+    "say": "MYNE",
+    "ex": {
+     "everyday": "My grandfather worked in a coal mine for thirty years.",
+     "professional": "The company plans to open a new copper mine in the north of the country.",
+     "speaking": "I grew up near an old salt mine, and we visited it on a school trip when I was ten.",
+     "writing": "When a mine closes, the surrounding community often loses its main source of employment."
+    },
+    "syn": [
+     "pit"
+    ],
+    "ant": [],
+    "col": [
+     "a coal mine",
+     "a gold mine",
+     "work in a mine",
+     "open a mine",
+     "close a mine",
+     "an abandoned mine"
+    ],
+    "grammar": "Countable noun: a mine, two mines. We say work in a mine and go down a mine. The material comes first: a coal mine, a gold mine, a salt mine. The work or the industry is called mining (uncountable): Mining is a dangerous job. Informally, \"a gold mine\" also means a rich source of something: The website is a gold mine of information.",
+    "mistakes": "Do not use \"mining\" for the place. Mining is the activity or the industry; the place is a mine. Say \"He works in a mine\", not \"He works in a mining\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "A MINE is where MINErs go down to find coal or gold. Picture a dark tunnel with a small train full of coal.",
+    "formation": "Base word. It came into English from Old French mine. The pronoun \"mine\" (belonging to me) is a different word with a different history.",
+    "affixes": [],
+    "forms": [
+     "mines"
+    ],
+    "senses": [
+     {
+      "id": "mine|noun#2",
+      "def": "A bomb that is hidden under the ground or in the sea and explodes when something touches it.",
+      "bn": "মাইন (মাটিতে বা সমুদ্রে পেতে রাখা বোমা)",
+      "ex": "The road stayed closed until soldiers had removed every mine."
+     }
+    ]
+   },
+   {
+    "word": "mine",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To dig coal, gold or other valuable materials out of the ground.",
+    "bn": "খনি থেকে তোলা; খনন করে বের করা",
+    "ipa": "/maɪn/",
+    "say": "MYNE",
+    "ex": {
+     "everyday": "People have mined salt in these hills for hundreds of years.",
+     "professional": "The firm mines iron ore and sells it to steel factories abroad.",
+     "speaking": "In my region people still mine coal, although the work is hard and not very safe.",
+     "writing": "Countries that mine large amounts of coal face strong pressure to move toward cleaner energy."
+    },
+    "syn": [
+     "dig",
+     "extract"
+    ],
+    "ant": [],
+    "col": [
+     "mine coal",
+     "mine gold",
+     "mine for diamonds",
+     "mine an area",
+     "be mined for something"
+    ],
+    "grammar": "Transitive: mine coal, mine gold. Also mine for something: They are mining for diamonds. The place can be the object: The area has been mined for centuries. Often passive: Gold is mined here. The -ing form, mining, is also the name of the industry: the mining industry, a mining town.",
+    "mistakes": "Do not use mine for small jobs with a spade. You dig a hole in the garden; you do not \"mine\" it. Mine is for getting valuable materials out of the ground, usually as an industry.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Noun and verb are the same word: miners mine coal in a mine.",
+    "formation": "mine (noun) → mine (verb). The same form is used as a verb, with no ending added.",
+    "affixes": [],
+    "forms": [
+     "mines",
+     "mined",
+     "mining"
+    ]
+   },
+   {
+    "word": "miner",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is to work in a mine and dig out coal, gold or other materials.",
+    "bn": "খনিশ্রমিক",
+    "ipa": "/ˈmaɪnər/",
+    "say": "MY-nur",
+    "ex": {
+     "everyday": "Her father was a miner, and he came home every evening covered in black dust.",
+     "professional": "The new safety rules require every miner to carry a gas detector.",
+     "speaking": "My uncle was a coal miner, so I heard many stories about life under the ground.",
+     "writing": "Miners often accept serious risks to their health because few other jobs are available in their region."
+    },
+    "syn": [
+     "mine worker"
+    ],
+    "ant": [],
+    "col": [
+     "a coal miner",
+     "a gold miner",
+     "a trapped miner",
+     "a miners' strike",
+     "a miner's lamp"
+    ],
+    "grammar": "Countable noun for a person: a miner, the miners. The material usually comes first: a coal miner, a gold miner.",
+    "mistakes": "Miner and minor sound exactly the same but are different words. A miner works in a mine; a minor problem is a small one. Write \"a coal miner\", not \"a coal minor\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "mine + r: the -er ending means a person who does the job, like teacher and driver. A minER works in a minE.",
+    "formation": "mine (verb) + -er → miner (noun, a person). The verb already ends in -e, so only -r is added.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "miners"
+    ]
+   },
+   {
+    "word": "minefield",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An area of land or sea where bombs called mines are hidden. Also, a situation that is full of hidden problems or dangers.",
+    "bn": "মাইন পাতা এলাকা; বিপদে ভরা জটিল বিষয়",
+    "ipa": "/ˈmaɪnfiːld/",
+    "say": "MYNE-feeld",
+    "ex": {
+     "everyday": "Talking about money with my relatives is a minefield, so I usually avoid the subject.",
+     "professional": "Tax law for small exporters is a legal minefield, and we advise clients to get expert help.",
+     "speaking": "For me, choosing a phone plan is a real minefield, because every offer hides some extra cost.",
+     "writing": "Long after a war has ended, uncleared minefields can still prevent farmers from using their land."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a legal minefield",
+     "a political minefield",
+     "a minefield of problems",
+     "walk into a minefield",
+     "clear a minefield"
+    ],
+    "grammar": "Countable noun. In everyday English it is mostly used in the second meaning, with \"a\": something is a minefield. Common patterns: a legal / political / moral minefield; a minefield of + plural noun (a minefield of rules).",
+    "mistakes": "A minefield is not a field where coal or gold is mined. The \"mine\" in this word is the hidden bomb. For the place where coal is dug, say \"a coal mine\" or \"a mining area\". Write it as one word, not \"mine field\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Picture a field where one wrong step sets off a bomb. A difficult subject is the same: one wrong word and there is trouble.",
+    "formation": "mine (noun, in its sense of a hidden bomb) + field (noun) → minefield (noun). A compound written as one word.",
+    "affixes": [],
+    "forms": [
+     "minefields"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "moist",
+  "base": "moist",
+  "lists": [
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "environment",
+   "science"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "Moist is the adjective: slightly wet, often in a pleasant or useful way. Moisture is the noun: very small drops of water in the air, in the soil or on a surface. To moisten is to make something slightly wet. To moisturize is to put cream on your skin so that it does not get dry, and a moisturizer is the cream that you use.",
+  "usage": {
+   "basic": "Keep the soil a little bit wet, but do not give the plant too much water.",
+   "improved": "Keep the soil moist, but do not give the plant too much water.",
+   "target": "moist",
+   "why": "\"Moist\" means slightly wet in a good or useful way. \"Wet\" would suggest too much water, and \"a little bit wet\" is longer and less exact.",
+   "avoid": "Do not use \"moist\" for things that are wet in an unpleasant way. A wall in an old house, or clothes that did not dry, are \"damp\", not \"moist\". For weather with a lot of water in the air, say \"humid\". And after heavy rain your shoes are wet or soaked, not moist."
+  },
+  "related": [
+   {
+    "word": "damp",
+    "note": "Slightly wet in an unpleasant way: a damp room, damp clothes. Moist is usually the pleasant word; damp is the unpleasant one."
+   },
+   {
+    "word": "humid",
+    "note": "Used for air and weather that is warm and full of water: a hot, humid afternoon."
+   },
+   {
+    "word": "wet",
+    "note": "The general word: covered with water or full of water. Moist is much less than wet."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "mist",
+    "note": "Thin cloud close to the ground, made of very small drops of water. The idea is close, but mist is a noun for something you see in the air; moist is an adjective."
+   }
+  ],
+  "members": [
+   {
+    "word": "moist",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Slightly wet, especially in a way that is pleasant or useful.",
+    "bn": "হালকা ভেজা; আর্দ্র",
+    "ipa": "/mɔɪst/",
+    "say": "MOYST",
+    "ex": {
+     "everyday": "This chocolate cake is so soft and moist that I want another slice.",
+     "professional": "Keep the young plants in moist soil until they are ready to go outside.",
+     "speaking": "I water my plants every two days, because they grow best when the soil stays moist.",
+     "writing": "Rice grows well in regions where the climate is warm and the ground remains moist for most of the year."
+    },
+    "syn": [
+     "slightly wet",
+     "damp"
+    ],
+    "ant": [
+     "dry"
+    ],
+    "col": [
+     "moist soil",
+     "moist air",
+     "a moist cake",
+     "keep something moist",
+     "moist skin",
+     "slightly moist"
+    ],
+    "grammar": "Adjective. Before a noun (moist soil) or after a verb such as be, stay, keep or remain (keep the soil moist). Comparative and superlative: moister, moistest. Often used with slightly or just: slightly moist.",
+    "mistakes": "Do not say \"moist weather\" for hot, sticky weather; say \"humid weather\". Do not say \"a moist room\" for a room with wet walls; say \"a damp room\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A good cake is MOIST: not dry, not wet, just right. Think of the soft middle of a fresh cake.",
+    "formation": "Base word (adjective). It came into English from Old French moiste.",
+    "affixes": [],
+    "forms": [
+     "moister",
+     "moistest"
+    ]
+   },
+   {
+    "word": "moisture",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Very small drops of water that are in the air, in the soil or on the surface of something.",
+    "bn": "আর্দ্রতা; ভেজা ভাব",
+    "ipa": "/ˈmɔɪstʃər/",
+    "say": "MOYS-chur",
+    "ex": {
+     "everyday": "Keep the biscuits in a closed tin, or the moisture in the air will make them soft.",
+     "professional": "The packaging protects the electronic parts from dust and moisture during shipping.",
+     "speaking": "In the rainy season there is so much moisture in the air that my clothes take two days to dry.",
+     "writing": "Trees help the soil to hold moisture, which is one reason why cutting down forests can leave the land drier."
+    },
+    "syn": [
+     "dampness",
+     "wetness"
+    ],
+    "ant": [
+     "dryness"
+    ],
+    "col": [
+     "absorb moisture",
+     "retain moisture",
+     "moisture in the air",
+     "soil moisture",
+     "moisture content",
+     "protect something from moisture"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Say \"too much moisture\", not \"too many moistures\". Common verbs: absorb, hold, retain, lose moisture.",
+    "mistakes": "Do not use the adjective as a noun. Say \"The wood was damaged by moisture\", not \"damaged by moist\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "moist + ure. The -ure ending makes a noun, as in pressure and mixture. Moisture is what makes a thing moist.",
+    "formation": "moist (adjective) + -ure → moisture (noun).",
+    "affixes": [
+     "-ure"
+    ],
+    "forms": []
+   },
+   {
+    "word": "moisten",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make something slightly wet.",
+    "bn": "সামান্য ভেজানো; ভিজিয়ে নেওয়া",
+    "ipa": "/ˈmɔɪsən/",
+    "say": "MOY-sun",
+    "ex": {
+     "everyday": "Moisten the cloth with a little water before you wipe the screen.",
+     "professional": "The nurse moistened the patient's lips with a wet cotton pad.",
+     "speaking": "When I iron a cotton shirt, I moisten it a little first, because the lines come out more easily.",
+     "writing": "Light rain in the early morning moistens the soil without washing away the young plants."
+    },
+    "syn": [
+     "dampen",
+     "wet"
+    ],
+    "ant": [
+     "dry"
+    ],
+    "col": [
+     "moisten a cloth",
+     "moisten your lips",
+     "moisten the soil",
+     "moisten something with water",
+     "lightly moisten"
+    ],
+    "grammar": "Transitive verb: moisten something (with something). Moisten the cloth with water. The t is silent: say MOY-sun.",
+    "mistakes": "Do not pronounce the t. It is silent, as in listen and fasten. Also, moisten is for a small amount of water; if you leave something in water until it is completely wet, you soak it.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "The -en ending means \"make\": shorten = make short, soften = make soft, moisten = make moist. The t is silent, as in listen.",
+    "formation": "moist (adjective) + -en → moisten (verb). The -en ending means \"to make\". The t is not pronounced.",
+    "affixes": [
+     "-en"
+    ],
+    "forms": [
+     "moistens",
+     "moistened",
+     "moistening"
+    ]
+   },
+   {
+    "word": "moisturize",
+    "alt": [
+     "moisturise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To put cream or lotion on your skin so that it does not become dry.",
+    "bn": "ত্বকের আর্দ্রতা বজায় রাখা; ত্বকে ক্রিম বা লোশন লাগানো",
+    "ipa": "/ˈmɔɪstʃəraɪz/",
+    "say": "MOYS-chuh-ryze",
+    "ex": {
+     "everyday": "In winter I moisturize my hands every night before bed.",
+     "professional": "The skin doctor advised her to moisturize twice a day while using the treatment.",
+     "speaking": "I am not very careful about skin care, but I do moisturize my face after washing it.",
+     "writing": "People who work outdoors in cold, dry weather are often advised to moisturize their skin regularly."
+    },
+    "syn": [
+     "hydrate"
+    ],
+    "ant": [
+     "dry out"
+    ],
+    "col": [
+     "moisturize your skin",
+     "moisturize your face",
+     "moisturize daily",
+     "cleanse and moisturize",
+     "moisturize dry hands"
+    ],
+    "grammar": "Verb, with or without an object: moisturize your skin; remember to moisturize. It is used almost only about skin, and sometimes hair. British spelling: moisturise.",
+    "mistakes": "Do not use moisturize for things other than skin or hair. You moisten a cloth or the soil; you moisturize your hands. \"Moisturize the cloth\" sounds wrong.",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "moisture + ize: to give moisture back to your skin. Dry hands in winter are asking you to moisturize.",
+    "formation": "moisture (noun) + -ize → moisturize (verb). The final -e of moisture is dropped before -ize.",
+    "affixes": [
+     "-ure",
+     "-ize"
+    ],
+    "forms": [
+     "moisturizes",
+     "moisturized",
+     "moisturizing"
+    ]
+   },
+   {
+    "word": "moisturizer",
+    "alt": [
+     "moisturiser"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "A cream or lotion that you put on your skin to stop it from becoming dry.",
+    "bn": "ময়েশ্চারাইজার; ত্বক নরম ও আর্দ্র রাখার ক্রিম",
+    "ipa": "/ˈmɔɪstʃəraɪzər/",
+    "say": "MOYS-chuh-ry-zur",
+    "ex": {
+     "everyday": "I keep a small tube of moisturizer in my bag during the cold months.",
+     "professional": "The pharmacist recommended a moisturizer without perfume for the child's dry skin.",
+     "speaking": "I use a light moisturizer every morning, and that is more or less my whole skin-care routine.",
+     "writing": "Advertisements for products such as moisturizers often promise results that no cream can deliver."
+    },
+    "syn": [
+     "lotion",
+     "skin cream"
+    ],
+    "ant": [],
+    "col": [
+     "apply moisturizer",
+     "a daily moisturizer",
+     "a light moisturizer",
+     "a tube of moisturizer",
+     "a moisturizer for dry skin"
+    ],
+    "grammar": "Noun, countable and uncountable: a good moisturizer (a product), some moisturizer (an amount of cream). Verbs: use, apply, put on moisturizer. British spelling: moisturiser.",
+    "mistakes": "Do not say \"I put moisture on my face\". Moisture is water in the air or the soil; the cream is moisturizer. Say \"I put moisturizer on my face\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "moisturize + r: the thing that moisturizes, in the same way that a cleaner cleans and a heater heats.",
+    "formation": "moisturize (verb) + -er → moisturizer (noun, a thing that does the action). Only -r is added, because the verb ends in -e.",
+    "affixes": [
+     "-ize",
+     "-er"
+    ],
+    "forms": [
+     "moisturizers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "moment",
+  "base": "moment",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "B2",
+  "priority": 1,
+  "relation": "A moment is a very short time, or one exact point in time. Momentary is the adjective: lasting only a moment. Momentarily is the adverb: for a moment, or (in American English) very soon. Momentous is a different kind of adjective: it means very important, because of the great effect that something will have.",
+  "root": {
+   "form": "momentum",
+   "origin": "Latin",
+   "meaning": "movement, a moving force; later also a very short time"
+  },
+  "usage": {
+   "basic": "There was a silence that lasted only a second or two before everyone started laughing.",
+   "improved": "There was a momentary silence before everyone started laughing.",
+   "target": "momentary",
+   "why": "\"Momentary\" says in one word that something lasted only a very short time. It is neater than \"that lasted only a second or two\" and is common in careful writing.",
+   "avoid": "Do not use \"momentary\" when you mean \"very important\"; that word is \"momentous\". And with friends \"a momentary pause\" can sound stiff; \"a short pause\" or \"a quick break\" is more natural."
+  },
+  "related": [
+   {
+    "word": "instant",
+    "note": "An extremely short moment (\"in an instant\"). As an adjective it means immediate: an instant reply."
+   },
+   {
+    "word": "brief",
+    "note": "Lasting a short time: a brief visit, a brief meeting. Longer than momentary, which is only a second or two."
+   },
+   {
+    "word": "significant",
+    "note": "Important or large enough to notice. Momentous is much stronger: important enough to change the future."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "momentum",
+    "note": "The force that keeps something moving or growing: The campaign is gaining momentum. It comes from the same Latin word, but it is not about time."
+   }
+  ],
+  "members": [
+   {
+    "word": "moment",
+    "pos": "noun",
+    "role": "base",
+    "def": "A very short period of time, or one exact point in time.",
+    "bn": "মুহূর্ত; ক্ষণ",
+    "ipa": "/ˈmoʊmənt/",
+    "say": "MOH-munt",
+    "ex": {
+     "everyday": "Wait a moment, I just need to find my keys.",
+     "professional": "Could you give me a moment to check the figures before I answer?",
+     "speaking": "The proudest moment of my life was when I received my first salary and gave it to my mother.",
+     "writing": "At the moment most large cities depend heavily on private cars, but this may change within a generation."
+    },
+    "syn": [
+     "instant",
+     "second"
+    ],
+    "ant": [],
+    "col": [
+     "at the moment",
+     "in a moment",
+     "for a moment",
+     "wait a moment",
+     "the right moment",
+     "a proud moment"
+    ],
+    "grammar": "Countable noun: a moment, many moments. Fixed phrases: at the moment (now), in a moment (very soon), for a moment (for a short time), at that moment (exactly then). The moment (that) + clause means \"as soon as\": Call me the moment you arrive.",
+    "mistakes": "For \"now\", the usual phrase is \"at the moment\": I am busy at the moment. Learners often write \"in the moment\" for this, but that phrase means thinking only about what is happening now. After \"the moment\" (as soon as), use the present, not will: \"Call me the moment he arrives\", not \"the moment he will arrive\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "A MOment is gone in a MOment: blink, and it has passed.",
+    "formation": "Base word. From Latin momentum, which first meant movement and later a very short time.",
+    "affixes": [],
+    "forms": [
+     "moments"
+    ]
+   },
+   {
+    "word": "momentary",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Lasting for only a very short time.",
+    "bn": "ক্ষণিকের; ক্ষণস্থায়ী",
+    "ipa": "/ˈmoʊmənteri/",
+    "say": "MOH-mun-ter-ee",
+    "ex": {
+     "everyday": "There was a momentary flash of light, and then the room was dark again.",
+     "professional": "A momentary loss of power caused all the machines to restart.",
+     "speaking": "I felt a momentary panic when I could not find my passport, but it was in my other pocket.",
+     "writing": "A momentary lapse of attention by a driver can have consequences that last a lifetime."
+    },
+    "syn": [
+     "brief",
+     "short-lived",
+     "fleeting"
+    ],
+    "ant": [
+     "lasting",
+     "permanent"
+    ],
+    "col": [
+     "a momentary pause",
+     "a momentary lapse",
+     "a momentary silence",
+     "a momentary loss of something",
+     "momentary hesitation",
+     "momentary confusion"
+    ],
+    "grammar": "Adjective, almost always before a noun: a momentary pause, a momentary lapse. It is not used with \"very\".",
+    "mistakes": "Do not confuse momentary (very short) with momentous (very important). \"A momentary decision\" would be a decision that lasted a second; a decision that changes history is \"a momentous decision\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "moment + ary: something momentary lasts one moment and no more.",
+    "formation": "moment (noun) + -ary → momentary (adjective).",
+    "affixes": [
+     "-ary"
+    ],
+    "forms": []
+   },
+   {
+    "word": "momentarily",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "For a very short time.",
+    "bn": "ক্ষণিকের জন্য; মুহূর্তের জন্য",
+    "ipa": "/ˌmoʊmənˈterəli/",
+    "say": "moh-mun-TER-uh-lee",
+    "ex": {
+     "everyday": "The bright sunlight momentarily blinded me as I walked out of the cinema.",
+     "professional": "The website was momentarily unavailable while the new version was installed.",
+     "speaking": "When the examiner asked the first question, I momentarily forgot everything I had prepared.",
+     "writing": "Public anger may momentarily force leaders to act, but lasting change requires steady pressure."
+    },
+    "syn": [
+     "briefly",
+     "for a moment"
+    ],
+    "ant": [
+     "permanently"
+    ],
+    "col": [
+     "pause momentarily",
+     "momentarily forget",
+     "momentarily distracted",
+     "momentarily confused",
+     "stop momentarily"
+    ],
+    "grammar": "Adverb. Usually before the main verb or an adjective (momentarily forgot, momentarily confused) or after the verb (paused momentarily). In American English, especially in announcements, it also means \"very soon\": The train will arrive momentarily.",
+    "mistakes": "Spelling: the y of momentary changes to i before -ly: momentarily, not \"momentaryly\". Be careful with the \"very soon\" meaning: it is normal in American announcements but may be misunderstood elsewhere, so in your own writing use \"shortly\" or \"in a moment\" for that idea.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "momentari + ly = for a moment. He paused momentarily: he stopped for a moment and then went on.",
+    "formation": "momentary (adjective) + -ly → momentarily (adverb). The y changes to i.",
+    "affixes": [
+     "-ary",
+     "-ly"
+    ],
+    "forms": [],
+    "senses": [
+     {
+      "id": "momentarily|adverb#2",
+      "def": "Very soon; in a moment (American English).",
+      "bn": "কিছুক্ষণের মধ্যেই; এক্ষুনি",
+      "ex": "The doctor will be with you momentarily."
+     }
+    ]
+   },
+   {
+    "word": "momentous",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very important, because it has a great effect on what happens later.",
+    "bn": "অত্যন্ত গুরুত্বপূর্ণ; যুগান্তকারী",
+    "ipa": "/moʊˈmentəs/",
+    "say": "moh-MEN-tus",
+    "ex": {
+     "everyday": "Moving to another country was a momentous step for the whole family.",
+     "professional": "The board faces a momentous decision about whether to sell the business.",
+     "speaking": "Finishing university was a momentous occasion for me, because nobody in my family had done it before.",
+     "writing": "The invention of printing was a momentous change in the way knowledge was shared."
+    },
+    "syn": [
+     "historic",
+     "highly significant",
+     "crucial"
+    ],
+    "ant": [
+     "trivial",
+     "unimportant"
+    ],
+    "col": [
+     "a momentous decision",
+     "a momentous occasion",
+     "a momentous event",
+     "a momentous change",
+     "a momentous day"
+    ],
+    "grammar": "Adjective, usually before a noun: a momentous decision, a momentous day. It is already very strong, so it is not normally used with \"very\"; \"truly momentous\" is possible.",
+    "mistakes": "Do not use momentous for small things. \"A momentous lunch\" sounds like a joke. Keep it for events and decisions that change a life, a company or a country. And do not confuse it with momentary (very short).",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "A momentOUS moment is an enormOUS moment: one that people remember for years.",
+    "formation": "moment (noun, in its old sense of \"importance\") + -ous → momentous (adjective). The stress moves to the second syllable: moh-MEN-tus.",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "motor",
+  "base": "motor",
+  "lists": [
+   "ielts",
+   "technology",
+   "everyday"
+  ],
+  "topics": [
+   "transportation",
+   "technology"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A motor is a machine that makes something move or work. A motorist is a person who drives a car. A motorcycle is a vehicle with two wheels and an engine. Motorized describes something that has a motor and is moved by it.",
+  "root": {
+   "form": "motor",
+   "origin": "Latin",
+   "meaning": "a mover: something that causes movement (from movere, to move)"
+  },
+  "usage": {
+   "basic": "The new rules will affect people who drive cars much more than people who ride bicycles.",
+   "improved": "The new rules will affect motorists much more than cyclists.",
+   "target": "motorists",
+   "why": "\"Motorists\" is the usual word in news reports and formal writing for people who drive cars. It is short, and it pairs well with \"cyclists\" and \"pedestrians\".",
+   "avoid": "In conversation \"motorist\" sounds like a newspaper. Say \"I am a careful driver\", not \"I am a careful motorist\". Also, the usual word for the machine in a gasoline car is \"engine\"; \"motor\" is mostly for electric machines such as fans, pumps and washing machines."
+  },
+  "related": [
+   {
+    "word": "engine",
+    "note": "The machine that burns fuel to make a car, bus or plane move. Motor is more often electric."
+   },
+   {
+    "word": "driver",
+    "note": "The everyday word for a person who drives any vehicle. Motorist is more formal and only for cars."
+   },
+   {
+    "word": "vehicle",
+    "note": "The general word for a car, bus, truck or motorcycle. \"Motor vehicle\" is the formal name for any road vehicle with an engine."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "motive",
+    "note": "A reason for doing something: the motive for the crime. It begins in the same way, but it has nothing to do with machines."
+   }
+  ],
+  "members": [
+   {
+    "word": "motor",
+    "pos": "noun",
+    "role": "base",
+    "def": "A machine that uses electricity or fuel to make something move or work.",
+    "bn": "মোটর; যন্ত্র চালানোর ইঞ্জিন",
+    "ipa": "/ˈmoʊtər/",
+    "say": "MOH-tur",
+    "ex": {
+     "everyday": "The fan stopped working because its motor had burned out.",
+     "professional": "The technician replaced the motor in the elevator and tested it twice.",
+     "speaking": "My father has a small boat with an electric motor, and we use it for fishing on weekends.",
+     "writing": "Electric motors produce no smoke where they are used, which makes them attractive for crowded cities."
+    },
+    "syn": [
+     "engine"
+    ],
+    "ant": [],
+    "col": [
+     "an electric motor",
+     "start the motor",
+     "the motor runs",
+     "a motor vehicle",
+     "the motor industry",
+     "a powerful motor"
+    ],
+    "grammar": "Countable noun: a motor, two motors. Before another noun it means \"connected with cars and other road vehicles\": a motor vehicle, motor racing, the motor industry, motor insurance.",
+    "mistakes": "For the machine in a gasoline or diesel car, the usual word is engine: \"The car has engine trouble\". Motor is the normal word for electric machines: the motor of a fan, a pump or a washing machine.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "A MOTor gives MOTion: both words come from the Latin word for \"move\".",
+    "formation": "Base word. From Latin motor (a mover), from movere (to move).",
+    "affixes": [],
+    "forms": [
+     "motors"
+    ]
+   },
+   {
+    "word": "motorist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who drives a car.",
+    "bn": "গাড়িচালক; মোটরগাড়ির চালক",
+    "ipa": "/ˈmoʊtərɪst/",
+    "say": "MOH-tur-ist",
+    "ex": {
+     "everyday": "A passing motorist stopped to help us change the flat tire.",
+     "professional": "The insurance company offers lower prices to motorists who have had no accidents for five years.",
+     "speaking": "In my city motorists rarely stop for people who are trying to cross the road, which makes walking stressful.",
+     "writing": "Higher parking charges may persuade some motorists to use public transportation instead."
+    },
+    "syn": [
+     "driver"
+    ],
+    "ant": [
+     "pedestrian"
+    ],
+    "col": [
+     "a passing motorist",
+     "careless motorists",
+     "warn motorists",
+     "motorists and cyclists",
+     "a stranded motorist",
+     "fine a motorist"
+    ],
+    "grammar": "Countable noun for a person: a motorist, motorists. It is mainly used in news reports, on road signs and in formal writing. In conversation people say driver.",
+    "mistakes": "A motorist drives a car, not a motorcycle; a person on a motorcycle is a motorcyclist. And motorist is not used for a job: a person who drives a bus or a taxi for a living is a driver.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "motor + ist: -ist is a person (artist, tourist, cyclist). A motorist is the person behind the wheel of a motor car.",
+    "formation": "motor (noun) + -ist → motorist (noun, a person).",
+    "affixes": [
+     "-ist"
+    ],
+    "forms": [
+     "motorists"
+    ]
+   },
+   {
+    "word": "motorcycle",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A vehicle with two wheels and an engine, which one person rides, sometimes with a passenger behind.",
+    "bn": "মোটরসাইকেল; বাইক",
+    "ipa": "/ˈmoʊtərsaɪkəl/",
+    "say": "MOH-tur-sy-kul",
+    "ex": {
+     "everyday": "My brother rides his motorcycle to college because the bus takes too long.",
+     "professional": "Our delivery staff use motorcycles to reach customers quickly in heavy traffic.",
+     "speaking": "I learned to ride a motorcycle when I was eighteen, and I still enjoy long rides on quiet roads.",
+     "writing": "In many crowded cities the motorcycle has become one of the most affordable forms of private transportation."
+    },
+    "syn": [
+     "motorbike",
+     "bike"
+    ],
+    "ant": [],
+    "col": [
+     "ride a motorcycle",
+     "a motorcycle accident",
+     "a motorcycle helmet",
+     "on a motorcycle",
+     "a motorcycle rider",
+     "a motorcycle taxi"
+    ],
+    "grammar": "Countable noun. You ride a motorcycle, and you travel by motorcycle or on a motorcycle. The rider is a motorcyclist. Motorbike is a common, less formal word, especially in British English.",
+    "mistakes": "Say \"ride a motorcycle\", not \"drive a motorcycle\". We drive cars, buses and trucks; we ride bicycles, motorcycles and horses. Also say \"on a motorcycle\", not \"in a motorcycle\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "motor + cycle: take a cycle, add a motor, and you have a motorcycle.",
+    "formation": "motor (noun) + cycle (noun) → motorcycle (noun). A compound written as one word.",
+    "affixes": [],
+    "forms": [
+     "motorcycles"
+    ]
+   },
+   {
+    "word": "motorized",
+    "alt": [
+     "motorised"
+    ],
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having a motor, and moved or worked by it.",
+    "bn": "মোটরচালিত; ইঞ্জিনচালিত",
+    "ipa": "/ˈmoʊtəraɪzd/",
+    "say": "MOH-tuh-ryzd",
+    "ex": {
+     "everyday": "My grandmother now uses a motorized wheelchair to go to the market by herself.",
+     "professional": "The warehouse has motorized shelves that move at the touch of a button.",
+     "speaking": "In my hometown, motorized rickshaws have almost completely replaced the old pedal ones.",
+     "writing": "Many city planners now want less motorized traffic in town centers and more space for walking and cycling."
+    },
+    "syn": [
+     "powered",
+     "motor-driven"
+    ],
+    "ant": [
+     "manual",
+     "hand-operated"
+    ],
+    "col": [
+     "motorized vehicles",
+     "motorized transport",
+     "a motorized wheelchair",
+     "motorized traffic",
+     "non-motorized transport",
+     "a motorized bicycle"
+    ],
+    "grammar": "Adjective, usually before a noun: motorized vehicles, a motorized wheelchair. The opposite is non-motorized (walking, bicycles). The verb motorize (to fit something with a motor) exists but is much less common than the adjective. British spelling: motorised.",
+    "mistakes": "Do not use motorized for a person. \"I am motorized\" is not natural English for \"I have a car\"; say \"I have my own car\" or \"I drive\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "motor + ized = given a motor. A motorized bicycle is a bicycle that someone has fitted with a motor.",
+    "formation": "motor (noun) + -ize → motorize (verb, to fit with a motor); motorize + -d → motorized (adjective).",
+    "affixes": [
+     "-ize",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "mouth",
+  "base": "mouth",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday"
+  ],
+  "topics": [
+   "healthcare"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "The mouth is the part of the face that you use for eating and speaking. To mouth words is to move your lips as if you were speaking, but without making a sound. A mouthful is the amount of food or drink that you put in your mouth at one time. Mouthwash is a liquid that you move around inside your mouth to keep it clean and fresh.",
+  "usage": {
+   "basic": "She moved her lips to say \"thank you\" to me across the noisy room, but she made no sound.",
+   "improved": "She mouthed \"thank you\" to me across the noisy room.",
+   "target": "mouthed",
+   "why": "As a verb, \"mouth\" says in one word that a person forms words with the lips but makes no sound. The reader sees the picture at once.",
+   "avoid": "Do not use the verb \"mouth\" when a sound is made; then the person says, whispers or shouts something. And in medical or formal writing the adjective for the mouth is usually \"oral\": \"oral hygiene\", \"medicine taken orally\"."
+  },
+  "related": [
+   {
+    "word": "lip",
+    "note": "One of the two soft edges of the mouth. You mouth words by moving your lips."
+   },
+   {
+    "word": "oral",
+    "note": "The formal adjective: connected with the mouth (oral health) or spoken, not written (an oral exam)."
+   },
+   {
+    "word": "bite",
+    "note": "The piece of food that you cut off with your teeth at one time. A bite is usually smaller than a mouthful."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "month",
+    "note": "One of the twelve parts of a year. Only one letter is different (n, not u), so check your spelling: \"next month\", but \"open your mouth\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "mouth",
+    "pos": "noun",
+    "role": "base",
+    "def": "The opening in your face that you use for eating, drinking and speaking.",
+    "bn": "মুখ; মুখগহ্বর",
+    "ipa": "/maʊθ/",
+    "say": "MOWTH",
+    "ex": {
+     "everyday": "Please do not talk with your mouth full.",
+     "professional": "The dentist asked the patient to open her mouth wide and keep still.",
+     "speaking": "When I am nervous, my mouth becomes dry and I find it hard to speak clearly.",
+     "writing": "Many small businesses still depend on word of mouth, since they cannot afford expensive advertising."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "open your mouth",
+     "close your mouth",
+     "a dry mouth",
+     "word of mouth",
+     "with your mouth full",
+     "keep your mouth shut"
+    ],
+    "grammar": "Countable noun: a mouth, two mouths. Use a possessive word with it: open your mouth, he covered his mouth. In the plural the th changes its sound: mouths is said MOWDHZ, with the th of \"this\". Word of mouth means people telling each other about something.",
+    "mistakes": "In Bengali one word (মুখ) can mean both the whole face and the mouth, but in English these are different. Say \"wash your face\", not \"wash your mouth\", and \"a beautiful face\", not \"a beautiful mouth\", when you mean the whole face.",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "Say \"ow\" slowly and feel how your MOUTH opens wide: the sound in the middle of the word shows you its meaning.",
+    "formation": "Base word, from Old English. The same word is also used as a verb.",
+    "affixes": [],
+    "forms": [
+     "mouths"
+    ],
+    "senses": [
+     {
+      "id": "mouth|noun#2",
+      "def": "The place where a river flows into the sea; also the opening of a cave, a bottle or a bag.",
+      "bn": "নদীর মোহনা; (গুহা বা বোতলের) মুখ",
+      "ex": "The port was built at the mouth of the river."
+     }
+    ]
+   },
+   {
+    "word": "mouth",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To move your lips as if you were saying words, but without making any sound.",
+    "bn": "শব্দ না করে ঠোঁট নেড়ে বলা",
+    "ipa": "/maʊð/",
+    "say": "MOWDH",
+    "ex": {
+     "everyday": "My sister mouthed \"help me\" from the other side of the room.",
+     "professional": "During the video call, a colleague mouthed that my microphone was still off.",
+     "speaking": "At my graduation I could not hear my parents, but I saw my mother mouth the words \"well done\".",
+     "writing": "Leaders who only mouth promises of reform soon lose the trust of voters."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "mouth the words",
+     "mouth a reply",
+     "silently mouth",
+     "mouth something to somebody",
+     "mouth empty promises"
+    ],
+    "grammar": "Transitive verb: mouth something (to somebody). She mouthed \"sorry\" to me. As a verb, the final th is soft, like the th in \"this\" (MOWDH), not like the th in \"thin\". A second, more formal use means to say something without believing it or meaning it: to mouth promises.",
+    "mistakes": "Do not pronounce the verb like the noun: the noun ends with the th of \"thin\", the verb with the th of \"this\". And the verb does not mean \"eat\" or \"speak\". \"He mouthed loudly\" makes no sense, because mouthing is silent.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "To mouth is to use only your MOUTH and not your voice: the lips move, but nothing can be heard.",
+    "formation": "mouth (noun) → mouth (verb). The same spelling is used, with no ending added, but the final sound changes from the th of \"thin\" to the th of \"this\".",
+    "affixes": [],
+    "forms": [
+     "mouths",
+     "mouthed",
+     "mouthing"
+    ]
+   },
+   {
+    "word": "mouthful",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The amount of food or drink that you put in your mouth at one time.",
+    "bn": "এক গ্রাস; এক ঢোক",
+    "ipa": "/ˈmaʊθfʊl/",
+    "say": "MOWTH-fuul",
+    "ex": {
+     "everyday": "He took one mouthful of the soup and said it needed more salt.",
+     "professional": "The nurse encouraged the patient to eat a few mouthfuls of rice before taking the tablets.",
+     "speaking": "I was so full after the wedding dinner that I could not eat another mouthful.",
+     "writing": "For families who struggle to afford food, every mouthful matters and very little is wasted."
+    },
+    "syn": [
+     "bite",
+     "gulp"
+    ],
+    "ant": [],
+    "col": [
+     "a mouthful of food",
+     "a mouthful of water",
+     "take a mouthful",
+     "swallow a mouthful",
+     "another mouthful",
+     "a bit of a mouthful"
+    ],
+    "grammar": "Countable noun: a mouthful, two mouthfuls. Pattern: a mouthful of + food or drink. Informally, \"a mouthful\" is also a word or name that is long and hard to say: The full name of the department is a bit of a mouthful.",
+    "mistakes": "Write mouthful with one l, not \"mouthfull\". The same is true of spoonful, handful and cupful. The plural is mouthfuls.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "mouth + ful = a full mouth of something. One spoonful fills the spoon; one mouthful fills the mouth.",
+    "formation": "mouth (noun) + -ful → mouthful (noun, an amount). Here -ful makes a noun for an amount, as in spoonful and handful, and it is spelled with one l.",
+    "affixes": [
+     "-ful"
+    ],
+    "forms": [
+     "mouthfuls"
+    ]
+   },
+   {
+    "word": "mouthwash",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A liquid that you move around inside your mouth and then spit out, to make your mouth clean and your breath fresh.",
+    "bn": "মাউথওয়াশ; কুলকুচি করার তরল",
+    "ipa": "/ˈmaʊθwɑːʃ/",
+    "say": "MOWTH-wahsh",
+    "ex": {
+     "everyday": "I use mouthwash after brushing my teeth at night.",
+     "professional": "The dentist suggested an alcohol-free mouthwash for a week after the treatment.",
+     "speaking": "I always carry a small bottle of mouthwash when I travel, because it makes me feel fresh after a long flight.",
+     "writing": "Products such as mouthwash can support dental care, but they cannot replace regular brushing."
+    },
+    "syn": [
+     "mouth rinse"
+    ],
+    "ant": [],
+    "col": [
+     "use mouthwash",
+     "a bottle of mouthwash",
+     "rinse with mouthwash",
+     "an antibacterial mouthwash",
+     "an alcohol-free mouthwash"
+    ],
+    "grammar": "Usually uncountable: some mouthwash, a bottle of mouthwash. Countable for a type or brand: a mild mouthwash. You rinse your mouth with mouthwash and then spit it out.",
+    "mistakes": "Do not say \"drink mouthwash\"; it is not swallowed. Say \"use mouthwash\" or \"rinse with mouthwash\". It is written as one word, not \"mouth wash\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "mouth + wash: a wash for your mouth, in the same way that a car wash is a wash for your car.",
+    "formation": "mouth (noun) + wash (noun) → mouthwash (noun). A compound written as one word.",
+    "affixes": [],
+    "forms": [
+     "mouthwashes"
+    ]
+   }
+  ]
+ }
+]

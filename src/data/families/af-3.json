@@ -1,0 +1,690 @@
+[
+  {
+    "id": "incident",
+    "base": "incident",
+    "lists": ["oxford3000", "awl", "ielts", "healthcare"],
+    "topics": ["crime", "healthcare", "society", "transportation"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "An incident is one event, usually something bad or unusual. Incidence is how often something bad (such as a disease or crime) happens. Incidental describes something small that happens together with a more important thing. Incidentally means \"by the way\" or \"as a side effect\".",
+    "root": { "form": "in- + cadere", "origin": "Latin (incidere)", "meaning": "to fall upon, to happen" },
+    "usage": {
+      "basic": "The number of people getting diabetes in cities is going up.",
+      "improved": "The incidence of diabetes is rising in cities.",
+      "target": "incidence",
+      "why": "\"Incidence\" means the rate at which new cases appear. It is the exact word used in health and crime reports, and it makes the sentence shorter.",
+      "avoid": "Do not use \"incident\" for a happy or planned event. \"My wedding was a nice incident\" is wrong — say \"a nice event\" or \"occasion\". An incident is usually unpleasant or unexpected."
+    },
+    "related": [
+      { "word": "event", "note": "Anything that happens, especially something important or planned. Neutral; an incident is usually negative." },
+      { "word": "accident", "note": "Something bad that happens by chance and causes damage or injury. It comes from the same Latin root (to fall)." },
+      { "word": "occurrence", "note": "A formal word for something that happens: a common occurrence." }
+    ],
+    "lookalikes": [
+      { "word": "coincidence", "note": "Two things happening at the same time by chance. It contains \"incidence\" but is a separate family (coincide, coincidental)." },
+      { "word": "instance", "note": "An example of something (for instance). Do not mix up \"instances\" and \"incidents\"." },
+      { "word": "accident", "note": "An unplanned harmful event. An accident is nobody's plan; an incident can be done on purpose, such as an attack." }
+    ],
+    "members": [
+      {
+        "word": "incident",
+        "pos": "noun",
+        "role": "base",
+        "def": "Something that happens, especially something unusual, unpleasant or violent.",
+        "bn": "ঘটনা (সাধারণত অপ্রীতিকর)",
+        "ipa": "/ˈɪnsɪdənt/",
+        "say": "IN-sih-dunt",
+        "ex": {
+          "everyday": "There was an incident at the bus stop, and the police were called.",
+          "professional": "All safety incidents must be reported to a supervisor within one hour.",
+          "speaking": "I remember one funny incident from my school days that still makes me laugh.",
+          "writing": "Isolated incidents of violence should not be used to judge an entire community."
+        },
+        "syn": ["event", "episode", "occurrence"],
+        "ant": [],
+        "col": ["serious incident", "isolated incident", "report an incident", "security incident", "without incident", "a minor incident"],
+        "grammar": "Countable noun. Common patterns: an incident involving someone; the incident happened / occurred / took place; pass without incident (= with no problems).",
+        "mistakes": "Say \"an incident happened / occurred\", not \"an incident was happened\". Do not use it for planned events like parties.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Police and news reports use it: \"Officers are investigating the INCIDENT\".",
+        "formation": "From Latin incidere: in- (on) + cadere (to fall) → something that \"falls\" on you.",
+        "affixes": [],
+        "forms": ["incidents"]
+      },
+      {
+        "word": "incidence",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The number of times something bad happens, such as a disease or a crime.",
+        "bn": "ঘটনার হার, প্রকোপ",
+        "ipa": "/ˈɪnsɪdəns/",
+        "say": "IN-sih-duns",
+        "ex": {
+          "everyday": "The incidence of flu is always higher in winter.",
+          "professional": "The clinic recorded a lower incidence of infection after the new cleaning rules.",
+          "speaking": "I have read that the incidence of heart disease is rising in my country.",
+          "writing": "Regions with heavy air pollution show a higher incidence of lung disease."
+        },
+        "syn": ["rate", "frequency", "occurrence"],
+        "ant": [],
+        "col": ["high incidence", "low incidence", "the incidence of", "incidence of disease", "reduce the incidence", "incidence of crime"],
+        "grammar": "Usually singular or uncountable: the incidence OF something. Used with high, low, rising, falling, increased, reduced.",
+        "mistakes": "Incidence is a rate; incidents are separate events. \"Three incidence of theft\" is wrong — say \"three incidents of theft\". They sound almost the same, so check the spelling.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "incidenCE = a Count or ratE; incidenTS = evenTS.",
+        "formation": "incident + -ence → incidence. The ending -ent changes to -ence.",
+        "affixes": ["-ence"],
+        "forms": []
+      },
+      {
+        "word": "incidental",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Happening together with something more important, but small or not planned.",
+        "bn": "আনুষঙ্গিক, গৌণ",
+        "ipa": "/ˌɪnsɪˈdentəl/",
+        "say": "in-sih-DEN-tul",
+        "ex": {
+          "everyday": "The trip was cheap, but incidental costs like snacks and taxis added up.",
+          "professional": "The company will pay for travel, hotels and incidental expenses.",
+          "speaking": "For me, the salary was incidental; I took the job because I love teaching.",
+          "writing": "Better public health is an incidental benefit of policies that reduce car use."
+        },
+        "syn": ["minor", "secondary", "side"],
+        "ant": ["main", "essential", "central"],
+        "col": ["incidental expenses", "incidental costs", "incidental benefit", "incidental to", "incidental music", "purely incidental"],
+        "grammar": "Adjective. Before a noun (incidental expenses) or in the pattern incidental TO something (less important than it).",
+        "mistakes": "It does not mean \"by accident\". For something done by mistake, use \"accidental\". Incidental means \"minor, on the side\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "INCIDENTAL expenses: the small extras that come along with the main bill.",
+        "formation": "incident (noun) + -al (adjective ending) → incidental. Stress moves to -DEN-.",
+        "affixes": ["-al"],
+        "forms": []
+      },
+      {
+        "word": "incidentally",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "Used to add a new, less important point; by the way.",
+        "bn": "প্রসঙ্গত, প্রসঙ্গক্রমে",
+        "ipa": "/ˌɪnsɪˈdentəli/",
+        "say": "in-sih-DEN-tuh-lee",
+        "ex": {
+          "everyday": "Incidentally, did you know that Rina is moving to Canada?",
+          "professional": "Incidentally, the client has asked to move the meeting to Thursday.",
+          "speaking": "My best friend, who incidentally lives next door, taught me how to ride a bike.",
+          "writing": "The scheme was designed to cut costs and only incidentally improved staff morale."
+        },
+        "syn": ["by the way", "in passing"],
+        "ant": [],
+        "col": ["incidentally mention", "only incidentally", "quite incidentally"],
+        "grammar": "Adverb. Usually at the start of a sentence with a comma, to change the subject a little. In formal writing it can also mean \"as a side effect\": only incidentally.",
+        "mistakes": "Spelling: incidentally (incidental + ly), not \"incidently\". Do not use it to open a main argument in an essay; it introduces side points.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "INCIDENTALLY = a more formal \"by the way\".",
+        "formation": "incidental (adjective) + -ly → incidentally (adverb).",
+        "affixes": ["-al", "-ly"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "limit",
+    "base": "limit",
+    "lists": ["oxford3000", "ielts", "essential", "business"],
+    "topics": ["government", "environment", "transportation", "economy"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "A limit (noun) is the highest or lowest point that is allowed or possible. To limit (verb) is to keep something below that point. A limitation is a rule or a weakness that stops something from being better. Limited describes something small in amount. Unlimited describes something with no fixed limit. Limitless describes something so great that it seems to have no end.",
+    "root": { "form": "limes / limitis", "origin": "Latin", "meaning": "a border, a boundary line" },
+    "usage": {
+      "basic": "The study is not perfect because it only looked at a few people.",
+      "improved": "One limitation of the study is its small number of participants.",
+      "target": "limitation",
+      "why": "\"Limitation\" is the standard academic word for a weak point that reduces how useful something is. It sounds fair and exact, not just negative.",
+      "avoid": "Do not use \"limited\" to mean \"only\" before a number. \"I have limited two days\" is wrong — say \"I have only two days\" or \"My time is limited\"."
+    },
+    "related": [
+      { "word": "restrict", "note": "To control something by rules so it stays small. Stronger and more official than limit." },
+      { "word": "boundary", "note": "A line that marks the edge of an area, or a limit on behavior." },
+      { "word": "constraint", "note": "A formal word for something that limits what you can do: budget constraints." }
+    ],
+    "lookalikes": [
+      { "word": "eliminate", "note": "To remove something completely. It contains \"limi\" but has nothing to do with limits in modern use." },
+      { "word": "preliminary", "note": "Coming before the main part. A separate word; do not connect it with limit." }
+    ],
+    "members": [
+      {
+        "word": "limit",
+        "pos": "noun",
+        "role": "base",
+        "def": "The greatest or smallest amount or level that is allowed or possible.",
+        "bn": "সীমা",
+        "ipa": "/ˈlɪmɪt/",
+        "say": "LIM-it",
+        "ex": {
+          "everyday": "The speed limit on this road is 60 kilometers an hour.",
+          "professional": "Please keep your presentation within the time limit of ten minutes.",
+          "speaking": "I set a limit of one hour a day for social media.",
+          "writing": "Governments should set strict limits on the amount of plastic that companies produce."
+        },
+        "syn": ["maximum", "boundary", "ceiling"],
+        "ant": [],
+        "col": ["speed limit", "time limit", "age limit", "set a limit", "within limits", "exceed the limit", "upper limit"],
+        "grammar": "Countable noun. Patterns: a limit ON something (a limit on spending); a limit TO something (There is a limit to my patience); within / over / above the limit.",
+        "mistakes": "Say \"a limit on the number of visitors\", not \"a limit of the number\". Say \"exceed the limit\", not \"cross over the limit\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "SPEED LIMIT signs: the number on the sign is the line you must not cross.",
+        "formation": "From Latin limes (a border between fields).",
+        "affixes": [],
+        "forms": ["limits"]
+      },
+      {
+        "word": "limit",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To stop something from growing beyond a certain amount or level.",
+        "bn": "সীমিত করা, সীমাবদ্ধ রাখা",
+        "ipa": "/ˈlɪmɪt/",
+        "say": "LIM-it",
+        "ex": {
+          "everyday": "My doctor told me to limit the amount of sugar I eat.",
+          "professional": "We have limited each team to two new hires this year.",
+          "speaking": "I try to limit myself to one cup of coffee a day.",
+          "writing": "Cities could limit the number of private cars in central areas to reduce pollution."
+        },
+        "syn": ["restrict", "control", "cap"],
+        "ant": ["extend", "expand"],
+        "col": ["limit the number of", "limit the damage", "limit access", "limit yourself to", "be limited to", "severely limit"],
+        "grammar": "Transitive: limit something; limit something / someone TO an amount; passive: be limited TO (Places are limited to 30).",
+        "mistakes": "Say \"limit yourself to two hours\", not \"limit yourself for two hours\" or \"limit yourself in two hours\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "To LIMIT is to draw a line and say \"no more than this\".",
+        "formation": "The noun limit used as a verb, with no change.",
+        "affixes": [],
+        "forms": ["limits", "limited", "limiting"]
+      },
+      {
+        "word": "limitation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A rule or weakness that stops something from being bigger, better or freer.",
+        "bn": "সীমাবদ্ধতা",
+        "ipa": "/ˌlɪmɪˈteɪʃən/",
+        "say": "lim-ih-TAY-shun",
+        "ex": {
+          "everyday": "I enjoy playing football, but I know my limitations.",
+          "professional": "The software is useful, but it has some limitations with large files.",
+          "speaking": "One limitation of living in a small town is the lack of good jobs.",
+          "writing": "Despite its limitations, online learning gives millions of people access to education."
+        },
+        "syn": ["restriction", "weakness", "shortcoming"],
+        "ant": ["strength", "advantage"],
+        "col": ["have limitations", "know your limitations", "a major limitation", "limitations of the study", "despite its limitations", "impose limitations on"],
+        "grammar": "Countable (the limitations of a method) or uncountable (the limitation of nuclear weapons). Patterns: limitations OF something; limitations ON something (rules).",
+        "mistakes": "A limit is a line (the speed limit); a limitation is a weak point or restriction (the limitations of the plan). Not \"the speed limitation\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Every research paper has a section called LIMITATIONS — its honest list of weak points.",
+        "formation": "limit (verb) + -ation (noun ending) → limitation.",
+        "affixes": ["-ation"],
+        "forms": ["limitations"]
+      },
+      {
+        "word": "limited",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Not very great in amount, number or range.",
+        "bn": "সীমিত",
+        "ipa": "/ˈlɪmɪtɪd/",
+        "say": "LIM-ih-tid",
+        "ex": {
+          "everyday": "Hurry up — there are only a limited number of tickets left.",
+          "professional": "We have a limited budget for marketing this quarter.",
+          "speaking": "My free time is quite limited because I work six days a week.",
+          "writing": "People in rural areas often have limited access to health care."
+        },
+        "syn": ["restricted", "small", "narrow"],
+        "ant": ["unlimited", "limitless", "wide"],
+        "col": ["limited number", "limited access", "limited resources", "limited time", "limited budget", "very limited"],
+        "grammar": "Adjective. Before a noun (limited resources) or after be (Space is limited). Pattern: limited TO something (The offer is limited to new customers).",
+        "mistakes": "Do not say \"limit resources\" when you mean the adjective. Say \"limited resources\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "\"LIMITED edition\" — only a small number are made.",
+        "formation": "limit (verb) + -ed → limited (adjective).",
+        "affixes": ["-ed"],
+        "forms": []
+      },
+      {
+        "word": "unlimited",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "As much or as many as you want; without a fixed limit.",
+        "bn": "সীমাহীন, অসীমিত",
+        "ipa": "/ʌnˈlɪmɪtɪd/",
+        "say": "un-LIM-ih-tid",
+        "ex": {
+          "everyday": "My phone plan includes unlimited calls and messages.",
+          "professional": "Premium members get unlimited access to all our online courses.",
+          "speaking": "If I had unlimited money, I would travel around the world for a year.",
+          "writing": "No country has unlimited resources, so governments must set clear priorities."
+        },
+        "syn": ["unrestricted", "limitless", "endless"],
+        "ant": ["limited", "restricted"],
+        "col": ["unlimited access", "unlimited data", "unlimited resources", "unlimited power", "unlimited supply"],
+        "grammar": "Adjective. Mostly before a noun (unlimited access); also after be (The possibilities are unlimited).",
+        "mistakes": "The opposite of limited is \"unlimited\", not \"inlimited\" or \"dislimited\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Phone adverts shout it: UNLIMITED data, UNLIMITED calls.",
+        "formation": "un- (not) + limited → unlimited.",
+        "affixes": ["un-", "-ed"],
+        "forms": []
+      },
+      {
+        "word": "limitless",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "So great that it seems to have no end.",
+        "bn": "অসীম, অফুরন্ত",
+        "ipa": "/ˈlɪmɪtləs/",
+        "say": "LIM-it-lus",
+        "ex": {
+          "everyday": "Children seem to have limitless energy in the evening.",
+          "professional": "The internet offers almost limitless opportunities for small businesses.",
+          "speaking": "My niece has limitless curiosity; she asks questions all day long.",
+          "writing": "The earth's natural resources are not limitless and must be used with care."
+        },
+        "syn": ["endless", "boundless", "infinite"],
+        "ant": ["limited", "finite"],
+        "col": ["limitless possibilities", "limitless energy", "limitless potential", "almost limitless", "limitless opportunities"],
+        "grammar": "Adjective. Used with abstract nouns: possibilities, potential, energy, patience. More emotional than unlimited.",
+        "mistakes": "For services and offers use \"unlimited\" (unlimited data), not \"limitless data\". Limitless is for ideas and qualities.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "limit + less = without a limit. Unlimited is for contracts; LIMITLESS is for dreams.",
+        "formation": "limit (noun) + -less (without) → limitless.",
+        "affixes": ["-less"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "mystery",
+    "base": "mystery",
+    "lists": ["oxford3000", "ielts", "everyday"],
+    "topics": ["culture", "science", "crime"],
+    "level": "B1",
+    "priority": 2,
+    "relation": "A mystery is something that people cannot explain or understand. Mysterious describes a thing or person that is strange and hard to explain. Mysteriously describes how something happens: in a strange way that nobody can explain.",
+    "root": { "form": "mysterion", "origin": "Greek, through Latin", "meaning": "a secret thing or ceremony" },
+    "usage": {
+      "basic": "Nobody knows why the ship went missing and nobody can explain it.",
+      "improved": "The ship disappeared in mysterious circumstances.",
+      "target": "mysterious",
+      "why": "\"Mysterious\" tells the reader in one word that there is no explanation. \"In mysterious circumstances\" is a natural, fixed phrase.",
+      "avoid": "Do not call something a \"mystery\" when it is just difficult. \"Math is a mystery\" is fine as a joke, but in an essay say \"Math is difficult for many students\"."
+    },
+    "related": [
+      { "word": "puzzle", "note": "Something that is hard to understand, or a game you solve. Lighter than mystery." },
+      { "word": "secret", "note": "Something that some people know but hide. A mystery is something nobody can explain." },
+      { "word": "enigma", "note": "A formal word for a person or thing that is very hard to understand." }
+    ],
+    "lookalikes": [
+      { "word": "misery", "note": "Great unhappiness or suffering. Similar sound, completely different meaning." },
+      { "word": "mastery", "note": "Complete skill or control. One vowel is different: mAstery (skill) vs mYstery (unknown thing)." }
+    ],
+    "members": [
+      {
+        "word": "mystery",
+        "pos": "noun",
+        "role": "base",
+        "def": "Something that is strange or unknown and has not been explained.",
+        "bn": "রহস্য",
+        "ipa": "/ˈmɪstəri/",
+        "say": "MIS-tuh-ree",
+        "ex": {
+          "everyday": "It is a mystery to me how he finishes his work so fast.",
+          "professional": "The cause of the system failure remains a mystery.",
+          "speaking": "I love reading mystery novels, especially on long train journeys.",
+          "writing": "How the human brain stores memories is still largely a mystery to science."
+        },
+        "syn": ["puzzle", "riddle", "enigma"],
+        "ant": [],
+        "col": ["remain a mystery", "solve a mystery", "a complete mystery", "mystery novel", "the mystery of", "a mystery to me"],
+        "grammar": "Countable or uncountable. Patterns: a mystery TO someone; the mystery OF something; it is a mystery why / how ... Before a noun it means \"unknown\": a mystery guest.",
+        "mistakes": "Say \"solve a mystery\", not \"answer a mystery\". Spelling: mYstery, not \"mistery\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "MYstery — \"MY, what happened here?\" — nobody knows the answer.",
+        "formation": "From Greek mysterion (a secret ceremony), through Latin mysterium.",
+        "affixes": [],
+        "forms": ["mysteries"]
+      },
+      {
+        "word": "mysterious",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Strange and difficult to explain or understand.",
+        "bn": "রহস্যময়",
+        "ipa": "/mɪˈstɪriəs/",
+        "say": "mis-TEER-ee-us",
+        "ex": {
+          "everyday": "I got a mysterious phone call from an unknown number last night.",
+          "professional": "A mysterious error keeps appearing whenever we update the database.",
+          "speaking": "There is an old, mysterious house near my school that nobody ever enters.",
+          "writing": "Many illnesses that once seemed mysterious can now be explained by modern science."
+        },
+        "syn": ["strange", "puzzling", "unexplained"],
+        "ant": ["clear", "obvious", "ordinary"],
+        "col": ["mysterious circumstances", "mysterious disappearance", "mysterious illness", "mysterious stranger", "mysterious about"],
+        "grammar": "Adjective. Before a noun or after be. Pattern: be mysterious ABOUT something (= refuse to give details).",
+        "mistakes": "The stress moves: MIS-tuh-ree but mis-TEER-ee-us. Spelling: mystery → mysterious (y changes to i).",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "mystery + ous = full of mystery. Y becomes I: mysterIous.",
+        "formation": "mystery (noun) + -ous → mysterious. The y changes to i.",
+        "affixes": ["-ous"],
+        "forms": []
+      },
+      {
+        "word": "mysteriously",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a strange way that is hard to explain.",
+        "bn": "রহস্যজনকভাবে",
+        "ipa": "/mɪˈstɪriəsli/",
+        "say": "mis-TEER-ee-us-lee",
+        "ex": {
+          "everyday": "My keys mysteriously disappeared from the kitchen table.",
+          "professional": "Several files mysteriously vanished from the shared folder overnight.",
+          "speaking": "My headache mysteriously went away as soon as the exam was over.",
+          "writing": "Large sums of public money have mysteriously vanished from the project's accounts."
+        },
+        "syn": ["strangely", "inexplicably", "oddly"],
+        "ant": [],
+        "col": ["mysteriously disappear", "mysteriously vanish", "die mysteriously", "smile mysteriously", "mysteriously appear"],
+        "grammar": "Adverb. Before or after the verb: mysteriously disappeared / disappeared mysteriously.",
+        "mistakes": "Do not drop the i: mysteriously, not \"mysterously\".",
+        "cefr": "B2",
+        "freq": "low",
+        "memory": "Socks MYSTERIOUSLY disappear in the washing machine — nobody knows how.",
+        "formation": "mysterious (adjective) + -ly → mysteriously (adverb).",
+        "affixes": ["-ous", "-ly"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "option",
+    "base": "option",
+    "lists": ["oxford3000", "awl", "ielts", "essential", "business"],
+    "topics": ["education", "employment", "transportation", "economy"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "An option is one of the things you can choose. Optional describes something you may do or have if you want, but do not have to. To opt is to make a choice, usually followed by for, to, in or out.",
+    "root": { "form": "optare", "origin": "Latin", "meaning": "to choose, to wish" },
+    "usage": {
+      "basic": "Many young workers decide they would rather have flexible hours than more money.",
+      "improved": "Many young workers opt for flexible hours rather than more money.",
+      "target": "opt",
+      "why": "\"Opt for\" shows a choice between clear alternatives in just two words. It is more precise and more formal than \"decide they would rather have\".",
+      "avoid": "Do not use \"opt\" alone with an object. \"I opted the blue one\" is wrong — say \"I opted for the blue one\" or simply \"I chose the blue one\" in casual talk."
+    },
+    "related": [
+      { "word": "choice", "note": "The act of choosing, or the thing chosen. Option = one of the things available; choice = your decision." },
+      { "word": "alternative", "note": "A different thing you can choose instead of another." },
+      { "word": "compulsory", "note": "The opposite of optional: something you must do because of a rule." }
+    ],
+    "lookalikes": [
+      { "word": "adopt", "note": "To take a child legally, or to start using a new idea. It ends in -opt and shares the root, but it is a different family." },
+      { "word": "optimal", "note": "The best possible. It starts with opt- but belongs to the family of optimum and optimize." },
+      { "word": "optical", "note": "Connected with eyes or light. Not related to choosing." }
+    ],
+    "members": [
+      {
+        "word": "option",
+        "pos": "noun",
+        "role": "base",
+        "def": "One thing that you can choose from a set of possibilities.",
+        "bn": "বিকল্প",
+        "ipa": "/ˈɑːpʃən/",
+        "say": "OP-shun",
+        "ex": {
+          "everyday": "We have two options: take the bus or walk.",
+          "professional": "The cheapest option is not always the best one for the client.",
+          "speaking": "Studying abroad was not an option for me because it was too expensive.",
+          "writing": "For many low-income families, private education is simply not an option."
+        },
+        "syn": ["choice", "alternative", "possibility"],
+        "ant": ["obligation", "necessity"],
+        "col": ["have no option", "the best option", "consider your options", "keep your options open", "a viable option", "the only option"],
+        "grammar": "Countable noun. Patterns: the option OF doing something; the option TO do something; have no option BUT TO + verb.",
+        "mistakes": "Say \"I had no option but to leave\", not \"I had no option than leaving\". Do not say \"choose an option between\"; say \"choose between the options\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "A menu on your phone shows OPTIONS — things you can pick.",
+        "formation": "opt (verb) + -ion (noun ending) → option.",
+        "affixes": ["-ion"],
+        "forms": ["options"]
+      },
+      {
+        "word": "optional",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Possible to choose or do, but not necessary.",
+        "bn": "ঐচ্ছিক",
+        "ipa": "/ˈɑːpʃənəl/",
+        "say": "OP-shuh-nul",
+        "ex": {
+          "everyday": "Cheese on the burger is optional and costs a little extra.",
+          "professional": "Attendance at Friday's training session is optional.",
+          "speaking": "At my school, music was optional, so I took art instead.",
+          "writing": "Some people argue that learning a foreign language should not be optional at school."
+        },
+        "syn": ["voluntary", "elective", "non-compulsory"],
+        "ant": ["compulsory", "mandatory", "required"],
+        "col": ["optional subject", "optional extra", "optional course", "purely optional", "make something optional"],
+        "grammar": "Adjective. Before a noun (an optional course) or after be (The tour is optional).",
+        "mistakes": "Optional does not mean \"extra\" or \"additional\". It means you are free to say no.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Forms mark some boxes \"(OPTIONAL)\" — you may leave them empty.",
+        "formation": "option (noun) + -al (adjective ending) → optional.",
+        "affixes": ["-ion", "-al"],
+        "forms": []
+      },
+      {
+        "word": "opt",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To choose one thing or action instead of others.",
+        "bn": "বেছে নেওয়া",
+        "ipa": "/ɑːpt/",
+        "say": "OPT",
+        "ex": {
+          "everyday": "We opted for pizza because nobody wanted to cook.",
+          "professional": "Employees can opt out of the pension plan at any time.",
+          "speaking": "I opted to study engineering because I have always liked machines.",
+          "writing": "A growing number of couples are opting to have children later in life."
+        },
+        "syn": ["choose", "decide on", "select"],
+        "ant": ["reject"],
+        "col": ["opt for", "opt to do", "opt out of", "opt in", "opt instead for"],
+        "grammar": "Intransitive verb, always with a small word after it: opt FOR + noun; opt TO + verb; opt IN / opt OUT (of a system).",
+        "mistakes": "Do not say \"opt the cheaper plan\". Say \"opt for the cheaper plan\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Emails say \"Click here to OPT OUT\" — you choose to leave the list.",
+        "formation": "From French opter, from Latin optare (to choose). It is the short root inside option.",
+        "affixes": [],
+        "forms": ["opts", "opted", "opting"]
+      }
+    ]
+  },
+  {
+    "id": "order",
+    "base": "order",
+    "lists": ["oxford3000", "ielts", "essential", "everyday", "business"],
+    "topics": ["government", "crime", "society", "healthcare"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Order (noun) is the way things are arranged, a calm and controlled situation, an instruction, or a request for goods. To order (verb) is to tell someone to do something or to ask for goods or food. Orderly describes something neat and well organized. Disorder is the opposite of order: confusion, or an illness of the body or mind. Disorderly describes behavior or things that are messy and out of control.",
+    "root": { "form": "ordo / ordinis", "origin": "Latin", "meaning": "a row, a line, an arrangement" },
+    "usage": {
+      "basic": "The crowd left the stadium in a calm and organized way.",
+      "improved": "The crowd left the stadium in an orderly manner.",
+      "target": "orderly",
+      "why": "\"Orderly\" packs \"calm and organized\" into one word, and \"in an orderly manner\" is a natural formal phrase.",
+      "avoid": "Do not use \"order\" (verb) for polite requests between equals. \"I ordered my friend to help me\" sounds like you are a boss or a soldier. Say \"I asked my friend to help me\"."
+    },
+    "related": [
+      { "word": "command", "note": "A strong order from someone with power, especially in the army." },
+      { "word": "arrange", "note": "To put things in a particular order or position." },
+      { "word": "chaos", "note": "Complete disorder and confusion. Stronger than disorder." }
+    ],
+    "lookalikes": [
+      { "word": "ordinary", "note": "Normal, not special. It comes from the same Latin root but is a separate word family today." },
+      { "word": "border", "note": "The line between two countries. It only looks similar." }
+    ],
+    "members": [
+      {
+        "word": "order",
+        "pos": "noun",
+        "role": "base",
+        "def": "The way things are arranged; a calm, controlled situation; an instruction; or a request for goods or food.",
+        "bn": "ক্রম; শৃঙ্খলা; আদেশ; ফরমাশ",
+        "ipa": "/ˈɔːrdər/",
+        "say": "OR-der",
+        "ex": {
+          "everyday": "The names on the list are in alphabetical order.",
+          "professional": "We received a large order from a new client this morning.",
+          "speaking": "I like to keep my desk in order because it helps me concentrate.",
+          "writing": "The police play an essential role in maintaining law and order."
+        },
+        "syn": ["arrangement", "sequence", "instruction"],
+        "ant": ["disorder", "chaos"],
+        "col": ["in order", "law and order", "place an order", "in alphabetical order", "out of order", "in order to", "maintain order"],
+        "grammar": "Uncountable for arrangement and calm (in order, restore order); countable for instructions and requests (give an order, place an order FOR something). Linking phrase: in order to + verb = with the purpose of.",
+        "mistakes": "Say \"in order to improve\", not \"in order to improving\" or \"in order for improve\". \"Out of order\" means a machine is not working.",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "One word, four pictures: a neat row, a quiet street, a boss's command, a waiter's notepad.",
+        "formation": "From Latin ordo (a row, a line), through Old French ordre.",
+        "affixes": [],
+        "forms": ["orders"]
+      },
+      {
+        "word": "order",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To ask for food or goods; to tell someone that they must do something.",
+        "bn": "ফরমাশ দেওয়া, অর্ডার করা; আদেশ দেওয়া",
+        "ipa": "/ˈɔːrdər/",
+        "say": "OR-der",
+        "ex": {
+          "everyday": "I ordered a pizza, but it arrived cold.",
+          "professional": "We need to order more printer paper before the end of the week.",
+          "speaking": "I usually order clothes online because it saves me a lot of time.",
+          "writing": "The court ordered the company to pay for the damage to the river."
+        },
+        "syn": ["request", "command", "instruct"],
+        "ant": [],
+        "col": ["order food", "order online", "order someone to do", "order a taxi", "order an investigation"],
+        "grammar": "Transitive: order something (FROM a shop); order someone TO + verb; order THAT + clause (formal).",
+        "mistakes": "Do not say \"order for a pizza\" — the verb takes no preposition: \"order a pizza\". (But the noun does: \"an order for a pizza\".)",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "A waiter asks: \"Are you ready to ORDER?\"",
+        "formation": "The noun order used as a verb, with no change.",
+        "affixes": [],
+        "forms": ["orders", "ordered", "ordering"]
+      },
+      {
+        "word": "orderly",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Neat, well arranged, or behaving in a calm and controlled way.",
+        "bn": "সুশৃঙ্খল, গোছানো",
+        "ipa": "/ˈɔːrdərli/",
+        "say": "OR-der-lee",
+        "ex": {
+          "everyday": "Please form an orderly line at the entrance.",
+          "professional": "She keeps an orderly record of every payment the firm receives.",
+          "speaking": "I am quite an orderly person, so I plan my week every Sunday.",
+          "writing": "Clear rules allow a large city to function in an orderly way."
+        },
+        "syn": ["organized", "tidy", "well-behaved"],
+        "ant": ["disorderly", "chaotic", "messy"],
+        "col": ["in an orderly manner", "orderly line", "orderly fashion", "orderly way", "neat and orderly"],
+        "grammar": "Adjective, even though it ends in -ly. There is no adverb form in common use; say \"in an orderly way / manner / fashion\".",
+        "mistakes": "Do not use it as an adverb. Not \"They left orderly\" — say \"They left in an orderly way\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Like friendly and lovely, ORDERLY is an adjective that ends in -ly.",
+        "formation": "order (noun) + -ly (here an adjective ending, as in friendly) → orderly.",
+        "affixes": ["-ly"],
+        "forms": []
+      },
+      {
+        "word": "disorder",
+        "pos": "noun",
+        "role": "negative",
+        "def": "A state of confusion or lack of control; an illness of the body or mind.",
+        "bn": "বিশৃঙ্খলা; শারীরিক বা মানসিক ব্যাধি",
+        "ipa": "/dɪsˈɔːrdər/",
+        "say": "dis-OR-der",
+        "ex": {
+          "everyday": "After the party, the whole house was in disorder.",
+          "professional": "The clinic treats patients with sleep and eating disorders.",
+          "speaking": "A friend of mine has a sleep disorder, so he often feels tired during the day.",
+          "writing": "Anxiety disorders are becoming more common among university students."
+        },
+        "syn": ["chaos", "confusion", "illness"],
+        "ant": ["order", "calm"],
+        "col": ["eating disorder", "mental disorder", "public disorder", "in disorder", "sleep disorder", "anxiety disorder"],
+        "grammar": "Uncountable for confusion or violence in public (public disorder, in disorder); countable for an illness (a rare blood disorder).",
+        "mistakes": "For a medical problem say \"a disorder\", with an article: \"He has an eating disorder\", not \"He has eating disorder\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "dis- + order = order taken away: a messy room, a street riot, or a body that is not working in the normal way.",
+        "formation": "dis- (opposite) + order → disorder.",
+        "affixes": ["dis-"],
+        "forms": ["disorders"]
+      },
+      {
+        "word": "disorderly",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Messy, or behaving in a noisy and uncontrolled way in public.",
+        "bn": "বিশৃঙ্খল, উচ্ছৃঙ্খল",
+        "ipa": "/dɪsˈɔːrdərli/",
+        "say": "dis-OR-der-lee",
+        "ex": {
+          "everyday": "His papers were lying in a disorderly pile on the floor.",
+          "professional": "Security staff are trained to deal with disorderly customers calmly.",
+          "speaking": "The queue at the station was so disorderly that I nearly missed my train.",
+          "writing": "Heavy fines may discourage disorderly behavior at large sporting events."
+        },
+        "syn": ["unruly", "chaotic", "untidy"],
+        "ant": ["orderly", "well-behaved", "tidy"],
+        "col": ["disorderly behavior", "disorderly conduct", "disorderly crowd", "drunk and disorderly", "disorderly queue"],
+        "grammar": "Formal adjective, mostly before a noun. Common in legal and police language: disorderly conduct.",
+        "mistakes": "For a messy bedroom, \"untidy\" or \"messy\" is more natural. Disorderly is mostly for crowds, behavior and formal reports.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "Police reports use the pair \"drunk and DISORDERLY\".",
+        "formation": "dis- (opposite) + orderly → disorderly.",
+        "affixes": ["dis-", "-ly"],
+        "forms": []
+      }
+    ]
+  }
+]

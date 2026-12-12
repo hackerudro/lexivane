@@ -1,0 +1,972 @@
+[
+ {
+  "id": "propel",
+  "base": "propel",
+  "lists": [
+   "ielts",
+   "technology"
+  ],
+  "topics": [
+   "technology",
+   "transportation",
+   "science"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Propel is the action: to push or drive something forward with force. A propeller is the set of turning blades that pushes a ship or an aircraft forward. Propulsion is the force, or the system, that drives a vehicle forward.",
+  "root": {
+   "form": "pro- + pellere",
+   "origin": "Latin",
+   "meaning": "forward + to drive or push: to drive forward"
+  },
+  "usage": {
+   "basic": "The surprise win pushed the small team into the national news.",
+   "improved": "The surprise win propelled the small team into the national news.",
+   "target": "propelled",
+   "why": "\"Propel\" means to drive something forward with real force, so the reader feels the speed and energy of the change. \"Push\" is weaker and more general.",
+   "avoid": "Do not use \"propel\" for a small, ordinary push with your hand. \"I propelled the door open\" sounds strange; say \"I pushed the door open\"."
+  },
+  "related": [
+   {
+    "word": "drive",
+    "note": "The everyday verb for making something move or making something happen. Propel is stronger and more formal."
+   },
+   {
+    "word": "thrust",
+    "note": "As a noun, the pushing force that an engine produces. As a verb, to push something suddenly and hard."
+   },
+   {
+    "word": "boost",
+    "note": "To help something increase or improve. A boost adds to movement that already exists; propel gives the main forward force."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "repel",
+    "note": "To push something away or keep it away (a spray that repels insects). Propel pushes forward; repel pushes back."
+   },
+   {
+    "word": "compel",
+    "note": "To force a person to do something. It is about pressure on people, not about movement."
+   },
+   {
+    "word": "expel",
+    "note": "To force someone to leave a school, a club or a country, or to push air or liquid out."
+   }
+  ],
+  "members": [
+   {
+    "word": "propel",
+    "pos": "verb",
+    "role": "base",
+    "def": "To push or drive something forward, often with a lot of force.",
+    "bn": "সামনের দিকে চালিত করা; ঠেলে এগিয়ে নেওয়া",
+    "ipa": "/prəˈpel/",
+    "say": "pruh-PEL",
+    "ex": {
+     "everyday": "The children used a long pole to propel the little boat across the pond.",
+     "professional": "Strong online sales propelled the company to its best year so far.",
+     "speaking": "I think it was my mother's encouragement that propelled me to apply for the scholarship.",
+     "writing": "Investment in education can propel a poor region toward long-term economic growth."
+    },
+    "syn": [
+     "drive",
+     "push",
+     "power"
+    ],
+    "ant": [
+     "hold back",
+     "slow"
+    ],
+    "col": [
+     "propel something forward",
+     "propelled by an engine",
+     "propel someone to victory",
+     "propel someone to fame",
+     "propel growth"
+    ],
+    "grammar": "Transitive verb: propel something or someone + a direction (forward, into, to, toward). Very common in the passive: a boat propelled by the wind. The l is doubled before -ed and -ing: propelled, propelling.",
+    "mistakes": "Spelling: write \"propelled\" and \"propelling\" with double l, not \"propeled\" or \"propeling\". The stress is on the second syllable: pro-PEL.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "PRO means forward and PEL means push (an exPELled student is pushed out). So proPEL = push forward.",
+    "formation": "From Latin propellere: pro- (forward) + pellere (to drive). It is the base word of the family.",
+    "affixes": [
+     "pro-"
+    ],
+    "forms": [
+     "propels",
+     "propelled",
+     "propelling"
+    ]
+   },
+   {
+    "word": "propeller",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A set of blades that turn very fast to push a ship or an aircraft forward.",
+    "bn": "প্রপেলার; (জাহাজ বা বিমানের) ঘূর্ণায়মান পাখা",
+    "ipa": "/prəˈpelər/",
+    "say": "pruh-PEL-er",
+    "ex": {
+     "everyday": "A plastic bag got caught in the boat's propeller, and the engine stopped.",
+     "professional": "The engineer checked each propeller blade for cracks before the flight.",
+     "speaking": "On my first flight I sat next to the wing, so I could watch the propeller spinning the whole way.",
+     "writing": "Early aircraft relied on a propeller driven by a piston engine, whereas most modern airliners use jet engines."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "propeller blade",
+     "propeller shaft",
+     "propeller aircraft",
+     "a ship's propeller",
+     "a spinning propeller"
+    ],
+    "grammar": "Countable noun: a propeller, two propellers. People who work with boats and planes often shorten it to \"prop\".",
+    "mistakes": "The large turning blades on top of a helicopter are normally called the rotor or rotor blades, not a propeller. Spelling: double l and -er at the end, propeller.",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "A propellER is the thing that propELs, just as a cookER is the thing that cooks.",
+    "formation": "propel (verb) + -er → propeller (noun, the thing that propels). The l is doubled.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "propellers"
+    ]
+   },
+   {
+    "word": "propulsion",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The force that drives a vehicle forward, or the system that produces this force.",
+    "bn": "চালনাশক্তি; সামনে ঠেলে নেওয়ার বল; প্রচালন",
+    "ipa": "/prəˈpʌlʃən/",
+    "say": "pruh-PUL-shun",
+    "ex": {
+     "everyday": "My nephew explained that a squid uses a kind of jet propulsion to shoot through the water.",
+     "professional": "The shipyard is testing an electric propulsion system for its new ferries.",
+     "speaking": "I'm not an engineer, but I find rocket propulsion fascinating, so I watch a lot of videos about it.",
+     "writing": "Cleaner forms of propulsion, such as electric motors, could reduce the pollution caused by road transport."
+    },
+    "syn": [
+     "thrust",
+     "drive",
+     "driving force"
+    ],
+    "ant": [],
+    "col": [
+     "jet propulsion",
+     "propulsion system",
+     "electric propulsion",
+     "rocket propulsion",
+     "a means of propulsion"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". It is mostly a technical word, often after another noun or adjective: jet propulsion, electric propulsion.",
+    "mistakes": "The vowel changes from e to u: propel → propulsion. Do not write \"propelsion\" or \"propellation\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "propULsion has PUL in the middle, like a strong PUSH. It is the push that moves a rocket, a ship or a car.",
+    "formation": "propel (verb) → propulsion (noun). The noun is built on the Latin form propuls- with the ending -ion, so the spelling changes from -pel to -puls-.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "province",
+  "base": "province",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "government",
+   "politics",
+   "society",
+   "culture"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A province is one of the large areas that some countries are divided into, each with its own local government. Provincial is the adjective: belonging to a province or to the areas outside the capital, and also (as a criticism) narrow and old-fashioned in outlook. Provincialism is the noun for that narrow outlook.",
+  "root": {
+   "form": "provincia",
+   "origin": "Latin",
+   "meaning": "a territory outside Italy that was governed by Rome"
+  },
+  "usage": {
+   "basic": "The plan gives more power to the governments of the country's large regions.",
+   "improved": "The plan gives more power to the provincial governments.",
+   "target": "provincial",
+   "why": "\"Provincial government\" is the exact name for the government of a province. It is shorter and clearer than a long description.",
+   "avoid": "Be careful when you use \"provincial\" about a person or their taste. There it means narrow-minded and unsophisticated, and it is a criticism. Also use the name that the country itself uses: many countries have states, divisions or districts, not provinces."
+  },
+  "related": [
+   {
+    "word": "region",
+    "note": "A large area of a country or of the world. It is a general word and does not need to have its own government."
+   },
+   {
+    "word": "state",
+    "note": "The name some countries use for their main parts. Whether a country has states or provinces depends only on its own system."
+   },
+   {
+    "word": "district",
+    "note": "A smaller area of a country or city, marked out for local government."
+   },
+   {
+    "word": "cosmopolitan",
+    "note": "Open to people and ideas from many countries. It is the opposite of provincial in its negative sense."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "providence",
+    "note": "The care of God or of fate over people's lives. It has nothing to do with areas of a country."
+   },
+   {
+    "word": "provision",
+    "note": "The act of supplying something, or a rule in a law or contract. Only the first letters are the same."
+   }
+  ],
+  "members": [
+   {
+    "word": "province",
+    "pos": "noun",
+    "role": "base",
+    "def": "One of the large areas that some countries are divided into, each with its own local government.",
+    "bn": "প্রদেশ",
+    "ipa": "/ˈprɑːvɪns/",
+    "say": "PRAH-vins",
+    "ex": {
+     "everyday": "My cousin moved to a northern province where the winters are long and cold.",
+     "professional": "The company has opened a sales office in every province of the country.",
+     "speaking": "I grew up in a quiet province far from the capital, so big cities still feel a bit overwhelming to me.",
+     "writing": "When each province controls its own schools, the quality of education may differ widely across the country."
+    },
+    "syn": [
+     "region",
+     "territory"
+    ],
+    "ant": [],
+    "col": [
+     "a northern province",
+     "a remote province",
+     "a neighboring province",
+     "the capital of the province",
+     "across the province"
+    ],
+    "grammar": "Countable noun: in a province; the province of + name. \"The provinces\" (plural, with \"the\") means all the parts of a country outside the capital.",
+    "mistakes": "Not every country has provinces. Use the word the country itself uses: a state, a division, a region or a county. Stress the first syllable: PRO-vince.",
+    "cefr": "B2",
+    "freq": "medium",
+    "senses": [
+     {
+      "id": "province|noun#2",
+      "def": "(the provinces) All the parts of a country that are outside the capital city.",
+      "bn": "মফস্বল; রাজধানীর বাইরের অঞ্চল",
+      "ex": "The theater company spends half the year touring the provinces."
+     }
+    ],
+    "memory": "Picture the map of a large country cut into big pieces. Each piece that has its own local government is a province.",
+    "formation": "From Latin provincia, through French. It is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "provinces"
+    ]
+   },
+   {
+    "word": "provincial",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with a province or with the parts of a country outside the capital; also, having narrow and old-fashioned ideas.",
+    "bn": "প্রাদেশিক; মফস্বলের; সংকীর্ণমনা",
+    "ipa": "/prəˈvɪnʃəl/",
+    "say": "pruh-VIN-shul",
+    "ex": {
+     "everyday": "We stopped for lunch in a small provincial town with one main street.",
+     "professional": "The provincial government has approved the budget for the new hospital.",
+     "speaking": "Some people think my hometown is a bit provincial, but I love how friendly and calm it is.",
+     "writing": "Provincial authorities often understand local needs better than a distant central government."
+    },
+    "syn": [
+     "regional",
+     "local",
+     "narrow-minded"
+    ],
+    "ant": [
+     "national",
+     "cosmopolitan"
+    ],
+    "col": [
+     "provincial government",
+     "provincial capital",
+     "provincial town",
+     "provincial elections",
+     "provincial attitudes"
+    ],
+    "grammar": "In the neutral meaning it comes before a noun: a provincial capital. In the negative meaning it can also follow \"be\": His views are rather provincial.",
+    "mistakes": "The stress moves: PRO-vince, but pro-VIN-cial. Remember that calling a person \"provincial\" is a criticism, not a neutral way to say that they come from a province.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A provincial town is a town in the provinces. A provincial mind has never traveled beyond that town.",
+    "formation": "province (noun) + -ial → provincial (adjective). The final e is dropped and the stress moves to the second syllable.",
+    "affixes": [
+     "-ial"
+    ],
+    "forms": []
+   },
+   {
+    "word": "provincialism",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A narrow way of thinking that shows little interest in ideas or places outside your own area.",
+    "bn": "কূপমণ্ডূকতা; সংকীর্ণ আঞ্চলিক মানসিকতা",
+    "ipa": "/prəˈvɪnʃəlɪzəm/",
+    "say": "pruh-VIN-shuh-liz-um",
+    "ex": {
+     "everyday": "She left her village partly to escape its provincialism, yet she still misses the people.",
+     "professional": "The new director wants to end the provincialism of a firm that has never looked beyond its home market.",
+     "speaking": "I think travel is the best cure for provincialism, because it shows you that other ways of living are normal too.",
+     "writing": "Studying abroad can reduce provincialism by bringing students into contact with unfamiliar ideas and customs."
+    },
+    "syn": [
+     "narrow-mindedness",
+     "insularity"
+    ],
+    "ant": [
+     "open-mindedness"
+    ],
+    "col": [
+     "narrow provincialism",
+     "cultural provincialism",
+     "intellectual provincialism",
+     "escape provincialism",
+     "the provincialism of a small town"
+    ],
+    "grammar": "Uncountable noun. It is formal and it always expresses disapproval.",
+    "mistakes": "Provincialism is not the name for a system of provinces. Do not say \"The country has provincialism\"; say \"The country is divided into provinces\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "-ism names a way of thinking. Provincialism is thinking that the whole world looks like your own small province.",
+    "formation": "provincial (adjective) + -ism → provincialism (noun).",
+    "affixes": [
+     "-ial",
+     "-ism"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "prudent",
+  "base": "prudent",
+  "lists": [
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "government",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Prudent is the adjective: careful and sensible, because you think about future risks before you act. Prudence is the noun for this quality. Prudently is the adverb. Imprudent is the opposite: not careful, and likely to cause problems later.",
+  "root": {
+   "form": "prudens",
+   "origin": "Latin",
+   "meaning": "seeing ahead; a short form of providens, from providere (to look forward)"
+  },
+  "usage": {
+   "basic": "It would be a careful and sensible idea to save some money before you leave your job.",
+   "improved": "It would be prudent to save some money before you leave your job.",
+   "target": "prudent",
+   "why": "\"Prudent\" puts three ideas into one word: careful, sensible, and thinking about the future. It is a natural choice in formal advice about money and risk.",
+   "avoid": "It is too formal for small everyday choices among friends. \"It would be prudent to bring an umbrella\" sounds stiff; say \"You'd better bring an umbrella\" or \"It's a good idea to bring one\"."
+  },
+  "related": [
+   {
+    "word": "cautious",
+    "note": "Careful to avoid danger. A cautious person may simply be afraid of risk; a prudent person judges the risk wisely."
+   },
+   {
+    "word": "sensible",
+    "note": "The everyday word for showing good judgment. Prudent is more formal and looks more at future risks."
+   },
+   {
+    "word": "reckless",
+    "note": "Doing dangerous things without thinking about the results. It is a stronger opposite than imprudent."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "prudish",
+    "note": "Too easily shocked by anything connected with sex or the body. It is a criticism and has nothing to do with being careful."
+   },
+   {
+    "word": "impudent",
+    "note": "Rude and not showing respect. It differs from imprudent by one letter but has a completely different meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "prudent",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Careful and sensible, because you think about what could go wrong before you act.",
+    "bn": "বিচক্ষণ; দূরদর্শী; বিবেচক",
+    "ipa": "/ˈpruːdənt/",
+    "say": "PROO-dunt",
+    "ex": {
+     "everyday": "It is prudent to check the weather before a long drive in the mountains.",
+     "professional": "The board made the prudent decision to keep six months of costs in reserve.",
+     "speaking": "I'd say I'm fairly prudent with money, because I always put some aside before I spend anything.",
+     "writing": "A prudent government saves in good years so that it can support its citizens in bad ones."
+    },
+    "syn": [
+     "sensible",
+     "careful",
+     "wise",
+     "cautious"
+    ],
+    "ant": [
+     "imprudent",
+     "reckless",
+     "rash"
+    ],
+    "col": [
+     "a prudent decision",
+     "a prudent approach",
+     "a prudent investor",
+     "financially prudent",
+     "it would be prudent to",
+     "prudent management"
+    ],
+    "grammar": "Before a noun (a prudent choice) or after \"be\" (That was prudent). Common pattern: it is / it would be prudent to + verb. With money: prudent with money.",
+    "mistakes": "Do not confuse prudent with prudish (too easily shocked). Say \"prudent with money\", not \"prudent of money\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A PRUdent person PRE-views the danger: looks ahead first, and only then acts.",
+    "formation": "From Latin prudens, a short form of providens (seeing ahead). It is the base word of the family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "prudence",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being careful and sensible, and of avoiding risks that are not necessary.",
+    "bn": "বিচক্ষণতা; দূরদর্শিতা; সুবিবেচনা",
+    "ipa": "/ˈpruːdəns/",
+    "say": "PROO-duns",
+    "ex": {
+     "everyday": "Prudence told me not to lend him money a second time.",
+     "professional": "The bank is known for its prudence and rarely makes risky loans.",
+     "speaking": "My father taught me financial prudence, so I never buy something I can't pay for.",
+     "writing": "Financial prudence may be unpopular in the short term, yet it can protect a country from a sudden debt crisis."
+    },
+    "syn": [
+     "caution",
+     "good sense",
+     "wisdom",
+     "care"
+    ],
+    "ant": [
+     "recklessness",
+     "carelessness"
+    ],
+    "col": [
+     "financial prudence",
+     "fiscal prudence",
+     "exercise prudence",
+     "prudence demands that",
+     "act with prudence"
+    ],
+    "grammar": "Uncountable noun, formal. No \"a\" and no plural: show prudence, act with prudence.",
+    "mistakes": "Do not write \"a prudence\" or \"prudences\"; the noun is uncountable. The usual noun is prudence, not \"prudency\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "prudENT → prudENCE, like patient → patience and silent → silence.",
+    "formation": "prudent (adjective) → prudence (noun): the ending -ent changes to -ence.",
+    "affixes": [
+     "-ence"
+    ],
+    "forms": []
+   },
+   {
+    "word": "prudently",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a careful and sensible way that avoids unnecessary risk.",
+    "bn": "বিচক্ষণতার সঙ্গে; সুবিবেচনার সঙ্গে",
+    "ipa": "/ˈpruːdəntli/",
+    "say": "PROO-dunt-lee",
+    "ex": {
+     "everyday": "She prudently left a spare key with a neighbor before the trip.",
+     "professional": "The fund has been managed prudently, so it survived a very difficult year.",
+     "speaking": "I try to spend prudently at the start of the month so that I'm not short of money at the end.",
+     "writing": "If public money is invested prudently, future generations will also benefit from it."
+    },
+    "syn": [
+     "sensibly",
+     "carefully",
+     "wisely"
+    ],
+    "ant": [
+     "recklessly",
+     "rashly"
+    ],
+    "col": [
+     "act prudently",
+     "invest prudently",
+     "spend prudently",
+     "manage something prudently",
+     "prudently decide"
+    ],
+    "grammar": "Adverb. It goes after the verb or its object (invest prudently, manage money prudently) or before the main verb (She prudently waited).",
+    "mistakes": "Use the adverb, not the adjective, to describe an action: \"He spends prudently\", not \"He spends prudent\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "prudent + ly. To act prudently is to act the way a prudent person acts: slowly, after thinking.",
+    "formation": "prudent (adjective) + -ly → prudently (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "imprudent",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not careful or sensible; likely to cause problems later.",
+    "bn": "অবিবেচক; অদূরদর্শী; হঠকারী",
+    "ipa": "/ɪmˈpruːdənt/",
+    "say": "im-PROO-dunt",
+    "ex": {
+     "everyday": "It was imprudent of him to post his new address online.",
+     "professional": "The auditors criticized the firm for its imprudent borrowing.",
+     "speaking": "Looking back, it was imprudent of me to quit my job before I had found another one.",
+     "writing": "It would be imprudent for any city to build new housing on land that floods regularly."
+    },
+    "syn": [
+     "unwise",
+     "rash",
+     "careless",
+     "ill-advised"
+    ],
+    "ant": [
+     "prudent",
+     "sensible",
+     "wise"
+    ],
+    "col": [
+     "an imprudent decision",
+     "imprudent borrowing",
+     "imprudent lending",
+     "it would be imprudent to",
+     "imprudent of someone"
+    ],
+    "grammar": "Formal adjective. Common patterns: it is imprudent to + verb; it was imprudent of someone to + verb.",
+    "mistakes": "The negative is imprudent, not \"unprudent\". Do not confuse it with impudent, which means rude and disrespectful.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "IM- means not (impossible, impatient). An imprudent act is one a prudent person would not do.",
+    "formation": "im- (not) + prudent (adjective) → imprudent (adjective). The prefix in- becomes im- before p.",
+    "affixes": [
+     "im-"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "recede",
+  "base": "recede",
+  "lists": [
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "environment"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Recede is the action: to move back or away, or to slowly become weaker. Receding is the adjective for something that is moving back, such as receding floodwater or a receding hairline. Recession comes from the same Latin root and once meant \"a going back\", but today it nearly always means a period when a country's economy gets smaller.",
+  "root": {
+   "form": "re- + cedere",
+   "origin": "Latin",
+   "meaning": "back + to go: to go back"
+  },
+  "usage": {
+   "basic": "After two days the floodwater slowly went back, and people returned to their homes.",
+   "improved": "After two days the floodwater slowly receded, and people returned to their homes.",
+   "target": "receded",
+   "why": "\"Recede\" is the exact verb for water, a danger or a feeling that slowly moves back or grows weaker. One precise word replaces \"went back\" or \"got less\".",
+   "avoid": "Do not use \"recede\" for a person who walks away or steps back. \"He receded from the room\" is wrong; say \"He left the room\" or \"He stepped back\". For an army or a person, use \"retreat\" or \"withdraw\"."
+  },
+  "related": [
+   {
+    "word": "retreat",
+    "note": "To move back from a place or from danger. It is used for people and armies as well as for ice and water."
+   },
+   {
+    "word": "subside",
+    "note": "To become calmer or lower: the storm subsided, the pain subsided. It is close to recede for floods and feelings."
+   },
+   {
+    "word": "downturn",
+    "note": "A fall in business activity. It is a milder and more general word than recession."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "recess",
+    "note": "A short break in the school day or in the work of a court or parliament. It shares the Latin root but is a separate word with its own meaning."
+   },
+   {
+    "word": "precede",
+    "note": "To come before something in time or order. Recede is about moving back, not about coming first."
+   }
+  ],
+  "members": [
+   {
+    "word": "recede",
+    "pos": "verb",
+    "role": "base",
+    "def": "To move back or further away, or to slowly become weaker or smaller.",
+    "bn": "পিছিয়ে যাওয়া; সরে যাওয়া; কমে আসা",
+    "ipa": "/rɪˈsiːd/",
+    "say": "rih-SEED",
+    "ex": {
+     "everyday": "We waited on the hill until the floodwater receded from the road.",
+     "professional": "As the risk of a strike receded, the factory returned to its normal schedule.",
+     "speaking": "My fear of speaking in public has receded a lot since I joined the debate club.",
+     "writing": "As glaciers recede, the rivers that depend on them may carry less water in the dry season."
+    },
+    "syn": [
+     "retreat",
+     "withdraw",
+     "subside",
+     "fade"
+    ],
+    "ant": [
+     "advance",
+     "approach",
+     "rise"
+    ],
+    "col": [
+     "floodwaters recede",
+     "the threat recedes",
+     "recede into the distance",
+     "recede into the background",
+     "recede from view",
+     "slowly recede"
+    ],
+    "grammar": "Intransitive verb: it never takes an object. Common patterns: recede from something; recede into the distance or the background.",
+    "mistakes": "Do not give it an object: \"The sun receded the water\" is wrong; say \"The water receded\". Spelling: recede ends in -cede, not \"receed\" (compare proceed and succeed, which end in -ceed).",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "RE means back and CEDE means go. At low tide the sea reCEDES: it goes back.",
+    "formation": "From Latin recedere: re- (back) + cedere (to go). It is the base word of the family.",
+    "affixes": [
+     "re-"
+    ],
+    "forms": [
+     "recedes",
+     "receded",
+     "receding"
+    ]
+   },
+   {
+    "word": "receding",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Moving back or becoming more distant; used especially for water that is going down and for hair that is slowly being lost at the front of the head.",
+    "bn": "পিছিয়ে যাচ্ছে এমন; নেমে যাচ্ছে এমন; অপসৃয়মাণ",
+    "ipa": "/rɪˈsiːdɪŋ/",
+    "say": "rih-SEE-ding",
+    "ex": {
+     "everyday": "My brother jokes about his receding hairline, but I think it bothers him.",
+     "professional": "Rescue teams followed the receding water and checked each house for damage.",
+     "speaking": "I remember standing on the platform and watching the lights of the receding train until they disappeared.",
+     "writing": "A receding coastline may force some communities to move their homes further inland."
+    },
+    "syn": [
+     "retreating",
+     "withdrawing",
+     "shrinking"
+    ],
+    "ant": [
+     "advancing",
+     "approaching",
+     "rising"
+    ],
+    "col": [
+     "a receding hairline",
+     "receding floodwaters",
+     "a receding glacier",
+     "the receding tide",
+     "a receding chin"
+    ],
+    "grammar": "Adjective, used before a noun. It is the -ing form of the verb recede used as an adjective, and a few pairs are fixed: a receding hairline, a receding chin.",
+    "mistakes": "Say \"He has a receding hairline\" or \"His hair is receding\", not \"He has receding hairs\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "A receding hairline is the classic picture: every year the hair goes a little further back from the forehead.",
+    "formation": "recede (verb) + -ing → receding (adjective). The final e is dropped.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "recession",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A period, usually of many months, when a country's economy gets smaller: businesses sell less and more people lose their jobs.",
+    "bn": "অর্থনৈতিক মন্দা; মন্দা",
+    "ipa": "/rɪˈseʃən/",
+    "say": "rih-SESH-un",
+    "ex": {
+     "everyday": "My uncle lost his shop during the last recession and had to start again.",
+     "professional": "The firm cut its hiring plans because it expects a recession next year.",
+     "speaking": "I graduated in the middle of a recession, so it took me almost a year to find a proper job.",
+     "writing": "During a recession, governments often increase public spending in order to protect jobs."
+    },
+    "syn": [
+     "downturn",
+     "slump"
+    ],
+    "ant": [
+     "boom",
+     "recovery"
+    ],
+    "col": [
+     "an economic recession",
+     "a deep recession",
+     "a global recession",
+     "go into recession",
+     "recover from a recession",
+     "the worst recession in decades"
+    ],
+    "grammar": "Countable and uncountable: a recession; the economy is in recession. Verbs: go into, slide into, come out of, recover from a recession.",
+    "mistakes": "Do not use recession for one company's bad year. \"Our shop has a recession\" is wrong; say \"Our sales are down\". A recession affects a whole economy. In everyday English the word almost always has this economic meaning; for water or ice that moves back, the usual noun is \"retreat\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "In a recession the economy RECEDES: it goes back when it should be growing.",
+    "formation": "recede (verb) → recession (noun). The noun is built on the Latin form recess- with the ending -ion. Its first meaning was \"a going back\"; the economic meaning is now the main one.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "recessions"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "reciprocal",
+  "base": "reciprocal",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "politics",
+   "globalization"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Reciprocal is the adjective: given or felt by each side toward the other. Reciprocally is the adverb. Reciprocate is the action: to give back the same kind of feeling or help that you received. Reciprocity is the noun for a fair exchange in which each side gives and each side receives.",
+  "root": {
+   "form": "reciprocus",
+   "origin": "Latin",
+   "meaning": "moving backward and forward"
+  },
+  "usage": {
+   "basic": "The two countries have a deal in which each one accepts the other's students.",
+   "improved": "The two countries have a reciprocal agreement on student exchanges.",
+   "target": "reciprocal",
+   "why": "\"Reciprocal\" says in one word that both sides give the same thing to each other. It is the normal adjective for agreements and relationships of this kind.",
+   "avoid": "The family is formal. For a small favor between friends, \"I will reciprocate\" sounds stiff or like a joke; say \"I'll get the next one\" or \"I'll do the same for you\"."
+  },
+  "related": [
+   {
+    "word": "mutual",
+    "note": "Felt or shared by both sides: mutual respect, a mutual friend. It is more common than reciprocal and less formal."
+   },
+   {
+    "word": "exchange",
+    "note": "The act of giving one thing and receiving another. Reciprocity is exchange that is fair to both sides."
+   },
+   {
+    "word": "one-sided",
+    "note": "Coming from only one of two people or groups. It is the simple opposite of reciprocal."
+   }
+  ],
+  "members": [
+   {
+    "word": "reciprocal",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Given, felt or done by each of two people or groups toward the other, in the same way.",
+    "bn": "পারস্পরিক; উভয়পক্ষীয়",
+    "ipa": "/rɪˈsɪprəkəl/",
+    "say": "rih-SIP-ruh-kul",
+    "ex": {
+     "everyday": "Our friendship is reciprocal: I help her with math and she helps me with English.",
+     "professional": "The two universities signed a reciprocal agreement so that students can use both libraries.",
+     "speaking": "For me, respect has to be reciprocal, so I can't respect someone who looks down on me.",
+     "writing": "Trade works best when it rests on reciprocal benefits and not on the advantage of one side."
+    },
+    "syn": [
+     "mutual",
+     "two-way",
+     "shared"
+    ],
+    "ant": [
+     "one-sided"
+    ],
+    "col": [
+     "a reciprocal agreement",
+     "a reciprocal arrangement",
+     "a reciprocal relationship",
+     "reciprocal respect",
+     "reciprocal trust",
+     "a reciprocal visit"
+    ],
+    "grammar": "Adjective, usually before a noun, sometimes after \"be\". In mathematics it is also a noun: the reciprocal of 4 is 1/4.",
+    "mistakes": "Do not add words that repeat the idea. \"A reciprocal agreement between each other\" says the same thing twice; say \"a reciprocal agreement between the two schools\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Think of a seesaw: one side goes down and the other goes up, then they change places. A reciprocal action goes both ways.",
+    "formation": "From Latin reciprocus (moving backward and forward) + -al. It is the base word of the family.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "reciprocate",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To give someone the same kind of feeling, help or action that they gave you.",
+    "bn": "প্রতিদান দেওয়া; একইভাবে সাড়া দেওয়া",
+    "ipa": "/rɪˈsɪprəkeɪt/",
+    "say": "rih-SIP-ruh-kayt",
+    "ex": {
+     "everyday": "She smiled at the new neighbor, and he reciprocated with a friendly wave.",
+     "professional": "We shared our survey data with the partner firm and hope they will reciprocate.",
+     "speaking": "When a friend remembers my birthday, I always try to reciprocate by remembering theirs.",
+     "writing": "When one state lowers its trade barriers, its partners are usually expected to reciprocate."
+    },
+    "syn": [
+     "return",
+     "repay",
+     "give back"
+    ],
+    "ant": [],
+    "col": [
+     "reciprocate someone's feelings",
+     "reciprocate a gesture",
+     "reciprocate with a smile",
+     "reciprocate someone's kindness",
+     "fail to reciprocate"
+    ],
+    "grammar": "With an object (reciprocate a feeling, a gesture, an invitation) or without one (I hope they will reciprocate). Also: reciprocate by doing something; reciprocate with something.",
+    "mistakes": "Do not add \"back\": \"reciprocate back\" repeats the idea. The object is the feeling or the action, not the person: \"She reciprocated his kindness\", not \"She reciprocated to him\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "reciprocATE ends like many action verbs (educate, create). It is the act of sending the same thing back.",
+    "formation": "reciprocal (adjective) → reciprocate (verb): the same stem reciproc- with the verb ending -ate.",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "reciprocates",
+     "reciprocated",
+     "reciprocating"
+    ]
+   },
+   {
+    "word": "reciprocity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A situation in which two people, groups or countries give each other the same kind of help or advantages.",
+    "bn": "পারস্পরিকতা; পারস্পরিক আদান-প্রদান",
+    "ipa": "/ˌresɪˈprɑːsəti/",
+    "say": "res-ih-PRAH-suh-tee",
+    "ex": {
+     "everyday": "Good neighbors live by reciprocity: you water my plants this week, and I feed your cat next week.",
+     "professional": "The visa deal is based on reciprocity, so each country gives the other's citizens the same rights.",
+     "speaking": "I believe reciprocity keeps a friendship healthy, because nobody likes to feel that they are always the one giving.",
+     "writing": "The principle of reciprocity lies behind many international agreements on trade and travel."
+    },
+    "syn": [
+     "give and take",
+     "mutual exchange"
+    ],
+    "ant": [],
+    "col": [
+     "the principle of reciprocity",
+     "on the basis of reciprocity",
+     "reciprocity between two sides",
+     "a sense of reciprocity",
+     "a lack of reciprocity"
+    ],
+    "grammar": "Uncountable noun, formal. Common pattern: reciprocity between A and B.",
+    "mistakes": "The stress moves: re-CIP-ro-cal, but re-ci-PROC-i-ty. The usual noun for the principle is reciprocity; \"reciprocation\" exists but is much less common.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "ReciproCITY: imagine a city where every favor is returned. That is how reciprocity works.",
+    "formation": "reciprocal (adjective) → reciprocity (noun): the stem reciproc- + -ity. The stress moves to the third syllable.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": []
+   },
+   {
+    "word": "reciprocally",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way in which each side does or feels the same thing toward the other.",
+    "bn": "পারস্পরিকভাবে",
+    "ipa": "/rɪˈsɪprəkli/",
+    "say": "rih-SIP-ruh-klee",
+    "ex": {
+     "everyday": "Trust grows reciprocally: the more you trust a friend, the more that friend tends to trust you.",
+     "professional": "Under the contract, the discount applies reciprocally to both companies.",
+     "speaking": "I think kindness works reciprocally, so if I'm patient with people, they are usually patient with me.",
+     "writing": "Poverty and poor health are often reciprocally linked, since each tends to make the other worse."
+    },
+    "syn": [
+     "mutually",
+     "in return"
+    ],
+    "ant": [],
+    "col": [
+     "reciprocally linked",
+     "reciprocally related",
+     "apply reciprocally",
+     "reciprocally beneficial",
+     "work reciprocally"
+    ],
+    "grammar": "Formal adverb. It goes before an adjective or past participle (reciprocally linked) or after a verb (apply reciprocally). In everyday speech \"mutually\" or \"each other\" is more usual.",
+    "mistakes": "Spelling: reciprocal + -ly = reciprocally, with double l. Do not write \"reciprocaly\". Do not use it together with \"each other\", which already carries the same idea.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "reciprocal + ly. If something works reciprocally, the arrow points in both directions.",
+    "formation": "reciprocal (adjective) + -ly → reciprocally (adverb).",
+    "affixes": [
+     "-al",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

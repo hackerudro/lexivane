@@ -1,0 +1,638 @@
+[
+  {
+    "id": "tour",
+    "base": "tour",
+    "lists": ["oxford3000", "ielts", "everyday"],
+    "topics": ["culture", "globalization", "economy"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "A tour is a trip on which you visit several places. To tour is to make such a trip. A tourist is a person who travels for pleasure. Tourism is the business of serving tourists.",
+    "root": { "form": "tornus → tour", "origin": "Latin, through French", "meaning": "a turn, a circle — a trip that goes round and comes back" },
+    "usage": {
+      "basic": "Many people from other countries visit our town on holiday, and this business gives jobs to local people.",
+      "improved": "Tourism gives jobs to many local people in our town.",
+      "target": "Tourism",
+      "why": "\"Tourism\" names the whole industry — visitors, hotels, transport, guides — in one word. It is the key word for IELTS questions about travel and the economy.",
+      "avoid": "A \"tour\" has several stops or a guide. For one simple journey use \"trip\": \"my trip to Chittagong\", not \"my tour to Chittagong\". And a \"tourist\" travels for pleasure only — a person traveling for work is a \"business traveler\"."
+    },
+    "related": [
+      { "word": "trip", "note": "A short journey to a place and back (a business trip, a day trip). The most general everyday word." },
+      { "word": "travel", "note": "The general activity of going from place to place. Usually uncountable: \"I love travel\", not \"a travel\"." },
+      { "word": "sightseeing", "note": "Visiting the famous and interesting places of a city, as tourists do." },
+      { "word": "visitor", "note": "Anyone who comes to a place for a short time, for any reason. A tourist is one kind of visitor." }
+    ],
+    "lookalikes": [
+      { "word": "tournament", "note": "A sports competition with many matches. It grew from the same old root (turn), but it is not about travel." },
+      { "word": "detour", "note": "A longer way that you take to avoid a problem on the road. It contains \"tour\", but it means a change of route, not a pleasure trip." }
+    ],
+    "members": [
+      {
+        "word": "tour",
+        "pos": "noun",
+        "role": "base",
+        "def": "A trip on which you visit several different places; or a short guided visit around one place.",
+        "bn": "সফর; ভ্রমণ",
+        "ipa": "/tʊr/",
+        "say": "TOOR",
+        "ex": {
+          "everyday": "We took a boat tour of the Sundarbans last winter.",
+          "professional": "New employees are given a tour of the factory on their first day.",
+          "speaking": "Last year I went on a three-day tour of Sylhet with my college friends.",
+          "writing": "Guided tours allow visitors to learn about a culture in a short time, although the experience may not be very deep."
+        },
+        "syn": ["trip", "excursion", "visit"],
+        "ant": [],
+        "col": ["guided tour", "go on a tour", "a tour of the city", "package tour", "tour guide", "world tour"],
+        "grammar": "Countable noun. go ON a tour; a tour OF a place. A band or team that is traveling to perform is \"on tour\".",
+        "mistakes": "Do not say \"go to a tour\" or \"a tour to the museum\". Say \"go on a tour\" and \"a tour of the museum\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "The root means \"turn\": on a tour you go around several places and then return home.",
+        "formation": "Base word, from French tour (a turn). The same spelling is used for the noun and the verb.",
+        "affixes": [],
+        "forms": ["tours"]
+      },
+      {
+        "word": "tour",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To travel around a place and visit different parts of it.",
+        "bn": "ঘুরে দেখা; সফর করা",
+        "ipa": "/tʊr/",
+        "say": "TOOR",
+        "ex": {
+          "everyday": "We toured the old city on foot in one afternoon.",
+          "professional": "The minister toured the flood-hit areas yesterday.",
+          "speaking": "One day I would like to tour Europe by train.",
+          "writing": "Politicians who tour rural areas gain a far better understanding of the problems that farmers face."
+        },
+        "syn": ["travel around", "visit", "explore"],
+        "ant": [],
+        "col": ["tour the country", "tour the world", "tour Europe", "tour a factory", "tour the area"],
+        "grammar": "Transitive verb: tour + place, with no preposition (tour Italy). For performers it can be used with no object: The band is touring this summer.",
+        "mistakes": "Do not say \"tour to Europe\" or \"tour in the museum\". Say \"tour Europe\" and \"tour the museum\".",
+        "cefr": "B1",
+        "freq": "medium",
+        "memory": "No preposition needed: you VISIT Paris, you TOUR Paris.",
+        "formation": "The noun tour used as a verb, with no change in spelling.",
+        "affixes": [],
+        "forms": ["tours", "toured", "touring"]
+      },
+      {
+        "word": "tourist",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who travels to a place for pleasure.",
+        "bn": "পর্যটক",
+        "ipa": "/ˈtʊrɪst/",
+        "say": "TOOR-ist",
+        "ex": {
+          "everyday": "The beach was full of tourists taking photos.",
+          "professional": "The hotel earns most of its income from foreign tourists.",
+          "speaking": "Cox's Bazar attracts thousands of tourists every winter, so it gets very crowded.",
+          "writing": "Large numbers of tourists can damage historic sites and push up prices for local residents."
+        },
+        "syn": ["visitor", "traveler", "sightseer"],
+        "ant": ["local", "resident"],
+        "col": ["foreign tourists", "tourist attraction", "tourist destination", "attract tourists", "tourist season", "tourist industry"],
+        "grammar": "Countable noun for a person. Before another noun it stays singular: tourist attraction, tourist season, tourist visa.",
+        "mistakes": "Do not say \"tourists attraction\" or \"tourism place\". Say \"tourist attraction\" or \"tourist destination\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "-ist is a person: artist, journalist, tourist — the person who is on a tour.",
+        "formation": "tour (noun) + -ist (a person) → tourist.",
+        "affixes": ["-ist"],
+        "forms": ["tourists"]
+      },
+      {
+        "word": "tourism",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The business of providing hotels, transport, food and entertainment for people who travel for pleasure.",
+        "bn": "পর্যটন; পর্যটনশিল্প",
+        "ipa": "/ˈtʊrɪzəm/",
+        "say": "TOOR-iz-um",
+        "ex": {
+          "everyday": "Tourism has made our quiet village much busier.",
+          "professional": "The region depends heavily on tourism for jobs and income.",
+          "speaking": "I think tourism is good for my country, but only if it is managed carefully.",
+          "writing": "Although tourism creates employment, it can also harm the environment and local traditions."
+        },
+        "syn": ["the travel industry"],
+        "ant": [],
+        "col": ["tourism industry", "mass tourism", "international tourism", "promote tourism", "depend on tourism", "sustainable tourism"],
+        "grammar": "Uncountable noun: no \"a\" and no plural. It is the industry or activity, never a person.",
+        "mistakes": "Do not say \"Many tourism come here\". People are \"tourists\"; \"tourism\" is the business: \"Many tourists come here, so tourism is growing\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "-ist = the person, -ism = the activity: tourist / tourism, journalist / journalism.",
+        "formation": "tour (noun) + -ism → tourism (noun for the industry).",
+        "affixes": ["-ism"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "announce",
+    "base": "announce",
+    "lists": ["oxford3000", "ielts", "business"],
+    "topics": ["government", "society"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "To announce is to tell people something officially or publicly. An announcement is the statement itself. An announcer is the person who gives information on radio, on television or at a station. Unannounced describes something that happens without any warning.",
+    "root": { "form": "ad + nuntiare (from nuntius)", "origin": "Latin, through French", "meaning": "to bring news to someone; a messenger" },
+    "usage": {
+      "basic": "The company told everyone officially that it would open three new offices.",
+      "improved": "The company announced that it would open three new offices.",
+      "target": "announced",
+      "why": "\"Announced\" already means \"told everyone officially\", so three words become one. It is the standard verb for news from governments and companies.",
+      "avoid": "Do not use \"announce\" for ordinary private telling. \"I announced my friend that I was hungry\" is wrong twice: it is too official, and announce never takes a person as its object. Say \"I told my friend\"."
+    },
+    "related": [
+      { "word": "inform", "note": "To give information to a person. It needs a person as object: inform someone of / about something." },
+      { "word": "reveal", "note": "To make known something that was secret or hidden." },
+      { "word": "state", "note": "To say or write something clearly and formally. It does not have to be new or public." }
+    ],
+    "lookalikes": [
+      { "word": "pronounce", "note": "To make the sound of a word or letter. It shares the ending -nounce, but it is about sounds, not news." },
+      { "word": "denounce", "note": "To criticize someone or something strongly in public. Same ending, very different meaning." }
+    ],
+    "members": [
+      {
+        "word": "announce",
+        "pos": "verb",
+        "role": "base",
+        "def": "To tell people something officially or publicly, especially a plan, a decision or a piece of news.",
+        "bn": "ঘোষণা করা",
+        "ipa": "/əˈnaʊns/",
+        "say": "uh-NOWNSS",
+        "ex": {
+          "everyday": "My sister announced her engagement at dinner last night.",
+          "professional": "The company will announce its annual results on Monday.",
+          "speaking": "When my university announced the exam results, I was too nervous to look.",
+          "writing": "The government recently announced plans to raise the minimum wage."
+        },
+        "syn": ["declare", "make public", "reveal", "state"],
+        "ant": ["hide", "conceal", "keep secret"],
+        "col": ["announce a decision", "announce plans", "announce the results", "announce the winner", "officially announce", "announce that"],
+        "grammar": "announce + something (TO someone); announce THAT + clause. The object is the news, never the listener.",
+        "mistakes": "Do not say \"He announced us the news\". Say \"He announced the news to us\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Hear the word \"news\" inside it: an-NOUNCE brings NEWS to everyone.",
+        "formation": "From Latin ad (to) + nuntiare (to bring news). Base verb of the family.",
+        "affixes": [],
+        "forms": ["announces", "announced", "announcing"]
+      },
+      {
+        "word": "announcement",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A spoken or written statement that tells people about something officially.",
+        "bn": "ঘোষণা",
+        "ipa": "/əˈnaʊnsmənt/",
+        "say": "uh-NOWNSS-munt",
+        "ex": {
+          "everyday": "Did you hear the announcement about the delayed train?",
+          "professional": "The CEO will make an important announcement at ten o'clock.",
+          "speaking": "I did not hear the announcement at the airport, so I almost missed my flight.",
+          "writing": "The announcement of higher fuel prices led to protests in several cities."
+        },
+        "syn": ["statement", "declaration", "notice"],
+        "ant": [],
+        "col": ["make an announcement", "official announcement", "public announcement", "an announcement about something", "important announcement", "surprise announcement"],
+        "grammar": "Countable noun. The verb is make: make an announcement. Patterns: an announcement ABOUT / OF something; an announcement THAT + clause.",
+        "mistakes": "Do not say \"give an announcement\" or \"do an announcement\". Say \"make an announcement\". Keep the e: announcement.",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "At every airport you hear: \"May I have your attention, please\" — that is the start of an announcement.",
+        "formation": "announce (verb) + -ment → announcement (noun). The final -e stays.",
+        "affixes": ["-ment"],
+        "forms": ["announcements"]
+      },
+      {
+        "word": "announcer",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who gives information or introduces programs on radio, on television or in a public place.",
+        "bn": "ঘোষক",
+        "ipa": "/əˈnaʊnsər/",
+        "say": "uh-NOWN-ser",
+        "ex": {
+          "everyday": "The announcer at the station said that our train was thirty minutes late.",
+          "professional": "The radio station is hiring an announcer for its morning show.",
+          "speaking": "As a child, I wanted to be a radio announcer because I loved the voices I heard every morning.",
+          "writing": "Sports announcers can shape the way millions of viewers understand a match."
+        },
+        "syn": ["presenter", "broadcaster"],
+        "ant": [],
+        "col": ["radio announcer", "television announcer", "sports announcer", "station announcer", "stadium announcer"],
+        "grammar": "Countable noun for a person, used for a job in broadcasting or public places.",
+        "mistakes": "It is a job title, not a word for anyone who announces something. Not \"The minister was the announcer of the policy\" but \"The minister announced the policy\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "-er is the doer: the announcER is the voice that announces.",
+        "formation": "announce (verb) + -r → announcer (noun, a person).",
+        "affixes": ["-er"],
+        "forms": ["announcers"]
+      },
+      {
+        "word": "unannounced",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Happening suddenly, without anyone being told before.",
+        "bn": "পূর্বঘোষণা ছাড়া; আগে না জানিয়ে",
+        "ipa": "/ˌʌnəˈnaʊnst/",
+        "say": "un-uh-NOWNST",
+        "ex": {
+          "everyday": "My aunt arrived unannounced on Friday evening with three suitcases.",
+          "professional": "Inspectors made an unannounced visit to the factory last week.",
+          "speaking": "In my culture, relatives often turn up unannounced, and we always welcome them with tea.",
+          "writing": "Unannounced inspections are a more effective way of ensuring that restaurants follow hygiene rules."
+        },
+        "syn": ["unexpected", "surprise", "sudden"],
+        "ant": ["expected", "planned", "scheduled"],
+        "col": ["unannounced visit", "arrive unannounced", "turn up unannounced", "unannounced inspection", "come unannounced"],
+        "grammar": "Adjective. Before a noun (an unannounced visit), or after a verb of movement, where it works like an adverb (They arrived unannounced).",
+        "mistakes": "There is no adverb \"unannouncedly\". Say \"He arrived unannounced\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "un- + announced = nobody announced it first. Picture a guest at your door with no phone call before.",
+        "formation": "un- (not) + announced (past participle of announce) → unannounced.",
+        "affixes": ["un-", "-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "apologize",
+    "base": "apologize",
+    "lists": ["oxford3000", "ielts", "business", "everyday"],
+    "topics": ["society"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "To apologize is to say that you are sorry. An apology is the words you say or write. Apologetic describes a person — or a voice, a smile, an email — that shows they are sorry. Unapologetic describes someone who is not sorry and does not pretend to be.",
+    "root": { "form": "apologia (apo + logos)", "origin": "Greek", "meaning": "a speech in your own defense" },
+    "usage": {
+      "basic": "I am writing to say sorry because your order came late.",
+      "improved": "I am writing to apologize for the late delivery of your order.",
+      "target": "apologize",
+      "why": "\"Apologize for\" is the polite, professional way to say sorry in emails and letters. It shows that you take the mistake seriously.",
+      "avoid": "For tiny everyday things — touching someone by accident, being one minute late — \"I apologize\" is too heavy; just say \"Sorry!\". And it is not for sympathy: when someone's relative dies, say \"I am so sorry for your loss\", never \"I apologize\"."
+    },
+    "related": [
+      { "word": "sorry", "note": "The everyday adjective: \"I'm sorry\". Apologize is the more formal verb for the same act." },
+      { "word": "regret", "note": "To feel sorry about something. Formal notices use it: \"We regret any inconvenience\"." },
+      { "word": "forgive", "note": "What the other person does after your apology: to stop being angry with you." },
+      { "word": "excuse", "note": "A reason you give to explain a mistake. An excuse is not an apology — it often sounds like the opposite." }
+    ],
+    "lookalikes": [
+      { "word": "apologist", "note": "A person who defends an idea or a system that others criticize. It keeps the old Greek meaning (defense) — an apologist is NOT a person who says sorry." }
+    ],
+    "members": [
+      {
+        "word": "apologize",
+        "alt": ["apologise"],
+        "pos": "verb",
+        "role": "base",
+        "def": "To say that you are sorry for something you did wrong or for a problem you caused.",
+        "bn": "ক্ষমা চাওয়া; দুঃখ প্রকাশ করা",
+        "ipa": "/əˈpɑːlədʒaɪz/",
+        "say": "uh-POL-uh-jyze",
+        "ex": {
+          "everyday": "I apologized to my neighbor for the noise last night.",
+          "professional": "We apologize for the delay in replying to your email.",
+          "speaking": "If I make a mistake, I try to apologize quickly instead of making excuses.",
+          "writing": "Companies that apologize openly for their mistakes tend to keep the trust of their customers."
+        },
+        "syn": ["say sorry", "express regret"],
+        "ant": [],
+        "col": ["apologize for the delay", "apologize to someone", "sincerely apologize", "apologize for the inconvenience", "publicly apologize", "apologize in person"],
+        "grammar": "Intransitive verb: apologize TO a person FOR a thing, or FOR doing something (He apologized to me for being late).",
+        "mistakes": "Do not say \"I apologize you\" or \"She apologized me\". The person needs \"to\": \"I apologize to you\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Two prepositions, in this order: apologize TO the person FOR the problem. \"TO you FOR this.\"",
+        "formation": "apology (noun) − y + -ize → apologize (verb). British spelling: apologise.",
+        "affixes": ["-ize"],
+        "forms": ["apologizes", "apologized", "apologizing"]
+      },
+      {
+        "word": "apology",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Words that you say or write to tell someone that you are sorry.",
+        "bn": "ক্ষমাপ্রার্থনা; দুঃখপ্রকাশ",
+        "ipa": "/əˈpɑːlədʒi/",
+        "say": "uh-POL-uh-jee",
+        "ex": {
+          "everyday": "I owe you an apology for forgetting your birthday.",
+          "professional": "Please accept our sincere apologies for the error in your invoice.",
+          "speaking": "I believe a real apology should include a promise not to repeat the mistake.",
+          "writing": "A public apology from a political leader can help to rebuild trust after a scandal."
+        },
+        "syn": ["expression of regret"],
+        "ant": [],
+        "col": ["make an apology", "accept an apology", "owe someone an apology", "sincere apology", "public apology", "a letter of apology"],
+        "grammar": "Countable or uncountable noun. make / offer an apology TO someone FOR something. The plural is common in formal messages: Please accept my apologies.",
+        "mistakes": "Careful with Bengali ক্ষমা চাওয়া: \"ask for an apology\" means you want the OTHER person to say sorry. To say sorry yourself, \"make an apology\" or \"apologize\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "You OWE an apology, you MAKE an apology, the other person ACCEPTS it — three steps, three verbs.",
+        "formation": "From Greek apologia. The plural changes y to ies: apology → apologies.",
+        "affixes": [],
+        "forms": ["apologies"]
+      },
+      {
+        "word": "apologetic",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Feeling or showing that you are sorry about something.",
+        "bn": "অনুতপ্ত; ক্ষমাপ্রার্থী ভঙ্গির",
+        "ipa": "/əˌpɑːləˈdʒetɪk/",
+        "say": "uh-pol-uh-JET-ik",
+        "ex": {
+          "everyday": "The waiter was very apologetic about the cold soup.",
+          "professional": "She sent an apologetic email after missing the meeting.",
+          "speaking": "When I arrived late, I was very apologetic, and luckily my friend was not angry.",
+          "writing": "Customers are more likely to forgive a company that is honest and apologetic about its failures."
+        },
+        "syn": ["sorry", "regretful"],
+        "ant": ["unapologetic", "defiant"],
+        "col": ["apologetic smile", "apologetic tone", "apologetic email", "very apologetic", "be apologetic about something", "sound apologetic"],
+        "grammar": "Adjective: be apologetic ABOUT / FOR something. It also describes things that show regret: an apologetic smile, an apologetic note.",
+        "mistakes": "To say sorry directly, do not say \"I am apologetic\". Say \"I'm sorry\" or \"I apologize\". Use \"apologetic\" to describe how someone looked, sounded or behaved.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "The stress moves to JET: uh-POL-uh-jee → uh-pol-uh-JET-ik.",
+        "formation": "apology (noun) → apolog- + -etic → apologetic (adjective).",
+        "affixes": ["-etic"],
+        "forms": []
+      },
+      {
+        "word": "unapologetic",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not sorry about something, even when other people think you should be.",
+        "bn": "অনুতাপহীন; নিজের অবস্থানে অনড়",
+        "ipa": "/ˌʌnəˌpɑːləˈdʒetɪk/",
+        "say": "un-uh-pol-uh-JET-ik",
+        "ex": {
+          "everyday": "He was completely unapologetic about arriving two hours late.",
+          "professional": "The director remained unapologetic about the decision to close the branch.",
+          "speaking": "I am unapologetic about my love of old Bengali films, even if my friends laugh at me.",
+          "writing": "Some business leaders are unapologetic about putting profit before the environment."
+        },
+        "syn": ["unashamed", "defiant", "unrepentant"],
+        "ant": ["apologetic", "sorry", "ashamed"],
+        "col": ["unapologetic about something", "remain unapologetic", "completely unapologetic", "unapologetic attitude", "unapologetic fan"],
+        "grammar": "Adjective: unapologetic ABOUT something. It can be a criticism (rude, without shame) or praise (proud and confident) — the context decides.",
+        "mistakes": "The prefix is un-: not \"inapologetic\" or \"non-apologetic\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "un- + apologetic = \"I am not sorry, and I will not say that I am\".",
+        "formation": "un- (not) + apologetic → unapologetic.",
+        "affixes": ["un-", "-etic"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "comment",
+    "base": "comment",
+    "lists": ["awl", "oxford3000", "ielts", "business"],
+    "topics": ["society", "culture"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "A comment is an opinion or remark that you say or write. To comment is to give that opinion. A commentary is a spoken description of an event while it happens, or a longer piece of explanation. A commentator is the person who gives a commentary, or an expert who discusses the news.",
+    "root": { "form": "comminisci → commentum", "origin": "Latin", "meaning": "to think up; something thought up, an explanation" },
+    "usage": {
+      "basic": "The minister did not want to say anything about the report.",
+      "improved": "The minister declined to comment on the report.",
+      "target": "comment",
+      "why": "\"Comment on\" is the exact, professional phrase for giving an opinion about something public. \"Declined to comment\" is the phrase news reports always use.",
+      "avoid": "A comment is short. Do not call a full speech, essay or review \"a comment\". And watch the preposition: \"comment on the report\", never \"comment the report\"."
+    },
+    "related": [
+      { "word": "remark", "note": "A few words that someone says, often in passing. More casual than a comment." },
+      { "word": "feedback", "note": "Comments about how good someone's work is, given to help them improve. Uncountable." },
+      { "word": "opinion", "note": "What you think about something. A comment is how you express an opinion." }
+    ],
+    "lookalikes": [
+      { "word": "commend", "note": "To praise someone formally. One letter different from comment (d / t), so check your spelling." },
+      { "word": "command", "note": "An order, or to give an order. Similar shape, unrelated meaning." }
+    ],
+    "members": [
+      {
+        "word": "comment",
+        "pos": "noun",
+        "role": "base",
+        "def": "Something that you say or write to give your opinion about a thing or to explain it.",
+        "bn": "মন্তব্য",
+        "ipa": "/ˈkɑːment/",
+        "say": "KOM-ent",
+        "ex": {
+          "everyday": "She left a nice comment under my photo.",
+          "professional": "Please send me your comments on the draft report by Friday.",
+          "speaking": "I usually read the comments below a video before I decide to watch it.",
+          "writing": "Negative comments on social media can seriously harm a teenager's self-confidence."
+        },
+        "syn": ["remark", "observation", "opinion"],
+        "ant": [],
+        "col": ["make a comment", "leave a comment", "a comment on something", "negative comment", "no comment", "comments section"],
+        "grammar": "Countable or uncountable noun. make a comment ON / ABOUT something. \"No comment\" means \"I will not answer that question\".",
+        "mistakes": "Do not say \"give a comment\" or \"say a comment\". Say \"make a comment\"; online, \"leave a comment\" or \"post a comment\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "Think of the comment box under every video: a short opinion, typed in a few seconds.",
+        "formation": "Base word, from Latin commentum. The same spelling is used for the noun and the verb.",
+        "affixes": [],
+        "forms": ["comments"]
+      },
+      {
+        "word": "comment",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To give your opinion about something, in speech or in writing.",
+        "bn": "মন্তব্য করা",
+        "ipa": "/ˈkɑːment/",
+        "say": "KOM-ent",
+        "ex": {
+          "everyday": "Hundreds of people commented on her wedding photos.",
+          "professional": "The company refused to comment on the rumors.",
+          "speaking": "I rarely comment on political posts because the arguments get too angry.",
+          "writing": "Many experts have commented on the link between screen time and poor sleep."
+        },
+        "syn": ["remark", "observe", "express an opinion"],
+        "ant": [],
+        "col": ["comment on something", "decline to comment", "refuse to comment", "comment publicly", "comment that", "be asked to comment"],
+        "grammar": "comment ON something; comment THAT + clause. It does not take a direct object.",
+        "mistakes": "Do not say \"comment the photo\" or \"comment about the photo\". Say \"comment on the photo\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Comment ON — you put your words ON top of the thing, like a note stuck on a page.",
+        "formation": "The noun comment used as a verb, with no change in spelling or stress.",
+        "affixes": [],
+        "forms": ["comments", "commented", "commenting"]
+      },
+      {
+        "word": "commentary",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A spoken description of an event while it is happening, especially on TV or radio; or a written explanation or discussion of something.",
+        "bn": "ধারাভাষ্য; বিশ্লেষণমূলক আলোচনা",
+        "ipa": "/ˈkɑːmənteri/",
+        "say": "KOM-un-tair-ee",
+        "ex": {
+          "everyday": "I like to listen to the cricket commentary on the radio while I cook.",
+          "professional": "The report includes a detailed commentary on the financial figures.",
+          "speaking": "When I watch football, I prefer the Bengali commentary because it is more exciting.",
+          "writing": "Political commentary on television often influences how viewers judge their leaders."
+        },
+        "syn": ["narration", "analysis", "explanation"],
+        "ant": [],
+        "col": ["cricket commentary", "live commentary", "running commentary", "political commentary", "a commentary on something", "provide commentary"],
+        "grammar": "Countable or uncountable noun. Pattern: a commentary ON something. A \"running commentary\" is a continuous description of what is happening.",
+        "mistakes": "A commentary is long and continuous. For one short remark use \"comment\": \"He made a comment about my shirt\", not \"a commentary\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A comment is one sentence; a commentARY goes on and on, like the voice during a cricket match.",
+        "formation": "comment (noun) + -ary → commentary (noun). Plural: commentaries.",
+        "affixes": ["-ary"],
+        "forms": ["commentaries"]
+      },
+      {
+        "word": "commentator",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who describes an event on TV or radio while it is happening; or an expert who gives opinions about the news.",
+        "bn": "ধারাভাষ্যকার; ভাষ্যকার",
+        "ipa": "/ˈkɑːmənteɪtər/",
+        "say": "KOM-un-tay-ter",
+        "ex": {
+          "everyday": "The commentator got so excited that he shouted when the batsman hit a six.",
+          "professional": "A well-known political commentator will speak at the conference.",
+          "speaking": "My favorite cricket commentator explains the game so clearly that even beginners understand it.",
+          "writing": "Some commentators argue that social media has made political debate more aggressive."
+        },
+        "syn": ["broadcaster", "analyst", "observer"],
+        "ant": [],
+        "col": ["sports commentator", "political commentator", "cricket commentator", "television commentator", "some commentators argue"],
+        "grammar": "Countable noun for a person. Useful in essays: Some commentators argue / believe / suggest that ...",
+        "mistakes": "A person who writes comments under an online post is a \"commenter\", not a \"commentator\". Spelling: -ator, not \"commentater\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "-ator is a doer: narrator, operator, commentator.",
+        "formation": "comment + -ator (a person who does something) → commentator.",
+        "affixes": ["-ator"],
+        "forms": ["commentators"]
+      }
+    ]
+  },
+  {
+    "id": "converse",
+    "base": "converse",
+    "lists": ["oxford3000", "ielts", "everyday"],
+    "topics": ["society", "education"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "To converse is the formal verb: to talk with someone. A conversation is the talk itself — by far the most common word in the family. Conversational describes language that is informal, like everyday talk, and skills connected with talking.",
+    "root": { "form": "conversari (con + versare)", "origin": "Latin", "meaning": "to keep company with, to live among people" },
+    "usage": {
+      "basic": "I talked with my manager for a long time about my future.",
+      "improved": "I had a long conversation with my manager about my future.",
+      "target": "conversation",
+      "why": "\"Have a conversation\" presents the talk as one complete, meaningful event, and you can describe it exactly with an adjective: a long, private, honest or difficult conversation.",
+      "avoid": "The verb \"converse\" is formal and rare in speech: \"I conversed with my friend\" sounds stiff — say \"talked\" or \"chatted\". And a conversation is informal and two-way; a formal meeting to decide something is a \"discussion\", and one person speaking to a group gives a \"talk\"."
+    },
+    "related": [
+      { "word": "chat", "note": "A friendly, informal conversation about unimportant things. Lighter than conversation." },
+      { "word": "discussion", "note": "A serious talk in which people exchange ideas, usually to decide something." },
+      { "word": "dialogue", "note": "The words spoken in a book, play or film; or formal talks between groups that disagree." }
+    ],
+    "lookalikes": [
+      { "word": "conversely", "note": "An adverb meaning \"in the opposite way\" (Some people love cities; conversely, others prefer villages). It comes from a different word \"converse\" (the opposite), not from conversation." },
+      { "word": "conservation", "note": "Protecting nature or saving resources. Only the letters s and v change places — converSAtion (talk) and conserVAtion (protection) — a very common spelling slip." }
+    ],
+    "members": [
+      {
+        "word": "converse",
+        "pos": "verb",
+        "role": "base",
+        "def": "To talk with someone (a formal word).",
+        "bn": "কথোপকথন করা; আলাপ করা",
+        "ipa": "/kənˈvɜːrs/",
+        "say": "kun-VURS",
+        "ex": {
+          "everyday": "The two old friends conversed quietly in a corner of the room.",
+          "professional": "Applicants must be able to converse fluently with customers in English.",
+          "speaking": "After two years of practice, I can converse comfortably with native speakers.",
+          "writing": "Children who regularly converse with adults tend to develop a wider vocabulary."
+        },
+        "syn": ["talk", "speak", "chat"],
+        "ant": [],
+        "col": ["converse with someone", "converse in English", "converse fluently", "converse freely", "be able to converse"],
+        "grammar": "Intransitive verb: converse WITH someone (ABOUT something); converse IN a language. Formal — common in job adverts and written English.",
+        "mistakes": "Do not say \"converse him\" or \"converse to him\". Say \"converse with him\". In everyday speech, \"talk to / with him\" is more natural.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "con- means \"with\": to CONverse is to talk WITH someone, never alone.",
+        "formation": "From Latin conversari (to keep company with). Base verb of the family; drop -e and add -ation for the noun.",
+        "affixes": ["con-"],
+        "forms": ["converses", "conversed", "conversing"]
+      },
+      {
+        "word": "conversation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "An informal talk between two or more people.",
+        "bn": "কথোপকথন; আলাপ",
+        "ipa": "/ˌkɑːnvərˈseɪʃən/",
+        "say": "kon-ver-SAY-shun",
+        "ex": {
+          "everyday": "I had a long conversation with my mother on the phone.",
+          "professional": "Let's continue this conversation after the meeting.",
+          "speaking": "I enjoy having deep conversations with my friends over a cup of tea.",
+          "writing": "Face-to-face conversation builds stronger relationships than text messages do."
+        },
+        "syn": ["talk", "chat", "discussion", "dialogue"],
+        "ant": [],
+        "col": ["have a conversation", "start a conversation", "a conversation with someone", "a conversation about something", "telephone conversation", "private conversation"],
+        "grammar": "Countable (a long conversation) or uncountable (the art of conversation). Pattern: have a conversation WITH someone ABOUT something.",
+        "mistakes": "Do not say \"make a conversation\" or \"do a conversation\". Say \"have a conversation\". (\"Make conversation\", with no article, has a special meaning: to talk just to be polite.)",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "A conVERSation needs at least two VERSions of the story — yours and mine.",
+        "formation": "converse (verb) − e + -ation → conversation (noun).",
+        "affixes": ["con-", "-ation"],
+        "forms": ["conversations"]
+      },
+      {
+        "word": "conversational",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Informal and relaxed, like everyday talk; or connected with conversation.",
+        "bn": "কথ্য; আলাপচারিতার ঢঙের",
+        "ipa": "/ˌkɑːnvərˈseɪʃənəl/",
+        "say": "kon-ver-SAY-shuh-nul",
+        "ex": {
+          "everyday": "The book is written in a friendly, conversational style.",
+          "professional": "The job requires conversational Japanese, not full fluency.",
+          "speaking": "My conversational English is quite good, but I still struggle with academic writing.",
+          "writing": "Language courses should place greater emphasis on conversational skills than on grammar rules alone."
+        },
+        "syn": ["informal", "chatty", "casual"],
+        "ant": ["formal"],
+        "col": ["conversational English", "conversational skills", "conversational style", "conversational tone", "conversational level"],
+        "grammar": "Adjective, usually before a noun. \"Conversational + a language\" means good enough for everyday talk, but not perfect.",
+        "mistakes": "Do not say \"conversation English\". Say \"conversational English\". And keep a conversational style out of IELTS Task 2 essays, which must be formal.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "conversation + al: the level of English you need for a conversation — conversational English.",
+        "formation": "conversation (noun) + -al → conversational (adjective).",
+        "affixes": ["con-", "-ation", "-al"],
+        "forms": []
+      }
+    ]
+  }
+]

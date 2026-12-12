@@ -1,0 +1,88 @@
+{
+  "batch": "27",
+  "reviewed": [
+    "honor", "ready", "art", "charity", "civil", "classify", "colony", "custom",
+    "democracy", "ethnic", "faith", "festival", "history", "human", "inherit",
+    "linguistic", "literature", "military", "minor", "major", "myth", "music",
+    "neighbor", "parent", "peace", "philosophy", "public", "race"
+  ],
+  "patches": [
+    {
+      "family": "democracy", "word": "democracy", "pos": "noun", "field": "memory",
+      "old": "DEMO = people (as in a street demo), CRACY = rule. The people rule.",
+      "new": "DEMO = people, CRACY = rule: the people rule. Picture a street demo full of people asking for a vote.",
+      "category": "etymology",
+      "reason": "\"Demo\" in a street demo is short for demonstration (Latin demonstrare), not Greek demos, so \"as in\" states a false link."
+    },
+    {
+      "family": "democracy", "word": "democratic", "pos": "adjective", "field": "formation",
+      "old": "democrat + -ic → democratic (adjective).",
+      "new": "democracy → democrat- + -ic → democratic (adjective). The -cy ending changes to -t- before -ic.",
+      "category": "etymology",
+      "reason": "Democratic is older than democrat and the democrat entry itself says democrat was shortened from democracy / democratic, so deriving democratic from democrat is circular and wrong."
+    },
+    {
+      "family": "history", "field": "lookalike:story",
+      "old": "A description of events, real or imagined, told to entertain. In Bengali both can be translated with similar words, but in English history = real past, story = a tale.",
+      "new": "A description of events, real or imagined, told to entertain. Both words grew from the same Latin word (historia), but in English history = the real past, story = a tale.",
+      "category": "other",
+      "reason": "The Bengali words (ইতিহাস / গল্প, কাহিনি) are not similar; the real reason the two English words look alike is their shared Latin source."
+    },
+    {
+      "family": "human", "word": "human", "pos": "adjective", "field": "formation",
+      "old": "The same word as the noun, used as an adjective.",
+      "new": "The same word as the noun. The adjective is the older use (from Latin humanus, of people); the noun grew from it.",
+      "category": "etymology",
+      "reason": "The direction is reversed: human was an adjective first and the noun is the adjective used as a noun."
+    },
+    {
+      "family": "music", "field": "lookalike:muse",
+      "old": "As a verb, to think deeply; as a noun, a source of ideas for an artist. Related in origin, but not used for music itself.",
+      "new": "As a noun, a source of ideas for an artist (from the Greek Muses, like music); as a verb, to think deeply (a separate word in origin). Neither is used for music itself.",
+      "category": "etymology",
+      "reason": "Only the noun muse comes from the Muses; the verb muse (to ponder) comes from Old French muser and is not related to music."
+    }
+  ],
+  "flags": [
+    {
+      "family": "military", "word": "militant", "pos": "adjective", "field": "forms",
+      "category": "inflection",
+      "issue": "forms lists \"militants\", which is the plural of the noun, on an adjective entry (an adjective has no plural). Either clear the forms list or add a separate noun member \"militant\" that carries it."
+    },
+    {
+      "family": "race", "word": "racist", "pos": "adjective", "field": "forms",
+      "category": "inflection",
+      "issue": "forms lists \"racists\", the plural of the noun, on an adjective entry. Either clear the forms list or add a separate noun member \"racist\" that carries it."
+    },
+    {
+      "family": "classify", "word": "class", "pos": "noun", "field": "member",
+      "category": "derivation",
+      "issue": "The member is labelled role \"derived\", but its own formation note (correctly) calls it the base noun from which classify is built (class + -ify). The role label should mark it as the root / source word, not as a derivative of classify."
+    },
+    {
+      "family": "peace", "word": "peacekeeping", "pos": "noun", "field": "syn",
+      "category": "definition",
+      "issue": "The only synonym given is \"peace enforcement\". In international usage that is a different and stronger activity (using force to impose peace), not a synonym of peacekeeping. I would replace it with a neutral paraphrase such as \"keeping the peace\" or leave the list empty."
+    },
+    {
+      "family": "linguistic", "word": "linguistics", "pos": "noun", "field": "ex.writing",
+      "category": "example",
+      "issue": "\"Research in linguistics shows that children learn a second language more easily than adults\" presents a disputed popular claim as an established research finding. I would use a neutral sentence, for example \"Research in linguistics helps teachers understand how people learn a second language.\""
+    },
+    {
+      "family": "linguistic", "word": "linguistics", "pos": "noun", "field": "ex.everyday",
+      "category": "example",
+      "issue": "The example names a real institution (Dhaka University). If the no-real-organizations rule applies to existing examples, change it to \"at university\" or \"at a public university\"."
+    },
+    {
+      "family": "literature", "word": "literature", "pos": "noun", "field": "ex.speaking",
+      "category": "example",
+      "issue": "The example names a real person (Rabindranath Tagore). It is accurate and culturally apt, but it breaks the no-named-real-people rule if that rule applies to existing examples; an unnamed version would be \"especially the short stories written a century ago\"."
+    },
+    {
+      "family": "philosophy", "word": "philosopher", "pos": "noun", "field": "ex.speaking",
+      "category": "example",
+      "issue": "The example names a real person (Socrates). Accurate, but flagged for the same no-named-real-people rule; an unnamed version would be \"I admire the ancient philosophers who kept asking questions that nobody else dared to ask.\""
+    }
+  ]
+}

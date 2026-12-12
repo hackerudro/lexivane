@@ -1,0 +1,662 @@
+[
+  {
+    "id": "approximate",
+    "base": "approximate",
+    "lists": ["awl", "ielts", "oxford3000", "science", "business"],
+    "topics": ["science", "economy", "education"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Approximate (adjective) describes a number or amount that is close to the real one but not exact. Approximately is the adverb you put before a number. An approximation is a number or idea that is close but not exact. Approximate (verb, said with \"-mayt\" at the end) means to be close to something.",
+    "root": { "form": "ad- + proximus", "origin": "Latin", "meaning": "to come very near to" },
+    "usage": {
+      "basic": "About 60 percent of the people in the survey said they shop online.",
+      "improved": "Approximately 60 percent of the people in the survey said they shop online.",
+      "target": "Approximately",
+      "why": "\"Approximately\" is the formal word for \"about\" before numbers. It is exactly what examiners expect when you describe data in IELTS Writing Task 1.",
+      "avoid": "Do not use \"approximately\" in relaxed conversation — \"I'll be there in approximately ten minutes\" sounds like a robot. Say \"about\" or \"around\". Also do not use it with words that are already unclear: \"approximately many people\" is wrong."
+    },
+    "related": [
+      { "word": "roughly", "note": "About; not exactly. Less formal than approximately, good for speaking." },
+      { "word": "estimate", "note": "To guess a number or size using the information you have. An estimate gives an approximate figure." },
+      { "word": "exact", "note": "The opposite idea: completely correct in every detail." }
+    ],
+    "lookalikes": [
+      { "word": "appropriate", "note": "Right for a situation. It looks similar at the start (appro-), but the meaning is completely different." },
+      { "word": "proximity", "note": "Nearness in space or time. It shares the Latin root (proximus = nearest), but it is a separate family." }
+    ],
+    "members": [
+      {
+        "word": "approximate",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Close to the correct number, time or amount, but not exact.",
+        "bn": "আনুমানিক, মোটামুটি",
+        "ipa": "/əˈprɑːksɪmət/",
+        "say": "uh-PROK-sih-mut",
+        "ex": {
+          "everyday": "Can you give me an approximate idea of how much the repair will cost?",
+          "professional": "The approximate delivery time is three to five working days.",
+          "speaking": "I do not know the exact population of my city, but the approximate figure is two million.",
+          "writing": "The table shows the approximate number of visitors to four museums in 2020."
+        },
+        "syn": ["rough", "estimated", "near"],
+        "ant": ["exact", "precise"],
+        "col": ["approximate cost", "approximate number", "approximate time", "approximate figure", "approximate value", "an approximate idea"],
+        "grammar": "Adjective, usually before a noun (the approximate cost). The adjective ends in the weak sound \"-mut\".",
+        "mistakes": "Do not put the adjective before a number: say \"approximately 50 people\", not \"approximate 50 people\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "apPROXIMate — think of \"proximity\" (nearness). An approximate number is NEAR the real one.",
+        "formation": "From Latin approximatus: ad- (to) + proximus (nearest). The ending -ate here makes an adjective.",
+        "affixes": ["-ate"],
+        "forms": []
+      },
+      {
+        "word": "approximately",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "About; close to a number or amount but not exactly.",
+        "bn": "প্রায়, আনুমানিক",
+        "ipa": "/əˈprɑːksɪmətli/",
+        "say": "uh-PROK-sih-mut-lee",
+        "ex": {
+          "everyday": "The journey takes approximately two hours by train.",
+          "professional": "The project will cost approximately 40,000 dollars.",
+          "speaking": "I have been learning English for approximately five years.",
+          "writing": "Approximately one third of the food produced in the world is wasted every year."
+        },
+        "syn": ["about", "roughly", "around", "nearly"],
+        "ant": ["exactly", "precisely"],
+        "col": ["approximately half", "approximately 20 percent", "approximately equal", "approximately the same", "approximately one in five"],
+        "grammar": "Adverb. Goes directly before a number, amount or time: approximately 200 people. More formal than about / around.",
+        "mistakes": "Do not use it together with another \"about\" word: \"approximately about 50\" is wrong. Also avoid it with exact-looking numbers: \"approximately 3,417 people\" sounds strange.",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "The sign ≈ in mathematics means \"approximately equal to\".",
+        "formation": "approximate (adjective) + -ly → approximately (adverb).",
+        "affixes": ["-ly"],
+        "forms": []
+      },
+      {
+        "word": "approximation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A number, amount or description that is close to the real one but not exact.",
+        "bn": "আনুমানিক হিসাব বা মান",
+        "ipa": "/əˌprɑːksɪˈmeɪʃən/",
+        "say": "uh-prok-sih-MAY-shun",
+        "ex": {
+          "everyday": "This is only an approximation, but I think we need about ten liters of paint.",
+          "professional": "The figure is a rough approximation based on last year's sales.",
+          "speaking": "I cannot tell you the exact price, so I will give you an approximation.",
+          "writing": "Official unemployment figures are often only an approximation of the real situation."
+        },
+        "syn": ["estimate", "rough guess", "rough figure"],
+        "ant": [],
+        "col": ["rough approximation", "close approximation", "a good approximation", "an approximation of", "only an approximation"],
+        "grammar": "Countable noun. Pattern: an approximation OF / TO something. Common adjectives: rough, close, reasonable.",
+        "mistakes": "For an everyday guess about cost or time, \"estimate\" is more natural: \"Can you give me an estimate?\"",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "A map is an approximation of the real land: close enough to use, never exact.",
+        "formation": "approximate (verb) − e + -ion → approximation (noun).",
+        "affixes": ["-ion"],
+        "forms": ["approximations"]
+      },
+      {
+        "word": "approximate",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To be very close to something in amount, quality or nature, without being exactly the same.",
+        "bn": "কাছাকাছি হওয়া, প্রায় সমান হওয়া",
+        "ipa": "/əˈprɑːksɪmeɪt/",
+        "say": "uh-PROK-sih-mayt",
+        "ex": {
+          "everyday": "The color of the new paint approximates the old one, but it is not a perfect match.",
+          "professional": "The final cost approximated our original estimate.",
+          "speaking": "No online course can fully approximate the experience of sitting in a real classroom, in my opinion.",
+          "writing": "Laboratory tests can only approximate the conditions that exist in the real world."
+        },
+        "syn": ["come close to", "resemble", "be near to"],
+        "ant": [],
+        "col": ["approximate the cost", "approximate the conditions", "closely approximate", "roughly approximate", "approximate to"],
+        "grammar": "Formal verb. approximate + noun, or (more British) approximate TO + noun. The verb ends in the strong sound \"-mayt\"; the adjective ends in \"-mut\".",
+        "mistakes": "Do not use the verb to mean \"guess a number\" in daily speech — say \"estimate\": \"I estimate the cost at 500 dollars.\"",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "Verb = \"-MAYT\" (an action, stronger sound). Adjective = \"-mut\" (weak sound). The same rule works for separate and estimate.",
+        "formation": "The same spelling as the adjective, but with the verb ending -ate said as \"-ayt\".",
+        "affixes": ["-ate"],
+        "forms": ["approximates", "approximated", "approximating"]
+      }
+    ]
+  },
+  {
+    "id": "attribute",
+    "base": "attribute",
+    "lists": ["awl", "ielts", "oxford5000", "science"],
+    "topics": ["science", "society", "economy"],
+    "level": "C1",
+    "priority": 2,
+    "relation": "Attribute (verb, stress on -TRIB-) means to say that something is caused by, or was made by, a particular thing or person. An attribute (noun, stress on AT-) is a quality that belongs to someone or something. Attribution is the act of saying who made or caused something. Attributable describes a result that can be explained by a named cause.",
+    "root": { "form": "ad- + tribuere", "origin": "Latin", "meaning": "to give or assign to" },
+    "usage": {
+      "basic": "Experts say the rise in obesity is because of fast food and too little exercise.",
+      "improved": "Experts attribute the rise in obesity to fast food and a lack of exercise.",
+      "target": "attribute",
+      "why": "\"Attribute A to B\" names the cause in a careful, academic way. It shows this is the experts' explanation, which is exactly the tone needed for IELTS Writing Task 2.",
+      "avoid": "Do not use \"attribute\" for simple everyday reasons. \"I attribute my lateness to the bus\" sounds far too formal — say \"I was late because of the bus\". And never use it without \"to\": the pattern is always attribute something TO something."
+    },
+    "related": [
+      { "word": "ascribe", "note": "To say that something is caused by or belongs to something. Very formal; same pattern: ascribe A to B." },
+      { "word": "credit", "note": "To say that someone is responsible for something good: She is credited with the discovery." },
+      { "word": "characteristic", "note": "A typical quality of a person or thing. Close to the noun attribute." }
+    ],
+    "lookalikes": [
+      { "word": "contribute", "note": "To give something (money, help, ideas) to a shared goal. It shares the root -tribute, but it is a different family." },
+      { "word": "distribute", "note": "To give things out to many people. Another -tribute word with a different meaning." }
+    ],
+    "members": [
+      {
+        "word": "attribute",
+        "pos": "verb",
+        "role": "base",
+        "def": "To say or believe that something is caused by, or was made or said by, a particular thing or person.",
+        "bn": "(কোনো কিছুকে) কারণ হিসেবে চিহ্নিত করা; কারও কাজ বা কথা বলে গণ্য করা",
+        "ipa": "/əˈtrɪbjuːt/",
+        "say": "uh-TRIB-yoot",
+        "ex": {
+          "everyday": "My grandmother attributes her long life to walking every morning.",
+          "professional": "The manager attributed the increase in sales to the new marketing campaign.",
+          "speaking": "I attribute most of my success at school to my mother, who always encouraged me.",
+          "writing": "Many scientists attribute the recent rise in global temperatures to human activity."
+        },
+        "syn": ["ascribe", "credit", "put down to"],
+        "ant": [],
+        "col": ["attribute success to", "attribute the rise to", "attribute the problem to", "be widely attributed to", "be commonly attributed to", "be directly attributed to"],
+        "grammar": "Always: attribute + something + TO + cause / person. Very common in the passive: The delay was attributed to bad weather. The quote is attributed to Einstein.",
+        "mistakes": "Do not say \"attribute the success with hard work\" or \"attribute for\". The only preposition is \"to\": attribute the success TO hard work.",
+        "cefr": "C1",
+        "freq": "high",
+        "memory": "Verb = uh-TRIB-yoot. You \"give\" (tribute) the result TO its cause.",
+        "formation": "From Latin attribuere: ad- (to) + tribuere (to give). The verb is stressed on the second syllable.",
+        "affixes": ["ad-"],
+        "forms": ["attributes", "attributed", "attributing"]
+      },
+      {
+        "word": "attribute",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A quality or feature that someone or something has, usually a good or useful one.",
+        "bn": "গুণ, বৈশিষ্ট্য",
+        "ipa": "/ˈætrɪbjuːt/",
+        "say": "AT-rih-byoot",
+        "ex": {
+          "everyday": "Patience is the most important attribute of a good parent.",
+          "professional": "The key attributes we look for in a candidate are honesty and teamwork.",
+          "speaking": "I think kindness is the attribute I admire most in my best friend.",
+          "writing": "Creativity and flexibility are essential attributes for workers in the modern economy."
+        },
+        "syn": ["quality", "characteristic", "feature", "trait"],
+        "ant": [],
+        "col": ["key attribute", "essential attribute", "personal attributes", "physical attributes", "positive attribute", "attributes of a leader"],
+        "grammar": "Countable noun. Pattern: an attribute OF someone / something. The noun is stressed on the FIRST syllable.",
+        "mistakes": "Stress: the noun is AT-rih-byoot, the verb is uh-TRIB-yoot. Saying the noun with verb stress is a very common error.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Noun = stress at the front, like many noun/verb pairs: a REcord / to reCORD, an ATtribute / to atTRIBute.",
+        "formation": "The same spelling as the verb, but the stress moves to the first syllable for the noun.",
+        "affixes": [],
+        "forms": ["attributes"]
+      },
+      {
+        "word": "attribution",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of saying who made, said or caused something.",
+        "bn": "কৃতিত্ব বা উৎস নির্দেশ; কারণ নির্ধারণ",
+        "ipa": "/ˌætrɪˈbjuːʃən/",
+        "say": "at-rih-BYOO-shun",
+        "ex": {
+          "everyday": "You can share the photo online, but only with attribution to the photographer.",
+          "professional": "All images in the report need proper attribution to their original source.",
+          "speaking": "I think the attribution of that famous saying to Einstein is probably wrong.",
+          "writing": "Using another writer's ideas without attribution is considered a serious academic offense."
+        },
+        "syn": ["credit", "acknowledgment"],
+        "ant": [],
+        "col": ["proper attribution", "without attribution", "attribution to the source", "the attribution of blame", "correct attribution"],
+        "grammar": "Usually uncountable. Patterns: the attribution OF something TO someone; with / without attribution.",
+        "mistakes": "Do not confuse attribution (naming the source or cause) with attribute (a quality) or contribution (something you give).",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "A photo credit under a picture — \"Photo: Rahim Khan\" — is attribution.",
+        "formation": "attribute (verb) − e + -ion → attribution (noun).",
+        "affixes": ["-ion"],
+        "forms": ["attributions"]
+      },
+      {
+        "word": "attributable",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Caused by a particular thing; able to be explained by it.",
+        "bn": "(কোনো নির্দিষ্ট কারণে) ঘটেছে বলে ধরা যায় এমন",
+        "ipa": "/əˈtrɪbjətəbəl/",
+        "say": "uh-TRIB-yuh-tuh-bul",
+        "ex": {
+          "everyday": "The doctor said my headaches were attributable to a lack of sleep.",
+          "professional": "About half of the growth is attributable to our new online store.",
+          "speaking": "I believe my good health is largely attributable to the food I ate as a child in my village.",
+          "writing": "A large share of urban air pollution is directly attributable to road traffic."
+        },
+        "syn": ["due to", "caused by", "the result of"],
+        "ant": [],
+        "col": ["attributable to", "directly attributable to", "largely attributable to", "partly attributable to", "deaths attributable to smoking"],
+        "grammar": "Adjective used after be or after a noun, never before a noun: The loss is attributable TO poor planning. Always followed by \"to\".",
+        "mistakes": "Do not say \"an attributable reason\". Say \"The problem is attributable to …\". Always keep \"to\" after it.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "attribut(e) + able = \"can be attributed\". It replaces \"because of\" in formal writing.",
+        "formation": "attribute (verb) − e + -able → attributable (adjective).",
+        "affixes": ["-able"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "coherent",
+    "base": "coherent",
+    "lists": ["awl", "ielts", "oxford5000"],
+    "topics": ["education", "government"],
+    "level": "C1",
+    "priority": 2,
+    "relation": "Coherent describes ideas, writing or speech in which all the parts fit together clearly. Coherence is this quality (it is one of the four IELTS Writing and Speaking marking areas). Coherently describes how someone speaks or writes. Incoherent is the opposite: confused and impossible to follow.",
+    "root": { "form": "co- + haerere", "origin": "Latin", "meaning": "to stick together" },
+    "usage": {
+      "basic": "Her essay was easy to follow because all the ideas were connected well.",
+      "improved": "Her essay was coherent and easy to follow.",
+      "target": "coherent",
+      "why": "\"Coherent\" says in one word that every part connects logically with the others. It is the exact word teachers and examiners use for well-organized writing.",
+      "avoid": "Do not use \"coherent\" to mean simply \"correct\" or \"good\". A coherent argument can still be wrong. And do not use it for things that only need to be clear, like handwriting or a photo — say \"clear\"."
+    },
+    "related": [
+      { "word": "cohesion", "note": "The way sentences are joined with linking words and pronouns. Coherence = ideas make sense together; cohesion = the language ties them together. IELTS marks \"Coherence and Cohesion\"." },
+      { "word": "logical", "note": "Based on clear reasoning. A coherent text is always logical in its order." },
+      { "word": "consistent", "note": "Not changing; not disagreeing with itself. A coherent plan is usually consistent too." }
+    ],
+    "lookalikes": [
+      { "word": "inherent", "note": "A natural, built-in part of something (the risks inherent in surgery). It rhymes with coherent but has a different meaning." }
+    ],
+    "members": [
+      {
+        "word": "coherent",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Clear, well organized and easy to understand because all the parts fit together.",
+        "bn": "সুসংগত, গোছানো ও সহজবোধ্য",
+        "ipa": "/koʊˈhɪrənt/",
+        "say": "koh-HEER-unt",
+        "ex": {
+          "everyday": "I was so tired that I could not give a coherent answer.",
+          "professional": "We need a coherent strategy before we enter a new market.",
+          "speaking": "When I am nervous, I find it hard to give a coherent explanation of my ideas.",
+          "writing": "The government lacks a coherent policy for dealing with youth unemployment."
+        },
+        "syn": ["logical", "clear", "well organized", "consistent"],
+        "ant": ["incoherent", "confused", "disorganized"],
+        "col": ["coherent argument", "coherent strategy", "coherent policy", "coherent explanation", "coherent plan", "coherent whole"],
+        "grammar": "Adjective. Before a noun (a coherent plan) or after be (His story was not coherent). Used for ideas, plans, texts and speech — and for a person who can speak clearly (She was barely coherent after the accident).",
+        "mistakes": "The h is pronounced: koh-HEER-unt. Do not say \"co-erent\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "co- = together + here = stick (like adHEREnt, adhesive). Coherent ideas STICK TOGETHER.",
+        "formation": "From Latin cohaerere: co- (together) + haerere (to stick). The ending -ent makes an adjective.",
+        "affixes": ["co-", "-ent"],
+        "forms": []
+      },
+      {
+        "word": "coherence",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The quality of being clear and logical, with all the parts connected well.",
+        "bn": "সংগতি, ভাবের ধারাবাহিকতা",
+        "ipa": "/koʊˈhɪrəns/",
+        "say": "koh-HEER-uns",
+        "ex": {
+          "everyday": "The film has great action scenes, but the story has no coherence.",
+          "professional": "The presentation lacked coherence because each team wrote its slides separately.",
+          "speaking": "My teacher told me to work on the coherence of my answers by planning before I speak.",
+          "writing": "Clear paragraphs and linking words give an essay coherence."
+        },
+        "syn": ["logic", "consistency", "unity"],
+        "ant": ["incoherence", "confusion"],
+        "col": ["lack coherence", "coherence and cohesion", "give coherence to", "overall coherence", "a lack of coherence", "improve coherence"],
+        "grammar": "Uncountable noun: no \"a\" and no plural. Common verbs: lack / have / give / improve coherence.",
+        "mistakes": "Do not say \"a coherence\" or \"coherences\". Say \"The essay lacks coherence.\"",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "IELTS band descriptors: \"Coherence and Cohesion\" — 25% of your Writing mark.",
+        "formation": "coherent (adjective) − -t + -ce → coherence (noun). -ent changes to -ence.",
+        "affixes": ["co-", "-ence"],
+        "forms": []
+      },
+      {
+        "word": "coherently",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a clear and logical way that is easy to follow.",
+        "bn": "গুছিয়ে, সুসংগতভাবে",
+        "ipa": "/koʊˈhɪrəntli/",
+        "say": "koh-HEER-unt-lee",
+        "ex": {
+          "everyday": "He was so angry that he could not speak coherently.",
+          "professional": "Candidates must be able to present their ideas coherently in writing.",
+          "speaking": "I practice every day so that I can speak coherently for two minutes in Part 2.",
+          "writing": "Students who read widely usually learn to express their opinions more coherently."
+        },
+        "syn": ["logically", "clearly"],
+        "ant": ["incoherently"],
+        "col": ["speak coherently", "think coherently", "write coherently", "argue coherently", "express yourself coherently"],
+        "grammar": "Adverb of manner. Usually after the verb or its object: explain your ideas coherently.",
+        "mistakes": "Do not say \"speak coherent\". After an action verb use the adverb: \"speak coherently\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "coherent + ly. Its best friends are speak, think and write.",
+        "formation": "coherent (adjective) + -ly → coherently (adverb).",
+        "affixes": ["co-", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "incoherent",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not clear and hard to understand, because the words or ideas are not connected.",
+        "bn": "অসংলগ্ন, এলোমেলো",
+        "ipa": "/ˌɪnkoʊˈhɪrənt/",
+        "say": "in-koh-HEER-unt",
+        "ex": {
+          "everyday": "After the accident he was shocked and almost incoherent.",
+          "professional": "The first draft of the proposal was long and incoherent.",
+          "speaking": "When I woke up from the operation, my speech was completely incoherent.",
+          "writing": "An essay without a clear plan often becomes an incoherent list of unrelated points."
+        },
+        "syn": ["confused", "unclear", "rambling", "disjointed"],
+        "ant": ["coherent", "clear"],
+        "col": ["incoherent speech", "incoherent argument", "incoherent policy", "almost incoherent", "incoherent with anger"],
+        "grammar": "Adjective. For texts and ideas (an incoherent argument) and for people who cannot speak clearly because of strong emotion, illness or alcohol (incoherent WITH rage).",
+        "mistakes": "The negative is \"incoherent\", not \"uncoherent\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "in- = not. Ideas that do NOT stick together → incoherent.",
+        "formation": "in- (not) + coherent → incoherent.",
+        "affixes": ["in-", "-ent"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "compile",
+    "base": "compile",
+    "lists": ["awl", "ielts", "oxford5000", "technology"],
+    "topics": ["technology", "education", "science"],
+    "level": "C1",
+    "priority": 3,
+    "relation": "Compile is the action: to collect information from different places and put it together in one list, report or book. A compilation is the thing that is made this way. A compiler is a person who compiles — or, in computing, a program that turns code written by people into a form a computer can run.",
+    "root": { "form": "compilare", "origin": "Latin", "meaning": "to gather together in a pile" },
+    "usage": {
+      "basic": "The team collected the results from all the branches and put them together in one report.",
+      "improved": "The team compiled the results from all the branches into one report.",
+      "target": "compiled",
+      "why": "\"Compile\" covers two steps in one word: gathering pieces of information from different sources AND arranging them into one document.",
+      "avoid": "Do not use \"compile\" when you create something from your own ideas. You write a story or an essay; you compile a list, a report or statistics from existing information. And do not use it for collecting objects: \"I compile stamps\" is wrong — say \"I collect stamps\"."
+    },
+    "related": [
+      { "word": "collect", "note": "To bring things together. Compile adds the idea of organizing the collected information into one document." },
+      { "word": "gather", "note": "To bring together information or things from different places. Less formal than compile." },
+      { "word": "assemble", "note": "To put parts together to make a whole thing or a group." }
+    ],
+    "lookalikes": [
+      { "word": "comply", "note": "To obey a rule or request (comply with the law). Similar letters, completely different meaning." },
+      { "word": "compel", "note": "To force someone to do something. Do not confuse compiled with compelled." }
+    ],
+    "members": [
+      {
+        "word": "compile",
+        "pos": "verb",
+        "role": "base",
+        "def": "To collect information from different places and put it together in a list, report or book.",
+        "bn": "সংকলন করা, তথ্য একত্র করে সাজানো",
+        "ipa": "/kəmˈpaɪl/",
+        "say": "kum-PYLE",
+        "ex": {
+          "everyday": "I compiled a list of all the things we need for the trip.",
+          "professional": "Please compile the monthly figures and send them to the finance team.",
+          "speaking": "For my final project, I compiled data from more than fifty online surveys.",
+          "writing": "According to statistics compiled by the United Nations, the world's urban population is growing rapidly."
+        },
+        "syn": ["collect", "gather", "put together", "assemble"],
+        "ant": [],
+        "col": ["compile a list", "compile a report", "compile data", "compile statistics", "compile information", "compiled by"],
+        "grammar": "Transitive: compile + list / report / data. Patterns: compile something FROM sources; compile something INTO a report. Often passive: figures compiled BY the ministry.",
+        "mistakes": "Do not say \"compile up\" or \"compile together\". Just \"compile a report\". In computing, you compile code or a program.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "comPILE: you make a neat PILE of information from many places.",
+        "formation": "From Latin compilare (to gather together): com- (together) + pilare.",
+        "affixes": ["com-"],
+        "forms": ["compiles", "compiled", "compiling"]
+      },
+      {
+        "word": "compilation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A collection of things, such as songs, stories or facts, brought together from different places; or the act of making it.",
+        "bn": "সংকলন",
+        "ipa": "/ˌkɑːmpɪˈleɪʃən/",
+        "say": "kom-pih-LAY-shun",
+        "ex": {
+          "everyday": "I am watching a compilation of funny cat videos.",
+          "professional": "The compilation of the annual report takes about three weeks.",
+          "speaking": "My favorite album is a compilation of old Bengali folk songs.",
+          "writing": "The compilation of accurate data is the first step in any serious study of poverty."
+        },
+        "syn": ["collection", "anthology", "selection"],
+        "ant": [],
+        "col": ["a compilation of", "compilation album", "video compilation", "data compilation", "the compilation of a report"],
+        "grammar": "Countable for the product (a compilation OF songs). Uncountable for the process (the compilation of the data took months).",
+        "mistakes": "Pronunciation: the i is short — kom-pih-LAY-shun, not \"kom-PYE-lay-shun\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "A \"Greatest Hits\" album is a compilation: the best songs gathered from many albums.",
+        "formation": "compile (verb) − e + -ation → compilation (noun). The vowel sound changes from \"eye\" to short \"ih\".",
+        "affixes": ["-ation"],
+        "forms": ["compilations"]
+      },
+      {
+        "word": "compiler",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who collects information into a book or list; in computing, a program that changes code written by people into a form the computer can run.",
+        "bn": "সংকলক; (কম্পিউটারে) কম্পাইলার — কোডকে যন্ত্রের ভাষায় রূপান্তরকারী প্রোগ্রাম",
+        "ipa": "/kəmˈpaɪlər/",
+        "say": "kum-PY-ler",
+        "ex": {
+          "everyday": "The compiler of this crossword must really love difficult words.",
+          "professional": "The compiler reported three errors in the new code.",
+          "speaking": "When I started learning programming, I did not understand what a compiler actually does.",
+          "writing": "The compilers of the report warn that the figures for rural areas may be incomplete."
+        },
+        "syn": ["editor", "collector"],
+        "ant": [],
+        "col": ["compiler error", "run the compiler", "dictionary compiler", "the compilers of the report", "compiler warning"],
+        "grammar": "Countable noun. Today it is used most often in computing (a C++ compiler). For people: the compiler OF a dictionary / report.",
+        "mistakes": "Do not call someone who writes original books a compiler — that is an author. A compiler brings together existing material.",
+        "cefr": null,
+        "freq": "low",
+        "memory": "-er = the person or tool that does it: compile → compiler, like print → printer.",
+        "formation": "compile (verb) + -r → compiler (noun: a person or program that compiles).",
+        "affixes": ["-er"],
+        "forms": ["compilers"]
+      }
+    ]
+  },
+  {
+    "id": "compose",
+    "base": "compose",
+    "lists": ["ielts", "oxford5000", "science"],
+    "topics": ["culture", "science", "environment", "education"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Compose means to put parts together: to form a whole (\"be composed of\"), or to create music or careful writing. Composition is the way something is made up of parts, or a piece of music or writing. A composer is a person who writes music. Composed describes a person who is calm and in control (their feelings are \"put together\"). Decompose is the reverse action: to break down into small parts, as dead plants and animals do.",
+    "root": { "form": "com- + poser", "origin": "Old French, from Latin", "meaning": "to put together" },
+    "usage": {
+      "basic": "The committee is made up of ten teachers and two parents.",
+      "improved": "The committee is composed of ten teachers and two parents.",
+      "target": "composed",
+      "why": "\"Be composed of\" is the formal way to list all the parts of something. It is very useful when you describe groups, materials or populations in academic writing.",
+      "avoid": "Do not use \"compose\" for ordinary writing. \"I composed a text message to my friend\" sounds too grand — say \"I wrote\". Use compose for music, poems, or a letter you write with great care. Also never say \"is composed by ten members\" for parts — the preposition is \"of\"."
+    },
+    "related": [
+      { "word": "consist", "note": "\"Consist of\" means the same as \"be composed of\", but it is active: The team consists of five people." },
+      { "word": "comprise", "note": "To include or be made up of: The country comprises 50 states. No \"of\" in careful English." },
+      { "word": "create", "note": "To make something new. Compose is used mainly for creating music and careful writing." }
+    ],
+    "lookalikes": [
+      { "word": "component", "note": "One of the parts of a machine or system. It comes from a related Latin word (to put together), but learn it as a separate word: a component is one part; the composition is the whole mix." },
+      { "word": "compost", "note": "Rotted plants and food waste used to feed soil. A distant relative: compost is made when waste decomposes." },
+      { "word": "composite", "note": "Made of several different parts or materials. A less common, more technical relative." }
+    ],
+    "members": [
+      {
+        "word": "compose",
+        "pos": "verb",
+        "role": "base",
+        "def": "To join together to form something; or to write music, a poem or a careful piece of writing.",
+        "bn": "গঠন করা; (সুর, কবিতা বা লেখা) রচনা করা",
+        "ipa": "/kəmˈpoʊz/",
+        "say": "kum-POHZ",
+        "ex": {
+          "everyday": "Water is composed of hydrogen and oxygen.",
+          "professional": "I took an hour to compose a polite reply to the angry customer.",
+          "speaking": "My class was composed of students from more than ten different countries.",
+          "writing": "Women compose almost half of the workforce in many developed countries."
+        },
+        "syn": ["make up", "form", "write", "create"],
+        "ant": [],
+        "col": ["be composed of", "compose music", "compose a letter", "compose a song", "compose yourself", "be composed mainly of"],
+        "grammar": "Most common pattern: be composed OF + parts (passive). Active: Ten members compose the committee. Also: compose music / a poem. \"Compose yourself\" = make yourself calm.",
+        "mistakes": "Say \"is composed OF\", not \"is composed by\" or \"is composed from\" when you list parts. (\"Composed by Tagore\" means Tagore wrote the music.)",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "com- (together) + pose (put): you PUT parts TOGETHER, like notes in a song.",
+        "formation": "From Old French composer: com- (together) + poser (to put, to place).",
+        "affixes": ["com-"],
+        "forms": ["composes", "composed", "composing"]
+      },
+      {
+        "word": "composition",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The parts that something is made of and how they are arranged; also a piece of music, art or writing.",
+        "bn": "গঠন, উপাদানের বিন্যাস; রচনা",
+        "ipa": "/ˌkɑːmpəˈzɪʃən/",
+        "say": "kom-puh-ZISH-un",
+        "ex": {
+          "everyday": "At school we had to write a composition about our summer holidays.",
+          "professional": "The lab is testing the chemical composition of the soil.",
+          "speaking": "I love that photo because the composition is so balanced and simple.",
+          "writing": "Migration has changed the ethnic composition of many large cities."
+        },
+        "syn": ["structure", "makeup", "arrangement", "piece"],
+        "ant": [],
+        "col": ["chemical composition", "the composition of the population", "ethnic composition", "musical composition", "write a composition", "the composition of the team"],
+        "grammar": "Uncountable for what something is made of (the composition OF the atmosphere). Countable for a piece of music or writing (three compositions by Mozart).",
+        "mistakes": "For a school or IELTS piece of writing today, say \"essay\", not \"composition\" — \"composition\" in this sense sounds old-fashioned.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "comPOSITION: the POSITION of all the parts together.",
+        "formation": "compose (verb) → composit- + -ion → composition (noun). The e disappears and -it- is added.",
+        "affixes": ["com-", "-ion"],
+        "forms": ["compositions"]
+      },
+      {
+        "word": "composer",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who writes music.",
+        "bn": "সুরকার, সংগীত রচয়িতা",
+        "ipa": "/kəmˈpoʊzər/",
+        "say": "kum-POH-zer",
+        "ex": {
+          "everyday": "My uncle is a composer who writes music for television dramas.",
+          "professional": "The studio hired a well-known composer to write the film score.",
+          "speaking": "Rabindranath Tagore is my favorite composer because his songs are full of feeling.",
+          "writing": "Great composers of the past continue to influence the music that is written today."
+        },
+        "syn": ["songwriter", "musician"],
+        "ant": [],
+        "col": ["famous composer", "classical composer", "film composer", "great composer", "composer of the song"],
+        "grammar": "Countable noun for a person. Used only for music: the composer OF a symphony. A person who writes books is an author or writer.",
+        "mistakes": "Do not use \"composer\" for someone who writes essays or letters. It means a writer of music only.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "-er = the person who does it: a composer composes music, as a singer sings it.",
+        "formation": "compose (verb) + -r → composer (noun, a person).",
+        "affixes": ["-er"],
+        "forms": ["composers"]
+      },
+      {
+        "word": "composed",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Calm and in control of your feelings, especially in a difficult situation.",
+        "bn": "শান্ত, ধীরস্থির",
+        "ipa": "/kəmˈpoʊzd/",
+        "say": "kum-POHZD",
+        "ex": {
+          "everyday": "She looked calm and composed even though everyone was shouting.",
+          "professional": "A good manager stays composed when things go wrong.",
+          "speaking": "I try to stay composed during exams by breathing slowly.",
+          "writing": "Leaders who remain composed under pressure tend to make better decisions."
+        },
+        "syn": ["calm", "collected", "self-controlled"],
+        "ant": ["nervous", "agitated", "upset"],
+        "col": ["calm and composed", "remain composed", "stay composed", "look composed", "perfectly composed"],
+        "grammar": "Adjective, usually after be / stay / remain / look. Different from the passive verb: \"She is composed\" (calm) vs. \"The team is composed of six people\" (made up of).",
+        "mistakes": "\"Composed\" (calm) never takes \"of\". If you see \"composed of\", it is the verb meaning \"made up of\", not this adjective.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "A composed person has \"put themselves together\" — nothing is falling apart.",
+        "formation": "compose (verb) + -d → composed, used as an adjective with its own meaning (calm).",
+        "affixes": ["-ed"],
+        "forms": []
+      },
+      {
+        "word": "decompose",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To break down slowly into smaller, simpler parts by a natural process; to rot.",
+        "bn": "পচে যাওয়া, ভেঙে মাটিতে মিশে যাওয়া",
+        "ipa": "/ˌdiːkəmˈpoʊz/",
+        "say": "dee-kum-POHZ",
+        "ex": {
+          "everyday": "Fallen leaves decompose and make the garden soil richer.",
+          "professional": "This packaging decomposes within twelve weeks in normal soil.",
+          "speaking": "I avoid plastic bags because I know they take hundreds of years to decompose.",
+          "writing": "Plastic waste does not decompose easily, so it remains in the oceans for centuries."
+        },
+        "syn": ["rot", "decay", "break down"],
+        "ant": [],
+        "col": ["decompose slowly", "decompose naturally", "take years to decompose", "decomposing leaves", "decompose into"],
+        "grammar": "Usually intransitive: Leaves decompose. Pattern: decompose INTO simpler parts. The noun is decomposition (the decomposition of waste).",
+        "mistakes": "Decompose is for natural material such as plants, food and bodies. Do not use it for machines or buildings — they break down, rust or collapse.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "de- = undo. Compose = put together; DEcompose = come apart again.",
+        "formation": "de- (reverse, undo) + compose → decompose.",
+        "affixes": ["de-", "com-"],
+        "forms": ["decomposes", "decomposed", "decomposing"]
+      }
+    ]
+  }
+]

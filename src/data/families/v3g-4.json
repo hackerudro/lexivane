@@ -1,0 +1,1193 @@
+[
+ {
+  "id": "dust",
+  "base": "dust",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Dust (noun) is the fine dry powder of dirt that lies on furniture or blows in the air. Dust (verb) means to clean the dust off things with a cloth. Dusty describes something that is covered with dust or full of dust. A duster is a cloth or soft brush that is used for dusting.",
+  "root": {
+   "form": "dūst",
+   "origin": "Old English",
+   "meaning": "dust; fine dry powder"
+  },
+  "usage": {
+   "basic": "The road to my village is full of dry dirt that flies up into the air.",
+   "improved": "The road to my village is dusty.",
+   "target": "dusty",
+   "why": "\"Dusty\" gives the whole picture in one word: a surface covered with fine dry powder. It is the natural adjective for roads, rooms, shelves and old books.",
+   "avoid": "Dust is always dry. Do not say \"My shoes are dusty\" after walking in the rain; wet earth is mud, so say \"My shoes are muddy.\" For unclean things in general, the word is dirty."
+  },
+  "related": [
+   {
+    "word": "dirt",
+    "note": "Any unclean matter, wet or dry: dirt on your hands. Dust is one kind of dirt: dry and as fine as powder."
+   },
+   {
+    "word": "mud",
+    "note": "Soft, wet earth. A road is dusty in dry weather and muddy after rain."
+   },
+   {
+    "word": "wipe",
+    "note": "To rub a surface with a cloth to clean it. You wipe a table; you dust a shelf when the only dirt is dust."
+   },
+   {
+    "word": "sweep",
+    "note": "To clean a floor with a broom or brush."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "dusk",
+    "note": "The time in the evening when the light is almost gone. One letter is different, and the meaning has nothing to do with dust."
+   }
+  ],
+  "members": [
+   {
+    "word": "dust",
+    "pos": "noun",
+    "role": "base",
+    "def": "Very small dry bits of dirt, like powder, that lie on surfaces or float in the air.",
+    "bn": "ধুলো; ধুলা; ধূলিকণা",
+    "ipa": "/dʌst/",
+    "say": "DUST",
+    "ex": {
+     "everyday": "There was a thick layer of dust on top of the cupboard.",
+     "professional": "Workers on the building site must wear masks to protect themselves from dust.",
+     "speaking": "In the dry season there is so much dust in my city that I have to clean my desk every day.",
+     "writing": "Dust from building sites and unpaved roads adds to the air pollution of fast-growing cities."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a layer of dust",
+     "covered in dust",
+     "a cloud of dust",
+     "gather dust",
+     "dust particles",
+     "wipe off the dust"
+    ],
+    "grammar": "Uncountable noun: no \"a\" and no plural. Say \"a lot of dust\", \"a layer of dust\", \"a speck of dust\". \"Gather dust\" means to lie unused for a long time: \"My guitar is gathering dust in the corner.\"",
+    "mistakes": "Do not say \"a dust\" or \"many dusts\". Say \"some dust\", \"a lot of dust\": \"There is a lot of dust on the shelf.\"",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "DUST must be wiped away, and it always comes back: you MUST DUST again.",
+    "formation": "The base word of the family. It comes from Old English dūst.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "dust",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To clean furniture or other things by wiping the dust off them with a cloth.",
+    "bn": "ধুলো ঝাড়া; ধুলো মোছা",
+    "ipa": "/dʌst/",
+    "say": "DUST",
+    "ex": {
+     "everyday": "I dust the shelves every Saturday morning.",
+     "professional": "The cleaners dust the desks and empty the bins after the office closes.",
+     "speaking": "I do not mind washing dishes, but I really dislike dusting, because the dust comes back the next day.",
+     "writing": "Museum staff must dust old objects with great care, since rough cleaning can damage them."
+    },
+    "syn": [
+     "wipe",
+     "clean"
+    ],
+    "ant": [],
+    "col": [
+     "dust the furniture",
+     "dust the shelves",
+     "dust a room",
+     "dust and sweep",
+     "dust something off"
+    ],
+    "grammar": "With an object (dust the table) or without one (\"I dust once a week\"). The object is the thing you clean, not the dust. \"Dust something off\" means to remove dust from it, and also to start using an old thing or skill again. The -ing form, dusting, is the usual noun for the job: \"do the dusting\".",
+    "mistakes": "Do not say \"dust the dust from the table\". Say \"dust the table\" or \"wipe the dust off the table\".",
+    "cefr": "B1",
+    "senses": [
+     {
+      "id": "dust|verb#2",
+      "def": "To cover something lightly with a fine powder.",
+      "bn": "গুঁড়ো ছিটিয়ে দেওয়া",
+      "ex": "Dust the cake with a little sugar before you serve it."
+     }
+    ],
+    "freq": "medium",
+    "memory": "To dust a shelf is to take the dust off it. The noun is the problem; the verb is the cure.",
+    "formation": "dust (noun) → dust (verb), with no change in spelling.",
+    "affixes": [],
+    "forms": [
+     "dusts",
+     "dusted",
+     "dusting"
+    ]
+   },
+   {
+    "word": "dusty",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Covered with dust or full of dust.",
+    "bn": "ধুলোমাখা; ধুলোভরা; ধূলিময়",
+    "ipa": "/ˈdʌsti/",
+    "say": "DUS-tee",
+    "ex": {
+     "everyday": "My shoes got dusty on the walk to the bus stop.",
+     "professional": "The old files were kept in a dusty storeroom at the back of the building.",
+     "speaking": "My hometown is quite dusty in winter, so most people cover their faces on the road.",
+     "writing": "Dusty streets are not only unpleasant; over time they may also harm the health of the people who live beside them."
+    },
+    "syn": [
+     "dust-covered"
+    ],
+    "ant": [
+     "clean",
+     "spotless"
+    ],
+    "col": [
+     "a dusty road",
+     "a dusty room",
+     "dusty shelves",
+     "dusty books",
+     "hot and dusty",
+     "get dusty"
+    ],
+    "grammar": "Adjective, before a noun (a dusty road) or after be and get (the books got dusty). Comparative and superlative: dustier, dustiest.",
+    "mistakes": "Dusty and dusted are opposites in practice. A dusty shelf has dust on it; a dusted shelf has just been cleaned. Also say \"full of dust\", not \"full of dusty\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "-y means \"having a lot of\": rain, rainy; salt, salty; dust, dusty.",
+    "formation": "dust (noun) + -y → dusty (adjective).",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "dustier",
+     "dustiest"
+    ]
+   },
+   {
+    "word": "duster",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A cloth or soft brush for removing dust from furniture; in British and South Asian schools, also the pad for cleaning a board.",
+    "bn": "ঝাড়ন; ডাস্টার",
+    "ipa": "/ˈdʌstər/",
+    "say": "DUS-tur",
+    "ex": {
+     "everyday": "Pass me the duster so that I can wipe the top of the television.",
+     "professional": "Each cleaning cart carries a duster, a mop and two kinds of spray.",
+     "speaking": "At my primary school, my favorite job was cleaning the board with the duster.",
+     "writing": "A slightly wet duster picks up dust, while a dry one often just moves it into the air."
+    },
+    "syn": [
+     "dust cloth"
+    ],
+    "ant": [],
+    "col": [
+     "a feather duster",
+     "a soft duster",
+     "a clean duster",
+     "a board duster",
+     "wipe with a duster"
+    ],
+    "grammar": "Countable noun. It is mainly British; Americans usually say \"dust cloth\", though \"feather duster\" is used everywhere. For the pad that cleans a classroom board, American English says eraser.",
+    "mistakes": "In South Asia the pad that cleans a classroom board is called a duster, and British speakers understand that. American speakers call it an eraser and may not understand duster in that sense, so with them say \"board eraser\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "Like cooker and printer, -er here names a tool: the duster is the thing that dusts.",
+    "formation": "dust (verb) + -er → duster (noun, a thing used for dusting).",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "dusters"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "house",
+  "base": "house",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "urbanization",
+   "society"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "House is the base word: a building where people live. Housing means houses and apartments in general, seen as something that people need. A household is all the people who live together in one home. Housework is the work of keeping a home clean and tidy.",
+  "root": {
+   "form": "hus",
+   "origin": "Old English",
+   "meaning": "a building to live in; a shelter"
+  },
+  "usage": {
+   "basic": "The city needs more cheap places for people to live.",
+   "improved": "The city needs more affordable housing.",
+   "target": "housing",
+   "why": "\"Housing\" is the usual word for homes when you talk about them as a public need. One word replaces \"places for people to live\", and it is the word readers expect in an essay about cities.",
+   "avoid": "Do not use \"housing\" for one home. \"I bought a new housing\" is wrong; say \"I bought a new house\" or \"a new apartment\". Keep \"housing\" for homes in general: prices, shortages, government plans."
+  },
+  "related": [
+   {
+    "word": "home",
+    "note": "The place where you live and feel you belong. A house is a building; a home can be a house, an apartment or even a country. You \"go home\", but you \"paint the house\"."
+   },
+   {
+    "word": "apartment",
+    "note": "A set of rooms for living in, inside a larger building. A house is normally a separate building with its own front door to the street."
+   },
+   {
+    "word": "accommodation",
+    "note": "A place to stay or live, often for a short time, such as a hotel room or a student room. It is more formal than \"a place to stay\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "house",
+    "pos": "noun",
+    "role": "base",
+    "def": "A building that people live in, usually made for one family.",
+    "bn": "বাড়ি; ঘর; বাসা",
+    "ipa": "/haʊs/",
+    "say": "HOWSS",
+    "ex": {
+     "everyday": "Their house has a small garden at the back.",
+     "professional": "The agent showed us three houses near the train station.",
+     "speaking": "I grew up in a small house in a village, and I still visit it every year.",
+     "writing": "In many large cities, buying a house is now beyond the reach of most young families."
+    },
+    "syn": [
+     "home",
+     "residence"
+    ],
+    "ant": [],
+    "col": [
+     "buy a house",
+     "rent a house",
+     "move house",
+     "a three-bedroom house",
+     "at my house",
+     "house prices"
+    ],
+    "grammar": "Countable noun: a house, two houses. The plural has a z sound in the middle: HOW-ziz. Say \"at my house\" or \"at home\". House is also a verb, said with a z sound at the end (HOWZ): it means to give a person or thing a place to live or stay, as in \"The building houses 200 students\".",
+    "mistakes": "Learners often say \"I go to house after work\". For the place where you live, say \"I go home after work\", with no \"to\" and no \"the\". Use \"house\" when you mean the building: \"They are painting the house.\"",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "A house is the building; a home is the feeling. You can buy a house, but you have to make a home.",
+    "formation": "A basic English word that comes from Old English hus. It is the base of the family: housing, household and housework are all built on it.",
+    "affixes": [],
+    "forms": [
+     "houses"
+    ]
+   },
+   {
+    "word": "housing",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Houses and apartments in general, thought of as places for people to live.",
+    "bn": "আবাসন; বাসস্থান",
+    "ipa": "/ˈhaʊzɪŋ/",
+    "say": "HOW-zing",
+    "ex": {
+     "everyday": "Student housing near the university is hard to find in September.",
+     "professional": "The council plans to build more low-cost housing on the old factory site.",
+     "speaking": "In my city, housing is very expensive, so many young people still live with their parents.",
+     "writing": "Governments should invest in public housing so that low-income families have a safe place to live."
+    },
+    "syn": [
+     "accommodation",
+     "homes"
+    ],
+    "ant": [],
+    "col": [
+     "affordable housing",
+     "public housing",
+     "housing costs",
+     "a housing shortage",
+     "the housing market",
+     "housing conditions"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Say \"housing is expensive\", not \"housings are expensive\". It is often used before another noun: housing costs, housing policy. Notice the z sound: HOW-zing.",
+    "mistakes": "Do not use housing for one building. Not \"They live in a big housing\" but \"They live in a big house\". Housing means homes in general: \"Housing is a serious problem in the capital.\"",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "A house is one building; housing is all the homes that a town or a country needs. Think of the news headline: \"the housing problem\".",
+    "formation": "house (noun) + -ing → housing (noun). The final e of house is dropped. The s is said as z, as it is in the verb house (to give someone a place to live).",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "household",
+    "pos": "noun",
+    "role": "derived",
+    "def": "All the people who live together in one home, thought of as one group.",
+    "bn": "পরিবার; সংসার; গৃহস্থালি",
+    "ipa": "/ˈhaʊshoʊld/",
+    "say": "HOWSS-hohld",
+    "ex": {
+     "everyday": "In our household, everyone helps to cook dinner on weekends.",
+     "professional": "The survey asked each household how much it spends on electricity.",
+     "speaking": "I come from a large household, so I am used to sharing a room and living with noise.",
+     "writing": "Rising food prices put the greatest pressure on households with low incomes."
+    },
+    "syn": [
+     "family",
+     "home"
+    ],
+    "ant": [],
+    "col": [
+     "a large household",
+     "household income",
+     "household chores",
+     "household bills",
+     "the head of the household",
+     "a household name"
+    ],
+    "grammar": "Countable noun: a household, many households. It is very often used before another noun, like an adjective: household chores, household income, household goods. A \"household name\" is a person or product that almost everyone knows.",
+    "mistakes": "A household is not the building. Not \"We bought a new household\" but \"We bought a new house\". A household is the people: \"There are five people in my household.\"",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A household is everyone that one house HOLDS: the people who live under the same roof.",
+    "formation": "house (noun) + hold → household (noun). Two words joined into a compound, written as one word.",
+    "affixes": [],
+    "forms": [
+     "households"
+    ]
+   },
+   {
+    "word": "housework",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The regular work of looking after a home, such as cleaning, washing and tidying.",
+    "bn": "ঘরের কাজ; গৃহস্থালির কাজ",
+    "ipa": "/ˈhaʊswɜːrk/",
+    "say": "HOWSS-wurk",
+    "ex": {
+     "everyday": "I do most of the housework on Saturday morning.",
+     "professional": "Many working parents pay a cleaner to help with the housework.",
+     "speaking": "To be honest, I don't enjoy housework, but I always feel better when my room is clean.",
+     "writing": "When both partners have full-time jobs, it is only fair that housework is shared equally."
+    },
+    "syn": [
+     "chores",
+     "housekeeping"
+    ],
+    "ant": [],
+    "col": [
+     "do the housework",
+     "share the housework",
+     "help with the housework",
+     "daily housework",
+     "light housework"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". The usual verb is do: do the housework. Do not say \"make the housework\".",
+    "mistakes": "Do not confuse housework with homework. Housework is cleaning and washing at home; homework is study that a teacher gives you. Also say \"do the housework\", not \"do houseworks\".",
+    "cefr": "A2",
+    "freq": "medium",
+    "memory": "house + work = the work that a house needs: sweeping, washing, tidying. HOMEwork is for school; HOUSEwork is for the house.",
+    "formation": "house (noun) + work (noun) → housework (noun). A compound written as one word.",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "heart",
+  "base": "heart",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Heart is the base word: the organ that sends blood around the body, and also the place where people say feelings live. Hearty describes something warm, cheerful and full of energy, or a large meal. Heartless describes a person who has no kindness or pity. Heartbreak is very deep sadness, often after love is lost. Heartfelt describes thanks, words or feelings that are deeply sincere.",
+  "root": {
+   "form": "heorte",
+   "origin": "Old English",
+   "meaning": "the heart; the center of a person's feelings"
+  },
+  "usage": {
+   "basic": "Please accept my very deep and honest thanks for your help.",
+   "improved": "Please accept my heartfelt thanks for your help.",
+   "target": "heartfelt",
+   "why": "\"Heartfelt\" says in one word that a feeling is deep and sincere. It is a natural partner for words such as thanks, apology and sympathy.",
+   "avoid": "Keep \"heartfelt\" for serious feelings. \"Heartfelt thanks for passing the salt\" sounds like a joke. And do not use \"hearty\" in a sad moment: say \"heartfelt sympathy\", not \"hearty sympathy\"."
+  },
+  "related": [
+   {
+    "word": "sincere",
+    "note": "Honest in what you feel and say. Heartfelt is warmer and stronger, and it describes the thanks or the words, not the person."
+   },
+   {
+    "word": "cruel",
+    "note": "Causing pain on purpose. A heartless person does not care that others suffer; a cruel person may even enjoy it."
+   },
+   {
+    "word": "mind",
+    "note": "The part of you that thinks. English often sets the two against each other: the mind decides with reasons, the heart with feelings."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "hurt",
+    "note": "To cause pain. The sound is different: hurt has the vowel of \"bird\", but heart has the vowel of \"car\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "heart",
+    "pos": "noun",
+    "role": "base",
+    "def": "The organ in your chest that sends blood around your body; also the part of a person where feelings such as love are thought to be.",
+    "bn": "হৃদয়; হৃৎপিণ্ড; মন",
+    "ipa": "/hɑːrt/",
+    "say": "HART",
+    "ex": {
+     "everyday": "My heart was beating fast after I ran up the stairs.",
+     "professional": "The doctor listened to his heart and said that it sounded healthy.",
+     "speaking": "I learned a few poems by heart at school, and I can still remember them.",
+     "writing": "Regular exercise helps to keep the heart strong throughout adult life."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "heart disease",
+     "a heart attack",
+     "a kind heart",
+     "learn something by heart",
+     "break someone's heart",
+     "the heart of the city"
+    ],
+    "grammar": "Countable noun: a heart, two hearts. Common fixed phrases: learn something by heart (so well that you can say it from memory), at heart (in your real character), lose heart (stop believing that you can succeed).",
+    "mistakes": "Pronunciation: heart is HART, with the vowel of \"car\". Do not say it like \"hurt\". Also say \"learn by heart\", not \"learn by the heart\" or \"learn from heart\".",
+    "cefr": "A2",
+    "senses": [
+     {
+      "id": "heart|noun#2",
+      "def": "The central or most important part of something.",
+      "bn": "কেন্দ্র; মূল অংশ",
+      "ex": "The market is in the heart of the old town."
+     }
+    ],
+    "freq": "high",
+    "memory": "Put your hand on your chest and feel the beat: that is your heart. English puts feelings there too, so a kind person has \"a good heart\".",
+    "formation": "A basic English word that comes from Old English heorte. It is the base of the family.",
+    "affixes": [],
+    "forms": [
+     "hearts"
+    ]
+   },
+   {
+    "word": "hearty",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Friendly, loud and full of energy; also used for a meal that is large and filling.",
+    "bn": "প্রাণখোলা; আন্তরিক; পেটভরা (খাবার)",
+    "ipa": "/ˈhɑːrti/",
+    "say": "HAR-tee",
+    "ex": {
+     "everyday": "We had a hearty breakfast before the long walk.",
+     "professional": "The new manager gave everyone a hearty welcome on the first day.",
+     "speaking": "My grandfather has a hearty laugh, and you can hear it from the next room.",
+     "writing": "A hearty welcome from local people often shapes a visitor's opinion of a place more than its famous sights do."
+    },
+    "syn": [
+     "warm",
+     "cheerful",
+     "filling"
+    ],
+    "ant": [
+     "cold",
+     "half-hearted"
+    ],
+    "col": [
+     "a hearty meal",
+     "a hearty breakfast",
+     "a hearty laugh",
+     "a hearty welcome",
+     "a hearty appetite"
+    ],
+    "grammar": "Adjective, usually before a noun: a hearty meal, a hearty laugh. The forms heartier and heartiest exist but are not common. The adverb is heartily: \"They laughed heartily.\"",
+    "mistakes": "Do not use hearty for deep, serious feelings. Not \"hearty sympathy\" but \"heartfelt sympathy\". Hearty is for cheerful, energetic things (a hearty laugh) and for big meals.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Hearty = with a lot of heart and energy. A hearty soup fills your stomach; a hearty laugh fills the room.",
+    "formation": "heart (noun) + -y → hearty (adjective).",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "heartier",
+     "heartiest"
+    ]
+   },
+   {
+    "word": "heartless",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having no kindness or pity for other people; not caring when others suffer.",
+    "bn": "নির্দয়; হৃদয়হীন; নিষ্ঠুর",
+    "ipa": "/ˈhɑːrtləs/",
+    "say": "HART-lus",
+    "ex": {
+     "everyday": "It was heartless to laugh at the boy when he fell.",
+     "professional": "Staff described the decision to close the clinic without warning as heartless.",
+     "speaking": "I don't think my old boss was heartless; he was just under a lot of pressure.",
+     "writing": "A society that ignores its poorest members may fairly be described as heartless."
+    },
+    "syn": [
+     "cruel",
+     "unkind",
+     "cold"
+    ],
+    "ant": [
+     "kind",
+     "caring",
+     "warm-hearted"
+    ],
+    "col": [
+     "a heartless decision",
+     "a heartless person",
+     "heartless treatment",
+     "seem heartless",
+     "cold and heartless"
+    ],
+    "grammar": "Adjective. Before a noun (a heartless act) or after be, seem, sound (That sounds heartless). Pattern: it is heartless (of someone) to do something. The adverb heartlessly is less common.",
+    "mistakes": "Heartless does not mean \"without courage\" or \"sad\". A person who stops believing in success has \"lost heart\"; a heartless person does not care about other people's pain.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "heart + less = with less heart, in fact with none. A heartless person acts as if there is a stone where the heart should be.",
+    "formation": "heart (noun) + -less (without) → heartless (adjective).",
+    "affixes": [
+     "-less"
+    ],
+    "forms": []
+   },
+   {
+    "word": "heartbreak",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A feeling of very deep sadness, especially when love ends or when something you hoped for is lost.",
+    "bn": "হৃদয়ভাঙা কষ্ট; গভীর মনোবেদনা",
+    "ipa": "/ˈhɑːrtbreɪk/",
+    "say": "HART-brayk",
+    "ex": {
+     "everyday": "The song is about the heartbreak of losing your first love.",
+     "professional": "The counselor helps families to live with the heartbreak of losing a child.",
+     "speaking": "I felt real heartbreak when my best friend moved abroad, although we still talk every week.",
+     "writing": "Behind every number in a report on war lies the heartbreak of an ordinary family."
+    },
+    "syn": [
+     "sorrow",
+     "grief",
+     "heartache"
+    ],
+    "ant": [
+     "joy",
+     "happiness"
+    ],
+    "col": [
+     "suffer heartbreak",
+     "cause heartbreak",
+     "the heartbreak of losing someone",
+     "years of heartbreak",
+     "heartbreak and loss"
+    ],
+    "grammar": "Usually uncountable: a time of heartbreak. Pattern: the heartbreak of + noun or -ing (the heartbreak of leaving home). The adjectives are heartbroken (feeling this sadness) and heartbreaking (causing it).",
+    "mistakes": "Heartbreak is a noun, so do not say \"I am heartbreak\". Say \"I am heartbroken\" for the person and \"It was heartbreaking\" for the news or the event.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "heart + break: sadness so strong that it feels as if your heart is breaking in two.",
+    "formation": "heart (noun) + break → heartbreak (noun). A compound written as one word.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "heartfelt",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Deeply and honestly felt; used for thanks, wishes or feelings that are completely sincere.",
+    "bn": "আন্তরিক; অন্তরের গভীর থেকে আসা",
+    "ipa": "/ˈhɑːrtfelt/",
+    "say": "HART-felt",
+    "ex": {
+     "everyday": "She wrote a heartfelt letter to thank her old teacher.",
+     "professional": "On behalf of the team, I would like to offer our heartfelt thanks to all the volunteers.",
+     "speaking": "I gave my friend a heartfelt apology, and I think she could see that I meant it.",
+     "writing": "A heartfelt apology from a public figure can do more to restore trust than any official statement."
+    },
+    "syn": [
+     "sincere",
+     "genuine",
+     "deep"
+    ],
+    "ant": [
+     "insincere",
+     "false"
+    ],
+    "col": [
+     "heartfelt thanks",
+     "a heartfelt apology",
+     "heartfelt sympathy",
+     "a heartfelt message",
+     "a heartfelt plea"
+    ],
+    "grammar": "Adjective, almost always before a noun: heartfelt thanks, a heartfelt apology. It is rarely used after \"be\" and is not normally used with \"very\".",
+    "mistakes": "Do not use heartfelt for a person. Not \"He is a heartfelt man\" but \"He is a sincere man\" or \"He is a warm-hearted man\". Heartfelt describes the thanks, words or feelings, not the person.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "heart + felt: a feeling that is FELT in the HEART, not just said with the mouth.",
+    "formation": "heart (noun) + felt (the past form of feel) → heartfelt (adjective). A compound: felt in the heart.",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "hair",
+  "base": "hair",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Hair is the base word: the fine threads that grow on your head and body. Hairy describes a person, an animal or a part of the body that is covered with a lot of hair. A haircut is the act of cutting someone's hair, or the shape that results. A hairdresser is a person whose job is to cut and arrange hair. A hairstyle is the way a person's hair is cut and arranged.",
+  "usage": {
+   "basic": "I am going to cut my hair tomorrow.",
+   "improved": "I am getting a haircut tomorrow.",
+   "target": "haircut",
+   "why": "\"I am going to cut my hair\" normally means that you will hold the scissors yourself. \"Get a haircut\" is the natural way to say that a barber or hairdresser will do it for you.",
+   "avoid": "Haircut needs \"a\": say \"I need a haircut\", not \"I need haircut\". And be careful with \"hairy\": it is not a compliment for the hair on someone's head. For that, say \"She has thick hair\" or \"She has lovely hair\"."
+  },
+  "related": [
+   {
+    "word": "barber",
+    "note": "A person who cuts men's hair and shaves or trims beards. A hairdresser works with anyone's hair and also colors and arranges it."
+   },
+   {
+    "word": "fur",
+    "note": "The soft, thick hair that covers animals such as cats, rabbits and bears. People have hair; a cat has fur."
+   },
+   {
+    "word": "beard",
+    "note": "The hair that grows on a man's chin and cheeks."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "heir",
+    "note": "A person who will receive money or property when someone dies. The h is silent: it sounds like \"air\", not like hair."
+   },
+   {
+    "word": "hare",
+    "note": "An animal like a large rabbit with long ears. It sounds exactly the same as hair, but the spelling and the meaning are different."
+   }
+  ],
+  "members": [
+   {
+    "word": "hair",
+    "pos": "noun",
+    "role": "base",
+    "def": "The fine threads that grow on your head and on the skin of people and animals.",
+    "bn": "চুল; লোম; কেশ",
+    "ipa": "/her/",
+    "say": "HAIR",
+    "ex": {
+     "everyday": "She has long black hair and usually ties it back.",
+     "professional": "Kitchen staff must cover their hair while they are preparing food.",
+     "speaking": "I wash my hair every other day, because the air in my city is quite dusty.",
+     "writing": "In some professions, rules about hair and clothing are justified by concerns about safety and hygiene."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "long hair",
+     "curly hair",
+     "gray hair",
+     "wash your hair",
+     "brush your hair",
+     "dye your hair"
+    ],
+    "grammar": "Usually uncountable when it means all the hair on your head: \"Her hair is long\", with a singular verb and no \"a\". It is countable only for single threads: \"There is a hair in my soup\", \"two gray hairs\".",
+    "mistakes": "Not \"Her hairs are black\" or \"She has a long hair\" but \"Her hair is black\" and \"She has long hair\". Use \"a hair\" or \"hairs\" only when you can count the single threads.",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "Think of hair like rice or sand: there is too much to count, so English treats it as one mass. \"My hair IS wet.\"",
+    "formation": "A basic English word that comes from Old English. It is the base of the family: hairy, haircut, hairdresser and hairstyle are all built on it.",
+    "affixes": [],
+    "forms": [
+     "hairs"
+    ]
+   },
+   {
+    "word": "hairy",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Covered with a lot of hair.",
+    "bn": "লোমশ; লোমে ঢাকা",
+    "ipa": "/ˈheri/",
+    "say": "HAIR-ee",
+    "ex": {
+     "everyday": "A big hairy spider was sitting in the corner of the bathroom.",
+     "professional": "The vet said that hairy breeds of dog need brushing every day in summer.",
+     "speaking": "My uncle has very hairy arms, and we used to joke about it when I was a child.",
+     "writing": "The thick, hairy coat of many mountain animals protects them from extreme cold."
+    },
+    "syn": [
+     "furry",
+     "shaggy"
+    ],
+    "ant": [
+     "hairless",
+     "smooth"
+    ],
+    "col": [
+     "hairy arms",
+     "hairy legs",
+     "a hairy chest",
+     "a hairy spider",
+     "a hairy coat"
+    ],
+    "grammar": "Adjective: hairy, hairier, hairiest. Before a noun (hairy legs) or after be (His chest is hairy). In informal English it can also mean frightening or dangerous: \"a hairy moment on the mountain road\".",
+    "mistakes": "Hairy is about hair on the body or on animals, not about the hair on someone's head. If you mean that a woman has a lot of hair on her head, do not say \"She is very hairy\"; say \"She has thick hair\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "hair + y = full of hair, just as dusty means full of dust and rainy means full of rain.",
+    "formation": "hair (noun) + -y → hairy (adjective).",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "hairier",
+     "hairiest"
+    ]
+   },
+   {
+    "word": "haircut",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of cutting someone's hair, or the shape in which the hair has been cut.",
+    "bn": "চুল কাটা; চুলের ছাঁট",
+    "ipa": "/ˈherkʌt/",
+    "say": "HAIR-kut",
+    "ex": {
+     "everyday": "You need a haircut before the wedding.",
+     "professional": "The salon offers a haircut and a wash for one fixed price.",
+     "speaking": "I usually get a haircut once a month, at a small shop near my office.",
+     "writing": "Even a simple service such as a haircut tends to cost far more in a capital city than in a small town."
+    },
+    "syn": [
+     "trim"
+    ],
+    "ant": [],
+    "col": [
+     "get a haircut",
+     "have a haircut",
+     "need a haircut",
+     "a new haircut",
+     "a short haircut",
+     "give someone a haircut"
+    ],
+    "grammar": "Countable noun: a haircut, two haircuts. The usual verbs are get and have: get a haircut, have a haircut. Both mean that another person cuts your hair.",
+    "mistakes": "\"I cut my hair yesterday\" normally means that you did it yourself. If a barber or hairdresser did it, say \"I got a haircut yesterday\" or \"I had my hair cut yesterday\".",
+    "cefr": "A2",
+    "freq": "medium",
+    "memory": "hair + cut. You do not \"do\" a haircut; you GET one, just as you get a ticket or get a coffee.",
+    "formation": "hair (noun) + cut → haircut (noun). A compound written as one word.",
+    "affixes": [],
+    "forms": [
+     "haircuts"
+    ]
+   },
+   {
+    "word": "hairdresser",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is to cut, wash and arrange people's hair.",
+    "bn": "কেশবিন্যাসকারী; চুল কাটা ও সাজানোর কারিগর",
+    "ipa": "/ˈherdresər/",
+    "say": "HAIR-dres-ur",
+    "ex": {
+     "everyday": "My hairdresser always asks about my family while she works.",
+     "professional": "She trained as a hairdresser for two years before she opened her own salon.",
+     "speaking": "I have been going to the same hairdresser for years, because she knows exactly what I like.",
+     "writing": "Jobs that depend on personal skill and contact, such as that of a hairdresser, are unlikely to be taken over by machines soon."
+    },
+    "syn": [
+     "hairstylist",
+     "stylist"
+    ],
+    "ant": [],
+    "col": [
+     "go to the hairdresser",
+     "a good hairdresser",
+     "a local hairdresser",
+     "train as a hairdresser",
+     "an appointment with the hairdresser"
+    ],
+    "grammar": "Countable noun: a hairdresser, two hairdressers. The shop is \"the hairdresser's\" in British English and usually \"the hair salon\" in American English. A barber is a person who cuts men's hair.",
+    "mistakes": "Write the job as one word: hairdresser, not \"hair dresser\". And do not call the person a \"hair cutter\"; the normal words are hairdresser and barber.",
+    "cefr": "A2",
+    "freq": "medium",
+    "memory": "A hairdresser \"dresses\" your hair: makes it neat and ready to be seen, just as clothes dress your body.",
+    "formation": "hair (noun) + dresser (a person who dresses, or arranges, something) → hairdresser (noun). A compound written as one word.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "hairdressers"
+    ]
+   },
+   {
+    "word": "hairstyle",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The way in which a person's hair is cut and arranged.",
+    "bn": "চুলের ছাঁট; চুলের সাজ; কেশবিন্যাস",
+    "ipa": "/ˈherstaɪl/",
+    "say": "HAIR-style",
+    "ex": {
+     "everyday": "I like your new hairstyle; it really suits your face.",
+     "professional": "The stylist showed me photos of several hairstyles before she started cutting.",
+     "speaking": "I have had the same hairstyle since college, so maybe it is time for a change.",
+     "writing": "Fashions in clothing and hairstyles often spread quickly among teenagers through social media."
+    },
+    "syn": [
+     "haircut",
+     "hairdo"
+    ],
+    "ant": [],
+    "col": [
+     "a new hairstyle",
+     "change your hairstyle",
+     "a short hairstyle",
+     "a modern hairstyle",
+     "a simple hairstyle"
+    ],
+    "grammar": "Countable noun: a hairstyle, different hairstyles. It is written as one word. Common verbs: have, change, try a hairstyle.",
+    "mistakes": "Do not say \"her hair's style\" or \"style of hairs\"; say \"her hairstyle\". A haircut is the cutting, or the cut itself; a hairstyle is the whole look, including how the hair is arranged.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "hair + style: the style of your hair. A haircut takes twenty minutes; a hairstyle is what you wear afterwards.",
+    "formation": "hair (noun) + style (noun) → hairstyle (noun). A compound written as one word.",
+    "affixes": [],
+    "forms": [
+     "hairstyles"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hand",
+  "base": "hand",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Hand is the base word: the part of the body at the end of the arm. As a verb, hand means to give something to a person with your hand. Handy describes something that is useful and easy to use, or near and easy to reach. A handful is the amount that one hand can hold, or a small number. Handmade describes a thing made by a person, not by a machine. Handwriting is writing done with a pen or pencil, and each person's own style of it.",
+  "root": {
+   "form": "hand",
+   "origin": "Old English",
+   "meaning": "the hand; the word has kept its spelling and meaning for more than a thousand years"
+  },
+  "usage": {
+   "basic": "Only a very small number of students passed the test.",
+   "improved": "Only a handful of students passed the test.",
+   "target": "handful",
+   "why": "\"A handful of\" paints a picture: so few that you could hold them in one hand. It is shorter and stronger than \"a very small number of\", and it is common in both speech and writing.",
+   "avoid": "Use \"a handful of\" with things you can count: a handful of people, a handful of cases. \"A handful of information\" or \"a handful of time\" sounds wrong. When the exact number matters, as in a report, give the number instead."
+  },
+  "related": [
+   {
+    "word": "pass",
+    "note": "To give something to a person who is near you, often at a table: \"Pass the bread, please.\" Hand and pass are very close in this meaning."
+   },
+   {
+    "word": "convenient",
+    "note": "Easy to use or easy to reach. It means the same as handy but is more formal, so it suits essays and reports."
+   },
+   {
+    "word": "manual",
+    "note": "Done with the hands or by people, not by machines: manual work. As a noun, a manual is a book of instructions."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "handsome",
+    "note": "Good-looking, used mostly for men. It begins with hand, but today it has nothing to do with hands."
+   }
+  ],
+  "members": [
+   {
+    "word": "hand",
+    "pos": "noun",
+    "role": "base",
+    "def": "The part of your body at the end of your arm, with four fingers and a thumb.",
+    "bn": "হাত",
+    "ipa": "/hænd/",
+    "say": "HAND",
+    "ex": {
+     "everyday": "Wash your hands before you eat.",
+     "professional": "Please raise your hand if you have a question for the speaker.",
+     "speaking": "I always carry my phone in my hand, which is probably a bad habit.",
+     "writing": "Some educators argue that children learn best when they work with their hands and do not only read from books."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "shake hands",
+     "hold hands",
+     "raise your hand",
+     "wash your hands",
+     "by hand",
+     "give someone a hand"
+    ],
+    "grammar": "Countable noun: a hand, two hands. Use my, your, her and so on with parts of the body: \"She hurt her hand\", not \"She hurt the hand\". Fixed phrases: by hand (not by machine), on the other hand (to add a different point), give someone a hand (help them).",
+    "mistakes": "In English the hand ends at the wrist; the long part above it is the arm. So if the bone between the wrist and the shoulder is broken, say \"He broke his arm\", not \"He broke his hand\". Also say \"on the other hand\", not \"in the other hand\", when you add a different point.",
+    "cefr": "A1",
+    "senses": [
+     {
+      "id": "hand|noun#2",
+      "def": "Help with a piece of work.",
+      "bn": "সাহায্য",
+      "ex": "Can you give me a hand with these boxes?"
+     }
+    ],
+    "freq": "high",
+    "memory": "One hand, five fingers. And when you \"give someone a hand\", you lend that hand to help them.",
+    "formation": "A basic English word that has kept the same spelling since Old English. It is the base of the family.",
+    "affixes": [],
+    "forms": [
+     "hands"
+    ]
+   },
+   {
+    "word": "hand",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To give something to a person by putting it into their hand.",
+    "bn": "হাতে দেওয়া; হাতে তুলে দেওয়া",
+    "ipa": "/hænd/",
+    "say": "HAND",
+    "ex": {
+     "everyday": "Could you hand me the salt, please?",
+     "professional": "Please hand your completed form to the receptionist.",
+     "speaking": "When I finished the exam, I handed my paper to the teacher and left the room quietly.",
+     "writing": "Supporters of local government argue that more power should be handed to the communities that are affected by decisions."
+    },
+    "syn": [
+     "give",
+     "pass"
+    ],
+    "ant": [
+     "take"
+    ],
+    "col": [
+     "hand someone something",
+     "hand in your homework",
+     "hand out leaflets",
+     "hand over the keys",
+     "hand something back"
+    ],
+    "grammar": "Transitive verb with two objects: hand someone something, or hand something to someone. Common phrasal verbs: hand in (give work to a teacher or a boss), hand out (give one to each person), hand over (give control of something to another person), hand back (return).",
+    "mistakes": "With \"to\", the thing comes first: \"She handed the keys to me\" or \"She handed me the keys\", not \"She handed to me the keys\". When you give work to a teacher, say \"hand in\": \"I handed in my essay.\"",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "The verb is the noun in action: to hand something is to use your hand to put it into another person's hand.",
+    "formation": "hand (noun) → hand (verb). The same word is used as a verb with no change in spelling.",
+    "affixes": [],
+    "forms": [
+     "hands",
+     "handed",
+     "handing"
+    ]
+   },
+   {
+    "word": "handy",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Useful and easy to use; also near and easy to reach.",
+    "bn": "কাজের; সুবিধাজনক; হাতের কাছে",
+    "ipa": "/ˈhændi/",
+    "say": "HAN-dee",
+    "ex": {
+     "everyday": "Keep a flashlight handy in case the power goes out.",
+     "professional": "The guide includes a handy list of phone numbers for new staff.",
+     "speaking": "This little app is really handy when I need to check a bus time quickly.",
+     "writing": "A small notebook is a handy tool for recording new vocabulary during the day."
+    },
+    "syn": [
+     "useful",
+     "convenient",
+     "practical"
+    ],
+    "ant": [
+     "useless",
+     "inconvenient"
+    ],
+    "col": [
+     "come in handy",
+     "a handy tool",
+     "a handy tip",
+     "keep something handy",
+     "a handy guide"
+    ],
+    "grammar": "Adjective: handy, handier, handiest. It is fairly informal. Before a noun (a handy tip) or after a verb (keep it handy). The phrase \"come in handy\" means to be useful at some later time: \"Take an umbrella; it may come in handy.\"",
+    "mistakes": "Say \"come in handy\", not \"come handy\" or \"become handy\": \"This bag will come in handy on the trip.\" In formal writing, \"useful\" or \"convenient\" is usually a better choice than handy.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "Handy = right at your HAND and ready to help. A handy tool is one that you are glad to have near your hand.",
+    "formation": "hand (noun) + -y → handy (adjective).",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "handier",
+     "handiest"
+    ]
+   },
+   {
+    "word": "handful",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The amount that you can hold in one hand; also a small number of people or things.",
+    "bn": "এক মুঠো; অল্প কয়েকজন বা কয়েকটি",
+    "ipa": "/ˈhændfʊl/",
+    "say": "HAND-full",
+    "ex": {
+     "everyday": "He added a handful of rice to the soup.",
+     "professional": "Only a handful of customers have complained about the new system.",
+     "speaking": "I have a handful of close friends, and I would rather keep it that way than know hundreds of people.",
+     "writing": "In many industries, a handful of large companies control most of the market."
+    },
+    "syn": [
+     "a few",
+     "a small number"
+    ],
+    "ant": [],
+    "col": [
+     "a handful of people",
+     "a handful of rice",
+     "only a handful",
+     "a small handful",
+     "a handful of countries"
+    ],
+    "grammar": "Countable noun: a handful, two handfuls. Pattern: a handful of + noun. With a plural noun it takes a plural verb: \"A handful of people were waiting.\" Informally, \"a handful\" is also a person, often a child, who is hard to control.",
+    "mistakes": "Spelling: handful has one l, like all nouns that end in -ful (spoonful, mouthful). Do not write \"handfull\". The usual plural is handfuls.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "hand + ful = a hand that is FULL. If the people you mean could stand in your open hand, there is only a handful of them.",
+    "formation": "hand (noun) + -ful (the amount that fills something) → handful (noun). Notice the single l.",
+    "affixes": [
+     "-ful"
+    ],
+    "forms": [
+     "handfuls"
+    ]
+   },
+   {
+    "word": "handmade",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Made by a person using their hands and simple tools, not by a machine in a factory.",
+    "bn": "হাতে তৈরি; হস্তনির্মিত",
+    "ipa": "/ˌhændˈmeɪd/",
+    "say": "hand-MAYD",
+    "ex": {
+     "everyday": "My aunt gave me a handmade scarf for my birthday.",
+     "professional": "The shop sells handmade soap from small producers in the region.",
+     "speaking": "I love handmade gifts, because they show that someone spent time thinking about me.",
+     "writing": "Handmade goods usually cost more than factory products, since each one takes many hours of skilled work."
+    },
+    "syn": [
+     "handcrafted"
+    ],
+    "ant": [
+     "machine-made",
+     "mass-produced"
+    ],
+    "col": [
+     "a handmade gift",
+     "handmade soap",
+     "handmade furniture",
+     "handmade jewelry",
+     "handmade paper"
+    ],
+    "grammar": "Adjective. Before a noun (a handmade bag) or after be (All our bread is handmade). It is written as one word. It has no comparative form: a thing is handmade or it is not.",
+    "mistakes": "Do not confuse handmade with homemade. Homemade means made at home, not bought in a shop (a homemade cake). Handmade means made by hand, not by machine (a handmade carpet).",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "hand + made = made by hand. Picture a potter's hands shaping a cup: that cup is handmade.",
+    "formation": "hand (noun) + made (the past form of make) → handmade (adjective). A compound written as one word.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "handwriting",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Writing that is done with a pen or pencil, and the special way in which each person forms the letters.",
+    "bn": "হাতের লেখা; হস্তাক্ষর",
+    "ipa": "/ˈhændraɪtɪŋ/",
+    "say": "HAND-ry-ting",
+    "ex": {
+     "everyday": "I can't read this note; his handwriting is terrible.",
+     "professional": "Please fill in the form in clear handwriting, using black ink.",
+     "speaking": "My handwriting has become worse since I started typing everything on a laptop.",
+     "writing": "Some teachers argue that handwriting should still be taught carefully, even though adults now type most of what they write."
+    },
+    "syn": [
+     "writing",
+     "script"
+    ],
+    "ant": [],
+    "col": [
+     "neat handwriting",
+     "clear handwriting",
+     "bad handwriting",
+     "read someone's handwriting",
+     "in your own handwriting"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Say \"She has neat handwriting\", not \"a neat handwriting\". Use in: \"The letter was in my father's handwriting.\"",
+    "mistakes": "Not \"His handwritings are good\" but \"His handwriting is good\". Handwriting is the style of the letters, not the text itself: for a letter that was written with a pen, say \"a handwritten letter\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "hand + writing: the writing that your own hand makes. No two people's handwriting is exactly the same.",
+    "formation": "hand (noun) + writing (noun) → handwriting (noun). A compound written as one word.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

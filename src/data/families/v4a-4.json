@@ -1,0 +1,859 @@
+[
+ {
+  "id": "park",
+  "base": "park",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday"
+  ],
+  "topics": [
+   "transportation",
+   "urbanization"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Park is the noun: a public green area in a town where people walk, rest and play. Park is also a verb: to stop a car and leave it somewhere for a time. The two are linked: a park was first a closed piece of land, then also a place where an army kept its vehicles, and from that came the verb for leaving a vehicle in its place. A parking lot (American English) and a car park (British English) are both an area where cars are left.",
+  "root": {
+   "form": "parc",
+   "origin": "Old French",
+   "meaning": "a closed piece of land"
+  },
+  "usage": {
+   "basic": "I stopped my car behind the hospital and left it there.",
+   "improved": "I parked behind the hospital.",
+   "target": "parked",
+   "why": "\"Parked\" says in one word that you stopped the car and left it there. It is the verb English speakers almost always use; \"kept the car\" or \"put the car\" does not sound natural here.",
+   "avoid": "Park means to stop and leave the vehicle. Do not use it when a vehicle only stops for a moment: \"The bus parked at the red light\" is wrong; say \"stopped\". In informal speech \"park yourself on the sofa\" (sit down) is a joke; do not use it in formal writing."
+  },
+  "related": [
+   {
+    "word": "garden",
+    "note": "Land with flowers and plants, usually beside a house and usually private. A park is public and larger."
+   },
+   {
+    "word": "playground",
+    "note": "An area with swings and slides where children play. Many parks have a playground inside them."
+   },
+   {
+    "word": "garage",
+    "note": "A building where a car is kept, or a place where cars are repaired. You park in a garage, on the street or in a parking lot."
+   }
+  ],
+  "members": [
+   {
+    "word": "park",
+    "pos": "noun",
+    "role": "base",
+    "def": "A public area in a town with grass and trees, where people go to walk, rest or play.",
+    "bn": "পার্ক; উদ্যান",
+    "ipa": "/pɑːrk/",
+    "say": "PARK",
+    "ex": {
+     "everyday": "The children play in the park every evening until it gets dark.",
+     "professional": "The council has hired two more gardeners to look after the city's parks.",
+     "speaking": "There's a small park near my house where I go for a walk almost every morning.",
+     "writing": "Public parks give city residents a free place to exercise and to meet their neighbors."
+    },
+    "syn": [
+     "public garden",
+     "green space"
+    ],
+    "ant": [],
+    "col": [
+     "a public park",
+     "a city park",
+     "a walk in the park",
+     "a park bench",
+     "a national park",
+     "an amusement park"
+    ],
+    "grammar": "Countable noun. Use in for being inside it and to for movement: We sat in the park. / Let's go to the park. Other kinds of park: a national park (a large natural area that is protected by law), an amusement park, a business park.",
+    "mistakes": "A park is a place for people. The place for cars is a parking lot or a car park, so \"I left my car in the park\" means that you left it among the trees. Also say \"in the park\", not \"on the park\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "A PARK is a place to Play And Relax with your Kids.",
+    "formation": "Base word. From Old French parc, a closed piece of land. In English it first meant land kept for hunting, and later a public garden.",
+    "affixes": [],
+    "forms": [
+     "parks"
+    ]
+   },
+   {
+    "word": "park",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To stop a vehicle and leave it in a place for some time.",
+    "bn": "গাড়ি পার্ক করা; গাড়ি দাঁড় করিয়ে রাখা",
+    "ipa": "/pɑːrk/",
+    "say": "PARK",
+    "ex": {
+     "everyday": "You can park in front of our house; there is plenty of space.",
+     "professional": "Visitors are asked to park behind the building and sign in at the front desk.",
+     "speaking": "I usually park my motorbike near the college gate because it's safer there.",
+     "writing": "When drivers park on sidewalks, people on foot are forced to walk in the road."
+    },
+    "syn": [
+     "leave"
+    ],
+    "ant": [],
+    "col": [
+     "park the car",
+     "park on the street",
+     "park illegally",
+     "find a place to park",
+     "a parked car",
+     "park outside"
+    ],
+    "grammar": "With or without an object: I parked the car. / I parked near the station. A person can also \"be parked\": I'm parked across the street (= my car is there). The -ing form parking is an uncountable noun for the act or the space: Parking is free. / There is no parking here. A place for one car is a parking space.",
+    "mistakes": "Do not say \"I kept my car outside\" when you mean that you stopped and left it there during a visit; say \"I parked outside\". Parking is uncountable: say \"a parking space\" or \"a parking lot\", not \"a parking\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "A blue road sign with a large letter P means that you may park here. P for park.",
+    "formation": "park (noun) → park (verb), with no change in form. A \"park\" was once also a place where an army kept its vehicles and guns, so to park came to mean to put a vehicle in its place.",
+    "affixes": [],
+    "forms": [
+     "parks",
+     "parked",
+     "parking"
+    ]
+   },
+   {
+    "word": "parking lot",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An open area where people can leave their cars for a time. This is the American English name.",
+    "bn": "গাড়ি রাখার জায়গা; পার্কিং এলাকা",
+    "ipa": "/ˈpɑːrkɪŋ lɑːt/",
+    "say": "PAR-king lot",
+    "ex": {
+     "everyday": "The parking lot at the mall was full, so we had to leave the car two streets away.",
+     "professional": "Staff may use the parking lot behind the office, but the front spaces are for customers.",
+     "speaking": "I learned to ride a motorbike in an empty parking lot near my uncle's shop.",
+     "writing": "Building a large parking lot in a city center often encourages more people to drive there."
+    },
+    "syn": [
+     "car park",
+     "parking area"
+    ],
+    "ant": [],
+    "col": [
+     "in the parking lot",
+     "an empty parking lot",
+     "a crowded parking lot",
+     "a hospital parking lot",
+     "a parking lot attendant"
+    ],
+    "grammar": "Countable noun, two words, American English. Use in: The car is in the parking lot. A building with several floors for cars is a parking garage in American English.",
+    "mistakes": "Do not shorten it to \"a parking\". \"Is there a parking near the hotel?\" is a common learner mistake. Say \"Is there a parking lot near the hotel?\" or \"Is there parking near the hotel?\"",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "A lot is a piece of land. A parking lot is a piece of land for parking.",
+    "formation": "parking (the -ing form of park (verb)) + lot (noun: a piece of land) → parking lot (noun). A compound written as two words, used in American English.",
+    "affixes": [],
+    "forms": [
+     "parking lots"
+    ]
+   },
+   {
+    "word": "car park",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An area or a building where people can leave their cars for a time. This is the British English name.",
+    "bn": "গাড়ি রাখার জায়গা; কার পার্ক",
+    "ipa": "/ˈkɑːr pɑːrk/",
+    "say": "KAR park",
+    "ex": {
+     "everyday": "We left the car in the car park by the beach and walked down to the sea.",
+     "professional": "The new office has an underground car park with space for sixty vehicles.",
+     "speaking": "The car park at my local market is tiny, so on Fridays it's almost impossible to find a space.",
+     "writing": "Replacing a city-center car park with shops and housing can make better use of expensive land."
+    },
+    "syn": [
+     "parking lot",
+     "parking garage"
+    ],
+    "ant": [],
+    "col": [
+     "in the car park",
+     "an underground car park",
+     "a multi-storey car park",
+     "the station car park",
+     "a free car park",
+     "a car park ticket"
+    ],
+    "grammar": "Countable noun, two words, British English (also common in South Asia and Australia). Use in: I left it in the car park. A car park with several floors is a multi-storey car park.",
+    "mistakes": "A car park is not a park: there is no grass, and nobody plays there. In American English say parking lot (an open area) or parking garage (a building); Americans rarely say \"car park\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Here \"park\" keeps its older meaning: a place where vehicles are kept. A car park is a park for cars, not for people.",
+    "formation": "car (noun) + park (noun, in its older meaning of a place where vehicles are kept) → car park (noun). A compound written as two words, used in British English.",
+    "affixes": [],
+    "forms": [
+     "car parks"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cruise",
+  "base": "cruise",
+  "lists": [
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "transportation"
+  ],
+  "level": "B1",
+  "priority": 3,
+  "relation": "Cruise is the verb: to travel on a ship for pleasure, visiting different places, or to move at a steady, comfortable speed. A cruise is the noun: a vacation on a large ship that stops at several places. A cruiser is a boat or a car made for cruising: a motorboat with rooms for sleeping, a large fast warship or, in American English, a police car.",
+  "root": {
+   "form": "kruisen",
+   "origin": "Dutch",
+   "meaning": "to cross: to sail back and forth across the sea"
+  },
+  "usage": {
+   "basic": "After the plane went up, it flew at the same height and speed for three hours.",
+   "improved": "After takeoff, the plane cruised at the same height for three hours.",
+   "target": "cruised",
+   "why": "\"Cruised\" means moved at a steady, comfortable speed without effort. It is the exact verb for a plane, a ship or a car that has reached its normal traveling speed.",
+   "avoid": "Do not use cruise for an ordinary trip that is slow, crowded or hard work: \"I cruised to the office on a packed bus\" sounds wrong unless you are joking. Also, a cruise is a vacation on a big ship; a short ride on a ferry or a small boat is a boat trip or a crossing."
+  },
+  "related": [
+   {
+    "word": "voyage",
+    "note": "A long journey by sea or in space. A voyage can be for work, trade or discovery; a cruise is for pleasure."
+   },
+   {
+    "word": "sail",
+    "note": "To travel on water in a boat or a ship. It is the general verb; cruise adds the idea of pleasure or of a steady, easy speed."
+   },
+   {
+    "word": "ferry",
+    "note": "A boat that carries people and vehicles across water as ordinary transport, not as a vacation."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "crews",
+    "note": "The plural of crew: the groups of people who work on ships or planes. It sounds exactly the same as cruise, but the spelling and the meaning are different."
+   }
+  ],
+  "members": [
+   {
+    "word": "cruise",
+    "pos": "verb",
+    "role": "base",
+    "def": "To travel on a ship for pleasure, stopping at different places; also, to move at a steady, comfortable speed.",
+    "bn": "জাহাজে প্রমোদভ্রমণ করা; স্থির গতিতে চলা",
+    "ipa": "/kruːz/",
+    "say": "KROOZ",
+    "ex": {
+     "everyday": "We cruised along the coast road with the windows down and the music on.",
+     "professional": "The aircraft cruises at a height where the air is thin and less fuel is needed.",
+     "speaking": "Last winter my family and I cruised down the river for a day, and it was so peaceful.",
+     "writing": "A car that cruises at a steady speed uses less fuel than one that keeps speeding up and slowing down."
+    },
+    "syn": [
+     "sail",
+     "glide",
+     "coast"
+    ],
+    "ant": [],
+    "col": [
+     "cruise along the coast",
+     "cruise down the river",
+     "cruise around the islands",
+     "cruise at a steady speed",
+     "cruising speed",
+     "cruise to victory"
+    ],
+    "grammar": "Usually intransitive, followed by a word of place or direction: cruise along, around, down, through. For speed and height use at: The plane cruises at 10,000 meters. Informally, \"cruise to victory\" or \"cruise through an exam\" means to win or pass easily. \"Cruise control\" is the system that keeps a car at one speed.",
+    "mistakes": "Pronunciation and spelling: cruise is one syllable, KROOZ; the letter i is silent (not \"kroo-iz\"). The -ing form drops the e: cruising, not \"cruiseing\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Say it slowly: cruuuise. The sound is long, smooth and easy, just like the movement it describes.",
+    "formation": "Base word. From Dutch kruisen, to cross: ships sailed back and forth across the sea. The idea of smooth, steady movement came from this.",
+    "affixes": [],
+    "forms": [
+     "cruises",
+     "cruised",
+     "cruising"
+    ]
+   },
+   {
+    "word": "cruise",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A vacation on a large ship that sails from place to place and stops at several of them.",
+    "bn": "প্রমোদতরীতে ভ্রমণ; জাহাজে প্রমোদভ্রমণ",
+    "ipa": "/kruːz/",
+    "say": "KROOZ",
+    "ex": {
+     "everyday": "My aunt and uncle went on a cruise for their thirtieth wedding anniversary.",
+     "professional": "The travel agency sells river cruises as well as flights and hotel rooms.",
+     "speaking": "I've never been on a cruise, but I'd love to take one around the islands someday.",
+     "writing": "A cruise brings many visitors to a small port in a single day, which can help local shops but also crowd the streets."
+    },
+    "syn": [
+     "voyage",
+     "boat trip"
+    ],
+    "ant": [],
+    "col": [
+     "go on a cruise",
+     "take a cruise",
+     "a cruise ship",
+     "a river cruise",
+     "a luxury cruise",
+     "a cruise around the world"
+    ],
+    "grammar": "Countable noun. Verbs: go on a cruise, take a cruise. Prepositions: a cruise around the islands, along the coast, down the river, to a place. Before another noun: a cruise ship, a cruise line, a cruise passenger.",
+    "mistakes": "Say \"go on a cruise\", not \"go to a cruise\" or \"go for cruise\". A cruise is the vacation, not the ship: say \"The cruise ship was huge\", not \"The cruise was a huge boat\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "On a cruise the ship cruises: it moves slowly and steadily while you relax. Same word, same easy feeling.",
+    "formation": "cruise (verb) → cruise (noun), with no change in form: a journey spent cruising on a ship.",
+    "affixes": [],
+    "forms": [
+     "cruises"
+    ]
+   },
+   {
+    "word": "cruiser",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A motorboat with rooms for sleeping, used for pleasure trips; also a large, fast warship and, in American English, a police car.",
+    "bn": "প্রমোদতরী; দ্রুতগামী যুদ্ধজাহাজ; পুলিশের টহল গাড়ি",
+    "ipa": "/ˈkruːzər/",
+    "say": "KROO-zur",
+    "ex": {
+     "everyday": "A police cruiser was parked outside the bank with its lights flashing.",
+     "professional": "The boatyard repairs fishing boats in winter and rents out cruisers to tourists in summer.",
+     "speaking": "My dream is to hire a small cruiser with my friends and spend a week on the river.",
+     "writing": "A navy cruiser carries enough fuel and food to stay at sea for several weeks."
+    },
+    "syn": [
+     "motorboat",
+     "patrol car"
+    ],
+    "ant": [],
+    "col": [
+     "a police cruiser",
+     "a cabin cruiser",
+     "a navy cruiser",
+     "a motor cruiser",
+     "a battle cruiser"
+    ],
+    "grammar": "Countable noun. The meaning depends on the word before it: a cabin cruiser (a pleasure boat), a navy cruiser (a warship), a police cruiser (American English for a police car).",
+    "mistakes": "A cruiser is not a cruise ship. The huge ship that carries thousands of tourists is a cruise ship; a cruiser is a much smaller pleasure boat, a warship or a police car.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-er makes a thing that does the action: a cruiser is something built for cruising, on the water or on the road.",
+    "formation": "cruise (verb) + -er (a thing that does the action) → cruiser (noun). Cruise already ends in e, so only r is added.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "cruisers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "map",
+  "base": "map",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "transportation"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Map is the noun: a drawing of an area that shows roads, rivers, towns and other places. Map is also a verb: to make a map of a place, or to find out and show how the parts of something are arranged. A road map is a map that shows the roads of an area; it is also a plan that sets out the steps for reaching a goal.",
+  "root": {
+   "form": "mappa",
+   "origin": "Latin",
+   "meaning": "a cloth or sheet: a map of the world was called a \"sheet of the world\""
+  },
+  "usage": {
+   "basic": "The government has made a plan that shows each step for improving the schools in the next ten years.",
+   "improved": "The government has drawn up a road map for improving the schools over the next ten years.",
+   "target": "road map",
+   "why": "A road map is a plan that shows the route step by step, like a map for a journey. It tells the reader that the plan has clear stages and a clear end point.",
+   "avoid": "Do not call a small, simple plan a road map: \"my road map for the weekend\" sounds too grand; say \"my plans for the weekend\". As a plan, road map suits long projects with several stages, such as those of a company, a government or a career."
+  },
+  "related": [
+   {
+    "word": "atlas",
+    "note": "A book of maps."
+   },
+   {
+    "word": "chart",
+    "note": "A map of the sea or the sky; also a diagram that shows information. Sailors use charts, and drivers use maps."
+   },
+   {
+    "word": "route",
+    "note": "The way from one place to another. You look at a map to choose your route."
+   }
+  ],
+  "members": [
+   {
+    "word": "map",
+    "pos": "noun",
+    "role": "base",
+    "def": "A drawing of a town, a country or the world that shows where places, roads, rivers and mountains are.",
+    "bn": "মানচিত্র; নকশা",
+    "ipa": "/mæp/",
+    "say": "MAP",
+    "ex": {
+     "everyday": "I checked the map on my phone to find the nearest pharmacy.",
+     "professional": "The sales manager hung a map on the wall and marked every shop that sells our products.",
+     "speaking": "I'm terrible with directions, so I always keep a map open on my phone when I visit a new place.",
+     "writing": "A map of flood risk helps planners to decide where new houses should not be built."
+    },
+    "syn": [
+     "chart",
+     "plan"
+    ],
+    "ant": [],
+    "col": [
+     "read a map",
+     "look at a map",
+     "draw a map",
+     "a map of the city",
+     "a street map",
+     "on the map"
+    ],
+    "grammar": "Countable noun. Use of for the area and on for a position: a map of the country; The village is not on the map. Verbs: read, follow, check, draw a map. \"Put a place on the map\" means to make it famous.",
+    "mistakes": "Say \"on the map\", not \"in the map\": \"I found the river on the map.\" And it is \"a map of the country\", not \"a map for the country\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "A MAP shows you Mountains And Places.",
+    "formation": "Base word. From Latin mappa, a cloth or sheet. A map of the world was called a \"sheet of the world\", and the name was later shortened to map.",
+    "affixes": [],
+    "forms": [
+     "maps"
+    ]
+   },
+   {
+    "word": "map",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make a map of a place; also, to find out and show clearly how the parts of something are arranged.",
+    "bn": "মানচিত্র তৈরি করা; মানচিত্রে চিহ্নিত করা",
+    "ipa": "/mæp/",
+    "say": "MAP",
+    "ex": {
+     "everyday": "We mapped the whole route before leaving so that we would not get lost in the hills.",
+     "professional": "The team mapped every step of the ordering process to find out where the delays happen.",
+     "speaking": "Before I start a long essay, I map out my main ideas on a piece of paper.",
+     "writing": "Before a new bus network is designed, planners should map the journeys that residents make every day."
+    },
+    "syn": [
+     "chart",
+     "plot",
+     "plan"
+    ],
+    "ant": [],
+    "col": [
+     "map the area",
+     "map a route",
+     "map out a plan",
+     "map out your future",
+     "map the process",
+     "map the coast"
+    ],
+    "grammar": "Transitive verb: map something. The phrasal verb \"map out\" means to plan something carefully and in detail: map out a route, map out your career. The -ing form mapping is also used as a noun: the mapping of the coast.",
+    "mistakes": "Double the p: mapped, mapping (not \"maped\", \"maping\"). With \"map out\", a pronoun goes in the middle: \"map it out\", not \"map out it\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "When you map something, you put it on a map so that everyone can see where everything is, whether it is a coast, a route or a plan.",
+    "formation": "map (noun) → map (verb), with no change in form: to make a map of something.",
+    "affixes": [],
+    "forms": [
+     "maps",
+     "mapped",
+     "mapping"
+    ]
+   },
+   {
+    "word": "road map",
+    "alt": [
+     "roadmap"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "A map that shows the roads of an area; also, a plan that sets out the steps for reaching a goal.",
+    "bn": "সড়ক মানচিত্র; রূপরেখা; কর্মপরিকল্পনা",
+    "ipa": "/ˈroʊd mæp/",
+    "say": "ROHD map",
+    "ex": {
+     "everyday": "Dad still keeps an old road map in the car in case his phone battery dies.",
+     "professional": "The manager presented a road map for opening five new branches over the next three years.",
+     "speaking": "I don't have a detailed road map for my career, but I know I want to work in healthcare.",
+     "writing": "Without a clear road map, even a well-funded reform is likely to lose direction."
+    },
+    "syn": [
+     "plan",
+     "blueprint",
+     "strategy"
+    ],
+    "ant": [],
+    "col": [
+     "a clear road map",
+     "a road map for the future",
+     "a road map to success",
+     "draw up a road map",
+     "follow a road map",
+     "a product road map"
+    ],
+    "grammar": "Countable noun, written road map or roadmap; the one-word spelling is common for the \"plan\" meaning, especially in business. Prepositions: a road map for change, a road map to success, and a road map of the region for the real map.",
+    "mistakes": "For the plan meaning, the usual prepositions are for and to: \"a road map for reform\". \"A road map of\" normally introduces the area shown on a real map: \"a road map of the north\". The plural is road maps, not \"roads map\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A road map shows every turn between here and there. A road map for a project does the same: every step between today and the goal.",
+    "formation": "road (noun) + map (noun) → road map (noun). A compound written as two words or as one (roadmap): first a map of roads, then any step-by-step plan.",
+    "affixes": [],
+    "forms": [
+     "road maps"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "delay",
+  "base": "delay",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "transportation"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Delay is the action: to make something happen later than planned, or to make someone late. A delay (the noun) is the extra time that you have to wait. Delayed is the adjective for something that happens or arrives later than it should.",
+  "usage": {
+   "basic": "The train came late because of bad weather.",
+   "improved": "The train was delayed by bad weather.",
+   "target": "delayed",
+   "why": "\"Delayed\" tells the listener that there was a timetable or a plan and that something pushed it back. \"Came late\" only says that the time was wrong.",
+   "avoid": "Do not use \"delay\" for a person who is simply not on time. \"I delayed to class\" is wrong; say \"I was late for class\". And when people decide to move an event to a later date, \"postpone\" is usually the better word: \"The wedding was postponed until spring.\""
+  },
+  "related": [
+   {
+    "word": "postpone",
+    "note": "To decide that an event will happen at a later time. A postponement is planned; a delay usually just happens to you."
+   },
+   {
+    "word": "late",
+    "note": "The simple adjective and adverb for \"after the right time\": I was late, the bus came late. Delayed adds the idea that something held it back."
+   },
+   {
+    "word": "cancel",
+    "note": "To decide that something will not happen at all. A delayed flight still leaves; a canceled flight does not."
+   }
+  ],
+  "members": [
+   {
+    "word": "delay",
+    "pos": "verb",
+    "role": "base",
+    "def": "To make something happen later than planned, or to make someone or something late.",
+    "bn": "দেরি করানো; বিলম্বিত করা; পিছিয়ে দেওয়া",
+    "ipa": "/dɪˈleɪ/",
+    "say": "dih-LAY",
+    "ex": {
+     "everyday": "Heavy rain delayed our bus by forty minutes.",
+     "professional": "We had to delay the launch because the app still had two serious faults.",
+     "speaking": "I try not to delay my replies, because unanswered emails make me feel stressed.",
+     "writing": "Governments should not delay action on air pollution until the damage becomes impossible to repair."
+    },
+    "syn": [
+     "hold up",
+     "put off",
+     "postpone"
+    ],
+    "ant": [
+     "speed up",
+     "bring forward"
+    ],
+    "col": [
+     "delay a decision",
+     "delay the start",
+     "delay a flight",
+     "be delayed by traffic",
+     "delay doing something",
+     "delay payment"
+    ],
+    "grammar": "Transitive verb: delay something (delay the meeting). Very often passive: The flight was delayed by fog; we were delayed for two hours. Before another verb use the -ing form: delay sending the email. It can also be used with no object: Don't delay, book today.",
+    "mistakes": "Do not say \"He delayed to answer\". After delay use the -ing form: \"He delayed answering.\" For a person who arrives after the right time, say \"I was late\", or \"I was delayed\" when something stopped you, not \"I delayed\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "deLAY ends in LAY: the work lay on the desk, waiting, so everything happened later.",
+    "formation": "Base word of the family. It came into English from Old French. The noun delay and the adjective delayed are built on it.",
+    "affixes": [],
+    "forms": [
+     "delays",
+     "delayed",
+     "delaying"
+    ]
+   },
+   {
+    "word": "delay",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A period of time when you have to wait because something happens later than planned.",
+    "bn": "বিলম্ব; দেরি",
+    "ipa": "/dɪˈleɪ/",
+    "say": "dih-LAY",
+    "ex": {
+     "everyday": "There was a long delay at the airport, so we ate dinner there.",
+     "professional": "We apologize for the delay in sending your invoice.",
+     "speaking": "In my city, traffic delays are so common that I always leave home half an hour early.",
+     "writing": "Long delays in the court system weaken public trust in justice."
+    },
+    "syn": [
+     "wait",
+     "holdup"
+    ],
+    "ant": [],
+    "col": [
+     "a long delay",
+     "a short delay",
+     "without delay",
+     "a delay in payment",
+     "cause a delay",
+     "traffic delays",
+     "a delay of two hours"
+    ],
+    "grammar": "Countable and uncountable noun: a delay of two hours, several delays, without delay (= immediately). Use \"delay in\" before a noun or an -ing form: a delay in payment, a delay in replying.",
+    "mistakes": "Say \"a delay in delivering the goods\", not \"a delay to deliver the goods\". The fixed phrase \"without delay\" (immediately) has no \"a\": \"Please reply without delay.\"",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "At the station the screen says DELAYED; the delay is the waiting time you get because of it.",
+    "formation": "delay (verb) → delay (noun): the same spelling used as a noun, with no ending added.",
+    "affixes": [],
+    "forms": [
+     "delays"
+    ]
+   },
+   {
+    "word": "delayed",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Happening or arriving later than planned or expected.",
+    "bn": "বিলম্বিত; দেরিতে হওয়া",
+    "ipa": "/dɪˈleɪd/",
+    "say": "dih-LAYD",
+    "ex": {
+     "everyday": "Our delayed flight finally left at midnight.",
+     "professional": "Customers with delayed orders will get the delivery charge back.",
+     "speaking": "I had a delayed reaction to the news; I only felt upset the next morning.",
+     "writing": "Delayed treatment often makes an illness harder and more expensive to cure."
+    },
+    "syn": [
+     "late",
+     "overdue"
+    ],
+    "ant": [
+     "on time",
+     "early"
+    ],
+    "col": [
+     "a delayed flight",
+     "a delayed train",
+     "a delayed reaction",
+     "a delayed start",
+     "delayed delivery",
+     "delayed payment"
+    ],
+    "grammar": "Adjective. Before a noun (a delayed train) or after be (The train is delayed). It is the -ed form of the verb, used as an adjective. With an amount of time: delayed by an hour, two hours delayed.",
+    "mistakes": "\"A delayed flight\" and \"a late flight\" are different. A delayed flight leaves after the time on its timetable. A late flight normally means one that leaves late in the evening. And if you simply left home too late, say \"Sorry, I'm late\", not \"Sorry, I'm delayed\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "DELAYED is the word on the screen beside your train: it has not been canceled, it is only later than planned.",
+    "formation": "delay (verb) + -ed → delayed (adjective). It is the past participle of the verb, used as an adjective.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "data",
+  "base": "data",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "awl",
+   "ielts",
+   "technology",
+   "science"
+  ],
+  "topics": [
+   "technology",
+   "research",
+   "science"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Data is the noun for facts, numbers or other information, especially when it is collected to be studied or is stored in a computer. A database is a large, organized store of data in a computer. A dataset is one collection of data that is used together, for example all the results of one survey.",
+  "root": {
+   "form": "datum (plural data)",
+   "origin": "Latin",
+   "meaning": "something given: a fact that is given to you to work with"
+  },
+  "usage": {
+   "basic": "The company keeps a lot of facts and numbers about what its customers buy.",
+   "improved": "The company keeps a lot of data about what its customers buy.",
+   "target": "data",
+   "why": "\"Data\" is the normal word for facts and numbers that are collected and stored, especially on a computer. It is shorter and more exact than \"facts and numbers\".",
+   "avoid": "Do not use \"data\" for a small piece of ordinary information in daily life. \"Can you give me the data of the party?\" sounds strange; say \"the details of the party\"."
+  },
+  "related": [
+   {
+    "word": "information",
+    "note": "The general word for what you know or are told about something. Data is often the raw facts and numbers; information is what people understand from them."
+   },
+   {
+    "word": "statistics",
+    "note": "Numbers that have been collected and worked out to show something, such as an average or a percentage."
+   },
+   {
+    "word": "record",
+    "note": "A written or stored note of something that happened, kept so that people can look at it later. A database is made of many records."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "date",
+    "note": "A day of the month or year. Only one letter is different, so check your spelling: \"the date of the test\", but \"the data from the test\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "data",
+    "pos": "noun",
+    "role": "base",
+    "def": "Facts, numbers or other information, especially when it is collected to be studied or is stored in a computer.",
+    "bn": "তথ্য; উপাত্ত",
+    "ipa": "/ˈdeɪtə/",
+    "say": "DAY-tuh",
+    "ex": {
+     "everyday": "My phone used up all its mobile data before the end of the month.",
+     "professional": "Please save the sales data in the team folder before you leave.",
+     "speaking": "I worry about how much personal data apps collect, so I check the settings carefully.",
+     "writing": "Reliable data is essential before a government changes its education policy."
+    },
+    "syn": [
+     "information",
+     "figures",
+     "facts"
+    ],
+    "ant": [],
+    "col": [
+     "collect data",
+     "store data",
+     "analyze data",
+     "personal data",
+     "mobile data",
+     "data protection",
+     "the data shows"
+    ],
+    "grammar": "In everyday English it is an uncountable noun with a singular verb: The data is ready. In formal scientific writing it is often treated as a plural: The data are clear. Both are accepted. There is no \"a data\" and no \"datas\"; say \"some data\" or \"a piece of data\". Some speakers say DAT-uh /ˈdætə/.",
+    "mistakes": "Do not write \"datas\" or \"a data\". Not \"Many datas were collected\" but \"A lot of data was collected\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "The DATA in your phone plan and the DATA in a science report are the same thing: information in a form that a computer can store and count.",
+    "formation": "Base word of the family. In Latin, data was the plural of datum (something given); in modern English data is the normal form. Database and dataset are built on it.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "database",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A large amount of information that is stored in a computer in an organized way, so that it can be found and used easily.",
+    "bn": "তথ্যভাণ্ডার; ডেটাবেস",
+    "ipa": "/ˈdeɪtəbeɪs/",
+    "say": "DAY-tuh-bayss",
+    "ex": {
+     "everyday": "The library's database shows that the book is on the second floor.",
+     "professional": "All customer addresses are kept in one secure database.",
+     "speaking": "In my last job I updated the staff database every week, which taught me to be careful with details.",
+     "writing": "A national database of medical records could help doctors treat patients more quickly, but it also raises concerns about privacy."
+    },
+    "syn": [
+     "data bank"
+    ],
+    "ant": [],
+    "col": [
+     "a customer database",
+     "an online database",
+     "search a database",
+     "update a database",
+     "store something in a database",
+     "build a database"
+    ],
+    "grammar": "Countable noun: a database, two databases. Information is held in or on a database. You search, update, build or manage a database. a database of something: a database of members.",
+    "mistakes": "It is countable, so it needs an article: \"The school has a database of students\", not \"The school has database of students\". In modern English it is written as one word, not \"data base\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A BASE is the place where everything is kept and organized. A dataBASE is the base where the data lives.",
+    "formation": "data (noun) + base (noun, the place where something is kept) → database (noun). A compound written as one word.",
+    "affixes": [],
+    "forms": [
+     "databases"
+    ]
+   },
+   {
+    "word": "dataset",
+    "alt": [
+     "data set"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "A collection of data that belongs together and is used as one unit, for example all the answers from one survey.",
+    "bn": "উপাত্তসমষ্টি; ডেটাসেট",
+    "ipa": "/ˈdeɪtəset/",
+    "say": "DAY-tuh-set",
+    "ex": {
+     "everyday": "For her school project, my sister made a small dataset of the daily temperatures in our town.",
+     "professional": "The two teams used the same dataset but reached different conclusions.",
+     "speaking": "In my statistics class we worked with a real dataset about bus journeys, which made the subject more interesting.",
+     "writing": "Conclusions drawn from a small dataset should be treated with caution."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a large dataset",
+     "a small dataset",
+     "a complete dataset",
+     "a public dataset",
+     "analyze a dataset",
+     "build a dataset"
+    ],
+    "grammar": "Countable noun: a dataset, several datasets. It is also written as two words, data set. It is used mostly in research, statistics and computing.",
+    "mistakes": "Do not confuse dataset and database. A dataset is one collection of data used for one purpose, such as the results of a survey. A database is the organized computer system in which a lot of data is stored and searched.",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "A SET of plates belongs together on one table. A dataSET is a set of data that belongs together in one study.",
+    "formation": "data (noun) + set (noun, a group of things that belong together) → dataset (noun). A compound, written as one word or as two (data set).",
+    "affixes": [],
+    "forms": [
+     "datasets"
+    ]
+   }
+  ]
+ }
+]

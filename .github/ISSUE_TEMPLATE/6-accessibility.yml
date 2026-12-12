@@ -1,0 +1,56 @@
+name: Accessibility problem
+description: Something is hard or impossible to use with a keyboard, a screen reader, magnification, high contrast, reduced motion or voice control.
+title: "Accessibility: "
+labels: ["accessibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Accessibility problems are treated as bugs. Lexivane claims no accessibility certification, and reports from people who use these tools every day are the best way to find what is broken.
+  - type: textarea
+    id: task
+    attributes:
+      label: What you were trying to do
+    validations:
+      required: true
+  - type: textarea
+    id: barrier
+    attributes:
+      label: What stopped you or made it hard
+      description: For example, focus disappears, a button has no name, text is cut off at 200% zoom, the colour contrast is too low, an animation cannot be stopped.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Page or screen
+      placeholder: "Workspace, Revision; or the website page /words/create/"
+    validations:
+      required: true
+  - type: dropdown
+    id: tools
+    attributes:
+      label: What you use
+      multiple: true
+      options:
+        - Keyboard only
+        - Screen reader
+        - Screen magnifier or browser zoom
+        - High contrast or forced colours
+        - Reduced motion
+        - Voice control
+        - Switch device
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Assistive technology, browser and device
+      placeholder: "NVDA 2026.1 with Firefox on Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would make it work for you

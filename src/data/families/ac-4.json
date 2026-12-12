@@ -1,0 +1,553 @@
+[
+  {
+    "id": "simulate",
+    "base": "simulate",
+    "lists": ["awl", "ielts", "technology", "science"],
+    "topics": ["technology", "science", "education"],
+    "level": "C1",
+    "priority": 3,
+    "relation": "Simulate is the action of copying a real situation, usually with a computer. A simulation is the copy or the activity. A simulator is the machine or program that lets people practice in a copied situation.",
+    "root": { "form": "simulare", "origin": "Latin", "meaning": "to copy, to make something like another thing (from similis = like)" },
+    "usage": {
+      "basic": "Pilots practice on a machine that copies the conditions of a real flight.",
+      "improved": "Pilots practice on a machine that simulates a real flight.",
+      "target": "simulates",
+      "why": "\"Simulates\" is the exact word for copying real conditions in order to test or train. It replaces \"copies the conditions of\".",
+      "avoid": "Do not use \"simulate\" for copying a person's voice or behavior. \"He simulated the teacher's voice\" is wrong — say \"He imitated the teacher's voice\". Simulate is for situations, conditions and systems."
+    },
+    "related": [
+      { "word": "imitate", "note": "To copy how a person speaks or behaves. People imitate people; machines simulate situations." },
+      { "word": "model", "note": "A simple copy of a system that is used to study it. Scientists build a model and then simulate what will happen." },
+      { "word": "pretend", "note": "To behave as if something is true when it is not. The everyday word; simulate is technical." }
+    ],
+    "lookalikes": [
+      { "word": "stimulate", "note": "To make something more active: stimulate the economy. Only one letter is different (the t), but the meaning is completely different." },
+      { "word": "similar", "note": "Almost the same. It shares the Latin root but is not part of this family." }
+    ],
+    "members": [
+      {
+        "word": "simulate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To copy a real situation or process, often with a computer, in order to study it or to train people.",
+        "bn": "কৃত্রিমভাবে বাস্তব পরিস্থিতির অনুকরণ করা",
+        "ipa": "/ˈsɪmjuleɪt/",
+        "say": "SIM-yoo-layt",
+        "ex": {
+          "everyday": "This game simulates driving a bus through a busy city.",
+          "professional": "The software simulates how the bridge will behave in strong winds.",
+          "speaking": "I use an app that simulates the real IELTS test, so I can practice under time pressure.",
+          "writing": "Computer models can simulate the effects of rising temperatures on sea levels."
+        },
+        "syn": ["model", "reproduce", "imitate"],
+        "ant": [],
+        "col": ["simulate conditions", "simulate a flight", "simulate the effects", "simulate a situation", "simulate real life"],
+        "grammar": "Transitive verb: simulate + noun. The past participle is common before a noun: simulated conditions, a simulated attack.",
+        "mistakes": "Do not confuse simulate with stimulate. \"The game stimulates flying\" is wrong — \"The game simulates flying\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "SIMulate makes something SIMilar to the real thing.",
+        "formation": "Latin simul- (like, the same) + -ate (verb ending) → simulate.",
+        "affixes": ["-ate"],
+        "forms": ["simulates", "simulated", "simulating"]
+      },
+      {
+        "word": "simulation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A copy of a real situation, made to study it or to train people; the act of making such a copy.",
+        "bn": "কৃত্রিম অনুকরণ; সিমুলেশন",
+        "ipa": "/ˌsɪmjuˈleɪʃən/",
+        "say": "sim-yoo-LAY-shun",
+        "ex": {
+          "everyday": "The museum has an earthquake simulation that you can actually feel.",
+          "professional": "We ran a simulation to test the new delivery routes.",
+          "speaking": "In my training course we did a simulation of a job interview, which was really helpful.",
+          "writing": "Medical students can practice operations through computer simulations before treating real patients."
+        },
+        "syn": ["model", "imitation"],
+        "ant": [],
+        "col": ["a computer simulation", "run a simulation", "a flight simulation", "a simulation of the market", "simulation software", "a simulation game"],
+        "grammar": "Countable or uncountable noun. Pattern: a simulation OF something. Verbs: run / carry out / do a simulation.",
+        "mistakes": "Do not say \"make a simulation\" for using one. Say \"run a simulation\" or \"carry out a simulation\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Simulate → simulation, like educate → education.",
+        "formation": "simulate (verb) + -ion → simulation (noun). The final e is dropped.",
+        "affixes": ["-ation"],
+        "forms": ["simulations"]
+      },
+      {
+        "word": "simulator",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A machine or program that copies real conditions so that people can practice safely.",
+        "bn": "সিমুলেটর; বাস্তব পরিস্থিতির অনুকরণে প্রশিক্ষণের যন্ত্র",
+        "ipa": "/ˈsɪmjuleɪtər/",
+        "say": "SIM-yoo-lay-tur",
+        "ex": {
+          "everyday": "My son tried a racing simulator at the shopping mall.",
+          "professional": "New pilots must complete fifty hours in a flight simulator.",
+          "speaking": "I tried a driving simulator before my first lesson, and it made me less nervous.",
+          "writing": "Training in a simulator is safer and cheaper than practicing with real aircraft."
+        },
+        "syn": [],
+        "ant": [],
+        "col": ["a flight simulator", "a driving simulator", "in a simulator", "simulator training", "a simulator session"],
+        "grammar": "Countable noun. Use IN or ON: train in a simulator, practice on a simulator.",
+        "mistakes": "Spelling: the ending is -or, not -er. Write \"simulator\", not \"simulater\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "-or is the machine that does it: calculator, generator, simulator.",
+        "formation": "simulate (verb) + -or (a machine that does something) → simulator. The final e is dropped.",
+        "affixes": ["-or"],
+        "forms": ["simulators"]
+      }
+    ]
+  },
+  {
+    "id": "store",
+    "base": "store",
+    "lists": ["everyday", "technology", "business", "oxford3000"],
+    "topics": ["technology", "economy"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "To store (verb) is to keep something in a place until you need it. A store (noun) is a shop, or a supply that is kept for later. Storage is the act of keeping things, or the space where they are kept.",
+    "usage": {
+      "basic": "We keep all the customer files on a secure server so that we can use them later.",
+      "improved": "We store all the customer files on a secure server.",
+      "target": "store",
+      "why": "\"Store\" already means \"keep safely for later use\", so the extra explanation is not needed. It is the normal word for data, food and energy.",
+      "avoid": "Do not use \"store\" for putting something somewhere for a short moment. \"I stored my keys in my pocket\" sounds strange — say \"I put my keys in my pocket\". Also, in British English a small shop is called a \"shop\", not a \"store\"."
+    },
+    "related": [
+      { "word": "keep", "note": "The general everyday word. Store is more exact: keep in a special place for future use." },
+      { "word": "save", "note": "To record a file so that it is not lost, or to keep money. You save a document; the computer stores it." },
+      { "word": "warehouse", "note": "A large building where goods are stored before they are sold." }
+    ],
+    "lookalikes": [
+      { "word": "story", "note": "A description of events, real or imagined. One letter different from store, but no connection in meaning." },
+      { "word": "restore", "note": "To bring something back to its earlier good condition: restore an old building. It does not mean \"store again\"." }
+    ],
+    "members": [
+      {
+        "word": "store",
+        "pos": "verb",
+        "role": "base",
+        "def": "To keep something in a place so that you can use it later.",
+        "bn": "সংরক্ষণ করা; জমা করে রাখা; মজুত রাখা",
+        "ipa": "/stɔːr/",
+        "say": "STOR",
+        "ex": {
+          "everyday": "We store rice and lentils in large plastic jars.",
+          "professional": "The company stores its data on servers in two different countries.",
+          "speaking": "I store all my photos online because my phone doesn't have enough space.",
+          "writing": "Better batteries are needed to store the electricity produced by wind and solar power."
+        },
+        "syn": ["keep", "save", "stock"],
+        "ant": ["use up", "throw away"],
+        "col": ["store data", "store food", "store information", "store energy", "store something safely", "store away"],
+        "grammar": "Transitive verb: store + noun + place (store food IN the fridge, store files ON a computer).",
+        "mistakes": "Use ON for computers and phones: \"stored on my phone\", not \"stored in my phone\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "A STORE (shop) is a place that STOREs goods until you buy them.",
+        "formation": "A base verb with no prefix or suffix. The same spelling is also a noun.",
+        "affixes": [],
+        "forms": ["stores", "stored", "storing"]
+      },
+      {
+        "word": "store",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A shop; also a supply of something that is kept for later use.",
+        "bn": "দোকান; মজুত; ভান্ডার",
+        "ipa": "/stɔːr/",
+        "say": "STOR",
+        "ex": {
+          "everyday": "I'm going to the store to buy some milk.",
+          "professional": "The chain plans to open ten new stores next year.",
+          "speaking": "There's a small grocery store near my house where I do most of my shopping.",
+          "writing": "Online shopping has forced many traditional stores to close, which has changed city centers."
+        },
+        "syn": ["shop", "supply", "stock"],
+        "ant": [],
+        "col": ["a grocery store", "a department store", "a convenience store", "an online store", "a store of knowledge", "in store"],
+        "grammar": "Countable noun. In American English any shop is a store; in British English \"store\" is mostly for large shops (a department store). \"In store\" means waiting to happen: \"We don't know what the future has in store.\"",
+        "mistakes": "Do not say \"I went to store\". Countable nouns need an article: \"I went to the store.\"",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "American store = British shop. A department store is the same word in both.",
+        "formation": "The same word as the verb store: the place where goods are kept.",
+        "affixes": [],
+        "forms": ["stores"]
+      },
+      {
+        "word": "storage",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of keeping things for later, or the space where they are kept.",
+        "bn": "সংরক্ষণ; মজুত রাখার জায়গা; স্টোরেজ",
+        "ipa": "/ˈstɔːrɪdʒ/",
+        "say": "STOR-ij",
+        "ex": {
+          "everyday": "My phone keeps telling me that the storage is full.",
+          "professional": "We rent a warehouse for the storage of spare parts.",
+          "speaking": "My apartment is small, so I don't have much storage for books and clothes.",
+          "writing": "The lack of cold storage in rural areas causes a large share of fruit and vegetables to be wasted."
+        },
+        "syn": ["space", "keeping"],
+        "ant": [],
+        "col": ["storage space", "data storage", "cloud storage", "cold storage", "in storage", "storage capacity"],
+        "grammar": "Uncountable noun. Patterns: the storage OF something; put something IN storage.",
+        "mistakes": "Do not say \"a storage\" or \"storages\". Say \"a storage room\" or \"some storage space\". The ending sounds like \"ij\", not \"age\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "-age makes a noun: pack → package, store → storage.",
+        "formation": "store (verb) + -age (noun ending) → storage. The final e is dropped.",
+        "affixes": ["-age"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "browse",
+    "base": "browse",
+    "lists": ["technology", "everyday"],
+    "topics": ["technology"],
+    "level": "B2",
+    "priority": 3,
+    "relation": "Browse is the action of looking through things in a relaxed way — in a shop, in a book or online. A browser is the computer program that you use to look at websites.",
+    "root": { "form": "brost", "origin": "Old French", "meaning": "young leaves and shoots that animals eat a little at a time" },
+    "usage": {
+      "basic": "I spent an hour looking at different books in the shop without planning to buy anything.",
+      "improved": "I spent an hour browsing in the bookshop.",
+      "target": "browsing",
+      "why": "\"Browsing\" means looking around in a relaxed way with no fixed plan. One word carries that whole idea.",
+      "avoid": "Do not use \"browse\" when you look for one exact thing or read with care. \"I browsed for my lost keys\" is wrong — say \"I searched for my keys\". \"I browsed the contract\" suggests you did not read it properly."
+    },
+    "related": [
+      { "word": "search", "note": "To look for one particular thing. Browsing has no fixed target; searching does." },
+      { "word": "scroll", "note": "To move up or down on a screen. You scroll while you browse." },
+      { "word": "search engine", "note": "A website such as Google that finds pages for you. It is not the same as a browser, which is the program that opens the pages." }
+    ],
+    "lookalikes": [
+      { "word": "bruise", "note": "A dark mark on the skin after a hit. Bruise sounds like \"brooz\"; browse sounds like \"browz\" and rhymes with \"cows\"." },
+      { "word": "brow", "note": "The forehead, or an eyebrow. The plural \"brows\" sounds exactly like browse." }
+    ],
+    "members": [
+      {
+        "word": "browse",
+        "pos": "verb",
+        "role": "base",
+        "def": "To look at many things in a relaxed way, without searching for one exact thing; to look at pages on the internet.",
+        "bn": "ঘুরে ঘুরে দেখা; চোখ বুলিয়ে দেখা; ইন্টারনেটে ব্রাউজ করা",
+        "ipa": "/braʊz/",
+        "say": "BROWZ",
+        "ex": {
+          "everyday": "I like to browse in bookshops on weekends.",
+          "professional": "Customers can browse our full catalog on the website.",
+          "speaking": "In the evening I usually browse the internet for a while before I go to bed.",
+          "writing": "Many shoppers browse in physical stores but then buy the same products online at a lower price."
+        },
+        "syn": ["look around", "look through", "surf"],
+        "ant": [],
+        "col": ["browse the internet", "browse the web", "browse through a magazine", "browse a website", "browse in a shop", "browse the shelves"],
+        "grammar": "Patterns: browse + noun (browse the web), browse THROUGH a book or magazine, browse IN a shop, browse FOR ideas.",
+        "mistakes": "Pronunciation: \"ow\" as in \"how\", ending in a z sound. Do not say \"brohs\" or \"brooz\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A goat browses on leaves, taking a little here and a little there. You browse a shop in the same way.",
+        "formation": "From Old French, first used for animals eating leaves. A base verb with no prefix or suffix.",
+        "affixes": [],
+        "forms": ["browses", "browsed", "browsing"]
+      },
+      {
+        "word": "browser",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A computer program that lets you look at websites.",
+        "bn": "ব্রাউজার (ওয়েবসাইট দেখার সফটওয়্যার)",
+        "ipa": "/ˈbraʊzər/",
+        "say": "BROW-zur",
+        "ex": {
+          "everyday": "Which browser do you use on your phone?",
+          "professional": "Please update your browser before you log in to the company system.",
+          "speaking": "I keep too many tabs open in my browser, so my laptop gets slow.",
+          "writing": "Modern browsers warn users when a website is not secure, which helps to prevent online fraud."
+        },
+        "syn": [],
+        "ant": [],
+        "col": ["a web browser", "open a browser", "a browser window", "browser history", "update your browser", "a browser tab"],
+        "grammar": "Countable noun. Use IN: open the link in your browser.",
+        "mistakes": "A browser is not a search engine. Chrome and Firefox are browsers; Google is a search engine that you open inside a browser.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A browsER is the program that browsES for you.",
+        "formation": "browse (verb) + -er (a thing that does something) → browser. The final e is dropped.",
+        "affixes": ["-er"],
+        "forms": ["browsers"]
+      }
+    ]
+  },
+  {
+    "id": "academy",
+    "base": "academy",
+    "lists": ["awl", "ielts", "oxford3000"],
+    "topics": ["education"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "An academy is a school or organization for special training or study. Academic describes things connected with education and study, especially at university. Academically describes how well someone does in their studies. Academia is the world of universities and research.",
+    "root": { "form": "Akademeia", "origin": "Greek", "meaning": "the garden near Athens where the philosopher Plato taught" },
+    "usage": {
+      "basic": "Her results in her school subjects were excellent.",
+      "improved": "Her academic results were excellent.",
+      "target": "academic",
+      "why": "\"Academic\" turns a long phrase into one adjective, and it is the standard word in IELTS essays about education.",
+      "avoid": "Do not call an ordinary school an \"academy\". \"I went to the academy near my house\" should be \"I went to the school near my house\". An academy trains people in one special area, such as music, sports or the army."
+    },
+    "related": [
+      { "word": "educational", "note": "Connected with teaching and learning in general. A TV program can be educational; exam results are academic." },
+      { "word": "institute", "note": "An organization for study or research in one field: an institute of technology." },
+      { "word": "university", "note": "A place of higher education. Academic life mostly happens at universities." }
+    ],
+    "members": [
+      {
+        "word": "academy",
+        "pos": "noun",
+        "role": "base",
+        "def": "A school or organization that gives special training in one field.",
+        "bn": "একাডেমি; বিশেষ শিক্ষা বা প্রশিক্ষণ প্রতিষ্ঠান",
+        "ipa": "/əˈkædəmi/",
+        "say": "uh-KAD-uh-mee",
+        "ex": {
+          "everyday": "My nephew trains at a cricket academy every weekend.",
+          "professional": "The company runs its own training academy for new managers.",
+          "speaking": "When I was a child, I attended a music academy for three years.",
+          "writing": "Sports academies give talented young people a chance to develop their skills from an early age."
+        },
+        "syn": ["school", "institute", "college"],
+        "ant": [],
+        "col": ["a military academy", "a police academy", "a music academy", "a football academy", "a training academy"],
+        "grammar": "Countable noun. Plural: academies. Often part of a name: the Bangla Academy, the Royal Academy.",
+        "mistakes": "Plural spelling: y changes to ies — \"academies\", not \"academys\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Plato's garden school was the first Academy. Today an academy is still a place of special learning.",
+        "formation": "From Greek Akademeia, the name of the place where Plato taught his students.",
+        "affixes": [],
+        "forms": ["academies"]
+      },
+      {
+        "word": "academic",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with education and study, especially in schools and universities.",
+        "bn": "শিক্ষা-সংক্রান্ত; প্রাতিষ্ঠানিক লেখাপড়া-বিষয়ক",
+        "ipa": "/ˌækəˈdemɪk/",
+        "say": "ak-uh-DEM-ik",
+        "ex": {
+          "everyday": "The academic year starts in January here.",
+          "professional": "The position requires a strong academic background in economics.",
+          "speaking": "I've always put a lot of effort into my academic work, but I also enjoy sports.",
+          "writing": "Academic success should not be the only measure of a child's ability."
+        },
+        "syn": ["educational", "scholarly"],
+        "ant": ["practical", "vocational"],
+        "col": ["academic year", "academic performance", "academic qualifications", "academic writing", "academic achievement", "academic research"],
+        "grammar": "Adjective, usually before a noun. Also a countable noun: an academic is a teacher or researcher at a university (\"Many academics disagree\"). It can also mean \"not practical\": a purely academic question.",
+        "mistakes": "The stress moves: uh-KAD-uh-mee (academy) but ak-uh-DEM-ik (academic). There is no word \"academical\" in modern use.",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "IELTS Academic, academic year, academic writing: the adjective for everything in university life.",
+        "formation": "academy (noun) + -ic (adjective ending) → academic. The y is dropped.",
+        "affixes": ["-ic"],
+        "forms": []
+      },
+      {
+        "word": "academically",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that is connected with study and school or university work.",
+        "bn": "লেখাপড়ার দিক থেকে; শিক্ষাগতভাবে",
+        "ipa": "/ˌækəˈdemɪkli/",
+        "say": "ak-uh-DEM-ik-lee",
+        "ex": {
+          "everyday": "My brother did well academically, but he was never good at sports.",
+          "professional": "We are looking for academically strong candidates with good communication skills.",
+          "speaking": "Academically, I was an average student, but I worked hard in my final year.",
+          "writing": "Children who read regularly at home tend to perform better academically."
+        },
+        "syn": ["educationally"],
+        "ant": [],
+        "col": ["perform academically", "do well academically", "academically gifted", "academically successful", "academically strong"],
+        "grammar": "Adverb. After a verb (do well academically), before an adjective (academically gifted), or at the start of a sentence (Academically, he is excellent).",
+        "mistakes": "Spelling: academic + ally = academically. Do not write \"academicly\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Words ending in -ic add -ALLY: basic → basically, academic → academically.",
+        "formation": "academic (adjective) + -ally → academically (adverb).",
+        "affixes": ["-ic", "-ally"],
+        "forms": []
+      },
+      {
+        "word": "academia",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The world of universities, research and the people who work there.",
+        "bn": "বিশ্ববিদ্যালয় ও গবেষণার জগৎ; শিক্ষা-গবেষণা অঙ্গন",
+        "ipa": "/ˌækəˈdiːmiə/",
+        "say": "ak-uh-DEE-mee-uh",
+        "ex": {
+          "everyday": "My aunt has spent her whole life in academia as a history professor.",
+          "professional": "The project brings together experts from academia and industry.",
+          "speaking": "I'm not sure I want a career in academia because I prefer practical work.",
+          "writing": "Closer links between academia and business can help to turn research into useful products."
+        },
+        "syn": ["the academic world"],
+        "ant": ["industry"],
+        "col": ["in academia", "a career in academia", "academia and industry", "leave academia", "the world of academia"],
+        "grammar": "Uncountable noun, used without an article: \"She works in academia\", not \"in the academia\".",
+        "mistakes": "Do not confuse academia (the world of universities) with academy (one training school). \"He works in academy\" is wrong — \"He works in academia\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Academia = the whole academic world, the way \"media\" is the whole world of news.",
+        "formation": "The Latin form of academy, used in English for the whole university world.",
+        "affixes": ["-ia"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "study",
+    "base": "study",
+    "lists": ["essential", "everyday", "ielts", "oxford3000"],
+    "topics": ["education", "science"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "To study (verb) is to spend time learning about a subject, or to examine something carefully. A study (noun) is one piece of research; your studies are your learning at school or university. A student is a person who studies. Studious describes someone who spends a lot of time studying.",
+    "root": { "form": "studium", "origin": "Latin", "meaning": "eagerness, effort, hard work" },
+    "usage": {
+      "basic": "Some research that was done recently shows that sleep improves memory.",
+      "improved": "A recent study shows that sleep improves memory.",
+      "target": "study",
+      "why": "\"A study\" is the countable word for one piece of research. \"Research\" is uncountable, so you cannot say \"a research\" — \"a study\" solves that problem neatly.",
+      "avoid": "Do not use \"study\" when you mean the result, \"learn\". \"I studied how to swim last summer\" is wrong — say \"I learned to swim last summer\". Study is the effort; learn is the success."
+    },
+    "related": [
+      { "word": "learn", "note": "To get knowledge or a skill. You can study for hours and still not learn much." },
+      { "word": "research", "note": "Careful study to discover new facts. It is uncountable; one piece of research is \"a study\"." },
+      { "word": "review", "note": "To study something again before an exam (British English: revise)." }
+    ],
+    "lookalikes": [
+      { "word": "studio", "note": "A room where an artist works, or where music, films or TV programs are made. It is not a place for studying." },
+      { "word": "sturdy", "note": "Strong and not easily broken: a sturdy table." }
+    ],
+    "members": [
+      {
+        "word": "study",
+        "pos": "verb",
+        "role": "base",
+        "def": "To spend time learning about a subject; to look at something carefully to understand it.",
+        "bn": "পড়াশোনা করা; অধ্যয়ন করা; খুঁটিয়ে দেখা",
+        "ipa": "/ˈstʌdi/",
+        "say": "STUD-ee",
+        "ex": {
+          "everyday": "I study for two hours every evening after dinner.",
+          "professional": "The team is studying the market before launching the product.",
+          "speaking": "I'm studying computer science at a university in Dhaka.",
+          "writing": "Students who study abroad often become more independent and open-minded."
+        },
+        "syn": ["learn", "examine", "research"],
+        "ant": [],
+        "col": ["study hard", "study for an exam", "study abroad", "study law", "study the effects", "study at university"],
+        "grammar": "With or without an object. Patterns: study + subject (study medicine), study FOR an exam or a degree, study AT a university, study UNDER a famous teacher.",
+        "mistakes": "Do not say \"I read in class nine\" — say \"I am in grade nine\" or \"I study at a high school\". Do not say \"study about history\"; say \"study history\".",
+        "cefr": "A1",
+        "freq": "high",
+        "memory": "Spelling: study → studies, studied (y becomes i), but studying keeps the y.",
+        "formation": "From Latin studium (eagerness, effort). The same spelling is also a noun.",
+        "affixes": [],
+        "forms": ["studies", "studied", "studying"]
+      },
+      {
+        "word": "study",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A piece of research that examines a subject in detail; also the activity of learning.",
+        "bn": "গবেষণা; সমীক্ষা; পড়াশোনা",
+        "ipa": "/ˈstʌdi/",
+        "say": "STUD-ee",
+        "ex": {
+          "everyday": "A new study says that walking every day is good for the heart.",
+          "professional": "We carried out a study of customer behavior before changing our prices.",
+          "speaking": "I want to work abroad for a few years after I finish my studies.",
+          "writing": "Several studies have shown that children learn languages more easily than adults."
+        },
+        "syn": ["research", "survey", "investigation"],
+        "ant": [],
+        "col": ["a recent study", "carry out a study", "a case study", "according to a study", "a study of sleep", "finish your studies"],
+        "grammar": "Countable for a piece of research: a study OF / ON something. The plural \"studies\" also means a person's education: \"She continued her studies in Canada.\" A study is also a room at home for reading and working.",
+        "mistakes": "Do not say \"a research shows\". Say \"a study shows\" or \"research shows\". Use carry out / conduct / do a study, not \"make a study\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "IELTS Writing gold: \"According to a recent study, …\" and \"Several studies have shown that …\".",
+        "formation": "The same word as the verb study, used as a noun.",
+        "affixes": [],
+        "forms": ["studies"]
+      },
+      {
+        "word": "student",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who is learning at a school, college or university.",
+        "bn": "ছাত্র বা ছাত্রী; শিক্ষার্থী",
+        "ipa": "/ˈstuːdənt/",
+        "say": "STOO-dunt",
+        "ex": {
+          "everyday": "My sister is a medical student in Chattogram.",
+          "professional": "The firm offers summer jobs to university students.",
+          "speaking": "When I was a student, I used to stay in the library until it closed.",
+          "writing": "Students from low-income families should receive financial support from the government."
+        },
+        "syn": ["learner", "pupil"],
+        "ant": ["teacher"],
+        "col": ["a university student", "a medical student", "an international student", "a good student", "a student loan", "student life"],
+        "grammar": "Countable noun. Patterns: a student AT a university; a history student, or (more formal) a student OF history.",
+        "mistakes": "Say \"a student AT Dhaka University\", not \"a student of Dhaka University\". In British English young schoolchildren are often called \"pupils\".",
+        "cefr": "A1",
+        "freq": "high",
+        "memory": "A STUDent is a person who STUDies.",
+        "formation": "stud- (from study) + -ent (a person who does something) → student.",
+        "affixes": ["-ent"],
+        "forms": ["students"]
+      },
+      {
+        "word": "studious",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Spending a lot of time studying and reading.",
+        "bn": "অধ্যয়নশীল; পড়ুয়া",
+        "ipa": "/ˈstuːdiəs/",
+        "say": "STOO-dee-us",
+        "ex": {
+          "everyday": "My younger brother is quiet and studious; he always has a book in his hand.",
+          "professional": "She is known for her studious approach to every new project.",
+          "speaking": "I wasn't very studious at school, but I became more serious at university.",
+          "writing": "Even a studious child may struggle if the school does not have qualified teachers."
+        },
+        "syn": ["hard-working", "bookish", "diligent"],
+        "ant": ["lazy"],
+        "col": ["a studious child", "a studious student", "quiet and studious", "a studious atmosphere", "a studious young man"],
+        "grammar": "Adjective. Before a noun (a studious girl) or after be (He is very studious). Used for people and their behavior.",
+        "mistakes": "Do not say \"a studying boy\" or \"a studyful boy\". The adjective is \"studious\": \"a studious boy\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "-ous = full of: a studiOUS person is full of study.",
+        "formation": "study (noun) + -ous (adjective ending) → studious. The y changes to i.",
+        "affixes": ["-ous"],
+        "forms": []
+      }
+    ]
+  }
+]

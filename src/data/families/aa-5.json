@@ -1,0 +1,590 @@
+[
+  {
+    "id": "navigate",
+    "base": "navigate",
+    "lists": ["oxford5000", "ielts", "technology"],
+    "topics": ["transportation", "technology", "urbanization"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "To navigate is to find your way and guide a ship, car or yourself to a place; it also means to find your way through a website or a difficult situation. Navigation is the skill or process of doing this. A navigator is the person (or tool) that plans the route.",
+    "root": { "form": "navis + agere", "origin": "Latin", "meaning": "ship + to drive: to steer a ship" },
+    "usage": {
+      "basic": "Tourists find it hard to know which way to go in the old part of the city.",
+      "improved": "Tourists find it hard to navigate the old part of the city.",
+      "target": "navigate",
+      "why": "\"Navigate\" means \"find the right way through a place\" in one word. It also works for websites, rules and difficult situations, so it is a very flexible verb for higher-level English.",
+      "avoid": "Do not use \"navigate\" for a simple, known route. \"I navigate to my kitchen\" is silly — say \"I go to my kitchen\". Use it when finding the way needs some skill, a map or an app."
+    },
+    "related": [
+      { "word": "steer", "note": "To control the direction of a car or boat with a wheel. Steering is the hand skill; navigating is knowing the route." },
+      { "word": "route", "note": "The way you take from one place to another. A navigation app shows the fastest route." },
+      { "word": "guide", "note": "To show someone the way. A guide leads people; a navigator plans the way." },
+      { "word": "browse", "note": "To look through a website or shop without a fixed goal. Navigate a website = find your way to a certain page." }
+    ],
+    "lookalikes": [
+      { "word": "negotiate", "note": "To discuss something in order to reach an agreement. (Drivers can also \"negotiate a bend\", which adds to the confusion.)" },
+      { "word": "navy", "note": "A country's military ships and sailors. It shares the root navis (ship) but is not a member of this family." }
+    ],
+    "members": [
+      {
+        "word": "navigate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To find the right way to a place and guide a vehicle or yourself there; also to find your way through something difficult.",
+        "bn": "পথ খুঁজে চলা বা চালনা করা; জটিল পরিস্থিতি সামলে এগোনো",
+        "ipa": "/ˈnævɪɡeɪt/",
+        "say": "NAV-ih-gayt",
+        "ex": {
+          "everyday": "I use a map app to navigate when I visit a new city.",
+          "professional": "Our website is being redesigned so that customers can navigate it more easily.",
+          "speaking": "The lanes in the old town are so narrow and similar that even local people struggle to navigate them.",
+          "writing": "Young people need guidance to navigate an increasingly competitive job market."
+        },
+        "syn": ["find your way", "steer", "pilot", "guide"],
+        "ant": ["get lost"],
+        "col": ["navigate a website", "navigate the streets", "navigate by the stars", "navigate a ship", "navigate the system", "navigate your way through", "easy to navigate"],
+        "grammar": "Transitive or intransitive: navigate the city / navigate through traffic / navigate by GPS. Pattern: navigate your way through / around something. For websites: The site is easy to navigate.",
+        "mistakes": "Do not say \"navigate to the problem\" when you mean deal with it; say \"navigate the problem\" or \"navigate through the problem\". Stress the first syllable: NAV-ih-gayt.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "NAVy sailors NAVigate ships. Both words come from navis, the Latin word for ship.",
+        "formation": "From Latin navis (ship) + agere (to drive) + -ate (verb ending).",
+        "affixes": ["-ate"],
+        "forms": ["navigates", "navigated", "navigating"]
+      },
+      {
+        "word": "navigation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The skill or process of finding the way and planning a route; also the way you move around a website or app.",
+        "bn": "পথনির্দেশনা; নৌ বা বিমান চালনা",
+        "ipa": "/ˌnævɪˈɡeɪʃən/",
+        "say": "nav-ih-GAY-shun",
+        "ex": {
+          "everyday": "My phone's navigation told me to turn left, but the road was closed.",
+          "professional": "User tests showed that the app's navigation was confusing for older customers.",
+          "speaking": "Thanks to satellite navigation, I am no longer afraid of driving in areas I do not know.",
+          "writing": "Dredging the rivers would improve navigation and allow more goods to be moved by water."
+        },
+        "syn": ["route finding", "steering", "piloting"],
+        "ant": [],
+        "col": ["satellite navigation", "a navigation system", "a navigation app", "river navigation", "navigation menu", "navigation skills"],
+        "grammar": "Uncountable noun. Often used before another noun: navigation system, navigation bar. The related adjective \"navigable\" describes a river that is deep and wide enough for boats.",
+        "mistakes": "Do not say \"a navigation\" or \"navigations\". Say \"a navigation system\" or \"a navigation app\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "navigate → navigation, the usual -ate → -ation change (locate → location).",
+        "formation": "navigate (verb) − e + -ion → navigation (noun).",
+        "affixes": ["-ation"],
+        "forms": []
+      },
+      {
+        "word": "navigator",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who plans and gives the route for a ship, plane or car.",
+        "bn": "পথনির্দেশক (জাহাজ, বিমান বা গাড়ির দিকনির্দেশনার দায়িত্বে থাকা ব্যক্তি)",
+        "ipa": "/ˈnævɪɡeɪtər/",
+        "say": "NAV-ih-gay-tur",
+        "ex": {
+          "everyday": "You drive and I will be the navigator with the map on my phone.",
+          "professional": "Before satellites, every long-distance aircraft carried a trained navigator.",
+          "speaking": "On family road trips my younger brother is always the navigator, because he is good with maps.",
+          "writing": "Early navigators relied on the stars and simple instruments to cross the oceans."
+        },
+        "syn": ["pilot", "guide", "pathfinder"],
+        "ant": [],
+        "col": ["a skilled navigator", "the ship's navigator", "act as navigator", "early navigators", "an experienced navigator"],
+        "grammar": "Countable noun for a person. Ends in -or, like actor and visitor. In car rallies, the navigator sits beside the driver and reads the route.",
+        "mistakes": "Spelling: navigator with -or, not \"navigater\". The app on your phone is usually called \"navigation\" or \"GPS\", not \"navigator\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "The driver holds the wheel; the navigator holds the map.",
+        "formation": "navigate (verb) − e + -or (a person who does it) → navigator.",
+        "affixes": ["-or"],
+        "forms": ["navigators"]
+      }
+    ]
+  },
+  {
+    "id": "build",
+    "base": "build",
+    "lists": ["oxford3000", "ielts", "everyday", "essential", "business"],
+    "topics": ["urbanization", "economy", "society", "transportation"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "To build is to make something by putting parts together, such as a house, a road or a relationship. A building is a structure with walls and a roof. A builder is a person or company that builds. To rebuild is to build something again after it has been damaged.",
+    "usage": {
+      "basic": "After the earthquake, the city had to make its houses and roads again.",
+      "improved": "After the earthquake, the city had to rebuild its houses and roads.",
+      "target": "rebuild",
+      "why": "\"Rebuild\" says \"build again after damage\" in one word. \"Make again\" is vague and childish; \"rebuild\" is exact and also works for trust, careers and economies.",
+      "avoid": "Do not use \"build\" for food, clothes or art: you cook a meal, sew a dress and paint a picture. Do not say \"build a decision\" or \"build a plan\" — say \"make a decision\" and \"make a plan\"."
+    },
+    "related": [
+      { "word": "construct", "note": "A more formal word for build, used for large projects: construct a bridge. Noun: construction." },
+      { "word": "infrastructure", "note": "The basic systems a country needs, such as roads, bridges, power and water." },
+      { "word": "develop", "note": "To make something grow or become better. Land is developed when buildings are put on it." },
+      { "word": "demolish", "note": "To destroy a building on purpose. The opposite of build." }
+    ],
+    "lookalikes": [
+      { "word": "bill", "note": "A paper that shows how much you must pay. It sounds close to build without the d." },
+      { "word": "guild", "note": "An organization of people who do the same job. It rhymes with build." }
+    ],
+    "members": [
+      {
+        "word": "build",
+        "pos": "verb",
+        "role": "base",
+        "def": "To make something by putting parts or materials together; also to create and develop something over time.",
+        "bn": "নির্মাণ করা; গড়ে তোলা",
+        "ipa": "/bɪld/",
+        "say": "BILD",
+        "ex": {
+          "everyday": "My grandfather built this house with his own hands.",
+          "professional": "It takes years to build a strong relationship with a major client.",
+          "speaking": "The government is building a new metro line near my home, so the roads are a mess at the moment.",
+          "writing": "Rather than building more roads, cities should invest in efficient public transportation."
+        },
+        "syn": ["construct", "make", "create", "develop"],
+        "ant": ["destroy", "demolish", "knock down"],
+        "col": ["build a house", "build a bridge", "build roads", "build a career", "build trust", "build a relationship", "build on success"],
+        "grammar": "Irregular verb: build – built – built. Patterns: build something; build something FOR someone; be built OF / FROM brick. Phrasal verbs: build up (increase slowly), build on (use as a base). \"Built-up\" is an adjective for an area with many buildings: a built-up area.",
+        "mistakes": "The past is \"built\", never \"builded\". The u is silent: say BILD, not \"boo-ild\". Say \"The house is being built\", not \"The house is building\".",
+        "cefr": "A1",
+        "freq": "high",
+        "memory": "build → built: the d becomes t, like send → sent and spend → spent.",
+        "formation": "Base verb, an old English word connected with \"a dwelling place\".",
+        "affixes": [],
+        "forms": ["builds", "built", "building"]
+      },
+      {
+        "word": "building",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A structure with walls and a roof, such as a house, school or office; also the work of making such structures.",
+        "bn": "ভবন; দালান",
+        "ipa": "/ˈbɪldɪŋ/",
+        "say": "BIL-ding",
+        "ex": {
+          "everyday": "Our apartment is in the tall white building next to the mosque.",
+          "professional": "The company has moved to a new office building closer to the airport.",
+          "speaking": "There are many old buildings in my hometown, and I think they should be repaired and protected.",
+          "writing": "Modern high-rise buildings use land efficiently but can damage the character of a historic city."
+        },
+        "syn": ["structure", "construction", "block"],
+        "ant": [],
+        "col": ["a tall building", "a high-rise building", "an office building", "an apartment building", "a historic building", "building materials", "building codes"],
+        "grammar": "Countable for a structure (three buildings). Uncountable for the activity (the building of the bridge). Used before nouns: building site, building materials, building industry.",
+        "mistakes": "Do not say \"a five-floors building\". Say \"a five-story building\". Do not use \"building\" for a small family house; say \"house\".",
+        "cefr": "A1",
+        "freq": "high",
+        "memory": "build + ing: the thing that comes out of building is a building.",
+        "formation": "build (verb) + -ing → building (noun).",
+        "affixes": ["-ing"],
+        "forms": ["buildings"]
+      },
+      {
+        "word": "builder",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person or company whose job is to build or repair houses and other buildings.",
+        "bn": "নির্মাণকারী; নির্মাণ ঠিকাদার",
+        "ipa": "/ˈbɪldər/",
+        "say": "BIL-dur",
+        "ex": {
+          "everyday": "We hired a local builder to fix the roof before the monsoon.",
+          "professional": "The builder has promised to hand over the apartments by December.",
+          "speaking": "My uncle is a builder, and he says the price of cement and steel has doubled in a few years.",
+          "writing": "Builders who ignore safety rules put both their workers and future residents at risk."
+        },
+        "syn": ["construction worker", "contractor", "developer"],
+        "ant": [],
+        "col": ["a local builder", "a house builder", "hire a builder", "a master builder", "a reputable builder"],
+        "grammar": "Countable noun. It can be one worker or a whole company. In compounds it means \"something that builds\": a confidence builder, a team-builder.",
+        "mistakes": "Do not say \"building man\" or \"house maker\". The job word is \"builder\" (or \"construction worker\" for someone working on a large site).",
+        "cefr": "B1",
+        "freq": "medium",
+        "memory": "-er is the doer: a teacher teaches, a builder builds.",
+        "formation": "build (verb) + -er (a person who does it) → builder.",
+        "affixes": ["-er"],
+        "forms": ["builders"]
+      },
+      {
+        "word": "rebuild",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To build something again after it has been damaged or destroyed; to make something strong again.",
+        "bn": "পুনর্নির্মাণ করা; নতুন করে গড়ে তোলা",
+        "ipa": "/ˌriːˈbɪld/",
+        "say": "ree-BILD",
+        "ex": {
+          "everyday": "After the storm, the villagers helped each other rebuild their homes.",
+          "professional": "The new director's first task is to rebuild trust between management and staff.",
+          "speaking": "After the fire in the old market, the shop owners rebuilt everything within a year, which was impressive.",
+          "writing": "Wealthy nations should help poorer countries rebuild their infrastructure after natural disasters."
+        },
+        "syn": ["reconstruct", "restore", "renovate"],
+        "ant": ["destroy", "demolish"],
+        "col": ["rebuild a house", "rebuild the city", "rebuild the economy", "rebuild trust", "rebuild your life", "rebuild after a disaster"],
+        "grammar": "Transitive, irregular like build: rebuild – rebuilt – rebuilt. Used for buildings and for abstract things: rebuild confidence, rebuild a career.",
+        "mistakes": "The past is \"rebuilt\", not \"rebuilded\". Do not say \"rebuild again\" — \"re-\" already means \"again\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "re- = again: redo, rewrite, rebuild. What was broken is built again.",
+        "formation": "re- (again) + build → rebuild (verb).",
+        "affixes": ["re-"],
+        "forms": ["rebuilds", "rebuilt", "rebuilding"]
+      }
+    ]
+  },
+  {
+    "id": "locate",
+    "base": "locate",
+    "lists": ["awl", "oxford3000", "ielts", "business"],
+    "topics": ["urbanization", "employment", "economy", "transportation"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "To locate is to find where something is, or to put something in a certain place. A location is the place where something is. To relocate is to move to a new place. Relocation is the act of moving.",
+    "root": { "form": "locus / locare", "origin": "Latin", "meaning": "place / to put in a place" },
+    "usage": {
+      "basic": "The company moved its main office to a smaller city to save money.",
+      "improved": "The company relocated its main office to a smaller city to save money.",
+      "target": "relocated",
+      "why": "\"Relocate\" is the professional word for moving a business, an office or a family to a new place. It tells the reader the move is permanent and planned.",
+      "avoid": "Do not use \"locate\" for finding everyday things. \"I located my keys\" sounds like a police report — say \"I found my keys\". And do not write \"My house is locating in\"; the form is \"is located in\"."
+    },
+    "related": [
+      { "word": "local", "note": "Belonging to the area where you live: local shops. It shares the Latin root locus (place) but has its own family." },
+      { "word": "situated", "note": "A formal word with the same meaning as located: The hotel is situated near the lake." },
+      { "word": "position", "note": "The exact place where someone or something is, or the way it is placed." },
+      { "word": "site", "note": "A place where something is, was or will be built: a construction site." }
+    ],
+    "lookalikes": [
+      { "word": "allocate", "note": "To give something officially for a purpose: allocate funds. It contains \"locate\" but means \"give out\", not \"find\"." },
+      { "word": "dislocate", "note": "To put a bone out of its normal position: a dislocated shoulder." }
+    ],
+    "members": [
+      {
+        "word": "locate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To find the exact place of something; to put or build something in a certain place.",
+        "bn": "অবস্থান খুঁজে বের করা; নির্দিষ্ট স্থানে স্থাপন করা",
+        "ipa": "/ˈloʊkeɪt/",
+        "say": "LOH-kayt",
+        "ex": {
+          "everyday": "The supermarket is located just behind the bus station.",
+          "professional": "Engineers are trying to locate the source of the gas leak.",
+          "speaking": "My office is located in the business district, about ten kilometers from my home.",
+          "writing": "Factories should be located far from residential areas to protect people's health."
+        },
+        "syn": ["find", "place", "situate", "position"],
+        "ant": ["lose", "misplace"],
+        "col": ["be located in", "be located near", "conveniently located", "centrally located", "locate the source", "locate the problem"],
+        "grammar": "Transitive verb. Most often passive for position: be located IN / AT / NEAR / ON a place. Adverbs: conveniently, centrally, ideally located. Active = find: Police located the missing car.",
+        "mistakes": "Do not say \"The school locates in the center\" or \"is locating in\". Say \"The school is located in the center\". For small everyday things, use \"find\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "LOCate, LOCal, LOCation all start with LOC = place.",
+        "formation": "From Latin locus (place) + -ate (verb ending).",
+        "affixes": ["-ate"],
+        "forms": ["locates", "located", "locating"]
+      },
+      {
+        "word": "location",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A place where something is or where something happens.",
+        "bn": "অবস্থান; স্থান",
+        "ipa": "/loʊˈkeɪʃən/",
+        "say": "loh-KAY-shun",
+        "ex": {
+          "everyday": "Can you send me your location so I can find the restaurant?",
+          "professional": "The shop failed because of its poor location, not because of its products.",
+          "speaking": "The best thing about my apartment is its location, since it is a five-minute walk from the metro.",
+          "writing": "The location of a new airport should be chosen only after its effect on local residents has been studied."
+        },
+        "syn": ["place", "position", "site", "spot"],
+        "ant": [],
+        "col": ["a central location", "a convenient location", "an ideal location", "a remote location", "the exact location", "share your location", "on location"],
+        "grammar": "Countable noun. Patterns: the location OF something; IN a good location; AT this location. \"On location\" = filmed in a real place, not in a studio.",
+        "mistakes": "Do not say \"The location of my house is located in...\" — choose one: \"My house is located in...\" or \"The location of my house is...\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "In property, people say the three most important things are: location, location, location.",
+        "formation": "locate (verb) − e + -ion → location (noun).",
+        "affixes": ["-ation"],
+        "forms": ["locations"]
+      },
+      {
+        "word": "relocate",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To move to a new place to live or work, or to move something there.",
+        "bn": "অন্য স্থানে সরে যাওয়া বা সরিয়ে নেওয়া",
+        "ipa": "/ˌriːˈloʊkeɪt/",
+        "say": "ree-LOH-kayt",
+        "ex": {
+          "everyday": "Our neighbors relocated to Canada last year.",
+          "professional": "Would you be willing to relocate if we offered you the position in Singapore?",
+          "speaking": "I relocated to the capital for my job five years ago, and it took me a while to get used to the noise.",
+          "writing": "Offering tax benefits may encourage companies to relocate from crowded capitals to smaller towns."
+        },
+        "syn": ["move", "transfer", "resettle"],
+        "ant": ["stay", "remain"],
+        "col": ["relocate to another city", "relocate abroad", "willing to relocate", "relocate staff", "relocate the office", "be forced to relocate"],
+        "grammar": "With or without an object: The firm relocated (TO Texas) / The firm relocated its staff. Pattern: relocate FROM a place TO a place. \"Willing to relocate\" is a common phrase in job advertisements.",
+        "mistakes": "Do not use it for moving small objects: \"I relocated the chair\" is wrong; say \"I moved the chair\". Do not say \"relocate again to a new place\" unless it is a second move.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "re (again) + locate (place): to be placed again, somewhere new.",
+        "formation": "re- (again) + locate → relocate (verb).",
+        "affixes": ["re-", "-ate"],
+        "forms": ["relocates", "relocated", "relocating"]
+      },
+      {
+        "word": "relocation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of moving to a new place to live or work, or of moving something there.",
+        "bn": "স্থানান্তর",
+        "ipa": "/ˌriːloʊˈkeɪʃən/",
+        "say": "ree-loh-KAY-shun",
+        "ex": {
+          "everyday": "The relocation to a new city was hard for the children at first.",
+          "professional": "The company will pay all relocation costs for the new manager and her family.",
+          "speaking": "My father's job meant frequent relocation, so I changed schools four times as a child.",
+          "writing": "The relocation of government offices to smaller cities could reduce pressure on the capital."
+        },
+        "syn": ["move", "transfer", "resettlement"],
+        "ant": [],
+        "col": ["relocation costs", "relocation expenses", "a relocation package", "the relocation of the office", "forced relocation", "job relocation"],
+        "grammar": "Countable or uncountable noun. Pattern: the relocation OF something TO a place. Often used before a noun: relocation allowance.",
+        "mistakes": "Do not confuse it with \"reallocation\" (giving money or resources to a different purpose). Relocation is about place.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "relocate → relocation, like locate → location.",
+        "formation": "relocate (verb) − e + -ion → relocation (noun).",
+        "affixes": ["re-", "-ation"],
+        "forms": ["relocations"]
+      }
+    ]
+  },
+  {
+    "id": "accommodate",
+    "base": "accommodate",
+    "lists": ["awl", "oxford3000", "ielts", "business"],
+    "topics": ["urbanization", "society", "transportation", "education"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "To accommodate is to have or give enough space for people, or to change things to fit what someone needs. Accommodation is a place to live or stay. Accommodating describes a person who is willing to help and to change plans for others.",
+    "root": { "form": "ad- + commodus", "origin": "Latin", "meaning": "to make fitting, to make suitable" },
+    "usage": {
+      "basic": "The city does not have enough houses and roads for all the new people who are coming.",
+      "improved": "The city cannot accommodate its rapidly growing population.",
+      "target": "accommodate",
+      "why": "\"Accommodate\" means \"have enough room and services for\" in one verb. It is a high-level word that fits perfectly in essays about cities, housing and transportation.",
+      "avoid": "Do not use \"accommodation\" with friends for a casual stay. \"Can I have accommodation at your house tonight?\" is far too formal — say \"Can I stay at your place tonight?\""
+    },
+    "related": [
+      { "word": "housing", "note": "Houses and apartments in general, as a social topic. Housing is where people live permanently; accommodation can be temporary." },
+      { "word": "lodging", "note": "A place to stay for a short time, usually paid. Similar to accommodation but less common." },
+      { "word": "capacity", "note": "The number of people or things a place can hold. A hall with a capacity of 500 can accommodate 500 people." },
+      { "word": "adapt", "note": "To change in order to fit a new situation. You adapt yourself; you accommodate other people's needs." }
+    ],
+    "lookalikes": [
+      { "word": "accompany", "note": "To go somewhere with someone. Same beginning, different meaning." },
+      { "word": "accumulate", "note": "To collect more and more of something over time." },
+      { "word": "commodity", "note": "A product that is bought and sold, such as rice or oil. It shares the old root commod- but is not in this family." }
+    ],
+    "members": [
+      {
+        "word": "accommodate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To have or provide enough space for people or things; also to change something to fit someone's needs.",
+        "bn": "স্থান সংকুলান করা; থাকার ব্যবস্থা করা; কারও প্রয়োজন অনুযায়ী মানিয়ে নেওয়া",
+        "ipa": "/əˈkɑːmədeɪt/",
+        "say": "uh-KAH-muh-dayt",
+        "ex": {
+          "everyday": "Our dining table can accommodate eight people.",
+          "professional": "We will do our best to accommodate your request for an earlier delivery date.",
+          "speaking": "The buses in my city simply cannot accommodate the number of people who need them at rush hour.",
+          "writing": "New housing must be built to accommodate the millions of people moving to urban areas."
+        },
+        "syn": ["hold", "house", "fit", "adapt to"],
+        "ant": ["turn away", "reject"],
+        "col": ["accommodate guests", "accommodate a growing population", "accommodate a request", "accommodate the needs of", "can accommodate up to", "accommodate changes"],
+        "grammar": "Transitive verb with no preposition: The hotel accommodates 300 guests. Common pattern: can accommodate UP TO + number. Needs meaning: accommodate someone's needs / wishes / request.",
+        "mistakes": "Spelling: double c AND double m — accommodate. Do not write \"accomodate\" or \"acommodate\". Do not say \"accommodate for 200 people\"; say \"accommodate 200 people\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "The word is big enough to accommodate two c's and two m's: aCCoMModate.",
+        "formation": "From Latin ad- (to; it becomes ac-) + commodus (suitable) + -ate (verb ending).",
+        "affixes": ["ac-", "-ate"],
+        "forms": ["accommodates", "accommodated", "accommodating"]
+      },
+      {
+        "word": "accommodation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A place to live or stay, such as a room, apartment or hotel.",
+        "bn": "থাকার জায়গা; আবাসনের ব্যবস্থা",
+        "ipa": "/əˌkɑːməˈdeɪʃən/",
+        "say": "uh-kah-muh-DAY-shun",
+        "ex": {
+          "everyday": "The price of the tour includes flights and accommodation.",
+          "professional": "The company provides free accommodation for staff who work at the remote site.",
+          "speaking": "Finding affordable accommodation near my university was the hardest part of moving to the city.",
+          "writing": "A shortage of affordable accommodation forces many low-income families to live in slums."
+        },
+        "syn": ["housing", "lodging", "a place to stay"],
+        "ant": [],
+        "col": ["affordable accommodation", "student accommodation", "rented accommodation", "temporary accommodation", "find accommodation", "provide accommodation", "hotel accommodations"],
+        "grammar": "In British English it is uncountable: some accommodation (never \"an accommodation\"). In American English the plural \"accommodations\" is normal for places to stay: The hotel accommodations were excellent. For IELTS, the uncountable form is the safe choice.",
+        "mistakes": "Do not say \"an accommodation\" or \"many accommodations\" for places to live in British-style writing; say \"a place to stay\" or \"some accommodation\". Spelling: double c, double m.",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "ACCOMMODATION has room for two c's, two m's and you: it is a place with space.",
+        "formation": "accommodate (verb) − e + -ion → accommodation (noun).",
+        "affixes": ["ac-", "-ation"],
+        "forms": ["accommodations"]
+      },
+      {
+        "word": "accommodating",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Willing to help and to change your plans to suit other people.",
+        "bn": "অন্যের সুবিধা-অসুবিধা বুঝে চলে এমন; সহযোগী মনোভাবের",
+        "ipa": "/əˈkɑːmədeɪtɪŋ/",
+        "say": "uh-KAH-muh-day-ting",
+        "ex": {
+          "everyday": "The waiter was very accommodating and changed our table twice.",
+          "professional": "Our supplier has been extremely accommodating about the late payment.",
+          "speaking": "My manager is quite accommodating, so she let me change my hours while I prepared for the exam.",
+          "writing": "Employers who are accommodating toward working parents tend to keep their staff for longer."
+        },
+        "syn": ["helpful", "obliging", "flexible", "cooperative"],
+        "ant": ["unhelpful", "rigid", "inflexible"],
+        "col": ["very accommodating", "an accommodating host", "accommodating staff", "be accommodating to someone", "extremely accommodating"],
+        "grammar": "Adjective for people and their attitude: an accommodating boss; They were very accommodating. Patterns: accommodating TO / TOWARD someone; accommodating ABOUT something. It is also the -ing form of the verb.",
+        "mistakes": "It does not mean \"having a lot of space\". For a big room say \"spacious\". \"An accommodating hotel\" means the staff are helpful, not that the rooms are large.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "An accommodating person makes \"room\" for your needs, just as a hotel makes room for guests.",
+        "formation": "accommodate (verb) − e + -ing → accommodating (adjective).",
+        "affixes": ["ac-", "-ing"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "flood",
+    "base": "flood",
+    "lists": ["oxford3000", "ielts", "science", "everyday"],
+    "topics": ["environment", "urbanization", "science"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "A flood is a large amount of water covering land that is usually dry. To flood is to cover a place with water, or to become covered. Flooding is the general situation or problem of floods happening.",
+    "usage": {
+      "basic": "When it rains a lot, water covers the streets of the city because the drains are bad.",
+      "improved": "Heavy rain causes flooding in the city because of the poor drainage system.",
+      "target": "flooding",
+      "why": "\"Flooding\" names the situation in one noun, and \"causes flooding\" shows cause and effect clearly. It is the natural word in news reports and Task 2 essays.",
+      "avoid": "Do not use \"flood\" for a small amount of water. A little water on the bathroom floor is not a flood (unless you are joking). In international English, say \"flooding\" or \"standing water\" rather than the South Asian word \"waterlogging\"."
+    },
+    "related": [
+      { "word": "drought", "note": "A long period with no rain. The opposite kind of disaster." },
+      { "word": "cyclone", "note": "A violent tropical storm with strong winds and heavy rain. Cyclones often cause floods." },
+      { "word": "overflow", "note": "When a river or container is too full and the water goes over the edge." },
+      { "word": "drainage", "note": "The system of pipes and channels that carries water away. Poor drainage causes urban flooding." },
+      { "word": "submerge", "note": "To go or put completely under water: Whole villages were submerged." }
+    ],
+    "lookalikes": [
+      { "word": "blood", "note": "The red liquid in your body. It has the same vowel sound as flood: blud, flud." },
+      { "word": "food", "note": "What you eat. Same letters \"oo\" but a different sound: food is FOOD, flood is FLUD." },
+      { "word": "floor", "note": "The flat surface you walk on inside a building." }
+    ],
+    "members": [
+      {
+        "word": "flood",
+        "pos": "noun",
+        "role": "base",
+        "def": "A large amount of water that covers land which is usually dry; also a very large number of things arriving together.",
+        "bn": "বন্যা",
+        "ipa": "/flʌd/",
+        "say": "FLUD",
+        "ex": {
+          "everyday": "The flood damaged the rice fields and many village roads.",
+          "professional": "After the advertisement, we received a flood of orders that we could hardly handle.",
+          "speaking": "I still remember a terrible flood from my childhood, when we had to travel to school by boat.",
+          "writing": "Floods are becoming more frequent and more destructive as a result of climate change."
+        },
+        "syn": ["deluge", "overflow", "torrent"],
+        "ant": ["drought", "trickle"],
+        "col": ["a severe flood", "a flash flood", "flood victims", "flood damage", "flood water", "flood defenses", "a flood of complaints"],
+        "grammar": "Countable noun: a flood, floods. Pattern for large numbers: a flood OF + plural noun (a flood of refugees, a flood of messages). \"A flash flood\" is a sudden flood after very heavy rain. Used before nouns: flood warning, flood relief.",
+        "mistakes": "Pronunciation: it rhymes with \"mud\" and \"blood\" — FLUD, not \"flood\" with the sound of \"food\". Say \"affected by the flood\", not \"affected by flood\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "FLOOD rhymes with BLOOD and MUD: after a flood there is mud everywhere.",
+        "formation": "Base noun, an old English word related to \"flow\".",
+        "affixes": [],
+        "forms": ["floods"]
+      },
+      {
+        "word": "flood",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To cover a place with water, or to become covered with water; also to arrive or fill a place in very large numbers.",
+        "bn": "প্লাবিত করা বা হওয়া; বানের মতো ঢুকে পড়া",
+        "ipa": "/flʌd/",
+        "say": "FLUD",
+        "ex": {
+          "everyday": "The river flooded after three days of heavy rain.",
+          "professional": "Cheap imports have flooded the market and pushed local prices down.",
+          "speaking": "The street in front of my house floods every monsoon, and the water sometimes reaches my knees.",
+          "writing": "As sea levels rise, salt water will flood large areas of low-lying farmland."
+        },
+        "syn": ["overflow", "submerge", "swamp", "pour in"],
+        "ant": ["drain", "dry up"],
+        "col": ["flood the streets", "flood the market", "be flooded with", "flooded roads", "flood into the city", "the river flooded"],
+        "grammar": "Transitive or intransitive: The river flooded / The river flooded the town. Passive with \"with\": The office was flooded WITH calls. People and things can \"flood in / into\" a place. The -ed form is a common adjective: flooded streets.",
+        "mistakes": "Do not say \"the area was flood\". Say \"the area was flooded\". Do not say \"flooded by messages\"; say \"flooded with messages\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "When orders FLOOD in, they arrive like water: fast, everywhere and impossible to stop.",
+        "formation": "The noun flood used as a verb, with no change of form.",
+        "affixes": [],
+        "forms": ["floods", "flooded", "flooding"]
+      },
+      {
+        "word": "flooding",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The situation in which water covers a large area of land that is usually dry.",
+        "bn": "প্লাবন; বন্যা পরিস্থিতি",
+        "ipa": "/ˈflʌdɪŋ/",
+        "say": "FLUD-ing",
+        "ex": {
+          "everyday": "The match was canceled because of flooding on the field.",
+          "professional": "Our insurance policy does not cover damage caused by flooding.",
+          "speaking": "Flooding is a regular problem in my neighborhood, mainly because the drains are blocked with plastic.",
+          "writing": "Unplanned urban growth has filled in natural wetlands and increased the risk of flooding."
+        },
+        "syn": ["inundation", "overflow"],
+        "ant": [],
+        "col": ["severe flooding", "widespread flooding", "cause flooding", "the risk of flooding", "prevent flooding", "urban flooding", "coastal flooding"],
+        "grammar": "Uncountable noun: Flooding is common here. Flood (countable) = one event; flooding (uncountable) = the general situation or process. Verbs: cause, prevent, reduce flooding.",
+        "mistakes": "Do not say \"a flooding\" or \"floodings\". Say \"There was severe flooding\" or \"There were severe floods\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "One flood, two floods (you can count them) — but flooding is the whole wet situation, so it has no plural.",
+        "formation": "flood (verb) + -ing → flooding (noun).",
+        "affixes": ["-ing"],
+        "forms": []
+      }
+    ]
+  }
+]

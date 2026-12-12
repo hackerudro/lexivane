@@ -1,0 +1,1112 @@
+[
+ {
+  "id": "dimension",
+  "base": "dimension",
+  "lists": [
+   "awl",
+   "ielts",
+   "science",
+   "oxford5000"
+  ],
+  "topics": [
+   "science",
+   "technology",
+   "research"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A dimension is a measurement of something in one direction, such as its length, width or height; it also means one side or part of a situation. Its adjective, dimensional, is seldom used alone outside technical writing, but it appears inside two common words. Three-dimensional describes something that has length, width and depth, so it looks solid and real, not flat. Multidimensional describes something that has many different sides or parts, such as a complex problem.",
+  "root": {
+   "form": "dimensio",
+   "origin": "Latin",
+   "meaning": "a measuring, from dimetiri: to measure out (dis- + metiri to measure)"
+  },
+  "usage": {
+   "basic": "The debate about school uniforms also has a money side that people often forget.",
+   "improved": "The debate about school uniforms also has a financial dimension that people often forget.",
+   "target": "dimension",
+   "why": "\"Dimension\" presents the topic as something with several sides that can each be examined. It is a useful academic word for adding a new angle to an argument.",
+   "avoid": "Do not use \"dimension\" when you simply mean size in everyday talk. \"What is the dimension of your shoes?\" is wrong; say \"What size are your shoes?\" Use the plural \"dimensions\" for the measured length, width and height of an object or a room."
+  },
+  "related": [
+   {
+    "word": "aspect",
+    "note": "One part or side of a situation. It is the closest word to the abstract meaning of dimension."
+   },
+   {
+    "word": "measurement",
+    "note": "A length, height or amount that you find by measuring. The dimensions of a room are its measurements."
+   },
+   {
+    "word": "scale",
+    "note": "The size or level of something, especially when it is large: the scale of the problem."
+   }
+  ],
+  "members": [
+   {
+    "word": "dimension",
+    "pos": "noun",
+    "role": "base",
+    "def": "A measurement of something in one direction, such as its length, width or height; also one side or part of a situation.",
+    "bn": "মাত্রা; মাপ; দিক",
+    "ipa": "/dɪˈmɛnʃən/",
+    "say": "dih-MEN-shun",
+    "ex": {
+     "everyday": "Before we buy the sofa, we need to check the dimensions of the living room.",
+     "professional": "Please send me the exact dimensions of the box so that I can calculate the shipping cost.",
+     "speaking": "Living abroad for a year added a new dimension to my life, because I had to do everything on my own for the first time.",
+     "writing": "The problem of homelessness has a social dimension as well as an economic one."
+    },
+    "syn": [
+     "measurement",
+     "size",
+     "aspect"
+    ],
+    "ant": [],
+    "col": [
+     "the dimensions of a room",
+     "a new dimension",
+     "add a dimension to something",
+     "a social dimension",
+     "a political dimension",
+     "in three dimensions"
+    ],
+    "grammar": "Countable noun. For size it is usually plural: the dimensions of the room (its length, width and height). For a side of a situation it is often singular with an adjective: a social, political or moral dimension; add a new dimension to something. Pattern: the dimensions of + noun. The first syllable is also pronounced dy-.",
+    "mistakes": "For the size of an object, use the plural: \"What are the dimensions of the table?\", not \"What is the dimension of the table?\" Do not use it for clothes or shoes: say \"size\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "3D means \"three dimensions\": length, width and height. Every time you see \"3D\", the D is this word.",
+    "formation": "From Latin dimensio (a measuring), through French. It is the base of dimensional, which appears in three-dimensional and multidimensional.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "dimensions"
+    ]
+   },
+   {
+    "word": "three-dimensional",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having length, width and depth, or seeming to have them, so that it looks solid and real, not flat.",
+    "bn": "ত্রিমাত্রিক",
+    "ipa": "/ˌθriː dɪˈmɛnʃənəl/",
+    "say": "three-dih-MEN-shuh-nul",
+    "ex": {
+     "everyday": "The children made three-dimensional stars out of colored paper.",
+     "professional": "The architect showed us a three-dimensional model of the new library.",
+     "speaking": "I prefer novels with three-dimensional characters, people who have good and bad sides like all of us.",
+     "writing": "Three-dimensional printing allows small firms to make parts that once required a large factory."
+    },
+    "syn": [
+     "3D",
+     "solid"
+    ],
+    "ant": [
+     "two-dimensional",
+     "flat"
+    ],
+    "col": [
+     "a three-dimensional model",
+     "a three-dimensional image",
+     "three-dimensional space",
+     "three-dimensional printing",
+     "a three-dimensional shape",
+     "three-dimensional characters"
+    ],
+    "grammar": "Adjective, usually before a noun; written with a hyphen. The short form is 3D (also 3-D): a 3D film. Figurative use: a three-dimensional character in a story seems like a real, complete person. The opposite is two-dimensional (flat; or, of a character, too simple to seem real).",
+    "mistakes": "Inside the compound, the noun has no s and takes -al: \"a three-dimensional model\", not \"a three-dimensions model\" or \"a three-dimension model\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Three dimensions = length, width, depth. A photo is flat (two-dimensional); a statue is three-dimensional.",
+    "formation": "three + dimension (noun) + -al → three-dimensional (adjective). The middle step, dimensional, is seldom used alone outside technical writing.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "multidimensional",
+    "alt": [
+     "multi-dimensional"
+    ],
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having many different sides or parts that all need to be considered.",
+    "bn": "বহুমাত্রিক",
+    "ipa": "/ˌmʌltidɪˈmɛnʃənəl/",
+    "say": "mul-tee-dih-MEN-shuh-nul",
+    "ex": {
+     "everyday": "Good health is multidimensional: it includes sleep, food, exercise and peace of mind.",
+     "professional": "The firm takes a multidimensional view of performance, looking at teamwork and customer feedback as well as sales.",
+     "speaking": "I think success is multidimensional, so I wouldn't judge my life only by my salary.",
+     "writing": "Poverty is a multidimensional problem that cannot be measured by income alone."
+    },
+    "syn": [
+     "many-sided",
+     "multifaceted",
+     "complex"
+    ],
+    "ant": [
+     "one-dimensional",
+     "simple"
+    ],
+    "col": [
+     "a multidimensional problem",
+     "a multidimensional approach",
+     "multidimensional poverty",
+     "a multidimensional view",
+     "multidimensional data"
+    ],
+    "grammar": "Adjective, before a noun (a multidimensional approach) or after be (The issue is multidimensional). Formal and academic. It is usually written as one word; the spelling with a hyphen is also seen. The opposite idea is one-dimensional (too simple, with only one side).",
+    "mistakes": "Do not use it just to mean \"big\" or \"serious\". A multidimensional problem has many different sides (social, economic, political); a large problem with one cause is simply \"a major problem\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "multi- (many) + dimensional: many sides. Think of a cut diamond: you must turn it to see every face.",
+    "formation": "multi- (many) + dimension (noun) + -al → multidimensional (adjective).",
+    "affixes": [
+     "multi-",
+     "-al"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "discreet",
+  "base": "discreet",
+  "lists": [
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "society",
+   "employment",
+   "government"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Discreet is the adjective: careful in what you say and do, so that you keep secrets and do not embarrass anyone or attract attention. Discreetly is the adverb. Discretion is the noun; it has two meanings: the quality of being discreet, and the freedom to decide what should be done in a particular situation. Discretionary comes from the second meaning: decided by someone's own judgment, not fixed by a rule. Indiscreet is the negative: saying or doing things that should be kept private.",
+  "root": {
+   "form": "discretus",
+   "origin": "Latin",
+   "meaning": "separated, set apart, from discernere (to separate, to tell things apart): a discreet person can tell what should and should not be said"
+  },
+  "usage": {
+   "basic": "Please be careful not to tell anyone about this; the news is not public yet.",
+   "improved": "Please be discreet about this; the news is not public yet.",
+   "target": "discreet",
+   "why": "\"Discreet\" packs the whole idea into one word: be careful, say little, and do not draw attention. It also sounds more professional.",
+   "avoid": "Do not use \"discreet\" when you mean that someone hides things in a bad way. A person who hides the truth to cheat others is \"secretive\" or \"dishonest\"; discreet is a compliment."
+  },
+  "related": [
+   {
+    "word": "tactful",
+    "note": "Careful not to say anything that will upset people. Tactful is about feelings; discreet is about privacy and secrets."
+   },
+   {
+    "word": "confidential",
+    "note": "Meant to be kept secret: a confidential report. The information is confidential; the person who protects it is discreet."
+   },
+   {
+    "word": "cautious",
+    "note": "Careful to avoid danger or mistakes in general."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "discrete",
+    "note": "Separate and distinct: discrete units, discrete steps. It sounds exactly the same as discreet and comes from the same Latin word, but the meaning is different. In discrete, the t separates the two e's."
+   }
+  ],
+  "members": [
+   {
+    "word": "discreet",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Careful in what you say or do, so that you keep something private and do not embarrass anyone or attract attention.",
+    "bn": "বিচক্ষণ; সংযত; গোপনীয়তা রক্ষায় সতর্ক",
+    "ipa": "/dɪˈskriːt/",
+    "say": "dih-SKREET",
+    "ex": {
+     "everyday": "I told my sister about the surprise party because I know she is discreet.",
+     "professional": "A good assistant is discreet and never talks about a client's private matters.",
+     "speaking": "I try to be discreet when friends tell me their problems, so I never repeat what I hear.",
+     "writing": "Doctors are expected to be discreet about the personal details that patients share with them."
+    },
+    "syn": [
+     "careful",
+     "tactful",
+     "cautious"
+    ],
+    "ant": [
+     "indiscreet",
+     "careless"
+    ],
+    "col": [
+     "be discreet about something",
+     "a discreet distance",
+     "discreet inquiries",
+     "a discreet glance",
+     "remain discreet"
+    ],
+    "grammar": "Adjective, before a noun (discreet inquiries) or after be (Please be discreet). Pattern: discreet about + noun. It can also describe things that are designed not to be noticed: a discreet sign, discreet lighting.",
+    "mistakes": "Do not confuse discreet (careful, private) with discrete (separate). They sound the same. \"Please be discrete\" is a spelling mistake; write \"Please be discreet\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "In discrEEt, the two e's stay close together like two friends keeping a secret. In discrETE, the t separates them, and discrete means separate.",
+    "formation": "From Latin discretus (separated, able to tell things apart), through French. It is the base of discreetly and indiscreet; discretion and discretionary come from the same Latin word.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "discreetly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a careful, quiet way, so that other people do not notice or are not embarrassed.",
+    "bn": "বিচক্ষণতার সঙ্গে; নীরবে; কারও নজরে না পড়ে",
+    "ipa": "/dɪˈskriːtli/",
+    "say": "dih-SKREET-lee",
+    "ex": {
+     "everyday": "He discreetly pointed out that I had some food on my chin.",
+     "professional": "The manager discreetly asked the noisy guests to move to another room.",
+     "speaking": "If a friend makes a mistake in public, I prefer to tell them discreetly afterwards, not in front of everyone.",
+     "writing": "Complaints about colleagues should be handled discreetly to protect everyone involved."
+    },
+    "syn": [
+     "quietly",
+     "tactfully",
+     "carefully"
+    ],
+    "ant": [
+     "openly",
+     "indiscreetly"
+    ],
+    "col": [
+     "discreetly ask",
+     "discreetly leave",
+     "discreetly placed",
+     "handle something discreetly",
+     "act discreetly"
+    ],
+    "grammar": "Adverb of manner. Before the main verb (She discreetly left the room) or after the verb or its object (He handled the matter discreetly). Also before a past participle: discreetly hidden, discreetly placed.",
+    "mistakes": "Spelling: discreetly, with double e before the t. \"Discretely\" is a different word that means \"separately\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "discreet + ly. Picture someone slipping out of a meeting without a sound: it is done discreetly.",
+    "formation": "discreet (adjective) + -ly → discreetly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "discretion",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being careful about what you say, so that private things stay private; also the freedom to decide what should be done in a particular case.",
+    "bn": "বিচক্ষণতা; বিবেচনা; নিজ বিবেচনায় সিদ্ধান্ত নেওয়ার ক্ষমতা",
+    "ipa": "/dɪˈskrɛʃən/",
+    "say": "dih-SKRESH-un",
+    "ex": {
+     "everyday": "Thank you for your discretion; I really did not want the neighbors to know.",
+     "professional": "Refunds after thirty days are given at the manager's discretion.",
+     "speaking": "I think teachers should have some discretion over deadlines, because every student's situation is different.",
+     "writing": "Judges need a degree of discretion so that the punishment can fit the individual case."
+    },
+    "syn": [
+     "tact",
+     "judgment",
+     "caution"
+    ],
+    "ant": [
+     "indiscretion"
+    ],
+    "col": [
+     "at someone's discretion",
+     "use your discretion",
+     "have discretion to do something",
+     "wide discretion",
+     "with discretion",
+     "leave something to someone's discretion"
+    ],
+    "grammar": "Uncountable noun. Key patterns: at the discretion of someone or at someone's discretion (= that person decides); use or exercise your discretion; have discretion to + verb or over + noun; with discretion (= carefully and privately).",
+    "mistakes": "The spelling and the sound change from discreet: the noun is discretion (dih-SKRESH-un), with one e and a short vowel, not \"discreetion\". Say \"at the manager's discretion\", not \"on the manager's discretion\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "\"At your discretion\" = it is your decision. A person with discretion knows both when to keep quiet and how to decide wisely.",
+    "formation": "discreet (adjective) → discretion (noun): one e is dropped and -ion is added, following Latin discretio.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": []
+   },
+   {
+    "word": "discretionary",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Decided by a person's own judgment in each case, not fixed by a rule; (of money) free to be spent as you choose.",
+    "bn": "বিবেচনাধীন; নিজ বিবেচনায় প্রয়োগযোগ্য; ঐচ্ছিক",
+    "ipa": "/dɪˈskrɛʃənɛri/",
+    "say": "dih-SKRESH-uh-nair-ee",
+    "ex": {
+     "everyday": "After rent, food and bills, we have very little discretionary income left for holidays.",
+     "professional": "Each department head has a small discretionary budget for staff training.",
+     "speaking": "In my last job the bonus was discretionary, so we never knew whether we would get one.",
+     "writing": "Discretionary powers allow officials to act quickly, but they also create a risk of unfair treatment."
+    },
+    "syn": [
+     "optional",
+     "flexible"
+    ],
+    "ant": [
+     "mandatory",
+     "compulsory",
+     "fixed"
+    ],
+    "col": [
+     "discretionary spending",
+     "discretionary income",
+     "discretionary powers",
+     "a discretionary bonus",
+     "a discretionary payment",
+     "a discretionary budget"
+    ],
+    "grammar": "Adjective, almost always before a noun: discretionary spending, discretionary powers. Formal; common in business, law and government. It is linked to the \"freedom to decide\" meaning of discretion, not to keeping secrets.",
+    "mistakes": "Discretionary does not mean \"discreet\". \"A discretionary person\" is wrong if you mean someone who keeps secrets; say \"a discreet person\". Discretionary describes money, powers and payments.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "discretion + ary: left to someone's discretion. A discretionary bonus is one the boss may give, not one the boss must give.",
+    "formation": "discretion (noun) + -ary → discretionary (adjective).",
+    "affixes": [
+     "-ion",
+     "-ary"
+    ],
+    "forms": []
+   },
+   {
+    "word": "indiscreet",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not careful about what you say or do, so that you tell secrets or embarrass people.",
+    "bn": "অবিবেচক; কথাবার্তায় অসতর্ক",
+    "ipa": "/ˌɪndɪˈskriːt/",
+    "say": "in-dih-SKREET",
+    "ex": {
+     "everyday": "It was indiscreet of him to ask how much she paid for the house.",
+     "professional": "One indiscreet email about a client can damage a firm's reputation.",
+     "speaking": "I can be a little indiscreet when I am excited, so my friends know not to tell me about surprise parties.",
+     "writing": "People in public life who make indiscreet remarks online often find that the words cannot be taken back."
+    },
+    "syn": [
+     "careless",
+     "tactless",
+     "loose-tongued"
+    ],
+    "ant": [
+     "discreet",
+     "careful"
+    ],
+    "col": [
+     "an indiscreet remark",
+     "an indiscreet question",
+     "indiscreet comments",
+     "indiscreet of someone to do something",
+     "indiscreet about something"
+    ],
+    "grammar": "Adjective, before a noun (an indiscreet remark) or after be. Pattern: It is or was indiscreet of someone to + verb. The noun is indiscretion, which also means a small act that was unwise or slightly wrong (a youthful indiscretion).",
+    "mistakes": "The negative prefix is in-, not un- or dis-: indiscreet, not \"undiscreet\". Keep the double e, as in discreet.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "in- (not) + discreet. An indiscreet friend is like a radio: whatever goes in comes out for everyone to hear.",
+    "formation": "in- (not) + discreet (adjective) → indiscreet (adjective).",
+    "affixes": [
+     "in-"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "dispense",
+  "base": "dispense",
+  "lists": [
+   "ielts",
+   "healthcare"
+  ],
+  "topics": [
+   "healthcare",
+   "technology",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Dispense is the action: to give something out to people, especially medicine, money from a machine, or advice. A dispenser is a machine or container that gives out a measured amount of something. A dispensary is a place where medicines are prepared and given out. The phrasal verb dispense with means to manage without something, and from it comes indispensable: too important to manage without. A dispensation is special permission not to follow a rule; it comes from an older meaning of dispense, to free someone from a duty.",
+  "root": {
+   "form": "dispensare",
+   "origin": "Latin",
+   "meaning": "to weigh out and share (dis- out + pensare to weigh)"
+  },
+  "usage": {
+   "basic": "A good dictionary is a tool that language learners cannot manage without.",
+   "improved": "A good dictionary is an indispensable tool for language learners.",
+   "target": "indispensable",
+   "why": "\"Indispensable\" is stronger and more exact than \"very important\": it says that the job cannot be done without this thing.",
+   "avoid": "Do not use \"dispense\" for ordinary giving between people. \"I dispensed a pen to my friend\" sounds strange; say \"I gave my friend a pen\". Dispense is for machines, pharmacies and official or organized giving."
+  },
+  "related": [
+   {
+    "word": "distribute",
+    "note": "To share things out among many people or places. Distribute is general; dispense suggests measured amounts, one person at a time."
+   },
+   {
+    "word": "essential",
+    "note": "Completely necessary. It is close to indispensable and more common."
+   },
+   {
+    "word": "vital",
+    "note": "Necessary for success or for life. Another near-synonym of indispensable."
+   },
+   {
+    "word": "pharmacy",
+    "note": "A shop or department where medicines are sold or given out. A dispensary is often the part of a hospital or clinic that does this."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "disperse",
+    "note": "To spread over a wide area, or to make a crowd go away in different directions. The police disperse a crowd; a machine dispenses drinks."
+   },
+   {
+    "word": "dispose",
+    "note": "Dispose of something means throw it away. Dispense with something means manage without it."
+   }
+  ],
+  "members": [
+   {
+    "word": "dispense",
+    "pos": "verb",
+    "role": "base",
+    "def": "To give something out to people, especially medicine, cash from a machine, or advice.",
+    "bn": "বিতরণ করা; (ঔষধ) প্রস্তুত করে দেওয়া",
+    "ipa": "/dɪˈspɛns/",
+    "say": "dih-SPENS",
+    "ex": {
+     "everyday": "The machine in the hallway dispenses hot drinks and snacks.",
+     "professional": "Pharmacists must check every prescription carefully before they dispense the medicine.",
+     "speaking": "My grandmother loves to dispense advice, and to be fair, most of it turns out to be right.",
+     "writing": "Small rural clinics dispense basic medicines to people who live far from a hospital."
+    },
+    "syn": [
+     "give out",
+     "distribute",
+     "hand out"
+    ],
+    "ant": [
+     "withhold"
+    ],
+    "col": [
+     "dispense medicine",
+     "dispense cash",
+     "dispense advice",
+     "dispense a prescription",
+     "dispense justice",
+     "dispense with something"
+    ],
+    "grammar": "Transitive verb: dispense + noun (to someone). The phrasal verb dispense with + noun has a different meaning: to stop using something or to manage without it (Let's dispense with the formalities). Forms: dispenses, dispensed, dispensing.",
+    "mistakes": "Do not confuse dispense and dispense with. \"The clinic dispenses medicine\" = it gives medicine out. \"The clinic dispensed with paper records\" = it stopped using them.",
+    "cefr": "C1",
+    "freq": "medium",
+    "senses": [
+     {
+      "id": "dispense|verb#2",
+      "def": "(dispense with) To stop using something, or to manage without it, because it is not needed.",
+      "bn": "বাদ দেওয়া; ছাড়াই চালানো",
+      "ex": "Let's dispense with the introductions, since we all know each other."
+     }
+    ],
+    "memory": "Think of a soap disPENSer: press it, and it gives out a small measured amount. That is what dispense means.",
+    "formation": "From Latin dispensare (to weigh out and share), through French. It is the base of dispenser, dispensary and dispensation, and, through dispense with, of indispensable.",
+    "affixes": [],
+    "forms": [
+     "dispenses",
+     "dispensed",
+     "dispensing"
+    ]
+   },
+   {
+    "word": "dispenser",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A machine or container from which you can get a measured amount of something, such as soap, water or cash.",
+    "bn": "ডিসপেনসার; নির্দিষ্ট পরিমাণে জিনিস বের করার যন্ত্র বা পাত্র",
+    "ipa": "/dɪˈspɛnsər/",
+    "say": "dih-SPEN-sur",
+    "ex": {
+     "everyday": "The soap dispenser in the bathroom is empty again.",
+     "professional": "We installed a water dispenser on every floor of the office.",
+     "speaking": "At my gym there is a hand-gel dispenser at the door, and I use it every time I go in.",
+     "writing": "Placing hand-gel dispensers at the entrances of public buildings is a cheap way to encourage cleaner habits."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a soap dispenser",
+     "a water dispenser",
+     "a cash dispenser",
+     "a tape dispenser",
+     "a paper towel dispenser",
+     "refill the dispenser"
+    ],
+    "grammar": "Countable noun: a dispenser, dispensers. Usually with a noun in front that says what it gives out: a soap dispenser, a water dispenser. In British English a cash dispenser is an ATM.",
+    "mistakes": "Spelling: -er, not -or: dispenser, not \"dispensor\". A dispenser gives out small amounts; a machine that sells whole products for coins is usually called a vending machine.",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "dispense + r: the thing that dispenses. Press, pull or push, and a little comes out.",
+    "formation": "dispense (verb) + -er → dispenser (noun, the thing that dispenses). Only r is added, because the verb already ends in e.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "dispensers"
+    ]
+   },
+   {
+    "word": "dispensary",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A place, often in a hospital, clinic or school, where medicines are prepared and given out.",
+    "bn": "ঔষধালয়; ডিসপেনসারি",
+    "ipa": "/dɪˈspɛnsəri/",
+    "say": "dih-SPEN-suh-ree",
+    "ex": {
+     "everyday": "The village has a small dispensary where you can get medicine for common illnesses.",
+     "professional": "The nurse sent the prescription to the hospital dispensary on the ground floor.",
+     "speaking": "When I was a child, there was a little dispensary near our house, and the man who ran it knew every family by name.",
+     "writing": "A well-stocked dispensary in each village would reduce the need for long journeys to city hospitals."
+    },
+    "syn": [
+     "pharmacy"
+    ],
+    "ant": [],
+    "col": [
+     "a hospital dispensary",
+     "a village dispensary",
+     "a free dispensary",
+     "run a dispensary",
+     "collect medicine from the dispensary"
+    ],
+    "grammar": "Countable noun: a dispensary, dispensaries. It names the place, not the machine. In everyday American English the usual word for a shop that sells medicine is pharmacy or drugstore; dispensary is used for the medicine room of a hospital, clinic, school or charity.",
+    "mistakes": "Do not confuse dispensary (a place for medicine) with dispenser (a machine or container). \"I got the tablets at the dispenser\" is wrong; say \"at the dispensary\" or \"at the pharmacy\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-ary can mean a place (a library is a place for books). A dispensary is the place where medicine is dispensed.",
+    "formation": "dispense (verb) + -ary → dispensary (noun, a place). The final e is dropped.",
+    "affixes": [
+     "-ary"
+    ],
+    "forms": [
+     "dispensaries"
+    ]
+   },
+   {
+    "word": "indispensable",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "So important or useful that you cannot manage without it.",
+    "bn": "অপরিহার্য; অত্যাবশ্যক",
+    "ipa": "/ˌɪndɪˈspɛnsəbəl/",
+    "say": "in-dih-SPEN-suh-bul",
+    "ex": {
+     "everyday": "For a family with three small children, a washing machine is indispensable.",
+     "professional": "Her knowledge of the local market made her indispensable to the team.",
+     "speaking": "My phone has become indispensable to me, because I use it for maps, banking and keeping in touch with my family.",
+     "writing": "Clean water is indispensable for public health, and providing it should be a first duty of any government."
+    },
+    "syn": [
+     "essential",
+     "vital",
+     "crucial",
+     "necessary"
+    ],
+    "ant": [
+     "dispensable",
+     "unnecessary"
+    ],
+    "col": [
+     "indispensable to someone",
+     "indispensable for something",
+     "an indispensable tool",
+     "an indispensable part",
+     "become indispensable",
+     "make yourself indispensable"
+    ],
+    "grammar": "Adjective, before a noun (an indispensable tool) or after be or become. Patterns: indispensable to + person or thing; indispensable for + purpose or -ing. The meaning is already absolute, so it is usually strengthened with \"absolutely\", not \"very\". The opposite, dispensable, is much less common.",
+    "mistakes": "Spelling: the ending is -able, not -ible: indispensable. Meaning: although it begins with the negative in-, it is a strong positive word. An indispensable employee is one the company cannot lose, not one it can do without.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "in- (not) + dispens(e with) + able: NOT ABLE to be dispensed with. You cannot do without it.",
+    "formation": "in- (not) + dispensable (that you can manage without, from dispense with) → indispensable (adjective).",
+    "affixes": [
+     "in-",
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "dispensation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Special permission, usually from an authority, to do something that the rules normally do not allow.",
+    "bn": "বিশেষ অনুমতি; নিয়ম থেকে অব্যাহতি; ছাড়",
+    "ipa": "/ˌdɪspənˈseɪʃən/",
+    "say": "dis-pun-SAY-shun",
+    "ex": {
+     "everyday": "My cousin needed a special dispensation to take her exam a week late because she was in the hospital.",
+     "professional": "The firm received a dispensation to keep the store open during the holiday.",
+     "speaking": "At my school you needed special dispensation from the principal to leave before the last lesson.",
+     "writing": "Granting too many dispensations weakens a rule, because people begin to see it as optional."
+    },
+    "syn": [
+     "exemption",
+     "permission",
+     "exception"
+    ],
+    "ant": [],
+    "col": [
+     "a special dispensation",
+     "grant a dispensation",
+     "receive a dispensation",
+     "by special dispensation",
+     "a dispensation from a rule",
+     "seek a dispensation"
+    ],
+    "grammar": "Countable or uncountable noun: a dispensation, dispensations, by special dispensation. Patterns: a dispensation to + verb; a dispensation from + rule. Formal; common for religious, legal and official rules. A second formal meaning is the act of giving something out: the dispensation of justice.",
+    "mistakes": "Dispensation is not the everyday noun for a machine giving out drinks or cash, and it does not mean \"dispenser\" or \"dispensary\". In modern English its main meaning is special permission.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "A dispensation lets you dispense with a rule: for you, this one time, the rule is set aside.",
+    "formation": "dispense (verb) + -ation → dispensation (noun). The final e is dropped.",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": [
+     "dispensations"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "disperse",
+  "base": "disperse",
+  "lists": [
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "environment",
+   "science",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Disperse is the action: a group breaks up and moves away in different directions, or something makes it do this. Dispersal is the act or process of spreading or breaking up. Dispersion is the more technical noun for the way things are spread over an area or a range. Dispersed is the adjective: spread over a wide area, not together in one place.",
+  "root": {
+   "form": "dis- + spargere",
+   "origin": "Latin",
+   "meaning": "apart + to scatter: to scatter in different directions"
+  },
+  "usage": {
+   "basic": "When the match ended, the people in the crowd slowly went away in different directions.",
+   "improved": "When the match ended, the crowd slowly dispersed.",
+   "target": "dispersed",
+   "why": "\"Disperse\" says in one word that a group breaks up and its members move away in different directions. The sentence becomes shorter and more exact.",
+   "avoid": "Do not use \"disperse\" for one person or one thing leaving. \"My friend dispersed after dinner\" is wrong; say \"My friend left after dinner\". The word needs a group or many small things. In casual talk, \"everyone went home\" is more natural than \"everyone dispersed\"."
+  },
+  "related": [
+   {
+    "word": "scatter",
+    "note": "The everyday word. It often suggests something sudden and untidy: the birds scattered; papers were scattered on the floor."
+   },
+   {
+    "word": "spread",
+    "note": "A more general word for covering a larger area: the fire spread; the news spread quickly."
+   },
+   {
+    "word": "distribute",
+    "note": "To give things out to many people or places in a planned way. Dispersing is not usually planned in this way."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "disburse",
+    "note": "To pay out money from a fund: the bank disbursed the loan. It sounds very similar, but it is only about money."
+   },
+   {
+    "word": "dispense",
+    "note": "To give out something such as medicine or cash, often from a machine or a pharmacy."
+   }
+  ],
+  "members": [
+   {
+    "word": "disperse",
+    "pos": "verb",
+    "role": "base",
+    "def": "To move apart and go away in different directions, or to make a group of people or things do this.",
+    "bn": "ছত্রভঙ্গ হওয়া; ছড়িয়ে পড়া; ছত্রভঙ্গ করা",
+    "ipa": "/dɪˈspɝːs/",
+    "say": "dih-SPURS",
+    "ex": {
+     "everyday": "When the rain started, the crowd in the park began to disperse.",
+     "professional": "After the fire alarm, the security staff calmly dispersed the visitors who had gathered at the main door.",
+     "speaking": "After the festival ends, people disperse quite quickly, so the streets are empty by midnight.",
+     "writing": "Wind and water disperse the seeds of many plants over long distances."
+    },
+    "syn": [
+     "scatter",
+     "break up",
+     "spread out"
+    ],
+    "ant": [
+     "gather",
+     "assemble"
+    ],
+    "col": [
+     "disperse a crowd",
+     "the crowd dispersed",
+     "disperse peacefully",
+     "disperse quickly",
+     "disperse seeds",
+     "disperse in all directions"
+    ],
+    "grammar": "Verb, with or without an object: \"The crowd dispersed\" and \"The police dispersed the crowd\" are both correct. For the direction, use into, across or over: \"The smoke dispersed into the air.\"",
+    "mistakes": "The subject or object must be a group or many things, not one person. Not \"He dispersed from the room\" but \"He left the room\". Spelling: disperse ends in -se, not -ce.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Think of the word sparse (few and far apart), which comes from the same Latin verb. When a crowd disperses, it becomes sparse.",
+    "formation": "From Latin dispergere: dis- (apart) + spargere (to scatter).",
+    "affixes": [
+     "dis-"
+    ],
+    "forms": [
+     "disperses",
+     "dispersed",
+     "dispersing"
+    ]
+   },
+   {
+    "word": "dispersal",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of spreading things over a wide area, or of making a group of people break up and leave.",
+    "bn": "বিস্তার; ছড়িয়ে পড়া; ছত্রভঙ্গকরণ",
+    "ipa": "/dɪˈspɝːsəl/",
+    "say": "dih-SPUR-sul",
+    "ex": {
+     "everyday": "Birds help with the dispersal of seeds when they eat fruit and then fly away.",
+     "professional": "The organizers planned the dispersal of the crowd carefully so that nobody was hurt.",
+     "speaking": "I learned at school that wind plays a big part in seed dispersal, which I found quite interesting.",
+     "writing": "The dispersal of families across different cities has made it harder for relatives to support one another."
+    },
+    "syn": [
+     "spreading",
+     "scattering"
+    ],
+    "ant": [
+     "gathering",
+     "concentration"
+    ],
+    "col": [
+     "seed dispersal",
+     "the dispersal of the crowd",
+     "the dispersal of pollen",
+     "wide dispersal",
+     "the dispersal of the population"
+    ],
+    "grammar": "Usually uncountable. The common pattern is \"the dispersal of + noun\". A noun can also come before it: seed dispersal.",
+    "mistakes": "Do not mix up dispersal and dispersion. For the act of spreading or of breaking up a group, use dispersal: \"the dispersal of the crowd\". Dispersion is mainly a technical word. Spelling: drop the e of disperse before -al.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "The ending -al makes a noun for an act: arrive → arrival, remove → removal, disperse → dispersal.",
+    "formation": "disperse (verb) + -al → dispersal (noun). The final e is dropped.",
+    "affixes": [
+     "dis-",
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "dispersion",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The way things are spread over an area or a range; in science, the spreading of light, small particles or numbers.",
+    "bn": "বিচ্ছুরণ; বিস্তৃতি; বিস্তার",
+    "ipa": "/dɪˈspɝːʒən/",
+    "say": "dih-SPUR-zhun",
+    "ex": {
+     "everyday": "The teacher used a glass prism to show the dispersion of white light into colors.",
+     "professional": "The report maps the dispersion of smoke from the factory over the nearby villages.",
+     "speaking": "In my statistics course we studied dispersion, which shows how far the numbers are spread out from the average.",
+     "writing": "The geographic dispersion of the rural population makes it expensive to provide health services."
+    },
+    "syn": [
+     "spread",
+     "distribution"
+    ],
+    "ant": [
+     "concentration"
+    ],
+    "col": [
+     "the dispersion of light",
+     "geographic dispersion",
+     "a measure of dispersion",
+     "the dispersion of pollutants",
+     "wide dispersion"
+    ],
+    "grammar": "Usually uncountable and rather technical. The common pattern is \"the dispersion of + noun\". It is used in physics, chemistry, statistics and geography.",
+    "mistakes": "For a crowd that breaks up and leaves, the usual noun is dispersal, not dispersion. In everyday writing, \"spread\" is often the simpler choice: \"the spread of the smoke\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "Dispersion is the science-class word: a prism and a rainbow of colors. Dispersal is the street word: a crowd going home.",
+    "formation": "disperse (verb) + -ion → dispersion (noun). The final e is dropped.",
+    "affixes": [
+     "dis-",
+     "-ion"
+    ],
+    "forms": []
+   },
+   {
+    "word": "dispersed",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Spread over a wide area, not together in one place.",
+    "bn": "ছড়ানো-ছিটানো; বিক্ষিপ্ত",
+    "ipa": "/dɪˈspɝːst/",
+    "say": "dih-SPURST",
+    "ex": {
+     "everyday": "My cousins are dispersed across four countries, so we mostly meet on video calls.",
+     "professional": "Managing a geographically dispersed team requires clear written communication.",
+     "speaking": "My old school friends are widely dispersed now, so it's hard to get everyone together.",
+     "writing": "Public transport is costly to run in regions where the population is thinly dispersed."
+    },
+    "syn": [
+     "scattered",
+     "spread out"
+    ],
+    "ant": [
+     "concentrated"
+    ],
+    "col": [
+     "widely dispersed",
+     "geographically dispersed",
+     "a dispersed population",
+     "a dispersed team",
+     "thinly dispersed"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\", and often with an adverb: widely dispersed, geographically dispersed. It is the -ed form of the verb disperse used as an adjective.",
+    "mistakes": "It describes a group or many things, not one. It does not mean \"far away\". For one place that is far from others, say remote: \"a remote village\". \"Dispersed villages\" are many villages with a lot of space between them.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Dispersed friends: one in each corner of the map, and nobody in the middle.",
+    "formation": "disperse (verb) + -d → dispersed (adjective): the past participle used as an adjective.",
+    "affixes": [
+     "dis-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "disrupt",
+  "base": "disrupt",
+  "lists": [
+   "ielts",
+   "oxford5000",
+   "business",
+   "technology"
+  ],
+  "topics": [
+   "technology",
+   "economy",
+   "transportation",
+   "education"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Disrupt is the action: to stop something from continuing in its normal way. Disruption is the noun: the problem or break that this causes. Disruptive is the adjective: causing this kind of problem.",
+  "root": {
+   "form": "dis- + rumpere",
+   "origin": "Latin",
+   "meaning": "apart + to break: to break apart"
+  },
+  "usage": {
+   "basic": "The strike caused a lot of problems for train services across the city.",
+   "improved": "The strike disrupted train services across the city.",
+   "target": "disrupted",
+   "why": "\"Disrupt\" means exactly this: to stop a system or an activity from running in its normal way. One verb replaces \"caused a lot of problems for\".",
+   "avoid": "Do not use \"disrupt\" when you stop a person who is speaking; that is \"interrupt\": \"Sorry to interrupt you\", not \"Sorry to disrupt you\". It is also too strong for a very small problem: a two-minute delay does not disrupt your day."
+  },
+  "related": [
+   {
+    "word": "interrupt",
+    "note": "To stop someone or something for a short time, after which it continues. Disrupt is stronger: the thing cannot work normally."
+   },
+   {
+    "word": "disturb",
+    "note": "To break someone's peace, sleep or concentration. You disturb a person; you disrupt a system, a plan or an event."
+   },
+   {
+    "word": "interfere",
+    "note": "To get involved in something in a way that is not wanted. \"Interfere with\" can also mean to stop something working well."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "erupt",
+    "note": "To explode or start suddenly: a volcano erupts; violence erupts. It ends in the same letters but is a different word."
+   }
+  ],
+  "members": [
+   {
+    "word": "disrupt",
+    "pos": "verb",
+    "role": "base",
+    "def": "To stop something from continuing in its normal way by causing a problem.",
+    "bn": "ব্যাহত করা; বিঘ্ন ঘটানো",
+    "ipa": "/dɪsˈrʌpt/",
+    "say": "dis-RUPT",
+    "ex": {
+     "everyday": "A loud phone call disrupted the film, and everyone turned to look.",
+     "professional": "The software update will not disrupt your work, because it runs at night.",
+     "speaking": "Heavy rain often disrupts my journey to work, so I leave home early in the rainy season.",
+     "writing": "Frequent changes of teacher can disrupt a child's education."
+    },
+    "syn": [
+     "disturb",
+     "interrupt",
+     "upset"
+    ],
+    "ant": [],
+    "col": [
+     "disrupt services",
+     "disrupt sleep",
+     "disrupt a meeting",
+     "disrupt the supply chain",
+     "seriously disrupt",
+     "disrupt daily life"
+    ],
+    "grammar": "Transitive verb: disrupt + object. It is often passive: \"Flights were disrupted by fog.\" The object is usually a system, a plan, an event or an activity, not a person.",
+    "mistakes": "Do not confuse disrupt and interrupt. You interrupt a person who is speaking; you disrupt a lesson, a service or a plan. Not \"He disrupted me while I was talking\" but \"He interrupted me\".",
+    "cefr": "C1",
+    "freq": "high",
+    "memory": "dis- (apart) + rupt (break), the same \"rupt\" as in interrupt and erupt. To disrupt is to break the normal flow of something.",
+    "formation": "From Latin disrumpere: dis- (apart) + rumpere (to break).",
+    "affixes": [
+     "dis-"
+    ],
+    "forms": [
+     "disrupts",
+     "disrupted",
+     "disrupting"
+    ],
+    "senses": [
+     {
+      "id": "disrupt|verb#2",
+      "def": "In business: to change the way a whole industry works by offering something new.",
+      "bn": "(ব্যবসায়) প্রচলিত ব্যবস্থা আমূল বদলে দেওয়া",
+      "ex": "Online shops have disrupted the way people buy books."
+     }
+    ]
+   },
+   {
+    "word": "disruption",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A problem that stops something from continuing normally, or the act of causing such a problem.",
+    "bn": "বিঘ্ন; ব্যাঘাত",
+    "ipa": "/dɪsˈrʌpʃən/",
+    "say": "dis-RUP-shun",
+    "ex": {
+     "everyday": "The road works caused a lot of disruption in our neighborhood last month.",
+     "professional": "We apologize for the disruption to the service and expect it to return to normal by noon.",
+     "speaking": "When I moved to a new city, the biggest disruption was to my daily routine.",
+     "writing": "Extreme weather is likely to cause more frequent disruptions to food supplies."
+    },
+    "syn": [
+     "disturbance",
+     "interruption",
+     "upheaval"
+    ],
+    "ant": [
+     "order",
+     "continuity"
+    ],
+    "col": [
+     "cause disruption",
+     "major disruption",
+     "disruption to services",
+     "travel disruption",
+     "minimize disruption",
+     "widespread disruption"
+    ],
+    "grammar": "Uncountable for the general idea (cause disruption) and countable for particular cases (several disruptions). The usual preposition is \"to\": disruption to services, disruption to the timetable. \"Disruption of\" is also used.",
+    "mistakes": "Use \"cause disruption\", not \"make disruption\". The preposition is usually \"to\": \"disruption to the service\", not \"disruption on the service\".",
+    "cefr": "C1",
+    "freq": "high",
+    "memory": "Travel notices teach this word: \"We apologize for the disruption to your journey.\"",
+    "formation": "disrupt (verb) + -ion → disruption (noun).",
+    "affixes": [
+     "dis-",
+     "-ion"
+    ],
+    "forms": [
+     "disruptions"
+    ]
+   },
+   {
+    "word": "disruptive",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Causing problems that stop something from continuing in its normal way.",
+    "bn": "বিঘ্ন সৃষ্টিকারী; ব্যাঘাত ঘটায় এমন",
+    "ipa": "/dɪsˈrʌptɪv/",
+    "say": "dis-RUP-tiv",
+    "ex": {
+     "everyday": "The building work next door is very disruptive when I am trying to study.",
+     "professional": "The manager spoke privately to the employee whose behavior had been disruptive in meetings.",
+     "speaking": "I had a classmate who was quite disruptive, and the teacher often had to stop the lesson.",
+     "writing": "Disruptive behavior in the classroom reduces learning time for every student."
+    },
+    "syn": [
+     "troublesome",
+     "disturbing",
+     "unruly"
+    ],
+    "ant": [
+     "well-behaved",
+     "orderly"
+    ],
+    "col": [
+     "disruptive behavior",
+     "disruptive students",
+     "a disruptive influence",
+     "disruptive technology",
+     "highly disruptive",
+     "disruptive to"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\". With \"to\": \"Night shifts are disruptive to family life.\" In business, \"disruptive technology\" is a new technology that changes a whole industry; there the word is not negative.",
+    "mistakes": "Do not confuse disruptive and destructive. A noisy pupil is disruptive (he stops the lesson running normally); a fire is destructive (it destroys things).",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The ending -ive means \"tending to do\": a disruptive pupil tends to disrupt the class.",
+    "formation": "disrupt (verb) + -ive → disruptive (adjective).",
+    "affixes": [
+     "dis-",
+     "-ive"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

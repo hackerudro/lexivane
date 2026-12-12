@@ -1,0 +1,189 @@
+{
+  "batch": "18",
+  "reviewed": [
+    "coherent",
+    "compile",
+    "compose",
+    "confirm",
+    "contrast",
+    "convert",
+    "correlate",
+    "decline",
+    "dedicate",
+    "deny",
+    "distinguish",
+    "eliminate",
+    "emerge",
+    "equip",
+    "exceed",
+    "exhibit",
+    "extract",
+    "focus",
+    "fundamental",
+    "guarantee",
+    "ignore",
+    "impose",
+    "incline",
+    "inspect",
+    "insert",
+    "intervene",
+    "isolate",
+    "modify"
+  ],
+  "patches": [
+    {
+      "family": "confirm",
+      "field": "root.form",
+      "old": "con- + firmus",
+      "new": "con- + firmare",
+      "category": "etymology",
+      "reason": "Firmus is the adjective \"firm\"; the verb that matches the given meaning \"to make firm\" (and the formation note) is firmare."
+    },
+    {
+      "family": "contrast",
+      "word": "contrasting",
+      "pos": "adjective",
+      "field": "col",
+      "old": "contrasting views; contrasting colors; contrasting opinions; contrasting styles; contrasting approaches; two contrasting",
+      "new": "contrasting views; contrasting colors; contrasting opinions; contrasting styles; contrasting approaches; sharply contrasting",
+      "category": "collocation",
+      "reason": "\"two contrasting\" is an unfinished fragment, not a collocation; \"sharply contrasting\" is a real, common partnership."
+    },
+    {
+      "family": "decline",
+      "word": "decline",
+      "pos": "noun",
+      "field": "mistakes",
+      "old": "For numbers say \"a decline IN sales\", not \"a decline of sales\". Use \"of\" only for the amount: \"a decline of 10 percent\".",
+      "new": "For numbers say \"a decline IN sales\", not \"a decline of sales\". With numbers, \"of\" shows the amount: \"a decline of 10 percent\".",
+      "category": "grammar",
+      "reason": "\"Use of only for the amount\" contradicts the grammar note and the speaking example (the decline OF an industry / of traditional crafts)."
+    },
+    {
+      "family": "deny",
+      "word": "undeniably",
+      "pos": "adverb",
+      "field": "ant",
+      "old": "doubtfully; arguably",
+      "new": "questionably; debatably",
+      "category": "other",
+      "reason": "\"Arguably\" is used to support a claim, so it is not an opposite; \"doubtfully\" describes a doubting manner, not an uncertain truth."
+    },
+    {
+      "family": "distinguish",
+      "word": "indistinguishable",
+      "pos": "adjective",
+      "field": "memory",
+      "old": "A long word built from four small parts: in + distinguish + able = NOT able to be told apart.",
+      "new": "A long word built from three small parts: in + distinguish + able = NOT able to be told apart.",
+      "category": "other",
+      "reason": "The note says four parts but lists three."
+    },
+    {
+      "family": "eliminate",
+      "word": "eliminate",
+      "pos": "verb",
+      "field": "memory",
+      "old": "e-LIMIT-ate: you push it out past the LIMIT — outside the door and gone.",
+      "new": "e- (out) + LIMIN (doorstep, as in preLIMINary): you push it OUT over the doorstep, and it is gone.",
+      "category": "spelling",
+      "reason": "\"e-LIMIT-ate\" teaches the misspelling \"elimitate\" and a false link to \"limit\"; the word is e-limin-ate, from limen (doorstep)."
+    },
+    {
+      "family": "exceed",
+      "word": "excess",
+      "pos": "noun",
+      "field": "ex.everyday",
+      "old": "Drain the pasta and shake off the excess water.",
+      "new": "Rub a little oil on the pan and wipe off the excess with a paper towel.",
+      "category": "example",
+      "reason": "In \"excess water\" the word is used as an adjective before a noun; the noun entry needs a noun example."
+    },
+    {
+      "family": "guarantee",
+      "word": "guarantee",
+      "pos": "verb",
+      "field": "memory",
+      "old": "A guarANTEE ends like employEE and has the stress at the end: gair-un-TEE. Think: \"TEE = cerTAINty\".",
+      "new": "A guarANTEE ends like employEE and has the stress at the end: gair-un-TEE. Think: \"TEE = certainTY\".",
+      "category": "other",
+      "reason": "The capitals marked TAIN, which is not the \"tee\" sound the hint is about; the \"tee\" sound in certainty is the final -ty."
+    },
+    {
+      "family": "inspect",
+      "word": "inspection",
+      "pos": "noun",
+      "field": "mistakes",
+      "old": "Say \"carry out an inspection\" or \"do an inspection\", not \"make an inspection\". Say \"an inspection of the building\", not \"an inspection on the building\".",
+      "new": "Say \"an inspection of the building\", not \"an inspection on the building\". The usual verbs are carry out, conduct or do: \"carry out an inspection\".",
+      "category": "collocation",
+      "reason": "\"Make an inspection\" is correct, standard English, so it must not be listed as a mistake."
+    }
+  ],
+  "flags": [
+    {
+      "family": "compile",
+      "field": "root.meaning",
+      "category": "etymology",
+      "issue": "\"To gather together in a pile\" is a simplification that leans on the English word \"pile\". Classical Latin compilare meant \"to plunder\"; the sense \"heap together\" is only a probable original meaning. Consider \"to heap together; later, to collect from other writers\" and keep comPILE only as a memory trick."
+    },
+    {
+      "family": "compile",
+      "word": "compile",
+      "pos": "verb",
+      "field": "ex.writing",
+      "category": "example",
+      "issue": "The example names a real organization (the United Nations). If the no-real-organizations rule applies to stored examples, replace with e.g. \"According to statistics compiled by the health ministry, ...\"."
+    },
+    {
+      "family": "compose",
+      "word": "composer",
+      "pos": "noun",
+      "field": "ex.speaking",
+      "category": "example",
+      "issue": "The example names a real person (Rabindranath Tagore). Accurate and culturally apt, but it breaks the no-real-people rule if that rule applies to stored examples; editor to decide."
+    },
+    {
+      "family": "coherent",
+      "field": "lookalike:inherent",
+      "category": "etymology",
+      "issue": "Inherent is not only a rhyme: it comes from the same Latin haerere (to stick) as coherent. The note is not false but could say so, as the memory note already links adherent/adhesive."
+    },
+    {
+      "family": "confirm",
+      "word": "unconfirmed",
+      "pos": "adjective",
+      "field": "bn",
+      "category": "translation",
+      "issue": "\"অনিশ্চিত\" means \"uncertain\" in general. The usual Bengali term for unconfirmed news/reports is \"অসমর্থিত\"; suggest \"অসমর্থিত, এখনো যাচাই হয়নি এমন\"."
+    },
+    {
+      "family": "convert",
+      "word": "converter",
+      "pos": "noun",
+      "field": "ex.everyday",
+      "category": "example",
+      "issue": "For different plug shapes the device is an adapter; a converter changes voltage or format. Suggest \"I need a converter to use my hairdryer in a country with a different voltage.\""
+    },
+    {
+      "family": "correlate",
+      "field": "root.form",
+      "category": "etymology",
+      "issue": "Form is given as \"cor- + relate\" with origin Latin, but \"relate\" is the English word. Latin form would be cor- + relatio / relatus (medieval Latin correlatio). Low priority."
+    },
+    {
+      "family": "impose",
+      "field": "root.form",
+      "category": "etymology",
+      "issue": "Impose is explained as Latin in- + ponere, while compose in the same data is explained (more accurately) as com- + Old French poser. English -pose verbs come through French poser; imposition is the form that goes back to ponere/positum. Consider harmonizing the two families."
+    },
+    {
+      "family": "focus",
+      "word": "focus",
+      "pos": "noun",
+      "field": "member",
+      "category": "derivation",
+      "issue": "The noun is labelled \"derived\" and the verb \"base\", but the formation notes say (correctly) that the noun came first and the verb was made from it. Role labels are inconsistent with the notes; not patchable here."
+    }
+  ]
+}

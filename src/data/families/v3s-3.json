@@ -1,0 +1,969 @@
+[
+ {
+  "id": "entitle",
+  "base": "entitle",
+  "lists": [
+   "oxford5000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "government",
+   "employment",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Entitle is the action: to give someone the right to have or do something. Entitlement is the noun: a right to something, or the feeling that you deserve special treatment. Entitled is the adjective for a person who believes they deserve more than other people.",
+  "root": {
+   "form": "titulus",
+   "origin": "Latin",
+   "meaning": "a label or title; with en- added in French, entitle first meant to give a title, and later to give a right"
+  },
+  "usage": {
+   "basic": "Workers who have been here for a year can have twenty days of paid leave.",
+   "improved": "Workers who have been here for a year are entitled to twenty days of paid leave.",
+   "target": "entitled",
+   "why": "\"Are entitled to\" says that the leave is a right given by a rule or a law, not a favor from the manager. \"Can have\" does not show this.",
+   "avoid": "Do not use \"entitled to\" for things you simply want. \"I am entitled to a window seat\" sounds rude unless a ticket or a rule really gives you that right. Be careful with \"an entitled person\" too: it is a criticism, not a compliment."
+  },
+  "related": [
+   {
+    "word": "eligible",
+    "note": "Meeting the conditions for something. You are eligible for a grant when you fit the rules; you are entitled to it when the rules say you must receive it."
+   },
+   {
+    "word": "deserve",
+    "note": "To have earned something by what you did. Deserve is about fairness; entitle is about rules and rights."
+   },
+   {
+    "word": "qualify",
+    "note": "To reach the standard or meet the conditions needed. After two years you qualify for the benefit, and then you are entitled to it."
+   }
+  ],
+  "members": [
+   {
+    "word": "entitle",
+    "pos": "verb",
+    "role": "base",
+    "def": "To give someone the right to have or do something.",
+    "bn": "অধিকার দেওয়া; অধিকারী করা",
+    "ipa": "/ɪnˈtaɪtəl/",
+    "say": "in-TY-tul",
+    "ex": {
+     "everyday": "This ticket entitles you to one free drink at the café.",
+     "professional": "Full-time staff are entitled to twenty days of paid leave each year.",
+     "speaking": "I think everyone is entitled to their own opinion, even when I disagree with it.",
+     "writing": "Citizenship entitles a person to vote and to receive protection from the state."
+    },
+    "syn": [
+     "allow",
+     "authorize",
+     "qualify"
+    ],
+    "ant": [
+     "disqualify"
+    ],
+    "col": [
+     "be entitled to something",
+     "entitle someone to a refund",
+     "be entitled to vote",
+     "be entitled to compensation",
+     "be legally entitled",
+     "be fully entitled"
+    ],
+    "grammar": "Transitive verb, very often passive. Patterns: entitle someone to something (the card entitles you to a discount); be entitled to + noun (entitled to a refund); be entitled to + verb (entitled to vote).",
+    "mistakes": "The preposition is \"to\", not \"for\": say \"You are entitled to a refund\", not \"entitled for a refund\". Before a verb use the basic form: \"entitled to claim\", not \"entitled to claiming\".",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "entitle|verb#2",
+      "def": "To give a title to a book, film, article or picture.",
+      "bn": "শিরোনাম দেওয়া; নাম দেওয়া",
+      "ex": "She wrote a short report entitled \"Water Use in Our Village\"."
+     }
+    ],
+    "freq": "medium",
+    "memory": "en + TITLE. A title to a house is the paper that shows the house is yours by right. To entitle someone is to give them that kind of right.",
+    "formation": "en- (to give, to put into) + title (noun) → entitle (verb).",
+    "affixes": [
+     "en-"
+    ],
+    "forms": [
+     "entitles",
+     "entitled",
+     "entitling"
+    ]
+   },
+   {
+    "word": "entitlement",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A right to have or receive something, given by a law, a rule or a contract.",
+    "bn": "প্রাপ্য অধিকার; পাওনা",
+    "ipa": "/ɪnˈtaɪtəlmənt/",
+    "say": "in-TY-tul-munt",
+    "ex": {
+     "everyday": "Check your holiday entitlement before you book the flights.",
+     "professional": "The new contract increases each employee's entitlement to sick pay.",
+     "speaking": "In my country, pension entitlement depends on how many years you have worked.",
+     "writing": "Governments must decide whether entitlement to free health care should cover visitors as well as citizens."
+    },
+    "syn": [
+     "right",
+     "claim",
+     "allowance"
+    ],
+    "ant": [],
+    "col": [
+     "holiday entitlement",
+     "entitlement to benefits",
+     "pension entitlement",
+     "leave entitlement",
+     "legal entitlement",
+     "a sense of entitlement"
+    ],
+    "grammar": "Noun. Uncountable for the right in general (entitlement to leave); countable for a particular right or amount (your annual entitlement is twenty days). Pattern: entitlement to something.",
+    "mistakes": "Use \"to\", not \"of\" or \"for\", before the thing you have a right to: \"entitlement to benefits\", not \"entitlement of benefits\".",
+    "cefr": "C1",
+    "senses": [
+     {
+      "id": "entitlement|noun#2",
+      "def": "The feeling that you deserve special treatment or good things without having to earn them.",
+      "bn": "নিজেকে বিশেষ সুবিধার দাবিদার ভাবার মনোভাব",
+      "ex": "He spoke to the waiter with a strong sense of entitlement."
+     }
+    ],
+    "freq": "medium",
+    "memory": "-ment makes a noun from a verb (pay → payment). What a rule entitles you to is your entitlement.",
+    "formation": "entitle (verb) + -ment → entitlement (noun).",
+    "affixes": [
+     "en-",
+     "-ment"
+    ],
+    "forms": [
+     "entitlements"
+    ]
+   },
+   {
+    "word": "entitled",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Believing that you deserve special treatment or good things without having to work for them.",
+    "bn": "নিজেকে বিশেষ সুবিধার দাবিদার মনে করে এমন",
+    "ipa": "/ɪnˈtaɪtəld/",
+    "say": "in-TY-tuld",
+    "ex": {
+     "everyday": "He is so entitled that he never thanks anyone for helping him.",
+     "professional": "Staff find it hard to deal with entitled customers who expect special treatment.",
+     "speaking": "I try not to sound entitled when I complain, so I always stay polite.",
+     "writing": "Children who are given everything without effort may grow into entitled adults."
+    },
+    "syn": [
+     "spoiled",
+     "demanding"
+    ],
+    "ant": [
+     "grateful",
+     "humble"
+    ],
+    "col": [
+     "an entitled attitude",
+     "entitled behavior",
+     "feel entitled",
+     "act entitled",
+     "an entitled customer"
+    ],
+    "grammar": "Adjective, used to criticize: an entitled child; he acts entitled. Do not confuse it with the passive verb \"be entitled to something\" (have a right to it), which is neutral: \"You are entitled to a refund\" is not a criticism.",
+    "mistakes": "\"She is entitled\" alone means that she behaves as if she deserves special treatment. If you mean that she has a right, add \"to\": \"She is entitled to a full refund\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "An entitled person acts as if a ticket for the best of everything was handed to them at birth.",
+    "formation": "entitle (verb) + -d → entitled (adjective). It began as the past participle and is now also a true adjective.",
+    "affixes": [
+     "en-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "erase",
+  "base": "erase",
+  "lists": [
+   "ielts",
+   "technology",
+   "everyday"
+  ],
+  "topics": [
+   "technology",
+   "education"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "Erase is the action: to remove writing, a recording, data or a memory so that nothing is left. An eraser is the small object that removes pencil marks, or the pad that cleans a board. Erasure is the formal noun for the act of removing something completely.",
+  "root": {
+   "form": "e- + radere",
+   "origin": "Latin",
+   "meaning": "out + to scrape: to scrape out, as people once scraped ink off a page"
+  },
+  "usage": {
+   "basic": "Before you sell your old phone, take all your personal data off it.",
+   "improved": "Before you sell your old phone, erase all your personal data.",
+   "target": "erase",
+   "why": "\"Erase\" means to remove something so completely that it cannot be brought back. It is the usual word for data, recordings and pencil marks, and it is more exact than \"take off\".",
+   "avoid": "Do not use \"erase\" for dirt or stains: say \"remove a stain\" or \"wipe the table\", not \"erase a stain\". For one file or message, \"delete\" is the everyday word; \"erase\" suggests wiping everything, as in \"erase the whole disk\"."
+  },
+  "related": [
+   {
+    "word": "delete",
+    "note": "The usual word for removing a file, a message or a word on a screen. Erase is stronger and often means removing everything."
+   },
+   {
+    "word": "wipe",
+    "note": "To clean a surface with a cloth; in computing, to remove all the data from a device."
+   },
+   {
+    "word": "remove",
+    "note": "The general word for taking something away. You remove a stain, a name from a list or a cover; erase is only for marks, data and memories."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "erode",
+    "note": "To wear something away slowly, as rain and wind do to rock or soil. Erosion is slow and natural; erasing is quick and done on purpose."
+   }
+  ],
+  "members": [
+   {
+    "word": "erase",
+    "pos": "verb",
+    "role": "base",
+    "def": "To remove writing, a recording or information completely, so that nothing is left.",
+    "bn": "মুছে ফেলা; মোছা",
+    "ipa": "/ɪˈreɪs/",
+    "say": "ih-RAYS",
+    "ex": {
+     "everyday": "I erased the wrong answer and wrote the correct one.",
+     "professional": "The technician erased the hard drive before the laptop was given to a new employee.",
+     "speaking": "I once erased all my holiday photos by mistake, and I still feel sad about it.",
+     "writing": "Rapid development can erase the traditional character of an old neighborhood."
+    },
+    "syn": [
+     "delete",
+     "remove",
+     "wipe out",
+     "rub out"
+    ],
+    "ant": [
+     "save",
+     "restore"
+    ],
+    "col": [
+     "erase a mistake",
+     "erase data",
+     "erase a file",
+     "erase a memory",
+     "erase the board",
+     "completely erase"
+    ],
+    "grammar": "Transitive verb: erase something; erase something from something (erase a name from the list). In British English, people usually say \"rub out\" for pencil marks.",
+    "mistakes": "Do not add \"out\" or \"off\": say \"erase the word\", not \"erase out the word\". You erase marks, data or memories, not dirt: \"clean the window\", not \"erase the window\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "ERASE is the start of ERASER, the thing on the end of a pencil. What the eraser does to a pencil mark is what \"erase\" means.",
+    "formation": "A base word, from Latin erasus, a form of eradere (to scrape out).",
+    "affixes": [],
+    "forms": [
+     "erases",
+     "erased",
+     "erasing"
+    ]
+   },
+   {
+    "word": "eraser",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A small piece of rubber that removes pencil marks, or a soft pad for cleaning a board.",
+    "bn": "পেনসিলের দাগ মোছার রাবার; ডাস্টার",
+    "ipa": "/ɪˈreɪsər/",
+    "say": "ih-RAY-ser",
+    "ex": {
+     "everyday": "Can I borrow your eraser? I made a mistake in my drawing.",
+     "professional": "The trainer asked for new markers and an eraser for the whiteboard.",
+     "speaking": "When I was a child, I collected erasers in the shapes of fruit and animals.",
+     "writing": "In a paper-based test, a pencil and an eraser allow candidates to correct their answers quickly."
+    },
+    "syn": [
+     "rubber"
+    ],
+    "ant": [],
+    "col": [
+     "a pencil eraser",
+     "a board eraser",
+     "a whiteboard eraser",
+     "a pencil with an eraser",
+     "use an eraser"
+    ],
+    "grammar": "Countable noun: an eraser, two erasers. This is the American word. In British English, the small object for pencil marks is usually called a rubber.",
+    "mistakes": "Eraser is the object, not the action: say \"I erased the line\", not \"I erasered the line\". In South Asia and in Britain many people call this object a rubber; in American English, say eraser.",
+    "cefr": "A2",
+    "freq": "medium",
+    "memory": "erase + r: an eraser is the thing that erases, just as a printer is the thing that prints.",
+    "formation": "erase (verb) + -er (a thing that does the action) → eraser (noun). Only -r is added, because erase already ends in e.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "erasers"
+    ]
+   },
+   {
+    "word": "erasure",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of removing something completely, such as writing, data or the memory of a group of people.",
+    "bn": "মুছে ফেলা; বিলোপ",
+    "ipa": "/ɪˈreɪʃər/",
+    "say": "ih-RAY-sher",
+    "ex": {
+     "everyday": "The form had so many erasures that it was hard to read.",
+     "professional": "Customers can ask for the erasure of their personal data from our records.",
+     "speaking": "I worry about the erasure of old traditions in my village as young people move away.",
+     "writing": "The loss of a minority language often leads to the erasure of a community's history."
+    },
+    "syn": [
+     "removal",
+     "deletion"
+    ],
+    "ant": [
+     "preservation"
+    ],
+    "col": [
+     "data erasure",
+     "the erasure of history",
+     "cultural erasure",
+     "the erasure of memory",
+     "the erasure of records"
+    ],
+    "grammar": "Formal noun. Usually uncountable with \"of\": the erasure of something. Countable for a place on paper where something was rubbed out: a page full of erasures.",
+    "mistakes": "Do not confuse erasure (the act) with eraser (the object). \"I need an erasure for my pencil\" is wrong; say \"I need an eraser\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ure makes a noun for an action or its result (close → closure, fail → failure). Erase → erasure.",
+    "formation": "erase (verb) + -ure → erasure (noun). The final e of erase is dropped, and the s is said \"sh\".",
+    "affixes": [
+     "-ure"
+    ],
+    "forms": [
+     "erasures"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "escape",
+  "base": "escape",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "crime",
+   "psychology",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Escape is the action: to get away from a place or a danger. Escape is also the noun: the act of getting away, or a way to forget your problems for a while. Inescapable describes a fact or result that nobody can avoid. Escapism is the habit of avoiding real life through films, games or dreams.",
+  "root": {
+   "form": "ex- + cappa",
+   "origin": "Late Latin",
+   "meaning": "out of + cloak: to slip out of your cloak and leave it in the hands of the person holding you"
+  },
+  "usage": {
+   "basic": "Three people got out of the burning building without being hurt.",
+   "improved": "Three people escaped from the burning building without being hurt.",
+   "target": "escaped",
+   "why": "\"Escaped\" shows that there was danger and that the people got away from it. \"Got out\" only says that they left.",
+   "avoid": "Do not use \"escape\" when there is no danger, prison or unpleasant situation. \"I escaped from the office at five\" is a joke; in a neutral sentence say \"I left the office at five\"."
+  },
+  "related": [
+   {
+    "word": "flee",
+    "note": "To run away quickly from danger. It is more formal than escape and is common in news: thousands fled the fighting."
+   },
+   {
+    "word": "avoid",
+    "note": "To stay away from something before it reaches you. You avoid a danger by keeping away; you escape a danger that was already close."
+   },
+   {
+    "word": "get away",
+    "note": "The everyday phrase for escape: the thief got away. It also means to take a short holiday."
+   }
+  ],
+  "members": [
+   {
+    "word": "escape",
+    "pos": "verb",
+    "role": "base",
+    "def": "To get away from a place where you are kept, or from something dangerous or unpleasant.",
+    "bn": "পালানো; পালিয়ে যাওয়া; রক্ষা পাওয়া",
+    "ipa": "/ɪˈskeɪp/",
+    "say": "ih-SKAYP",
+    "ex": {
+     "everyday": "The bird escaped from its cage when I opened the door.",
+     "professional": "Thanks to the alarm, all the staff escaped before the smoke spread.",
+     "speaking": "On weekends I like to escape from the noise of the city and walk in the hills.",
+     "writing": "Many young people move abroad to escape poverty and unemployment at home."
+    },
+    "syn": [
+     "get away",
+     "flee",
+     "break out",
+     "avoid"
+    ],
+    "ant": [],
+    "col": [
+     "escape from prison",
+     "escape danger",
+     "escape injury",
+     "narrowly escape",
+     "escape poverty",
+     "escape someone's attention"
+    ],
+    "grammar": "With \"from\" when you leave a place or a person who holds you: escape from prison, escape from the police. Without \"from\" when you avoid something bad: escape injury, escape punishment, escape poverty. Also escape + -ing: he narrowly escaped being hit.",
+    "mistakes": "When the bad thing did not happen to you, do not add \"from\". Say \"escape death\" and \"escape injury\", not \"escape from death\". Use \"from\" for places: \"escape from the building\".",
+    "cefr": "B1",
+    "senses": [
+     {
+      "id": "escape|verb#2",
+      "def": "If a name or a fact escapes you, you cannot remember it or you do not notice it.",
+      "bn": "মনে না পড়া; নজর এড়িয়ে যাওয়া",
+      "ex": "I know her face, but her name escapes me."
+     }
+    ],
+    "freq": "high",
+    "memory": "Think of the Esc key on a keyboard. It is short for \"escape\": you press it to get out of a screen you do not want to be in.",
+    "formation": "A base word. It came through French from Late Latin, from ex- (out of) and cappa (cloak).",
+    "affixes": [],
+    "forms": [
+     "escapes",
+     "escaped",
+     "escaping"
+    ]
+   },
+   {
+    "word": "escape",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of getting away from a place or a danger; also something that helps you forget your problems for a while.",
+    "bn": "পলায়ন; রেহাই; মুক্তির উপায়",
+    "ipa": "/ɪˈskeɪp/",
+    "say": "ih-SKAYP",
+    "ex": {
+     "everyday": "The prisoners planned their escape for months.",
+     "professional": "Every floor of the office has a fire escape and a clear exit sign.",
+     "speaking": "For me, reading novels is an escape from the stress of exams.",
+     "writing": "For many families, education offers the only escape from poverty."
+    },
+    "syn": [
+     "getaway",
+     "breakout",
+     "flight"
+    ],
+    "ant": [
+     "capture"
+    ],
+    "col": [
+     "a narrow escape",
+     "a fire escape",
+     "an escape route",
+     "make an escape",
+     "an escape from reality",
+     "a lucky escape"
+    ],
+    "grammar": "Countable or uncountable noun: a narrow escape; there was no escape. Patterns: an escape from something; make your escape. A \"narrow escape\" is a situation in which you only just avoid danger.",
+    "mistakes": "Say \"have a narrow escape\" or \"make an escape\", not \"do an escape\". The verb and the noun have the same form and the same stress, on the second part: es-CAPE.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "A fire escape is the set of stairs you use to escape from a fire. The noun is the way out, or the act of getting out.",
+    "formation": "escape (verb) → escape (noun), with no change in form.",
+    "affixes": [],
+    "forms": [
+     "escapes"
+    ]
+   },
+   {
+    "word": "inescapable",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Impossible to avoid or ignore.",
+    "bn": "অনিবার্য; যা এড়ানো যায় না",
+    "ipa": "/ˌɪnɪˈskeɪpəbəl/",
+    "say": "in-ih-SKAY-puh-bul",
+    "ex": {
+     "everyday": "After a week of rain, the smell of wet clothes in the house was inescapable.",
+     "professional": "The inescapable fact is that we cannot finish the project with the present budget.",
+     "speaking": "For students in my country, exam pressure is inescapable, so we learn to live with it.",
+     "writing": "The inescapable conclusion is that cities must reduce their dependence on private cars."
+    },
+    "syn": [
+     "unavoidable",
+     "inevitable",
+     "certain"
+    ],
+    "ant": [
+     "avoidable"
+    ],
+    "col": [
+     "an inescapable fact",
+     "an inescapable conclusion",
+     "an inescapable truth",
+     "an inescapable reality",
+     "an inescapable part of life"
+    ],
+    "grammar": "Adjective, rather formal. Before a noun (an inescapable fact) or after \"be\" (the conclusion is inescapable). It is used mostly for facts, conclusions and feelings. The positive form \"escapable\" is rare.",
+    "mistakes": "The usual negative prefix here is in-, not un-: write \"inescapable\"; \"unescapable\" is very rare. For an event that is sure to happen, \"inevitable\" or \"unavoidable\" is more common: \"Delays are inevitable\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "in (not) + escape + able (can): you are not able to escape it. An inescapable fact follows you everywhere.",
+    "formation": "in- (not) + escape (verb) + -able → inescapable (adjective). The final e of escape is dropped.",
+    "affixes": [
+     "in-",
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "escapism",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The habit of avoiding real life and its problems by enjoying stories, games or daydreams.",
+    "bn": "পলায়নবাদ; বাস্তবতা থেকে পালানোর প্রবণতা",
+    "ipa": "/ɪˈskeɪpɪzəm/",
+    "say": "ih-SKAY-piz-um",
+    "ex": {
+     "everyday": "After a hard day, a silly comedy is perfect escapism.",
+     "professional": "The magazine sells well because it offers readers pure escapism, with no bad news.",
+     "speaking": "I admit that playing video games is a form of escapism for me when work gets stressful.",
+     "writing": "Critics often dismiss fantasy fiction as escapism, yet it can help readers think about real moral questions."
+    },
+    "syn": [
+     "fantasy",
+     "daydreaming",
+     "distraction"
+    ],
+    "ant": [
+     "realism"
+    ],
+    "col": [
+     "pure escapism",
+     "a form of escapism",
+     "harmless escapism",
+     "a bit of escapism",
+     "offer escapism"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"an\". Often with pure, harmless, a form of. The related word escapist is an adjective (escapist films) and a noun for a person (he is an escapist).",
+    "mistakes": "Escapism is not the act of leaving a place. \"The prisoner's escapism\" is wrong; say \"the prisoner's escape\". Escapism happens only in the mind.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ism is a habit or a way of thinking. Escapism is the habit of escaping, not from a prison, but from real life into a story.",
+    "formation": "escape (verb or noun) + -ism → escapism (noun). The final e is dropped.",
+    "affixes": [
+     "-ism"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "evacuate",
+  "base": "evacuate",
+  "lists": [
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "environment",
+   "government",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Evacuate is the action: to move people out of a dangerous place, or to leave it. Evacuation is the noun for this action. An evacuee is a person who has been moved to a safer place.",
+  "root": {
+   "form": "e- + vacuus",
+   "origin": "Latin",
+   "meaning": "out + empty: to make a place empty; the same root gives vacuum and vacant"
+  },
+  "usage": {
+   "basic": "The police took everyone out of the building because of a gas leak.",
+   "improved": "The police evacuated the building because of a gas leak.",
+   "target": "evacuated",
+   "why": "\"Evacuate\" is the exact word for moving people away from danger in an organized way. One verb replaces \"took everyone out of\", and it is the word used in news reports.",
+   "avoid": "Do not use \"evacuate\" for leaving a place in a normal way. \"We evacuated the cinema when the film ended\" is wrong; say \"We left the cinema\". Evacuate needs danger: a fire, a flood, a storm or a war."
+  },
+  "related": [
+   {
+    "word": "rescue",
+    "note": "To save someone who is already in danger. People are evacuated before the flood arrives and rescued after it has trapped them."
+   },
+   {
+    "word": "shelter",
+    "note": "A safe place to stay for a short time. People who are evacuated often sleep in a shelter."
+   },
+   {
+    "word": "flee",
+    "note": "To run away from danger by your own decision. Evacuate usually means an organized move, often ordered by the authorities."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "evaluate",
+    "note": "To judge how good or useful something is. Only two letters are different, but the meaning has nothing to do with danger."
+   },
+   {
+    "word": "vacate",
+    "note": "To leave a room, a seat or a job so that it is empty for someone else. There is no danger: guests must vacate their rooms by noon."
+   }
+  ],
+  "members": [
+   {
+    "word": "evacuate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To move people out of a dangerous place to somewhere safe, or to leave a place because it is dangerous.",
+    "bn": "(বিপদ থেকে) সরিয়ে নেওয়া; নিরাপদ স্থানে সরানো; খালি করা",
+    "ipa": "/ɪˈvækjueɪt/",
+    "say": "ih-VAK-yoo-ayt",
+    "ex": {
+     "everyday": "We had to evacuate our apartment when the river began to flood the street.",
+     "professional": "Staff must evacuate the building by the nearest exit when the fire alarm rings.",
+     "speaking": "A few years ago my whole village was evacuated before a cyclone, and we stayed in a school for three days.",
+     "writing": "Governments need clear plans to evacuate coastal communities before a major storm arrives."
+    },
+    "syn": [
+     "clear",
+     "move out",
+     "remove"
+    ],
+    "ant": [],
+    "col": [
+     "evacuate a building",
+     "evacuate residents",
+     "evacuate the area",
+     "be evacuated from",
+     "evacuate people to safety",
+     "order people to evacuate"
+    ],
+    "grammar": "Transitive: evacuate a place (evacuate the building) or evacuate people (evacuate the residents), often from one place to another. Also intransitive: residents were told to evacuate. Often passive: the town was evacuated.",
+    "mistakes": "Do not confuse evacuate with evaluate (to judge the quality of something): \"The teacher evacuated our essays\" is wrong. Also, you evacuate people or a place, not objects: say \"they moved the furniture out\", not \"they evacuated the furniture\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "eVACUate has VACU inside, like VACUum (an empty space). To evacuate a building is to make it empty of people.",
+    "formation": "A base word, from Latin evacuare: e- (out) + vacuus (empty).",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "evacuates",
+     "evacuated",
+     "evacuating"
+    ]
+   },
+   {
+    "word": "evacuation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of moving people away from a dangerous place to a safe one.",
+    "bn": "নিরাপদ স্থানে সরিয়ে নেওয়া; (বিপদে) স্থানত্যাগ",
+    "ipa": "/ɪˌvækjuˈeɪʃən/",
+    "say": "ih-vak-yoo-AY-shun",
+    "ex": {
+     "everyday": "The evacuation of our street took less than an hour.",
+     "professional": "Every new employee is shown the evacuation route on the first day.",
+     "speaking": "I remember an evacuation drill at school when we all had to walk calmly to the playground.",
+     "writing": "Early warning systems save lives because they allow the evacuation of people before a disaster strikes."
+    },
+    "syn": [
+     "removal",
+     "clearance"
+    ],
+    "ant": [],
+    "col": [
+     "an evacuation plan",
+     "an evacuation order",
+     "an evacuation route",
+     "emergency evacuation",
+     "mass evacuation",
+     "the evacuation of residents"
+    ],
+    "grammar": "Countable or uncountable noun. Pattern: the evacuation of people or of a place (the evacuation of the city), often from one place to another. Often used before another noun: evacuation plan, evacuation center.",
+    "mistakes": "The stress moves: e-VAC-u-ate, but e-vac-u-A-tion. Use \"of\" for the people or the place: \"the evacuation of the village\", not \"the evacuation for the village\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ion turns the action into a noun (educate → education). Evacuate → evacuation: the organized emptying of a dangerous place.",
+    "formation": "evacuate (verb) + -ion → evacuation (noun). The final e is dropped.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "evacuations"
+    ]
+   },
+   {
+    "word": "evacuee",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who has been moved from a dangerous place to a safer one.",
+    "bn": "(বিপদ থেকে) সরিয়ে নেওয়া ব্যক্তি; আশ্রয়কেন্দ্রে আশ্রিত মানুষ",
+    "ipa": "/ɪˌvækjuˈi/",
+    "say": "ih-vak-yoo-EE",
+    "ex": {
+     "everyday": "Our school hall became a shelter for evacuees during the flood.",
+     "professional": "Volunteers gave each evacuee a blanket, clean water and a hot meal.",
+     "speaking": "My grandfather was an evacuee as a child, and he still talks about leaving his home.",
+     "writing": "Evacuees need not only food and shelter but also clear information about when they can return."
+    },
+    "syn": [
+     "displaced person"
+    ],
+    "ant": [],
+    "col": [
+     "flood evacuees",
+     "a shelter for evacuees",
+     "evacuees from the coast",
+     "house evacuees",
+     "wartime evacuees"
+    ],
+    "grammar": "Countable noun for a person: an evacuee, thousands of evacuees. Pattern: evacuees from a place. The stress is on the last part of the word.",
+    "mistakes": "Do not confuse evacuee with refugee. A refugee has left their country, often for a long time, because of war or danger. An evacuee has been moved away from a danger, often for a short time and often inside the same country.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ee marks the person who receives the action: an employee is employed, a trainee is trained, an evacuee is evacuated.",
+    "formation": "evacuate (verb) + -ee (the person who receives the action) → evacuee (noun). The ending -ate is dropped.",
+    "affixes": [
+     "-ee"
+    ],
+    "forms": [
+     "evacuees"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exact",
+  "base": "exact",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "essential"
+  ],
+  "topics": [
+   "science",
+   "research"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Exact is the adjective: completely correct in every detail. Exactly is the adverb: in an exact way, or a word used to agree strongly. Exactness is the noun for the quality of being exact. Inexact is the negative adjective: not completely correct or not precise.",
+  "root": {
+   "form": "exactus",
+   "origin": "Latin",
+   "meaning": "carefully measured or finished, from exigere (to demand, to measure against a standard)"
+  },
+  "usage": {
+   "basic": "I don't remember the right words she used, but she was angry.",
+   "improved": "I don't remember her exact words, but she was angry.",
+   "target": "exact",
+   "why": "\"Exact words\" means the words just as they were said, with nothing changed. \"Right words\" could mean good or suitable words, which is a different idea.",
+   "avoid": "Do not use \"exact\" when a number is only close. \"The exact population is about two million\" does not make sense, because \"exact\" and \"about\" fight each other. Also, \"Exactly!\" as a full answer is friendly in conversation but too informal for an essay."
+  },
+  "related": [
+   {
+    "word": "precise",
+    "note": "Very close in meaning. Precise stresses fine detail and care (precise instructions); exact stresses that nothing is different from the truth (the exact time)."
+   },
+   {
+    "word": "accurate",
+    "note": "Correct and free from mistakes. A clock is accurate when it shows the right time; the exact time is the time to the minute or second."
+   },
+   {
+    "word": "approximate",
+    "note": "The opposite idea: close to the right number, but not exact. An approximate cost is a good guess."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "exacting",
+    "note": "Demanding a lot of care and effort: an exacting teacher, exacting standards. It does not mean \"very exact\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "exact",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Completely correct in every detail; not just close.",
+    "bn": "সঠিক; যথাযথ; হুবহু",
+    "ipa": "/ɪɡˈzækt/",
+    "say": "ig-ZAKT",
+    "ex": {
+     "everyday": "Do you have the exact change for the bus?",
+     "professional": "Please tell me the exact date when the goods will arrive.",
+     "speaking": "I can't remember the exact year, but I think I started learning English when I was about seven.",
+     "writing": "It is difficult to measure the exact cost of traffic congestion to a city's economy."
+    },
+    "syn": [
+     "precise",
+     "accurate",
+     "correct"
+    ],
+    "ant": [
+     "approximate",
+     "rough",
+     "inexact"
+    ],
+    "col": [
+     "the exact time",
+     "the exact amount",
+     "the exact location",
+     "her exact words",
+     "an exact copy",
+     "the exact opposite"
+    ],
+    "grammar": "Adjective, usually before a noun: the exact time, her exact words. The phrase \"to be exact\" adds a more careful detail: \"It cost a lot: 950 dollars, to be exact.\" In informal speech people also say \"the exact same\"; in writing use \"exactly the same\".",
+    "mistakes": "Do not mix exact with about or nearly. A number is either exact or not: say \"exactly 50 people\" or \"about 50 people\", not \"about exactly 50 people\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Think of exact change: if the bus costs 35 and you hand over 35, not 40, you have paid the exact amount.",
+    "formation": "A base word, from Latin exactus (carefully measured).",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "exactly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a completely correct way, with no difference at all; also said alone to show that you agree strongly.",
+    "bn": "ঠিক; হুবহু; একদম ঠিক",
+    "ipa": "/ɪɡˈzæktli/",
+    "say": "ig-ZAKT-lee",
+    "ex": {
+     "everyday": "The train left at exactly nine o'clock.",
+     "professional": "The new part must fit exactly, or the machine will not work.",
+     "speaking": "That's exactly what I think: online classes are convenient, but they can be lonely.",
+     "writing": "It is hard to say exactly how much of the change in behavior is due to advertising."
+    },
+    "syn": [
+     "precisely",
+     "just",
+     "absolutely"
+    ],
+    "ant": [
+     "approximately",
+     "roughly"
+    ],
+    "col": [
+     "exactly the same",
+     "exactly right",
+     "exactly what I mean",
+     "not exactly",
+     "exactly how",
+     "know exactly"
+    ],
+    "grammar": "Adverb. Before numbers, times and question words (exactly ten, exactly where), before \"the same\" and \"what\", or after a verb (fit exactly). \"Not exactly\" is a polite way to say \"not really\". \"Exactly!\" alone means \"I agree completely\".",
+    "mistakes": "Spelling: exact + -ly = exactly, not \"exactely\" or \"exacly\". In fast speech the t is often not heard, but it must be written.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "exact + ly. \"Exactly!\" is what you say when another person has put your own thought into words.",
+    "formation": "exact (adjective) + -ly → exactly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "exactness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being completely correct and careful in every detail.",
+    "bn": "যথার্থতা; নির্ভুলতা",
+    "ipa": "/ɪɡˈzæktnəs/",
+    "say": "ig-ZAKT-nis",
+    "ex": {
+     "everyday": "My aunt measures every spoon of sugar with great exactness when she bakes.",
+     "professional": "Legal documents must be written with exactness, because one loose word can cause a dispute.",
+     "speaking": "I admire the exactness of good translators, because they choose every word so carefully.",
+     "writing": "Social trends cannot be predicted with the same exactness as the movements of the planets."
+    },
+    "syn": [
+     "precision",
+     "accuracy"
+    ],
+    "ant": [
+     "vagueness"
+    ],
+    "col": [
+     "with great exactness",
+     "mathematical exactness",
+     "the exactness of the measurements",
+     "a high degree of exactness"
+    ],
+    "grammar": "Uncountable noun, rather formal. Common patterns: with exactness; the exactness of something. In everyday and scientific English, \"precision\" and \"accuracy\" are used more often.",
+    "mistakes": "The noun is exactness, not \"exactity\" or \"exactment\". (Exactitude also exists, but it is rare and very formal.)",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ness makes a noun from an adjective (kind → kindness). Exact → exactness: the quality of being exact.",
+    "formation": "exact (adjective) + -ness → exactness (noun).",
+    "affixes": [
+     "-ness"
+    ],
+    "forms": []
+   },
+   {
+    "word": "inexact",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not completely correct or not precise.",
+    "bn": "অযথাযথ; পুরোপুরি নির্ভুল নয়",
+    "ipa": "/ˌɪnɪɡˈzækt/",
+    "say": "in-ig-ZAKT",
+    "ex": {
+     "everyday": "The map was old and inexact, so we got lost twice.",
+     "professional": "These early figures are inexact and will be corrected when the full accounts arrive.",
+     "speaking": "My memory of that trip is rather inexact, because I was only five years old.",
+     "writing": "Economic forecasting remains an inexact science, since human behavior is hard to predict."
+    },
+    "syn": [
+     "imprecise",
+     "approximate",
+     "rough"
+    ],
+    "ant": [
+     "exact",
+     "precise"
+    ],
+    "col": [
+     "an inexact science",
+     "an inexact term",
+     "inexact figures",
+     "an inexact translation",
+     "rather inexact"
+    ],
+    "grammar": "Adjective, fairly formal. Before a noun (an inexact science) or after \"be\" (the figures are inexact). The fixed phrase \"an inexact science\" describes a field where results cannot be predicted with certainty.",
+    "mistakes": "The negative prefix is in-, not un-: write \"inexact\", not \"unexact\". Inexact does not mean completely wrong; it means not precise enough.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "in- means \"not\" (incorrect, incomplete). Inexact = not exact: near the truth, but not on the point.",
+    "formation": "in- (not) + exact (adjective) → inexact (adjective).",
+    "affixes": [
+     "in-"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "unique",
+    "base": "unique",
+    "lists": ["awl", "oxford3000", "ielts", "business"],
+    "topics": ["culture", "globalization", "science"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Unique describes something that is the only one of its kind, or very special and unlike anything else. Uniquely describes being or doing something in a way that nothing else matches. Uniqueness is the quality of being the only one of its kind.",
+    "root": { "form": "unicus, from unus", "origin": "Latin (through French)", "meaning": "single, the only one" },
+    "usage": {
+      "basic": "Every person's fingerprint is different from all other fingerprints in the world.",
+      "improved": "Every person's fingerprint is unique.",
+      "target": "unique",
+      "why": "\"Unique\" means \"the only one of its kind\" in one word. It removes the long comparison and makes the sentence sharp and exact.",
+      "avoid": "Do not use \"unique\" for things that are only good or a little unusual, and avoid \"very unique\" in formal writing. A nice dress is \"beautiful\" or \"unusual\"; it is unique only if no other one like it exists."
+    },
+    "related": [
+      { "word": "special", "note": "Not ordinary. Many things can be special; only one thing can be unique." },
+      { "word": "rare", "note": "Not found often. Rare things exist in small numbers; a unique thing exists once." },
+      { "word": "distinctive", "note": "Easy to recognize because it is different: a distinctive voice." },
+      { "word": "individual", "note": "Single and separate from others. Each individual has a unique personality." }
+    ],
+    "lookalikes": [
+      { "word": "unit", "note": "A single thing or group that is part of something larger. Same Latin root (one), different word." },
+      { "word": "unite", "note": "To join together. Same root, different meaning." },
+      { "word": "antique", "note": "An old and valuable object. It has the same -ique ending and the same EEK sound." }
+    ],
+    "members": [
+      {
+        "word": "unique",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Being the only one of its kind; very special and different from everything else.",
+        "bn": "অনন্য, অদ্বিতীয়",
+        "ipa": "/juˈniːk/",
+        "say": "yoo-NEEK",
+        "ex": {
+          "everyday": "Every snowflake has a unique shape.",
+          "professional": "Each customer receives a unique code to track the order.",
+          "speaking": "Studying abroad gave me a unique opportunity to meet people from many cultures.",
+          "writing": "Every language offers a unique way of seeing the world, which is why its loss matters."
+        },
+        "syn": ["one of a kind", "distinctive", "unmatched", "special"],
+        "ant": ["common", "ordinary", "typical"],
+        "col": ["unique opportunity", "unique to", "unique feature", "unique experience", "unique ability", "truly unique", "unique position", "unique identity"],
+        "grammar": "Adjective. Pattern: unique TO a place or group (found only there): This bird is unique to Madagascar. It begins with a \"y\" sound, so use \"a\", not \"an\": a unique chance. Use almost / truly / quite unique rather than \"very unique\" in formal writing.",
+        "mistakes": "Do not say \"an unique idea\". Say \"a unique idea\". Avoid \"more unique\" and \"most unique\" in exams; say \"more unusual\" or \"truly unique\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "UNI means one: uniform (one form), unicycle (one wheel), unique (one of its kind).",
+        "formation": "Base adjective, from French unique, from Latin unicus (single), from unus (one).",
+        "affixes": ["uni-"],
+        "forms": []
+      },
+      {
+        "word": "uniquely",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that is special and not like anything else; in a way that belongs to only one person, place or thing.",
+        "bn": "অনন্যভাবে",
+        "ipa": "/juˈniːkli/",
+        "say": "yoo-NEEK-lee",
+        "ex": {
+          "everyday": "Her voice is uniquely beautiful.",
+          "professional": "With offices in both countries, we are uniquely placed to serve this market.",
+          "speaking": "I think my hometown is uniquely peaceful compared with the rest of the country.",
+          "writing": "Human beings are uniquely able to change their environment on a global scale."
+        },
+        "syn": ["exclusively", "distinctively", "especially"],
+        "ant": ["commonly", "typically"],
+        "col": ["uniquely placed", "uniquely qualified", "uniquely able", "uniquely suited", "uniquely human", "uniquely positioned"],
+        "grammar": "Adverb. Almost always before an adjective or past participle: uniquely qualified, uniquely human. Formal in tone.",
+        "mistakes": "Spelling: keep the e before -ly: uniquely, not \"uniquly\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "\"Uniquely qualified\" = nobody else has the same mix of skills.",
+        "formation": "unique (adjective) + -ly → uniquely (adverb).",
+        "affixes": ["uni-", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "uniqueness",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The quality of being the only one of its kind or very different from others.",
+        "bn": "অনন্যতা, স্বাতন্ত্র্য",
+        "ipa": "/juˈniːknəs/",
+        "say": "yoo-NEEK-nus",
+        "ex": {
+          "everyday": "The uniqueness of each handmade bowl is what makes it worth buying.",
+          "professional": "Our brand depends on the uniqueness of its design.",
+          "speaking": "What attracts me to old cities is the uniqueness of every street and building.",
+          "writing": "Globalization may threaten the uniqueness of local cultures as the same brands appear everywhere."
+        },
+        "syn": ["individuality", "distinctiveness", "originality"],
+        "ant": ["sameness", "uniformity"],
+        "col": ["the uniqueness of", "cultural uniqueness", "preserve the uniqueness", "a sense of uniqueness", "celebrate uniqueness"],
+        "grammar": "Uncountable noun. Pattern: the uniqueness OF something.",
+        "mistakes": "Do not write \"uniquity\" or \"uniquety\". The normal noun is \"uniqueness\", and it has no plural.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "unique + -ness: keep the whole word and add the ending.",
+        "formation": "unique (adjective) + -ness → uniqueness (noun).",
+        "affixes": ["uni-", "-ness"],
+        "forms": []
+      }
+    ]
+  }
+]

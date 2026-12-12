@@ -1,0 +1,655 @@
+[
+  {
+    "id": "complex",
+    "base": "complex",
+    "lists": ["awl", "oxford3000", "essential", "ielts", "science"],
+    "topics": ["science", "technology", "society"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Complex (adjective) describes something that has many connected parts and is hard to understand. Complexity is the noun: the state of being complex. Complex (noun) is a \"thing made of many parts\": a group of connected buildings, or a deep worry in a person's mind.",
+    "root": { "form": "com- + plectere → complexus", "origin": "Latin", "meaning": "woven or folded together" },
+    "usage": {
+      "basic": "The tax system has many parts and is hard to understand.",
+      "improved": "The tax system is complex.",
+      "target": "complex",
+      "why": "\"Complex\" holds both ideas — many connected parts and difficulty — in one word. It is the standard academic word for this.",
+      "avoid": "Do not use \"complex\" for something that is only hard, with no parts or layers. A heavy box is \"difficult to lift\", not \"complex to lift\"."
+    },
+    "related": [
+      { "word": "complicated", "note": "Very close. \"Complicated\" often suggests that something is confusing or annoying; \"complex\" is more neutral and more academic." },
+      { "word": "difficult", "note": "Hard to do or understand, for any reason. Something simple in structure can still be difficult." },
+      { "word": "intricate", "note": "Having many small, detailed parts, often in a beautiful way: an intricate design." }
+    ],
+    "lookalikes": [
+      { "word": "complexion", "note": "The natural color and look of the skin on your face. It has nothing to do with being complex." }
+    ],
+    "members": [
+      {
+        "word": "complex",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Made of many different parts that are connected, and therefore hard to understand or deal with.",
+        "bn": "জটিল",
+        "ipa": "/kɑːmˈpleks/",
+        "say": "kom-PLEKS",
+        "ex": {
+          "everyday": "The rules of this board game are too complex for young children.",
+          "professional": "This is a complex project that involves five different departments.",
+          "speaking": "I think the relationship between parents and teenagers is quite complex.",
+          "writing": "Poverty is a complex issue that cannot be solved by a single policy."
+        },
+        "syn": ["complicated", "intricate", "involved"],
+        "ant": ["simple", "straightforward"],
+        "col": ["a complex issue", "a complex system", "a complex process", "highly complex", "increasingly complex", "a complex problem"],
+        "grammar": "Adjective. Before a noun (a complex system) or after be (The issue is complex). Comparative: more complex. Intensifiers: highly / extremely / increasingly complex.",
+        "mistakes": "Say \"more complex\", not \"complexer\". In American English the adjective is often stressed on the second syllable (kom-PLEKS), but the noun is always KOM-pleks.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "COM (together) + PLEX (woven): think of many wires woven into one cable.",
+        "formation": "From Latin complexus: com- (together) + plectere (to weave).",
+        "affixes": [],
+        "forms": []
+      },
+      {
+        "word": "complexity",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The state of having many connected parts and being hard to understand; also, one of the details that make something complicated.",
+        "bn": "জটিলতা",
+        "ipa": "/kəmˈpleksəti/",
+        "say": "kum-PLEK-suh-tee",
+        "ex": {
+          "everyday": "I was surprised by the complexity of the visa application form.",
+          "professional": "The complexity of the supply chain makes delays hard to predict.",
+          "speaking": "What I love about chess is its complexity; every game is different.",
+          "writing": "The complexity of modern cities requires careful long-term planning."
+        },
+        "syn": ["complication", "intricacy", "difficulty"],
+        "ant": ["simplicity"],
+        "col": ["the complexity of the problem", "growing complexity", "add complexity", "reduce complexity", "level of complexity", "the complexities of life"],
+        "grammar": "Uncountable for the general quality (the complexity of the task). Countable in the plural for particular difficult details: the complexities of tax law.",
+        "mistakes": "The noun is \"complexity\", not \"complexness\". Do not confuse it with \"complication\", which is a new problem that makes a situation harder.",
+        "cefr": "C1",
+        "freq": "high",
+        "memory": "Learn the opposite pair together: simplicity ↔ complexity.",
+        "formation": "complex (adjective) + -ity → complexity (noun).",
+        "affixes": ["-ity"],
+        "forms": ["complexities"]
+      },
+      {
+        "word": "complex",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A group of buildings or connected parts that form one whole; also, a strong worry or fear that affects how a person behaves.",
+        "bn": "একাধিক ভবনের সমষ্টি (কমপ্লেক্স); মনের গভীরে থাকা হীনম্মন্যতা বা ভয়ের মতো মানসিক জটিলতা",
+        "ipa": "/ˈkɑːmpleks/",
+        "say": "KOM-pleks",
+        "ex": {
+          "everyday": "We live in a large apartment complex near the river.",
+          "professional": "The company is building a new office complex outside the city.",
+          "speaking": "There is a sports complex near my house where I go swimming every weekend.",
+          "writing": "Large shopping complexes can damage small local businesses."
+        },
+        "syn": ["development", "facility", "compound"],
+        "ant": [],
+        "col": ["apartment complex", "sports complex", "shopping complex", "industrial complex", "inferiority complex"],
+        "grammar": "Countable noun. It usually has a word before it that shows the type: a housing complex, a leisure complex. For feelings: have a complex ABOUT something.",
+        "mistakes": "The noun is always stressed on the first syllable: KOM-pleks. Do not say \"an inferior complex\". Say \"an inferiority complex\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A shopping complex is a COMPLEX thing: many shops woven together in one place.",
+        "formation": "Same form as the adjective; here it names a whole that is made of many parts. The stress moves to the first syllable.",
+        "affixes": [],
+        "forms": ["complexes"]
+      }
+    ]
+  },
+  {
+    "id": "concentrate",
+    "base": "concentrate",
+    "lists": ["awl", "oxford3000", "essential", "ielts", "science"],
+    "topics": ["education", "science", "urbanization"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Concentrate is the action: to give all your attention to one thing, or to bring things together in one place. Concentration is the noun: the ability to focus, or a large amount of something in one place. Concentrated describes something that is strong because a lot of it is packed closely together.",
+    "root": { "form": "con- + centrum", "origin": "Latin", "meaning": "to bring together to a center" },
+    "usage": {
+      "basic": "I can't think properly about my work when the TV is on.",
+      "improved": "I can't concentrate on my work when the TV is on.",
+      "target": "concentrate",
+      "why": "\"Concentrate on\" means to direct all your attention to one thing. It is more exact than \"think properly about\".",
+      "avoid": "Do not add a reflexive pronoun or the wrong preposition: \"I concentrate myself in my studies\" is wrong — say \"I concentrate on my studies\". For a short moment of attention, \"listen\" or \"pay attention\" is more natural."
+    },
+    "related": [
+      { "word": "focus", "note": "Almost the same: focus on = concentrate on. \"Focus\" is also a noun (the main focus), while \"concentrate\" needs \"concentration\"." },
+      { "word": "pay attention", "note": "To listen or watch carefully, often for a shorter time: Pay attention to the teacher." }
+    ],
+    "lookalikes": [
+      { "word": "contemplate", "note": "To think deeply about something for a long time. It sounds a little similar, but it is about deep thought, not about attention." }
+    ],
+    "members": [
+      {
+        "word": "concentrate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To give all your attention to one thing; also, to bring or come together in one place.",
+        "bn": "মনোযোগ দেওয়া, মনোনিবেশ করা; এক জায়গায় কেন্দ্রীভূত করা",
+        "ipa": "/ˈkɑːnsəntreɪt/",
+        "say": "KON-sun-trayt",
+        "ex": {
+          "everyday": "Please turn the music down; I'm trying to concentrate.",
+          "professional": "This quarter we will concentrate on improving customer support.",
+          "speaking": "I find it hard to concentrate in the afternoon, so I do my most important work in the morning.",
+          "writing": "Most jobs are concentrated in large cities, which encourages people to leave rural areas."
+        },
+        "syn": ["focus", "pay attention", "gather"],
+        "ant": ["disperse", "scatter"],
+        "col": ["concentrate on your work", "hard to concentrate", "concentrate fully", "concentrate your efforts", "be concentrated in", "concentrate the mind"],
+        "grammar": "Usually intransitive + ON: concentrate on something / on doing something. Transitive: concentrate your attention / efforts ON something. Passive for place: Industry is concentrated IN the north.",
+        "mistakes": "Do not say \"concentrate in my study\" or \"concentrate to my study\". Say \"concentrate on my studies\". Do not say \"concentrate myself\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "con-CENTR-ate has CENTER inside: put your mind at the center of one thing.",
+        "formation": "From Latin con- (together) + centrum (center) + -ate (verb ending).",
+        "affixes": ["-ate"],
+        "forms": ["concentrates", "concentrated", "concentrating"]
+      },
+      {
+        "word": "concentration",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The ability to give all your attention to one thing; also, a large amount of something in one place.",
+        "bn": "মনোযোগ, একাগ্রতা; ঘনত্ব বা কেন্দ্রীভবন",
+        "ipa": "/ˌkɑːnsənˈtreɪʃən/",
+        "say": "kon-sun-TRAY-shun",
+        "ex": {
+          "everyday": "The noise from the street broke my concentration.",
+          "professional": "This task requires a high level of concentration and accuracy.",
+          "speaking": "I lose my concentration easily if my phone is next to me.",
+          "writing": "The high concentration of factories in one area has seriously damaged the air quality."
+        },
+        "syn": ["focus", "attention", "density"],
+        "ant": ["distraction"],
+        "col": ["lose concentration", "powers of concentration", "lack of concentration", "require concentration", "a high concentration of", "concentration of wealth"],
+        "grammar": "Uncountable when it means attention (lose concentration). Countable when it means an amount in one place: a high concentration OF salt; concentrations of pollution.",
+        "mistakes": "Say \"lose concentration\", not \"lose my concentrate\". For attention there is no plural: do not say \"my concentrations\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "\"I lost my concentration\" — the center of your attention moved away.",
+        "formation": "concentrate (verb) + -ion → concentration. The final e is dropped.",
+        "affixes": ["-ion"],
+        "forms": ["concentrations"]
+      },
+      {
+        "word": "concentrated",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Made stronger because water has been removed, or because a lot of something is put into one place or one effort.",
+        "bn": "ঘন (তরল); নিবিড়, একাগ্র (প্রচেষ্টা)",
+        "ipa": "/ˈkɑːnsəntreɪtɪd/",
+        "say": "KON-sun-tray-tid",
+        "ex": {
+          "everyday": "This orange juice is concentrated, so you need to add water.",
+          "professional": "We made a concentrated effort to finish the audit before the deadline.",
+          "speaking": "I use a concentrated washing liquid because one small bottle lasts me for months.",
+          "writing": "A concentrated effort by governments and industry is needed to reduce carbon emissions."
+        },
+        "syn": ["strong", "undiluted", "intensive"],
+        "ant": ["diluted", "weak"],
+        "col": ["a concentrated effort", "concentrated juice", "highly concentrated", "in concentrated form", "a concentrated solution"],
+        "grammar": "Adjective, mostly before a noun (a concentrated effort, concentrated acid). It is not normally used for a person who is paying attention.",
+        "mistakes": "Do not say \"I was very concentrated in class\". Say \"I was concentrating in class\" or \"I was very focused in class\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Concentrated juice = all the taste pushed into a small bottle. A concentrated effort = all the energy pushed into one task.",
+        "formation": "concentrate (verb) + -ed → concentrated (past participle used as an adjective).",
+        "affixes": ["-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "consider",
+    "base": "consider",
+    "lists": ["oxford3000", "essential", "ielts", "business", "everyday"],
+    "topics": ["society", "government", "employment"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Consider is the action: to think carefully about something. Consideration is the careful thought, or a fact that you think about. Considerable and considerably are about size: large enough to be worth noticing. Considerate describes a person who thinks about other people's feelings; inconsiderate is the opposite. Reconsider means to think again about a decision.",
+    "root": { "form": "considerare", "origin": "Latin", "meaning": "to look at closely, to examine" },
+    "usage": {
+      "basic": "We should think carefully about all the options before we decide.",
+      "improved": "We should consider all the options before we decide.",
+      "target": "consider",
+      "why": "\"Consider\" already means \"think carefully about\", so the sentence becomes shorter and sounds more professional.",
+      "avoid": "Do not mix up the two adjectives: \"considerable\" means large (a considerable amount), while \"considerate\" means kind and thoughtful (a considerate neighbor). Also, \"consider\" is too heavy for tiny choices: say \"I'm thinking about having tea\", not \"I'm considering tea\"."
+    },
+    "related": [
+      { "word": "think about", "note": "The simple everyday phrase. Consider is more formal and suggests more careful thought." },
+      { "word": "regard", "note": "To think of someone or something in a certain way: She is regarded as an expert. Note: regard ... AS, but consider usually has no \"as\"." },
+      { "word": "significant", "note": "Large or important enough to notice. A close synonym of considerable." }
+    ],
+    "members": [
+      {
+        "word": "consider",
+        "pos": "verb",
+        "role": "base",
+        "def": "To think carefully about something, especially before making a decision; also, to have a particular opinion about someone or something.",
+        "bn": "বিবেচনা করা, ভেবে দেখা; মনে করা",
+        "ipa": "/kənˈsɪdər/",
+        "say": "kun-SID-er",
+        "ex": {
+          "everyday": "We are considering buying a second-hand car.",
+          "professional": "Please consider my application for the position of accountant.",
+          "speaking": "I consider myself a fairly organized person, although my desk doesn't always show it.",
+          "writing": "Before building new roads, governments should consider the impact on local communities."
+        },
+        "syn": ["think about", "contemplate", "weigh", "regard"],
+        "ant": ["ignore", "disregard"],
+        "col": ["consider the options", "carefully consider", "seriously consider", "consider the possibility", "consider doing something", "be widely considered"],
+        "grammar": "Transitive verb. Patterns: consider + noun; consider + -ing (consider moving); consider + how / whether / what clause; consider someone (to be) + adjective / noun (I consider her a friend). No preposition after it.",
+        "mistakes": "Do not say \"consider about the plan\". Say \"consider the plan\". Do not say \"consider to move\". Say \"consider moving\". Usually no \"as\": \"I consider him a friend\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "con-SIDE-r: look at every SIDE of a question before you decide.",
+        "formation": "Base verb, from Latin considerare (to look at closely).",
+        "affixes": [],
+        "forms": ["considers", "considered", "considering"]
+      },
+      {
+        "word": "consideration",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Careful thought about something; also, a fact that you think about when you make a decision.",
+        "bn": "বিবেচনা; বিবেচ্য বিষয়",
+        "ipa": "/kənˌsɪdəˈreɪʃən/",
+        "say": "kun-sid-uh-RAY-shun",
+        "ex": {
+          "everyday": "After some consideration, we decided to stay at home for the holidays.",
+          "professional": "Cost is an important consideration when choosing a supplier.",
+          "speaking": "When I chose my university, the main consideration was how far it was from my family.",
+          "writing": "Environmental factors must be taken into consideration when new industrial zones are planned."
+        },
+        "syn": ["thought", "reflection", "factor"],
+        "ant": ["disregard"],
+        "col": ["take into consideration", "careful consideration", "under consideration", "an important consideration", "give consideration to", "practical considerations"],
+        "grammar": "Uncountable when it means careful thought (after careful consideration). Countable when it means a factor (financial considerations). Fixed phrases: take something INTO consideration; be UNDER consideration; give consideration TO something.",
+        "mistakes": "Do not say \"take in consideration\" or \"take under consideration\". Say \"take into consideration\". But \"The plan is under consideration\" is correct.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Learn it as one block: TAKE – INTO – CONSIDERATION.",
+        "formation": "consider (verb) + -ation → consideration.",
+        "affixes": ["-ation"],
+        "forms": ["considerations"]
+      },
+      {
+        "word": "considerable",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Large enough in amount, size or importance to be noticed.",
+        "bn": "উল্লেখযোগ্য, বেশ বড় বা অনেকখানি",
+        "ipa": "/kənˈsɪdərəbəl/",
+        "say": "kun-SID-er-uh-bul",
+        "ex": {
+          "everyday": "Fixing the roof cost us a considerable amount of money.",
+          "professional": "The merger will bring considerable benefits to both companies.",
+          "speaking": "I spend a considerable amount of time commuting, almost three hours a day.",
+          "writing": "Tourism brings considerable income to developing countries, but it also creates environmental pressure."
+        },
+        "syn": ["significant", "substantial", "sizeable"],
+        "ant": ["insignificant", "minor", "negligible"],
+        "col": ["a considerable amount", "a considerable number", "considerable time", "considerable effort", "considerable progress", "a considerable difference"],
+        "grammar": "Adjective, mostly before a noun, and mostly with uncountable nouns or with amount / number / degree. It is not used with \"very\".",
+        "mistakes": "Do not confuse it with \"considerate\" (kind). Do not say \"He is a considerable person\". Say \"He is a considerate person\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "consider-ABLE: so big that it is worth considering — you are ABLE to notice it.",
+        "formation": "consider (verb) + -able → considerable (worth considering, and so: large).",
+        "affixes": ["-able"],
+        "forms": []
+      },
+      {
+        "word": "considerably",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "By a large amount; a lot.",
+        "bn": "উল্লেখযোগ্যভাবে, অনেকখানি",
+        "ipa": "/kənˈsɪdərəbli/",
+        "say": "kun-SID-er-uh-blee",
+        "ex": {
+          "everyday": "The weather is considerably cooler today than it was yesterday.",
+          "professional": "Our costs have risen considerably since last year.",
+          "speaking": "My English has improved considerably since I started speaking with my colleagues every day.",
+          "writing": "The number of people working from home has increased considerably in recent years."
+        },
+        "syn": ["significantly", "substantially", "greatly"],
+        "ant": ["slightly", "marginally"],
+        "col": ["increase considerably", "vary considerably", "improve considerably", "differ considerably", "considerably higher", "considerably more"],
+        "grammar": "Adverb of degree. After a verb of change (rise / fall / improve considerably) or before a comparative (considerably cheaper, considerably more expensive).",
+        "mistakes": "Before an adjective it needs a comparative. Do not say \"considerably cheap\". Say \"considerably cheaper\". Spelling: considerable → considerably (drop the e).",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Very useful for IELTS Writing Task 1: \"rose considerably\", \"fell considerably\".",
+        "formation": "considerable (adjective) + -ly → considerably. The final -le becomes -ly.",
+        "affixes": ["-ly"],
+        "forms": []
+      },
+      {
+        "word": "considerate",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Always thinking about what other people need or feel, and careful not to upset them.",
+        "bn": "অন্যের সুবিধা-অসুবিধার প্রতি খেয়াল রাখে এমন, বিবেচক",
+        "ipa": "/kənˈsɪdərət/",
+        "say": "kun-SID-er-ut",
+        "ex": {
+          "everyday": "It was very considerate of you to bring food for everyone.",
+          "professional": "Please be considerate of your colleagues and keep phone calls short in the open office.",
+          "speaking": "My roommate is really considerate; she always asks before she invites friends over.",
+          "writing": "Children who are taught to be considerate toward others tend to become responsible adults."
+        },
+        "syn": ["thoughtful", "kind", "caring"],
+        "ant": ["inconsiderate", "selfish", "thoughtless"],
+        "col": ["considerate of others", "kind and considerate", "a considerate neighbor", "considerate behavior", "it was considerate of you"],
+        "grammar": "Adjective for people and their actions. Patterns: considerate OF / TOWARD someone; It is considerate OF someone TO do something.",
+        "mistakes": "Do not confuse it with \"considerable\" (large). Do not say \"a considerate amount of money\". Say \"a considerable amount of money\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A consider-ATE person: before they ATE the last piece of cake, they considered whether you wanted it.",
+        "formation": "consider (verb) + -ate (adjective ending) → considerate: a person who considers others.",
+        "affixes": ["-ate"],
+        "forms": []
+      },
+      {
+        "word": "inconsiderate",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not thinking or caring about other people's needs or feelings.",
+        "bn": "অবিবেচক, অন্যের কথা ভাবে না এমন",
+        "ipa": "/ˌɪnkənˈsɪdərət/",
+        "say": "in-kun-SID-er-ut",
+        "ex": {
+          "everyday": "It is inconsiderate to play loud music late at night.",
+          "professional": "Arriving late to every meeting is inconsiderate to the rest of the team.",
+          "speaking": "I get annoyed by inconsiderate drivers who block the road while they chat with friends.",
+          "writing": "Inconsiderate behavior in public places, such as littering, lowers the quality of life for everyone."
+        },
+        "syn": ["thoughtless", "selfish", "rude"],
+        "ant": ["considerate", "thoughtful"],
+        "col": ["inconsiderate behavior", "an inconsiderate driver", "selfish and inconsiderate", "inconsiderate of others", "inconsiderate neighbors"],
+        "grammar": "Adjective. Patterns: inconsiderate OF / TO / TOWARD someone; It is inconsiderate (of someone) TO do something.",
+        "mistakes": "The prefix is in-, not un-: say \"inconsiderate\", not \"unconsiderate\". It is the opposite of considerate, not of considerable.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "IN (not) + considerate: this person did NOT consider you at all.",
+        "formation": "in- (not) + considerate → inconsiderate.",
+        "affixes": ["in-", "-ate"],
+        "forms": []
+      },
+      {
+        "word": "reconsider",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To think again about a decision or opinion, in order to decide if you should change it.",
+        "bn": "পুনর্বিবেচনা করা",
+        "ipa": "/ˌriːkənˈsɪdər/",
+        "say": "ree-kun-SID-er",
+        "ex": {
+          "everyday": "I hope you will reconsider and come to the wedding.",
+          "professional": "We ask the board to reconsider its decision to close the branch.",
+          "speaking": "I was going to quit my course, but my teacher persuaded me to reconsider.",
+          "writing": "Governments should reconsider policies that encourage the use of private cars."
+        },
+        "syn": ["rethink", "review", "re-examine"],
+        "ant": [],
+        "col": ["reconsider a decision", "reconsider your position", "urge someone to reconsider", "reconsider the plan", "seriously reconsider"],
+        "grammar": "Transitive or intransitive verb. reconsider + noun (reconsider the offer) or alone (Please reconsider). Also reconsider + whether / how clause.",
+        "mistakes": "No preposition: do not say \"reconsider about your decision\". Say \"reconsider your decision\". Do not add \"again\" — \"reconsider again\" repeats the meaning.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "RE = again (redo, rewrite). Re-consider = consider again.",
+        "formation": "re- (again) + consider → reconsider.",
+        "affixes": ["re-"],
+        "forms": ["reconsiders", "reconsidered", "reconsidering"]
+      }
+    ]
+  },
+  {
+    "id": "context",
+    "base": "context",
+    "lists": ["awl", "oxford3000", "ielts", "science"],
+    "topics": ["education", "culture", "society"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Context is the situation, or the surrounding words, that help you understand something. Contextual describes something connected with the context. To contextualize is to place something in its context so that it can be understood properly.",
+    "root": { "form": "con- + texere → contextus", "origin": "Latin", "meaning": "woven together" },
+    "usage": {
+      "basic": "You cannot understand this sentence unless you look at the other sentences around it.",
+      "improved": "You cannot understand this sentence without its context.",
+      "target": "context",
+      "why": "\"Context\" is the exact word for the surrounding words or situation that give something its meaning. It replaces a long explanation.",
+      "avoid": "Do not use \"context\" when you mean \"content\" (what is inside something). \"The context of the course is difficult\" is wrong if you mean what the course teaches — say \"the content of the course\"."
+    },
+    "related": [
+      { "word": "background", "note": "The events or facts that came before and explain a situation. Often very close to context: the historical background." },
+      { "word": "setting", "note": "The place and time in which something happens." },
+      { "word": "circumstances", "note": "The conditions and facts connected with a situation." }
+    ],
+    "lookalikes": [
+      { "word": "content", "note": "What is inside something, or the ideas in a text. Content = what it says; context = what surrounds it." },
+      { "word": "contest", "note": "A competition. Only one letter is different, so read carefully." }
+    ],
+    "members": [
+      {
+        "word": "context",
+        "pos": "noun",
+        "role": "base",
+        "def": "The situation in which something happens, or the words around a word or sentence, that help you understand its meaning.",
+        "bn": "প্রসঙ্গ, প্রেক্ষাপট",
+        "ipa": "/ˈkɑːntekst/",
+        "say": "KON-tekst",
+        "ex": {
+          "everyday": "I guessed the meaning of the word from the context.",
+          "professional": "These sales figures need to be seen in the context of the whole market.",
+          "speaking": "My comment sounded rude because it was taken out of context; I was actually joking.",
+          "writing": "Educational policies must be designed for the cultural context of each country."
+        },
+        "syn": ["background", "situation", "setting", "circumstances"],
+        "ant": [],
+        "col": ["in this context", "out of context", "in the context of", "historical context", "social context", "provide context"],
+        "grammar": "Countable or uncountable noun. Key phrases: IN context; OUT OF context; IN the context OF something; guess FROM (the) context.",
+        "mistakes": "Preposition: do not say \"on this context\" or \"at this context\". Say \"in this context\". Do not confuse it with \"content\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "con + TEXT: the TEXT that comes together WITH a word.",
+        "formation": "From Latin contextus: con- (together) + texere (to weave) — the same root as text and textile.",
+        "affixes": [],
+        "forms": ["contexts"]
+      },
+      {
+        "word": "contextual",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with or depending on the context.",
+        "bn": "প্রসঙ্গগত, প্রসঙ্গনির্ভর",
+        "ipa": "/kənˈtekstʃuəl/",
+        "say": "kun-TEKS-choo-ul",
+        "ex": {
+          "everyday": "The dictionary app gives contextual examples for each meaning of a word.",
+          "professional": "The dashboard offers contextual help that changes with the page you are viewing.",
+          "speaking": "I learn new vocabulary best through contextual clues in stories rather than through word lists.",
+          "writing": "Without contextual information, statistics about crime can easily be misunderstood."
+        },
+        "syn": ["situational", "background"],
+        "ant": [],
+        "col": ["contextual information", "contextual clues", "contextual factors", "contextual meaning", "contextual understanding"],
+        "grammar": "Academic adjective, used almost only before a noun: contextual factors, contextual clues.",
+        "mistakes": "It does not mean \"relevant\". Do not say \"Your point is not contextual\". Say \"Your point is not relevant\". The stress moves to the second syllable: kun-TEKS-choo-ul.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "Contextual clues = the hints you take from the context.",
+        "formation": "context (noun) + -ual → contextual (adjective).",
+        "affixes": ["-ual"],
+        "forms": []
+      },
+      {
+        "word": "contextualize",
+        "alt": ["contextualise"],
+        "pos": "verb",
+        "role": "derived",
+        "def": "To explain or study something together with the situation around it, so that it is understood correctly.",
+        "bn": "প্রসঙ্গের মধ্যে রেখে ব্যাখ্যা করা, প্রেক্ষাপটে স্থাপন করা",
+        "ipa": "/kənˈtekstʃuəlaɪz/",
+        "say": "kun-TEKS-choo-uh-lyze",
+        "ex": {
+          "everyday": "The guide contextualized each painting by telling us about the artist's life.",
+          "professional": "The report should contextualize these numbers by comparing them with last year's results.",
+          "speaking": "Good teachers contextualize grammar, so I remember rules from real conversations rather than from tables.",
+          "writing": "Historians must contextualize past events instead of judging them only by modern values."
+        },
+        "syn": ["frame", "situate"],
+        "ant": [],
+        "col": ["contextualize the data", "contextualize the findings", "contextualize a problem", "help to contextualize", "properly contextualize"],
+        "grammar": "Transitive verb, used mainly in academic writing: contextualize + noun. Often passive: The findings are contextualized in chapter two.",
+        "mistakes": "It is very formal. In conversation say \"put it in context\" or \"give some background\". British spelling is \"contextualise\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "contextual + -ize (make): to contextualize is to give something its context.",
+        "formation": "contextual (adjective) + -ize → contextualize (verb).",
+        "affixes": ["-ual", "-ize"],
+        "forms": ["contextualizes", "contextualized", "contextualizing"]
+      }
+    ]
+  },
+  {
+    "id": "correspond",
+    "base": "correspond",
+    "lists": ["awl", "oxford5000", "ielts", "business"],
+    "topics": ["science", "economy"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Correspond is the action: to match or be equal to something, or to exchange letters or emails. Correspondence is the noun for both ideas: written communication, and a match between two things. A correspondent is a person who writes letters, or a journalist who reports from a particular place. Corresponding describes something that matches or is connected with what you have just mentioned.",
+    "root": { "form": "cor- (com-) + respondere", "origin": "Latin", "meaning": "to answer each other" },
+    "usage": {
+      "basic": "The numbers in the report are not the same as the numbers in the bank statement.",
+      "improved": "The numbers in the report do not correspond to the numbers in the bank statement.",
+      "target": "correspond",
+      "why": "\"Correspond to\" means two things match each other point by point. It is the precise word when you compare figures, descriptions or facts.",
+      "avoid": "Do not use \"correspond with someone\" for everyday chatting or texting; it sounds old-fashioned and formal. Say \"I text my friends\" or \"I keep in touch with my friends\"."
+    },
+    "related": [
+      { "word": "match", "note": "The simple word: The two numbers match." },
+      { "word": "coincide", "note": "To happen at the same time, or to be the same by chance." },
+      { "word": "communicate", "note": "The general word for exchanging information. Correspond is only for writing." }
+    ],
+    "lookalikes": [
+      { "word": "respond", "note": "To answer or react. \"Correspond\" has \"respond\" inside it, but it does not simply mean \"answer\"." }
+    ],
+    "members": [
+      {
+        "word": "correspond",
+        "pos": "verb",
+        "role": "base",
+        "def": "To match or be the same as something; also, to write letters or emails to someone and receive replies.",
+        "bn": "মিলে যাওয়া, সামঞ্জস্যপূর্ণ হওয়া; পত্রালাপ করা",
+        "ipa": "/ˌkɔːrəˈspɑːnd/",
+        "say": "kor-uh-SPOND",
+        "ex": {
+          "everyday": "The address on the parcel does not correspond to the one on my receipt.",
+          "professional": "Each code in the list corresponds to a different product.",
+          "speaking": "When I was a teenager, I corresponded with a pen friend in Japan for about three years.",
+          "writing": "A rise in income does not always correspond to a rise in happiness."
+        },
+        "syn": ["match", "agree", "tally"],
+        "ant": ["differ", "conflict"],
+        "col": ["correspond to something", "correspond with someone", "correspond closely", "correspond exactly", "correspond roughly"],
+        "grammar": "Intransitive verb. correspond TO / WITH something = match (\"to\" is more common for \"be equal to\"). correspond WITH someone = exchange letters. It never takes a direct object.",
+        "mistakes": "Do not say \"The results correspond the theory\". Say \"The results correspond to the theory\". Spelling: double r — correspond.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "cor-RESPOND: two things \"respond\" to each other — each one answers the other, so they match.",
+        "formation": "From Latin cor- (together) + respondere (to answer).",
+        "affixes": [],
+        "forms": ["corresponds", "corresponded", "corresponding"]
+      },
+      {
+        "word": "correspondence",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The letters and emails that people send and receive; also, a connection or match between two things.",
+        "bn": "চিঠিপত্র, পত্রালাপ; মিল, সামঞ্জস্য",
+        "ipa": "/ˌkɔːrəˈspɑːndəns/",
+        "say": "kor-uh-SPON-duns",
+        "ex": {
+          "everyday": "I keep all my correspondence with the landlord in one folder.",
+          "professional": "Please send all correspondence to our head office.",
+          "speaking": "Most of my correspondence is by email now; I can't remember when I last wrote a real letter.",
+          "writing": "There is a close correspondence between the level of education and average income."
+        },
+        "syn": ["letters", "mail", "communication"],
+        "ant": [],
+        "col": ["business correspondence", "email correspondence", "handle correspondence", "enter into correspondence", "a close correspondence between"],
+        "grammar": "Usually uncountable when it means letters and emails (a lot of correspondence). Patterns: correspondence WITH someone; a correspondence BETWEEN two things.",
+        "mistakes": "Spelling ends in -ence, not -ance. Do not say \"a correspondence\" for one letter. Say \"a letter\" or \"an email\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Office folders are labeled \"Correspondence\": all the letters going in and out.",
+        "formation": "correspond (verb) + -ence → correspondence (noun).",
+        "affixes": ["-ence"],
+        "forms": ["correspondences"]
+      },
+      {
+        "word": "correspondent",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A journalist who reports news from a particular place or on a particular subject; also, a person who writes letters to someone.",
+        "bn": "সংবাদদাতা, প্রতিনিধি (সাংবাদিক); পত্রলেখক",
+        "ipa": "/ˌkɔːrəˈspɑːndənt/",
+        "say": "kor-uh-SPON-dunt",
+        "ex": {
+          "everyday": "The TV correspondent was reporting live from the flooded area.",
+          "professional": "Our business correspondent will explain what the new budget means for small firms.",
+          "speaking": "As a child I wanted to be a foreign correspondent because I loved the idea of traveling and telling stories.",
+          "writing": "War correspondents play a vital role in informing the public about distant conflicts."
+        },
+        "syn": ["reporter", "journalist"],
+        "ant": [],
+        "col": ["foreign correspondent", "war correspondent", "political correspondent", "special correspondent", "news correspondent"],
+        "grammar": "Countable noun for a person. It usually has a word before it that shows the subject or place: a sports correspondent, our Asia correspondent.",
+        "mistakes": "Do not confuse correspondent (a person, -ent) with correspondence (letters, -ence). They sound almost the same.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "-ent is often a person: student, resident, correspondent — the person who \"writes back\" from far away.",
+        "formation": "correspond (verb) + -ent (a person who does something) → correspondent.",
+        "affixes": ["-ent"],
+        "forms": ["correspondents"]
+      },
+      {
+        "word": "corresponding",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Matching or connected with something that you have just mentioned.",
+        "bn": "সংশ্লিষ্ট, অনুরূপ",
+        "ipa": "/ˌkɔːrəˈspɑːndɪŋ/",
+        "say": "kor-uh-SPON-ding",
+        "ex": {
+          "everyday": "Match each picture with the corresponding word.",
+          "professional": "Profits rose by 8% compared with the corresponding period last year.",
+          "speaking": "Prices have gone up a lot in my city, but there hasn't been a corresponding increase in salaries.",
+          "writing": "An increase in car ownership usually leads to a corresponding rise in air pollution."
+        },
+        "syn": ["matching", "equivalent", "related"],
+        "ant": ["unrelated"],
+        "col": ["corresponding period", "corresponding increase", "corresponding rise", "corresponding change", "corresponding number"],
+        "grammar": "Adjective, used only before a noun. Very common in the pattern: a rise in X and a corresponding rise / fall in Y. The adverb is correspondingly (Costs fell, and prices were correspondingly lower).",
+        "mistakes": "It is not used after be. Do not say \"The increase was corresponding\". Say \"There was a corresponding increase\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "A useful Writing Task 1 pair: \"a rise in A and a CORRESPONDING rise in B\".",
+        "formation": "correspond (verb) + -ing → corresponding (present participle used as an adjective).",
+        "affixes": ["-ing"],
+        "forms": []
+      }
+    ]
+  }
+]

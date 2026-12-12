@@ -1,0 +1,976 @@
+[
+ {
+  "id": "deliver",
+  "base": "deliver",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "ielts",
+   "everyday",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "transportation",
+   "employment"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Deliver is the action: to take something to a person or place, to give a speech, or to produce a promised result. Delivery is the noun for all of these acts.",
+  "root": {
+   "form": "de- + liberare",
+   "origin": "Latin",
+   "meaning": "to set free, to hand over"
+  },
+  "usage": {
+   "basic": "The new government did not do what it had promised.",
+   "improved": "The new government failed to deliver on its promises.",
+   "target": "deliver",
+   "why": "\"Deliver on a promise\" means to actually produce the result that was promised. It is a strong, natural phrase in business and politics.",
+   "avoid": "Do not use \"deliver\" for handing something to a person next to you. \"Please deliver me the salt\" is wrong — say \"Please pass me the salt\". Deliver means to carry something to a place."
+  },
+  "related": [
+   {
+    "word": "supply",
+    "note": "To provide something that is needed, often regularly (supply water to a city)."
+   },
+   {
+    "word": "distribute",
+    "note": "To give things out to many people or places."
+   },
+   {
+    "word": "ship",
+    "note": "To send goods to a customer. The company ships the order; the driver delivers it."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "deliberate",
+    "note": "Means done on purpose (a deliberate mistake). Same first letters, different word."
+   }
+  ],
+  "members": [
+   {
+    "word": "deliver",
+    "pos": "verb",
+    "role": "base",
+    "def": "To take goods, letters or food to a person or place; to give a speech; to produce a result that was promised.",
+    "bn": "পৌঁছে দেওয়া; (বক্তৃতা) দেওয়া; কথা রাখা",
+    "ipa": "/dɪˈlɪvər/",
+    "say": "dih-LIV-er",
+    "ex": {
+     "everyday": "The restaurant delivers pizza until midnight.",
+     "professional": "We deliver all orders within two working days.",
+     "speaking": "I once delivered a short speech at my cousin's wedding, and I was really nervous.",
+     "writing": "Politicians often fail to deliver on the promises they make before elections."
+    },
+    "syn": [
+     "bring",
+     "supply",
+     "distribute",
+     "hand over"
+    ],
+    "ant": [
+     "collect",
+     "pick up"
+    ],
+    "col": [
+     "deliver goods",
+     "deliver a speech",
+     "deliver a service",
+     "deliver results",
+     "deliver on a promise",
+     "deliver a message"
+    ],
+    "grammar": "deliver something TO a person or place; deliver ON a promise; deliver a speech / lecture / presentation.",
+    "mistakes": "Do not say \"They delivered me the package\". Say \"They delivered the package to me\". Do not say \"give delivery\"; use the verb: \"They delivered it yesterday\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "A good company deLIVers what it promises: the parcel, the speech and the results.",
+    "formation": "Base verb, from Old French delivrer (to set free, to hand over).",
+    "affixes": [],
+    "forms": [
+     "delivers",
+     "delivered",
+     "delivering"
+    ]
+   },
+   {
+    "word": "delivery",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of taking goods, letters or food to a person or place; the way someone gives a speech; the birth of a baby.",
+    "bn": "সরবরাহ; বিলি; পৌঁছে দেওয়ার কাজ",
+    "ipa": "/dɪˈlɪvəri/",
+    "say": "dih-LIV-uh-ree",
+    "ex": {
+     "everyday": "The delivery of my new sofa was delayed by a week.",
+     "professional": "We offer free delivery on orders over fifty dollars.",
+     "speaking": "I order groceries online because home delivery saves me a lot of time.",
+     "writing": "Technology has greatly improved the delivery of health services in rural areas."
+    },
+    "syn": [
+     "distribution",
+     "shipment",
+     "supply"
+    ],
+    "ant": [],
+    "col": [
+     "home delivery",
+     "free delivery",
+     "delivery date",
+     "next-day delivery",
+     "service delivery",
+     "take delivery of"
+    ],
+    "grammar": "Countable or uncountable. the delivery OF something TO someone; pay ON delivery. Plural: deliveries.",
+    "mistakes": "Say \"home delivery\", not \"house delivery\". Say \"make a delivery\", not \"give a delivery\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "deliver + y. The stress stays on LIV: dih-LIV-uh-ree.",
+    "formation": "deliver (verb) + -y → delivery (noun).",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "deliveries"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "depart",
+  "base": "depart",
+  "lists": [
+   "essential",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "transportation",
+   "globalization"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Depart is the formal verb for leaving a place, especially at the start of a trip. Departure is the noun: the act or the time of leaving.",
+  "root": {
+   "form": "de- + partir",
+   "origin": "Old French, from Latin",
+   "meaning": "to part from, to separate"
+  },
+  "usage": {
+   "basic": "The train to Sylhet leaves from platform 3 at 7:40.",
+   "improved": "The train to Sylhet departs from platform 3 at 7:40.",
+   "target": "departs",
+   "why": "\"Depart\" is the word used in timetables, announcements and travel documents, so it sounds exact and official.",
+   "avoid": "It is too formal for normal conversation. \"I departed my house at eight\" sounds like a police report — say \"I left home at eight\"."
+  },
+  "related": [
+   {
+    "word": "leave",
+    "note": "The everyday word for going away from a place or person."
+   },
+   {
+    "word": "set off",
+    "note": "An informal phrasal verb meaning to begin a trip (We set off at dawn)."
+   },
+   {
+    "word": "take off",
+    "note": "Used for planes when they leave the ground."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "department",
+    "note": "One section of a company, university, store or government (the sales department). It has nothing to do with leaving."
+   },
+   {
+    "word": "deport",
+    "note": "To force a foreign person to leave a country by law. One vowel different, and a much stronger meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "depart",
+    "pos": "verb",
+    "role": "base",
+    "def": "To leave a place, especially to start a trip (formal).",
+    "bn": "রওনা হওয়া; ছেড়ে যাওয়া; প্রস্থান করা",
+    "ipa": "/dɪˈpɑrt/",
+    "say": "dih-PART",
+    "ex": {
+     "everyday": "Our flight departs at six in the morning, so we need to wake up early.",
+     "professional": "The delegation will depart for Singapore on Monday.",
+     "speaking": "The bus departed ten minutes early, so I missed it and had to wait an hour.",
+     "writing": "When trains depart on time, more commuters are willing to leave their cars at home."
+    },
+    "syn": [
+     "leave",
+     "set off",
+     "go",
+     "take off"
+    ],
+    "ant": [
+     "arrive"
+    ],
+    "col": [
+     "depart from",
+     "depart for",
+     "depart at",
+     "depart on time",
+     "be due to depart",
+     "depart from the plan"
+    ],
+    "grammar": "Usually no direct object: depart FROM a place, depart FOR a destination, depart AT a time. \"Depart from\" a plan or tradition = do something different from it.",
+    "mistakes": "Do not say \"depart to London\". Say \"depart for London\". In conversation, \"leave\" is the natural word.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "To dePART is to PART from a place — you and the place separate.",
+    "formation": "de- (away) + part → depart.",
+    "affixes": [
+     "de-"
+    ],
+    "forms": [
+     "departs",
+     "departed",
+     "departing"
+    ]
+   },
+   {
+    "word": "departure",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of leaving a place, especially to start a trip; a plane, train or bus that leaves at a particular time.",
+    "bn": "প্রস্থান; রওনা; ছাড়ার সময়",
+    "ipa": "/dɪˈpɑrtʃər/",
+    "say": "dih-PAR-cher",
+    "ex": {
+     "everyday": "Please arrive at the airport two hours before departure.",
+     "professional": "His sudden departure from the company surprised everyone.",
+     "speaking": "On the day of my departure for university, my whole family came to the station.",
+     "writing": "The departure of skilled workers to richer countries harms developing economies."
+    },
+    "syn": [
+     "leaving",
+     "exit",
+     "going"
+    ],
+    "ant": [
+     "arrival"
+    ],
+    "col": [
+     "departure time",
+     "departure date",
+     "departure lounge",
+     "before departure",
+     "departure from",
+     "a departure from tradition"
+    ],
+    "grammar": "Countable or uncountable. departure FROM a place, departure FOR a destination. \"A departure from\" something = a change from what is usual.",
+    "mistakes": "Do not confuse departure (leaving) with department (a section of an organization). Say \"my departure for Canada\", not \"my departure to Canada\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Airport screens: DEPARTURES = planes going out, ARRIVALS = planes coming in.",
+    "formation": "depart (verb) + -ure → departure (noun).",
+    "affixes": [
+     "de-",
+     "-ure"
+    ],
+    "forms": [
+     "departures"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "disturb",
+  "base": "disturb",
+  "lists": [
+   "essential",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "society",
+   "environment",
+   "healthcare"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Disturb is the action: to interrupt someone, to break the calm of something, or to make someone worried. A disturbance is the thing that interrupts the calm. Disturbing describes something that makes you worried or upset; disturbed describes the person who feels that way.",
+  "root": {
+   "form": "dis- + turbare",
+   "origin": "Latin",
+   "meaning": "to throw into disorder (turba = a noisy crowd)"
+  },
+  "usage": {
+   "basic": "The noise from the building site makes life difficult for the people who live nearby.",
+   "improved": "The noise from the building site disturbs local residents.",
+   "target": "disturbs",
+   "why": "\"Disturb\" says in one word that the noise breaks people's peace and rest. The sentence becomes short and exact.",
+   "avoid": "Do not use \"disturb\" for machines or connections that work badly. \"My internet is disturbing\" is wrong — say \"My internet is not working properly\". Disturb means to interrupt a person or to break the calm of something."
+  },
+  "related": [
+   {
+    "word": "interrupt",
+    "note": "To stop someone in the middle of speaking or doing something."
+   },
+   {
+    "word": "bother",
+    "note": "The everyday word for annoying or troubling someone (Sorry to bother you)."
+   },
+   {
+    "word": "disrupt",
+    "note": "To stop a system, event or process from continuing normally (The strike disrupted train services)."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "distribute",
+    "note": "To give things out to many people. Starts the same way but has a different meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "disturb",
+    "pos": "verb",
+    "role": "base",
+    "def": "To interrupt someone who is busy, resting or sleeping; to break the calm of something; to make someone worried.",
+    "bn": "বিরক্ত করা; ব্যাঘাত ঘটানো; বিচলিত করা",
+    "ipa": "/dɪˈstɜrb/",
+    "say": "dih-STURB",
+    "ex": {
+     "everyday": "Please don't disturb me while I'm studying.",
+     "professional": "I'm sorry to disturb you, but there is an urgent call from the client.",
+     "speaking": "The traffic noise outside my window often disturbs my sleep.",
+     "writing": "Large crowds of tourists can disturb wildlife and damage natural habitats."
+    },
+    "syn": [
+     "interrupt",
+     "bother",
+     "trouble",
+     "upset"
+    ],
+    "ant": [
+     "calm",
+     "settle"
+    ],
+    "col": [
+     "disturb someone's sleep",
+     "sorry to disturb you",
+     "do not disturb",
+     "disturb the peace",
+     "disturb wildlife",
+     "disturb the balance"
+    ],
+    "grammar": "Transitive verb with no preposition: disturb someone / something. Polite formula: \"Sorry to disturb you, but ...\"",
+    "mistakes": "Disturb is a verb, not a noun. \"Don't give me disturb\" and \"Sorry for the disturb\" are wrong — say \"Don't disturb me\" and \"Sorry to disturb you\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "The hotel door sign says \"DO NOT DISTURB\": do not break my peace.",
+    "formation": "Base verb, from Latin disturbare (to throw into disorder).",
+    "affixes": [
+     "dis-"
+    ],
+    "forms": [
+     "disturbs",
+     "disturbed",
+     "disturbing"
+    ]
+   },
+   {
+    "word": "disturbance",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Something that interrupts the calm or normal state of things; noisy or violent behavior in a public place.",
+    "bn": "ব্যাঘাত; বিঘ্ন; গোলযোগ",
+    "ipa": "/dɪˈstɜrbəns/",
+    "say": "dih-STUR-buns",
+    "ex": {
+     "everyday": "I need a quiet room where I can study without any disturbance.",
+     "professional": "We apologize for any disturbance caused by the building work.",
+     "speaking": "The main disturbance in my neighborhood is the noise from late-night traffic.",
+     "writing": "Sleep disturbance caused by too much screen time is increasingly common among teenagers."
+    },
+    "syn": [
+     "disruption",
+     "interruption",
+     "trouble"
+    ],
+    "ant": [
+     "calm",
+     "peace",
+     "order"
+    ],
+    "col": [
+     "cause a disturbance",
+     "sleep disturbance",
+     "without disturbance",
+     "a disturbance to",
+     "public disturbance",
+     "minor disturbance"
+    ],
+    "grammar": "Countable or uncountable. Verbs: cause / create a disturbance. Pattern: a disturbance TO something.",
+    "mistakes": "There is no word \"disturbation\". Say \"cause a disturbance\", not \"make a disturbance\" or \"do a disturbance\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ance makes the noun: disturb → disturbance, like perform → performance.",
+    "formation": "disturb (verb) + -ance → disturbance (noun).",
+    "affixes": [
+     "dis-",
+     "-ance"
+    ],
+    "forms": [
+     "disturbances"
+    ]
+   },
+   {
+    "word": "disturbing",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Making you feel worried, shocked or upset.",
+    "bn": "উদ্বেগজনক; পীড়াদায়ক; মন খারাপ করা",
+    "ipa": "/dɪˈstɜrbɪŋ/",
+    "say": "dih-STUR-bing",
+    "ex": {
+     "everyday": "I had to turn off the news because the pictures were too disturbing.",
+     "professional": "The report reveals a disturbing rise in workplace accidents.",
+     "speaking": "I watched a documentary about plastic in the ocean, and I found it really disturbing.",
+     "writing": "There has been a disturbing increase in online bullying among school children."
+    },
+    "syn": [
+     "worrying",
+     "upsetting",
+     "troubling",
+     "alarming"
+    ],
+    "ant": [
+     "reassuring",
+     "comforting"
+    ],
+    "col": [
+     "deeply disturbing",
+     "disturbing news",
+     "disturbing trend",
+     "disturbing images",
+     "a disturbing increase",
+     "find something disturbing"
+    ],
+    "grammar": "-ing adjective: it describes the thing that causes the feeling. Patterns: find something disturbing; It is disturbing THAT + clause. As a verb form it is different: \"You are disturbing me\" = you are interrupting me.",
+    "mistakes": "Use -ing for the thing and -ed for the person: \"The news was disturbing\" but \"I was disturbed by the news\" — not \"I was disturbing by the news\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ING is the cause, -ED is the feeling: a disturbING film leaves you disturbED.",
+    "formation": "disturb (verb) + -ing → disturbing (adjective).",
+    "affixes": [
+     "dis-",
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "disturbed",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very worried or upset by something; also, having serious emotional problems.",
+    "bn": "বিচলিত; উদ্বিগ্ন; মানসিকভাবে অস্থির",
+    "ipa": "/dɪˈstɜrbd/",
+    "say": "dih-STURBD",
+    "ex": {
+     "everyday": "She was disturbed to hear that her friend had lost his job.",
+     "professional": "Managers were disturbed by the results of the staff survey.",
+     "speaking": "I was deeply disturbed when I saw how much food the restaurant threw away.",
+     "writing": "Many parents are disturbed by the amount of violence in video games."
+    },
+    "syn": [
+     "upset",
+     "worried",
+     "troubled",
+     "concerned"
+    ],
+    "ant": [
+     "calm",
+     "relaxed"
+    ],
+    "col": [
+     "deeply disturbed",
+     "disturbed by",
+     "disturbed to hear",
+     "disturbed sleep",
+     "emotionally disturbed"
+    ],
+    "grammar": "-ed adjective: it describes the person who has the feeling. disturbed BY / AT something; disturbed TO hear / see / learn; disturbed THAT + clause. \"Disturbed sleep\" = sleep that was interrupted.",
+    "mistakes": "\"I am disturbed\" does not mean \"I am busy\" or \"I am annoyed\". It means you are seriously worried or upset. For small things say \"I am annoyed\" or \"Someone keeps interrupting me\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Still water is calm; throw a stone and the water is disturbED. A worried mind is the same.",
+    "formation": "disturb (verb) + -ed → disturbed (adjective).",
+    "affixes": [
+     "dis-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "divide",
+  "base": "divide",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "society",
+   "government",
+   "economy",
+   "education"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Divide (verb) means to separate into parts or to make people disagree. Division is the act of dividing, a part of an organization, or a disagreement. A divide (noun) is a serious gap between two groups. Divided describes people who disagree; divisive describes the thing that makes them disagree.",
+  "root": {
+   "form": "dividere",
+   "origin": "Latin",
+   "meaning": "to force apart, to separate"
+  },
+  "usage": {
+   "basic": "The difference between rich people and poor people is getting bigger.",
+   "improved": "The divide between rich and poor is growing.",
+   "target": "divide",
+   "why": "As a noun, \"divide\" means a serious gap that keeps two groups apart. It is a strong essay word: the digital divide, the urban-rural divide.",
+   "avoid": "Do not use \"divide\" when you mean \"share\". \"I divided my lunch with my friend\" sounds odd — say \"I shared my lunch with my friend\". Divide is about cutting into parts; share is about giving."
+  },
+  "related": [
+   {
+    "word": "separate",
+    "note": "To move things or people apart. Divide = cut one whole into parts; separate = put things apart from each other."
+   },
+   {
+    "word": "split",
+    "note": "A more informal word for divide (split the bill)."
+   },
+   {
+    "word": "share",
+    "note": "To give a part of something to others, or to use it together."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "individual",
+    "note": "A single person, or relating to one person. It comes from \"not able to be divided\", but today it is a separate family."
+   },
+   {
+    "word": "dividend",
+    "note": "A share of a company's profit that is paid to its owners. A finance word, not a general family member."
+   }
+  ],
+  "members": [
+   {
+    "word": "divide",
+    "pos": "verb",
+    "role": "base",
+    "def": "To separate something into parts or groups; to find how many times one number goes into another; to make people disagree.",
+    "bn": "ভাগ করা; বিভক্ত করা",
+    "ipa": "/dɪˈvaɪd/",
+    "say": "dih-VYDE",
+    "ex": {
+     "everyday": "Let's divide the pizza into eight slices.",
+     "professional": "The manager divided the work equally among the team members.",
+     "speaking": "I usually divide my study time between reading and listening practice.",
+     "writing": "The question of immigration continues to divide public opinion."
+    },
+    "syn": [
+     "split",
+     "separate",
+     "share out",
+     "break up"
+    ],
+    "ant": [
+     "combine",
+     "join",
+     "unite",
+     "multiply"
+    ],
+    "col": [
+     "divide into",
+     "divide between",
+     "divide among",
+     "divide by",
+     "divide equally",
+     "divide opinion"
+    ],
+    "grammar": "divide something INTO parts; divide something BETWEEN / AMONG people; divide 20 BY 4; divide your time BETWEEN two things.",
+    "mistakes": "Say \"divide INTO two parts\", not \"divide in two parts\" or \"divide to two parts\". In math: \"divide 10 BY 2\", not \"divide 10 with 2\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "diVIDE makes a wide gap: you cut one thing and the parts move apart.",
+    "formation": "Base verb, from Latin dividere (to separate).",
+    "affixes": [],
+    "forms": [
+     "divides",
+     "divided",
+     "dividing"
+    ]
+   },
+   {
+    "word": "division",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of separating something into parts; a large section of an organization or country; a disagreement between groups; the math process of dividing numbers.",
+    "bn": "বিভাজন; ভাগ; বিভাগ",
+    "ipa": "/dɪˈvɪʒən/",
+    "say": "dih-VIZH-un",
+    "ex": {
+     "everyday": "My son is learning multiplication and division at school.",
+     "professional": "She was promoted to head of the sales division.",
+     "speaking": "In my home there is a clear division of housework: I cook and my brother cleans.",
+     "writing": "A fair division of resources between urban and rural areas is essential for balanced development."
+    },
+    "syn": [
+     "separation",
+     "split",
+     "section",
+     "branch"
+    ],
+    "ant": [
+     "unity",
+     "multiplication"
+    ],
+    "col": [
+     "division of labor",
+     "a fair division of",
+     "sales division",
+     "division between",
+     "deep divisions",
+     "division into"
+    ],
+    "grammar": "Uncountable for the act (the division OF something INTO parts). Countable for a section of an organization and for disagreements (deep divisions within the party).",
+    "mistakes": "Division is the noun, not the verb. \"We need to division the work\" is wrong — say \"We need to divide the work\". Spelling: division, not \"divition\" or \"devision\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "The d in diviDe becomes s in diviSion, with the soft \"zh\" sound of television: dih-VIZH-un.",
+    "formation": "divide (verb) → divis- + -ion → division (noun). The d changes to s.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "divisions"
+    ]
+   },
+   {
+    "word": "divide",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A serious difference between two groups of people that keeps them apart.",
+    "bn": "ব্যবধান; বিভেদ; ফারাক",
+    "ipa": "/dɪˈvaɪd/",
+    "say": "dih-VYDE",
+    "ex": {
+     "everyday": "There is a real divide between the older and younger people in my family when it comes to technology.",
+     "professional": "The company is working to close the divide between managers and factory staff.",
+     "speaking": "In my country, I can see a growing divide between people in cities and people in villages.",
+     "writing": "Governments must invest in rural internet access to bridge the digital divide."
+    },
+    "syn": [
+     "gap",
+     "split",
+     "separation"
+    ],
+    "ant": [
+     "unity"
+    ],
+    "col": [
+     "the digital divide",
+     "the divide between rich and poor",
+     "bridge the divide",
+     "a growing divide",
+     "cultural divide",
+     "the urban-rural divide"
+    ],
+    "grammar": "Countable noun, usually singular. Pattern: the divide BETWEEN A and B. Common verbs: bridge / close / widen / deepen the divide.",
+    "mistakes": "It is not used for a small physical space. \"There is a divide between the two tables\" is wrong — say \"a gap\" or \"a space\". The fixed phrase is \"the digital divide\", not \"the digital division\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "You BRIDGE a divide, the same way a bridge connects two sides of a river.",
+    "formation": "The verb divide used as a noun, with no change in form.",
+    "affixes": [],
+    "forms": [
+     "divides"
+    ]
+   },
+   {
+    "word": "divided",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Split by disagreement; not united.",
+    "bn": "বিভক্ত; দ্বিধাবিভক্ত",
+    "ipa": "/dɪˈvaɪdɪd/",
+    "say": "dih-VY-did",
+    "ex": {
+     "everyday": "My family is divided about where to go for the holiday.",
+     "professional": "The board is divided on whether to open a second branch.",
+     "speaking": "My friends are divided on this question: half prefer city life and half prefer the countryside.",
+     "writing": "Experts remain divided over whether nuclear power is a safe source of energy."
+    },
+    "syn": [
+     "split",
+     "in disagreement"
+    ],
+    "ant": [
+     "united",
+     "agreed"
+    ],
+    "col": [
+     "deeply divided",
+     "divided over",
+     "divided on",
+     "opinion is divided",
+     "a divided society",
+     "remain divided"
+    ],
+    "grammar": "Adjective. divided ON / OVER / ABOUT an issue. Fixed phrase: \"Opinion is divided.\" Before a noun: a divided country.",
+    "mistakes": "Use the -ed form for the state: \"People are divided on this issue\", not \"People are dividing on this issue\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "\"Opinion is divided on this issue\" is a ready-made opening for a discussion essay.",
+    "formation": "divide (verb) + -ed → divided (adjective).",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "divisive",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Causing strong disagreement between people.",
+    "bn": "বিভেদ সৃষ্টিকারী; বিভাজন তৈরি করে এমন",
+    "ipa": "/dɪˈvaɪsɪv/",
+    "say": "dih-VY-siv",
+    "ex": {
+     "everyday": "Politics is such a divisive subject that we avoid it at family dinners.",
+     "professional": "The new bonus scheme proved divisive among the staff.",
+     "speaking": "In my opinion, social media can be very divisive because people only listen to those who agree with them.",
+     "writing": "Immigration remains one of the most divisive issues in modern politics."
+    },
+    "syn": [
+     "controversial",
+     "polarizing"
+    ],
+    "ant": [
+     "unifying"
+    ],
+    "col": [
+     "divisive issue",
+     "deeply divisive",
+     "highly divisive",
+     "socially divisive",
+     "divisive politics",
+     "divisive figure"
+    ],
+    "grammar": "Adjective. Before a noun (a divisive issue) or after be / prove / become.",
+    "mistakes": "Divisive describes the cause; divided describes the result. A divisive topic produces a divided society — not \"a divisive society\" when you mean people already disagree.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ive = tending to do: a diviSIVE issue tends to DIVIDE people.",
+    "formation": "divide (verb) → divis- + -ive → divisive (adjective).",
+    "affixes": [
+     "-ive"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "enter",
+  "base": "enter",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "education",
+   "employment",
+   "technology"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Enter is the action of going in, joining, or typing information in. An entrance is the door or gate you go in through. Entry is the act or right of going in, and also one item in a list, diary, dictionary or competition.",
+  "root": {
+   "form": "intrare",
+   "origin": "Latin",
+   "meaning": "to go inside (intra = within)"
+  },
+  "usage": {
+   "basic": "Fewer young people are going into teaching as a job.",
+   "improved": "Fewer young people are entering the teaching profession.",
+   "target": "entering",
+   "why": "\"Enter\" is the formal verb for starting to be part of a profession, a market or a university, so it suits essays and reports.",
+   "avoid": "Do not add \"into\" for places: \"He entered into the room\" is wrong — say \"He entered the room\". And when you invite a guest, say \"Come in!\" — \"Enter!\" sounds like an order."
+  },
+  "related": [
+   {
+    "word": "come in",
+    "note": "The everyday way to say enter a room or building (Please come in)."
+   },
+   {
+    "word": "join",
+    "note": "To become a member of a group or organization (join a club, join a company)."
+   },
+   {
+    "word": "admission",
+    "note": "Permission to enter a school, hospital or event, or the price you pay to go in."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "entire",
+    "note": "Means whole (the entire day). Same first three letters, no connection."
+   },
+   {
+    "word": "enterprise",
+    "note": "A business, or a large and difficult project. It is not \"a place you enter\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "enter",
+    "pos": "verb",
+    "role": "base",
+    "def": "To come or go into a place; to start to take part in something; to put information into a computer or a form.",
+    "bn": "প্রবেশ করা; ঢোকা; (তথ্য) বসানো",
+    "ipa": "/ˈɛntər/",
+    "say": "EN-ter",
+    "ex": {
+     "everyday": "Please knock before you enter the room.",
+     "professional": "Enter your password and click the login button.",
+     "speaking": "I entered a photography competition last year and, to my surprise, won second prize.",
+     "writing": "Many graduates enter the job market without any practical experience."
+    },
+    "syn": [
+     "go into",
+     "come in",
+     "join",
+     "type in"
+    ],
+    "ant": [
+     "leave",
+     "exit"
+    ],
+    "col": [
+     "enter a room",
+     "enter a competition",
+     "enter the job market",
+     "enter data",
+     "enter a password",
+     "enter into an agreement"
+    ],
+    "grammar": "Transitive verb with NO preposition for places: enter the building. \"Enter into\" is used only with agreements, contracts and discussions.",
+    "mistakes": "Do not say \"enter into the room\" or \"enter in the building\". Say \"enter the room\", \"enter the building\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "The ENTER key on a keyboard sends your words IN. Enter already means \"go in\", so no extra \"into\" is needed.",
+    "formation": "Base verb, from Latin intrare (to go inside).",
+    "affixes": [],
+    "forms": [
+     "enters",
+     "entered",
+     "entering"
+    ]
+   },
+   {
+    "word": "entrance",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A door or gate where you go into a place; the act or right of going in.",
+    "bn": "প্রবেশপথ; প্রবেশদ্বার",
+    "ipa": "/ˈɛntrəns/",
+    "say": "EN-truns",
+    "ex": {
+     "everyday": "I'll wait for you at the main entrance of the mall.",
+     "professional": "Visitors must show their ID at the entrance to the building.",
+     "speaking": "I studied for a whole year to pass the university entrance exam.",
+     "writing": "High entrance fees prevent low-income families from visiting museums."
+    },
+    "syn": [
+     "way in",
+     "door",
+     "gate",
+     "admission"
+    ],
+    "ant": [
+     "exit"
+    ],
+    "col": [
+     "main entrance",
+     "front entrance",
+     "entrance exam",
+     "entrance fee",
+     "at the entrance",
+     "entrance to"
+    ],
+    "grammar": "Countable for a door or gate (the entrance TO a building). Uncountable for the right to go in (entrance to the university).",
+    "mistakes": "Enter is only a verb. \"Meet me at the enter of the building\" is wrong — say \"at the entrance to the building\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "ENTRANCE is where you ENTER; EXIT is where you leave. Look for the two signs in any big building.",
+    "formation": "enter (verb) + -ance → entrance (noun). The second e is dropped: entr-ance.",
+    "affixes": [
+     "-ance"
+    ],
+    "forms": [
+     "entrances"
+    ]
+   },
+   {
+    "word": "entry",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act or right of going into a place or joining something; one item written in a list, diary or dictionary; something sent to a competition.",
+    "bn": "প্রবেশ; প্রবেশাধিকার; ভুক্তি",
+    "ipa": "/ˈɛntri/",
+    "say": "EN-tree",
+    "ex": {
+     "everyday": "The sign on the door says \"No entry\".",
+     "professional": "This is an entry-level position, so no experience is required.",
+     "speaking": "I write a short diary entry every night before I go to bed.",
+     "writing": "Stricter entry requirements would reduce the number of students in overcrowded universities."
+    },
+    "syn": [
+     "admission",
+     "access",
+     "record",
+     "item"
+    ],
+    "ant": [
+     "exit"
+    ],
+    "col": [
+     "no entry",
+     "entry requirements",
+     "entry-level job",
+     "data entry",
+     "gain entry",
+     "entry into"
+    ],
+    "grammar": "Uncountable for the act or right (gain entry TO a building; entry INTO a market). Countable for an item (dictionary entries; competition entries).",
+    "mistakes": "Some phrases are fixed: \"data entry\", \"entry requirements\", \"no entry\" — not \"data entrance\" or \"no entrance\". The door itself is usually \"the entrance\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Entrance = the DOOR. Entry = the ACT of going in, or one ITEM in a list.",
+    "formation": "enter (verb) + -y → entry (noun). The second e is dropped: entr-y.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "entries"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,984 @@
+[
+ {
+  "id": "series",
+  "base": "series",
+  "lists": [
+   "oxford3000",
+   "awl",
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "education"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Series is the noun: several similar things or events that come one after another, or a set of TV programs or books that belong together. Serial is the adjective: arranged in a series, or doing the same thing again and again. A serial is also a noun: one story told in parts. Serialize is the verb: to publish or broadcast a story in parts.",
+  "root": {
+   "form": "series",
+   "origin": "Latin",
+   "meaning": "a row, a chain of things joined together (from serere: to join)"
+  },
+  "usage": {
+   "basic": "The team lost many games one after another, and the coach left.",
+   "improved": "After a series of defeats, the coach left.",
+   "target": "series",
+   "why": "\"A series of\" shows that the events were similar and came one after another, in three short words. It is common in news reports and in formal writing.",
+   "avoid": "Do not use \"a series of\" for things that are simply together, with no order in time. \"There was a series of chairs in the room\" sounds odd; say \"There were several chairs\" or \"a row of chairs\"."
+  },
+  "related": [
+   {
+    "word": "sequence",
+    "note": "Things that follow each other in a fixed order. In a sequence the exact order matters more than in a series."
+   },
+   {
+    "word": "succession",
+    "note": "A formal word for people or things that follow one another: a succession of visitors."
+   },
+   {
+    "word": "chain",
+    "note": "A chain of events is a series in which each event causes the next one."
+   },
+   {
+    "word": "episode",
+    "note": "One part of a TV or radio series."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "serious",
+    "note": "Not joking, or bad enough to worry about. The spelling is close to series, but the meaning is not connected."
+   },
+   {
+    "word": "cereal",
+    "note": "Breakfast food made from grain. It sounds exactly like serial, so the two are often mixed up in spelling."
+   }
+  ],
+  "members": [
+   {
+    "word": "series",
+    "pos": "noun",
+    "role": "base",
+    "def": "Several similar things or events that come one after another; also a set of TV programs, books or games that belong together.",
+    "bn": "ধারা; পরম্পরা; সিরিজ",
+    "ipa": "/ˈsɪriz/",
+    "say": "SEER-eez",
+    "ex": {
+     "everyday": "We watched the whole series in one weekend.",
+     "professional": "The manager held a series of meetings with the sales team before making a decision.",
+     "speaking": "I'm following a crime series at the moment, and I can't wait for the next episode.",
+     "writing": "A series of small changes in daily habits can improve public health more than one large campaign."
+    },
+    "syn": [
+     "sequence",
+     "succession",
+     "string",
+     "set"
+    ],
+    "ant": [],
+    "col": [
+     "a series of events",
+     "a series of meetings",
+     "a series of experiments",
+     "a TV series",
+     "a new series",
+     "the latest in a series"
+    ],
+    "grammar": "Countable noun. The singular and the plural are the same: one series, two series. \"A series of\" + plural noun usually takes a singular verb when you mean the group as one thing: A series of tests was carried out. Patterns: a series of + plural noun; a series on or about a subject.",
+    "mistakes": "Do not write \"a serie\" or \"serieses\". The word always ends in -s: \"a new series\", \"three series\". After \"a series of\", use a plural noun: \"a series of problems\", not \"a series of problem\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Series always wears its final -s, even when there is only one. Think of a TV series: one name, many episodes in a row.",
+    "formation": "From Latin series (a row, a chain), from serere (to join). The word came into English unchanged, so the singular already ends in -s. It is the base word of the family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "serial",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Arranged in a series, one after another; also doing the same thing, usually something bad, again and again.",
+    "bn": "ক্রমিক; ধারাবাহিক",
+    "ipa": "/ˈsɪriəl/",
+    "say": "SEER-ee-ul",
+    "ex": {
+     "everyday": "The serial number is printed on the back of the phone.",
+     "professional": "Please write the serial number of the laptop on the repair form.",
+     "speaking": "My cousin is a serial latecomer, so we always tell him that dinner starts an hour earlier than it really does.",
+     "writing": "Stricter rules are needed to deal with serial offenders who break the same law again and again."
+    },
+    "syn": [
+     "sequential",
+     "consecutive",
+     "repeated"
+    ],
+    "ant": [],
+    "col": [
+     "serial number",
+     "serial killer",
+     "serial offender",
+     "in serial order",
+     "serial entrepreneur"
+    ],
+    "grammar": "Adjective, only before a noun: a serial number, a serial offender. It is not used after \"be\" and not used with \"very\".",
+    "mistakes": "In Bangladesh and India, people often say \"serial\" for a place in a line or for a doctor's appointment (\"I took a serial\"). This is local use and is usually not understood in other countries. Say \"I made an appointment\", \"I took a number\" or \"my place in the line\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A serial number puts every product in a series: 001, 002, 003. Serial = in a series.",
+    "formation": "series (noun) + -al → serial (adjective). The ending -es of series is dropped before -al.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "serial",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A story that is shown on TV, played on the radio or printed in a magazine in several parts, one after another.",
+    "bn": "ধারাবাহিক (নাটক বা কাহিনি)",
+    "ipa": "/ˈsɪriəl/",
+    "say": "SEER-ee-ul",
+    "ex": {
+     "everyday": "My mother never misses her favorite evening serial.",
+     "professional": "The magazine will publish the novel as a monthly serial before the book comes out.",
+     "speaking": "When I was a child, my whole family used to watch a drama serial together after dinner.",
+     "writing": "Television serials can shape how viewers think about family life and social roles."
+    },
+    "syn": [
+     "drama series",
+     "soap opera"
+    ],
+    "ant": [],
+    "col": [
+     "a TV serial",
+     "a drama serial",
+     "a radio serial",
+     "a long-running serial",
+     "a serial in six parts"
+    ],
+    "grammar": "Countable noun: a serial, two serials. A serial tells one continuing story, so you need to follow the parts in order. In a series, each episode may have a complete story. In everyday English, especially American English, people often say \"series\" or \"show\" for both.",
+    "mistakes": "Do not confuse serial with cereal (breakfast food made from grain). They sound the same, but \"I eat serial every morning\" is a spelling mistake; write \"cereal\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A serial is a story in a series of parts. If you miss one part, you lose the story.",
+    "formation": "serial (adjective) used as a noun → serial (noun): a story that comes out in serial form, part after part. No ending is added.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": [
+     "serials"
+    ]
+   },
+   {
+    "word": "serialize",
+    "alt": [
+     "serialise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To publish or broadcast a story in several parts, one after another.",
+    "bn": "ধারাবাহিকভাবে প্রকাশ বা প্রচার করা",
+    "ipa": "/ˈsɪriəlaɪz/",
+    "say": "SEER-ee-uh-lyze",
+    "ex": {
+     "everyday": "The newspaper is going to serialize her travel diary over the next six weeks.",
+     "professional": "The publisher agreed to serialize two chapters online before the book goes on sale.",
+     "speaking": "I heard that my favorite novel was first serialized in a weekly magazine, which surprised me.",
+     "writing": "In the past, long novels were often serialized in magazines, so readers waited a month for each new part."
+    },
+    "syn": [
+     "publish in parts",
+     "publish in installments"
+    ],
+    "ant": [],
+    "col": [
+     "serialize a novel",
+     "serialize a story",
+     "serialized in a magazine",
+     "serialized on the radio",
+     "serialized for television"
+    ],
+    "grammar": "Transitive verb, often passive: The novel was serialized in a newspaper. Patterns: serialize something in a magazine, on the radio, for television.",
+    "mistakes": "In standard English, serialize does not mean \"put things in order\" or \"give numbers to things\". For that, say \"arrange in order\" or \"number\": \"Please number the pages\", not \"Please serialize the pages\".",
+    "cefr": "C1",
+    "senses": [
+     {
+      "id": "serialize|verb#2",
+      "def": "In computing, to change data into a form that can be saved in a file or sent to another computer.",
+      "bn": "ডেটাকে সংরক্ষণ বা পাঠানোর উপযোগী রূপে বদলানো",
+      "ex": "The program serializes the settings and saves them in a small file."
+     }
+    ],
+    "freq": "low",
+    "memory": "serial + ize = make into a serial. A serialized story reaches you piece by piece, like a TV serial.",
+    "formation": "serial (adjective, noun) + -ize → serialize (verb). British spelling: serialise.",
+    "affixes": [
+     "-al",
+     "-ize"
+    ],
+    "forms": [
+     "serializes",
+     "serialized",
+     "serializing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "severe",
+  "base": "severe",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "healthcare"
+  ],
+  "topics": [
+   "healthcare",
+   "environment",
+   "crime"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Severe is the adjective: very bad, very serious or very strict. Severely is the adverb: in a very bad or very strict way. Severity is the noun: how bad, serious or strict something is.",
+  "root": {
+   "form": "severus",
+   "origin": "Latin",
+   "meaning": "serious, strict"
+  },
+  "usage": {
+   "basic": "The storm did very bad damage to hundreds of homes.",
+   "improved": "The storm caused severe damage to hundreds of homes.",
+   "target": "severe",
+   "why": "\"Severe\" is the usual strong word for bad weather, injuries, pain, damage and shortages. It sounds more exact and more serious than \"very bad\".",
+   "avoid": "Do not use \"severe\" for small everyday problems or for things you simply dislike. \"The film was severe\" or \"I had a severe day\" sounds wrong; say \"The film was terrible\" or \"I had a hard day\"."
+  },
+  "related": [
+   {
+    "word": "serious",
+    "note": "Bad enough to worry about. Severe is stronger: a serious injury needs a doctor; a severe injury may put your life in danger."
+   },
+   {
+    "word": "harsh",
+    "note": "Unkind, rough or hard to live with: harsh words, a harsh climate."
+   },
+   {
+    "word": "acute",
+    "note": "A medical and formal word for something that is sudden and very strong: acute pain, an acute shortage."
+   },
+   {
+    "word": "strict",
+    "note": "Making people obey rules exactly. A severe teacher is strict and also not friendly."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "sever",
+    "note": "To cut something off completely (SEV-ur). One letter shorter than severe, and a different word."
+   },
+   {
+    "word": "several",
+    "note": "More than two but not many. It looks similar at the start, but it is about number, not about how bad something is."
+   }
+  ],
+  "members": [
+   {
+    "word": "severe",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Very bad or very serious; also very strict or hard on someone.",
+    "bn": "তীব্র; গুরুতর; কঠোর",
+    "ipa": "/səˈvɪr/",
+    "say": "suh-VEER",
+    "ex": {
+     "everyday": "She stayed home from work with a severe headache.",
+     "professional": "The factory faces a severe shortage of skilled workers this year.",
+     "speaking": "Last year we had severe floods in my hometown, and the main road was closed for a week.",
+     "writing": "Severe punishment alone does not reduce crime unless offenders are also likely to be caught."
+    },
+    "syn": [
+     "serious",
+     "intense",
+     "harsh",
+     "extreme"
+    ],
+    "ant": [
+     "mild",
+     "slight",
+     "gentle"
+    ],
+    "col": [
+     "severe pain",
+     "severe weather",
+     "severe damage",
+     "severe shortage",
+     "severe punishment",
+     "severe injuries"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\": severe pain; the damage was severe. Comparative and superlative: more severe, the most severe (\"severer\" and \"severest\" exist but are less common). To be severe with or on someone means to be strict with them.",
+    "mistakes": "Do not use severe to mean \"important\". \"This is a severe topic\" is wrong; say \"a serious topic\" or \"an important topic\". Also watch the spelling: severe ends in -e. \"Sever\" is a different word (to cut off).",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "The letters VER in seVERe remind you of VERy: severe means very bad or very strict. Severe weather, severe pain.",
+    "formation": "From Latin severus (serious, strict), through French. It is the base word of the family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "severely",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a very bad or very serious way; also in a very strict way.",
+    "bn": "তীব্রভাবে; গুরুতরভাবে; কঠোরভাবে",
+    "ipa": "/səˈvɪrli/",
+    "say": "suh-VEER-lee",
+    "ex": {
+     "everyday": "The old bridge was severely damaged by the flood.",
+     "professional": "Our budget has been severely cut, so we cannot hire new staff.",
+     "speaking": "I think drivers who use their phones should be severely punished, because they put other people in danger.",
+     "writing": "Children who are severely affected by poverty often fall behind at school."
+    },
+    "syn": [
+     "badly",
+     "seriously",
+     "harshly",
+     "strictly"
+    ],
+    "ant": [
+     "mildly",
+     "slightly",
+     "lightly"
+    ],
+    "col": [
+     "severely damaged",
+     "severely injured",
+     "severely affected",
+     "severely limited",
+     "severely punished",
+     "severely criticized"
+    ],
+    "grammar": "Adverb. Usually before a past participle or adjective (severely damaged, severely ill) or after the verb and its object (punish someone severely).",
+    "mistakes": "Keep the -e before -ly: severe + ly = severely, not \"severly\". Do not use it for good changes: say \"greatly improved\", not \"severely improved\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "severe + ly. Severely goes with bad-news words: damaged, injured, limited, punished.",
+    "formation": "severe (adjective) + -ly → severely (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "severity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "How bad, serious or strict something is.",
+    "bn": "তীব্রতা; ভয়াবহতা; কঠোরতা",
+    "ipa": "/səˈverəti/",
+    "say": "suh-VER-uh-tee",
+    "ex": {
+     "everyday": "We did not understand the severity of the storm until we saw the fallen trees.",
+     "professional": "The fine depends on the severity of the mistake and on how many customers were affected.",
+     "speaking": "I don't think people realize the severity of the water problem in my city.",
+     "writing": "The severity of a sentence should reflect the harm that the crime has caused."
+    },
+    "syn": [
+     "seriousness",
+     "intensity",
+     "harshness",
+     "strictness"
+    ],
+    "ant": [
+     "mildness",
+     "leniency"
+    ],
+    "col": [
+     "the severity of the problem",
+     "the severity of the illness",
+     "the severity of the punishment",
+     "the severity of the damage",
+     "vary in severity",
+     "increase in severity"
+    ],
+    "grammar": "Noun, usually uncountable. The most common pattern is the severity of + noun (the severity of the injury). Also: vary in severity, increase in severity.",
+    "mistakes": "The stressed vowel changes: severe is suh-VEER, but severity is suh-VER-uh-tee, with the short \"e\" of \"very\". In spelling, the final -e of severe is dropped: severity, not \"severeity\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ity makes a noun that measures a quality: able → ability, severe → severity. Severity answers the question \"How bad?\"",
+    "formation": "severe (adjective) + -ity → severity (noun). The final -e is dropped.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "shrink",
+  "base": "shrink",
+  "lists": [
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "economy",
+   "environment",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Shrink is the verb: to become smaller, or to make something smaller. Shrinkage is the noun: the process of becoming smaller, or the amount that is lost. Shrunken is the adjective for something that has become smaller than before, often in a way that looks weak or unhealthy.",
+  "usage": {
+   "basic": "The number of people who can work is getting smaller in many rich countries.",
+   "improved": "The workforce is shrinking in many rich countries.",
+   "target": "shrinking",
+   "why": "\"Shrink\" says \"become smaller\" in one word, and it works for sizes, populations, markets and budgets. It is short, clear and common in news and academic writing.",
+   "avoid": "Do not use \"shrink\" for prices or temperatures that go down; they do not get smaller in size. \"The temperature shrank\" sounds wrong; say \"The temperature fell\" or \"dropped\"."
+  },
+  "related": [
+   {
+    "word": "decrease",
+    "note": "The general word for a number or amount going down. Shrink adds the picture of something getting smaller in size."
+   },
+   {
+    "word": "contract",
+    "note": "A formal verb with the same meaning: metal contracts when it is cold; the economy contracted."
+   },
+   {
+    "word": "dwindle",
+    "note": "To become smaller little by little until almost nothing is left: their savings dwindled."
+   },
+   {
+    "word": "expand",
+    "note": "The opposite: to become larger in size, number or amount."
+   }
+  ],
+  "members": [
+   {
+    "word": "shrink",
+    "pos": "verb",
+    "role": "base",
+    "def": "To become smaller in size, number or amount, or to make something smaller.",
+    "bn": "সংকুচিত হওয়া; ছোট হয়ে যাওয়া; কমে যাওয়া",
+    "ipa": "/ʃrɪŋk/",
+    "say": "SHRINK",
+    "ex": {
+     "everyday": "My favorite sweater shrank in the wash, and now it fits my little sister.",
+     "professional": "The company's share of the market has shrunk since two new competitors arrived.",
+     "speaking": "I always wash wool in cold water because I'm afraid it will shrink.",
+     "writing": "As rural populations shrink, many village schools and clinics are forced to close."
+    },
+    "syn": [
+     "contract",
+     "decrease",
+     "get smaller",
+     "reduce"
+    ],
+    "ant": [
+     "expand",
+     "grow",
+     "stretch"
+    ],
+    "col": [
+     "shrink in the wash",
+     "shrink in size",
+     "a shrinking population",
+     "a shrinking market",
+     "shrink rapidly",
+     "shrink by half"
+    ],
+    "grammar": "Irregular verb: shrink, shrank, shrunk. It is usually intransitive (The lake is shrinking) but can be transitive (Hot water will shrink the cloth). Patterns: shrink by a third, shrink from 50 to 30, shrink to half its size. \"Shrink from something\" or \"shrink from doing something\" means to avoid it because it is unpleasant.",
+    "mistakes": "The past forms are irregular: \"The shirt shrank\" (simple past) and \"The shirt has shrunk\" (past participle), not \"shrinked\". In informal American speech you will also hear \"shrunk\" as the simple past, but \"shrank\" is the safe choice in writing.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Think of a wool sweater in hot water: it goes in big and comes out small. shrINK, shrANK, shrUNK follows drINK, drANK, drUNK.",
+    "formation": "A native English verb with irregular past forms: shrink, shrank, shrunk. It is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "shrinks",
+     "shrank",
+     "shrunk",
+     "shrinking"
+    ]
+   },
+   {
+    "word": "shrinkage",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The process of becoming smaller, or the amount by which something becomes smaller.",
+    "bn": "সংকোচন; হ্রাস",
+    "ipa": "/ˈʃrɪŋkɪdʒ/",
+    "say": "SHRINK-ij",
+    "ex": {
+     "everyday": "Buy the jeans a little long, because you should allow for some shrinkage after the first wash.",
+     "professional": "The store loses money every year through shrinkage, which means stock that is stolen, damaged or lost.",
+     "speaking": "I once bought cheap cotton sheets, and the shrinkage was so bad that they no longer fit my bed.",
+     "writing": "The shrinkage of the workforce may put pressure on pension systems in aging societies."
+    },
+    "syn": [
+     "reduction",
+     "contraction",
+     "decrease"
+    ],
+    "ant": [
+     "expansion",
+     "growth"
+    ],
+    "col": [
+     "allow for shrinkage",
+     "shrinkage of the workforce",
+     "shrinkage in size",
+     "muscle shrinkage",
+     "stock shrinkage",
+     "reduce shrinkage"
+    ],
+    "grammar": "Uncountable noun. Patterns: shrinkage of something (the shrinkage of the market), shrinkage in something (shrinkage in size). In shops and warehouses, shrinkage is the business word for goods that are lost, stolen or damaged.",
+    "mistakes": "Do not use the verb as a noun. Say \"There was some shrinkage after washing\", not \"There was some shrink after washing\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-age often names a process or an amount: store → storage, short → shortage, shrink → shrinkage.",
+    "formation": "shrink (verb) + -age → shrinkage (noun).",
+    "affixes": [
+     "-age"
+    ],
+    "forms": []
+   },
+   {
+    "word": "shrunken",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Smaller than before, often in a way that looks weak, dry or unhealthy.",
+    "bn": "সংকুচিত; কুঁচকে ছোট হয়ে যাওয়া",
+    "ipa": "/ˈʃrʌŋkən/",
+    "say": "SHRUNK-un",
+    "ex": {
+     "everyday": "He pulled a shrunken wool hat out of the dryer and laughed.",
+     "professional": "With a shrunken budget, the department had to cancel two of its training courses.",
+     "speaking": "When I went back to my old school, the playground looked shrunken compared with the one in my memory.",
+     "writing": "A shrunken tax base makes it harder for small towns to pay for basic services."
+    },
+    "syn": [
+     "shriveled",
+     "reduced",
+     "withered"
+    ],
+    "ant": [
+     "enlarged",
+     "swollen",
+     "expanded"
+    ],
+    "col": [
+     "a shrunken budget",
+     "a shrunken sweater",
+     "a shrunken workforce",
+     "a shrunken economy",
+     "a shrunken old man"
+    ],
+    "grammar": "Adjective, usually before a noun: a shrunken budget, a shrunken sweater. After \"have\" in a verb phrase, the usual form is shrunk: The sweater has shrunk.",
+    "mistakes": "In careful English the verb form is shrunk: \"My jeans have shrunk\". \"Have shrunken\" is sometimes heard in American English but is much less common. Keep shrunken for the adjective before a noun: \"my shrunken jeans\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Shrunken ends in -en like broken and frozen: old past forms that now work as adjectives. A broken cup, a frozen lake, a shrunken sweater.",
+    "formation": "shrink (verb) → shrunk (past participle) + -en → shrunken (adjective). It is an old past participle that is now used mainly as an adjective.",
+    "affixes": [
+     "-en"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "sober",
+  "base": "sober",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "society",
+   "psychology"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "Sober is the adjective: not drunk; also serious and calm in manner or thought. Sobriety is the noun: the state of not being drunk, or of living without alcohol; also seriousness. Soberly is the adverb: in a serious, calm way. Sobering is the adjective for a fact or experience that makes you feel serious and think carefully.",
+  "root": {
+   "form": "sobrius",
+   "origin": "Latin",
+   "meaning": "not drunk"
+  },
+  "usage": {
+   "basic": "The report about road deaths made everyone feel serious and think hard about fast driving.",
+   "improved": "The report about road deaths was a sobering reminder of the dangers of speeding.",
+   "target": "sobering",
+   "why": "\"Sobering\" describes a fact that takes away easy, cheerful feelings and makes people think seriously. \"A sobering reminder\" and \"a sobering thought\" are strong, natural phrases.",
+   "avoid": "Do not use \"sober\" as a general word of praise for a quiet, gentle person. \"She is a very sober girl\" will make most listeners think only that she is not drunk; say \"She is quiet and well-mannered\"."
+  },
+  "related": [
+   {
+    "word": "drunk",
+    "note": "The opposite of sober in its first meaning: having had too much alcohol."
+   },
+   {
+    "word": "teetotal",
+    "note": "Never drinking alcohol at all. A sober person has not been drinking now; a teetotal person never drinks."
+   },
+   {
+    "word": "grave",
+    "note": "A formal adjective for very serious and worried: a grave face, grave danger."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "somber",
+    "note": "Dark, sad and serious: a somber mood, somber colors. It looks like sober and the meanings are close, but somber always has sadness in it."
+   }
+  ],
+  "members": [
+   {
+    "word": "sober",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Not drunk; also serious, calm and sensible.",
+    "bn": "নেশাগ্রস্ত নয়; প্রকৃতিস্থ; গম্ভীর",
+    "ipa": "/ˈsoʊbər/",
+    "say": "SOH-bur",
+    "ex": {
+     "everyday": "I'll drive home tonight, because I'm the only one who is sober.",
+     "professional": "The accountant gave a sober assessment of the company's debts.",
+     "speaking": "My uncle used to drink a lot, but he has been sober for five years now and he looks much healthier.",
+     "writing": "A sober look at the evidence suggests that the policy has had only a small effect."
+    },
+    "syn": [
+     "not drunk",
+     "clear-headed",
+     "serious",
+     "level-headed"
+    ],
+    "ant": [
+     "drunk",
+     "intoxicated"
+    ],
+    "col": [
+     "stay sober",
+     "stone-cold sober",
+     "sober for ten years",
+     "a sober assessment",
+     "a sober mood",
+     "sober up"
+    ],
+    "grammar": "Adjective, after \"be\", \"stay\" and \"get\" or before a noun: he is sober; a sober assessment. The phrasal verb \"sober up\" means to become sober again after drinking: He needs a few hours to sober up.",
+    "mistakes": "In South Asian English, \"sober\" is often used to praise a gentle, polite, modest person (\"a very sober boy\"). In most other places, listeners first understand \"not drunk\". For character, say \"well-mannered\", \"modest\" or \"calm\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "The driver at the end of a party must be sober: clear head, steady hands, serious about getting everyone home safely. Both meanings are in that picture.",
+    "formation": "From Latin sobrius (not drunk), through French. It is the base word of the family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "sobriety",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The state of not being drunk, or of living without alcohol; also a serious and calm manner.",
+    "bn": "মদ্যপান থেকে বিরত থাকা; সংযম; গাম্ভীর্য",
+    "ipa": "/səˈbraɪəti/",
+    "say": "suh-BRY-uh-tee",
+    "ex": {
+     "everyday": "He celebrated one year of sobriety with a quiet dinner with his family.",
+     "professional": "The support group helps its members maintain their sobriety after treatment.",
+     "speaking": "I respect my friend's sobriety, so I never suggest meeting in a bar.",
+     "writing": "Programs that support long-term sobriety can reduce the social costs of alcohol abuse."
+    },
+    "syn": [
+     "abstinence",
+     "temperance",
+     "seriousness"
+    ],
+    "ant": [
+     "drunkenness",
+     "intoxication"
+    ],
+    "col": [
+     "maintain sobriety",
+     "years of sobriety",
+     "long-term sobriety",
+     "a sobriety test",
+     "the road to sobriety"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Patterns: ten years of sobriety; maintain or achieve sobriety. A \"sobriety test\" is a test that the police use to check whether a driver is drunk.",
+    "mistakes": "The noun is sobriety, not \"soberty\". (\"Soberness\" exists but is rare.) Notice the sound change: SOH-bur, but suh-BRY-uh-tee, with the stress on the second syllable.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "sobriETY ends like sociETY and variETY, and all three stress the syllable just before the ending: so-CI-ety, va-RI-ety, so-BRI-ety.",
+    "formation": "sober (adjective) + -ety → sobriety (noun). The stem changes from sober to sobri-, as in society and variety. From Latin sobrietas, through French.",
+    "affixes": [
+     "-ety"
+    ],
+    "forms": []
+   },
+   {
+    "word": "soberly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a serious, calm and careful way.",
+    "bn": "গম্ভীরভাবে; সংযতভাবে",
+    "ipa": "/ˈsoʊbərli/",
+    "say": "SOH-bur-lee",
+    "ex": {
+     "everyday": "\"We need to talk about money,\" my father said soberly.",
+     "professional": "The director spoke soberly about the risks before asking the board to vote.",
+     "speaking": "After I failed the test, I sat down and thought soberly about how I was using my time.",
+     "writing": "Governments should assess new technologies soberly, without either panic or blind excitement."
+    },
+    "syn": [
+     "seriously",
+     "gravely",
+     "calmly",
+     "sensibly"
+    ],
+    "ant": [
+     "lightly",
+     "cheerfully"
+    ],
+    "col": [
+     "speak soberly",
+     "think soberly",
+     "nod soberly",
+     "soberly dressed",
+     "assess soberly"
+    ],
+    "grammar": "Adverb of manner. After verbs of speaking and thinking (say soberly, reflect soberly) or before a past participle (soberly dressed = in plain, dark, serious clothes).",
+    "mistakes": "Soberly is about a serious manner, not about alcohol. \"He drove soberly\" is not natural; say \"He was sober when he drove\" or \"He drove carefully\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "sober + ly. Picture a judge reading a decision: no smile, no jokes, every word chosen with care. That is speaking soberly.",
+    "formation": "sober (adjective) + -ly → soberly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "sobering",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Making you feel serious and think carefully about something, often because it is worrying.",
+    "bn": "ভাবিয়ে তোলার মতো; গম্ভীর করে তোলে এমন",
+    "ipa": "/ˈsoʊbərɪŋ/",
+    "say": "SOH-bur-ing",
+    "ex": {
+     "everyday": "Seeing the crashed car by the road was a sobering sight for all of us.",
+     "professional": "The sales figures for the new product were sobering, and the room went quiet.",
+     "speaking": "It was a sobering experience for me to visit the hospital and see how hard the nurses work.",
+     "writing": "It is a sobering thought that one careless moment on the road can end a life."
+    },
+    "syn": [
+     "thought-provoking",
+     "worrying",
+     "humbling"
+    ],
+    "ant": [
+     "reassuring",
+     "comforting"
+    ],
+    "col": [
+     "a sobering thought",
+     "a sobering reminder",
+     "a sobering experience",
+     "a sobering effect",
+     "a sobering lesson",
+     "sobering news"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\": a sobering thought; the news was sobering. Common pattern: It is sobering to + verb (It is sobering to realize how little time is left). Something has a sobering effect ON someone.",
+    "mistakes": "Sobering does not mean \"sad\" or \"boring\". A sobering fact stops you from being careless or too cheerful and makes you think. The fact is sobering; the person becomes serious: say \"The news was sobering\", not \"I was sobering\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "People say cold water sobers up a drunk person. A sobering fact is cold water for the mind: it wakes you up and makes you serious.",
+    "formation": "sober (here used as a verb: to make someone serious) + -ing → sobering (adjective).",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "solemn",
+  "base": "solemn",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Solemn is the adjective: very serious, with no smile or joke, or done in a formal and sincere way. Solemnly is the adverb: in a very serious or formal way. Solemnity is the noun: the quality of being solemn.",
+  "root": {
+   "form": "sollemnis",
+   "origin": "Latin",
+   "meaning": "formal, done as a ceremony"
+  },
+  "usage": {
+   "basic": "Everyone at the ceremony for the dead soldiers was very serious and quiet.",
+   "improved": "The ceremony for the dead soldiers was a solemn occasion.",
+   "target": "solemn",
+   "why": "\"Solemn\" joins two ideas in one word: serious and formal, with deep respect. \"A solemn occasion\" is the natural phrase for funerals, memorials and important ceremonies.",
+   "avoid": "Do not use \"solemn\" for a problem or situation that is simply bad or important. \"Unemployment is a solemn problem\" is wrong; say \"a serious problem\". Solemn describes people, faces, voices, promises and ceremonies."
+  },
+  "related": [
+   {
+    "word": "serious",
+    "note": "The general word. Solemn is stronger and more formal, and it suggests respect or ceremony."
+   },
+   {
+    "word": "grave",
+    "note": "Very serious and worried: a grave face, grave news. Grave suggests danger; solemn suggests respect."
+   },
+   {
+    "word": "dignified",
+    "note": "Calm and serious in a way that makes other people respect you."
+   },
+   {
+    "word": "somber",
+    "note": "Serious and sad, or dark in color: a somber mood."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "sullen",
+    "note": "Silent and in a bad mood. A sullen face shows anger; a solemn face shows seriousness and respect."
+   }
+  ],
+  "members": [
+   {
+    "word": "solemn",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Very serious and not smiling; also done in a formal and sincere way, with deep respect.",
+    "bn": "গম্ভীর; ভাবগম্ভীর",
+    "ipa": "/ˈsɑːləm/",
+    "say": "SOL-um",
+    "ex": {
+     "everyday": "The children looked solemn when they heard that their old dog was sick.",
+     "professional": "The new judge made a solemn promise to treat every person fairly.",
+     "speaking": "My grandfather's funeral was a very solemn occasion, and nobody in my family spoke loudly all day.",
+     "writing": "Governments have a solemn duty to protect the rights of their weakest citizens."
+    },
+    "syn": [
+     "serious",
+     "grave",
+     "formal",
+     "earnest"
+    ],
+    "ant": [
+     "cheerful",
+     "lighthearted",
+     "playful"
+    ],
+    "col": [
+     "a solemn occasion",
+     "a solemn promise",
+     "a solemn face",
+     "a solemn ceremony",
+     "a solemn duty",
+     "a solemn vow"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\", \"look\" and \"sound\": a solemn promise; he looked solemn. Comparative: more solemn.",
+    "mistakes": "The final \"n\" is silent: say SOL-um, not \"SOL-em-n\". But do not forget the \"n\" in writing: solemn, not \"solem\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "soleMN ends like autuMN and coluMN: you write the N but you do not say it. A solemn moment is so serious that even the N keeps silent.",
+    "formation": "From Latin sollemnis (formal, done as a ceremony), through French. It is the base word of the family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "solemnly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a very serious, sincere or formal way.",
+    "bn": "গম্ভীরভাবে; আন্তরিক গাম্ভীর্যের সঙ্গে",
+    "ipa": "/ˈsɑːləmli/",
+    "say": "SOL-um-lee",
+    "ex": {
+     "everyday": "The little boy solemnly promised never to lie again.",
+     "professional": "Each witness solemnly swore to tell the truth before giving evidence.",
+     "speaking": "When I told my father my exam result, he nodded solemnly and then suddenly smiled.",
+     "writing": "Leaders who solemnly sign agreements must also be held responsible for carrying them out."
+    },
+    "syn": [
+     "seriously",
+     "gravely",
+     "formally",
+     "earnestly"
+    ],
+    "ant": [
+     "lightly",
+     "jokingly",
+     "playfully"
+    ],
+    "col": [
+     "solemnly promise",
+     "solemnly swear",
+     "solemnly declare",
+     "nod solemnly",
+     "speak solemnly"
+    ],
+    "grammar": "Adverb of manner. Before the verb (solemnly promise, solemnly swear) or after it (nod solemnly, speak solemnly). \"I solemnly swear\" is a fixed phrase in formal promises.",
+    "mistakes": "The \"n\" stays silent in solemnly too: say SOL-um-lee. In spelling, keep both letters: solemn + ly = solemnly, not \"solemly\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "solemn + ly. Think of a hand raised in a courtroom and the words \"I solemnly swear\": no smile, full meaning.",
+    "formation": "solemn (adjective) + -ly → solemnly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "solemnity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being very serious, formal and full of respect.",
+    "bn": "গাম্ভীর্য; ভাবগাম্ভীর্য",
+    "ipa": "/səˈlemnəti/",
+    "say": "suh-LEM-nuh-tee",
+    "ex": {
+     "everyday": "A baby's laugh broke the solemnity of the moment, and everyone relaxed.",
+     "professional": "The award was presented with great solemnity in front of all the staff.",
+     "speaking": "I was surprised by the solemnity of the ceremony, because I had expected music and dancing.",
+     "writing": "The solemnity of a courtroom reminds everyone present that the law must be taken seriously."
+    },
+    "syn": [
+     "seriousness",
+     "gravity",
+     "dignity",
+     "formality"
+    ],
+    "ant": [
+     "cheerfulness",
+     "playfulness"
+    ],
+    "col": [
+     "with great solemnity",
+     "the solemnity of the occasion",
+     "the solemnity of the moment",
+     "an air of solemnity",
+     "with due solemnity"
+    ],
+    "grammar": "Noun, usually uncountable. Patterns: the solemnity of + noun (the solemnity of the occasion); with solemnity (They marked the day with great solemnity).",
+    "mistakes": "In solemnity the \"n\" is pronounced and the stress moves: suh-LEM-nuh-tee, not \"SOL-um-ih-tee\". Compare solemn (SOL-um), where the \"n\" is silent.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "In solemn the N sleeps; in solemNity it wakes up. A serious word with a serious ending: -ity, as in dignity and gravity.",
+    "formation": "solemn (adjective) + -ity → solemnity (noun). The stress moves to the second syllable, and the \"n\" is now pronounced.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

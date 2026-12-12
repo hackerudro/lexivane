@@ -1,0 +1,953 @@
+[
+ {
+  "id": "traffic",
+  "base": "traffic",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "transportation",
+   "urbanization",
+   "crime"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Traffic is the noun for all the cars, buses and other vehicles moving on the roads. A traffic jam is a long line of vehicles that cannot move, or can only move very slowly. A traffic light is the signal with red, yellow and green lights that tells drivers when to stop and when to go. Traffic also means illegal trade, and from that meaning comes trafficker: a person who buys and sells illegal things, or who sells people.",
+  "usage": {
+   "basic": "There were too many cars on the road, so I was late.",
+   "improved": "The traffic was very heavy, so I was late.",
+   "target": "traffic",
+   "why": "\"Traffic\" is the one word for all the vehicles on the road together, and \"heavy traffic\" is the natural phrase for a road that is too full.",
+   "avoid": "Traffic means all the vehicles together, so do not use it for one car or for a crowd of people on foot. \"A traffic hit my bicycle\" is not English; say \"A car hit my bicycle\". \"The market was full of traffic\" sounds strange for shoppers; say \"The market was crowded\"."
+  },
+  "related": [
+   {
+    "word": "congestion",
+    "note": "The formal word for the state of a road or a city that is too full of traffic. It is useful in essays: traffic congestion."
+   },
+   {
+    "word": "rush hour",
+    "note": "The time in the morning and evening when most people travel to and from work, and the traffic is heaviest."
+   },
+   {
+    "word": "smuggler",
+    "note": "A person who secretly takes goods across a border. A trafficker is a person who trades in illegal things such as drugs or weapons, or in people."
+   }
+  ],
+  "members": [
+   {
+    "word": "traffic",
+    "pos": "noun",
+    "role": "base",
+    "def": "All the cars, buses, trucks and other vehicles that are moving along a road at one time.",
+    "bn": "যানবাহন চলাচল; রাস্তার যানবাহন",
+    "ipa": "/ˈtræfɪk/",
+    "say": "TRAF-ik",
+    "ex": {
+     "everyday": "The traffic is always bad on this road at eight in the morning.",
+     "professional": "Our delivery vans leave before six to avoid the morning traffic.",
+     "speaking": "I usually leave home early because the traffic in my city gets terrible after seven.",
+     "writing": "Better public transport is the most effective way to reduce traffic in large cities."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "heavy traffic",
+     "stuck in traffic",
+     "traffic congestion",
+     "rush-hour traffic",
+     "a traffic accident",
+     "air traffic"
+    ],
+    "grammar": "Uncountable noun: no \"a\" and no plural. Say \"a lot of traffic\", \"heavy traffic\" or \"light traffic\". It often comes before another noun: traffic police, traffic rules, a traffic accident. It is also used for planes, ships and data: air traffic, web traffic.",
+    "mistakes": "Do not say \"a traffic\", \"traffics\" or \"There are many traffics\". Say \"There is a lot of traffic\" or \"The traffic is heavy\". For one blocked line of cars, say \"a traffic jam\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Traffic is like water in a river: you cannot count it, but you can say that it is heavy, light, slow or fast-moving.",
+    "formation": "Base word. It came into English from French trafic, which first meant trade: goods moving between places. Later the word was used for vehicles moving on roads.",
+    "affixes": [],
+    "forms": [],
+    "senses": [
+     {
+      "id": "traffic|noun#2",
+      "def": "The illegal buying and selling of something, such as drugs or weapons.",
+      "bn": "অবৈধ ব্যবসা; পাচার",
+      "ex": "The police are trying to stop the traffic in stolen phones."
+     }
+    ]
+   },
+   {
+    "word": "traffic jam",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A long line of vehicles that cannot move, or can only move very slowly, because the road is too full or is blocked.",
+    "bn": "যানজট",
+    "ipa": "/ˈtræfɪk dʒæm/",
+    "say": "TRAF-ik jam",
+    "ex": {
+     "everyday": "We sat in a traffic jam for an hour on the way to the wedding.",
+     "professional": "Two of our drivers were caught in a traffic jam, so the goods arrived late.",
+     "speaking": "Honestly, the traffic jams are the thing I like least about living in a big city.",
+     "writing": "Long traffic jams waste fuel and time, and they make the air in city centers dirtier."
+    },
+    "syn": [
+     "gridlock",
+     "congestion"
+    ],
+    "ant": [],
+    "col": [
+     "stuck in a traffic jam",
+     "a huge traffic jam",
+     "cause a traffic jam",
+     "avoid the traffic jams",
+     "a traffic jam on the highway"
+    ],
+    "grammar": "Countable noun, written as two words: a traffic jam, two traffic jams. The usual prepositions are in and on: stuck in a traffic jam; a traffic jam on the main road. In conversation people often say just \"a jam\", or \"stuck in traffic\".",
+    "mistakes": "Say \"I was stuck in a traffic jam\" or \"I got caught in a traffic jam\", not \"I fell in jam\". Because the noun is countable, it needs \"a\" or a plural: \"There was a traffic jam\", not \"There was traffic jam\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Jam is thick and sticky and does not flow. In a traffic jam the cars are packed together like fruit in a jar of jam, and nothing flows.",
+    "formation": "traffic (noun) + jam (noun: things pressed so tightly together that they cannot move) → traffic jam (noun). A compound written as two words.",
+    "affixes": [],
+    "forms": [
+     "traffic jams"
+    ]
+   },
+   {
+    "word": "traffic light",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A set of red, yellow and green lights at a place where roads meet, which tells drivers when to stop and when to go.",
+    "bn": "ট্রাফিক বাতি; ট্রাফিক সিগন্যাল",
+    "ipa": "/ˈtræfɪk laɪt/",
+    "say": "TRAF-ik lyte",
+    "ex": {
+     "everyday": "Turn left at the second traffic light and the pharmacy is on your right.",
+     "professional": "The city plans to put a traffic light outside the factory gate, where trucks enter the main road.",
+     "speaking": "In my hometown a lot of drivers don't stop when the traffic light turns red, which is really dangerous.",
+     "writing": "A traffic light at a busy crossing protects people on foot as well as drivers."
+    },
+    "syn": [
+     "traffic signal",
+     "stoplight"
+    ],
+    "ant": [],
+    "col": [
+     "stop at the traffic light",
+     "wait at the traffic lights",
+     "the traffic light turns green",
+     "a red traffic light",
+     "a set of traffic lights"
+    ],
+    "grammar": "Countable noun, two words. One signal is a traffic light; people also say \"the traffic lights\" (plural) for the lights at one crossing, especially in British English. Use at: Stop at the traffic light. In American English \"stoplight\" and \"traffic signal\" are also common.",
+    "mistakes": "Say \"Turn left at the traffic light\", not \"on the traffic light\" or \"in the traffic light\". Do not say that the light is \"closed\" or \"open\"; say \"The light is red\" or \"The light is green\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Three colors, three orders: red says stop, yellow says get ready, green says go. The light controls the traffic, so it is the traffic light.",
+    "formation": "traffic (noun) + light (noun) → traffic light (noun). A compound written as two words: the light that controls the traffic.",
+    "affixes": [],
+    "forms": [
+     "traffic lights"
+    ]
+   },
+   {
+    "word": "trafficker",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who buys, sells or moves something illegal, such as drugs or weapons, or who illegally sells people.",
+    "bn": "পাচারকারী; অবৈধ ব্যবসায়ী",
+    "ipa": "/ˈtræfɪkər/",
+    "say": "TRAF-ih-kur",
+    "ex": {
+     "everyday": "The film tells the story of a village boy who escapes from a trafficker.",
+     "professional": "Border officers are trained to notice the tricks that traffickers use to hide illegal goods.",
+     "speaking": "I think traffickers who cheat poor families with false job offers deserve very long prison sentences.",
+     "writing": "Poverty and a lack of education make young people easy targets for human traffickers."
+    },
+    "syn": [
+     "smuggler",
+     "dealer"
+    ],
+    "ant": [],
+    "col": [
+     "a drug trafficker",
+     "a human trafficker",
+     "an arms trafficker",
+     "a convicted trafficker",
+     "a gang of traffickers"
+    ],
+    "grammar": "Countable noun for a person. There is usually a word before it that names the illegal trade: a drug trafficker, human traffickers. The crime itself is trafficking (uncountable): drug trafficking, human trafficking. The verb is traffic, usually with in: to traffic in stolen goods.",
+    "mistakes": "Spelling: add k before -er, -ing and -ed: trafficker, trafficking, trafficked (not \"trafficer\"). Also, a trafficker has nothing to do with road traffic, so do not use the word for a driver or for a traffic police officer.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "TRAFFIC + K + ER. The k keeps the hard sound of the letter c. A trafficker keeps illegal goods moving, the way traffic keeps moving on a road.",
+    "formation": "traffic (verb: to buy and sell something illegally) + -er (a person who does it) → trafficker (noun). A k is added after the c: traffic → trafficker.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "traffickers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bridge",
+  "base": "bridge",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "transportation",
+   "urbanization",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Bridge is the noun: a structure that carries a road, a railway or a path over a river, a road or a valley. Bridge is also a verb: to make the space or the difference between two things smaller, as in \"bridge the gap\". A footbridge is a narrow bridge that is only for people who are walking.",
+  "root": {
+   "form": "brycg",
+   "origin": "Old English",
+   "meaning": "a bridge"
+  },
+  "usage": {
+   "basic": "Online classes can make the difference between city schools and village schools smaller.",
+   "improved": "Online classes can help to bridge the gap between city schools and village schools.",
+   "target": "bridge the gap",
+   "why": "\"Bridge the gap\" gives a clear picture: two sides with a space between them, and something that joins them. It is a common phrase in formal writing about differences in income, education or opportunity.",
+   "avoid": "Do not use the verb for ordinary physical joining. \"I bridged the two pieces of paper with tape\" sounds strange; say \"I joined them\" or \"I stuck them together\". The verb is used mostly with gap, divide, gulf and difference."
+  },
+  "related": [
+   {
+    "word": "overpass",
+    "note": "A bridge that carries one road over another road. In British English it is often called a flyover."
+   },
+   {
+    "word": "tunnel",
+    "note": "A passage that goes under the ground, a river or a mountain. A bridge goes over; a tunnel goes under or through."
+   },
+   {
+    "word": "link",
+    "note": "To join two things, or the thing that joins them. It is more general than bridge and can be used for almost any connection."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "bride",
+    "note": "A woman on her wedding day. Only one letter is missing, but the sound is different: BRYDE, with a long vowel and a d sound at the end."
+   }
+  ],
+  "members": [
+   {
+    "word": "bridge",
+    "pos": "noun",
+    "role": "base",
+    "def": "A structure built over a river, a road or a railway so that people or vehicles can cross from one side to the other.",
+    "bn": "সেতু; পুল",
+    "ipa": "/brɪdʒ/",
+    "say": "BRIJ",
+    "ex": {
+     "everyday": "We walked across the old bridge to reach the market on the other side of the river.",
+     "professional": "The engineers closed the bridge for two days to check it for damage after the flood.",
+     "speaking": "There's a long bridge near my grandparents' village, and I love watching the boats from it.",
+     "writing": "A new bridge can change the economy of a whole region by cutting the travel time to the nearest city."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "cross a bridge",
+     "build a bridge",
+     "a bridge over the river",
+     "a railway bridge",
+     "a suspension bridge",
+     "a bridge between two cultures"
+    ],
+    "grammar": "Countable noun. Prepositions: a bridge over or across a river; go over or across a bridge; stand on a bridge. It is also used for a connection between two different groups or ideas: a bridge between school and work.",
+    "mistakes": "Spelling: bridge has a d before the g (not \"brige\"), like edge and judge. The d is not said as a separate sound. The usual phrases are \"a bridge over the river\" and \"a bridge across the river\"; \"a bridge of the river\" is not natural.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "A bridge has one job: to join two sides. Keep that picture and the verb is easy too: to bridge a gap is to join two sides.",
+    "formation": "Base word. An old English word (Old English brycg) that has always meant a structure for crossing water.",
+    "affixes": [],
+    "forms": [
+     "bridges"
+    ]
+   },
+   {
+    "word": "bridge",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make the space or the difference between two things or groups smaller; to connect two sides.",
+    "bn": "ব্যবধান কমানো; সংযোগ ঘটানো",
+    "ipa": "/brɪdʒ/",
+    "say": "BRIJ",
+    "ex": {
+     "everyday": "Video calls help to bridge the distance between my sister abroad and the rest of the family.",
+     "professional": "The training program bridges the gap between what students learn and what employers need.",
+     "speaking": "I think sport can bridge differences between people who have nothing else in common.",
+     "writing": "Governments should invest in rural schools in order to bridge the gap between urban and rural education."
+    },
+    "syn": [
+     "connect",
+     "link",
+     "narrow"
+    ],
+    "ant": [
+     "widen",
+     "divide"
+    ],
+    "col": [
+     "bridge the gap",
+     "bridge the divide",
+     "bridge the differences",
+     "bridge the gulf",
+     "bridge the digital divide"
+    ],
+    "grammar": "Transitive verb: it needs an object, most often gap, divide, gulf or difference. Pattern: bridge the gap between A and B. It can also mean to form a bridge over something (a wooden walkway bridges the stream), but that use is less common.",
+    "mistakes": "Do not add a preposition after the verb: say \"bridge the gap\", not \"bridge over the gap\" or \"bridge up the gap\". And the gap is between two things: \"the gap between rich and poor\", not \"the gap of rich and poor\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Picture two cliffs with a gap between them. When you bridge the gap, you put a bridge across, and the two sides can meet.",
+    "formation": "bridge (noun) → bridge (verb), with no change in form. To bridge something is to act like a bridge and join two sides.",
+    "affixes": [],
+    "forms": [
+     "bridges",
+     "bridged",
+     "bridging"
+    ]
+   },
+   {
+    "word": "footbridge",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A narrow bridge that is only for people who are walking, not for cars.",
+    "bn": "পদচারী সেতু; ফুটওভার ব্রিজ",
+    "ipa": "/ˈfʊtbrɪdʒ/",
+    "say": "FUUT-brij",
+    "ex": {
+     "everyday": "Use the footbridge to cross the highway; it is much safer than running between the cars.",
+     "professional": "The plan includes a footbridge that links the train station to the new offices.",
+     "speaking": "Near my college there's a footbridge over the main road, but honestly many students don't bother to use it.",
+     "writing": "Building a footbridge near every school on a busy road would reduce the number of accidents involving children."
+    },
+    "syn": [
+     "pedestrian bridge"
+    ],
+    "ant": [],
+    "col": [
+     "cross the footbridge",
+     "use the footbridge",
+     "a footbridge over the road",
+     "a wooden footbridge",
+     "a narrow footbridge"
+    ],
+    "grammar": "Countable noun, written as one word. The prepositions are the same as for bridge: a footbridge over the railway; walk across the footbridge. In American English \"pedestrian bridge\" is also common, and in South Asia people often say \"foot overbridge\" for the same thing.",
+    "mistakes": "Write it as one word: footbridge, not \"foot bridge\". The plural is footbridges, not \"feetbridge\": the first part of a compound noun does not change.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Foot + bridge: a bridge for feet, not for wheels.",
+    "formation": "foot (noun) + bridge (noun) → footbridge (noun). A compound written as one word: a bridge for people on foot.",
+    "affixes": [],
+    "forms": [
+     "footbridges"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pilot",
+  "base": "pilot",
+  "lists": [
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "transportation",
+   "employment",
+   "technology"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Pilot is the noun: the person who flies a plane. Pilot is also a verb: to fly a plane, or to test a new plan with a small group before using it everywhere. A copilot is the second pilot, who helps the main pilot. Autopilot is the system that steers a plane by itself, without the pilot's hands on the controls.",
+  "root": {
+   "form": "pilote",
+   "origin": "French, from Italian",
+   "meaning": "the person who steers a ship"
+  },
+  "usage": {
+   "basic": "The school will try the new timetable in two classes first, before using it in the whole school.",
+   "improved": "The school will pilot the new timetable in two classes before using it in the whole school.",
+   "target": "pilot",
+   "why": "To pilot a plan means to give it a small, careful first test. One verb says both \"try it\" and \"on a small scale first\", which is why it is common in reports and essays about new policies.",
+   "avoid": "Do not use pilot for driving a car, a bus or a train. \"He pilots a taxi\" sounds wrong; say \"He drives a taxi\". Pilot is for planes and helicopters and, less often, for ships."
+  },
+  "related": [
+   {
+    "word": "captain",
+    "note": "The pilot who is in charge of a plane, or the person in charge of a ship. Every captain of a plane is a pilot, but not every pilot is the captain."
+   },
+   {
+    "word": "crew",
+    "note": "All the people who work on a plane or a ship: the pilots and the cabin staff together."
+   },
+   {
+    "word": "trial",
+    "note": "A test of something new to see whether it works. A pilot is a small trial that comes before the full program."
+   }
+  ],
+  "members": [
+   {
+    "word": "pilot",
+    "pos": "noun",
+    "role": "base",
+    "def": "A person whose job is to fly a plane or a helicopter.",
+    "bn": "বিমানচালক; পাইলট",
+    "ipa": "/ˈpaɪlət/",
+    "say": "PY-lut",
+    "ex": {
+     "everyday": "The pilot told us that we would land twenty minutes early.",
+     "professional": "Every pilot must pass a medical test each year to keep the license.",
+     "speaking": "When I was a child I wanted to be a pilot, mainly because I loved the uniform.",
+     "writing": "Training a pilot takes years, which is one reason why air travel remains expensive."
+    },
+    "syn": [
+     "aviator"
+    ],
+    "ant": [],
+    "col": [
+     "an airline pilot",
+     "a fighter pilot",
+     "a trained pilot",
+     "a pilot's license",
+     "a pilot project",
+     "a pilot study"
+    ],
+    "grammar": "Countable noun. Before another noun, pilot can also mean \"done as a small first test\": a pilot project, a pilot study, a pilot program. In that use it always comes before the noun.",
+    "mistakes": "A pilot flies a plane. A person who controls a car, a bus or a train is a driver, so do not say \"the pilot of the bus\". Pronunciation: the first syllable sounds like \"pie\" (PY-lut), not \"pee-lot\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "The pIlot flIes hIgh in the sky: the first syllable has the same long sound as fly, high and sky.",
+    "formation": "Base word. It came from French pilote, which first meant the person who steers a ship. When planes were invented, the word moved from the sea to the air.",
+    "affixes": [],
+    "forms": [
+     "pilots"
+    ],
+    "senses": [
+     {
+      "id": "pilot|noun#2",
+      "def": "A small first test of a new plan, product or TV show, done to see whether it works before it is used widely.",
+      "bn": "পরীক্ষামূলক প্রকল্প",
+      "ex": "The pilot went well, so the program will start in all ten branches next year."
+     }
+    ]
+   },
+   {
+    "word": "pilot",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To fly a plane; also, to test a new plan or product with a small group before using it everywhere.",
+    "bn": "বিমান চালানো; পরীক্ষামূলকভাবে চালু করা",
+    "ipa": "/ˈpaɪlət/",
+    "say": "PY-lut",
+    "ex": {
+     "everyday": "My cousin piloted a small plane for the first time last month.",
+     "professional": "We are piloting the new booking system in one office before we use it across the company.",
+     "speaking": "My college piloted online exams last year, and I was one of the students who tried them.",
+     "writing": "A new policy should be piloted in a few districts before it is introduced across the country."
+    },
+    "syn": [
+     "fly",
+     "test",
+     "trial"
+    ],
+    "ant": [],
+    "col": [
+     "pilot a plane",
+     "pilot a program",
+     "pilot a scheme",
+     "pilot a new system",
+     "be piloted in schools"
+    ],
+    "grammar": "Transitive verb: pilot something. In the \"test\" meaning it is often passive: The scheme was piloted in three schools. The stress stays on the first syllable in every form: PY-lut-id, PY-lut-ing.",
+    "mistakes": "Spelling: one t in piloted and piloting, because the last syllable of pilot is not stressed (not \"pilotted\"). Also, do not use pilot for cars or buses; use drive.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A new plane makes a short test flight before it carries passengers. In the same way, you pilot an idea with a small group before everyone uses it.",
+    "formation": "pilot (noun) → pilot (verb), with no change in form. First it meant to guide a ship or fly a plane; later, to guide a new idea through a first small test.",
+    "affixes": [],
+    "forms": [
+     "pilots",
+     "piloted",
+     "piloting"
+    ]
+   },
+   {
+    "word": "copilot",
+    "alt": [
+     "co-pilot"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "The second pilot in a plane, who helps the main pilot and can fly the plane if needed.",
+    "bn": "সহকারী বিমানচালক; সহ-পাইলট",
+    "ipa": "/ˈkoʊpaɪlət/",
+    "say": "KOH-py-lut",
+    "ex": {
+     "everyday": "The copilot came out to say hello to the children before the flight.",
+     "professional": "The captain and the copilot go through a safety checklist before every takeoff.",
+     "speaking": "My uncle worked as a copilot for six years before he became a captain.",
+     "writing": "On long flights the copilot shares the work, so that neither pilot becomes dangerously tired."
+    },
+    "syn": [
+     "first officer"
+    ],
+    "ant": [],
+    "col": [
+     "the pilot and copilot",
+     "work as a copilot",
+     "the copilot's seat",
+     "an experienced copilot",
+     "act as copilot"
+    ],
+    "grammar": "Countable noun. Written copilot or co-pilot; both are correct. In airlines the job title is usually \"first officer\". In everyday speech, the person who sits beside the driver of a car and reads the map is sometimes jokingly called the copilot.",
+    "mistakes": "Stress the first syllable: KOH-py-lut. Do not write it as two separate words (\"co pilot\"); use copilot or co-pilot. And remember that a copilot is a fully trained pilot, not a student.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "co- means \"together\" (co-worker, cooperate). The copilot flies together with the pilot.",
+    "formation": "co- (together, with) + pilot (noun) → copilot (noun): a pilot who works together with the main pilot.",
+    "affixes": [
+     "co-"
+    ],
+    "forms": [
+     "copilots"
+    ]
+   },
+   {
+    "word": "autopilot",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A system that steers a plane, a ship or a car by itself, so that the person does not have to control it all the time.",
+    "bn": "স্বয়ংক্রিয় চালনা ব্যবস্থা; অটোপাইলট",
+    "ipa": "/ˈɔːtoʊpaɪlət/",
+    "say": "AW-toh-py-lut",
+    "ex": {
+     "everyday": "I was so tired that I made breakfast on autopilot and put salt in my tea.",
+     "professional": "After reaching the correct height, the crew switched on the autopilot.",
+     "speaking": "I've taken the same road to college for three years, so I basically walk there on autopilot.",
+     "writing": "Even when the autopilot is flying the plane, trained pilots must watch the instruments at all times."
+    },
+    "syn": [
+     "automatic pilot"
+    ],
+    "ant": [
+     "manual control"
+    ],
+    "col": [
+     "on autopilot",
+     "switch on the autopilot",
+     "turn off the autopilot",
+     "fly on autopilot",
+     "run on autopilot"
+    ],
+    "grammar": "Usually uncountable or singular: on autopilot, the autopilot. The common phrase \"on autopilot\" also means doing something without thinking, because you have done it so many times: I answered the questions on autopilot.",
+    "mistakes": "The preposition is on: \"The plane was on autopilot\", not \"in autopilot\" or \"by autopilot\". Write it as one word: autopilot, not \"auto pilot\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "auto- means \"by itself\" (automatic, autocorrect). Autopilot is the pilot that works by itself.",
+    "formation": "auto- (by itself, as in automatic) + pilot (noun) → autopilot (noun): a system that does the pilot's steering by itself.",
+    "affixes": [
+     "auto-"
+    ],
+    "forms": [
+     "autopilots"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fuel",
+  "base": "fuel",
+  "lists": [
+   "oxford3000",
+   "everyday",
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "transportation",
+   "environment",
+   "economy"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Fuel is the noun: something that is burned to produce heat or power, such as gas, oil, coal or wood. Fuel is also a verb: to give fuel to something, or to make a feeling or a problem stronger. To refuel is to fill a vehicle or a plane with fuel again. Biofuel is fuel made from plants or from animal waste, not from oil or coal.",
+  "root": {
+   "form": "focus",
+   "origin": "Latin, through Old French",
+   "meaning": "fireplace: fuel was first the wood for the fire"
+  },
+  "usage": {
+   "basic": "The news about job cuts made the workers' anger stronger.",
+   "improved": "The news about job cuts fueled the workers' anger.",
+   "target": "fueled",
+   "why": "\"Fueled\" gives the picture of adding fuel to a fire: the anger was already there, and the news made it burn more strongly. One exact verb replaces \"made ... stronger\".",
+   "avoid": "In this meaning the verb is for strong forces such as anger, fear, rumors, growth, demand and inflation. \"The tea fueled my happiness\" sounds odd; say \"The tea made me happy\". Also, in everyday American speech the liquid for a car is usually called gas: \"I need to get gas\" is more natural than \"I need to buy fuel\"."
+  },
+  "related": [
+   {
+    "word": "fossil fuel",
+    "note": "Coal, oil or natural gas: a fuel formed under the ground over millions of years. It is the usual contrast with biofuel and with renewable energy."
+   },
+   {
+    "word": "gasoline",
+    "note": "The liquid fuel used in most cars. Americans usually say gas; British speakers say petrol."
+   },
+   {
+    "word": "energy",
+    "note": "The power that makes machines work and gives light and heat. Fuel is a material; energy is what you get when the fuel is burned."
+   }
+  ],
+  "members": [
+   {
+    "word": "fuel",
+    "pos": "noun",
+    "role": "base",
+    "def": "A material such as gas, oil, coal or wood that is burned to produce heat or power.",
+    "bn": "জ্বালানি",
+    "ipa": "/ˈfjuːəl/",
+    "say": "FYOO-ul",
+    "ex": {
+     "everyday": "The car was almost out of fuel, so we stopped at the next station.",
+     "professional": "Rising fuel costs have forced the company to raise its delivery charges.",
+     "speaking": "In my village many families still use wood as fuel for cooking.",
+     "writing": "Cleaner fuels are needed if cities are to improve the quality of their air."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "fuel prices",
+     "run out of fuel",
+     "fuel consumption",
+     "a fuel tank",
+     "save fuel",
+     "clean fuel"
+    ],
+    "grammar": "Usually uncountable: a lot of fuel, some fuel. It is countable when you mean different kinds: fuels such as coal and gas. It often comes before another noun: fuel prices, a fuel tank, fuel costs.",
+    "mistakes": "Do not use the plural for an amount: say \"We need more fuel\", not \"We need more fuels\". Pronunciation: FYOO-ul, with a y sound after the f; it does not sound like \"full\" or \"fool\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Think of the fuel needle in a car. When it points to E for empty, there is no fuel, and without fuel nothing moves.",
+    "formation": "Base word. It came through Old French from Latin focus (fireplace): fuel was first the wood for the fire.",
+    "affixes": [],
+    "forms": [
+     "fuels"
+    ],
+    "senses": [
+     {
+      "id": "fuel|noun#2",
+      "def": "Something that makes a strong feeling, an argument or a bad situation grow.",
+      "bn": "ইন্ধন",
+      "ex": "His rude reply only added fuel to the argument."
+     }
+    ]
+   },
+   {
+    "word": "fuel",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make a feeling, a problem or an activity stronger or faster; also, to supply something with fuel.",
+    "bn": "ইন্ধন জোগানো; বাড়িয়ে তোলা; জ্বালানি জোগানো",
+    "ipa": "/ˈfjuːəl/",
+    "say": "FYOO-ul",
+    "ex": {
+     "everyday": "The player's silence only fueled rumors that he was leaving the team.",
+     "professional": "Cheap loans fueled a rapid rise in house prices.",
+     "speaking": "I think social media fuels a lot of jealousy, because people only post their best moments.",
+     "writing": "Rapid population growth has fueled the demand for housing in many cities."
+    },
+    "syn": [
+     "feed",
+     "drive",
+     "increase"
+    ],
+    "ant": [
+     "reduce",
+     "calm"
+    ],
+    "col": [
+     "fuel growth",
+     "fuel fears",
+     "fuel rumors",
+     "fuel demand",
+     "fuel inflation",
+     "be fueled by"
+    ],
+    "grammar": "Transitive verb: something fuels something. It is common in the passive with by: growth fueled by exports; a bus fueled by natural gas. American spelling: fueled, fueling. British spelling: fuelled, fuelling.",
+    "mistakes": "Do not add a preposition: say \"The news fueled his anger\", not \"fueled to his anger\" or \"fueled up his anger\". (\"Fuel up\" exists, but it means to fill a vehicle with fuel.)",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Pour fuel on a fire and it burns higher. When something fuels anger, fear or growth, it makes that burn higher too.",
+    "formation": "fuel (noun) → fuel (verb), with no change in form. First it meant to give fuel to an engine or a fire; then, to feed a feeling or a trend.",
+    "affixes": [],
+    "forms": [
+     "fuels",
+     "fueled",
+     "fueling",
+     "fuelled",
+     "fuelling"
+    ]
+   },
+   {
+    "word": "refuel",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To fill a plane, a ship or a vehicle with fuel again so that it can continue its journey.",
+    "bn": "পুনরায় জ্বালানি ভরা; আবার জ্বালানি নেওয়া",
+    "ipa": "/ˌriːˈfjuːəl/",
+    "say": "ree-FYOO-ul",
+    "ex": {
+     "everyday": "We stopped to refuel the car and buy some snacks before the long drive.",
+     "professional": "The aircraft will refuel in the capital before continuing to its final stop.",
+     "speaking": "On our road trip we refueled twice, and each stop was a nice chance to stretch my legs.",
+     "writing": "Electric vehicles will become more popular when drivers can recharge them as quickly as they can refuel a gasoline car."
+    },
+    "syn": [
+     "fill up",
+     "top up"
+    ],
+    "ant": [],
+    "col": [
+     "stop to refuel",
+     "refuel a plane",
+     "refuel the car",
+     "refuel in the air",
+     "a refueling stop"
+    ],
+    "grammar": "With or without an object: The plane refueled in the capital. / The crew refueled the plane. American spelling: refueled, refueling. British spelling: refuelled, refuelling. Informally it also means to eat or rest so that your energy comes back: We stopped for lunch to refuel.",
+    "mistakes": "Re- already means \"again\", so do not add \"again\" unless you mean one more time after that. For an ordinary car, everyday speech prefers \"fill up\" or \"get gas\". Refuel is correct for cars too, but it is more common for planes, ships and racing cars.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "re- = again (reuse, rewrite). Refuel = fuel again, so that the journey can go on.",
+    "formation": "re- (again) + fuel (verb) → refuel (verb): to put fuel in again.",
+    "affixes": [
+     "re-"
+    ],
+    "forms": [
+     "refuels",
+     "refueled",
+     "refueling",
+     "refuelled",
+     "refuelling"
+    ]
+   },
+   {
+    "word": "biofuel",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A fuel made from plants or from animal waste, not from oil or coal.",
+    "bn": "জৈব জ্বালানি",
+    "ipa": "/ˈbaɪoʊfjuːəl/",
+    "say": "BY-oh-fyoo-ul",
+    "ex": {
+     "everyday": "The new city buses run on biofuel made from used cooking oil.",
+     "professional": "The farm sells part of its sugarcane crop to a factory that turns it into biofuel.",
+     "speaking": "I think biofuels are a good idea, as long as farmers still have enough land to grow food.",
+     "writing": "Biofuels can reduce a country's need for imported oil, but growing crops for fuel may push up the price of food."
+    },
+    "syn": [],
+    "ant": [
+     "fossil fuel"
+    ],
+    "col": [
+     "run on biofuel",
+     "produce biofuel",
+     "biofuel crops",
+     "biofuel production",
+     "switch to biofuels"
+    ],
+    "grammar": "Uncountable when you speak in general: a bus that runs on biofuel. Countable for different kinds: biofuels such as ethanol. It is written as one word, with no hyphen.",
+    "mistakes": "A biofuel is not a fossil fuel: it is made from plants that grew recently, not from material that lay under the ground for millions of years. Write it as one word, not \"bio fuel\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "bio- means life (biology is the study of living things). Biofuel is fuel from living things: plants and waste.",
+    "formation": "bio- (life, living things) + fuel (noun) → biofuel (noun): fuel made from plants or other living material.",
+    "affixes": [
+     "bio-"
+    ],
+    "forms": [
+     "biofuels"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "brake",
+  "base": "brake",
+  "lists": [
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "transportation"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Brake is the noun: the part of a car, a bicycle or a train that makes it slow down or stop. Brake is also the verb: to make a vehicle slow down or stop by using this part. A handbrake is the brake that the driver pulls by hand to keep a parked car from moving.",
+  "usage": {
+   "basic": "The driver stopped the car very quickly when a dog ran into the road.",
+   "improved": "The driver braked hard when a dog ran into the road.",
+   "target": "braked",
+   "why": "\"Braked\" names the exact action: pressing the brake to slow down or stop. \"Brake hard\" is the natural phrase for doing this suddenly and with force.",
+   "avoid": "Brake is for vehicles. Do not use it for stopping an activity or a machine that does not travel: \"Please brake the music\" and \"I braked my work\" are wrong; say \"stop\" or \"pause\"."
+  },
+  "related": [
+   {
+    "word": "accelerate",
+    "note": "To go faster. It is the opposite of brake: you accelerate with the gas pedal and slow down with the brake."
+   },
+   {
+    "word": "slow down",
+    "note": "To go less fast, in any way. Braking is one way to slow down; taking your foot off the gas pedal is another."
+   },
+   {
+    "word": "skid",
+    "note": "To slide across the road without control, for example when a driver brakes too hard on a wet road."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "break",
+    "note": "To damage something so that it is in pieces, or a short rest. It sounds exactly the same as brake, but the spelling and the meaning are different, and its past form is broke."
+   }
+  ],
+  "members": [
+   {
+    "word": "brake",
+    "pos": "noun",
+    "role": "base",
+    "def": "The part of a vehicle that makes it go slower or stop.",
+    "bn": "ব্রেক; গতিরোধক যন্ত্র",
+    "ipa": "/breɪk/",
+    "say": "BRAYK",
+    "ex": {
+     "everyday": "The brakes on my bicycle are not working well, so I need to get them fixed.",
+     "professional": "Every truck has its brakes checked before it leaves the depot.",
+     "speaking": "My father always tells me to test the brakes before I ride my motorbike in the rain.",
+     "writing": "High interest rates act as a brake on spending, because borrowing becomes more expensive."
+    },
+    "syn": [],
+    "ant": [
+     "accelerator"
+    ],
+    "col": [
+     "hit the brakes",
+     "put on the brakes",
+     "the brake pedal",
+     "the front brake",
+     "the brakes failed",
+     "a brake on growth"
+    ],
+    "grammar": "Countable noun, very often plural because a vehicle has more than one: The brakes failed. Verbs: put on, apply or (informal) hit the brakes; take your foot off the brake. \"A brake on something\" means a thing that slows it down: a brake on economic growth.",
+    "mistakes": "Do not confuse brake with break. They sound the same, but a brake stops a car, and a break is a short rest or the act of breaking something. Write \"the car's brakes\", not \"the car's breaks\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "BrAKE has AKE like lAKE: use the brake before you roll into the lake. BrEAk has EA like tEA: a tea break.",
+    "formation": "Base word. Its origin is not certain. The noun came first, and the verb was made from it.",
+    "affixes": [],
+    "forms": [
+     "brakes"
+    ]
+   },
+   {
+    "word": "brake",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make a vehicle go slower or stop by using the brakes.",
+    "bn": "ব্রেক কষা; ব্রেক করা",
+    "ipa": "/breɪk/",
+    "say": "BRAYK",
+    "ex": {
+     "everyday": "She braked just in time when the child ran out between the parked cars.",
+     "professional": "Drivers are trained to brake gently on wet roads so that the bus does not slide.",
+     "speaking": "When I was learning to drive, I always braked too hard and my poor instructor was thrown forward.",
+     "writing": "A tired driver brakes more slowly, which increases the risk of an accident."
+    },
+    "syn": [
+     "slow down",
+     "stop"
+    ],
+    "ant": [
+     "accelerate",
+     "speed up"
+    ],
+    "col": [
+     "brake hard",
+     "brake suddenly",
+     "brake sharply",
+     "brake gently",
+     "brake in time",
+     "braking distance"
+    ],
+    "grammar": "Usually intransitive, with no object: The driver braked. It is often followed by an adverb (brake hard, sharply, suddenly) or by for or at: brake for a dog, brake at the corner. The -ing form is used like a noun in \"braking distance\" and \"emergency braking\".",
+    "mistakes": "The past form is braked, not \"broke\" (broke is the past of break). Say \"He braked suddenly\", not \"He broke suddenly\". Also write \"He pressed the brake\", not \"He pressed the break\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "Regular and simple: brake, braked, braked. If you braked, the car is fine. If you broke something, it needs to be repaired.",
+    "formation": "brake (noun) → brake (verb), with no change in form: to use the brake.",
+    "affixes": [],
+    "forms": [
+     "brakes",
+     "braked",
+     "braking"
+    ]
+   },
+   {
+    "word": "handbrake",
+    "alt": [
+     "hand brake"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "A brake that the driver pulls or switches on by hand, used to stop a parked car from moving.",
+    "bn": "হ্যান্ডব্রেক; হাতে টানা ব্রেক",
+    "ipa": "/ˈhændbreɪk/",
+    "say": "HAND-brayk",
+    "ex": {
+     "everyday": "Don't forget to put the handbrake on when you park on a hill.",
+     "professional": "The mechanic found that the handbrake cable was loose and replaced it.",
+     "speaking": "During my first driving lesson I tried to drive away with the handbrake still on, which was really embarrassing.",
+     "writing": "A driver who leaves a vehicle on a slope without the handbrake on puts other road users in danger."
+    },
+    "syn": [
+     "parking brake",
+     "emergency brake"
+    ],
+    "ant": [],
+    "col": [
+     "put the handbrake on",
+     "pull the handbrake",
+     "release the handbrake",
+     "take the handbrake off",
+     "leave the handbrake on"
+    ],
+    "grammar": "Countable noun, usually \"the handbrake\". Verbs: put on, pull or apply the handbrake; release it or take it off. Handbrake is the usual word in British English and is widely understood. In American English the same part is more often called the parking brake or the emergency brake.",
+    "mistakes": "Say \"put the handbrake on\" or \"pull the handbrake\", not \"close the handbrake\" or \"give the handbrake\". Spelling: handbrake, not \"handbreak\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "The foot brake is under your foot; the handbrake is beside your hand. Hand + brake.",
+    "formation": "hand (noun) + brake (noun) → handbrake (noun). A compound written as one word: the brake you work by hand, not with your foot.",
+    "affixes": [],
+    "forms": [
+     "handbrakes"
+    ]
+   }
+  ]
+ }
+]

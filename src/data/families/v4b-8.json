@@ -1,0 +1,490 @@
+[
+ {
+  "id": "weather",
+  "base": "weather",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "environment"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Weather is the state of the air and sky at one time and place: sun, rain, wind, heat or cold. Weather is also a verb: to weather a storm or a crisis is to come through it safely, and stone or wood weathers when sun, wind and rain slowly change it. Weatherproof describes something that rain, wind and sun cannot damage or get through.",
+  "root": {
+   "form": "weder",
+   "origin": "Old English",
+   "meaning": "weather, air, sky; also wind or storm"
+  },
+  "usage": {
+   "basic": "The small shop had a very hard year but did not close.",
+   "improved": "The small shop managed to weather a very hard year.",
+   "target": "weather",
+   "why": "As a verb, \"weather\" compares a hard time to a storm that you come through safely. It is short, natural and common in news and business writing.",
+   "avoid": "Do not use \"weather\" for the usual conditions of a country over many years: that is climate. Say \"Bangladesh has a hot, wet climate\", not \"Bangladesh has a hot, wet weather\"."
+  },
+  "related": [
+   {
+    "word": "climate",
+    "note": "The usual weather of a place over many years. Weather changes from day to day; climate changes slowly."
+   },
+   {
+    "word": "forecast",
+    "note": "A statement of what the weather will probably be: the weather forecast for tomorrow."
+   },
+   {
+    "word": "season",
+    "note": "One of the parts of the year with its own kind of weather, such as winter or the rainy season."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "whether",
+    "note": "A word like \"if\": I don't know whether he will come. It sounds the same as weather but has a completely different job."
+   }
+  ],
+  "members": [
+   {
+    "word": "weather",
+    "pos": "noun",
+    "role": "base",
+    "def": "The state of the air and sky at a particular time and place, for example how hot, cold, wet, dry, sunny or windy it is.",
+    "bn": "আবহাওয়া",
+    "ipa": "/ˈweðər/",
+    "say": "WEDH-ur",
+    "ex": {
+     "everyday": "What's the weather like in your town today?",
+     "professional": "The match was moved to Friday because of bad weather.",
+     "speaking": "I prefer cool, dry weather, so my favorite time of year is just after the rainy season.",
+     "writing": "Extreme weather, such as floods and long periods of heat, is placing farmers under growing pressure."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "bad weather",
+     "hot weather",
+     "the weather forecast",
+     "weather conditions",
+     "extreme weather",
+     "weather permitting"
+    ],
+    "grammar": "Uncountable noun: no \"a\" and no plural in normal use. Say \"good weather\", \"What lovely weather!\" and \"in bad weather\". Ask \"What is the weather like?\". It often comes before another noun: a weather forecast, a weather report.",
+    "mistakes": "Do not say \"a weather\": \"We had a nice weather\" should be \"We had nice weather\". And do not ask \"How is the weather like?\"; say \"What is the weather like?\" or \"How is the weather?\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "Weather is what you get today; climate is what you expect every year. You check the weather before you leave the house.",
+    "formation": "A basic noun from Old English weder. The verb weather and the adjective weatherproof are built on it.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "weather",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To come safely through a difficult time; also, to change slowly in color or shape because of sun, wind and rain.",
+    "bn": "(সংকট) কাটিয়ে ওঠা; ঝড়ঝাপটা সামলে টিকে থাকা; রোদ-বৃষ্টিতে ক্ষয়ে যাওয়া",
+    "ipa": "/ˈweðər/",
+    "say": "WEDH-ur",
+    "ex": {
+     "everyday": "Our family weathered some hard years when my father was out of work.",
+     "professional": "The company weathered the crisis by cutting costs instead of cutting jobs.",
+     "speaking": "I think close friends help you weather the difficult periods in your life.",
+     "writing": "Economies that depend on a single export are less able to weather a sudden fall in prices."
+    },
+    "syn": [
+     "survive",
+     "withstand",
+     "ride out",
+     "endure"
+    ],
+    "ant": [],
+    "col": [
+     "weather the storm",
+     "weather a crisis",
+     "weather the downturn",
+     "weather a difficult period",
+     "weather well"
+    ],
+    "grammar": "Regular verb: weather, weathered, weathering. The first meaning takes an object and no preposition: weather a crisis, weather the storm. The second is often without an object: The wood has weathered to a soft gray. The -ed form is common as an adjective: a weathered face, weathered stone.",
+    "mistakes": "Do not add a preposition: say \"The firm weathered the crisis\", not \"weathered through the crisis\". And do not write \"whether the storm\": whether means \"if\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A ship that weathers a storm is still floating when the storm has passed. A person or a business can do the same in hard times.",
+    "formation": "weather (noun) → weather (verb), with no change of form: to be changed by the weather, or to come safely through bad weather.",
+    "affixes": [],
+    "forms": [
+     "weathers",
+     "weathered",
+     "weathering"
+    ]
+   },
+   {
+    "word": "weatherproof",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Made so that rain, wind and sun cannot get in or cause damage.",
+    "bn": "রোদ-বৃষ্টি-ঝড় সহনশীল; আবহাওয়া-সহনশীল",
+    "ipa": "/ˈweðərpruːf/",
+    "say": "WEDH-ur-proof",
+    "ex": {
+     "everyday": "Take a weatherproof jacket, because it can rain at any time in the hills.",
+     "professional": "All outdoor cameras are supplied in a weatherproof case.",
+     "speaking": "I bought a weatherproof cover for my motorbike, since I have to park it outside.",
+     "writing": "Low-cost, weatherproof housing is an urgent need in areas that are regularly hit by storms."
+    },
+    "syn": [
+     "waterproof",
+     "weather-resistant"
+    ],
+    "ant": [],
+    "col": [
+     "a weatherproof jacket",
+     "weatherproof clothing",
+     "a weatherproof case",
+     "a weatherproof cover",
+     "weatherproof paint",
+     "fully weatherproof"
+    ],
+    "grammar": "Adjective, before a noun (a weatherproof cover) or after be (The tent is fully weatherproof). The same word is sometimes used as a verb, to weatherproof a house, meaning to protect it against the weather.",
+    "mistakes": "Weatherproof is wider than waterproof. A waterproof watch keeps water out; a weatherproof jacket protects against rain, wind and cold together. Write it as one word, not \"weather proof\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "X-proof means \"protected against X\": waterproof, fireproof, childproof, weatherproof.",
+    "formation": "weather (noun) + -proof (protected against) → weatherproof (adjective), written as one word. The same ending appears in waterproof and fireproof.",
+    "affixes": [
+     "-proof"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "crop",
+  "base": "crop",
+  "lists": [
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "environment",
+   "economy"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A crop is a plant that farmers grow in large amounts, such as rice, wheat or jute; it is also the amount gathered in one season. Crop is also a verb: to crop a photo or someone's hair is to cut part of it off. Cropland is land that is used for growing crops.",
+  "root": {
+   "form": "cropp",
+   "origin": "Old English",
+   "meaning": "the head or top of a plant, such as an ear of grain"
+  },
+  "usage": {
+   "basic": "The farmers lost most of the plants they were growing for food when the river flooded.",
+   "improved": "The farmers lost most of their crops when the river flooded.",
+   "target": "crops",
+   "why": "\"Crops\" is the exact word for plants grown on a farm for food or for sale. It is shorter, and it is the word used in news, geography and economics.",
+   "avoid": "Do not use \"crop\" for plants in a garden or in pots, or for wild plants. Flowers on a balcony are plants, not crops. A crop is grown on a farm in large amounts."
+  },
+  "related": [
+   {
+    "word": "harvest",
+    "note": "The time or the work of cutting and gathering a crop. The crop is the plants; the harvest is the gathering."
+   },
+   {
+    "word": "yield",
+    "note": "The amount that a field, a farm or a plant produces: a high yield of rice per acre."
+   },
+   {
+    "word": "grain",
+    "note": "The small hard seeds of food plants such as rice, wheat and corn; these plants are the most important food crops."
+   }
+  ],
+  "members": [
+   {
+    "word": "crop",
+    "pos": "noun",
+    "role": "base",
+    "def": "A plant such as rice, wheat or potatoes that farmers grow in large amounts; also, the amount of it that is gathered in one season.",
+    "bn": "ফসল; শস্য",
+    "ipa": "/krɑːp/",
+    "say": "KRAHP",
+    "ex": {
+     "everyday": "Rice is the main crop in my village.",
+     "professional": "The bank offers small loans to farmers who lose a crop to flood or drought.",
+     "speaking": "My uncle grows two crops a year, rice in the rainy season and vegetables in winter.",
+     "writing": "Rising temperatures may force farmers to switch to crops that need less water."
+    },
+    "syn": [
+     "harvest",
+     "yield",
+     "produce"
+    ],
+    "ant": [],
+    "col": [
+     "grow crops",
+     "a rice crop",
+     "a cash crop",
+     "crop failure",
+     "a good crop",
+     "food crops"
+    ],
+    "grammar": "Countable noun: a crop, crops. Grow, plant, harvest and lose are the usual verbs. \"A crop of\" + noun gives the amount: a good crop of potatoes. A cash crop is grown to be sold, not to feed the farmer's family.",
+    "mistakes": "Do not confuse crop with harvest. The crop is the plants, or the amount produced; the harvest is the time or work of gathering them. Say \"The farmers grow three crops a year\", not \"grow three harvests\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Picture a field of rice that is ready to cut. That field is the farmer's crop, and it is the farmer's income for the season.",
+    "formation": "A basic noun from Old English. The verb crop first meant to cut off the top of a plant, and cropland is crop + land.",
+    "affixes": [],
+    "forms": [
+     "crops"
+    ]
+   },
+   {
+    "word": "crop",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To cut off part of a photo or picture so that it is smaller or looks better; also, to cut hair very short.",
+    "bn": "(ছবি) ছেঁটে ছোট করা; (চুল) ছোট করে ছাঁটা",
+    "ipa": "/krɑːp/",
+    "say": "KRAHP",
+    "ex": {
+     "everyday": "I cropped the photo so that only our faces were showing.",
+     "professional": "Please crop the image to a square before you upload it to the website.",
+     "speaking": "Before I post a picture online, I usually crop it and make it a bit brighter.",
+     "writing": "A news photograph that has been cropped can give a very different impression of the same event."
+    },
+    "syn": [
+     "trim",
+     "cut",
+     "clip"
+    ],
+    "ant": [],
+    "col": [
+     "crop a photo",
+     "crop an image",
+     "crop the picture",
+     "cropped hair",
+     "closely cropped",
+     "crop up"
+    ],
+    "grammar": "Regular verb with a double p: crop, cropped, cropping. It takes an object: crop a picture. It is often passive: The photo was cropped; her hair was cropped short. The phrasal verb crop up has a different meaning: to appear suddenly (A problem has cropped up).",
+    "mistakes": "To crop a photo is to cut off its edges, not to make the whole picture smaller: for that, say resize. Spelling: cropped and cropping have two p's.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Long ago, to crop a plant was to cut off its top. Today you do the same to a photo: you cut off the parts you do not want.",
+    "formation": "crop (noun) → crop (verb), with no change of form. The first meaning was to cut off the top of a plant; from that came the idea of cutting anything short.",
+    "affixes": [],
+    "forms": [
+     "crops",
+     "cropped",
+     "cropping"
+    ]
+   },
+   {
+    "word": "cropland",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Land that is used for growing crops.",
+    "bn": "আবাদি জমি; ফসলি জমি; কৃষিজমি",
+    "ipa": "/ˈkrɑːplænd/",
+    "say": "KRAHP-land",
+    "ex": {
+     "everyday": "Much of the cropland around our village is now covered with houses.",
+     "professional": "The survey maps how much cropland in each district is under water during a normal rainy season.",
+     "speaking": "Where I grew up, there was cropland on every side, so the view changed color with each season.",
+     "writing": "As cities expand, valuable cropland is lost to housing and roads."
+    },
+    "syn": [
+     "farmland",
+     "arable land"
+    ],
+    "ant": [],
+    "col": [
+     "fertile cropland",
+     "loss of cropland",
+     "irrigated cropland",
+     "an area of cropland",
+     "convert cropland"
+    ],
+    "grammar": "Usually uncountable: a lot of cropland, an area of cropland. The plural croplands is used for wide areas: the croplands of the delta. It is mostly a word of geography, farming and environmental writing; in conversation people say farmland or fields.",
+    "mistakes": "Do not use the plural with a number: say \"two hectares of cropland\", not \"two croplands\". Cropland is only land where crops grow; land where cows and sheep feed is pasture.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Two simple words joined together: crop + land = the land where the crops grow.",
+    "formation": "crop (noun) + land (noun) → cropland (noun), a compound word written as one word.",
+    "affixes": [],
+    "forms": [
+     "croplands"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "harvest",
+  "base": "harvest",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "environment",
+   "economy"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Harvest is the time of year when crops are cut and gathered, the work of gathering them, and the amount gathered. Harvest is also the verb: to cut and gather a crop. A harvester is a machine that harvests a crop, or a person who does this work.",
+  "root": {
+   "form": "hærfest",
+   "origin": "Old English",
+   "meaning": "autumn, the season for gathering crops"
+  },
+  "usage": {
+   "basic": "The farmers cut and collect the rice in November.",
+   "improved": "The farmers harvest the rice in November.",
+   "target": "harvest",
+   "why": "\"Harvest\" covers cutting, collecting and bringing in the crop in one verb. It is the exact farming word.",
+   "avoid": "Do not use \"harvest\" for picking a few things for today's meal. \"I harvested two tomatoes for the salad\" can sound too big; \"I picked two tomatoes\" is the everyday choice. Harvest is for a whole crop."
+  },
+  "related": [
+   {
+    "word": "crop",
+    "note": "The plants that a farmer grows, or the amount produced. You grow a crop and then you harvest it."
+   },
+   {
+    "word": "reap",
+    "note": "An older word for cutting and gathering a grain crop. Today it is most common in the phrase \"reap the benefits\"."
+   },
+   {
+    "word": "yield",
+    "note": "The amount that a field or a farm produces: a high yield per acre."
+   }
+  ],
+  "members": [
+   {
+    "word": "harvest",
+    "pos": "noun",
+    "role": "base",
+    "def": "The time when crops are cut and gathered from the fields; also, the amount of the crop that is gathered.",
+    "bn": "ফসল কাটা; ফসল তোলার মৌসুম; ফলন",
+    "ipa": "/ˈhɑːrvɪst/",
+    "say": "HAR-vist",
+    "ex": {
+     "everyday": "The whole family helps in the fields during the rice harvest.",
+     "professional": "After a poor harvest, the price of onions rose sharply in the local markets.",
+     "speaking": "In my village, the harvest is the happiest time of the year, and it ends with a big festival.",
+     "writing": "A single failed harvest can push a farming family into debt for several years."
+    },
+    "syn": [
+     "crop",
+     "yield"
+    ],
+    "ant": [],
+    "col": [
+     "a good harvest",
+     "a poor harvest",
+     "the rice harvest",
+     "harvest time",
+     "a harvest festival",
+     "bring in the harvest"
+    ],
+    "grammar": "Countable and uncountable: a good harvest, three harvests a year, at harvest time. Prepositions: during the harvest, at harvest time. Adjectives for size: good, rich, record, poor, bad.",
+    "mistakes": "The harvest is the gathering, or the amount gathered, not the plants while they are growing. Say \"The crops are growing well\", not \"The harvests are growing well\". For size, say \"a good harvest\" or \"a poor harvest\", not \"a high harvest\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "In Old English this word meant autumn, the season when the fields are cut. Think of নবান্ন: the new rice is in, and the harvest is done.",
+    "formation": "A basic noun from Old English hærfest, which meant autumn. The verb harvest and the noun harvester are built on it.",
+    "affixes": [],
+    "forms": [
+     "harvests"
+    ]
+   },
+   {
+    "word": "harvest",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To cut and gather a crop; also, to collect something useful, such as rainwater or energy, so that it can be used.",
+    "bn": "ফসল কাটা; ফসল তোলা; সংগ্রহ করা",
+    "ipa": "/ˈhɑːrvɪst/",
+    "say": "HAR-vist",
+    "ex": {
+     "everyday": "We harvest the mangoes in early summer, before the heavy rains begin.",
+     "professional": "The cooperative harvests the tea by hand and sells it directly to buyers.",
+     "speaking": "My grandparents harvested rice with simple hand tools, which was very hard work.",
+     "writing": "Buildings that harvest rainwater can reduce the pressure on a city's water supply."
+    },
+    "syn": [
+     "gather",
+     "reap",
+     "pick",
+     "collect"
+    ],
+    "ant": [
+     "plant",
+     "sow"
+    ],
+    "col": [
+     "harvest a crop",
+     "harvest rice",
+     "harvest by hand",
+     "harvest rainwater",
+     "harvest energy",
+     "freshly harvested"
+    ],
+    "grammar": "Regular verb: harvest, harvested, harvesting. It takes an object: harvest wheat, harvest the fields. It is often passive: The grapes are harvested in September. Modern uses: harvest rainwater, harvest solar energy, harvest data.",
+    "mistakes": "Harvest takes a direct object with no preposition: \"They harvested the wheat\", not \"They harvested of the wheat\". It means gathering at the end of the season, so do not use it for planting: farmers sow in one season and harvest in a later one.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Sow, grow, harvest: three steps in a farmer's year. To harvest is the last step and the happiest one.",
+    "formation": "harvest (noun) → harvest (verb), with no change of form: to bring in the harvest.",
+    "affixes": [],
+    "forms": [
+     "harvests",
+     "harvested",
+     "harvesting"
+    ]
+   },
+   {
+    "word": "harvester",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A machine that cuts and gathers a crop; also, a person who harvests a crop.",
+    "bn": "ফসল কাটার যন্ত্র; ফসল কাটার শ্রমিক",
+    "ipa": "/ˈhɑːrvɪstər/",
+    "say": "HAR-vis-tur",
+    "ex": {
+     "everyday": "A big green harvester was moving slowly across the wheat field.",
+     "professional": "The cooperative bought a combine harvester that all of its member farms can share.",
+     "speaking": "These days, most farmers near my hometown hire a harvester instead of cutting the rice by hand.",
+     "writing": "With a mechanical harvester, a few workers can clear in a day a field that once needed many people for several days."
+    },
+    "syn": [
+     "reaper",
+     "picker"
+    ],
+    "ant": [],
+    "col": [
+     "a combine harvester",
+     "a rice harvester",
+     "a mechanical harvester",
+     "hire a harvester",
+     "drive a harvester"
+    ],
+    "grammar": "Countable noun: a harvester, harvesters. Today it usually means the machine. A combine harvester (often just \"a combine\") cuts the crop and separates the grain. For people, \"harvest workers\" is also common.",
+    "mistakes": "Do not use harvester for the farmer who owns the land or grows the crop. The farmer grows it; a harvester is the machine, or the worker, that cuts and gathers it.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-er names the doer or the machine that does the job: a printer prints, and a harvester harvests.",
+    "formation": "harvest (verb) + -er (a person or machine that does the action) → harvester (noun).",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "harvesters"
+    ]
+   }
+  ]
+ }
+]

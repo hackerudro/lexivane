@@ -1,0 +1,1146 @@
+[
+ {
+  "id": "balance",
+  "base": "balance",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "essential"
+  ],
+  "topics": [
+   "healthcare",
+   "employment",
+   "economy",
+   "environment"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Balance (noun) is a state in which things are equal or in the right amounts, or the ability to stay steady without falling. Balance (verb) means to keep steady, or to give the right amount of importance to different things. Balanced is the adjective: with all parts in the right amounts. Imbalance is the noun for a lack of balance. Unbalanced is the adjective: not equal, not fair, or not steady.",
+  "root": {
+   "form": "bilanx",
+   "origin": "Latin",
+   "meaning": "bi- (two) + lanx (a plate or pan): a weighing scale with two pans"
+  },
+  "usage": {
+   "basic": "It is hard to give the right amount of time to both work and family.",
+   "improved": "It is hard to find the right balance between work and family.",
+   "target": "balance",
+   "why": "\"A balance between A and B\" names the idea exactly: neither side gets too much or too little. It is the natural phrase in speaking and in essays.",
+   "avoid": "Do not use \"balance\" to mean \"the rest\" when you talk about people or things. \"The balance of the students went home\" sounds odd; say \"The rest of the students went home\". \"Balance\" for a remaining amount is natural only for money: \"Pay the balance by Friday.\""
+  },
+  "related": [
+   {
+    "word": "stability",
+    "note": "The state of staying the same and not changing suddenly. A stable thing stays in balance."
+   },
+   {
+    "word": "proportion",
+    "note": "The relation of one part to another or to the whole. A balanced meal has foods in the right proportions."
+   },
+   {
+    "word": "equilibrium",
+    "note": "A formal and scientific word for a state of balance between forces or influences."
+   }
+  ],
+  "members": [
+   {
+    "word": "balance",
+    "pos": "noun",
+    "role": "base",
+    "def": "A state in which different things are equal or in the right amounts; also, the ability to stay steady and not fall.",
+    "bn": "ভারসাম্য; সমতা",
+    "ipa": "/ˈbæləns/",
+    "say": "BAL-uns",
+    "ex": {
+     "everyday": "I lost my balance on the wet floor and nearly fell.",
+     "professional": "The new schedule gives staff a better balance between office days and days at home.",
+     "speaking": "I'm trying to find a balance between studying and resting, because last month I was exhausted.",
+     "writing": "Governments must strike a balance between economic growth and the protection of the environment."
+    },
+    "syn": [
+     "stability",
+     "evenness",
+     "equilibrium"
+    ],
+    "ant": [
+     "imbalance",
+     "instability"
+    ],
+    "col": [
+     "work-life balance",
+     "strike a balance",
+     "a balance between A and B",
+     "keep your balance",
+     "lose your balance",
+     "a healthy balance"
+    ],
+    "grammar": "Uncountable or singular: a balance between A and B; the balance of power. Keep your balance = stay steady; lose your balance = begin to fall. On balance = after thinking about all sides (On balance, the plan is a good one). For money it is countable: a bank balance.",
+    "mistakes": "Say \"lose your balance\", not \"lose the balance\". When you give a final opinion the phrase is \"on balance\", not \"in balance\": \"On balance, I agree with the plan.\"",
+    "senses": [
+     {
+      "id": "balance|noun#2",
+      "def": "The amount of money in a bank account, or the amount that you still have to pay.",
+      "bn": "হিসাবের স্থিতি; বাকি টাকা",
+      "ex": "I check my bank balance on my phone before I go shopping."
+     }
+    ],
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Picture an old weighing scale with two pans. When both pans are level, you have balance. The Latin word meant exactly that: two pans.",
+    "formation": "From Latin bilanx (having two pans), through Old French balance.",
+    "affixes": [],
+    "forms": [
+     "balances"
+    ]
+   },
+   {
+    "word": "balance",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To stay steady without falling, or to keep something steady; also, to give the right amount of time or importance to different things.",
+    "bn": "ভারসাম্য রাখা; সমতা বজায় রাখা; সামঞ্জস্য করা",
+    "ipa": "/ˈbæləns/",
+    "say": "BAL-uns",
+    "ex": {
+     "everyday": "The waiter balanced four plates on one arm.",
+     "professional": "The finance team must balance the budget before the end of the year.",
+     "speaking": "I find it hard to balance my job with my evening classes, so I plan every week carefully.",
+     "writing": "A fair transport policy balances the needs of drivers against the needs of people who walk or cycle."
+    },
+    "syn": [
+     "steady",
+     "even out",
+     "weigh"
+    ],
+    "ant": [
+     "upset"
+    ],
+    "col": [
+     "balance the budget",
+     "balance work and family",
+     "balance A against B",
+     "balance on one leg",
+     "balance the books",
+     "carefully balance"
+    ],
+    "grammar": "Transitive or intransitive. Balance (something) on something: She balanced on one leg. Balance A and B, or balance A with B = give both the right amount of attention. Balance A against B = compare how important they are. Balance the budget or the books = make spending equal to income.",
+    "mistakes": "Do not add \"between\" after the verb. Say \"balance work and family\" or \"balance work with family\", not \"balance between work and family\". \"Between\" goes with the noun: \"a balance between work and family\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "A tightrope walker balances with a long pole. In daily life the pole has work on one end and rest on the other.",
+    "formation": "balance (noun) → balance (verb): the same word used as a verb, with no change in spelling or sound.",
+    "affixes": [],
+    "forms": [
+     "balances",
+     "balanced",
+     "balancing"
+    ]
+   },
+   {
+    "word": "balanced",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having all parts in the right amounts; fair to all sides.",
+    "bn": "সুষম; ভারসাম্যপূর্ণ",
+    "ipa": "/ˈbælənst/",
+    "say": "BAL-unst",
+    "ex": {
+     "everyday": "Try to eat a balanced diet with plenty of vegetables and fruit.",
+     "professional": "The report gives a balanced view of the risks and the benefits.",
+     "speaking": "I think my life is quite balanced now, because I work hard but I also see my friends.",
+     "writing": "A balanced argument considers the opposing view before it reaches a conclusion."
+    },
+    "syn": [
+     "fair",
+     "even-handed",
+     "sensible"
+    ],
+    "ant": [
+     "unbalanced",
+     "biased",
+     "one-sided"
+    ],
+    "col": [
+     "a balanced diet",
+     "a balanced view",
+     "a balanced approach",
+     "a balanced argument",
+     "a balanced budget",
+     "well balanced"
+    ],
+    "grammar": "Adjective, mostly before a noun (a balanced diet) and also after be. Well-balanced is common: a well-balanced meal. It is the -ed form of the verb balance used as an adjective.",
+    "mistakes": "For food say \"a balanced diet\", not \"a balance diet\" or \"a balancing diet\". The final -d is hard to hear in speech, but it must be written.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "On a balanced plate no single food is too heavy on the scale: some rice, some fish, some vegetables.",
+    "formation": "balance (verb) + -ed → balanced (adjective); only -d is added because the verb ends in -e.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "imbalance",
+    "pos": "noun",
+    "role": "negative",
+    "def": "A situation in which two or more things are not equal or not in the right amounts, so that there is a problem.",
+    "bn": "ভারসাম্যহীনতা; অসমতা",
+    "ipa": "/ɪmˈbæləns/",
+    "say": "im-BAL-uns",
+    "ex": {
+     "everyday": "There is an imbalance in our class: twenty boys and only four girls.",
+     "professional": "The manager wants to correct the imbalance between senior and junior staff.",
+     "speaking": "I noticed an imbalance in my week, with too much screen time and almost no exercise.",
+     "writing": "A serious imbalance between the supply of housing and the demand for it pushes rents up in large cities."
+    },
+    "syn": [
+     "inequality",
+     "unevenness",
+     "gap"
+    ],
+    "ant": [
+     "balance",
+     "equality"
+    ],
+    "col": [
+     "an imbalance between A and B",
+     "a gender imbalance",
+     "a trade imbalance",
+     "an imbalance of power",
+     "correct an imbalance"
+    ],
+    "grammar": "Countable or uncountable: an imbalance between A and B; an imbalance in something; an imbalance of power. Verbs: create, cause, correct, address an imbalance.",
+    "mistakes": "The usual noun is imbalance, with im-. Do not write \"inbalance\" or \"disbalance\". The usual adjective takes a different prefix: unbalanced.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "IM-balance: \"I'M off balance.\" One side is too heavy and the scale tips.",
+    "formation": "im- (not) + balance (noun) → imbalance (noun). The prefix in- becomes im- before b, m and p, as in impossible.",
+    "affixes": [
+     "im-"
+    ],
+    "forms": [
+     "imbalances"
+    ]
+   },
+   {
+    "word": "unbalanced",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not equal or not in the right amounts; giving too much attention to one side.",
+    "bn": "ভারসাম্যহীন; অসম; একপেশে",
+    "ipa": "/ˌʌnˈbælənst/",
+    "say": "un-BAL-unst",
+    "ex": {
+     "everyday": "The washing machine shakes when the load is unbalanced.",
+     "professional": "The editor said the article was unbalanced because it gave only the company's side.",
+     "speaking": "My diet was really unbalanced when I lived alone, because I mostly ate rice and fried snacks.",
+     "writing": "An unbalanced economy that depends on a single industry is exposed to sudden shocks."
+    },
+    "syn": [
+     "uneven",
+     "one-sided",
+     "biased"
+    ],
+    "ant": [
+     "balanced",
+     "fair",
+     "even"
+    ],
+    "col": [
+     "an unbalanced diet",
+     "an unbalanced view",
+     "an unbalanced report",
+     "an unbalanced budget",
+     "become unbalanced",
+     "mentally unbalanced"
+    ],
+    "grammar": "Adjective, before a noun or after be and become. It is used for diets, budgets, reports and loads. \"Mentally unbalanced\" describes a person whose mind is disturbed; it is old-fashioned and can offend, so do not use it about real people.",
+    "mistakes": "Keep the two forms apart: the adjective is unbalanced (an unbalanced diet) and the noun is imbalance (an imbalance in the diet). Do not write \"an unbalance diet\"; the -d is needed.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "un- + balanced. An unbalanced washing machine jumps around the room; an unbalanced report jumps to one side of the story.",
+    "formation": "un- (not) + balanced (adjective) → unbalanced (adjective).",
+    "affixes": [
+     "un-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "battle",
+  "base": "battle",
+  "lists": [
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "politics",
+   "society",
+   "government"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Battle (noun) is a fight between armies, or a long, hard struggle against something. Battle (verb) is the action: to fight or struggle hard. A battlefield is the place where a battle is fought. A battleground is also a place of fighting, and very often a subject or area that people argue about strongly.",
+  "root": {
+   "form": "battuere",
+   "origin": "Latin",
+   "meaning": "to beat, to hit; the word reached English through Old French bataille"
+  },
+  "usage": {
+   "basic": "She tried very hard for two years to get better from a serious illness.",
+   "improved": "She battled a serious illness for two years.",
+   "target": "battled",
+   "why": "\"Battled\" shows in one verb that the struggle was long, hard and brave. The sentence is shorter and stronger.",
+   "avoid": "Do not use \"battle\" for a small, short problem. \"I battled with the door key this morning\" works only as a joke. In formal writing, do not fill every sentence with war words: \"The government is trying to reduce unemployment\" is calmer and often better than \"The government is battling unemployment\"."
+  },
+  "related": [
+   {
+    "word": "war",
+    "note": "The whole period of fighting between countries or groups. A war usually contains many battles."
+   },
+   {
+    "word": "fight",
+    "note": "The general, simpler word. It is used for two people as well as for armies, and for arguments."
+   },
+   {
+    "word": "struggle",
+    "note": "To try very hard to do something difficult. It has no idea of armies, so it is safer for everyday problems."
+   },
+   {
+    "word": "conflict",
+    "note": "A serious disagreement or period of fighting. It is more formal and is common in essays and news reports."
+   }
+  ],
+  "members": [
+   {
+    "word": "battle",
+    "pos": "noun",
+    "role": "base",
+    "def": "A fight between two armies or groups during a war; also, a long, hard struggle to do or stop something.",
+    "bn": "যুদ্ধ; লড়াই; সংগ্রাম",
+    "ipa": "/ˈbætəl/",
+    "say": "BAT-ul",
+    "ex": {
+     "everyday": "Getting my little brother to eat vegetables is a daily battle.",
+     "professional": "The two companies are in a legal battle over the design of the product.",
+     "speaking": "My grandfather used to tell us stories about a famous battle that took place near his village.",
+     "writing": "The battle against poverty cannot be won without investment in education."
+    },
+    "syn": [
+     "fight",
+     "struggle",
+     "conflict"
+    ],
+    "ant": [
+     "peace"
+    ],
+    "col": [
+     "a battle against",
+     "a legal battle",
+     "win a battle",
+     "lose a battle",
+     "fight a battle",
+     "an uphill battle"
+    ],
+    "grammar": "Countable noun. A battle against or with something (a battle against disease); a battle for something you want (a battle for control); a battle between two sides; a battle over a subject. In battle, with no article = while fighting: He died in battle.",
+    "mistakes": "A battle is one fight; a war is the whole period of fighting and usually contains many battles. So say \"the Second World War\", not \"the Second World Battle\". The usual verb is fight: \"fight a battle\", not \"make a battle\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "BATtle: picture two sides hitting each other with BATs. The Latin root meant \"to beat\".",
+    "formation": "From Old French bataille, from Latin battuere (to beat).",
+    "affixes": [],
+    "forms": [
+     "battles"
+    ]
+   },
+   {
+    "word": "battle",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To fight, or to try very hard to deal with something difficult.",
+    "bn": "লড়াই করা; সংগ্রাম করা",
+    "ipa": "/ˈbætəl/",
+    "say": "BAT-ul",
+    "ex": {
+     "everyday": "We battled through the rain and wind to reach the bus stop.",
+     "professional": "Small shops are battling to keep their customers as more people buy online.",
+     "speaking": "I battled with math all through school, but a patient teacher finally helped me to understand it.",
+     "writing": "Many cities are battling air pollution with stricter rules for vehicles."
+    },
+    "syn": [
+     "fight",
+     "struggle",
+     "wrestle"
+    ],
+    "ant": [
+     "surrender",
+     "give in"
+    ],
+    "col": [
+     "battle against",
+     "battle with",
+     "battle for",
+     "battle to survive",
+     "battle an illness",
+     "battle through"
+    ],
+    "grammar": "Battle against or with something; battle for something; battle to do something. In American English it often takes a direct object: battle a fire, battle cancer. British English more often uses a preposition: battle against cancer.",
+    "mistakes": "Do not use the verb battle for an ordinary fight between two people in the street; say \"They fought\" or \"They had a fight\". Battle suggests a long, hard struggle or a fight between armies.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "To battle is to keep fighting when it is hard: firefighters battle a fire for hours; a student battles with a hard subject for years.",
+    "formation": "battle (noun) → battle (verb): the same word used as a verb, with no change in spelling or sound.",
+    "affixes": [],
+    "forms": [
+     "battles",
+     "battled",
+     "battling"
+    ]
+   },
+   {
+    "word": "battlefield",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The place where a battle is fought.",
+    "bn": "যুদ্ধক্ষেত্র; রণক্ষেত্র",
+    "ipa": "/ˈbætəlfiːld/",
+    "say": "BAT-ul-feeld",
+    "ex": {
+     "everyday": "We visited an old battlefield that is now a quiet park.",
+     "professional": "The museum is preparing a guide to the battlefield for school groups.",
+     "speaking": "When I walked across the battlefield, it was hard to imagine that thousands of soldiers had once fought there.",
+     "writing": "Decisions made far from the battlefield often decide the result of a war."
+    },
+    "syn": [
+     "battleground",
+     "field of battle"
+    ],
+    "ant": [],
+    "col": [
+     "on the battlefield",
+     "an ancient battlefield",
+     "visit a battlefield",
+     "leave the battlefield",
+     "die on the battlefield"
+    ],
+    "grammar": "Countable noun, written as one word. The usual preposition is on: on the battlefield. It can also describe a subject of strong argument (a political battlefield), but battleground is more usual for that meaning.",
+    "mistakes": "The usual phrase is \"on the battlefield\"; \"in the battlefield\" is much less common. Write it as one word, not \"battle field\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A battle needs a field. Put the two words together and you have the place: battlefield.",
+    "formation": "battle (noun) + field (noun) → battlefield (noun): a compound, written as one word.",
+    "affixes": [],
+    "forms": [
+     "battlefields"
+    ]
+   },
+   {
+    "word": "battleground",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A place where a battle is fought; more often, a subject or area that people fight or argue about strongly.",
+    "bn": "যুদ্ধক্ষেত্র; লড়াইয়ের ময়দান; বিরোধের ক্ষেত্র",
+    "ipa": "/ˈbætəlɡraʊnd/",
+    "say": "BAT-ul-grownd",
+    "ex": {
+     "everyday": "Our kitchen becomes a battleground when my brothers argue about who should wash the dishes.",
+     "professional": "Price has become the main battleground between the two supermarkets.",
+     "speaking": "In my country, education is a real battleground at election time, because every party promises better schools.",
+     "writing": "Social media has become a battleground for competing political ideas."
+    },
+    "syn": [
+     "battlefield",
+     "arena"
+    ],
+    "ant": [],
+    "col": [
+     "a political battleground",
+     "a key battleground",
+     "the main battleground",
+     "a battleground for ideas",
+     "become a battleground",
+     "a battleground state"
+    ],
+    "grammar": "Countable noun, written as one word. A battleground for something (a battleground for ideas); a battleground between two sides. In American politics, a battleground state is one that either main party could win.",
+    "mistakes": "For a real place of fighting in history, battlefield is the more usual word: \"We visited the battlefield.\" Use battleground mainly for arguments and competition: \"a political battleground\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Ground is where you stand. A battleground is the ground, real or imagined, on which two sides stand and fight.",
+    "formation": "battle (noun) + ground (noun) → battleground (noun): a compound, written as one word.",
+    "affixes": [],
+    "forms": [
+     "battlegrounds"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "blame",
+  "base": "blame",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "essential"
+  ],
+  "topics": [
+   "society",
+   "crime",
+   "psychology"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Blame (verb) means to say or think that a person or thing is responsible for something bad. Blame (noun) is the responsibility for something bad. Blameless is the adjective: having done nothing wrong, so that nobody can blame you.",
+  "root": {
+   "form": "blasphemare",
+   "origin": "Late Latin (from Greek)",
+   "meaning": "to speak badly of someone; the word reached English through Old French blasmer"
+  },
+  "usage": {
+   "basic": "The manager said the late delivery happened because of the weather.",
+   "improved": "The manager blamed the weather for the late delivery.",
+   "target": "blamed",
+   "why": "\"Blamed A for B\" shows in one verb who or what was said to be responsible for a bad result. It is shorter and clearer.",
+   "avoid": "Do not use \"blame\" for a good result. \"I blame my teacher for my high score\" is wrong unless you are joking; say \"I have my teacher to thank for my high score\". Blame is only for something bad."
+  },
+  "related": [
+   {
+    "word": "accuse",
+    "note": "To say that someone has done something wrong or illegal. The pattern is different: accuse somebody of something."
+   },
+   {
+    "word": "fault",
+    "note": "The responsibility for a mistake: It was my fault. \"At fault\" means almost the same as \"to blame\"."
+   },
+   {
+    "word": "responsible",
+    "note": "A neutral adjective: responsible for something good or bad. Blame is only for bad things."
+   }
+  ],
+  "members": [
+   {
+    "word": "blame",
+    "pos": "verb",
+    "role": "base",
+    "def": "To say or think that a person or thing is responsible for something bad.",
+    "bn": "দোষ দেওয়া; দায়ী করা",
+    "ipa": "/bleɪm/",
+    "say": "BLAYM",
+    "ex": {
+     "everyday": "Don't blame me if we miss the train; I told you to hurry.",
+     "professional": "The report blames poor communication for the delay.",
+     "speaking": "I blame myself for not starting my revision earlier, because I had plenty of time.",
+     "writing": "It is too simple to blame parents alone when children behave badly at school."
+    },
+    "syn": [
+     "accuse",
+     "hold responsible",
+     "fault"
+    ],
+    "ant": [
+     "praise",
+     "forgive",
+     "excuse"
+    ],
+    "col": [
+     "blame somebody for something",
+     "blame something on somebody",
+     "be to blame",
+     "blame yourself",
+     "be widely blamed",
+     "can hardly blame her"
+    ],
+    "grammar": "Transitive, with two patterns: blame somebody for something (She blamed me for the mistake) and blame something on somebody (She blamed the mistake on me). Be to blame for something = be responsible for it: Who is to blame for the accident? \"I don't blame you\" = I understand why you did it.",
+    "mistakes": "Do not mix the two patterns. Say \"He blamed me for the accident\" or \"He blamed the accident on me\", not \"He blamed me the accident\" or \"He blamed on me for the accident\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Blame rhymes with name. To blame is to NAME the person or thing that you think caused the problem.",
+    "formation": "From Old French blasmer, from Late Latin blasphemare (to speak badly of).",
+    "affixes": [],
+    "forms": [
+     "blames",
+     "blamed",
+     "blaming"
+    ]
+   },
+   {
+    "word": "blame",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Responsibility for something bad that has happened.",
+    "bn": "দোষ; দায়",
+    "ipa": "/bleɪm/",
+    "say": "BLAYM",
+    "ex": {
+     "everyday": "My sister broke the vase, but I got the blame.",
+     "professional": "The director took the blame for the failed project and did not criticize her team.",
+     "speaking": "I think I should take some of the blame for the argument, because I spoke too sharply.",
+     "writing": "When a public project fails, the blame rarely lies with one person alone."
+    },
+    "syn": [
+     "responsibility",
+     "fault",
+     "guilt"
+    ],
+    "ant": [
+     "credit",
+     "praise"
+    ],
+    "col": [
+     "take the blame",
+     "get the blame",
+     "put the blame on",
+     "lay the blame on",
+     "share the blame",
+     "the blame lies with"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Take, accept or get the blame for something; put or lay the blame on somebody; the blame lies with somebody.",
+    "mistakes": "Blame is uncountable. Say \"He got the blame\", not \"He got a blame\" or \"many blames\". The preposition for a person is on: \"put the blame on him\", not \"put the blame to him\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Blame is like a hot potato. Nobody wants to hold it, so people take it, put it on someone else, or share it.",
+    "formation": "blame (verb) → blame (noun): the same word used as a noun, with no change in spelling or sound.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "blameless",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having done nothing wrong, so that nobody can say you are responsible for something bad.",
+    "bn": "নির্দোষ; নিষ্কলঙ্ক; দোষমুক্ত",
+    "ipa": "/ˈbleɪmləs/",
+    "say": "BLAYM-lus",
+    "ex": {
+     "everyday": "The driver was blameless; the child ran into the road without looking.",
+     "professional": "The review showed that the nurses were blameless and that the equipment had failed.",
+     "speaking": "I wasn't completely blameless in that argument, to be honest, because I raised my voice first.",
+     "writing": "No side in a long conflict is entirely blameless, so a lasting peace requires compromise from all."
+    },
+    "syn": [
+     "innocent",
+     "faultless",
+     "guiltless"
+    ],
+    "ant": [
+     "guilty",
+     "responsible"
+    ],
+    "col": [
+     "entirely blameless",
+     "completely blameless",
+     "not blameless",
+     "far from blameless",
+     "a blameless life"
+    ],
+    "grammar": "Adjective, after be or before a noun (a blameless life). It is not normally used with \"very\"; use completely, entirely or not entirely. It is often negative: She is not blameless.",
+    "mistakes": "Blameless does not mean \"not blaming anyone\". A person who never blames others is forgiving, not blameless. Blameless means that the person did nothing wrong.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-less means \"without\": homeless, careless, blameless = without blame.",
+    "formation": "blame (noun) + -less (without) → blameless (adjective).",
+    "affixes": [
+     "-less"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "block",
+  "base": "block",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "transportation",
+   "urbanization",
+   "politics"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Block as a verb means to stop something from moving or from happening. Block as a noun is a solid piece of something, a large building, or a thing that stops progress. A blockage is something that is stuck in a pipe, a tube or a road so that nothing can pass. Unblock is the opposite action: to clear away what is blocking. A blockade is the act of closing a port or a place by force so that nothing can go in or out.",
+  "root": {
+   "form": "blok",
+   "origin": "Middle Dutch, through Old French bloc",
+   "meaning": "a tree trunk, a log: a solid piece of wood"
+  },
+  "usage": {
+   "basic": "Something is stopping the water from going down the pipe under the sink.",
+   "improved": "There is a blockage in the pipe under the sink.",
+   "target": "blockage",
+   "why": "\"Blockage\" names the problem in one word: something is stuck inside and nothing can pass. It is the word a plumber or a doctor would use.",
+   "avoid": "Do not use \"blockage\" for a person, a rule or a lack of money that stops a plan. \"The main blockage to my career is my English\" sounds odd; say \"the main obstacle\" or \"the main barrier\"."
+  },
+  "related": [
+   {
+    "word": "obstacle",
+    "note": "Something that makes it hard to move forward or to succeed. It is the usual word for problems in plans and careers, where blockage does not fit."
+   },
+   {
+    "word": "barrier",
+    "note": "A fence or wall that stops people from passing; also anything that keeps people apart, such as a language barrier."
+   },
+   {
+    "word": "obstruct",
+    "note": "A more formal verb for block: to be in the way of something, or to make progress difficult on purpose."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "bloc",
+    "note": "A group of countries or political parties that act together (a trading bloc). It sounds the same as block but has no k and a different meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "block",
+    "pos": "verb",
+    "role": "base",
+    "def": "To stop something from moving through a place, or to stop something from happening.",
+    "bn": "আটকে দেওয়া; বাধা দেওয়া; পথ বন্ধ করা",
+    "ipa": "/blɑːk/",
+    "say": "BLAHK",
+    "ex": {
+     "everyday": "A fallen tree is blocking the road to the village.",
+     "professional": "The security system blocks any email that carries a dangerous file.",
+     "speaking": "I blocked his number because he kept calling me late at night.",
+     "writing": "Opponents of the reform have blocked every attempt to change the law."
+    },
+    "syn": [
+     "obstruct",
+     "stop",
+     "bar"
+    ],
+    "ant": [
+     "unblock",
+     "clear",
+     "allow"
+    ],
+    "col": [
+     "block the road",
+     "block the view",
+     "block a number",
+     "block access",
+     "block a plan",
+     "block out the light"
+    ],
+    "grammar": "Transitive verb: block + object (block the road, block a decision). Phrasal verbs: block out (stop light or sound from coming in), block off (close a street), block up (fill a hole so that nothing can pass). The past participle is common as an adjective: a blocked nose, a blocked drain.",
+    "mistakes": "Do not put a preposition before the object. Say \"The car blocked the entrance\", not \"The car blocked on the entrance\". When you stop a person from doing something, use from: \"They blocked him from entering\", not \"They blocked him to enter\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Picture a big block of stone in the middle of a road. Nothing can pass: the stone blocks the road.",
+    "formation": "The verb block comes from the noun block (a solid piece of wood or stone). To block a road was to put a block in the way.",
+    "affixes": [],
+    "forms": [
+     "blocks",
+     "blocked",
+     "blocking"
+    ]
+   },
+   {
+    "word": "block",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A solid piece of wood, stone, ice or other hard material, usually with flat sides.",
+    "bn": "খণ্ড; চাঁই",
+    "ipa": "/blɑːk/",
+    "say": "BLAHK",
+    "ex": {
+     "everyday": "The children built a tower with wooden blocks.",
+     "professional": "The builders lifted the concrete blocks into place with a crane.",
+     "speaking": "In summer we buy a big block of ice to keep the drinks cold at family picnics.",
+     "writing": "Ancient builders moved huge blocks of stone without modern machines, which shows what careful planning can achieve."
+    },
+    "syn": [
+     "piece",
+     "chunk",
+     "slab"
+    ],
+    "ant": [],
+    "col": [
+     "a block of ice",
+     "a block of wood",
+     "building blocks",
+     "an apartment block",
+     "a block of flats",
+     "a mental block"
+    ],
+    "grammar": "Countable noun: a block, two blocks. Often block of + material: a block of ice, a block of stone. In American English people measure distance in a city in blocks: \"three blocks away\". British English says a block of flats; American English usually says an apartment building.",
+    "mistakes": "Do not use block for thin or soft things. Say \"a sheet of paper\" and \"a slice of bread\", not \"a block of paper\" or \"a block of bread\". A block is thick and solid: a block of ice, cheese or wood.",
+    "cefr": "B1",
+    "senses": [
+     {
+      "id": "block|noun#2",
+      "def": "A large building with many apartments or offices, or the group of buildings between four streets in a city.",
+      "bn": "বড় ভবন; শহরের ব্লক",
+      "ex": "My office is only two blocks from the station."
+     },
+     {
+      "id": "block|noun#3",
+      "def": "Something that stops movement, progress or clear thinking.",
+      "bn": "বাধা",
+      "ex": "I had a mental block and could not remember her name."
+     }
+    ],
+    "freq": "high",
+    "memory": "Think of a child's toy blocks: small solid cubes that you can put one on top of another.",
+    "formation": "The noun block is the older word; it first meant a solid piece of wood. The verb block and the other members of the family grew from it.",
+    "affixes": [],
+    "forms": [
+     "blocks"
+    ]
+   },
+   {
+    "word": "blockage",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Something that fills a pipe, tube or road so that nothing can pass, or the state of being closed in this way.",
+    "bn": "প্রতিবন্ধকতা; নালি বা পথ বন্ধ হয়ে যাওয়া",
+    "ipa": "/ˈblɑːkɪdʒ/",
+    "say": "BLAHK-ij",
+    "ex": {
+     "everyday": "The sink is not draining, so there must be a blockage in the pipe.",
+     "professional": "The doctor found a blockage in one of the blood vessels near his heart.",
+     "speaking": "Last monsoon a blockage in the drain flooded our street, and we could not go out for a whole day.",
+     "writing": "Regular cleaning of drains prevents the blockages that lead to flooding in crowded cities."
+    },
+    "syn": [
+     "obstruction",
+     "clog"
+    ],
+    "ant": [],
+    "col": [
+     "a blockage in the pipe",
+     "cause a blockage",
+     "clear a blockage",
+     "remove a blockage",
+     "a blockage in an artery"
+    ],
+    "grammar": "Countable noun: a blockage, blockages. Usual pattern: a blockage in + place (a blockage in the drain). Verbs: cause, find, clear, remove a blockage.",
+    "mistakes": "Do not confuse blockage and blockade. A blockage is a thing stuck in a pipe, a tube or a road. A blockade is a planned action by ships or soldiers to close a place. Say \"a blockage in the drain\", not \"a blockade in the drain\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-age often names a result or a state (damage, shortage). A blockage is the result when something blocks a pipe.",
+    "formation": "block (verb) + -age → blockage (noun).",
+    "affixes": [
+     "-age"
+    ],
+    "forms": [
+     "blockages"
+    ]
+   },
+   {
+    "word": "unblock",
+    "pos": "verb",
+    "role": "negative",
+    "def": "To remove whatever is stopping something from moving through or from being used.",
+    "bn": "আটকে থাকা পথ খুলে দেওয়া; বাধা সরানো",
+    "ipa": "/ˌʌnˈblɑːk/",
+    "say": "un-BLAHK",
+    "ex": {
+     "everyday": "My father used a long wire to unblock the kitchen sink.",
+     "professional": "Please ask the IT team to unblock the website so that we can read the report.",
+     "speaking": "After we talked and solved the problem, I unblocked my cousin on social media.",
+     "writing": "Clearing waste from canals unblocks the flow of water and reduces the risk of flooding."
+    },
+    "syn": [
+     "clear",
+     "unclog",
+     "free"
+    ],
+    "ant": [
+     "block",
+     "clog"
+    ],
+    "col": [
+     "unblock a drain",
+     "unblock a sink",
+     "unblock a pipe",
+     "unblock a number",
+     "unblock an account",
+     "unblock a website"
+    ],
+    "grammar": "Transitive verb: it takes an object (unblock the drain, unblock a contact). For phones and apps it means to allow a number, a person or a website again after blocking it.",
+    "mistakes": "Do not confuse unblock and unlock. You unlock a door or a phone with a key or a code. You unblock a pipe, a road or a phone number by removing what stops it.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "un- turns the action around (lock → unlock, block → unblock). First something blocks the pipe; then you unblock it.",
+    "formation": "un- (reverse the action) + block (verb) → unblock (verb).",
+    "affixes": [
+     "un-"
+    ],
+    "forms": [
+     "unblocks",
+     "unblocked",
+     "unblocking"
+    ]
+   },
+   {
+    "word": "blockade",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of closing a port, city or country by force, usually with ships or soldiers, so that people and goods cannot go in or out.",
+    "bn": "অবরোধ",
+    "ipa": "/blɑːˈkeɪd/",
+    "say": "blah-KAYD",
+    "ex": {
+     "everyday": "Angry drivers set up a blockade of trucks across the main highway.",
+     "professional": "The shipping company changed its routes because of the blockade of the port.",
+     "speaking": "My grandfather often talks about a blockade during the war, when food became very hard to find in his town.",
+     "writing": "A long blockade usually harms ordinary citizens far more than it harms their leaders."
+    },
+    "syn": [
+     "siege",
+     "barrier"
+    ],
+    "ant": [],
+    "col": [
+     "impose a blockade",
+     "lift a blockade",
+     "a naval blockade",
+     "an economic blockade",
+     "break a blockade",
+     "a blockade of the port"
+    ],
+    "grammar": "Countable noun: a blockade, blockades. Patterns: a blockade of + place; a blockade on or against + country. Verbs: impose, lift, break a blockade. It can also be a verb: to blockade a port.",
+    "mistakes": "Stress the second syllable: blah-KAYD, not BLAH-kayd. And do not use blockade for a blocked pipe or a blocked nose; that is a blockage.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Blockade ends like barricade, and both are barriers made on purpose: a barricade closes a street, a blockade closes a port or a whole city.",
+    "formation": "block (verb) + -ade (the ending also seen in barricade) → blockade (noun).",
+    "affixes": [
+     "-ade"
+    ],
+    "forms": [
+     "blockades"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bomb",
+  "base": "bomb",
+  "lists": [
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "crime",
+   "politics"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "A bomb is a weapon that explodes. To bomb a place is to attack it with bombs. A bomber is a plane that drops bombs, or a person who uses a bomb. To bombard is to attack a place again and again with bombs or big guns, or to send someone far too many questions or messages. Bombard is a close relative and not bomb plus an ending: both words grew from the same old word for a deep, booming sound.",
+  "root": {
+   "form": "bombus",
+   "origin": "Latin, from Greek bombos",
+   "meaning": "a deep, booming or humming sound"
+  },
+  "usage": {
+   "basic": "Reporters asked the minister a great many questions, one after another.",
+   "improved": "Reporters bombarded the minister with questions.",
+   "target": "bombarded",
+   "why": "\"Bombarded\" shows in one word that the questions came fast, from many people, with no time to answer. The picture of bombs falling makes the sentence strong.",
+   "avoid": "Do not use \"bombard\" for two or three polite questions; it needs a large number that feels like an attack. And keep the informal verb \"bomb\" (to fail badly) out of formal writing: write \"The product failed\", not \"The product bombed\"."
+  },
+  "related": [
+   {
+    "word": "explosion",
+    "note": "The sudden, loud burst when a bomb goes off. The bomb is the object; the explosion is what happens."
+   },
+   {
+    "word": "missile",
+    "note": "A weapon that flies under its own power to a target a long way off. A bomb is dropped or placed; a missile is fired."
+   },
+   {
+    "word": "overwhelm",
+    "note": "To be too much for someone to deal with. Close to the second meaning of bombard: overwhelmed with work, bombarded with emails."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "bombastic",
+    "note": "Describes language that sounds important but says very little. It has no connection with bombs."
+   }
+  ],
+  "members": [
+   {
+    "word": "bomb",
+    "pos": "noun",
+    "role": "base",
+    "def": "A weapon that is made to explode and cause great damage.",
+    "bn": "বোমা",
+    "ipa": "/bɑːm/",
+    "say": "BAHM",
+    "ex": {
+     "everyday": "The police closed the station after someone reported a bomb in a bag.",
+     "professional": "Engineers made the old bomb safe before the building work continued.",
+     "speaking": "In my grandmother's stories about the war, people ran to the fields whenever bombs began to fall.",
+     "writing": "A bomb cannot tell a soldier from a child, which is one reason why war in cities is so destructive."
+    },
+    "syn": [
+     "explosive",
+     "device"
+    ],
+    "ant": [],
+    "col": [
+     "plant a bomb",
+     "drop a bomb",
+     "a bomb explodes",
+     "a bomb goes off",
+     "a bomb attack",
+     "a bomb threat"
+    ],
+    "grammar": "Countable noun: a bomb, bombs. Verbs: plant, drop, set off a bomb; a bomb explodes or goes off. Before another noun: a bomb attack, a bomb threat, a bomb scare.",
+    "mistakes": "The final b is silent: say BAHM, not \"BAHMB\". It is also silent in bomber and bombing, but it is spoken in bombard.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Bomb sounds like its meaning. Say it slowly, \"bommm\": a deep boom. The last b is silent, as in climb and comb.",
+    "formation": "From French bombe and Italian bomba, which came from Latin bombus: a deep, booming sound.",
+    "affixes": [],
+    "forms": [
+     "bombs"
+    ]
+   },
+   {
+    "word": "bomb",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To attack a place by dropping bombs on it or by making a bomb explode there.",
+    "bn": "বোমা ফেলা; বোমা হামলা চালানো",
+    "ipa": "/bɑːm/",
+    "say": "BAHM",
+    "ex": {
+     "everyday": "The old bridge was bombed during the war and rebuilt many years later.",
+     "professional": "The news team reported from a town that had been bombed the night before.",
+     "speaking": "My grandfather told me that planes bombed the railway line near his village when he was a boy.",
+     "writing": "When armies bomb crowded cities, the people who suffer most are ordinary families."
+    },
+    "syn": [
+     "bombard",
+     "shell",
+     "attack"
+    ],
+    "ant": [],
+    "col": [
+     "bomb a city",
+     "bomb a target",
+     "heavily bombed",
+     "bombed during the war",
+     "bomb a building"
+    ],
+    "grammar": "Transitive verb: bomb + place (bomb a city). Very often passive: The town was bombed. The noun for the action is bombing: a bombing, a wave of bombings.",
+    "mistakes": "Do not write \"bomb on a city\" or \"bomb to a city\". The verb takes a direct object: \"They bombed the city\". With the noun you can say \"drop bombs on the city\".",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "bomb|verb#2",
+      "def": "(Informal) To fail very badly.",
+      "bn": "শোচনীয়ভাবে ব্যর্থ হওয়া",
+      "ex": "The new play bombed, and it closed after one week."
+     }
+    ],
+    "freq": "medium",
+    "memory": "Same word, two jobs: a plane carries a bomb (noun) and bombs (verb) a target.",
+    "formation": "bomb (noun) → bomb (verb), with no change in form: to attack with bombs.",
+    "affixes": [],
+    "forms": [
+     "bombs",
+     "bombed",
+     "bombing"
+    ]
+   },
+   {
+    "word": "bomber",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A military plane that carries and drops bombs, or a person who puts a bomb somewhere.",
+    "bn": "বোমারু বিমান; বোমা হামলাকারী",
+    "ipa": "/ˈbɑːmər/",
+    "say": "BAH-mer",
+    "ex": {
+     "everyday": "We saw an old bomber from the war in the air museum.",
+     "professional": "The police studied hours of video to find out how the bomber entered the building.",
+     "speaking": "I once watched a documentary about bomber pilots, and I was surprised by how young they were.",
+     "writing": "The use of heavy bombers against cities remains one of the most debated choices in the history of war."
+    },
+    "syn": [
+     "attacker"
+    ],
+    "ant": [],
+    "col": [
+     "a bomber pilot",
+     "a heavy bomber",
+     "a suicide bomber",
+     "a fleet of bombers",
+     "a bomber jacket"
+    ],
+    "grammar": "Countable noun: a bomber, bombers. It can mean a plane or a person; the sentence shows which. A bomber jacket is a short, warm jacket of the kind that pilots wore.",
+    "mistakes": "The second b is silent, as in bomb: say BAH-mer, not \"BAHM-ber\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-er names the doer: a teacher teaches, a bomber bombs. Here the doer can be a plane or a person.",
+    "formation": "bomb (verb) + -er → bomber (noun, a plane or a person that bombs).",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "bombers"
+    ]
+   },
+   {
+    "word": "bombard",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To send someone so many questions, messages or pieces of information that it is hard for them to deal with it all.",
+    "bn": "(প্রশ্ন বা বার্তায়) জর্জরিত করা; অতিষ্ঠ করে তোলা",
+    "ipa": "/bɑːmˈbɑːrd/",
+    "say": "bahm-BARD",
+    "ex": {
+     "everyday": "My little nephew bombards me with questions every time we watch a film together.",
+     "professional": "After the price change, customers bombarded the help desk with complaints.",
+     "speaking": "I feel that I am bombarded with advertisements every time I open an app on my phone.",
+     "writing": "Children today are bombarded with advertising long before they are able to judge its claims."
+    },
+    "syn": [
+     "overwhelm",
+     "flood",
+     "shower"
+    ],
+    "ant": [],
+    "col": [
+     "bombard someone with questions",
+     "bombarded with advertisements",
+     "bombarded with messages",
+     "bombard with emails",
+     "constantly bombarded",
+     "bombard a city"
+    ],
+    "grammar": "Transitive verb: bombard + person + with + thing (bombard the teacher with questions). Very common in the passive: be bombarded with. The noun is bombardment.",
+    "mistakes": "Do not forget with before the thing that is sent: \"They bombarded us with emails\", not \"They bombarded us emails\" or \"bombarded us of emails\". In this word the second b is spoken: bahm-BARD.",
+    "cefr": "C1",
+    "senses": [
+     {
+      "id": "bombard|verb#2",
+      "def": "To attack a place with bombs or with shells from big guns for a long time.",
+      "bn": "একটানা গোলাবর্ষণ করা",
+      "ex": "Ships bombarded the fort for two days before the soldiers landed."
+     }
+    ],
+    "freq": "medium",
+    "memory": "Imagine questions falling on you like bombs, one after another, with no time to answer. That is being bombarded.",
+    "formation": "Bombard is not bomb + an ending. It came through French bombarder, from bombarde, an old kind of cannon. Bomb and bombard both grew from Latin bombus, a deep, booming sound.",
+    "affixes": [],
+    "forms": [
+     "bombards",
+     "bombarded",
+     "bombarding"
+    ]
+   }
+  ]
+ }
+]

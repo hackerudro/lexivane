@@ -1,0 +1,966 @@
+[
+ {
+  "id": "innocent",
+  "base": "innocent",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "crime",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Innocent describes a person who has not done a crime or anything wrong; it also describes someone young and simple who knows little about the bad things in life. Innocence is the noun for both meanings. Innocently describes acting without any bad intention.",
+  "root": {
+   "form": "in- + nocere",
+   "origin": "Latin",
+   "meaning": "not + to harm: doing no harm"
+  },
+  "usage": {
+   "basic": "The court decided that the man had not done the crime.",
+   "improved": "The court decided that the man was innocent.",
+   "target": "innocent",
+   "why": "\"Innocent\" is the exact legal and everyday word for someone who did not do the wrong thing they are accused of. One word replaces a whole clause.",
+   "avoid": "Do not use innocent to mean honest or hardworking in a reference: \"He is an innocent employee\" sounds strange. Said of an adult, innocent can even suggest that they are too simple and easy to trick."
+  },
+  "related": [
+   {
+    "word": "guilty",
+    "note": "The opposite in law: having done the crime."
+   },
+   {
+    "word": "naive",
+    "note": "Too ready to trust people because of little experience. Naive is a mild criticism; innocent is usually kinder."
+   },
+   {
+    "word": "harmless",
+    "note": "Not able or likely to cause harm: a harmless joke. Innocent can have this meaning too (an innocent question)."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "ignorant",
+    "note": "Not knowing facts that you should know. An innocent child knows little about evil; an ignorant person lacks knowledge — and the word is an insult."
+   },
+   {
+    "word": "innocuous",
+    "note": "Formal: not harmful or offensive. Same Latin root, used for things and remarks, not for people accused of crimes."
+   }
+  ],
+  "members": [
+   {
+    "word": "innocent",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Not guilty of a crime or wrong act; also: young, simple and without knowledge of bad things.",
+    "bn": "নির্দোষ, নিরপরাধ; নিষ্পাপ",
+    "ipa": "/ˈɪnəsənt/",
+    "say": "IN-uh-sunt",
+    "ex": {
+     "everyday": "The dog looked at me with big innocent eyes after eating my sandwich.",
+     "professional": "Under the law, every person is innocent until proven guilty.",
+     "speaking": "I believe children are innocent, so adults must protect them from violent content.",
+     "writing": "Mistakes in the justice system can send innocent people to prison for many years."
+    },
+    "syn": [
+     "blameless",
+     "not guilty",
+     "harmless"
+    ],
+    "ant": [
+     "guilty"
+    ],
+    "col": [
+     "innocent people",
+     "innocent of",
+     "an innocent victim",
+     "an innocent child",
+     "an innocent mistake",
+     "innocent until proven guilty"
+    ],
+    "grammar": "Adjective. Law: innocent OF a crime. General: an innocent child / question / mistake (= with no bad intention). \"The innocent\" (noun) = innocent people.",
+    "mistakes": "Not \"innocent from the crime\" → \"innocent of the crime\". Spelling: double n, one c — innocent.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "IN (not) + NOC (harm): an innocent person has harmed nobody.",
+    "formation": "From Latin in- (not) + nocens (harming). The in- is already part of the word, so there is no positive form \"nocent\".",
+    "affixes": [
+     "in-",
+     "-ent"
+    ],
+    "forms": []
+   },
+   {
+    "word": "innocence",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The fact of not being guilty; also the simple, trusting quality of a child.",
+    "bn": "নির্দোষিতা; নিষ্পাপ সরলতা",
+    "ipa": "/ˈɪnəsəns/",
+    "say": "IN-uh-suns",
+    "ex": {
+     "everyday": "I miss the innocence of my childhood, when I had nothing to worry about.",
+     "professional": "New evidence finally proved the driver's innocence.",
+     "speaking": "What I like about small children is their innocence; they say exactly what they think.",
+     "writing": "Every accused person must have a fair chance to prove their innocence."
+    },
+    "syn": [
+     "purity",
+     "simplicity"
+    ],
+    "ant": [
+     "guilt"
+    ],
+    "col": [
+     "prove someone's innocence",
+     "protest your innocence",
+     "maintain your innocence",
+     "the innocence of childhood",
+     "loss of innocence",
+     "presumption of innocence"
+    ],
+    "grammar": "Uncountable noun. Law: prove / maintain / protest someone's innocence. General: the innocence OF childhood.",
+    "mistakes": "Not \"prove his innocent\" → \"prove his innocence\". -ent = adjective, -ence = noun.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ENT describes, -ENCE names: different → difference, innocent → innocence.",
+    "formation": "innocent (adjective): -ent changes to -ence → innocence (noun).",
+    "affixes": [
+     "-ence"
+    ],
+    "forms": []
+   },
+   {
+    "word": "innocently",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Without intending any harm; in a way that seems free of guilt.",
+    "bn": "নিরীহভাবে, সরল মনে",
+    "ipa": "/ˈɪnəsəntli/",
+    "say": "IN-uh-sunt-lee",
+    "ex": {
+     "everyday": "\"Who, me?\" he asked innocently.",
+     "professional": "The employee had innocently shared the file without knowing it was confidential.",
+     "speaking": "As a child, I innocently believed everything I saw on television.",
+     "writing": "Users may innocently share false news online without checking its source."
+    },
+    "syn": [
+     "harmlessly",
+     "naively",
+     "unknowingly"
+    ],
+    "ant": [
+     "guiltily",
+     "deliberately"
+    ],
+    "col": [
+     "ask innocently",
+     "smile innocently",
+     "innocently believe",
+     "innocently enough",
+     "quite innocently"
+    ],
+    "grammar": "Adverb of manner. After verbs of speaking and looking (ask / say / smile innocently), or before a verb to show there was no bad intention (innocently shared).",
+    "mistakes": "Not \"She asked innocent\" → \"She asked innocently\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "Picture a child with chocolate on his face asking innocently, \"What chocolate?\"",
+    "formation": "innocent (adjective) + -ly → innocently (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "jealous",
+  "base": "jealous",
+  "lists": [
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "society"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Jealous describes a person who is unhappy because someone else has something they want, or who is afraid of losing someone's love. Jealousy is the feeling. Jealously describes acting with this feeling; it is also used for protecting something very carefully.",
+  "root": {
+   "form": "zelos",
+   "origin": "Greek, through Old French jalous",
+   "meaning": "strong feeling, eagerness"
+  },
+  "usage": {
+   "basic": "He felt bad and angry when his colleague got the promotion he wanted.",
+   "improved": "He felt jealous when his colleague got the promotion he wanted.",
+   "target": "jealous",
+   "why": "\"Jealous\" names the exact mix of wanting and unhappiness in one word, so you do not need \"bad and angry\".",
+   "avoid": "\"I'm so jealous of your holiday!\" is a friendly compliment between friends, but it is too personal for a formal email — write \"That sounds wonderful\" instead. For a calm wish to have what someone has, \"envious\" is more exact."
+  },
+  "related": [
+   {
+    "word": "envious",
+    "note": "Wanting what another person has. Jealous can mean the same, but it also covers the fear of losing someone's love, which envious does not."
+   },
+   {
+    "word": "envy",
+    "note": "The noun and verb for wanting what someone else has: \"I envy your patience.\""
+   },
+   {
+    "word": "possessive",
+    "note": "Wanting all of someone's attention and love; not willing to share."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "zealous",
+    "note": "Very eager and full of energy for a cause. It comes from the same Greek root, but it is positive and has nothing to do with jealousy."
+   }
+  ],
+  "members": [
+   {
+    "word": "jealous",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Unhappy or angry because someone has something you want, or because you fear losing someone's love.",
+    "bn": "ঈর্ষান্বিত, হিংসুক",
+    "ipa": "/ˈdʒeləs/",
+    "say": "JEL-us",
+    "ex": {
+     "everyday": "My little sister gets jealous when our mother holds the new baby.",
+     "professional": "Some colleagues were jealous of her rapid promotion.",
+     "speaking": "To be honest, I felt a bit jealous when my friend got a scholarship to study abroad.",
+     "writing": "Social media can make people jealous of lifestyles that are not even real."
+    },
+    "syn": [
+     "envious",
+     "resentful",
+     "possessive"
+    ],
+    "ant": [
+     "content"
+    ],
+    "col": [
+     "jealous of",
+     "feel jealous",
+     "get jealous",
+     "make someone jealous",
+     "a jealous husband",
+     "extremely jealous"
+    ],
+    "grammar": "Adjective. Pattern: jealous OF someone / something. Before a noun it usually means afraid of losing love: a jealous husband.",
+    "mistakes": "Not \"jealous on him\", \"jealous with him\" or \"jealous about him\" → \"jealous of him\". Spelling: j-e-a-l-o-u-s; the ea is a short e sound.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "JEALous starts like JELly: jealousy makes you shake inside like jelly.",
+    "formation": "From Old French jalous, from Greek zelos (strong feeling). -ous is an adjective ending.",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "jealousy",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The unhappy or angry feeling of wanting what someone else has, or of fearing to lose someone's love.",
+    "bn": "ঈর্ষা, হিংসা",
+    "ipa": "/ˈdʒeləsi/",
+    "say": "JEL-uh-see",
+    "ex": {
+     "everyday": "Her new car caused some jealousy among the neighbors.",
+     "professional": "Unfair bonuses can create jealousy within a team.",
+     "speaking": "I try to avoid jealousy by reminding myself of what I already have.",
+     "writing": "Large differences in income may lead to jealousy and tension within a society."
+    },
+    "syn": [
+     "envy",
+     "resentment"
+    ],
+    "ant": [
+     "contentment"
+    ],
+    "col": [
+     "feel jealousy",
+     "cause jealousy",
+     "out of jealousy",
+     "professional jealousy",
+     "a pang of jealousy",
+     "jealousy among"
+    ],
+    "grammar": "Usually uncountable. Patterns: jealousy OF / TOWARD someone; do something OUT OF jealousy (= because of it). The plural jealousies means separate jealous feelings: petty jealousies.",
+    "mistakes": "Not \"He did it by jealousy\" → \"He did it out of jealousy\". In everyday speech prefer the adjective: \"I am jealous of her\" rather than \"I feel jealousy of her\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "jealous + y: add y to name the feeling, as in difficult → difficulty.",
+    "formation": "jealous (adjective) + -y → jealousy (noun).",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "jealousies"
+    ]
+   },
+   {
+    "word": "jealously",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a jealous way; also: very carefully, because you want to keep or protect something.",
+    "bn": "ঈর্ষাভরে; সযত্নে আগলে রেখে",
+    "ipa": "/ˈdʒeləsli/",
+    "say": "JEL-us-lee",
+    "ex": {
+     "everyday": "He watched jealously as his brother opened the bigger present.",
+     "professional": "The company jealously guards the recipe for its most famous drink.",
+     "speaking": "My grandmother jealously protects her garden and lets nobody pick the flowers.",
+     "writing": "Many nations jealously guard their cultural traditions against outside influence."
+    },
+    "syn": [
+     "enviously",
+     "protectively"
+    ],
+    "ant": [],
+    "col": [
+     "jealously guard",
+     "jealously protect",
+     "a jealously guarded secret",
+     "watch jealously",
+     "look jealously at"
+    ],
+    "grammar": "Adverb. Two uses: 1) with jealous feeling: watch / look jealously; 2) common in formal writing: jealously guard / protect something = protect it very carefully.",
+    "mistakes": "\"Jealously guard\" is not negative — it means to protect something you value. Do not confuse the spelling of the noun and the adverb: jealousy (feeling), jealously (how).",
+    "cefr": null,
+    "freq": "low",
+    "memory": "Remember the fixed pair: \"a JEALOUSLY GUARDED secret\".",
+    "formation": "jealous (adjective) + -ly → jealously (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "lazy",
+  "base": "lazy",
+  "lists": [
+   "oxford3000",
+   "everyday"
+  ],
+  "topics": [
+   "employment",
+   "education"
+  ],
+  "level": "A2",
+  "priority": 2,
+  "relation": "Lazy describes a person who does not want to work or make an effort. Laziness is the quality. Lazily describes doing something slowly, with little effort.",
+  "usage": {
+   "basic": "He failed the course because he did not want to make any effort.",
+   "improved": "He failed the course because of his laziness.",
+   "target": "laziness",
+   "why": "The noun lets you name the cause in a short phrase after \"because of\" or \"due to\". It sounds firmer and more exact than a long clause.",
+   "avoid": "Calling a person lazy is a strong criticism. In a professional report do not write \"He is lazy\"; write \"He lacks motivation\" or \"His effort has been low\". And do not use lazy for someone who is tired or resting after hard work."
+  },
+  "related": [
+   {
+    "word": "idle",
+    "note": "Not working or not being used. Idle is not always a criticism: a machine can stand idle."
+   },
+   {
+    "word": "hardworking",
+    "note": "The opposite: putting a lot of effort into work."
+   },
+   {
+    "word": "procrastinate",
+    "note": "To keep delaying something you should do. A person who procrastinates is not always lazy — they may be afraid of the task."
+   },
+   {
+    "word": "unmotivated",
+    "note": "Without a reason or wish to try. A softer, more professional word than lazy."
+   }
+  ],
+  "members": [
+   {
+    "word": "lazy",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Not willing to work or use effort.",
+    "bn": "অলস, কুঁড়ে",
+    "ipa": "/ˈleɪzi/",
+    "say": "LAY-zee",
+    "ex": {
+     "everyday": "I was too lazy to cook, so I ordered a pizza.",
+     "professional": "Copying an old report without checking the numbers is lazy work.",
+     "speaking": "I am usually active, but on Fridays I enjoy a lazy morning with tea and a newspaper.",
+     "writing": "Some people claim that modern technology has made children lazy and less creative."
+    },
+    "syn": [
+     "idle",
+     "inactive"
+    ],
+    "ant": [
+     "hardworking",
+     "active",
+     "energetic"
+    ],
+    "col": [
+     "too lazy to",
+     "a lazy person",
+     "a lazy day",
+     "a lazy afternoon",
+     "lazy thinking",
+     "get lazy"
+    ],
+    "grammar": "Adjective. Pattern: too lazy TO do something. Comparative lazier, superlative laziest. A lazy day / afternoon / weekend is positive: relaxed, with no work. The verb \"laze (around)\" means to relax and do very little.",
+    "mistakes": "Not \"lazy for study\" → \"too lazy to study\". Do not say lazy when you mean tired: a tired person wants to rest; a lazy person does not want to try.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "LAZY sounds like LAY-zee: a lazy cat lays its head down and sleeps all day.",
+    "formation": "A simple adjective of uncertain origin, first used in the 1500s. The base of laziness and lazily.",
+    "affixes": [],
+    "forms": [
+     "lazier",
+     "laziest"
+    ]
+   },
+   {
+    "word": "laziness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of not wanting to work or make an effort.",
+    "bn": "অলসতা, আলসেমি",
+    "ipa": "/ˈleɪzinəs/",
+    "say": "LAY-zee-nus",
+    "ex": {
+     "everyday": "My room is messy because of pure laziness.",
+     "professional": "The mistake was caused by laziness, not by a lack of skill.",
+     "speaking": "My biggest weakness is laziness in the morning; I find it hard to get out of bed.",
+     "writing": "Unemployment is rarely the result of laziness; it is more often caused by a lack of opportunities."
+    },
+    "syn": [
+     "idleness",
+     "inactivity"
+    ],
+    "ant": [
+     "diligence",
+     "effort"
+    ],
+    "col": [
+     "pure laziness",
+     "sheer laziness",
+     "out of laziness",
+     "overcome laziness",
+     "a sign of laziness",
+     "intellectual laziness"
+    ],
+    "grammar": "Uncountable noun. Patterns: out of laziness (= because of it); sheer / pure laziness (= nothing but laziness).",
+    "mistakes": "Spelling: lazy → laziness (y changes to i). Not \"lazyness\". There is no plural.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "lazy → lazINESS, like happy → happiness: y becomes i before -ness.",
+    "formation": "lazy (adjective) + -ness → laziness (noun). The y changes to i.",
+    "affixes": [
+     "-ness"
+    ],
+    "forms": []
+   },
+   {
+    "word": "lazily",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a slow, relaxed way, without much effort.",
+    "bn": "অলসভাবে, ঢিমেতালে",
+    "ipa": "/ˈleɪzəli/",
+    "say": "LAY-zuh-lee",
+    "ex": {
+     "everyday": "The cat stretched lazily in the sun.",
+     "professional": "The intern lazily copied last year's figures instead of collecting new data.",
+     "speaking": "On holiday, I love lying lazily on the beach and doing nothing at all.",
+     "writing": "A river that flows lazily through a city can become a valuable space for public recreation."
+    },
+    "syn": [
+     "idly",
+     "slowly"
+    ],
+    "ant": [
+     "energetically",
+     "actively"
+    ],
+    "col": [
+     "stretch lazily",
+     "lie lazily",
+     "drift lazily",
+     "flow lazily",
+     "smile lazily"
+    ],
+    "grammar": "Adverb of manner. It often describes slow, pleasant movement: drift / float / stretch lazily. It is not always negative.",
+    "mistakes": "Spelling: lazy → lazily (y changes to i). Not \"lazyly\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "Picture smoke rising lazily from a chimney on a day with no wind.",
+    "formation": "lazy (adjective) + -ly → lazily (adverb). The y changes to i.",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "local",
+  "base": "local",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "ielts",
+   "business",
+   "everyday"
+  ],
+  "topics": [
+   "society",
+   "urbanization",
+   "economy",
+   "environment"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Local describes something that belongs to the area where you live or to one particular place. Locally means in that area. A locality is a particular area or neighborhood. To localize is to keep something inside one area, or to change a product so that it suits one country or region.",
+  "root": {
+   "form": "locus",
+   "origin": "Latin",
+   "meaning": "place"
+  },
+  "usage": {
+   "basic": "Buying food that is grown near where you live helps the environment.",
+   "improved": "Buying locally grown food helps the environment.",
+   "target": "locally",
+   "why": "\"Locally grown\" packs a whole clause (\"that is grown near where you live\") into two words. Adverb + participle phrases like this make writing tighter.",
+   "avoid": "\"Local\" needs a clear place in the reader's mind. In an email to another country, \"at 3 p.m. local time\" may confuse — name the city. And in conversation do not call your neighborhood your \"locality\"; say \"area\" or \"neighborhood\"."
+  },
+  "related": [
+   {
+    "word": "locate",
+    "note": "To find the position of something, or to put it in a place. It comes from the same Latin root (locus), but it has its own family with location."
+   },
+   {
+    "word": "regional",
+    "note": "Connected with a larger part of a country. Local is smaller: a town or neighborhood."
+   },
+   {
+    "word": "neighborhood",
+    "note": "The everyday word for the area around your home."
+   },
+   {
+    "word": "global",
+    "note": "The opposite idea: covering the whole world."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "locale",
+    "note": "The place where something happens, especially in a story or film. It has an extra e and a different stress: loh-KAL."
+   }
+  ],
+  "members": [
+   {
+    "word": "local",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Belonging to or connected with the area where you live, or with one particular place.",
+    "bn": "স্থানীয়",
+    "ipa": "/ˈloʊkəl/",
+    "say": "LOH-kul",
+    "ex": {
+     "everyday": "We buy our vegetables at the local market.",
+     "professional": "The company hires most of its staff from the local community.",
+     "speaking": "I prefer eating at small local restaurants rather than international chains.",
+     "writing": "Tourism can create jobs for local people, but it may also raise the cost of living."
+    },
+    "syn": [
+     "regional",
+     "nearby",
+     "community"
+    ],
+    "ant": [
+     "global",
+     "national",
+     "international"
+    ],
+    "col": [
+     "local people",
+     "local government",
+     "the local community",
+     "local businesses",
+     "a local newspaper",
+     "local time"
+    ],
+    "grammar": "Adjective, almost always BEFORE a noun (local shops, the local authority). It is also a countable noun: a local / the locals = people who live in the place (Ask one of the locals).",
+    "mistakes": "Local does not mean \"near\". Not \"This shop is very local\" → \"This shop is nearby\" or \"close to my house\". It is not normally used with very or more.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "LOCal ← LOCation: local things are in your own location.",
+    "formation": "From Latin locus (place) + -al (adjective ending) → local: belonging to a place.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "locally",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In or near the area where you live, or the place you are talking about.",
+    "bn": "স্থানীয়ভাবে, এলাকাতেই",
+    "ipa": "/ˈloʊkəli/",
+    "say": "LOH-kuh-lee",
+    "ex": {
+     "everyday": "All the fruit in this shop is grown locally.",
+     "professional": "We try to recruit locally before advertising jobs in other cities.",
+     "speaking": "I usually shop locally because the big supermarkets are far from my home.",
+     "writing": "Consuming locally produced food reduces the pollution caused by long-distance transport."
+    },
+    "syn": [
+     "nearby",
+     "in the area"
+    ],
+    "ant": [
+     "globally",
+     "nationally",
+     "abroad"
+    ],
+    "col": [
+     "locally grown",
+     "locally produced",
+     "locally sourced",
+     "locally owned",
+     "shop locally",
+     "live locally"
+    ],
+    "grammar": "Adverb. Very often before a past participle: locally grown / produced / made / owned. Also after a verb: work locally, shop locally.",
+    "mistakes": "Not \"local grown vegetables\" → \"locally grown vegetables\" (an adverb is needed before the participle). Spelling: local + ly = locally, with double l.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "The famous slogan: \"Think globally, act locally.\"",
+    "formation": "local (adjective) + -ly → locally (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "locality",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A particular area or neighborhood, especially the area around a place.",
+    "bn": "এলাকা, মহল্লা",
+    "ipa": "/loʊˈkæləti/",
+    "say": "loh-KAL-uh-tee",
+    "ex": {
+     "everyday": "There are three good schools in our locality.",
+     "professional": "The survey collected data from twelve localities across the region.",
+     "speaking": "The locality where I grew up was quiet, with many trees and a small playground.",
+     "writing": "Crime rates often differ sharply from one locality to another within the same city."
+    },
+    "syn": [
+     "area",
+     "neighborhood",
+     "district"
+    ],
+    "ant": [],
+    "col": [
+     "in the locality",
+     "a rural locality",
+     "the immediate locality",
+     "different localities",
+     "people in the locality"
+    ],
+    "grammar": "Countable noun, rather formal. Pattern: in the / this locality. Common in official reports and in South Asian English; in everyday British or American conversation \"area\" or \"neighborhood\" is more usual.",
+    "mistakes": "Do not confuse locality (an area) with location (the exact position of something). \"The location of the hotel is perfect\", not \"the locality of the hotel\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "local + ity = the local area. The stress jumps: LOH-kul → loh-KAL-uh-tee.",
+    "formation": "local (adjective) + -ity → locality (noun).",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": [
+     "localities"
+    ]
+   },
+   {
+    "word": "localize",
+    "alt": [
+     "localise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To keep something within one small area; or to change a product or service so that it suits a particular country or region.",
+    "bn": "নির্দিষ্ট এলাকায় সীমাবদ্ধ রাখা; স্থানীয় উপযোগী করে তোলা",
+    "ipa": "/ˈloʊkəlaɪz/",
+    "say": "LOH-kuh-lyze",
+    "ex": {
+     "everyday": "The app has been localized, so the menus now appear in Bengali.",
+     "professional": "We need to localize our website for the Japanese market.",
+     "speaking": "I like it when global brands localize their food, like the spicy burgers sold in my country.",
+     "writing": "International companies that localize their products often succeed better in foreign markets."
+    },
+    "syn": [
+     "adapt",
+     "customize",
+     "contain"
+    ],
+    "ant": [
+     "globalize",
+     "spread"
+    ],
+    "col": [
+     "localize a product",
+     "localize content",
+     "localize software",
+     "localize for a market",
+     "localized pain",
+     "a localized problem"
+    ],
+    "grammar": "Transitive verb: localize + noun; in business, localize a product FOR a market. The participle localized is common as an adjective in medicine and news: localized pain / flooding = limited to one area. Noun: localization.",
+    "mistakes": "Do not confuse localize with locate. \"I cannot locate the file\" (= find it), not \"I cannot localize the file\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "local + ize = MAKE local: make a product feel local to the people who use it.",
+    "formation": "local (adjective) + -ize (make) → localize (verb). British spelling: localise.",
+    "affixes": [
+     "-ize"
+    ],
+    "forms": [
+     "localizes",
+     "localized",
+     "localizing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "loyal",
+  "base": "loyal",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "business",
+   "leadership"
+  ],
+  "topics": [
+   "employment",
+   "society",
+   "economy"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Loyal describes a person who always supports their friends, family, employer or country. Loyalty is the quality. Loyally describes acting in a faithful way. Disloyal is the opposite: not supporting those who trust you.",
+  "root": {
+   "form": "loial",
+   "origin": "Old French, from Latin legalis",
+   "meaning": "faithful to one's duties under the law"
+  },
+  "usage": {
+   "basic": "Many customers keep buying from the same brand for years.",
+   "improved": "Many customers remain loyal to the same brand for years.",
+   "target": "loyal",
+   "why": "\"Remain loyal to\" explains WHY they keep buying: they feel a steady attachment to the brand. It is the standard business phrase for this idea.",
+   "avoid": "Loyal is about steady support, not about telling the truth: \"a loyal answer\" is wrong — say \"an honest answer\". And take care with the letter l: royal (with r) means connected with a king or queen."
+  },
+  "related": [
+   {
+    "word": "faithful",
+    "note": "Very close in meaning. Faithful is used more for husbands, wives and religion; loyal for friends, staff, customers and fans."
+   },
+   {
+    "word": "devoted",
+    "note": "Loving someone or something very much and giving a lot of time to them: a devoted mother."
+   },
+   {
+    "word": "trustworthy",
+    "note": "Able to be trusted. A loyal person supports you; a trustworthy person can be relied on to be honest."
+   },
+   {
+    "word": "betray",
+    "note": "The opposite action: to harm someone who trusts you."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "royal",
+    "note": "Connected with a king or queen. One letter different from loyal."
+   },
+   {
+    "word": "legal",
+    "note": "Connected with the law. Loyal and legal grew from the same Latin word, but their meanings separated long ago."
+   }
+  ],
+  "members": [
+   {
+    "word": "loyal",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Always supporting your friends, family, employer, country or a brand, even in difficult times.",
+    "bn": "বিশ্বস্ত, অনুগত",
+    "ipa": "/ˈlɔɪəl/",
+    "say": "LOY-ul",
+    "ex": {
+     "everyday": "My dog is so loyal that he waits at the gate for me every evening.",
+     "professional": "The company rewards loyal customers with special discounts.",
+     "speaking": "My best friend is extremely loyal; she has stood by me through every problem.",
+     "writing": "Employees are more likely to remain loyal to organizations that treat them fairly."
+    },
+    "syn": [
+     "faithful",
+     "devoted",
+     "true"
+    ],
+    "ant": [
+     "disloyal",
+     "unfaithful"
+    ],
+    "col": [
+     "loyal to",
+     "a loyal friend",
+     "loyal customers",
+     "a loyal supporter",
+     "remain loyal",
+     "fiercely loyal"
+    ],
+    "grammar": "Adjective. Pattern: loyal TO someone / something. Common verbs: be / remain / stay loyal. Before a noun: a loyal friend / customer / fan.",
+    "mistakes": "Not \"loyal with\" or \"loyal for\" → \"loyal to his company\". Do not confuse it with royal (of a king or queen).",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "LOYAL and ROYAL differ by one letter: a LOYAL soldier serves the ROYAL family.",
+    "formation": "From Old French loial (faithful to duty), from Latin legalis. The base of loyalty.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "loyalty",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of staying faithful and giving steady support to a person, group or brand.",
+    "bn": "বিশ্বস্ততা, আনুগত্য",
+    "ipa": "/ˈlɔɪəlti/",
+    "say": "LOY-ul-tee",
+    "ex": {
+     "everyday": "I shop there out of loyalty, because the owner helped my family years ago.",
+     "professional": "Customer loyalty is more valuable than a single large sale.",
+     "speaking": "In my opinion, loyalty is the most important quality in a friend.",
+     "writing": "Job security encourages loyalty, whereas short-term contracts tend to weaken it."
+    },
+    "syn": [
+     "faithfulness",
+     "devotion",
+     "commitment"
+    ],
+    "ant": [
+     "disloyalty",
+     "betrayal"
+    ],
+    "col": [
+     "customer loyalty",
+     "brand loyalty",
+     "loyalty to",
+     "a loyalty card",
+     "show loyalty",
+     "earn someone's loyalty"
+    ],
+    "grammar": "Usually uncountable. Pattern: loyalty TO someone / something. The plural loyalties means feelings of support for different groups: divided loyalties. Business compounds: loyalty card, loyalty program.",
+    "mistakes": "Do not confuse loyalty with royalty (kings and queens; or money paid to an author). Not \"loyalty for the company\" → \"loyalty to the company\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "A LOYALTY card rewards you for coming back to the same shop again and again.",
+    "formation": "loyal (adjective) + -ty → loyalty (noun).",
+    "affixes": [
+     "-ty"
+    ],
+    "forms": [
+     "loyalties"
+    ]
+   },
+   {
+    "word": "loyally",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a faithful way, giving steady support.",
+    "bn": "বিশ্বস্তভাবে",
+    "ipa": "/ˈlɔɪəli/",
+    "say": "LOY-uh-lee",
+    "ex": {
+     "everyday": "The fans loyally followed the team even when it kept losing.",
+     "professional": "She has loyally served the company for more than twenty years.",
+     "speaking": "My grandfather loyally supported the same football club all his life.",
+     "writing": "Citizens cannot be expected to loyally obey laws that they consider deeply unjust."
+    },
+    "syn": [
+     "faithfully",
+     "steadily"
+    ],
+    "ant": [],
+    "col": [
+     "loyally serve",
+     "loyally support",
+     "loyally follow",
+     "loyally defend",
+     "stand loyally by"
+    ],
+    "grammar": "Adverb of manner. Usually before the verb (loyally served) or after the object (served the company loyally).",
+    "mistakes": "Spelling: loyal + ly = loyally, with double l. Not \"loyaly\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "loyal + ly: one l from loyal, one from -ly.",
+    "formation": "loyal (adjective) + -ly → loyally (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "disloyal",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not supporting a person, group or country that trusts you.",
+    "bn": "অবিশ্বস্ত, বিশ্বাসঘাতক",
+    "ipa": "/dɪsˈlɔɪəl/",
+    "say": "dis-LOY-ul",
+    "ex": {
+     "everyday": "It felt disloyal to laugh when people made jokes about my friend.",
+     "professional": "Sharing company secrets with a competitor is seriously disloyal.",
+     "speaking": "I would feel disloyal if I complained about my family to strangers.",
+     "writing": "Criticizing the government should not be seen as disloyal to the country."
+    },
+    "syn": [
+     "unfaithful",
+     "untrustworthy"
+    ],
+    "ant": [
+     "loyal",
+     "faithful"
+    ],
+    "col": [
+     "disloyal to",
+     "feel disloyal",
+     "a disloyal friend",
+     "seem disloyal",
+     "be accused of being disloyal"
+    ],
+    "grammar": "Adjective. Pattern: disloyal TO someone / something. Noun: disloyalty.",
+    "mistakes": "Not \"unloyal\" → \"disloyal\". \"Unloyal\" is not standard English.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "dis- reverses a quality: honest → dishonest, loyal → disloyal.",
+    "formation": "dis- (not) + loyal → disloyal.",
+    "affixes": [
+     "dis-"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

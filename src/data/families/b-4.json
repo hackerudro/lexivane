@@ -1,0 +1,969 @@
+[
+ {
+  "id": "summarize",
+  "base": "summarize",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "education",
+   "employment"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Summarize is the action of giving only the main points. A summary is the short statement of the main points. Sum (in \"sum up\") is the shorter, less formal verb with the same meaning. All three come from the idea of a \"sum\": the total when everything is added together.",
+  "root": {
+   "form": "summa",
+   "origin": "Latin",
+   "meaning": "the total, the highest or main part"
+  },
+  "usage": {
+   "basic": "Can you tell me the main points of the report in a few words?",
+   "improved": "Can you summarize the report?",
+   "target": "summarize",
+   "why": "\"Summarize\" already means \"give the main points in a few words\". The request becomes short and professional.",
+   "avoid": "Do not use \"summarize\" when you want every detail. \"Please summarize exactly what he said, word for word\" is a contradiction — say \"repeat\" or \"tell me exactly\"."
+  },
+  "related": [
+   {
+    "word": "outline",
+    "note": "To give the main ideas or structure of something, often before the details. Outline = the plan; summarize = the short version of something finished."
+   },
+   {
+    "word": "paraphrase",
+    "note": "To say the same thing in different words. A paraphrase can be as long as the original; a summary is always shorter."
+   },
+   {
+    "word": "abstract",
+    "note": "As a noun: the short summary at the start of a research paper."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "summery",
+    "note": "Typical of summer (a summery dress). It sounds exactly like \"summary\" but has a different spelling and meaning."
+   },
+   {
+    "word": "summit",
+    "note": "The top of a mountain, or an important meeting of leaders. Not connected with giving the main points."
+   }
+  ],
+  "members": [
+   {
+    "word": "summarize",
+    "alt": [
+     "summarise"
+    ],
+    "pos": "verb",
+    "role": "base",
+    "def": "To give only the main points of something in a short form.",
+    "bn": "সংক্ষেপে মূল কথা বলা; সারসংক্ষেপ করা",
+    "ipa": "/ˈsʌməraɪz/",
+    "say": "SUM-uh-rize",
+    "ex": {
+     "everyday": "Can you summarize the movie for me without telling me the ending?",
+     "professional": "At the end of the meeting, she summarized the decisions we had made.",
+     "speaking": "To summarize, I would say my hometown is small, friendly and very green.",
+     "writing": "Summarize the information by selecting and reporting the main features of the chart."
+    },
+    "syn": [
+     "sum up",
+     "outline",
+     "recap"
+    ],
+    "ant": [
+     "expand",
+     "elaborate"
+    ],
+    "col": [
+     "summarize the main points",
+     "summarize the findings",
+     "briefly summarize",
+     "to summarize",
+     "summarize the information",
+     "summarize the results"
+    ],
+    "grammar": "Transitive: summarize + noun. Also used alone as a linking phrase: To summarize, … No preposition after the verb.",
+    "mistakes": "Do not say \"summarize about the article\". Say \"summarize the article\". The noun is \"summary\", so not \"write a summarize\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "A SUM is the total. To SUMmarize is to give the \"total\" of a text in a few lines.",
+    "formation": "summary (noun) → summar- + -ize (verb ending) → summarize. British spelling: summarise.",
+    "affixes": [
+     "-ize"
+    ],
+    "forms": [
+     "summarizes",
+     "summarized",
+     "summarizing"
+    ]
+   },
+   {
+    "word": "summary",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A short statement that gives only the main points of something.",
+    "bn": "সারসংক্ষেপ; সারাংশ",
+    "ipa": "/ˈsʌməri/",
+    "say": "SUM-uh-ree",
+    "ex": {
+     "everyday": "I did not watch the match, so I read a summary of it online.",
+     "professional": "Please send me a one-page summary of the report by Friday.",
+     "speaking": "After each chapter, I write a short summary in my notebook to help me remember it.",
+     "writing": "In summary, the advantages of online learning are greater than its disadvantages."
+    },
+    "syn": [
+     "outline",
+     "overview",
+     "abstract",
+     "recap"
+    ],
+    "ant": [],
+    "col": [
+     "write a summary",
+     "brief summary",
+     "give a summary",
+     "in summary",
+     "executive summary",
+     "a summary of the main points"
+    ],
+    "grammar": "Countable noun. Pattern: a summary OF something. Linking phrase: In summary, …",
+    "mistakes": "Spelling: summary (text) is not \"summery\" (like summer). Say \"write / give a summary\", not \"do a summary\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Double M, then A: suMMAry. \"SuMMEry\" with E is about suMMEr.",
+    "formation": "From Latin summa (total). summary (noun) ↔ summarize (verb).",
+    "affixes": [
+     "-ary"
+    ],
+    "forms": [
+     "summaries"
+    ]
+   },
+   {
+    "word": "sum",
+    "pos": "verb",
+    "role": "derived",
+    "def": "Used in \"sum up\": to give the main points again in a few words, usually at the end.",
+    "bn": "(sum up) সংক্ষেপে মূল কথাগুলো আবার বলা",
+    "ipa": "/sʌm/",
+    "say": "SUM",
+    "ex": {
+     "everyday": "One word sums up my weekend: boring.",
+     "professional": "Let me sum up the three actions we agreed on today.",
+     "speaking": "To sum up, I think traveling has made me a more open-minded person.",
+     "writing": "To sum up, stricter laws alone will not solve the problem of pollution."
+    },
+    "syn": [
+     "summarize",
+     "recap",
+     "conclude"
+    ],
+    "ant": [],
+    "col": [
+     "to sum up",
+     "sum up the main points",
+     "sum up the situation",
+     "sum something up in one word",
+     "that sums it up"
+    ],
+    "grammar": "Phrasal verb: sum up, or sum something up / sum up something. The m is doubled: summed, summing. \"Sum\" is also a noun: a sum of money; the sum of 5 and 3.",
+    "mistakes": "Do not write \"To sum,\" or \"To sum it,\" — the phrase is \"To sum up,\". It is slightly less formal than \"In conclusion,\" but accepted in IELTS essays.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "In math you add numbers to get the SUM. In an essay you add up your points when you SUM UP.",
+    "formation": "The root word of the family: sum (total) → summary → summarize. As a verb it is used with up.",
+    "affixes": [],
+    "forms": [
+     "sums",
+     "summed",
+     "summing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "acknowledge",
+  "base": "acknowledge",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "society",
+   "government",
+   "employment"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Acknowledge is the action: to accept that something is true, to say that you have received something, or to show thanks. An acknowledgment is the act or the statement of doing this.",
+  "root": {
+   "form": "a- + knowledge",
+   "origin": "Old and Middle English",
+   "meaning": "to show that you know or recognize something"
+  },
+  "usage": {
+   "basic": "The company said that yes, it had made a mistake.",
+   "improved": "The company acknowledged that it had made a mistake.",
+   "target": "acknowledged",
+   "why": "\"Acknowledged\" shows that the company accepted an unwelcome truth. It is precise, formal, and avoids the clumsy \"said that yes\".",
+   "avoid": "Do not use \"acknowledge\" for learning or knowing a fact. \"I acknowledged the news yesterday\" is wrong if you mean you heard it — say \"I heard the news\" or \"I learned about it\"."
+  },
+  "related": [
+   {
+    "word": "admit",
+    "note": "To agree, often unwillingly, that something bad is true. Admit is more personal; acknowledge is more formal and neutral."
+   },
+   {
+    "word": "recognize",
+    "note": "To accept that something is true or important. Very close in meaning in formal writing."
+   },
+   {
+    "word": "concede",
+    "note": "To accept that the other side has a good point, often in an argument."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "knowledge",
+    "note": "What a person knows. It is hidden inside ac-KNOWLEDGE, but it is a noun about information, not an action of accepting."
+   }
+  ],
+  "members": [
+   {
+    "word": "acknowledge",
+    "pos": "verb",
+    "role": "base",
+    "def": "To accept or say that something is true or exists; also, to tell someone that you have received something, or to thank them publicly.",
+    "bn": "স্বীকার করা; প্রাপ্তি স্বীকার করা; স্বীকৃতি দেওয়া",
+    "ipa": "/əkˈnɑːlɪdʒ/",
+    "say": "uk-NAH-lij",
+    "ex": {
+     "everyday": "He walked past and did not even acknowledge me.",
+     "professional": "Please acknowledge receipt of this email.",
+     "speaking": "I have to acknowledge that I spend too much time on my phone.",
+     "writing": "While it must be acknowledged that cars are convenient, their impact on the environment cannot be ignored."
+    },
+    "syn": [
+     "admit",
+     "accept",
+     "recognize",
+     "concede"
+    ],
+    "ant": [
+     "deny",
+     "ignore"
+    ],
+    "col": [
+     "acknowledge that",
+     "acknowledge the problem",
+     "acknowledge receipt",
+     "widely acknowledged",
+     "acknowledge the need for",
+     "acknowledge someone's help"
+    ],
+    "grammar": "acknowledge + noun / that clause / -ing (He acknowledged making an error). Passive: It is widely acknowledged that… / be acknowledged AS the best.",
+    "mistakes": "Do not say \"acknowledge to do\" — use -ing or a that clause. Spelling: do not forget the c before the k: aCKnowledge.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "ac + KNOWLEDGE: you show that you KNOW it — \"Yes, I know, it is true.\"",
+    "formation": "a(c)- + knowledge → acknowledge: to show knowledge of something.",
+    "affixes": [],
+    "forms": [
+     "acknowledges",
+     "acknowledged",
+     "acknowledging"
+    ]
+   },
+   {
+    "word": "acknowledgment",
+    "alt": [
+     "acknowledgement"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of accepting that something is true; a message that says something was received; or words that thank people for their help.",
+    "bn": "স্বীকৃতি; প্রাপ্তিস্বীকার",
+    "ipa": "/əkˈnɑːlɪdʒmənt/",
+    "say": "uk-NAH-lij-munt",
+    "ex": {
+     "everyday": "I sent the form last week, but I have not received any acknowledgment yet.",
+     "professional": "The award was given in acknowledgment of her twenty years of service.",
+     "speaking": "I think a simple thank-you is an important acknowledgment of someone's effort.",
+     "writing": "There is growing acknowledgment that mental health deserves the same attention as physical health."
+    },
+    "syn": [
+     "recognition",
+     "acceptance",
+     "admission",
+     "confirmation"
+    ],
+    "ant": [
+     "denial"
+    ],
+    "col": [
+     "in acknowledgment of",
+     "growing acknowledgment",
+     "acknowledgment that",
+     "receive an acknowledgment",
+     "public acknowledgment",
+     "acknowledgment of receipt"
+    ],
+    "grammar": "Countable or uncountable. in acknowledgment OF something; acknowledgment THAT + clause. Plural \"acknowledgments\" = the thank-you section of a book or thesis.",
+    "mistakes": "Both spellings are correct: acknowledgment (more common in American English) and acknowledgement (more common in British English). Just be consistent.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The \"Acknowledgments\" page of a book is where the writer thanks everyone who helped.",
+    "formation": "acknowledge (verb) + -ment (noun ending) → acknowledgment. American spelling usually drops the e.",
+    "affixes": [
+     "-ment"
+    ],
+    "forms": [
+     "acknowledgments",
+     "acknowledgements"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "reflect",
+  "base": "reflect",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "essential"
+  ],
+  "topics": [
+   "society",
+   "culture",
+   "education"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Reflect is the action: to show or be a sign of something, to think deeply, or to send back light. A reflection is the sign, the deep thought, or the image in a mirror. Reflective describes a person who thinks deeply, or a surface that sends back light.",
+  "root": {
+   "form": "re- + flectere",
+   "origin": "Latin",
+   "meaning": "to bend back"
+  },
+  "usage": {
+   "basic": "The high prices show us how much people want houses in the city.",
+   "improved": "The high prices reflect the strong demand for housing in the city.",
+   "target": "reflect",
+   "why": "\"Reflect\" means \"be a clear sign of\". It links a result (high prices) to its cause (strong demand) in an academic way.",
+   "avoid": "Do not use \"reflect\" for quick, light thinking. \"Let me reflect on which pizza to order\" sounds too serious — say \"Let me think about it\"."
+  },
+  "related": [
+   {
+    "word": "indicate",
+    "note": "To be a sign of something. Close to reflect when you describe data."
+   },
+   {
+    "word": "consider",
+    "note": "To think about something carefully before deciding. Reflect on = think deeply, often about the past."
+   },
+   {
+    "word": "mirror",
+    "note": "As a verb: to be very similar to something. \"The results mirror last year's.\""
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "reflex",
+    "note": "A quick automatic movement of the body, like closing your eyes when something comes near. It shares the root but has its own meaning."
+   },
+   {
+    "word": "deflect",
+    "note": "To make something change direction, or to turn attention or criticism away. De- = away; re- = back."
+   }
+  ],
+  "members": [
+   {
+    "word": "reflect",
+    "pos": "verb",
+    "role": "base",
+    "def": "To show or be a sign of something; to think deeply about something; also, to send back light or an image.",
+    "bn": "প্রতিফলিত করা; গভীরভাবে ভেবে দেখা",
+    "ipa": "/rɪˈflekt/",
+    "say": "rih-FLEKT",
+    "ex": {
+     "everyday": "The mountains were reflected in the still water of the lake.",
+     "professional": "The final price reflects the high cost of raw materials.",
+     "speaking": "When I reflect on my school days, I realize how much my teachers helped me.",
+     "writing": "A country's laws often reflect the values of its society."
+    },
+    "syn": [
+     "show",
+     "indicate",
+     "mirror",
+     "consider",
+     "think"
+    ],
+    "ant": [
+     "absorb"
+    ],
+    "col": [
+     "reflect on",
+     "reflect the fact that",
+     "be reflected in",
+     "reflect a change",
+     "reflect badly on",
+     "accurately reflect"
+    ],
+    "grammar": "reflect + noun (show). reflect ON / UPON something (think deeply). be reflected IN something. reflect well / badly ON someone (affect their image).",
+    "mistakes": "Thinking needs \"on\": \"reflect ON my mistakes\", not \"reflect my mistakes\" (which would mean \"show my mistakes\").",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "A mirror REFLECTS your face; your mind REFLECTS ON your day — both \"bend back\" to look again.",
+    "formation": "Latin re- (back) + flectere (to bend) → reflect.",
+    "affixes": [
+     "re-"
+    ],
+    "forms": [
+     "reflects",
+     "reflected",
+     "reflecting"
+    ]
+   },
+   {
+    "word": "reflection",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An image in a mirror or on water; a sign that shows what something is like; also, careful thought.",
+    "bn": "প্রতিবিম্ব; প্রতিফলন; গভীর চিন্তা",
+    "ipa": "/rɪˈflekʃən/",
+    "say": "rih-FLEK-shun",
+    "ex": {
+     "everyday": "The cat was surprised by its own reflection in the mirror.",
+     "professional": "These results are a fair reflection of the team's hard work.",
+     "speaking": "On reflection, I think moving to the city was the best decision I have ever made.",
+     "writing": "Rising crime is often a reflection of deeper social problems such as unemployment."
+    },
+    "syn": [
+     "image",
+     "sign",
+     "indication",
+     "thought",
+     "consideration"
+    ],
+    "ant": [],
+    "col": [
+     "a reflection of",
+     "on reflection",
+     "time for reflection",
+     "see your reflection",
+     "a true reflection",
+     "a sad reflection on"
+    ],
+    "grammar": "Countable for an image or a sign (a reflection OF something); uncountable for thinking (a period of reflection). Fixed phrase: on reflection (= after thinking again).",
+    "mistakes": "Do not say \"in reflection\" for \"after thinking again\" — the phrase is \"on reflection\". Preposition for signs: a reflection OF, not \"a reflection for\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "\"On reflection…\" = you looked at the idea again, like looking twice in a mirror.",
+    "formation": "reflect (verb) + -ion (noun ending) → reflection.",
+    "affixes": [
+     "re-",
+     "-ion"
+    ],
+    "forms": [
+     "reflections"
+    ]
+   },
+   {
+    "word": "reflective",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Thinking deeply and quietly; also, able to send back light.",
+    "bn": "চিন্তাশীল; আলো প্রতিফলিত করে এমন",
+    "ipa": "/rɪˈflektɪv/",
+    "say": "rih-FLEK-tiv",
+    "ex": {
+     "everyday": "Cyclists should wear reflective jackets at night.",
+     "professional": "Reflective practice helps teachers improve their own lessons.",
+     "speaking": "I am usually in a reflective mood at the end of the year, thinking about what I have achieved.",
+     "writing": "Schools should encourage students to become reflective learners who can judge their own progress."
+    },
+    "syn": [
+     "thoughtful",
+     "contemplative"
+    ],
+    "ant": [
+     "thoughtless",
+     "impulsive"
+    ],
+    "col": [
+     "reflective mood",
+     "reflective practice",
+     "reflective jacket",
+     "reflective essay",
+     "reflective of",
+     "reflective learner"
+    ],
+    "grammar": "Adjective. Before a noun (a reflective mood). Formal: be reflective OF something (= show it).",
+    "mistakes": "Do not confuse with \"reflexive\" (a grammar term: myself, yourself). A thoughtful person is \"reflective\".",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "A reflectIVE jacket sends back light; a reflectIVE person sends their thoughts back over the day.",
+    "formation": "reflect (verb) + -ive (adjective ending) → reflective.",
+    "affixes": [
+     "re-",
+     "-ive"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "investigate",
+  "base": "investigate",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "crime",
+   "science",
+   "government"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Investigate is the action of trying to find out the facts about something. An investigation is the process of finding out. An investigator is the person who does it. Investigative describes work or journalism that tries to uncover hidden facts.",
+  "root": {
+   "form": "in- + vestigare",
+   "origin": "Latin",
+   "meaning": "to follow footprints, to track"
+  },
+  "usage": {
+   "basic": "The police are trying to find out what caused the fire.",
+   "improved": "The police are investigating the cause of the fire.",
+   "target": "investigating",
+   "why": "\"Investigating\" means an official, careful search for facts. It is more exact than \"trying to find out\" and fits news and academic writing.",
+   "avoid": "Do not use \"investigate\" for a quick check. \"I will investigate if the shop is open\" sounds too heavy — say \"I will check\" or \"I will find out\"."
+  },
+  "related": [
+   {
+    "word": "examine",
+    "note": "To look at something closely. You examine one thing; you investigate a whole case or problem."
+   },
+   {
+    "word": "explore",
+    "note": "To look into a subject or place to learn about it, often more openly and less officially."
+   },
+   {
+    "word": "inquiry",
+    "note": "An official process of asking questions to find the truth. Close to investigation."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "invest",
+    "note": "To put money or time into something to get a benefit. \"Investment\" (money) and \"investigation\" (finding facts) are often confused."
+   },
+   {
+    "word": "instigate",
+    "note": "To make something start, especially something bad or official. Only a few letters different, but a very different meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "investigate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To try to find out the facts about something, such as a crime, a problem or a scientific question.",
+    "bn": "তদন্ত করা; অনুসন্ধান করা",
+    "ipa": "/ɪnˈvestɪɡeɪt/",
+    "say": "in-VES-tih-gayt",
+    "ex": {
+     "everyday": "I heard a strange noise downstairs and went to investigate.",
+     "professional": "We are investigating why so many customers canceled their orders last month.",
+     "speaking": "For my final project, I investigated how social media affects students' sleep.",
+     "writing": "This essay will investigate the causes of youth unemployment and suggest possible solutions."
+    },
+    "syn": [
+     "examine",
+     "look into",
+     "explore",
+     "research"
+    ],
+    "ant": [
+     "ignore"
+    ],
+    "col": [
+     "investigate a crime",
+     "investigate the cause",
+     "investigate a complaint",
+     "investigate whether",
+     "fully investigate",
+     "investigate the possibility"
+    ],
+    "grammar": "Transitive: investigate + noun, or investigate + how / why / whether clause. Can be used alone: The police are investigating. No preposition.",
+    "mistakes": "Do not say \"investigate about the case\" or \"investigate into the case\". Say \"investigate the case\" — but the noun takes into: \"an investigation INTO the case\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "The root means \"follow footprints\": a detective inVESTigates by following the tracks.",
+    "formation": "Latin in- (into) + vestigare (to track) → investigate. The ending -ate marks the verb.",
+    "affixes": [
+     "in-",
+     "-ate"
+    ],
+    "forms": [
+     "investigates",
+     "investigated",
+     "investigating"
+    ]
+   },
+   {
+    "word": "investigation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A careful and official search for the facts about something.",
+    "bn": "তদন্ত; অনুসন্ধান",
+    "ipa": "/ɪnˌvestɪˈɡeɪʃən/",
+    "say": "in-ves-tih-GAY-shun",
+    "ex": {
+     "everyday": "The police have started an investigation into the robbery at the corner shop.",
+     "professional": "The matter is still under investigation, so we cannot comment yet.",
+     "speaking": "There was an investigation at my old school after some exam papers went missing.",
+     "writing": "A full investigation into the causes of the accident should be carried out by an independent body."
+    },
+    "syn": [
+     "inquiry",
+     "examination",
+     "probe",
+     "study"
+    ],
+    "ant": [],
+    "col": [
+     "carry out an investigation",
+     "launch an investigation",
+     "under investigation",
+     "investigation into",
+     "criminal investigation",
+     "a full investigation"
+    ],
+    "grammar": "Countable or uncountable. Pattern: an investigation INTO something. Verbs: carry out / conduct / launch an investigation. under investigation = being investigated.",
+    "mistakes": "Preposition: an investigation INTO, not \"an investigation about\". Say \"carry out an investigation\", not \"make an investigation\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Verb: investigate + nothing. Noun: investigation + INTO. You go INTO the case.",
+    "formation": "investigate (verb) + -ion → investigation. The final e is dropped.",
+    "affixes": [
+     "in-",
+     "-ation"
+    ],
+    "forms": [
+     "investigations"
+    ]
+   },
+   {
+    "word": "investigator",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is to find out the facts about a crime, an accident or a problem.",
+    "bn": "তদন্তকারী",
+    "ipa": "/ɪnˈvestɪɡeɪtər/",
+    "say": "in-VES-tih-gay-ter",
+    "ex": {
+     "everyday": "Investigators are still looking for the cause of the fire.",
+     "professional": "The insurance company sent an investigator to check the damage.",
+     "speaking": "When I was a child, I wanted to be a private investigator like the ones in detective stories.",
+     "writing": "Independent investigators should be appointed to examine complaints against the police."
+    },
+    "syn": [
+     "detective",
+     "inspector",
+     "examiner"
+    ],
+    "ant": [],
+    "col": [
+     "private investigator",
+     "police investigators",
+     "accident investigator",
+     "independent investigator",
+     "chief investigator"
+    ],
+    "grammar": "Countable noun for a person. Often with a word before it that shows the type: a fraud / accident / private investigator.",
+    "mistakes": "Do not confuse with \"investor\" (a person who puts money into a business). Spelling: ends in -or.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-or is a person: actor, inspector, investigator — the person who investigates.",
+    "formation": "investigate (verb) + -or (a person who does something) → investigator.",
+    "affixes": [
+     "in-",
+     "-or"
+    ],
+    "forms": [
+     "investigators"
+    ]
+   },
+   {
+    "word": "investigative",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with trying to find out hidden facts.",
+    "bn": "অনুসন্ধানী; তদন্তমূলক",
+    "ipa": "/ɪnˈvestɪɡeɪtɪv/",
+    "say": "in-VES-tih-gay-tiv",
+    "ex": {
+     "everyday": "I love watching investigative documentaries about unsolved crimes.",
+     "professional": "The newspaper has a small investigative team that works on long stories.",
+     "speaking": "I admire investigative journalists because they take real risks to tell the truth.",
+     "writing": "Investigative journalism plays a vital role in exposing corruption in public life."
+    },
+    "syn": [
+     "fact-finding",
+     "inquiring"
+    ],
+    "ant": [],
+    "col": [
+     "investigative journalism",
+     "investigative journalist",
+     "investigative report",
+     "investigative team",
+     "investigative skills"
+    ],
+    "grammar": "Adjective, only before a noun: investigative journalism / reporter / work.",
+    "mistakes": "Do not say \"investigating journalism\" or \"investigation journalist\". The fixed terms are \"investigative journalism\" and \"investigative journalist\".",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "Learn it as one block: \"investigative journalism\" — reporters who dig for hidden facts.",
+    "formation": "investigate → investigat- + -ive (adjective ending) → investigative.",
+    "affixes": [
+     "in-",
+     "-ive"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "verify",
+  "base": "verify",
+  "lists": [
+   "ielts",
+   "technology",
+   "business",
+   "science"
+  ],
+  "topics": [
+   "technology",
+   "science",
+   "crime"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Verify is the action of checking that something is true or correct. Verification is the process of checking. Verifiable describes something that can be checked. Unverified describes something that nobody has checked yet.",
+  "root": {
+   "form": "verus + facere",
+   "origin": "Latin",
+   "meaning": "to make true, to show the truth"
+  },
+  "usage": {
+   "basic": "Journalists should make sure that a story is true before they share it.",
+   "improved": "Journalists should verify a story before they share it.",
+   "target": "verify",
+   "why": "\"Verify\" means \"check carefully that something is true\". One exact verb replaces \"make sure that … is true\".",
+   "avoid": "Do not use \"verify\" for small everyday checks. \"I will verify if we have milk\" sounds like an office report — say \"I will check\"."
+  },
+  "related": [
+   {
+    "word": "check",
+    "note": "The everyday word. Verify is more formal and is about truth or accuracy."
+   },
+   {
+    "word": "confirm",
+    "note": "To say or show that something is definitely true. You verify by checking; you confirm by stating the result."
+   },
+   {
+    "word": "validate",
+    "note": "To show officially that something is correct or acceptable, for example a ticket or a research method."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "certify",
+    "note": "To state officially, usually in writing, that something is true or meets a standard. Similar ending and a close idea, but it means giving an official document."
+   }
+  ],
+  "members": [
+   {
+    "word": "verify",
+    "pos": "verb",
+    "role": "base",
+    "def": "To check that something is true or correct.",
+    "bn": "যাচাই করা; সত্যতা নিশ্চিত করা",
+    "ipa": "/ˈverɪfaɪ/",
+    "say": "VER-ih-fy",
+    "ex": {
+     "everyday": "The bank sent a code to my phone to verify my identity.",
+     "professional": "Please verify the figures before we send the invoice to the client.",
+     "speaking": "I always try to verify news that I see on social media before I share it.",
+     "writing": "It is often difficult for readers to verify the information they find on the internet."
+    },
+    "syn": [
+     "check",
+     "confirm",
+     "validate"
+    ],
+    "ant": [
+     "disprove"
+    ],
+    "col": [
+     "verify your identity",
+     "verify the information",
+     "verify a claim",
+     "verify that",
+     "independently verify",
+     "verify the facts"
+    ],
+    "grammar": "Transitive: verify + noun, or verify + that / whether clause. No preposition after the verb.",
+    "mistakes": "Do not say \"verify about your account\". Say \"verify your account\". Pronunciation: the first syllable is VER (like \"very\"), not \"vair-EE-fy\".",
+    "cefr": "C1",
+    "freq": "high",
+    "memory": "VERify = show it is VERy true. Websites ask you to \"verify your email\".",
+    "formation": "Latin verus (true) + -ify (to make) → verify.",
+    "affixes": [
+     "-ify"
+    ],
+    "forms": [
+     "verifies",
+     "verified",
+     "verifying"
+    ]
+   },
+   {
+    "word": "verification",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The process of checking that something is true or correct.",
+    "bn": "যাচাইকরণ; সত্যতা যাচাই",
+    "ipa": "/ˌverɪfɪˈkeɪʃən/",
+    "say": "ver-ih-fih-KAY-shun",
+    "ex": {
+     "everyday": "I could not log in because I never received the verification code.",
+     "professional": "All new suppliers must go through a verification process.",
+     "speaking": "I use two-step verification on all my accounts because I worry about online security.",
+     "writing": "Independent verification of election results helps to build public trust."
+    },
+    "syn": [
+     "confirmation",
+     "checking",
+     "validation"
+    ],
+    "ant": [],
+    "col": [
+     "verification code",
+     "verification process",
+     "identity verification",
+     "independent verification",
+     "two-step verification",
+     "subject to verification"
+    ],
+    "grammar": "Usually uncountable. Pattern: verification OF something. Often used before another noun: verification code / process.",
+    "mistakes": "Do not say \"a verify code\". The noun form is needed: \"a verification code\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "You see it on your phone: \"Your verification code is 482913.\"",
+    "formation": "verify (verb) + -cation → verification. The y changes to i.",
+    "affixes": [
+     "-ify",
+     "-ation"
+    ],
+    "forms": [
+     "verifications"
+    ]
+   },
+   {
+    "word": "verifiable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Able to be checked and shown to be true.",
+    "bn": "যাচাইযোগ্য",
+    "ipa": "/ˈverɪfaɪəbəl/",
+    "say": "VER-ih-fy-uh-bul",
+    "ex": {
+     "everyday": "He tells great stories, but very few of them are verifiable.",
+     "professional": "Every claim in our advertising must be supported by verifiable data.",
+     "speaking": "I prefer news websites that give verifiable sources for their stories.",
+     "writing": "Scientific claims must be based on verifiable evidence rather than personal belief."
+    },
+    "syn": [
+     "provable",
+     "checkable",
+     "demonstrable"
+    ],
+    "ant": [
+     "unverifiable"
+    ],
+    "col": [
+     "verifiable evidence",
+     "verifiable facts",
+     "verifiable data",
+     "verifiable source",
+     "independently verifiable"
+    ],
+    "grammar": "Formal adjective. Before a noun (verifiable facts) or after be (The claim is not verifiable).",
+    "mistakes": "Spelling: the y of verify changes to i → verifiable, not \"verifyable\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "verify + able = ABLE to be verified — someone else can check it.",
+    "formation": "verify (verb) + -able (can be done) → verifiable. The y changes to i.",
+    "affixes": [
+     "-ify",
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unverified",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not checked, so nobody knows yet if it is true.",
+    "bn": "যাচাই করা হয়নি এমন",
+    "ipa": "/ʌnˈverɪfaɪd/",
+    "say": "un-VER-ih-fide",
+    "ex": {
+     "everyday": "Do not share unverified rumors in the family group chat.",
+     "professional": "We cannot publish unverified figures in the annual report.",
+     "speaking": "I am careful online because a lot of posts are based on unverified information.",
+     "writing": "The rapid spread of unverified claims on social media can cause real harm to public health."
+    },
+    "syn": [
+     "unconfirmed",
+     "unchecked",
+     "unproven"
+    ],
+    "ant": [
+     "verified",
+     "confirmed"
+    ],
+    "col": [
+     "unverified claims",
+     "unverified reports",
+     "unverified information",
+     "unverified account",
+     "remain unverified"
+    ],
+    "grammar": "Adjective. Before a noun (unverified reports) or after be / remain (The story remains unverified).",
+    "mistakes": "Unverified does not mean \"false\". It only means nobody has checked it yet.",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "un- = not. An UNverified account has NOT been checked — no blue tick.",
+    "formation": "un- (not) + verified (past participle of verify) → unverified.",
+    "affixes": [
+     "un-",
+     "-ify",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

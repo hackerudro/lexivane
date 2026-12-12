@@ -1,0 +1,1155 @@
+[
+ {
+  "id": "account",
+  "base": "account",
+  "lists": [
+   "business",
+   "leadership",
+   "ielts",
+   "oxford3000"
+  ],
+  "topics": [
+   "economy",
+   "employment",
+   "government"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "An account is a record of money (a bank account) or a description of something that happened. To account for something is to explain it or to be a part of a total. An accountant is the person who keeps money records, and accounting is that work. Accountable describes a person who must explain their actions and accept the results. Accountability is that duty.",
+  "root": {
+   "form": "a- + conter (from computare)",
+   "origin": "Old French, from Latin",
+   "meaning": "to count up, to calculate"
+  },
+  "usage": {
+   "basic": "Managers must explain their decisions and accept the blame when things go wrong.",
+   "improved": "Managers must be accountable for their decisions.",
+   "target": "accountable",
+   "why": "\"Accountable\" puts two ideas into one word: you must explain what you did, and you must accept the results. It is a key word in business and government writing.",
+   "avoid": "Do not use \"accountable\" for small private jobs at home. \"I am accountable for washing the dishes\" sounds like an office report — say \"It's my job to wash the dishes\". Also, \"account for\" does not mean \"count\": \"I accounted for the chairs\" means you explained where they were, not that you counted them."
+  },
+  "related": [
+   {
+    "word": "responsible",
+    "note": "Responsible = it is your duty to do it. Accountable = you must also answer for the result. Many people can be responsible for a task, but usually one person is accountable."
+   },
+   {
+    "word": "explain",
+    "note": "The simple word for one meaning of \"account for\": \"Can you explain the delay?\" = \"Can you account for the delay?\""
+   },
+   {
+    "word": "audit",
+    "note": "An official check of a company's accounts to make sure they are correct."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "amount",
+    "note": "How much there is of something (a large amount of money). Learners sometimes write \"account\" when they mean \"amount\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "account",
+    "pos": "noun",
+    "role": "base",
+    "def": "An arrangement with a bank to keep your money; a record of money received and spent; also, a description of something that happened.",
+    "bn": "হিসাব; (ব্যাংক) অ্যাকাউন্ট; বিবরণ",
+    "ipa": "/əˈkaʊnt/",
+    "say": "uh-KOWNT",
+    "ex": {
+     "everyday": "I opened a savings account at the bank near my house.",
+     "professional": "She manages our three largest client accounts.",
+     "speaking": "I have an account on most social media sites, but I only use one of them every day.",
+     "writing": "Governments must take into account the needs of rural communities when planning new transport systems."
+    },
+    "syn": [
+     "record",
+     "report",
+     "description"
+    ],
+    "ant": [],
+    "col": [
+     "bank account",
+     "open an account",
+     "take into account",
+     "on account of",
+     "give an account of",
+     "client account"
+    ],
+    "grammar": "Countable noun. Patterns: an account WITH a bank; an account OF an event; take something INTO account (= consider it). The plural \"accounts\" also means a company's money records.",
+    "mistakes": "Do not say \"take in account\" or \"take into the account\". The fixed phrase is \"take into account\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "aCCOUNT has COUNT inside it: a bank account is where your money is counted.",
+    "formation": "Base noun. From Old French aconter (to count up), from Latin computare (to calculate). Note the double c.",
+    "affixes": [],
+    "forms": [
+     "accounts"
+    ]
+   },
+   {
+    "word": "account",
+    "pos": "verb",
+    "role": "derived",
+    "def": "(account for) To explain the reason for something; also, to be a particular part or amount of a total.",
+    "bn": "ব্যাখ্যা দেওয়া; (মোটের একটি অংশ) গঠন করা",
+    "ipa": "/əˈkaʊnt/",
+    "say": "uh-KOWNT",
+    "ex": {
+     "everyday": "Nobody could account for the missing money in the jar.",
+     "professional": "Online sales account for 40 percent of our revenue.",
+     "speaking": "I think the low price accounts for the popularity of street food in my city.",
+     "writing": "Private cars account for a large share of air pollution in major cities."
+    },
+    "syn": [
+     "explain",
+     "make up",
+     "represent"
+    ],
+    "ant": [],
+    "col": [
+     "account for the difference",
+     "account for 30 percent",
+     "account for a large share",
+     "account for the delay",
+     "fully account for"
+    ],
+    "grammar": "Almost always used with FOR: account for + noun. Meaning 1: explain (account for the delay). Meaning 2: be a part of a total (account for half of all sales). Very useful in IELTS Writing Task 1.",
+    "mistakes": "Do not drop the preposition. Not \"Exports account 20% of income\" but \"Exports account for 20% of income\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "In a pie chart, each slice ACCOUNTS FOR part of the pie — it tells you where the total comes from.",
+    "formation": "The noun account used as a verb, with no change in spelling. Nearly always followed by \"for\".",
+    "affixes": [],
+    "forms": [
+     "accounts",
+     "accounted",
+     "accounting"
+    ]
+   },
+   {
+    "word": "accountable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having to explain your actions and decisions to someone, and to accept the results.",
+    "bn": "জবাবদিহি করতে বাধ্য; দায়বদ্ধ",
+    "ipa": "/əˈkaʊntəbəl/",
+    "say": "uh-KOWN-tuh-bul",
+    "ex": {
+     "everyday": "Parents are accountable for what their young children do in public.",
+     "professional": "Each team leader is accountable for the results of their own unit.",
+     "speaking": "I believe everyone should be accountable for their own mistakes instead of blaming others.",
+     "writing": "Politicians must be held accountable for the promises they make during elections."
+    },
+    "syn": [
+     "responsible",
+     "answerable",
+     "liable"
+    ],
+    "ant": [
+     "unaccountable"
+    ],
+    "col": [
+     "hold someone accountable",
+     "be accountable for",
+     "accountable to the public",
+     "fully accountable",
+     "personally accountable"
+    ],
+    "grammar": "Adjective, usually after be or hold: be accountable FOR an action or result; be accountable TO a person or group. Common pattern: hold someone accountable (for something).",
+    "mistakes": "Do not mix the prepositions: accountable FOR the budget, accountable TO the board. Not \"accountable of\".",
+    "cefr": "C1",
+    "freq": "high",
+    "memory": "account + able = ABLE to give an ACCOUNT (an explanation) of what you did.",
+    "formation": "account (verb, to explain) + -able (can or must be) → accountable.",
+    "affixes": [
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "accountability",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The duty to explain what you did and to accept responsibility for the results.",
+    "bn": "জবাবদিহিতা",
+    "ipa": "/əˌkaʊntəˈbɪləti/",
+    "say": "uh-kown-tuh-BIL-uh-tee",
+    "ex": {
+     "everyday": "There is no accountability in our building; nobody knows who should fix the broken elevator.",
+     "professional": "Clear job roles improve accountability across the organization.",
+     "speaking": "In my opinion, accountability is the most important quality in a good leader.",
+     "writing": "Greater accountability in public spending would reduce corruption and build trust in government."
+    },
+    "syn": [
+     "responsibility",
+     "answerability"
+    ],
+    "ant": [],
+    "col": [
+     "public accountability",
+     "lack of accountability",
+     "greater accountability",
+     "accountability for results",
+     "ensure accountability",
+     "transparency and accountability"
+    ],
+    "grammar": "Uncountable noun. Patterns: accountability FOR something; accountability TO someone. Often paired with \"transparency\".",
+    "mistakes": "Do not use \"an\" or a plural in general statements: not \"an accountability\". Say \"more accountability\" or \"a lack of accountability\".",
+    "cefr": "C1",
+    "freq": "high",
+    "memory": "The stress falls on BIL, just like responsiBILity — and the two words often appear together.",
+    "formation": "accountable (adjective) + -ity → accountability. The ending -able changes to -abil- before -ity.",
+    "affixes": [
+     "-able",
+     "-ity"
+    ],
+    "forms": []
+   },
+   {
+    "word": "accountant",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is to keep, check and report the money records of a person or company.",
+    "bn": "হিসাবরক্ষক",
+    "ipa": "/əˈkaʊntənt/",
+    "say": "uh-KOWN-tunt",
+    "ex": {
+     "everyday": "My uncle is an accountant, so he helps the whole family with tax forms.",
+     "professional": "Please send the receipts to our accountant before the end of the month.",
+     "speaking": "My father wanted me to become an accountant, but I was more interested in design.",
+     "writing": "Small business owners often depend on accountants to help them follow complex tax laws."
+    },
+    "syn": [
+     "bookkeeper",
+     "auditor"
+    ],
+    "ant": [],
+    "col": [
+     "chartered accountant",
+     "hire an accountant",
+     "company accountant",
+     "qualified accountant",
+     "chief accountant"
+    ],
+    "grammar": "Countable noun for a person. Use a/an with jobs: She is an accountant.",
+    "mistakes": "Do not confuse accountant (the person) with accounting (the work) or account (the record). Not \"He is an accounting\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "-ant is often a person: assistant, consultant, accountant.",
+    "formation": "account (verb) + -ant (a person who does something) → accountant.",
+    "affixes": [
+     "-ant"
+    ],
+    "forms": [
+     "accountants"
+    ]
+   },
+   {
+    "word": "accounting",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The work or study of recording and reporting how money is received and spent.",
+    "bn": "হিসাববিজ্ঞান; হিসাবরক্ষণ",
+    "ipa": "/əˈkaʊntɪŋ/",
+    "say": "uh-KOWN-ting",
+    "ex": {
+     "everyday": "My sister is studying accounting at a college in Dhaka.",
+     "professional": "We moved to new accounting software last year.",
+     "speaking": "I took one accounting course at university, and honestly I found it quite difficult.",
+     "writing": "Basic accounting should be taught in schools so that young people learn to manage money."
+    },
+    "syn": [
+     "bookkeeping",
+     "accountancy"
+    ],
+    "ant": [],
+    "col": [
+     "accounting software",
+     "accounting department",
+     "accounting standards",
+     "accounting firm",
+     "study accounting"
+    ],
+    "grammar": "Uncountable noun. Often used before another noun: accounting firm, accounting system. British English also uses \"accountancy\" for the profession.",
+    "mistakes": "Do not say \"an accounting\" or \"accountings\". Say \"I work in accounting\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ing names the activity: banking, marketing, accounting.",
+    "formation": "account (verb) + -ing (the activity) → accounting.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "administer",
+  "base": "administer",
+  "lists": [
+   "awl",
+   "ielts",
+   "business",
+   "leadership",
+   "oxford5000"
+  ],
+  "topics": [
+   "government",
+   "employment",
+   "healthcare",
+   "education"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Administer is the action of officially managing or giving something. Administration is the work of running an organization, or the group of people who do it. Administrative describes this kind of work. An administrator is a person who does it.",
+  "root": {
+   "form": "ad- + ministrare",
+   "origin": "Latin",
+   "meaning": "to serve, to manage something for someone"
+  },
+  "usage": {
+   "basic": "A small office looks after the scholarship program.",
+   "improved": "A small office administers the scholarship program.",
+   "target": "administers",
+   "why": "\"Administers\" shows that the office officially runs the program: it handles the rules, the money and the paperwork. \"Looks after\" is friendly but unclear.",
+   "avoid": "Do not use \"administer\" for leading people or for everyday tasks. \"She administers a team of five\" is wrong (say \"manages\"), and \"I administered my homework\" sounds odd and far too formal (say \"did\")."
+  },
+  "related": [
+   {
+    "word": "manage",
+    "note": "To be in charge of people and work. You manage a team; you administer a system, a fund or a test."
+   },
+   {
+    "word": "run",
+    "note": "The simple, informal word: \"She runs the office.\""
+   },
+   {
+    "word": "bureaucracy",
+    "note": "A system with many official rules and a lot of paperwork. Usually negative; \"administration\" is neutral."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "minister",
+    "note": "A senior member of a government, or a religious leader. It shares an old root with administer, but it is a different word with a different job."
+   }
+  ],
+  "members": [
+   {
+    "word": "administer",
+    "pos": "verb",
+    "role": "base",
+    "def": "To manage and organize something officially, such as a program, a test, a fund or a law; also, to give someone a medicine or treatment.",
+    "bn": "পরিচালনা করা; প্রশাসন চালানো; (ওষুধ) প্রয়োগ করা",
+    "ipa": "/ədˈmɪnɪstər/",
+    "say": "ad-MIN-ih-stur",
+    "ex": {
+     "everyday": "The teacher will administer the test on Monday morning.",
+     "professional": "The fund is administered by an independent board.",
+     "speaking": "My aunt is a nurse, so she administers medicine to patients every day.",
+     "writing": "Local councils are often better placed than national governments to administer public services."
+    },
+    "syn": [
+     "manage",
+     "run",
+     "oversee",
+     "give"
+    ],
+    "ant": [],
+    "col": [
+     "administer a program",
+     "administer a test",
+     "administer a fund",
+     "administer medicine",
+     "administer justice",
+     "administer first aid"
+    ],
+    "grammar": "Transitive verb: administer + noun. For medicine: administer something TO someone. Often passive: The exam is administered by the British Council.",
+    "mistakes": "You administer systems, not people: not \"administer the staff\" but \"manage the staff\". Also, the normal verb is \"administer\"; \"administrate\" is rare.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A MINISTER serves the country; to adMINISTER is to serve by managing things officially.",
+    "formation": "Base verb. From Latin administrare: ad- (to) + ministrare (to serve).",
+    "affixes": [
+     "ad-"
+    ],
+    "forms": [
+     "administers",
+     "administered",
+     "administering"
+    ]
+   },
+   {
+    "word": "administration",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The work of organizing and running a business, school or other organization; also, the people who do this, or the government of a country (especially in the US).",
+    "bn": "প্রশাসন",
+    "ipa": "/ədˌmɪnɪˈstreɪʃən/",
+    "say": "ad-min-ih-STRAY-shun",
+    "ex": {
+     "everyday": "I spent the whole morning on boring administration, like filling in forms.",
+     "professional": "Please contact the administration office about your salary letter.",
+     "speaking": "I studied business administration, so I learned a little about finance, marketing and law.",
+     "writing": "Digital systems can make public administration faster, cheaper and more transparent."
+    },
+    "syn": [
+     "management",
+     "government",
+     "paperwork"
+    ],
+    "ant": [],
+    "col": [
+     "business administration",
+     "public administration",
+     "the administration office",
+     "day-to-day administration",
+     "the current administration"
+    ],
+    "grammar": "Uncountable for the work (a lot of administration). Countable for a government or a group of managers (the previous administration). Informal short form: admin.",
+    "mistakes": "Do not say \"an administration work\". Say \"administrative work\" or just \"administration\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "MBA = Master of Business ADMINISTRATION.",
+    "formation": "administer (verb) + -ation → administration. The -er- shrinks to -r-: administr-ation.",
+    "affixes": [
+     "ad-",
+     "-ation"
+    ],
+    "forms": [
+     "administrations"
+    ]
+   },
+   {
+    "word": "administrative",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with organizing and running an office, business or institution.",
+    "bn": "প্রশাসনিক",
+    "ipa": "/ədˈmɪnɪstreɪtɪv/",
+    "say": "ad-MIN-ih-stray-tiv",
+    "ex": {
+     "everyday": "My new job is mostly administrative: answering emails and booking rooms.",
+     "professional": "We are hiring an administrative assistant for the finance team.",
+     "speaking": "I don't enjoy administrative tasks, but I know they are a necessary part of any job.",
+     "writing": "Reducing administrative costs would allow hospitals to spend more on patient care."
+    },
+    "syn": [
+     "clerical",
+     "organizational",
+     "managerial"
+    ],
+    "ant": [],
+    "col": [
+     "administrative assistant",
+     "administrative work",
+     "administrative costs",
+     "administrative staff",
+     "administrative tasks",
+     "administrative burden"
+    ],
+    "grammar": "Adjective, almost always before a noun: administrative staff. It is not normally used with \"very\".",
+    "mistakes": "In formal writing prefer the adjective to the noun: \"administrative costs\" is better than \"administration costs\".",
+    "cefr": "C1",
+    "freq": "high",
+    "memory": "The stress stays on MIN, as in adMINister: ad-MIN-is-tra-tive.",
+    "formation": "administer → administrat- + -ive (adjective ending) → administrative.",
+    "affixes": [
+     "ad-",
+     "-ive"
+    ],
+    "forms": []
+   },
+   {
+    "word": "administrator",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is to organize and run an office, a system or an institution.",
+    "bn": "প্রশাসক",
+    "ipa": "/ədˈmɪnɪstreɪtər/",
+    "say": "ad-MIN-ih-stray-tur",
+    "ex": {
+     "everyday": "Ask the school administrator for a copy of your certificate.",
+     "professional": "Only the system administrator can reset your password.",
+     "speaking": "My mother worked as a hospital administrator for more than twenty years.",
+     "writing": "University administrators should consult students before raising tuition fees."
+    },
+    "syn": [
+     "manager",
+     "organizer",
+     "officer"
+    ],
+    "ant": [],
+    "col": [
+     "system administrator",
+     "hospital administrator",
+     "school administrator",
+     "office administrator",
+     "network administrator"
+    ],
+    "grammar": "Countable noun for a person. It usually has a word before it to show the place or field: a hospital administrator.",
+    "mistakes": "Spelling: the ending is -or, not -er. Write \"administrator\", not \"administrater\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-or is a person: director, supervisor, administrator.",
+    "formation": "administer → administrat- + -or (a person who does something) → administrator.",
+    "affixes": [
+     "ad-",
+     "-or"
+    ],
+    "forms": [
+     "administrators"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "advertise",
+  "base": "advertise",
+  "lists": [
+   "business",
+   "ielts",
+   "oxford3000"
+  ],
+  "topics": [
+   "economy",
+   "society",
+   "culture",
+   "technology"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Advertise is the action of telling the public about a product, service or job. An advertisement is one notice, picture or short film that does this. Advertising is the whole activity or industry. An advertiser is the person or company that pays for it.",
+  "root": {
+   "form": "advertere",
+   "origin": "Latin (through French avertir)",
+   "meaning": "to turn someone's attention toward something"
+  },
+  "usage": {
+   "basic": "The company tells people about its new phone on TV and online.",
+   "improved": "The company advertises its new phone on TV and online.",
+   "target": "advertises",
+   "why": "\"Advertises\" means the company pays to show the product to the public in order to sell it. \"Tells people about\" could just mean talking to friends.",
+   "avoid": "Do not use \"advertise\" for giving information to one person. \"I advertised my friend that I was late\" is wrong — say \"I told my friend\". Advertising is public and usually paid."
+  },
+  "related": [
+   {
+    "word": "promote",
+    "note": "To help something sell or become popular in any way: discounts, events, free samples. Advertising is only one way to promote a product."
+   },
+   {
+    "word": "publicize",
+    "note": "To make something known to the public. It is not always paid: a news story can publicize an event."
+   },
+   {
+    "word": "commercial",
+    "note": "As a noun, an advertisement on TV or radio."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "advise",
+    "note": "To tell someone what you think they should do. It starts with the same letters but has nothing to do with selling."
+   }
+  ],
+  "members": [
+   {
+    "word": "advertise",
+    "pos": "verb",
+    "role": "base",
+    "def": "To tell the public about a product, service, event or job, usually by paying for space online, on TV or in print.",
+    "bn": "বিজ্ঞাপন দেওয়া",
+    "ipa": "/ˈædvərtaɪz/",
+    "say": "AD-vur-tyze",
+    "ex": {
+     "everyday": "We advertised our old sofa online and sold it in two days.",
+     "professional": "The company plans to advertise the position on three job sites.",
+     "speaking": "Many small shops in my town advertise on Facebook because it is cheap.",
+     "writing": "Fast-food companies should not be allowed to advertise directly to young children."
+    },
+    "syn": [
+     "promote",
+     "publicize",
+     "market"
+    ],
+    "ant": [],
+    "col": [
+     "advertise a product",
+     "advertise a job",
+     "advertise online",
+     "advertise on television",
+     "widely advertised",
+     "advertise for staff"
+    ],
+    "grammar": "With or without an object: advertise a product; advertise ON TV / IN a newspaper. Advertise FOR someone = say publicly that you want to hire them (advertise for a driver).",
+    "mistakes": "Spelling: always -ise, even in American English — not \"advertize\". And the noun is advertisement: \"I saw an advertisement\", not \"I saw an advertise\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "ADvertise starts with AD — and an ad is exactly what you make.",
+    "formation": "Base verb. From French avertir (to inform, to warn), from Latin advertere (to turn toward).",
+    "affixes": [],
+    "forms": [
+     "advertises",
+     "advertised",
+     "advertising"
+    ]
+   },
+   {
+    "word": "advertisement",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A notice, picture or short film that tells people about a product, service or job.",
+    "bn": "বিজ্ঞাপন",
+    "ipa": "/ˌædvərˈtaɪzmənt/",
+    "say": "ad-vur-TYZE-munt",
+    "ex": {
+     "everyday": "I found this apartment through an advertisement in the local newspaper.",
+     "professional": "The advertisement will appear on the homepage for two weeks.",
+     "speaking": "I saw an advertisement for an English course and decided to join it.",
+     "writing": "Advertisements for unhealthy food are one reason for rising obesity among children."
+    },
+    "syn": [
+     "ad",
+     "commercial",
+     "notice"
+    ],
+    "ant": [],
+    "col": [
+     "job advertisement",
+     "television advertisement",
+     "place an advertisement",
+     "online advertisement",
+     "an advertisement for a product"
+    ],
+    "grammar": "Countable noun. Pattern: an advertisement FOR something. Short forms: ad (very common), advert (British). British pronunciation: ad-VUR-tis-munt.",
+    "mistakes": "Advertisement is countable; advertising is uncountable. Say \"too many advertisements\" or \"too much advertising\", not \"too many advertisings\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "An advertiseMENT is one iteM you can point at on a page or screen.",
+    "formation": "advertise (verb) + -ment (noun ending) → advertisement. Keep the e.",
+    "affixes": [
+     "-ment"
+    ],
+    "forms": [
+     "advertisements"
+    ]
+   },
+   {
+    "word": "advertising",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The activity or business of making advertisements and showing them to the public.",
+    "bn": "বিজ্ঞাপন প্রচার; বিজ্ঞাপন শিল্প",
+    "ipa": "/ˈædvərtaɪzɪŋ/",
+    "say": "AD-vur-ty-zing",
+    "ex": {
+     "everyday": "There is too much advertising on free video apps.",
+     "professional": "We spend about ten percent of our budget on advertising.",
+     "speaking": "I'd like to work in advertising because I enjoy creative ideas and design.",
+     "writing": "Advertising encourages people to buy things they do not really need."
+    },
+    "syn": [
+     "promotion",
+     "marketing",
+     "publicity"
+    ],
+    "ant": [],
+    "col": [
+     "advertising campaign",
+     "advertising agency",
+     "online advertising",
+     "advertising budget",
+     "advertising industry",
+     "television advertising"
+    ],
+    "grammar": "Uncountable noun. Often used before another noun: advertising campaign, advertising agency.",
+    "mistakes": "Do not say \"an advertising\" for one notice. Say \"an advertisement\" or \"an ad\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "-ing = the whole activity: one advertisement, but the advertising industry.",
+    "formation": "advertise (verb) + -ing (the activity) → advertising. Drop the e.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "advertiser",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person or company that pays to advertise something.",
+    "bn": "বিজ্ঞাপনদাতা",
+    "ipa": "/ˈædvərtaɪzər/",
+    "say": "AD-vur-ty-zur",
+    "ex": {
+     "everyday": "Free apps earn their money from advertisers, not from users.",
+     "professional": "Several major advertisers have moved their budgets to social media.",
+     "speaking": "I think advertisers know too much about what we search for online.",
+     "writing": "Advertisers often target teenagers because they are easily influenced by trends."
+    },
+    "syn": [
+     "sponsor",
+     "promoter"
+    ],
+    "ant": [],
+    "col": [
+     "major advertisers",
+     "online advertisers",
+     "attract advertisers",
+     "revenue from advertisers",
+     "advertisers target"
+    ],
+    "grammar": "Countable noun. It can mean a person, but more often it means a company.",
+    "mistakes": "The advertiser pays for the ad; an advertising agency makes it. Do not use \"advertiser\" for an actor who simply appears in an ad.",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "-er = the one who does it: buyer, seller, advertiser.",
+    "formation": "advertise (verb) + -er (a person or company that does something) → advertiser.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "advertisers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "commerce",
+  "base": "commerce",
+  "lists": [
+   "business",
+   "ielts",
+   "oxford3000"
+  ],
+  "topics": [
+   "economy",
+   "globalization",
+   "technology"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Commerce is the activity of buying and selling. E-commerce is buying and selling on the internet. Commercial describes things connected with business or done to make money. Commercially describes how something is done or sold for money. To commercialize something is to turn it into a product that makes money.",
+  "root": {
+   "form": "com- + merx (merc-)",
+   "origin": "Latin",
+   "meaning": "together + goods for sale — trading goods with each other"
+  },
+  "usage": {
+   "basic": "The film was good, but it did not make much money.",
+   "improved": "The film was good, but it was not a commercial success.",
+   "target": "commercial",
+   "why": "\"Commercial\" tells us exactly which kind of success is missing: success in making money. The film may still be an artistic success.",
+   "avoid": "Do not use \"commerce\" for one small purchase or one shop. \"I did some commerce at the market\" is wrong — say \"I did some shopping\". Commerce means trade in general, on a large scale."
+  },
+  "related": [
+   {
+    "word": "trade",
+    "note": "Buying and selling, especially between countries. Simpler and more common than commerce."
+   },
+   {
+    "word": "business",
+    "note": "The general everyday word for the work of making, buying and selling things."
+   },
+   {
+    "word": "merchant",
+    "note": "A person who buys and sells goods. It shares the old root merc- (goods)."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "commence",
+    "note": "A formal word for \"begin\". Only one letter is different from commerce (n in place of r), so read carefully."
+   }
+  ],
+  "members": [
+   {
+    "word": "commerce",
+    "pos": "noun",
+    "role": "base",
+    "def": "The activity of buying and selling goods and services, especially on a large scale.",
+    "bn": "বাণিজ্য",
+    "ipa": "/ˈkɑːmɜːrs/",
+    "say": "KOM-urs",
+    "ex": {
+     "everyday": "This old river port was once the center of commerce for the whole region.",
+     "professional": "The chamber of commerce supports small businesses in the city.",
+     "speaking": "I studied commerce in college, so I know a little about accounting and trade.",
+     "writing": "The internet has changed international commerce more than any other invention."
+    },
+    "syn": [
+     "trade",
+     "business",
+     "trading"
+    ],
+    "ant": [],
+    "col": [
+     "international commerce",
+     "chamber of commerce",
+     "trade and commerce",
+     "center of commerce",
+     "study commerce"
+    ],
+    "grammar": "Uncountable noun: no a/an and no plural. It sounds formal; in everyday speech people say \"business\" or \"trade\".",
+    "mistakes": "Do not say \"a commerce\" or \"commerces\". Say \"commerce between the two countries\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "comMERCe — think of a MERChant. A merchant's work is commerce.",
+    "formation": "Base noun. From Latin commercium: com- (together) + merx (goods).",
+    "affixes": [
+     "com-"
+    ],
+    "forms": []
+   },
+   {
+    "word": "e-commerce",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Buying and selling goods and services on the internet.",
+    "bn": "ই-কমার্স; অনলাইনে কেনাবেচা",
+    "ipa": "/ˈiː kɑːmɜːrs/",
+    "say": "EE-kom-urs",
+    "ex": {
+     "everyday": "Thanks to e-commerce, I can order groceries from my phone.",
+     "professional": "Our e-commerce sales doubled during the holiday season.",
+     "speaking": "E-commerce is growing fast in my country, especially among young people.",
+     "writing": "The rise of e-commerce has forced many traditional shops to close."
+    },
+    "syn": [
+     "online shopping",
+     "online retail"
+    ],
+    "ant": [],
+    "col": [
+     "e-commerce platform",
+     "e-commerce site",
+     "e-commerce business",
+     "the growth of e-commerce",
+     "e-commerce sales"
+    ],
+    "grammar": "Uncountable noun. Often used before another noun: an e-commerce site. Also written \"ecommerce\".",
+    "mistakes": "Do not say \"an e-commerce\" for one website. Say \"an e-commerce site\" or \"an online shop\".",
+    "cefr": null,
+    "freq": "high",
+    "memory": "e = electronic, as in email. Email is electronic mail; e-commerce is electronic commerce.",
+    "formation": "e- (short for electronic) + commerce → e-commerce.",
+    "affixes": [
+     "e-"
+    ],
+    "forms": []
+   },
+   {
+    "word": "commercial",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with buying and selling, or made mainly to earn money.",
+    "bn": "বাণিজ্যিক",
+    "ipa": "/kəˈmɜːrʃəl/",
+    "say": "kuh-MUR-shul",
+    "ex": {
+     "everyday": "We live near the commercial area, so shops and banks are only a short walk away.",
+     "professional": "The product was a commercial success in its first year.",
+     "speaking": "I prefer small independent films to big commercial movies.",
+     "writing": "Commercial interests should not be placed above the protection of the environment."
+    },
+    "syn": [
+     "business",
+     "trade",
+     "profit-making"
+    ],
+    "ant": [
+     "non-commercial",
+     "non-profit"
+    ],
+    "col": [
+     "commercial success",
+     "commercial bank",
+     "commercial use",
+     "commercial district",
+     "commercial interests",
+     "commercial vehicle"
+    ],
+    "grammar": "Adjective, usually before a noun: commercial activity. As a countable noun, \"a commercial\" is an advertisement on TV or radio.",
+    "mistakes": "Do not confuse commercial (about business and selling) with economic (about the economy of a country). A shop has commercial problems; a country has economic problems.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "A TV COMMERCIAL is there for one reason: to sell. Commercial = about selling.",
+    "formation": "commerce (noun) + -ial (adjective ending) → commercial. Drop the e.",
+    "affixes": [
+     "com-",
+     "-ial"
+    ],
+    "forms": []
+   },
+   {
+    "word": "commercially",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is connected with business or with making money.",
+    "bn": "বাণিজ্যিকভাবে",
+    "ipa": "/kəˈmɜːrʃəli/",
+    "say": "kuh-MUR-shuh-lee",
+    "ex": {
+     "everyday": "These tomatoes are grown commercially, but my grandmother grows hers just for the family.",
+     "professional": "The software will be commercially available from next March.",
+     "speaking": "The band is not commercially successful, but I love their music.",
+     "writing": "Many scientific discoveries take decades before they become commercially useful."
+    },
+    "syn": [
+     "for profit",
+     "profitably"
+    ],
+    "ant": [],
+    "col": [
+     "commercially available",
+     "commercially successful",
+     "commercially viable",
+     "commercially produced",
+     "grown commercially"
+    ],
+    "grammar": "Adverb. It usually comes before an adjective or past participle: commercially available, commercially produced.",
+    "mistakes": "Spelling: commercial + ly = commercially, with double l. Not \"commercialy\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "commercial + ly — just add -ly, and you get two l's.",
+    "formation": "commercial (adjective) + -ly → commercially (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "commercialize",
+    "alt": [
+     "commercialise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To turn something into a product or activity that makes money; often used to say that something has become too focused on money.",
+    "bn": "বাণিজ্যিকীকরণ করা",
+    "ipa": "/kəˈmɜːrʃəlaɪz/",
+    "say": "kuh-MUR-shuh-lyze",
+    "ex": {
+     "everyday": "Some people feel that religious festivals have been commercialized.",
+     "professional": "The university set up a company to commercialize its research.",
+     "speaking": "I think sport has been commercialized too much, and the ticket prices show it.",
+     "writing": "When traditional culture is commercialized for tourists, it may lose its original meaning."
+    },
+    "syn": [
+     "market",
+     "monetize"
+    ],
+    "ant": [],
+    "col": [
+     "commercialize a product",
+     "commercialize research",
+     "commercialize a technology",
+     "highly commercialized",
+     "become commercialized"
+    ],
+    "grammar": "Transitive verb: commercialize + noun. Very often passive, or used as an adjective: a highly commercialized sport. Neutral in business, but often negative when talking about culture, sport or festivals.",
+    "mistakes": "It does not simply mean \"sell\". \"I commercialized my bike\" is wrong; say \"I sold my bike\".",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "-ize = make. Modernize = make modern; commercialize = make commercial.",
+    "formation": "commercial (adjective) + -ize (to make) → commercialize. British spelling: commercialise.",
+    "affixes": [
+     "-ize"
+    ],
+    "forms": [
+     "commercializes",
+     "commercialized",
+     "commercializing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "commit",
+  "base": "commit",
+  "lists": [
+   "awl",
+   "ielts",
+   "business",
+   "leadership",
+   "oxford3000"
+  ],
+  "topics": [
+   "employment",
+   "crime",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Commit is the action: to promise to do something, to give your time and energy fully, or to do something wrong (commit a crime). Commitment is the promise, or the hard work and loyalty you give. Committed describes a person who gives a lot of time and energy to something.",
+  "root": {
+   "form": "com- + mittere",
+   "origin": "Latin",
+   "meaning": "to put together, to hand something over in trust"
+  },
+  "usage": {
+   "basic": "She works very hard for her patients and really cares about them.",
+   "improved": "She is deeply committed to her patients.",
+   "target": "committed",
+   "why": "\"Committed\" joins hard work, loyalty and a long-term promise in one word. It is strong praise in professional English.",
+   "avoid": "\"Commit\" is not a general word for \"do\". We only commit bad things: commit a crime, commit an error. \"He committed a good deed\" is wrong — say \"He did a good deed\"."
+  },
+  "related": [
+   {
+    "word": "dedicated",
+    "note": "Very close to committed. Dedicated stresses love for the work; committed stresses the promise to continue."
+   },
+   {
+    "word": "promise",
+    "note": "The simple everyday word. A commitment is a serious promise, often long-term."
+   },
+   {
+    "word": "pledge",
+    "note": "A serious promise made in public, often about money or action: \"The country pledged to cut emissions.\""
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "committee",
+    "note": "A group of people chosen to make decisions or plans (a planning committee). It grew from the same old root, but its meaning today is different: a committee is a group, a commitment is a promise. Spelling: double m, double t, double e."
+   },
+   {
+    "word": "omit",
+    "note": "To leave something out. It rhymes with commit but means something completely different."
+   }
+  ],
+  "members": [
+   {
+    "word": "commit",
+    "pos": "verb",
+    "role": "base",
+    "def": "To promise to do something or to give your time and effort to it; also, to do something wrong or illegal.",
+    "bn": "অঙ্গীকার করা; প্রতিশ্রুতিবদ্ধ হওয়া; (অপরাধ) করা",
+    "ipa": "/kəˈmɪt/",
+    "say": "kuh-MIT",
+    "ex": {
+     "everyday": "I can't commit to a gym membership because my schedule changes every week.",
+     "professional": "The company has committed two million dollars to staff training.",
+     "speaking": "Once I commit to a goal, I usually work on it every day until I reach it.",
+     "writing": "People who commit serious crimes should receive longer prison sentences."
+    },
+    "syn": [
+     "promise",
+     "pledge",
+     "dedicate",
+     "carry out"
+    ],
+    "ant": [],
+    "col": [
+     "commit a crime",
+     "commit to a plan",
+     "commit yourself to",
+     "commit resources",
+     "commit an offense",
+     "fully commit"
+    ],
+    "grammar": "Promise meaning: commit TO + noun or -ing (commit to finishing the project), or commit yourself to something. Crime meaning: commit + noun (commit a crime, commit fraud). Double the t: committed, committing.",
+    "mistakes": "Say \"commit a crime\", not \"do a crime\". And after \"commit to\" use -ing: \"We commit to reducing waste\", not \"We commit to reduce waste\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "COMmit = COMpletely in. When you commit, you are completely in.",
+    "formation": "Base verb. From Latin committere: com- (together) + mittere (to send, to put).",
+    "affixes": [
+     "com-"
+    ],
+    "forms": [
+     "commits",
+     "committed",
+     "committing"
+    ]
+   },
+   {
+    "word": "commitment",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A promise to do something; also, the hard work and loyalty that you give to a job, person or goal.",
+    "bn": "অঙ্গীকার; প্রতিশ্রুতি; নিষ্ঠা",
+    "ipa": "/kəˈmɪtmənt/",
+    "say": "kuh-MIT-munt",
+    "ex": {
+     "everyday": "Getting a dog is a big commitment, so think carefully first.",
+     "professional": "We thank the whole team for their commitment during a difficult year.",
+     "speaking": "Learning a language needs a long-term commitment, not just a few weeks of study.",
+     "writing": "Governments must show a real commitment to reducing carbon emissions."
+    },
+    "syn": [
+     "promise",
+     "pledge",
+     "dedication",
+     "loyalty"
+    ],
+    "ant": [],
+    "col": [
+     "make a commitment",
+     "long-term commitment",
+     "commitment to quality",
+     "strong commitment",
+     "financial commitment",
+     "family commitments"
+    ],
+    "grammar": "Countable for a promise or duty (make a commitment; work commitments). Uncountable for loyalty and effort (show great commitment). Pattern: commitment TO something / to doing something.",
+    "mistakes": "Spelling: one t in commitment, but two in committed. Also say \"make a commitment\", not \"do a commitment\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "commitMENT keeps one t because -ment starts with a consonant; committED doubles it because -ed starts with a vowel.",
+    "formation": "commit (verb) + -ment (noun ending) → commitment. Do not double the t.",
+    "affixes": [
+     "com-",
+     "-ment"
+    ],
+    "forms": [
+     "commitments"
+    ]
+   },
+   {
+    "word": "committed",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Willing to give a lot of time, energy and loyalty to a job, person or belief.",
+    "bn": "নিবেদিতপ্রাণ; অঙ্গীকারবদ্ধ",
+    "ipa": "/kəˈmɪtɪd/",
+    "say": "kuh-MIT-id",
+    "ex": {
+     "everyday": "He is a committed father who never misses a school meeting.",
+     "professional": "We are committed to delivering the project on time.",
+     "speaking": "I'm committed to improving my English, so I practice speaking for an hour every evening.",
+     "writing": "Schools need committed teachers who are willing to support weaker students."
+    },
+    "syn": [
+     "dedicated",
+     "devoted",
+     "loyal"
+    ],
+    "ant": [
+     "uncommitted",
+     "half-hearted"
+    ],
+    "col": [
+     "committed to quality",
+     "deeply committed",
+     "fully committed",
+     "a committed team",
+     "remain committed"
+    ],
+    "grammar": "Adjective. After be: be committed TO + noun or -ing (committed to helping). Before a noun: a committed teacher.",
+    "mistakes": "Use -ing after \"committed to\": \"We are committed to improving service\", not \"committed to improve service\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Double m, double t: a committed person gives double effort.",
+    "formation": "commit (verb) + -ed → committed. Double the final t.",
+    "affixes": [
+     "com-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

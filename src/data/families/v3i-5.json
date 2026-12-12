@@ -1,0 +1,897 @@
+[
+ {
+  "id": "sky",
+  "base": "sky",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "environment",
+   "urbanization"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "The sky is the space above the earth where you see clouds, the sun, the moon and the stars. The two other members are compounds. A skyscraper is a very tall building in a city, so tall that it seems to touch the sky. A skyline is the shape that buildings or hills make against the sky when you look at them from far away.",
+  "root": {
+   "form": "ský",
+   "origin": "Old Norse",
+   "meaning": "cloud"
+  },
+  "usage": {
+   "basic": "From the bridge you can see the shape of all the tall buildings of the city against the sky.",
+   "improved": "From the bridge you can see the city skyline.",
+   "target": "skyline",
+   "why": "\"Skyline\" packs the whole picture, the outline of the buildings against the sky, into one word. It is the normal word in descriptions of cities.",
+   "avoid": "Do not call every tall building a skyscraper. A block of flats with ten floors is a \"tall building\" or a \"high-rise\". Skyscraper is for the very tallest towers, the kind with dozens of floors."
+  },
+  "related": [
+   {
+    "word": "horizon",
+    "note": "The line far away where the sky seems to meet the land or the sea."
+   },
+   {
+    "word": "heaven",
+    "note": "In religion, the place where God is. \"The heavens\" is also a literary way of saying the sky."
+   },
+   {
+    "word": "tower",
+    "note": "A tall, narrow building or part of a building. A skyscraper is a very tall modern tower."
+   },
+   {
+    "word": "high-rise",
+    "note": "A tall building with many floors, used for flats or offices. Less dramatic than skyscraper."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "ski",
+    "note": "To move over snow on two long, narrow boards. It is said SKEE, with a different vowel from sky, and the spelling differs by one letter."
+   }
+  ],
+  "members": [
+   {
+    "word": "sky",
+    "pos": "noun",
+    "role": "base",
+    "def": "The space above the earth that you see when you look up, where the clouds, the sun and the stars are.",
+    "bn": "আকাশ",
+    "ipa": "/skaɪ/",
+    "say": "SKY",
+    "ex": {
+     "everyday": "There was not a single cloud in the sky this morning.",
+     "professional": "The pilot told the passengers to expect clear skies all the way to the coast.",
+     "speaking": "When I visit my village, I love lying on the roof at night and looking at the sky.",
+     "writing": "In some large cities, smoke and dust turn the sky gray for weeks at a time."
+    },
+    "syn": [],
+    "ant": [
+     "ground"
+    ],
+    "col": [
+     "a blue sky",
+     "a clear sky",
+     "a cloudy sky",
+     "in the sky",
+     "the night sky",
+     "clear skies"
+    ],
+    "grammar": "Usually singular with \"the\": the sky is blue. With an adjective you can use \"a\": a clear sky, a dark sky. The plural \"skies\" is used for weather and in descriptions: clear skies, gray skies. Things are \"in the sky\".",
+    "mistakes": "For position say \"in the sky\", not \"on the sky\": \"There are many stars in the sky tonight.\" The plural is spelled skies, not \"skys\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "\"The sky is the limit\" is a common saying. It means that there is no limit to what you can do, because the sky is the highest thing you can see.",
+    "formation": "A simple base word. It came from Old Norse, where it meant \"cloud\". It forms compounds such as skyline and skyscraper.",
+    "affixes": [],
+    "forms": [
+     "skies"
+    ]
+   },
+   {
+    "word": "skyline",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The shape made by tall buildings or hills against the sky, seen from a distance.",
+    "bn": "আকাশরেখা; আকাশের পটে শহরের ভবনের সারি",
+    "ipa": "/ˈskaɪlaɪn/",
+    "say": "SKY-lyne",
+    "ex": {
+     "everyday": "You get the best view of the skyline from the ferry at sunset.",
+     "professional": "The architect promised that the new tower would not spoil the skyline of the old town.",
+     "speaking": "The skyline of my city has changed a lot since I was a child, because so many towers have gone up.",
+     "writing": "Rapid building can change the skyline of a growing city within a single generation."
+    },
+    "syn": [
+     "outline"
+    ],
+    "ant": [],
+    "col": [
+     "the city skyline",
+     "a famous skyline",
+     "dominate the skyline",
+     "change the skyline",
+     "on the skyline",
+     "a view of the skyline"
+    ],
+    "grammar": "Countable noun, usually singular: the skyline of a city, the city skyline. Something that stands out is \"on the skyline\", and a very tall building \"dominates the skyline\".",
+    "mistakes": "The skyline is not the sky and it is not one building. It is the line where the tops of buildings or hills meet the sky. Do not say \"The skyline is blue today\"; say \"The sky is blue today\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "sky + line: draw a line along the tops of all the buildings where they touch the sky. That line is the skyline.",
+    "formation": "sky (noun) + line → skyline (noun). A compound: the line that buildings or hills make against the sky.",
+    "affixes": [],
+    "forms": [
+     "skylines"
+    ]
+   },
+   {
+    "word": "skyscraper",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A very tall building in a city, with a great many floors.",
+    "bn": "গগনচুম্বী ভবন; আকাশচুম্বী অট্টালিকা",
+    "ipa": "/ˈskaɪskreɪpər/",
+    "say": "SKY-skray-per",
+    "ex": {
+     "everyday": "My cousin works on the fortieth floor of a skyscraper and takes two elevators to reach her desk.",
+     "professional": "The bank is moving its head office into a new glass skyscraper in the business district.",
+     "speaking": "I would not like to live in a skyscraper, because I prefer to be close to the ground and to trees.",
+     "writing": "Where land is expensive, a skyscraper allows thousands of people to work on a very small piece of ground."
+    },
+    "syn": [
+     "tower",
+     "high-rise"
+    ],
+    "ant": [],
+    "col": [
+     "a glass skyscraper",
+     "a modern skyscraper",
+     "build a skyscraper",
+     "a city of skyscrapers",
+     "the top of a skyscraper"
+    ],
+    "grammar": "Countable noun: a skyscraper, several skyscrapers. People work or live in a skyscraper, and an office is on a certain floor of a skyscraper.",
+    "mistakes": "Spelling: it is skyscraper, from the verb scrape, with one p. Do not write \"skyscrapper\" or \"sky scraper\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "To scrape is to rub against something. A skyscraper is so tall that its top seems to scrape the sky.",
+    "formation": "sky (noun) + scraper → skyscraper (noun). A compound: scraper comes from the verb scrape (to rub against a surface) + -er, so the word paints a building that scrapes the sky.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "skyscrapers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "star",
+  "base": "star",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "culture"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A star is a point of light in the night sky; the same noun is used for a very famous actor, singer or player. Star is also a verb: to star in a film is to have the main part in it. Starry describes a night or a sky that is full of stars. Stardom is the state of being a famous performer.",
+  "root": {
+   "form": "steorra",
+   "origin": "Old English",
+   "meaning": "star"
+  },
+  "usage": {
+   "basic": "After her first film she quickly became a very famous actress.",
+   "improved": "After her first film she quickly rose to stardom.",
+   "target": "stardom",
+   "why": "\"Rise to stardom\" is a natural phrase for becoming a famous performer. \"Stardom\" names the kind of fame: fame as an actor, singer or player.",
+   "avoid": "Do not use \"star\" in formal writing for someone who is simply good at an ordinary job. \"He is a star accountant\" is friendly, informal praise; in a report write \"an excellent accountant\". And \"stardom\" is for performers and sports players, not for well-known scientists or politicians."
+  },
+  "related": [
+   {
+    "word": "celebrity",
+    "note": "A famous person, especially in entertainment. Close to the second meaning of star."
+   },
+   {
+    "word": "fame",
+    "note": "The state of being known by many people, for any reason. Stardom is fame as a performer."
+   },
+   {
+    "word": "planet",
+    "note": "A large round object, such as the earth, that moves around a star. A planet does not make its own light; a star does."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "stare",
+    "note": "To look at someone or something for a long time. Its past form is stared, with one r; the past form of the verb star is starred, with two."
+   },
+   {
+    "word": "stir",
+    "note": "To move a spoon around in a liquid. The sound is close to star for many learners, but the vowel is different: STUR."
+   }
+  ],
+  "members": [
+   {
+    "word": "star",
+    "pos": "noun",
+    "role": "base",
+    "def": "A very large ball of burning gas far away in space, seen as a small point of light in the sky at night.",
+    "bn": "তারা; নক্ষত্র",
+    "ipa": "/stɑːr/",
+    "say": "STAR",
+    "ex": {
+     "everyday": "Far from the city lights, we could see thousands of stars.",
+     "professional": "The guide showed the tourists how sailors once used a star to find north.",
+     "speaking": "When I was little, I used to lie on the roof with my father and count the stars.",
+     "writing": "The sun is in fact a star, and it only looks bigger than the others because it is so much closer to us."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a bright star",
+     "a shooting star",
+     "under the stars",
+     "the stars come out",
+     "a movie star",
+     "a rising star"
+    ],
+    "grammar": "Countable noun. Stars are \"in the sky\"; they \"come out\" and \"shine\". For the second meaning, a famous person: a movie star, a pop star, a football star, the star of the show. \"Star\" can also stand before a noun to mean \"the best\": the team's star player.",
+    "mistakes": "Do not call the moon or the planets stars: a star makes its own light. And for position say \"in the sky\": \"the stars in the sky\", not \"the stars on the sky\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "A famous person is called a star for good reasons: they shine, everyone looks up at them, and they seem far away from ordinary life.",
+    "formation": "A simple base word from Old English. It forms the verb star, the adjective starry and the noun stardom.",
+    "affixes": [],
+    "forms": [
+     "stars"
+    ],
+    "senses": [
+     {
+      "id": "star|noun#2",
+      "def": "A very famous and successful actor, singer or sports player.",
+      "bn": "তারকা",
+      "ex": "The star of the film waved to the crowd outside the cinema."
+     },
+     {
+      "id": "star|noun#3",
+      "def": "A shape with five or more points, often used as a mark of quality.",
+      "bn": "তারকাচিহ্ন",
+      "ex": "The teacher drew a gold star at the top of my page."
+     }
+    ]
+   },
+   {
+    "word": "star",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To have one of the main parts in a film, play or show.",
+    "bn": "প্রধান চরিত্রে অভিনয় করা",
+    "ipa": "/stɑːr/",
+    "say": "STAR",
+    "ex": {
+     "everyday": "My favorite actor stars in a new comedy that comes out on Friday.",
+     "professional": "The studio wants a well-known actress to star in its next big film.",
+     "speaking": "If I could star in any kind of film, I would choose a detective story.",
+     "writing": "Actors who have starred in popular films are often paid large sums to appear in advertisements."
+    },
+    "syn": [
+     "feature",
+     "play the lead"
+    ],
+    "ant": [],
+    "col": [
+     "star in a film",
+     "star in a play",
+     "star as a detective",
+     "star opposite someone",
+     "a film starring a young actor"
+    ],
+    "grammar": "Mostly used without an object, with \"in\" for the film and \"as\" for the character: She stars in the film as a young doctor. It can also take an object when the film is the subject: The film stars two unknown actors. Double the r before -ed and -ing: starred, starring.",
+    "mistakes": "The preposition is \"in\", not \"at\" or \"on\": \"He starred in three films\", not \"He starred at three films\". Keep the double r: starred. \"Stared\" is the past of stare (to look for a long time).",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "A star (noun) is the famous person; to star (verb) is to do the star's job, which is to take the main part.",
+    "formation": "star (noun) → star (verb), with no change in form. English often turns a noun into a verb in this way. The r doubles in starred and starring.",
+    "affixes": [],
+    "forms": [
+     "stars",
+     "starred",
+     "starring"
+    ]
+   },
+   {
+    "word": "starry",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Full of stars, or shining like stars.",
+    "bn": "তারাভরা; তারকাখচিত",
+    "ipa": "/ˈstɑːri/",
+    "say": "STAR-ee",
+    "ex": {
+     "everyday": "It was a clear, starry night, so we ate dinner on the roof.",
+     "professional": "The travel company sells desert tours with a night in a tent under a starry sky.",
+     "speaking": "One of my best memories is of a starry evening by the sea with my school friends.",
+     "writing": "Because of the light from streets and buildings, a truly starry sky is now rare in large cities."
+    },
+    "syn": [
+     "starlit",
+     "star-filled"
+    ],
+    "ant": [
+     "starless"
+    ],
+    "col": [
+     "a starry night",
+     "a starry sky",
+     "under a starry sky",
+     "a clear, starry night",
+     "starry eyes"
+    ],
+    "grammar": "Adjective, almost always before a noun: a starry night, a starry sky. The r is doubled. The related adjective \"starry-eyed\" describes a person who is full of hope but not realistic.",
+    "mistakes": "Spell it with a double r: starry, not \"stary\". Do not confuse it with \"starring\", which is the -ing form of the verb (an actor starring in a film).",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "star + r + y: a starry sky is a sky full of stars, in the same way that a cloudy sky is full of clouds.",
+    "formation": "star (noun) + -y → starry (adjective). The final r is doubled before -y.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": []
+   },
+   {
+    "word": "stardom",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The state of being very famous as an actor, singer, sports player or other performer.",
+    "bn": "তারকাখ্যাতি",
+    "ipa": "/ˈstɑːrdəm/",
+    "say": "STAR-dum",
+    "ex": {
+     "everyday": "She sang in small cafés for ten years before stardom finally came.",
+     "professional": "The agency helps young musicians deal with the pressure that comes with stardom.",
+     "speaking": "I do not think I would enjoy stardom, because I like being able to walk down the street unnoticed.",
+     "writing": "Television talent shows promise quick stardom, but a winner may be forgotten within a year or two."
+    },
+    "syn": [
+     "fame",
+     "celebrity"
+    ],
+    "ant": [],
+    "col": [
+     "rise to stardom",
+     "shoot to stardom",
+     "achieve stardom",
+     "international stardom",
+     "instant stardom",
+     "the road to stardom"
+    ],
+    "grammar": "Uncountable noun: no \"a\" and no plural. Common verbs: rise to stardom, shoot to stardom (become famous very fast), achieve stardom.",
+    "mistakes": "Do not say \"a stardom\" or \"stardoms\". And it is not a place you enter: instead of \"She entered into the stardom\", say \"She rose to stardom\" or \"She became a star\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-dom means a state: freeDOM is the state of being free, and starDOM is the state of being a star.",
+    "formation": "star (noun) + -dom → stardom (noun). The ending -dom makes a noun for a state or condition, as in freedom and boredom.",
+    "affixes": [
+     "-dom"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "ice",
+  "base": "ice",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "environment"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Ice is water that has frozen and become hard. Icy is the adjective: covered with ice, or extremely cold. An iceberg is a huge piece of ice that floats in the sea.",
+  "root": {
+   "form": "īs",
+   "origin": "Old English",
+   "meaning": "ice"
+  },
+  "usage": {
+   "basic": "Drive slowly this morning, because the roads have ice on them and are very slippery.",
+   "improved": "Drive slowly this morning, because the roads are icy.",
+   "target": "icy",
+   "why": "\"Icy\" says \"covered with ice and slippery\" in one word. It is the word used in weather reports and warnings.",
+   "avoid": "\"Icy\" is not the usual word for a pleasantly cold drink. \"An icy lemonade\" is possible but unusual; the normal phrases are \"an ice-cold drink\" and \"a drink with ice\". Icy mostly suggests cold that is unpleasant or dangerous."
+  },
+  "related": [
+   {
+    "word": "snow",
+    "note": "Soft white pieces of frozen water that fall from the sky. Snow is soft; ice is hard."
+   },
+   {
+    "word": "frost",
+    "note": "A thin white layer of ice that covers the ground and plants on very cold mornings."
+   },
+   {
+    "word": "freeze",
+    "note": "To become ice, or to become very cold. Water freezes and turns into ice."
+   },
+   {
+    "word": "glacier",
+    "note": "A huge mass of ice that moves very slowly down a mountain. A glacier is on land; an iceberg floats in the sea."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "eyes",
+    "note": "The plural of eye. It ends with a z sound, and ice ends with an s sound. Said carelessly, \"ice\" and \"eyes\" are easy to mix up."
+   }
+  ],
+  "members": [
+   {
+    "word": "ice",
+    "pos": "noun",
+    "role": "base",
+    "def": "Water that has become hard because it is very cold.",
+    "bn": "বরফ",
+    "ipa": "/aɪs/",
+    "say": "ICE",
+    "ex": {
+     "everyday": "Would you like some ice in your orange juice?",
+     "professional": "The fish is packed in ice so that it stays fresh on the way to the market.",
+     "speaking": "I have never seen a lake covered with ice, because winters in my country are quite mild.",
+     "writing": "As the ice near the poles melts, the level of the sea rises and low coasts are put at risk."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a block of ice",
+     "an ice cube",
+     "a sheet of ice",
+     "the ice melts",
+     "covered with ice",
+     "crushed ice"
+    ],
+    "grammar": "Uncountable noun: some ice, a lot of ice, a piece of ice. For one small piece in a drink, say \"an ice cube\". It is the first word of many two-word nouns: ice cube, ice hockey, ice cream (always written as two words). The idiom \"break the ice\" means to help people relax when they first meet.",
+    "mistakes": "Ice is hard, frozen water; snow is the soft white stuff that falls from the sky. For the weather say \"It is snowing\" or \"The roads are icy\", not \"It is icing\". And say \"some ice\", not \"some ices\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "Take the r away from rice and you have ice. Picture a bowl of rice that has gone as cold and hard as ice.",
+    "formation": "A simple base word from Old English. It forms the adjective icy and compounds such as iceberg.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "icy",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Covered with ice, or extremely cold.",
+    "bn": "বরফে ঢাকা; বরফশীতল",
+    "ipa": "/ˈaɪsi/",
+    "say": "EYE-see",
+    "ex": {
+     "everyday": "Be careful on the steps; they are icy this morning.",
+     "professional": "Several flights were delayed because of icy conditions on the runway.",
+     "speaking": "The first time I felt a truly icy wind was when I visited the mountains in January.",
+     "writing": "Because icy roads make accidents more likely, drivers should be warned in good time."
+    },
+    "syn": [
+     "frozen",
+     "freezing",
+     "frosty"
+    ],
+    "ant": [
+     "warm"
+    ],
+    "col": [
+     "icy roads",
+     "an icy wind",
+     "icy conditions",
+     "icy water",
+     "icy cold",
+     "an icy stare"
+    ],
+    "grammar": "Adjective, before a noun (icy roads) or after be (the path is icy). Comparative icier, superlative iciest. It can also describe unfriendly behavior: an icy voice, an icy stare.",
+    "mistakes": "Spelling: drop the e of ice before -y. Write icy, not \"icey\". In icier and iciest the y changes to i.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "ice − e + y = icy. An icy road wears a coat of ice; an icy look is as cold as ice.",
+    "formation": "ice (noun) + -y → icy (adjective). The final e of ice is dropped before -y.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "icier",
+     "iciest"
+    ]
+   },
+   {
+    "word": "iceberg",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A very large piece of ice floating in the sea, with most of it hidden under the water.",
+    "bn": "হিমশৈল",
+    "ipa": "/ˈaɪsbɜːrɡ/",
+    "say": "ICE-burg",
+    "ex": {
+     "everyday": "We watched a film about a ship that hit an iceberg and sank.",
+     "professional": "The captain changed course when the crew saw an iceberg ahead.",
+     "speaking": "I would love to take a boat trip in the far north and see an iceberg with my own eyes.",
+     "writing": "The few cases reported in the newspapers may be only the tip of the iceberg; the real problem could be far larger."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "the tip of the iceberg",
+     "hit an iceberg",
+     "a huge iceberg",
+     "a floating iceberg",
+     "a melting iceberg"
+    ],
+    "grammar": "Countable noun: an iceberg, icebergs. The idiom \"the tip of the iceberg\" means the small part of a big problem that people can see, while most of it stays hidden.",
+    "mistakes": "The idiom is \"the tip of the iceberg\", not \"the top of the iceberg\". And an iceberg floats in the sea; a slow river of ice on a mountain is a glacier.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Only a small tip of an iceberg shows above the sea, and the big part is under the water. That picture gives English the idiom \"the tip of the iceberg\".",
+    "formation": "ice (noun) + berg → iceberg (noun). A compound: berg comes from a Dutch word for mountain, so an iceberg is a mountain of ice.",
+    "affixes": [],
+    "forms": [
+     "icebergs"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wind",
+  "base": "wind",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "environment"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Wind is air that moves across the earth as part of the weather. Windy is the adjective for a day or a place with a lot of wind. A windmill is a building with long arms that the wind turns; in the past it was used to make flour from grain or to pump water.",
+  "root": {
+   "form": "wind",
+   "origin": "Old English",
+   "meaning": "wind; moving air"
+  },
+  "usage": {
+   "basic": "There was too much wind yesterday, so we could not play badminton outside.",
+   "improved": "It was too windy to play badminton outside yesterday.",
+   "target": "windy",
+   "why": "English normally describes the weather with \"It is\" + an adjective: it is windy, it is sunny, it is cold. \"It was too windy to play\" is shorter and more natural.",
+   "avoid": "Do not use \"wind\" for the moving air from a fan, or for a light, pleasant movement of air outdoors. Say \"the air from the fan\" and \"a breeze\". \"Wind\" suggests something stronger, and it belongs to the weather."
+  },
+  "related": [
+   {
+    "word": "breeze",
+    "note": "A light, gentle wind that feels pleasant."
+   },
+   {
+    "word": "storm",
+    "note": "Very bad weather with strong wind and usually heavy rain."
+   },
+   {
+    "word": "gale",
+    "note": "A very strong wind, strong enough to break branches."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "wind (verb)",
+    "note": "A different word with the same spelling. It is said WYND, /waɪnd/, to rhyme with kind, and it means to turn or twist something around (wind a rope around a post) or, for a road or river, to have many bends. Its past form is wound, said WOWND."
+   }
+  ],
+  "members": [
+   {
+    "word": "wind",
+    "pos": "noun",
+    "role": "base",
+    "def": "Air that moves quickly across the land or sea as part of the weather.",
+    "bn": "বাতাস; হাওয়া; বায়ুপ্রবাহ",
+    "ipa": "/wɪnd/",
+    "say": "WIND",
+    "ex": {
+     "everyday": "The wind blew my umbrella inside out on the way to the bus stop.",
+     "professional": "The ferry service was stopped for the day because of strong winds.",
+     "speaking": "I enjoy sitting by the river in the evening when a cool wind is blowing.",
+     "writing": "Electricity made from wind and sunlight does not pollute the air in the way that coal does."
+    },
+    "syn": [
+     "breeze"
+    ],
+    "ant": [
+     "calm"
+    ],
+    "col": [
+     "a strong wind",
+     "a cold wind",
+     "the wind blows",
+     "a gust of wind",
+     "wind power",
+     "wind speed"
+    ],
+    "grammar": "Uncountable when you mean moving air in general (there is not much wind today); countable when you describe one kind (a cold wind, strong winds). The wind blows; it can drop (become weaker) or pick up (become stronger). You walk \"in the wind\", and a flag moves \"in the wind\".",
+    "mistakes": "Wind blows; it does not flow or run. Say \"A strong wind was blowing\", not \"A strong wind was flowing\". Say the noun with a short i, /wɪnd/, like \"win\" with a d at the end.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "The noun wind begins with WIN and has the same short i. The wind always WINs against an open umbrella.",
+    "formation": "A simple base word from Old English. It forms the adjective windy and compounds such as windmill.",
+    "affixes": [],
+    "forms": [
+     "winds"
+    ]
+   },
+   {
+    "word": "windy",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "With a lot of wind.",
+    "bn": "জোর বাতাস বইছে এমন; ঝোড়ো",
+    "ipa": "/ˈwɪndi/",
+    "say": "WIN-dee",
+    "ex": {
+     "everyday": "Take a jacket; it is windy by the lake.",
+     "professional": "The outdoor event was moved inside because the forecast was for a wet and windy afternoon.",
+     "speaking": "I do not mind cold weather, but I really dislike windy days because the dust gets in my eyes.",
+     "writing": "Windy coasts and open plains are good places to produce electricity without burning fuel."
+    },
+    "syn": [
+     "breezy",
+     "gusty"
+    ],
+    "ant": [
+     "calm",
+     "still"
+    ],
+    "col": [
+     "a windy day",
+     "windy weather",
+     "a windy night",
+     "wet and windy",
+     "cold and windy",
+     "a windy hill"
+    ],
+    "grammar": "Adjective, before a noun (a windy day) or after be, usually with \"it\" for the weather: It is windy today. Comparative windier, superlative windiest.",
+    "mistakes": "For the weather use \"It is windy\", not \"It is wind\" or \"There is windy\": \"It was very windy last night.\" Windy is about the weather outdoors, so do not use it for the air from a fan.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "wind + y = full of wind, like the other weather words: sunny, rainy, cloudy, windy.",
+    "formation": "wind (noun) + -y → windy (adjective). The ending -y makes many weather adjectives: rain → rainy, cloud → cloudy.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "windier",
+     "windiest"
+    ]
+   },
+   {
+    "word": "windmill",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A building or machine with long arms that the wind turns, used to make flour from grain, to pump water or to produce power.",
+    "bn": "বায়ুকল; হাওয়াকল",
+    "ipa": "/ˈwɪndmɪl/",
+    "say": "WIND-mil",
+    "ex": {
+     "everyday": "There is an old windmill on the hill, and children love to climb up to it.",
+     "professional": "The museum has repaired the windmill so that visitors can see how flour was once made.",
+     "speaking": "On a trip abroad I saw a real windmill for the first time, and it was much bigger than I had expected.",
+     "writing": "Long before electricity, the windmill allowed farmers to use the power of moving air to turn grain into flour."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "an old windmill",
+     "a traditional windmill",
+     "a wooden windmill",
+     "the sails of a windmill",
+     "a windmill turns"
+    ],
+    "grammar": "Countable noun: a windmill, two windmills. The long arms are called sails or blades. The tall modern machines that make electricity are usually called \"wind turbines\", though many people also call them windmills.",
+    "mistakes": "Say the first part with a short i, as in the noun wind: /ˈwɪndmɪl/. It does not sound like the verb wind (/waɪnd/). Write it as one word, not \"wind mill\".",
+    "cefr": "B1",
+    "freq": "low",
+    "memory": "wind + mill: a mill is a place where grain is made into flour. In a windmill, the wind does the work.",
+    "formation": "wind (noun) + mill → windmill (noun). A compound: a mill (a building where grain is made into flour) that is driven by the wind.",
+    "affixes": [],
+    "forms": [
+     "windmills"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "job",
+  "base": "job",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "employment",
+   "economy"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Job is the noun: the regular work that a person does to earn money, or one piece of work that has to be done. Jobless is the adjective for a person who has no job. Joblessness is the noun for the state of having no job, used mostly about many people in a town or a country.",
+  "usage": {
+   "basic": "She wants to find a place near her home where she can work and earn money.",
+   "improved": "She wants to find a job near her home.",
+   "target": "job",
+   "why": "\"A job\" is one paid position with an employer. Because it is countable, you can find a job, change jobs or have two jobs. One short word replaces the long explanation.",
+   "avoid": "Do not use \"job\" for the activity of working in general. \"I have a lot of job today\" is wrong; say \"I have a lot of work today\". And \"jobless\" belongs mostly to news language: on a form or in a formal letter, write \"unemployed\"."
+  },
+  "related": [
+   {
+    "word": "work",
+    "note": "The activity itself, and it is uncountable: \"I have work to do\", \"She is looking for work\". A job is one paid position, so it is countable: \"She is looking for a job\"."
+   },
+   {
+    "word": "employment",
+    "note": "The formal word for having paid work. A report speaks of \"full-time employment\"; a friend says \"a full-time job\"."
+   },
+   {
+    "word": "career",
+    "note": "All the jobs a person has in one kind of work during their life. A job may last a year; a career lasts many years."
+   },
+   {
+    "word": "occupation",
+    "note": "The formal word for a person's job, used on official forms: \"Occupation: nurse\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "job",
+    "pos": "noun",
+    "role": "base",
+    "def": "The regular work that a person does to earn money.",
+    "bn": "চাকরি; কাজ",
+    "ipa": "/dʒɑːb/",
+    "say": "JOB",
+    "ex": {
+     "everyday": "My sister got a job at a bakery near our house.",
+     "professional": "We are advertising two new jobs in the sales team this month.",
+     "speaking": "I would like a job where I can meet different people every day.",
+     "writing": "Many young people move to large cities because well-paid jobs are easier to find there."
+    },
+    "syn": [
+     "position",
+     "post",
+     "occupation"
+    ],
+    "ant": [],
+    "col": [
+     "get a job",
+     "apply for a job",
+     "a full-time job",
+     "a part-time job",
+     "lose your job",
+     "a job interview"
+    ],
+    "grammar": "Countable noun: a job, two jobs. Common verbs: get, find, have, lose, quit and apply for a job. Work is uncountable, so say \"I have a job\" but \"I have work to do\". A job can also be one task: \"I have a few jobs to do in the garden.\"",
+    "mistakes": "Do not say \"I am looking for a work\" or \"I found a good work\". Say \"I am looking for a job\" or \"I am looking for work\". Also say \"do a job\", not \"make a job\".",
+    "cefr": "A1",
+    "senses": [
+     {
+      "id": "job|noun#2",
+      "def": "One piece of work that has to be done; a task.",
+      "bn": "নির্দিষ্ট একটি কাজ",
+      "ex": "Painting the kitchen is a job for the weekend."
+     },
+     {
+      "id": "job|noun#3",
+      "def": "Something that you are responsible for doing; your duty.",
+      "bn": "দায়িত্ব",
+      "ex": "It is my job to lock the door at night."
+     }
+    ],
+    "freq": "high",
+    "memory": "A job has a boss, a place and a salary, so you can count it: one job, two jobs. Work is the activity itself, and you cannot count it.",
+    "formation": "A short base word whose early history is not clear. It is the base of jobless and joblessness.",
+    "affixes": [],
+    "forms": [
+     "jobs"
+    ]
+   },
+   {
+    "word": "jobless",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Without a job, although you want to work.",
+    "bn": "বেকার; কর্মহীন",
+    "ipa": "/ˈdʒɑːbləs/",
+    "say": "JOB-luss",
+    "ex": {
+     "everyday": "My cousin has been jobless since the shop closed in March.",
+     "professional": "The city runs free training courses for jobless adults.",
+     "speaking": "I was jobless for a few months after college, and it was a stressful time for me.",
+     "writing": "Governments should offer practical training to jobless young people rather than financial support alone."
+    },
+    "syn": [
+     "unemployed",
+     "out of work"
+    ],
+    "ant": [
+     "employed",
+     "working"
+    ],
+    "col": [
+     "jobless people",
+     "jobless workers",
+     "the jobless rate",
+     "be left jobless",
+     "the jobless"
+    ],
+    "grammar": "Adjective. Before a noun (jobless workers) or after be / become (he is jobless). \"The jobless\" means all the people without a job and takes a plural verb. The word is common in news; \"unemployed\" is the more neutral and more formal choice.",
+    "mistakes": "Write it as one word with no hyphen: jobless, not \"job less\" or \"job-less\". And do not use it for a retired person or a full-time student; jobless means that the person wants work and cannot find it.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-less means \"without\": homeless is without a home, and jobless is without a job.",
+    "formation": "job (noun) + -less (without) → jobless (adjective).",
+    "affixes": [
+     "-less"
+    ],
+    "forms": []
+   },
+   {
+    "word": "joblessness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The situation of having no job; the problem of many people being without work.",
+    "bn": "বেকারত্ব; কর্মহীনতা",
+    "ipa": "/ˈdʒɑːbləsnəs/",
+    "say": "JOB-luss-nuss",
+    "ex": {
+     "everyday": "After a year of joblessness, my neighbor finally found work as a driver.",
+     "professional": "The new training center was opened to reduce joblessness among school leavers.",
+     "speaking": "In my hometown, joblessness is a big worry for young people who have just finished their studies.",
+     "writing": "Long periods of joblessness can damage a person's confidence as well as their income."
+    },
+    "syn": [
+     "unemployment"
+    ],
+    "ant": [
+     "employment"
+    ],
+    "col": [
+     "rising joblessness",
+     "youth joblessness",
+     "long-term joblessness",
+     "reduce joblessness",
+     "a period of joblessness"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". It is used mostly in news and reports. In everyday speech and in most writing, \"unemployment\" is much more common.",
+    "mistakes": "Do not say \"a joblessness\" or \"joblessnesses\". Spelling: jobless + ness, so there is a double s in the middle and another at the end: joblessness.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Three blocks: job + less + ness. A job, being without it (-less), and the state of being so (-ness).",
+    "formation": "jobless (adjective) + -ness (the state of being) → joblessness (noun).",
+    "affixes": [
+     "-less",
+     "-ness"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

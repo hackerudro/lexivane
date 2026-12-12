@@ -1,0 +1,555 @@
+[
+  {
+    "id": "agriculture",
+    "base": "agriculture",
+    "lists": ["ielts", "oxford3000", "science"],
+    "topics": ["environment", "economy"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Agriculture is the activity: growing crops and raising animals. Agricultural describes anything connected with that activity, such as land, workers or products.",
+    "root": { "form": "ager + cultura", "origin": "Latin", "meaning": "field + growing, taking care of" },
+    "usage": {
+      "basic": "Growing crops and raising animals is the main source of income in this region.",
+      "improved": "Agriculture is the main source of income in this region.",
+      "target": "Agriculture",
+      "why": "\"Agriculture\" covers crops, animals and the whole industry in one word. It is the normal word in reports and IELTS essays about the economy or the environment.",
+      "avoid": "Do not use \"agriculture\" for a small personal activity. \"I do agriculture on my balcony\" is wrong — say \"I grow vegetables on my balcony\". For one family's daily work, \"farming\" sounds more natural."
+    },
+    "related": [
+      { "word": "farming", "note": "The everyday word for the same activity. \"Farming\" is about the daily work; \"agriculture\" is about the industry or science." },
+      { "word": "cultivation", "note": "The act of preparing land and growing a particular crop: rice cultivation." },
+      { "word": "rural", "note": "Connected with the countryside. A rural area is often an agricultural area, but \"rural\" is about place, not about farming." }
+    ],
+    "lookalikes": [
+      { "word": "aquaculture", "note": "Raising fish and other water animals for food. It copies the shape of \"agriculture\" but starts with aqua (water)." }
+    ],
+    "members": [
+      {
+        "word": "agriculture",
+        "pos": "noun",
+        "role": "base",
+        "def": "The work, business or science of growing crops and raising animals for food.",
+        "bn": "কৃষি, কৃষিকাজ",
+        "ipa": "/ˈæɡrɪkʌltʃər/",
+        "say": "AG-rih-kul-chur",
+        "ex": {
+          "everyday": "Most people in my uncle's village depend on agriculture for their living.",
+          "professional": "The company develops low-cost machines for small-scale agriculture.",
+          "speaking": "My grandfather worked in agriculture all his life, growing rice and jute.",
+          "writing": "Modern agriculture uses huge amounts of water, which puts pressure on rivers and lakes."
+        },
+        "syn": ["farming", "cultivation"],
+        "ant": [],
+        "col": ["modern agriculture", "sustainable agriculture", "depend on agriculture", "intensive agriculture", "organic agriculture", "work in agriculture"],
+        "grammar": "Uncountable noun: no \"a\" and no plural. Use a singular verb: Agriculture is important. Common pattern: work in agriculture.",
+        "mistakes": "Do not say \"an agriculture\" or \"agricultures\". Do not say \"do agriculture\" — say \"work in agriculture\" or simply \"farm\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "AGRI sounds like \"acre\", a piece of field. Agri + culture = taking care of the fields.",
+        "formation": "From Latin ager (field) + cultura (growing). The first part became agri-, which you also see in \"agribusiness\".",
+        "affixes": ["agri-"],
+        "forms": []
+      },
+      {
+        "word": "agricultural",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with farming or used for farming.",
+        "bn": "কৃষি-সংক্রান্ত, কৃষিভিত্তিক",
+        "ipa": "/ˌæɡrɪˈkʌltʃərəl/",
+        "say": "ag-rih-KUL-chur-ul",
+        "ex": {
+          "everyday": "The market sells rice, vegetables and other agricultural products from nearby villages.",
+          "professional": "The bank offers special loans to agricultural businesses.",
+          "speaking": "I grew up in an agricultural area, so I saw rice fields everywhere as a child.",
+          "writing": "Governments should protect agricultural land from being turned into housing or factories."
+        },
+        "syn": ["farming", "rural"],
+        "ant": ["industrial", "urban"],
+        "col": ["agricultural land", "agricultural products", "agricultural sector", "agricultural production", "agricultural workers"],
+        "grammar": "Adjective used almost always before a noun: agricultural land. It is not used with \"very\" and has no comparative.",
+        "mistakes": "Do not say \"agriculture land\" or \"agriculture products\". Use the adjective: \"agricultural land\", \"agricultural products\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "The stress jumps to KUL: AG-rih-kul-chur → ag-rih-KUL-chur-ul.",
+        "formation": "agriculture (noun) − e + -al → agricultural (adjective). The final e is dropped.",
+        "affixes": ["agri-", "-al"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "ecology",
+    "base": "ecology",
+    "lists": ["ielts", "science"],
+    "topics": ["environment", "science"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Ecology is the relationship between living things and their surroundings, and the science that studies it. Ecological describes things connected with that relationship. Ecologically describes how something affects it. An ecologist is the scientist who studies it.",
+    "root": { "form": "oikos + -logy", "origin": "Greek", "meaning": "house, home + the study of" },
+    "usage": {
+      "basic": "The oil spill badly hurt the plants, the animals and the natural balance of the whole coast.",
+      "improved": "The oil spill was an ecological disaster for the whole coast.",
+      "target": "ecological",
+      "why": "\"Ecological\" shows that the damage is to the whole system of living things and their home, not only to one animal or one beach.",
+      "avoid": "Do not use \"ecology\" when you simply mean the air, water and land around us — that is \"the environment\". Say \"protect the environment\" and \"environmental pollution\", not \"ecology pollution\"."
+    },
+    "related": [
+      { "word": "environment", "note": "The air, water and land around us. Ecology is the way living things depend on that environment and on each other." },
+      { "word": "ecosystem", "note": "All the plants and animals in one area together with their surroundings: a forest ecosystem. It is built from eco- + system." },
+      { "word": "habitat", "note": "The natural home of one kind of animal or plant." }
+    ],
+    "lookalikes": [
+      { "word": "economy", "note": "The system of money, trade and jobs in a country. It starts with the same eco- but it is about money, not nature." },
+      { "word": "geology", "note": "The study of rocks and the earth. Only the -ology ending is the same." }
+    ],
+    "members": [
+      {
+        "word": "ecology",
+        "pos": "noun",
+        "role": "base",
+        "def": "The way plants, animals and people are connected to each other and to the place they live in; also the science that studies this.",
+        "bn": "বাস্তুবিদ্যা; বাস্তুসংস্থান",
+        "ipa": "/iˈkɑːlədʒi/",
+        "say": "ee-KAH-luh-jee",
+        "ex": {
+          "everyday": "People worry that the new dam will damage the ecology of the river.",
+          "professional": "She studied ecology and now advises companies on how to use land responsibly.",
+          "speaking": "I became interested in ecology after visiting the Sundarbans mangrove forest.",
+          "writing": "Mass tourism can seriously harm the ecology of small islands."
+        },
+        "syn": [],
+        "ant": [],
+        "col": ["marine ecology", "forest ecology", "the ecology of the region", "damage the ecology", "study ecology"],
+        "grammar": "Usually uncountable. Pattern: the ecology OF a place (the ecology of the lake). As a school subject it has no article: She studies ecology.",
+        "mistakes": "Ecology is not a synonym of \"environment\". Say \"pollute the environment\", not \"pollute the ecology\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Eco = home. Ecology is the study of nature's home and everyone who lives in it.",
+        "formation": "eco- (from Greek oikos, home) + -logy (the study of) → ecology.",
+        "affixes": ["eco-", "-logy"],
+        "forms": []
+      },
+      {
+        "word": "ecological",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with the way living things depend on each other and on the place where they live.",
+        "bn": "বাস্তুসংস্থানগত, পরিবেশগত",
+        "ipa": "/ˌiːkəˈlɑːdʒɪkəl/",
+        "say": "ee-kuh-LAH-jih-kul",
+        "ex": {
+          "everyday": "Cutting down those trees would upset the ecological balance of the hills.",
+          "professional": "The project was stopped until an ecological survey of the site was completed.",
+          "speaking": "I try to reduce my ecological footprint by using less plastic and walking more.",
+          "writing": "Rapid industrial growth has caused serious ecological damage in many developing countries."
+        },
+        "syn": ["environmental"],
+        "ant": [],
+        "col": ["ecological balance", "ecological damage", "ecological disaster", "ecological footprint", "ecological crisis"],
+        "grammar": "Adjective, almost always before a noun: ecological damage. It has no comparative form.",
+        "mistakes": "Do not write \"ecologic damage\" in general English; the usual form is \"ecological\". Do not confuse it with \"economical\" (cheap to use).",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Remember one strong pair: \"ecological footprint\" — the mark your lifestyle leaves on nature.",
+        "formation": "ecology (noun) − y + -ical → ecological (adjective).",
+        "affixes": ["eco-", "-ical"],
+        "forms": []
+      },
+      {
+        "word": "ecologically",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that is connected with living things and their natural surroundings.",
+        "bn": "পরিবেশগতভাবে, বাস্তুসংস্থানের দিক থেকে",
+        "ipa": "/ˌiːkəˈlɑːdʒɪkli/",
+        "say": "ee-kuh-LAH-jik-lee",
+        "ex": {
+          "everyday": "We chose an ecologically friendly paint for the baby's room.",
+          "professional": "The resort was built in an ecologically sensitive area, so strict rules apply.",
+          "speaking": "I think traveling by train is more ecologically responsible than flying.",
+          "writing": "Cities must find ecologically sound ways to deal with their growing waste."
+        },
+        "syn": ["environmentally"],
+        "ant": [],
+        "col": ["ecologically friendly", "ecologically sound", "ecologically sensitive", "ecologically sustainable", "ecologically important"],
+        "grammar": "Adverb. It usually comes before an adjective: ecologically sound, ecologically sensitive.",
+        "mistakes": "Spelling: ecological + ly = ecologically. Do not write \"ecologicly\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "It usually travels with an adjective: ecologically + friendly / sound / sensitive.",
+        "formation": "ecological (adjective) + -ly → ecologically (adverb).",
+        "affixes": ["eco-", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "ecologist",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A scientist who studies how living things are connected to each other and to their surroundings.",
+        "bn": "বাস্তুবিদ, বাস্তুবিজ্ঞানী",
+        "ipa": "/iˈkɑːlədʒɪst/",
+        "say": "ee-KAH-luh-jist",
+        "ex": {
+          "everyday": "An ecologist came to our school and talked about the birds in the local wetland.",
+          "professional": "The firm hired an ecologist to check the land before construction started.",
+          "speaking": "If I could change my career, I would like to be an ecologist and work outdoors.",
+          "writing": "Ecologists warn that the loss of bees could affect food production worldwide."
+        },
+        "syn": [],
+        "ant": [],
+        "col": ["marine ecologist", "forest ecologist", "ecologists warn", "a team of ecologists", "leading ecologist"],
+        "grammar": "Countable noun for a person. Often has a word before it that shows the field: a marine ecologist.",
+        "mistakes": "An ecologist is a scientist. A person who fights to protect nature is an \"environmentalist\" — the two are not the same.",
+        "cefr": null,
+        "freq": "low",
+        "memory": "-ist is a person: scientist, biologist, ecologist.",
+        "formation": "ecology (noun) − y + -ist (a person) → ecologist.",
+        "affixes": ["eco-", "-ist"],
+        "forms": ["ecologists"]
+      }
+    ]
+  },
+  {
+    "id": "energy",
+    "base": "energy",
+    "lists": ["awl", "ielts", "oxford3000", "science", "essential"],
+    "topics": ["environment", "science", "technology"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Energy is the power itself — in fuel, in the sun, or in your body. Energetic describes a person or activity with a lot of energy. Energetically describes how an action is done. Energize is the action of giving energy to someone.",
+    "root": { "form": "en + ergon", "origin": "Greek", "meaning": "in + work — being at work, active" },
+    "usage": {
+      "basic": "After a good breakfast I feel strong, awake and ready to do many things.",
+      "improved": "After a good breakfast I feel energetic.",
+      "target": "energetic",
+      "why": "\"Energetic\" says in one word that your body and mind are full of power and ready for action. It is more exact than \"strong\" or \"good\".",
+      "avoid": "Do not use \"energetic\" for things that only use or save power: say \"an energy-saving bulb\" and \"an energy drink\", not \"an energetic bulb\" or \"an energetic drink\". \"Energize\" sounds like advertising; in daily talk say \"wake me up\" or \"give me energy\"."
+    },
+    "related": [
+      { "word": "power", "note": "Energy that is being used to do work, especially electricity: solar power. \"Power\" also means control over people; \"energy\" does not." },
+      { "word": "fuel", "note": "A material such as oil, gas or coal that is burned to produce energy." },
+      { "word": "strength", "note": "How physically strong you are. You can be strong but have no energy when you are tired." }
+    ],
+    "members": [
+      {
+        "word": "energy",
+        "pos": "noun",
+        "role": "base",
+        "def": "The power that makes machines work and gives heat and light; also the strength your body and mind need to be active.",
+        "bn": "শক্তি, জ্বালানি; কর্মশক্তি",
+        "ipa": "/ˈenərdʒi/",
+        "say": "EN-ur-jee",
+        "ex": {
+          "everyday": "I have no energy left after work, so I just want to sleep.",
+          "professional": "Our new office uses 30 percent less energy than the old one.",
+          "speaking": "I'm full of energy in the morning, so that is when I usually study.",
+          "writing": "Countries should invest in solar and wind energy to reduce their dependence on fossil fuels."
+        },
+        "syn": ["power", "strength", "vitality"],
+        "ant": ["tiredness", "exhaustion"],
+        "col": ["renewable energy", "solar energy", "save energy", "energy consumption", "full of energy", "energy efficiency"],
+        "grammar": "Usually uncountable: a lot of energy, much energy. Patterns: have the energy TO do something; put your energy INTO something. The plural \"energies\" is rare and means a person's efforts.",
+        "mistakes": "Do not say \"I have no power to study\" — say \"I have no energy to study\". The g is soft: EN-ur-jee, not \"en-er-ghee\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "Inside enERGy is \"erg\" = work. Energy is what you need to do work.",
+        "formation": "From Greek energeia: en (in) + ergon (work). The ending -y makes the noun.",
+        "affixes": ["-y"],
+        "forms": ["energies"]
+      },
+      {
+        "word": "energetic",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Very active and full of energy, or needing a lot of energy.",
+        "bn": "প্রাণবন্ত, কর্মচঞ্চল, উদ্যমী",
+        "ipa": "/ˌenərˈdʒetɪk/",
+        "say": "en-ur-JET-ik",
+        "ex": {
+          "everyday": "My three-year-old nephew is so energetic that he never sits still.",
+          "professional": "We are looking for an energetic sales manager to lead the new team.",
+          "speaking": "I feel much more energetic when I exercise regularly and sleep early.",
+          "writing": "Young, energetic workers are a major advantage for countries with growing economies."
+        },
+        "syn": ["active", "lively", "dynamic"],
+        "ant": ["tired", "lazy", "sluggish"],
+        "col": ["energetic person", "feel energetic", "energetic child", "young and energetic", "energetic performance"],
+        "grammar": "Adjective. Used before a noun (an energetic team) or after be / feel (I feel energetic). Comparative: more energetic.",
+        "mistakes": "There is no word \"energic\" or \"energyful\". The adjective is \"energetic\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "An enerGETic person GETs things done.",
+        "formation": "energy → energ- + -etic (adjective ending). The y disappears and the stress moves to JET.",
+        "affixes": ["-etic"],
+        "forms": []
+      },
+      {
+        "word": "energize",
+        "alt": ["energise"],
+        "pos": "verb",
+        "role": "derived",
+        "def": "To make someone feel more active, awake or excited.",
+        "bn": "চাঙ্গা করা, উদ্দীপ্ত করা",
+        "ipa": "/ˈenərdʒaɪz/",
+        "say": "EN-ur-jyze",
+        "ex": {
+          "everyday": "A short walk in the fresh air always energizes me.",
+          "professional": "The new director's speech energized the whole department.",
+          "speaking": "Listening to fast music energizes me before I go to the gym.",
+          "writing": "A clear and inspiring goal can energize young people to take part in community work."
+        },
+        "syn": ["motivate", "refresh", "stimulate"],
+        "ant": ["tire", "exhaust", "drain"],
+        "col": ["energize the team", "feel energized", "energize voters", "energize the body", "energize the audience"],
+        "grammar": "Transitive verb: energize + person or group. Very common in the passive with \"feel\": I feel energized.",
+        "mistakes": "Do not say \"energize to someone\". Say \"The trip energized me\". British spelling is \"energise\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "-ize means \"make\": energize = make someone full of energy.",
+        "formation": "energy (noun) − y + -ize → energize (verb).",
+        "affixes": ["-ize"],
+        "forms": ["energizes", "energized", "energizing"]
+      },
+      {
+        "word": "energetically",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "With a lot of energy and effort.",
+        "bn": "উদ্যমের সঙ্গে, প্রাণবন্তভাবে",
+        "ipa": "/ˌenərˈdʒetɪkli/",
+        "say": "en-ur-JET-ik-lee",
+        "ex": {
+          "everyday": "The children danced energetically until the music stopped.",
+          "professional": "She has worked energetically to bring new clients to the firm.",
+          "speaking": "My father still works energetically in his garden, even though he is seventy.",
+          "writing": "Governments must act energetically if they want to cut carbon emissions in time."
+        },
+        "syn": ["actively", "vigorously"],
+        "ant": ["lazily", "slowly"],
+        "col": ["work energetically", "campaign energetically", "dance energetically", "act energetically"],
+        "grammar": "Adverb of manner. It usually comes after the verb or after the object: work energetically.",
+        "mistakes": "Spelling: energetic + ally = energetically. Do not write \"energeticly\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "Adjectives ending in -ic add -ally: basic → basically, energetic → energetically.",
+        "formation": "energetic (adjective) + -ally → energetically (adverb).",
+        "affixes": ["-ally"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "nature",
+    "base": "nature",
+    "lists": ["oxford3000", "ielts", "essential", "science"],
+    "topics": ["environment", "science"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Nature is the world that people did not make, and also the basic character of something. Natural describes things that come from nature or that are normal. Naturally describes how something happens. Unnatural is the opposite of natural.",
+    "root": { "form": "natura", "origin": "Latin", "meaning": "birth; the way a thing is born to be" },
+    "usage": {
+      "basic": "The country must carefully use its forests, rivers, gas and other things that come from the earth.",
+      "improved": "The country must carefully use its natural resources.",
+      "target": "natural",
+      "why": "\"Natural resources\" is the exact phrase for useful things that exist in nature. One short phrase replaces a long list.",
+      "avoid": "Do not put \"the\" before \"nature\" when you mean the natural world: \"I love the nature\" is wrong. Also, nature is not a place you can go to — say \"We went to the countryside\", not \"We went to the nature\"."
+    },
+    "related": [
+      { "word": "environment", "note": "The air, water and land around us, especially when we talk about protecting it. \"Nature\" is the plants, animals and landscapes themselves." },
+      { "word": "wildlife", "note": "Animals and plants that live free in nature." },
+      { "word": "artificial", "note": "Made by people. It is the usual opposite of \"natural\" for materials, light and flavors." }
+    ],
+    "lookalikes": [
+      { "word": "nurture", "note": "To care for a child or a plant while it grows. It is often set against nature in the phrase \"nature versus nurture\"." },
+      { "word": "mature", "note": "Fully grown or behaving like an adult. It ends the same way but is a different word." }
+    ],
+    "members": [
+      {
+        "word": "nature",
+        "pos": "noun",
+        "role": "base",
+        "def": "Everything in the world that people did not make: plants, animals, mountains, rivers and weather. Also the basic character of a person or thing.",
+        "bn": "প্রকৃতি; স্বভাব",
+        "ipa": "/ˈneɪtʃər/",
+        "say": "NAY-chur",
+        "ex": {
+          "everyday": "We spent the weekend in the hills, just enjoying nature.",
+          "professional": "Because of the confidential nature of the project, we cannot share any details.",
+          "speaking": "I love spending time in nature because it helps me forget my stress.",
+          "writing": "Children who grow up close to nature often care more about the environment as adults."
+        },
+        "syn": ["the natural world", "character"],
+        "ant": [],
+        "col": ["close to nature", "love of nature", "human nature", "by nature", "the nature of the problem", "protect nature"],
+        "grammar": "Uncountable and without \"the\" when it means the natural world: I love nature. With \"the ... of\" it means character: the nature of the work. \"By nature\" = because of your character.",
+        "mistakes": "Do not say \"I love the nature\" — say \"I love nature\". Do not say \"We walked in the nature\" — say \"We walked in the countryside\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "Nature and \"native\" both come from a word for birth: nature is everything that was born, not built.",
+        "formation": "From Latin natura (birth, character). The ending -ure makes the noun.",
+        "affixes": ["-ure"],
+        "forms": ["natures"]
+      },
+      {
+        "word": "natural",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Existing in nature and not made by people; also normal and expected.",
+        "bn": "প্রাকৃতিক; স্বাভাবিক",
+        "ipa": "/ˈnætʃərəl/",
+        "say": "NACH-ur-ul",
+        "ex": {
+          "everyday": "It is natural to feel nervous before a job interview.",
+          "professional": "The company uses only natural ingredients in its skincare products.",
+          "speaking": "My hometown is famous for its natural beauty, especially the tea gardens.",
+          "writing": "Natural disasters such as floods and cyclones are becoming more frequent because of climate change."
+        },
+        "syn": ["normal", "organic", "wild"],
+        "ant": ["artificial", "man-made", "unnatural"],
+        "col": ["natural resources", "natural disaster", "natural environment", "natural gas", "natural beauty", "perfectly natural"],
+        "grammar": "Adjective. Before a noun (natural gas) or after be (It is natural). Pattern: It is natural (for someone) TO do something.",
+        "mistakes": "Do not say \"nature resources\" or \"nature disaster\" — use the adjective: \"natural resources\", \"natural disaster\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "The vowel changes: NAY-chur (nature) becomes NACH-ur-ul (natural).",
+        "formation": "nature (noun) − e + -al → natural (adjective).",
+        "affixes": ["-al"],
+        "forms": []
+      },
+      {
+        "word": "naturally",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that is not made or caused by people; in a normal, relaxed way; also \"of course\".",
+        "bn": "প্রাকৃতিকভাবে; স্বাভাবিকভাবেই",
+        "ipa": "/ˈnætʃərəli/",
+        "say": "NACH-ur-uh-lee",
+        "ex": {
+          "everyday": "Her hair is naturally curly, so she never needs to style it.",
+          "professional": "Naturally, we will inform every customer before the price changes.",
+          "speaking": "Speaking English doesn't come naturally to me, so I practice every day.",
+          "writing": "When people earn more, they naturally expect better public services."
+        },
+        "syn": ["of course", "normally", "obviously"],
+        "ant": ["artificially", "unnaturally"],
+        "col": ["come naturally", "occur naturally", "naturally curly", "behave naturally", "naturally beautiful"],
+        "grammar": "Adverb. Before an adjective (naturally shy), after a verb (behave naturally), or at the start of a sentence with a comma to mean \"of course\".",
+        "mistakes": "Spelling: natural + ly = naturally, with double l. Do not write \"naturaly\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "\"It comes naturally\" = I can do it easily, without trying.",
+        "formation": "natural (adjective) + -ly → naturally (adverb).",
+        "affixes": ["-ly"],
+        "forms": []
+      },
+      {
+        "word": "unnatural",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Different from what is normal or from what happens in nature; not real or relaxed.",
+        "bn": "অস্বাভাবিক; অপ্রাকৃতিক",
+        "ipa": "/ʌnˈnætʃərəl/",
+        "say": "un-NACH-ur-ul",
+        "ex": {
+          "everyday": "The sweets were an unnatural shade of bright green.",
+          "professional": "The model's smile looked unnatural, so we took the photos again.",
+          "speaking": "At first, speaking to a camera felt unnatural, but I got used to it.",
+          "writing": "Keeping wild animals in small cages forces them to live in unnatural conditions."
+        },
+        "syn": ["abnormal", "strange", "artificial"],
+        "ant": ["natural", "normal"],
+        "col": ["unnatural color", "feel unnatural", "unnatural conditions", "sound unnatural", "unnatural silence"],
+        "grammar": "Adjective. Used before a noun (unnatural light) or after be / feel / look / sound (It sounds unnatural).",
+        "mistakes": "Spelling: un + natural = unnatural, with double n. For materials and flavors made by people, the usual word is \"artificial\", not \"unnatural\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "un + natural: keep both n's — one from the prefix, one from the word.",
+        "formation": "un- (not) + natural (adjective) → unnatural.",
+        "affixes": ["un-", "-al"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "extinct",
+    "base": "extinct",
+    "lists": ["ielts", "oxford5000", "science"],
+    "topics": ["environment", "science"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Extinct describes a kind of animal or plant that no longer exists anywhere. Extinction is the event or situation of disappearing forever.",
+    "root": { "form": "exstinguere", "origin": "Latin", "meaning": "to put out completely, like a fire" },
+    "usage": {
+      "basic": "There are no more of these birds anywhere in the world.",
+      "improved": "These birds are now extinct.",
+      "target": "extinct",
+      "why": "\"Extinct\" tells the listener that the whole kind has gone forever, not just that the birds are hard to find. It is the exact scientific word.",
+      "avoid": "Use \"extinct\" only when every member of the kind has gone. If a few are still alive, say \"endangered\". For a shop, a job or a habit that has disappeared, \"extinct\" is only a joke — normally say \"gone\" or \"no longer exists\"."
+    },
+    "related": [
+      { "word": "endangered", "note": "Still alive, but so few that the kind may soon disappear. Endangered comes before extinct." },
+      { "word": "die out", "note": "A simple phrasal verb with the same idea: Dinosaurs died out long ago." },
+      { "word": "vanish", "note": "To disappear suddenly. More general — keys can vanish, but only species become extinct." }
+    ],
+    "lookalikes": [
+      { "word": "extinguish", "note": "To stop a fire from burning. It comes from the same Latin word, but you extinguish a fire — you do not \"extinct\" it." },
+      { "word": "instinct", "note": "A natural feeling that makes an animal or person act without thinking." },
+      { "word": "distinct", "note": "Clearly different or easy to notice." }
+    ],
+    "members": [
+      {
+        "word": "extinct",
+        "pos": "adjective",
+        "role": "base",
+        "def": "No longer existing anywhere in the world (used about a kind of animal, plant or language).",
+        "bn": "বিলুপ্ত",
+        "ipa": "/ɪkˈstɪŋkt/",
+        "say": "ik-STINGKT",
+        "ex": {
+          "everyday": "Dinosaurs became extinct millions of years ago.",
+          "professional": "The report lists twelve bird species that are now extinct in the region.",
+          "speaking": "I once watched a documentary about extinct animals, and it made me quite sad.",
+          "writing": "If forests continue to disappear, many rare animals will become extinct within a few decades."
+        },
+        "syn": ["died out", "vanished", "lost"],
+        "ant": ["living", "surviving"],
+        "col": ["become extinct", "go extinct", "extinct species", "extinct animals", "nearly extinct", "extinct volcano"],
+        "grammar": "Adjective. Mostly used after become / go / be. You cannot be \"very extinct\" — use \"almost\" or \"nearly extinct\". An \"extinct volcano\" is one that will not erupt again.",
+        "mistakes": "\"Extinct\" is not a verb. Do not say \"Tigers will extinct\" — say \"Tigers will become extinct\" or \"will die out\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "EXtinct = EXit forever. The animal has left the world and cannot come back.",
+        "formation": "From Latin exstinctus, \"put out\" like a flame. The same root gives the verb extinguish.",
+        "affixes": ["ex-"],
+        "forms": []
+      },
+      {
+        "word": "extinction",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The situation in which a kind of animal or plant stops existing completely.",
+        "bn": "বিলুপ্তি",
+        "ipa": "/ɪkˈstɪŋkʃən/",
+        "say": "ik-STINGK-shun",
+        "ex": {
+          "everyday": "The Bengal tiger must be protected from extinction.",
+          "professional": "The charity raises money to save rare turtles from extinction.",
+          "speaking": "It worries me that so many animals are facing extinction because of human activity.",
+          "writing": "Without strict laws against hunting, several species will be pushed to the brink of extinction."
+        },
+        "syn": ["disappearance", "dying out"],
+        "ant": ["survival"],
+        "col": ["face extinction", "on the brink of extinction", "threatened with extinction", "mass extinction", "save from extinction", "in danger of extinction"],
+        "grammar": "Usually uncountable. Common patterns: face extinction; be in danger OF extinction; save something FROM extinction. Countable for events: five mass extinctions.",
+        "mistakes": "Do not say \"go to extinction\" or \"become extinction\". Say \"face extinction\" or \"become extinct\".",
+        "cefr": "C1",
+        "freq": "high",
+        "memory": "Learn it as a chunk for IELTS: \"on the brink of extinction\" = one step away from disappearing.",
+        "formation": "extinct (adjective) + -ion → extinction (noun).",
+        "affixes": ["ex-", "-ion"],
+        "forms": ["extinctions"]
+      }
+    ]
+  }
+]

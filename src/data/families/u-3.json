@@ -1,0 +1,937 @@
+[
+  {
+    "id": "reason",
+    "base": "reason",
+    "lists": ["oxford3000", "essential", "ielts", "everyday", "business"],
+    "topics": ["education", "society", "government"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "A reason is a cause or an explanation for something. To reason is to think in a logical way. Reasoning is the process of thinking that leads to a conclusion. Reasonable describes a person, price or idea that is fair and sensible. Reasonably means in a fair way, or \"fairly\". Unreasonable means not fair or not sensible.",
+    "root": {
+      "form": "ratio",
+      "origin": "Latin (through Old French raison)",
+      "meaning": "thinking, calculation, cause"
+    },
+    "usage": {
+      "basic": "The price of the flat was fair and not too high, so we bought it.",
+      "improved": "The price of the flat was reasonable, so we bought it.",
+      "target": "reasonable",
+      "why": "\"Reasonable\" says in one word that something is fair, sensible and not extreme. It works for prices, requests, people and explanations.",
+      "avoid": "Do not use \"reasonable\" as strong praise. \"The food was reasonable\" means it was only acceptable, not very good. For real praise say \"excellent\" or \"delicious\"."
+    },
+    "related": [
+      {
+        "word": "cause",
+        "note": "The thing that makes something happen. A cause produces a result; a reason explains a decision or a fact."
+      },
+      {
+        "word": "logic",
+        "note": "A careful way of thinking in which each idea follows from the one before. Good reasoning uses logic."
+      },
+      {
+        "word": "fair",
+        "note": "Treating people equally and honestly. A fair price and a reasonable price are close in meaning."
+      },
+      {
+        "word": "rational",
+        "note": "Based on clear thinking, not on feelings. More formal than reasonable."
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "season",
+        "note": "A part of the year such as winter or summer. Only the first letter is different."
+      },
+      {
+        "word": "resonate",
+        "note": "To produce a deep sound, or to feel meaningful to people. It is not connected with reason."
+      }
+    ],
+    "members": [
+      {
+        "word": "reason",
+        "pos": "noun",
+        "role": "base",
+        "def": "A cause or an explanation for something; also the power to think clearly.",
+        "bn": "কারণ; যুক্তি",
+        "ipa": "/ˈriːzn/",
+        "say": "REE-zun",
+        "ex": {
+          "everyday": "The reason for the delay was heavy rain.",
+          "professional": "Could you explain the reasons behind this decision?",
+          "speaking": "The main reason why I chose this career is that I enjoy solving problems.",
+          "writing": "There are several reasons why young people prefer to live in large cities."
+        },
+        "syn": ["cause", "explanation", "motive", "logic"],
+        "ant": ["result", "effect"],
+        "col": ["the reason for", "the main reason", "the reason why", "for this reason", "for some reason", "give a reason", "a good reason"],
+        "grammar": "Countable noun for a cause. Patterns: the reason FOR something; the reason WHY / THAT + clause; a reason TO do something. Uncountable when it means clear thinking: listen to reason.",
+        "mistakes": "Do not say \"the reason of the problem\" or \"The reason is because ...\". Say \"the reason for the problem\" and \"The reason is that ...\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "Reason FOR, cause OF: the reason for the fire, the cause of the fire.",
+        "formation": "Base noun, from Old French raison, from Latin ratio (thinking).",
+        "affixes": [],
+        "forms": ["reasons"]
+      },
+      {
+        "word": "reason",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To think about facts in a logical way and reach a decision; to talk to someone calmly so that they become sensible.",
+        "bn": "যুক্তি দিয়ে ভাবা; যুক্তি দিয়ে বোঝানো",
+        "ipa": "/ˈriːzn/",
+        "say": "REE-zun",
+        "ex": {
+          "everyday": "I tried to reason with my little brother, but he would not listen.",
+          "professional": "She reasoned that a lower price would attract more buyers.",
+          "speaking": "When my friends argue, I try to reason with both of them calmly.",
+          "writing": "Schools should teach children to reason carefully instead of accepting every claim they read online."
+        },
+        "syn": ["think", "conclude", "argue", "persuade"],
+        "ant": [],
+        "col": ["reason with someone", "reason that", "reason carefully", "reason logically", "ability to reason"],
+        "grammar": "Patterns: reason THAT + clause (decide by thinking); reason WITH someone (try to persuade calmly). Rather formal.",
+        "mistakes": "Do not say \"I reasoned him\". Say \"I reasoned with him\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "You reason WITH an angry person: you bring reasons, not shouting.",
+        "formation": "reason (noun) used as a verb, with no change in spelling.",
+        "affixes": [],
+        "forms": ["reasons", "reasoned", "reasoning"]
+      },
+      {
+        "word": "reasonable",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Fair and sensible; not too much and not too expensive.",
+        "bn": "যুক্তিসঙ্গত, ন্যায্য",
+        "ipa": "/ˈriːznəbl/",
+        "say": "REE-zun-uh-bul",
+        "ex": {
+          "everyday": "The hotel was clean and the price was reasonable.",
+          "professional": "We will reply within a reasonable time, usually two working days.",
+          "speaking": "My manager is a reasonable person, so I can talk to her when I have a problem.",
+          "writing": "It is reasonable to expect large companies to pay for the pollution they cause."
+        },
+        "syn": ["fair", "sensible", "moderate", "affordable"],
+        "ant": ["unreasonable", "excessive", "unfair"],
+        "col": ["reasonable price", "reasonable request", "reasonable explanation", "reasonable time", "a reasonable person", "it is reasonable to", "beyond reasonable doubt"],
+        "grammar": "Adjective. Patterns: it is reasonable TO do something; reasonable + noun. \"Be reasonable!\" asks someone to stop being difficult.",
+        "mistakes": "\"Reasonable\" does not mean \"having many reasons\". Also, do not say \"a reasonable food\" for tasty food; reasonable food is only acceptable.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "A reasonable price is one you can give a good REASON for.",
+        "formation": "reason (noun) + -able → reasonable (adjective).",
+        "affixes": ["-able"],
+        "forms": []
+      },
+      {
+        "word": "reasonably",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a fair and sensible way; also fairly, to an acceptable degree.",
+        "bn": "যুক্তিসঙ্গতভাবে; মোটামুটি",
+        "ipa": "/ˈriːznəbli/",
+        "say": "REE-zun-uh-blee",
+        "ex": {
+          "everyday": "The flats in this area are reasonably priced.",
+          "professional": "We are reasonably confident that the order will arrive on Friday.",
+          "speaking": "I can speak English reasonably well, but I want to sound more natural.",
+          "writing": "Citizens can reasonably expect their government to provide basic healthcare."
+        },
+        "syn": ["fairly", "quite", "sensibly", "moderately"],
+        "ant": ["unreasonably", "extremely"],
+        "col": ["reasonably priced", "reasonably well", "reasonably good", "reasonably confident", "reasonably expect", "behave reasonably"],
+        "grammar": "Adverb. Before an adjective or adverb it means \"fairly\" (reasonably good). With a verb it means \"in a sensible way\" (act reasonably).",
+        "mistakes": "Spelling: reasonable → reasonably (change -le to -ly). Not \"reasonablely\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "\"Reasonably priced\" is the phrase on every good restaurant review.",
+        "formation": "reasonable (adjective) → reasonably (adverb): -le changes to -ly.",
+        "affixes": ["-able", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "unreasonable",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not fair or sensible; asking for or expecting too much.",
+        "bn": "অযৌক্তিক, অন্যায্য",
+        "ipa": "/ʌnˈriːznəbl/",
+        "say": "un-REE-zun-uh-bul",
+        "ex": {
+          "everyday": "It is unreasonable to expect a child to sit still for three hours.",
+          "professional": "The client is making unreasonable demands about the deadline.",
+          "speaking": "I think my landlord is being unreasonable about the rent increase.",
+          "writing": "It would be unreasonable to blame teachers alone for falling standards in schools."
+        },
+        "syn": ["unfair", "excessive", "irrational"],
+        "ant": ["reasonable", "fair", "sensible"],
+        "col": ["unreasonable demands", "unreasonable behavior", "unreasonable expectations", "it is unreasonable to", "completely unreasonable", "not unreasonable"],
+        "grammar": "Adjective. Pattern: it is unreasonable TO do something. \"Not unreasonable\" is a polite way to say fairly reasonable.",
+        "mistakes": "The negative is \"unreasonable\", not \"irreasonable\" or \"inreasonable\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "An unreasonable boss wants a week's work finished in one day.",
+        "formation": "un- (not) + reasonable (adjective) → unreasonable.",
+        "affixes": ["un-", "-able"],
+        "forms": []
+      },
+      {
+        "word": "reasoning",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The process of thinking about something in a logical way; the ideas that lead to a decision.",
+        "bn": "যুক্তি-বিচার, যুক্তিধারা",
+        "ipa": "/ˈriːzənɪŋ/",
+        "say": "REE-zuh-ning",
+        "ex": {
+          "everyday": "I could not follow his reasoning at all.",
+          "professional": "Please explain the reasoning behind this budget cut.",
+          "speaking": "I enjoy puzzles because they improve my logical reasoning.",
+          "writing": "The reasoning behind the policy is that higher prices will discourage smoking."
+        },
+        "syn": ["logic", "thinking", "argument"],
+        "ant": [],
+        "col": ["the reasoning behind", "logical reasoning", "line of reasoning", "follow someone's reasoning", "reasoning skills", "scientific reasoning"],
+        "grammar": "Uncountable noun. Pattern: the reasoning BEHIND a decision. Here \"reasoning\" is a noun, not the -ing form of the verb.",
+        "mistakes": "Do not say \"a reasoning\" or \"reasonings\". Say \"his reasoning\" or \"a line of reasoning\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "A reason is one cause; reasoning is the whole chain of thinking.",
+        "formation": "reason (verb) + -ing → reasoning (noun).",
+        "affixes": ["-ing"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "regular",
+    "base": "regular",
+    "lists": ["oxford3000", "essential", "ielts", "everyday", "healthcare"],
+    "topics": ["healthcare", "employment", "education"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Regular describes something that happens again and again with the same time between, or something normal and usual. Regularly tells you that an action is done often and at fixed times. Regularity is the quality of happening in this steady way. Irregular is the opposite: not even, not at fixed times, or not following the usual rule.",
+    "root": {
+      "form": "regula",
+      "origin": "Latin",
+      "meaning": "a rule, a straight stick"
+    },
+    "usage": {
+      "basic": "People should do exercise many times every week to stay healthy.",
+      "improved": "People should exercise regularly to stay healthy.",
+      "target": "regularly",
+      "why": "\"Regularly\" means often and at steady times. It replaces the loose phrase \"many times every week\" with one clear adverb.",
+      "avoid": "Do not use \"regular\" when you mean \"ordinary\" in British-style formal writing; \"a regular person\" is informal American English. In an essay, write \"an ordinary person\" or \"the average person\"."
+    },
+    "related": [
+      {
+        "word": "frequent",
+        "note": "Happening often. Frequent visits are many; regular visits come at fixed times, such as every Monday."
+      },
+      {
+        "word": "routine",
+        "note": "The usual order in which you do things every day."
+      },
+      {
+        "word": "regulate",
+        "note": "To control something with rules. It comes from the same Latin root (regula, a rule), but it is a separate family."
+      },
+      {
+        "word": "steady",
+        "note": "Not changing; continuing at the same level: a steady income."
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "regulator",
+        "note": "A person or organization that controls an industry. It belongs to the \"regulate\" family."
+      },
+      {
+        "word": "regal",
+        "note": "Like a king or queen. Similar first letters, different meaning."
+      }
+    ],
+    "members": [
+      {
+        "word": "regular",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Happening or doing something often, with the same time between each event; also normal or usual.",
+        "bn": "নিয়মিত; স্বাভাবিক",
+        "ipa": "/ˈreɡjələr/",
+        "say": "REG-yuh-ler",
+        "ex": {
+          "everyday": "He is a regular customer at this tea stall.",
+          "professional": "We hold regular meetings to check the progress of each project.",
+          "speaking": "I try to keep regular hours, so I go to bed at eleven every night.",
+          "writing": "Regular exercise reduces the risk of heart disease and improves mental health."
+        },
+        "syn": ["frequent", "steady", "routine", "usual"],
+        "ant": ["irregular", "occasional", "rare"],
+        "col": ["regular exercise", "regular basis", "regular customer", "regular meetings", "regular hours", "regular intervals", "regular income"],
+        "grammar": "Adjective, mostly before a noun. Very useful phrase: on a regular basis (= regularly). In grammar, a regular verb follows the normal -ed rule.",
+        "mistakes": "Do not say \"I go to the gym regular\". Say \"I go to the gym regularly\" or \"on a regular basis\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "Regular comes from \"rule\": it follows a rule, like a bus that comes every 15 minutes.",
+        "formation": "Base adjective, from Latin regula (a rule).",
+        "affixes": ["-ar"],
+        "forms": []
+      },
+      {
+        "word": "regularly",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "Often, and at fixed or steady times.",
+        "bn": "নিয়মিতভাবে",
+        "ipa": "/ˈreɡjələrli/",
+        "say": "REG-yuh-ler-lee",
+        "ex": {
+          "everyday": "You should visit the dentist regularly.",
+          "professional": "All files are regularly backed up to a secure server.",
+          "speaking": "I regularly read news articles in English to build my vocabulary.",
+          "writing": "Children who read regularly tend to perform better in every school subject."
+        },
+        "syn": ["frequently", "often", "routinely"],
+        "ant": ["rarely", "occasionally", "irregularly"],
+        "col": ["exercise regularly", "meet regularly", "regularly updated", "regularly check", "regularly attend", "regularly used"],
+        "grammar": "Adverb of frequency. Before the main verb (I regularly check) or at the end of the clause (I check it regularly).",
+        "mistakes": "Pronounce all four syllables: REG-yuh-ler-lee. Do not shorten it to \"reg-you-ly\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Doctors' favorite advice: eat well, sleep well, exercise REGULARLY.",
+        "formation": "regular (adjective) + -ly → regularly (adverb).",
+        "affixes": ["-ly"],
+        "forms": []
+      },
+      {
+        "word": "irregular",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not happening at fixed times; not even in shape; not following the usual rule.",
+        "bn": "অনিয়মিত",
+        "ipa": "/ɪˈreɡjələr/",
+        "say": "ih-REG-yuh-ler",
+        "ex": {
+          "everyday": "The buses here are irregular, so I often walk.",
+          "professional": "Drivers on irregular shifts are more likely to make mistakes.",
+          "speaking": "My working hours are quite irregular, which makes it hard to plan my studies.",
+          "writing": "Workers with irregular incomes find it difficult to save money or obtain bank loans."
+        },
+        "syn": ["uneven", "unsteady", "erratic"],
+        "ant": ["regular", "steady", "even"],
+        "col": ["irregular hours", "irregular heartbeat", "irregular verbs", "irregular income", "irregular shape", "irregular intervals"],
+        "grammar": "Adjective, before a noun or after be. In grammar, irregular verbs (go, went, gone) do not follow the -ed rule.",
+        "mistakes": "The negative is \"irregular\" with double r, not \"unregular\" or \"inregular\". Before r, in- becomes ir-.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "ir- before r: irregular, irresponsible, irrelevant. Always double r.",
+        "formation": "ir- (not) + regular (adjective) → irregular.",
+        "affixes": ["ir-"],
+        "forms": []
+      },
+      {
+        "word": "regularity",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The fact of happening again and again in a steady way.",
+        "bn": "নিয়মিততা, নিয়মিত ঘটার ধারা",
+        "ipa": "/ˌreɡjuˈlærəti/",
+        "say": "reg-yuh-LAIR-uh-tee",
+        "ex": {
+          "everyday": "The power goes off with annoying regularity in our area.",
+          "professional": "Customers value the regularity of our weekly deliveries.",
+          "speaking": "Floods happen with alarming regularity in the region where I grew up.",
+          "writing": "Extreme weather events now occur with a regularity that scientists did not predict."
+        },
+        "syn": ["steadiness", "consistency", "frequency"],
+        "ant": ["irregularity"],
+        "col": ["with regularity", "with increasing regularity", "with alarming regularity", "the regularity of"],
+        "grammar": "Uncountable noun. Most common in the pattern: with + adjective + regularity (with surprising regularity). Opposite: irregularity, which is often countable (irregularities in the accounts).",
+        "mistakes": "Do not use it as a general word for \"routine\". Say \"my daily routine\", not \"my daily regularity\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "regular + -ity; the stress jumps to LAIR, just like popular → popularity.",
+        "formation": "regular (adjective) + -ity → regularity (noun).",
+        "affixes": ["-ity"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "sad",
+    "base": "sad",
+    "lists": ["oxford3000", "essential", "everyday"],
+    "topics": ["society", "healthcare"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Sad describes a person who feels unhappy, or a thing that makes people unhappy. Sadly describes how someone acts, or shows that the speaker thinks a fact is unfortunate. Sadness is the feeling itself. To sadden is to make someone feel sad.",
+    "root": {
+      "form": "sæd",
+      "origin": "Old English",
+      "meaning": "full, having had enough; later heavy, serious, unhappy"
+    },
+    "usage": {
+      "basic": "It is bad and makes me unhappy that many old people in cities live alone.",
+      "improved": "Sadly, many old people in cities live alone.",
+      "target": "Sadly",
+      "why": "One adverb at the start of the sentence shows the speaker's feeling about the whole fact. This is a neat, natural way to add your attitude in speaking and writing.",
+      "avoid": "Do not use \"sad\" for serious loss in formal writing or messages of sympathy; it can sound too light. Say \"deeply saddened\", \"heartbroken\" or \"a tragic event\". In essays, \"regrettable\" or \"unfortunate\" is often better than \"sad\"."
+    },
+    "related": [
+      {
+        "word": "unhappy",
+        "note": "Not happy. Very close to sad, and also used for not being satisfied: unhappy with the service."
+      },
+      {
+        "word": "upset",
+        "note": "Sad and a little angry or worried because of something that happened."
+      },
+      {
+        "word": "depressed",
+        "note": "Very sad for a long time, often as a medical condition. Much stronger than sad."
+      },
+      {
+        "word": "unfortunately",
+        "note": "Used to introduce bad news. More neutral and formal than sadly."
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "said",
+        "note": "The past form of say. It sounds like \"sed\", not like sad."
+      },
+      {
+        "word": "saddle",
+        "note": "A seat for riding a horse or a bicycle. It is not connected with sadden."
+      }
+    ],
+    "members": [
+      {
+        "word": "sad",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Feeling unhappy, or making people feel unhappy.",
+        "bn": "দুঃখিত, মন খারাপ; দুঃখজনক",
+        "ipa": "/sæd/",
+        "say": "SAD",
+        "ex": {
+          "everyday": "I felt sad when my best friend moved to another city.",
+          "professional": "It is a sad day for the company, as our founder is retiring.",
+          "speaking": "I was really sad to leave my hometown, but I had to move for work.",
+          "writing": "It is a sad fact that millions of children still have no access to primary education."
+        },
+        "syn": ["unhappy", "upset", "sorrowful", "miserable"],
+        "ant": ["happy", "cheerful", "glad"],
+        "col": ["feel sad", "sad news", "sad story", "sad to hear", "a sad fact", "sad about", "look sad"],
+        "grammar": "Adjective. Patterns: sad ABOUT something; sad TO hear / see / leave; sad THAT + clause. Comparative: sadder, saddest (double d).",
+        "mistakes": "Do not say \"I am sad for the news\". Say \"I am sad about the news\" or \"I was sad to hear the news\". Spelling: sadder, not \"sader\".",
+        "cefr": "A1",
+        "freq": "high",
+        "memory": "Short word, short vowel, double d: sad → sadder → saddest → sadden.",
+        "formation": "Base adjective from Old English.",
+        "affixes": [],
+        "forms": ["sadder", "saddest"]
+      },
+      {
+        "word": "sadly",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In an unhappy way; also used to say that a fact is unfortunate.",
+        "bn": "দুঃখের সঙ্গে; দুঃখজনকভাবে",
+        "ipa": "/ˈsædli/",
+        "say": "SAD-lee",
+        "ex": {
+          "everyday": "She smiled sadly and waved goodbye.",
+          "professional": "Sadly, we have to close the branch at the end of the year.",
+          "speaking": "Sadly, I do not have much time for my hobbies these days.",
+          "writing": "Sadly, many traditional languages are disappearing as young people move to cities."
+        },
+        "syn": ["unfortunately", "unhappily", "regrettably"],
+        "ant": ["happily", "fortunately", "luckily"],
+        "col": ["sadly, ...", "smile sadly", "sadly missed", "sadly lacking", "sadly mistaken", "say sadly"],
+        "grammar": "Adverb. As a comment on the whole sentence it comes first, followed by a comma: Sadly, ... As an adverb of manner it follows the verb: shook her head sadly.",
+        "mistakes": "Put a comma after \"Sadly\" when it begins a sentence. Without it, the reader may connect it to the wrong word.",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Sadly at the start = \"I am sorry to say this, but ...\".",
+        "formation": "sad (adjective) + -ly → sadly (adverb).",
+        "affixes": ["-ly"],
+        "forms": []
+      },
+      {
+        "word": "sadness",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The feeling of being unhappy.",
+        "bn": "দুঃখ, বিষণ্ণতা",
+        "ipa": "/ˈsædnəs/",
+        "say": "SAD-nus",
+        "ex": {
+          "everyday": "There was sadness in her voice when she spoke about her mother.",
+          "professional": "It is with great sadness that we announce the death of our colleague.",
+          "speaking": "I felt a deep sadness when I visited my old school and found it closed.",
+          "writing": "Long periods of sadness in teenagers should be taken seriously by parents and teachers."
+        },
+        "syn": ["sorrow", "unhappiness", "grief"],
+        "ant": ["happiness", "joy"],
+        "col": ["deep sadness", "great sadness", "a sense of sadness", "with sadness", "feel sadness", "tinged with sadness"],
+        "grammar": "Uncountable noun. Formal pattern: It is with great sadness THAT ... (used for announcing bad news).",
+        "mistakes": "Do not say \"I have sadness\". Say \"I feel sad\" in normal speech; use \"sadness\" for describing the feeling as a thing.",
+        "cefr": "B1",
+        "freq": "medium",
+        "memory": "sad + -ness: happy → happiness, sad → sadness. Opposite pair.",
+        "formation": "sad (adjective) + -ness → sadness (noun).",
+        "affixes": ["-ness"],
+        "forms": []
+      },
+      {
+        "word": "sadden",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To make someone feel sad.",
+        "bn": "দুঃখ দেওয়া, মন খারাপ করে দেওয়া",
+        "ipa": "/ˈsædn/",
+        "say": "SAD-un",
+        "ex": {
+          "everyday": "It saddens me to see so much food thrown away.",
+          "professional": "We were deeply saddened by the news of his death.",
+          "speaking": "It really saddens me that many young people in my town cannot find work.",
+          "writing": "Many citizens were saddened by the destruction of the historic building."
+        },
+        "syn": ["upset", "distress", "grieve"],
+        "ant": ["cheer up", "delight", "please"],
+        "col": ["deeply saddened", "saddened by", "saddened to hear", "it saddens me that", "it saddens me to see"],
+        "grammar": "Transitive and rather formal. Two main patterns: It saddens me TO see / THAT ...; be saddened BY something / TO hear something.",
+        "mistakes": "Do not say \"I saddened\" to mean \"I became sad\". Say \"I was saddened by the news\" or \"I felt sad\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "-en means \"make\": shorten = make short, sadden = make sad.",
+        "formation": "sad (adjective) + -en → sadden (verb). The d is doubled.",
+        "affixes": ["-en"],
+        "forms": ["saddens", "saddened", "saddening"]
+      }
+    ]
+  },
+  {
+    "id": "safe",
+    "base": "safe",
+    "lists": ["oxford3000", "essential", "ielts", "everyday", "healthcare"],
+    "topics": ["crime", "transportation", "healthcare", "urbanization"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Safe describes a person who is not in danger, or a thing that will not cause harm. Safely describes doing something without harm or danger. Safety is the state of being safe. Unsafe is the opposite: dangerous or likely to cause harm.",
+    "root": {
+      "form": "salvus",
+      "origin": "Latin (through Old French sauf)",
+      "meaning": "unhurt, healthy, whole"
+    },
+    "usage": {
+      "basic": "Many factories in poor countries are dangerous places for the people who work in them.",
+      "improved": "Many factories in poor countries have unsafe working conditions.",
+      "target": "unsafe",
+      "why": "\"Unsafe working conditions\" is the standard phrase in reports and news. It points at the conditions, which someone is responsible for fixing, instead of just calling the place dangerous.",
+      "avoid": "Do not use \"safe\" as a verb. \"Please safe my file\" is wrong; the verb is \"save\". Also do not say \"safety\" as an adjective after be: \"This road is safety\" should be \"This road is safe\"."
+    },
+    "related": [
+      {
+        "word": "save",
+        "note": "The verb: to rescue someone from danger, or to keep money or a file. Safe is the adjective. They come from the same root but are different words."
+      },
+      {
+        "word": "secure",
+        "note": "Protected so that nothing bad can get in or happen: a secure building, a secure job. More formal than safe."
+      },
+      {
+        "word": "dangerous",
+        "note": "The common opposite of safe: likely to hurt someone."
+      },
+      {
+        "word": "protect",
+        "note": "To keep someone or something safe from harm."
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "save",
+        "note": "Verb (rescue, keep). \"Save\" ends in a v sound; \"safe\" ends in an f sound. Do not mix the spellings."
+      },
+      {
+        "word": "sale",
+        "note": "The act of selling something. One letter different, no connection in meaning."
+      }
+    ],
+    "members": [
+      {
+        "word": "safe",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Not in danger; not likely to cause harm.",
+        "bn": "নিরাপদ",
+        "ipa": "/seɪf/",
+        "say": "SAYF",
+        "ex": {
+          "everyday": "Is it safe to walk here at night?",
+          "professional": "Keep your password in a safe place and never share it.",
+          "speaking": "I feel safe in my neighborhood because everyone knows each other.",
+          "writing": "Every government has a duty to provide safe drinking water for its citizens."
+        },
+        "syn": ["secure", "protected", "harmless"],
+        "ant": ["dangerous", "unsafe", "risky"],
+        "col": ["safe place", "safe to drink", "feel safe", "keep someone safe", "safe from", "safe and sound", "it is safe to say"],
+        "grammar": "Adjective. Patterns: safe FROM danger; safe TO do something; safe FOR children. Comparative: safer, safest. As a noun, a safe is a strong metal box for money.",
+        "mistakes": "Do not write \"safe\" for the verb: \"Save your work\", not \"Safe your work\". Do not say \"safe of danger\"; say \"safe from danger\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "saFe ends with F like \"Free From danger\". saVe is the Verb.",
+        "formation": "Base adjective, from Old French sauf, from Latin salvus (unhurt).",
+        "affixes": [],
+        "forms": ["safer", "safest"]
+      },
+      {
+        "word": "safely",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "Without being hurt or causing harm; without danger.",
+        "bn": "নিরাপদে",
+        "ipa": "/ˈseɪfli/",
+        "say": "SAYF-lee",
+        "ex": {
+          "everyday": "Message me when you get home safely.",
+          "professional": "All chemicals must be stored safely in locked cupboards.",
+          "speaking": "I always tell my younger brother to drive safely, especially in the rain.",
+          "writing": "Cities need separate cycle lanes so that people can travel safely without cars."
+        },
+        "syn": ["securely", "without harm", "carefully"],
+        "ant": ["dangerously", "unsafely"],
+        "col": ["arrive safely", "drive safely", "safely stored", "land safely", "return safely", "can safely say"],
+        "grammar": "Adverb of manner. Usually after the verb or object (arrived safely). \"We can safely say / assume\" means we can say it without risk of being wrong.",
+        "mistakes": "Do not say \"Drive safe\" in formal English or \"arrive safety\". Say \"Drive safely\" and \"arrive safely\". Keep the e: safely, not \"safly\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Every road sign says it: DRIVE SAFELY. Verb + safely.",
+        "formation": "safe (adjective) + -ly → safely (adverb).",
+        "affixes": ["-ly"],
+        "forms": []
+      },
+      {
+        "word": "safety",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The state of being safe and protected from danger or harm.",
+        "bn": "নিরাপত্তা",
+        "ipa": "/ˈseɪfti/",
+        "say": "SAYF-tee",
+        "ex": {
+          "everyday": "Always wear a helmet for your own safety.",
+          "professional": "All new staff must complete health and safety training.",
+          "speaking": "Road safety is a big concern in my city because many drivers ignore the rules.",
+          "writing": "Stricter laws are needed to improve the safety of workers in the construction industry."
+        },
+        "syn": ["security", "protection"],
+        "ant": ["danger", "risk"],
+        "col": ["road safety", "health and safety", "safety measures", "safety rules", "for your own safety", "public safety", "food safety", "safety standards"],
+        "grammar": "Uncountable noun. Very often used before another noun: safety rules, safety equipment, safety belt. Pattern: the safety OF someone or something.",
+        "mistakes": "Safety is a noun, not an adjective. Do not say \"This area is safety\". Say \"This area is safe\". Also: safety is from accidents; security is from crime or attack.",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "safe + ty = safety. \"Safety first\" is written on almost every building site.",
+        "formation": "safe (adjective) + -ty → safety (noun).",
+        "affixes": ["-ty"],
+        "forms": []
+      },
+      {
+        "word": "unsafe",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Dangerous; likely to cause harm or to be harmed.",
+        "bn": "অনিরাপদ, বিপজ্জনক",
+        "ipa": "/ʌnˈseɪf/",
+        "say": "un-SAYF",
+        "ex": {
+          "everyday": "The old bridge is unsafe, so please use the new one.",
+          "professional": "Inspectors closed the factory because of unsafe working conditions.",
+          "speaking": "Some women in my city feel unsafe when they travel alone at night.",
+          "writing": "Millions of people still fall ill every year because they drink unsafe water."
+        },
+        "syn": ["dangerous", "hazardous", "risky"],
+        "ant": ["safe", "secure"],
+        "col": ["unsafe conditions", "unsafe water", "unsafe building", "feel unsafe", "unsafe to", "declared unsafe"],
+        "grammar": "Adjective. Patterns: unsafe TO do something; unsafe FOR someone. More official in tone than \"dangerous\"; common in reports and warnings.",
+        "mistakes": "The negative is \"unsafe\", not \"insafe\" or \"dissafe\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "un- + safe. Official reports say \"unsafe\"; ordinary speech says \"dangerous\".",
+        "formation": "un- (not) + safe (adjective) → unsafe.",
+        "affixes": ["un-"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "sense",
+    "base": "sense",
+    "lists": ["oxford3000", "essential", "ielts", "everyday", "healthcare"],
+    "topics": ["society", "healthcare", "education", "science"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "A sense is a feeling, an understanding, or one of the five powers of the body (sight, hearing, smell, taste, touch). To sense is to feel that something is true without being told. Sensible describes a person or choice that shows good judgment. Sensitive describes a person or thing that reacts quickly or is easily hurt, and sensitivity is that quality. Insensitive means not caring about other people's feelings. Senseless means without purpose or meaning. Nonsense is words or ideas that are silly or not true.",
+    "root": {
+      "form": "sensus / sentire",
+      "origin": "Latin",
+      "meaning": "feeling; to feel, to notice"
+    },
+    "usage": {
+      "basic": "She gets hurt very easily when people say bad things about her work.",
+      "improved": "She is very sensitive to criticism of her work.",
+      "target": "sensitive",
+      "why": "\"Sensitive to criticism\" is the exact, natural phrase for a person who is easily hurt by negative comments. It turns a long clause into a short adjective pattern.",
+      "avoid": "Do not use \"sensible\" when you mean \"sensitive\". Sensible = having good judgment (a sensible decision). Sensitive = easily hurt or quick to react (sensitive skin). \"She cried because she is very sensible\" is wrong."
+    },
+    "related": [
+      {
+        "word": "feeling",
+        "note": "Something you feel in your body or mind. A sense of something is a more general, less sharp feeling."
+      },
+      {
+        "word": "meaning",
+        "note": "What a word or sentence expresses. \"In this sense\" = with this meaning."
+      },
+      {
+        "word": "wise",
+        "note": "Having good judgment from experience. Stronger and more serious than sensible."
+      },
+      {
+        "word": "emotional",
+        "note": "Showing strong feelings. A sensitive person may be emotional, but sensitive can also be positive: aware of others' feelings."
+      }
+    ],
+    "lookalikes": [
+      {
+        "word": "since",
+        "note": "From a time in the past until now, or because. It sounds a little like sense but has a different vowel."
+      },
+      {
+        "word": "sensor",
+        "note": "A device that notices heat, light or movement. Related in origin, but a technical word outside this family."
+      },
+      {
+        "word": "sentence",
+        "note": "A group of words, or a punishment given by a court. Do not shorten it to sense."
+      }
+    ],
+    "members": [
+      {
+        "word": "sense",
+        "pos": "noun",
+        "role": "base",
+        "def": "A feeling or understanding about something; good judgment; one of the five powers of the body such as sight or smell; a meaning.",
+        "bn": "অনুভূতি, বোধ; ইন্দ্রিয়; অর্থ",
+        "ipa": "/sens/",
+        "say": "SENS",
+        "ex": {
+          "everyday": "This sentence does not make sense to me.",
+          "professional": "It makes sense to test the product before we order a thousand units.",
+          "speaking": "My father has a great sense of humor, so our dinners are always fun.",
+          "writing": "Volunteering gives young people a sense of responsibility toward their community."
+        },
+        "syn": ["feeling", "awareness", "judgment", "meaning"],
+        "ant": ["nonsense"],
+        "col": ["make sense", "a sense of humor", "common sense", "a sense of responsibility", "in a sense", "sense of smell", "a sense of belonging"],
+        "grammar": "Countable for the five senses, a feeling or a meaning (a sense OF purpose; in this sense). Uncountable for good judgment (common sense; have the sense TO do something). Key verb: MAKE sense.",
+        "mistakes": "Do not say \"It has no sense\" or \"It does not have sense\". Say \"It does not make sense\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "Things MAKE sense, like things make noise. Never \"have sense\" for an idea.",
+        "formation": "Base noun, from Latin sensus (feeling).",
+        "affixes": [],
+        "forms": ["senses"]
+      },
+      {
+        "word": "sense",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To feel or know that something is true without being told or seeing it clearly.",
+        "bn": "টের পাওয়া, আঁচ করা",
+        "ipa": "/sens/",
+        "say": "SENS",
+        "ex": {
+          "everyday": "I sensed that something was wrong as soon as I walked in.",
+          "professional": "A good salesperson senses what the customer really needs.",
+          "speaking": "My mother always senses when I am worried, even on the phone.",
+          "writing": "Children quickly sense tension between their parents, even when nothing is said."
+        },
+        "syn": ["feel", "detect", "notice", "perceive"],
+        "ant": [],
+        "col": ["sense that", "sense danger", "sense something is wrong", "sense tension", "sense an opportunity"],
+        "grammar": "Transitive verb: sense + noun, or sense + (that) clause. Often used with can / could: I could sense her fear.",
+        "mistakes": "No preposition after the verb. Do not say \"I sensed about the danger\". Say \"I sensed the danger\" or \"I sensed that we were in danger\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Animals sense an earthquake before it comes: they feel it without being told.",
+        "formation": "sense (noun) used as a verb, with no change in spelling.",
+        "affixes": [],
+        "forms": ["senses", "sensed", "sensing"]
+      },
+      {
+        "word": "sensible",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Showing good judgment; practical and reasonable.",
+        "bn": "বিচক্ষণ, বুদ্ধিমানের মতো",
+        "ipa": "/ˈsensəbl/",
+        "say": "SEN-suh-bul",
+        "ex": {
+          "everyday": "It was sensible of you to bring an umbrella.",
+          "professional": "Saving part of the profit is the sensible thing to do this year.",
+          "speaking": "I think the most sensible decision I ever made was to learn computer skills early.",
+          "writing": "A sensible approach would be to reduce car use gradually rather than ban it overnight."
+        },
+        "syn": ["wise", "practical", "reasonable", "prudent"],
+        "ant": ["foolish", "silly", "unwise"],
+        "col": ["sensible decision", "sensible advice", "sensible approach", "sensible person", "sensible shoes", "it is sensible to"],
+        "grammar": "Adjective. Patterns: it is sensible TO do something; it was sensible OF you TO do it. Adverb: sensibly (dress sensibly).",
+        "mistakes": "Sensible is not sensitive. \"I have sensible skin\" is wrong; say \"I have sensitive skin\". Sensible = wise; sensitive = easily affected.",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "A sensiBLE person is aBLE to choose well. A sensiTIVE person feels things easily, like sensiTIVE skin.",
+        "formation": "sense (noun) + -ible → sensible (adjective). The final e is dropped.",
+        "affixes": ["-ible"],
+        "forms": []
+      },
+      {
+        "word": "sensitive",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Easily hurt, upset or affected; quick to notice other people's feelings; needing careful treatment.",
+        "bn": "সংবেদনশীল, স্পর্শকাতর",
+        "ipa": "/ˈsensətɪv/",
+        "say": "SEN-suh-tiv",
+        "ex": {
+          "everyday": "This cream is good for sensitive skin.",
+          "professional": "Please do not send sensitive information by ordinary email.",
+          "speaking": "I am quite sensitive to noise, so I cannot study in a busy cafe.",
+          "writing": "Teachers must be sensitive to the needs of students from different backgrounds."
+        },
+        "syn": ["delicate", "emotional", "responsive", "understanding"],
+        "ant": ["insensitive", "tough", "thick-skinned"],
+        "col": ["sensitive to", "sensitive about", "sensitive skin", "sensitive issue", "sensitive information", "highly sensitive", "sensitive topic"],
+        "grammar": "Adjective. Patterns: sensitive TO something (light, criticism, others' needs); sensitive ABOUT a personal subject (sensitive about his weight). A sensitive issue must be handled carefully.",
+        "mistakes": "Do not say \"sensitive for cold\". Say \"sensitive to cold\". And do not write \"sensible\" when you mean easily hurt.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Sensitive teeth feel every cold drink; a sensitive person feels every hard word.",
+        "formation": "sense → sensit- + -ive → sensitive (adjective).",
+        "affixes": ["-ive"],
+        "forms": []
+      },
+      {
+        "word": "sensitivity",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The quality of reacting quickly or strongly to something; understanding of other people's feelings.",
+        "bn": "সংবেদনশীলতা",
+        "ipa": "/ˌsensəˈtɪvəti/",
+        "say": "sen-suh-TIV-uh-tee",
+        "ex": {
+          "everyday": "My eyes have a sensitivity to bright light.",
+          "professional": "The matter must be handled with great sensitivity.",
+          "speaking": "Living abroad taught me cultural sensitivity, because I had to respect very different customs.",
+          "writing": "Doctors need both technical skill and sensitivity when they give patients bad news."
+        },
+        "syn": ["responsiveness", "delicacy", "understanding", "tact"],
+        "ant": ["insensitivity"],
+        "col": ["sensitivity to", "cultural sensitivity", "with sensitivity", "show sensitivity", "great sensitivity", "skin sensitivity"],
+        "grammar": "Usually uncountable. Pattern: sensitivity TO something. The plural (sensitivities) means people's feelings that may be hurt: respect local sensitivities.",
+        "mistakes": "Do not write \"sensitiveness\" or \"sensibility\" for this meaning. The normal noun from sensitive is \"sensitivity\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "sensitive → sensitivity: drop the e, add -ity, like active → activity.",
+        "formation": "sensitive (adjective) + -ity → sensitivity (noun). The final e is dropped.",
+        "affixes": ["-ive", "-ity"],
+        "forms": ["sensitivities"]
+      },
+      {
+        "word": "insensitive",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not noticing or caring about other people's feelings; not reacting to something.",
+        "bn": "অসংবেদনশীল, অন্যের অনুভূতির প্রতি উদাসীন",
+        "ipa": "/ɪnˈsensətɪv/",
+        "say": "in-SEN-suh-tiv",
+        "ex": {
+          "everyday": "It was insensitive to laugh when she fell.",
+          "professional": "The advertisement was removed after customers called it insensitive.",
+          "speaking": "I think it is insensitive to ask people how much they earn.",
+          "writing": "Officials who are insensitive to the problems of the poor quickly lose public trust."
+        },
+        "syn": ["thoughtless", "uncaring", "tactless"],
+        "ant": ["sensitive", "considerate", "thoughtful"],
+        "col": ["insensitive to", "insensitive remark", "insensitive comment", "culturally insensitive", "completely insensitive"],
+        "grammar": "Adjective. Pattern: insensitive TO someone's feelings or needs. It is insensitive (OF someone) TO do something.",
+        "mistakes": "The negative is \"insensitive\", not \"unsensitive\". Do not confuse it with \"senseless\" (without purpose).",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "in- (not) + sensitive: a person with no feeling for other people's feelings.",
+        "formation": "in- (not) + sensitive (adjective) → insensitive.",
+        "affixes": ["in-", "-ive"],
+        "forms": []
+      },
+      {
+        "word": "senseless",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Having no purpose or meaning; done for no good reason.",
+        "bn": "অর্থহীন, কাণ্ডজ্ঞানহীন",
+        "ipa": "/ˈsensləs/",
+        "say": "SENS-lus",
+        "ex": {
+          "everyday": "It is senseless to argue about something so small.",
+          "professional": "Sending the same form to three offices is a senseless waste of time.",
+          "speaking": "I find it senseless to buy a new phone every year when the old one works well.",
+          "writing": "Communities across the country were shocked by the senseless violence of the attack."
+        },
+        "syn": ["pointless", "meaningless", "foolish"],
+        "ant": ["sensible", "meaningful"],
+        "col": ["senseless violence", "senseless killing", "senseless waste", "senseless act", "it is senseless to"],
+        "grammar": "Adjective. Often before nouns for violence or waste. Pattern: it is senseless TO do something. It can also mean unconscious (beaten senseless).",
+        "mistakes": "Senseless does not mean \"not sensitive\". A person who ignores your feelings is insensitive; a crime with no reason is senseless.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "sense + -less (without): an act without sense, with no reason behind it.",
+        "formation": "sense (noun) + -less → senseless (adjective).",
+        "affixes": ["-less"],
+        "forms": []
+      },
+      {
+        "word": "nonsense",
+        "pos": "noun",
+        "role": "negative",
+        "def": "Words or ideas that are silly, not true or have no meaning; silly behavior.",
+        "bn": "বাজে কথা, আজেবাজে কথা",
+        "ipa": "/ˈnɑːnsens/",
+        "say": "NON-sens",
+        "ex": {
+          "everyday": "Stop talking nonsense and finish your dinner.",
+          "professional": "The rumor about job cuts is complete nonsense.",
+          "speaking": "People say you need money to be happy, but I think that is nonsense.",
+          "writing": "The claim that technology always improves education is nonsense unless teachers are trained to use it."
+        },
+        "syn": ["rubbish", "foolishness", "absurdity"],
+        "ant": ["sense", "truth"],
+        "col": ["talk nonsense", "complete nonsense", "utter nonsense", "absolute nonsense", "a load of nonsense", "make a nonsense of"],
+        "grammar": "Uncountable noun: no \"a\" and no plural in normal use. Verb: TALK nonsense. It is direct and can sound rude; soften it in polite situations.",
+        "mistakes": "Do not say \"a nonsense\" or \"nonsenses\", and do not use it as an adjective (\"a nonsense person\"). Say \"That is nonsense\" or \"a silly person\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "non- (not) + sense: something that makes no sense at all.",
+        "formation": "non- (not) + sense (noun) → nonsense.",
+        "affixes": ["non-"],
+        "forms": []
+      }
+    ]
+  }
+]

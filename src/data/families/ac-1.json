@@ -1,0 +1,523 @@
+[
+  {
+    "id": "absorb",
+    "base": "absorb",
+    "lists": ["science", "ielts", "oxford3000"],
+    "topics": ["science", "environment"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Absorb is the action of taking something in. Absorption is the process. Absorbent describes a material that takes in liquid easily. Absorbing describes something so interesting that it takes all your attention.",
+    "root": { "form": "ab- + sorbere", "origin": "Latin", "meaning": "to suck in, to swallow up" },
+    "usage": {
+      "basic": "Plants take in water through their roots.",
+      "improved": "Plants absorb water through their roots.",
+      "target": "absorb",
+      "why": "\"Absorb\" is the exact word for taking something in slowly until it becomes part of you. It works for liquids, heat, light, costs and even information.",
+      "avoid": "Do not use \"absorb\" for a person eating or drinking. \"I absorbed a cup of tea\" is wrong — say \"I drank a cup of tea\"."
+    },
+    "related": [
+      { "word": "soak up", "note": "An informal phrasal verb with the same meaning: \"The sponge soaked up the water.\" Use absorb in formal writing." },
+      { "word": "take in", "note": "A simple, general phrase. \"Absorb\" is more exact and more academic." }
+    ],
+    "lookalikes": [
+      { "word": "absurd", "note": "Means completely silly or unreasonable. It starts with the same letters but has no connection with absorb." }
+    ],
+    "members": [
+      {
+        "word": "absorb",
+        "pos": "verb",
+        "role": "base",
+        "def": "To take in a liquid, gas, heat or information slowly, so that it becomes part of something.",
+        "bn": "শোষণ করা; শুষে নেওয়া",
+        "ipa": "/əbˈzɔːrb/",
+        "say": "ub-ZORB",
+        "ex": {
+          "everyday": "This towel absorbs water very quickly.",
+          "professional": "The company absorbed the extra shipping costs instead of raising its prices.",
+          "speaking": "I absorb new information much better when I study early in the morning.",
+          "writing": "Forests absorb large amounts of carbon dioxide, so protecting them helps to slow climate change."
+        },
+        "syn": ["soak up", "take in"],
+        "ant": ["release", "give off"],
+        "col": ["absorb water", "absorb heat", "absorb information", "absorb the cost", "absorb carbon dioxide", "be absorbed in a book"],
+        "grammar": "Transitive verb: absorb + noun. Passive is common: \"The medicine is absorbed into the blood.\" The pattern \"be absorbed in something\" means to be very interested in it.",
+        "mistakes": "Do not say \"absorb to the skin\". Say \"absorbed INTO the skin\" or \"absorbed BY the skin\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Picture a sponge: it ABSORBs all the water on the table.",
+        "formation": "Latin ab- (away) + sorbere (to suck in) → absorb.",
+        "affixes": ["ab-"],
+        "forms": ["absorbs", "absorbed", "absorbing"]
+      },
+      {
+        "word": "absorption",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The process of taking in a liquid, gas, heat or other thing.",
+        "bn": "শোষণ",
+        "ipa": "/əbˈzɔːrpʃən/",
+        "say": "ub-ZORP-shun",
+        "ex": {
+          "everyday": "Vitamin C helps the absorption of iron from food.",
+          "professional": "The report studies the absorption of new graduates into the job market.",
+          "speaking": "I read that drinking tea with meals can reduce the absorption of iron, so I try to avoid it.",
+          "writing": "The absorption of heat by the oceans is one reason why sea levels are rising."
+        },
+        "syn": ["intake", "uptake"],
+        "ant": ["release", "emission"],
+        "col": ["absorption of water", "heat absorption", "absorption rate", "absorption into the blood", "improve absorption"],
+        "grammar": "Uncountable noun. Pattern: the absorption OF something (INTO / BY something).",
+        "mistakes": "Spelling: the b of absorb changes to p. Write \"absorption\", not \"absorbtion\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "absorB → absorPtion: the B becomes a P before -tion, just like describe → description.",
+        "formation": "absorb (verb) + -tion → absorption (noun). The b changes to p.",
+        "affixes": ["ab-", "-tion"],
+        "forms": []
+      },
+      {
+        "word": "absorbent",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Able to take in liquid easily.",
+        "bn": "শোষণক্ষম; যা সহজে তরল শুষে নেয়",
+        "ipa": "/əbˈzɔːrbənt/",
+        "say": "ub-ZOR-bunt",
+        "ex": {
+          "everyday": "We need more absorbent paper towels for the kitchen.",
+          "professional": "The factory produces absorbent materials for hospitals.",
+          "speaking": "When I go to the gym, I always take a small absorbent towel with me.",
+          "writing": "Highly absorbent materials are used to clean up oil spills and protect sea life."
+        },
+        "syn": ["spongy", "porous"],
+        "ant": ["waterproof"],
+        "col": ["absorbent paper", "absorbent material", "absorbent cotton", "highly absorbent", "absorbent towel"],
+        "grammar": "Adjective. Used before a noun (absorbent cloth) or after be (This cloth is very absorbent). Used for materials, not for people.",
+        "mistakes": "Do not use \"absorbent\" for a person who learns fast. Say \"She learns quickly\", not \"She is absorbent\". Spelling ends in -ent, not -ant.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "Absorbent cotton and absorbent paper: things that drink up liquid.",
+        "formation": "absorb (verb) + -ent (adjective ending) → absorbent.",
+        "affixes": ["ab-", "-ent"],
+        "forms": []
+      },
+      {
+        "word": "absorbing",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "So interesting that it holds all your attention.",
+        "bn": "মন ডুবিয়ে রাখে এমন; অত্যন্ত আকর্ষণীয়",
+        "ipa": "/əbˈzɔːrbɪŋ/",
+        "say": "ub-ZOR-bing",
+        "ex": {
+          "everyday": "The movie was so absorbing that I forgot to check my phone.",
+          "professional": "She gave an absorbing presentation about the history of the company.",
+          "speaking": "I find puzzles really absorbing, so I can spend hours on them.",
+          "writing": "When lessons are absorbing, students are far more likely to remember what they learn."
+        },
+        "syn": ["fascinating", "gripping", "engaging"],
+        "ant": ["boring", "dull"],
+        "col": ["an absorbing book", "an absorbing story", "an absorbing hobby", "find something absorbing", "totally absorbing"],
+        "grammar": "Adjective made from the -ing form. It describes the THING that is interesting. The person is \"absorbed IN\" it: \"I was absorbed in an absorbing novel.\"",
+        "mistakes": "Do not say \"I am absorbing in the book\". Say \"I am absorbed in the book\" (person) and \"The book is absorbing\" (thing).",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "An absorbing story absorbs YOU, the way a sponge absorbs water.",
+        "formation": "absorb (verb) + -ing → absorbing (adjective). The same spelling is also the -ing form of the verb.",
+        "affixes": ["ab-", "-ing"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "atom",
+    "base": "atom",
+    "lists": ["science", "ielts"],
+    "topics": ["science"],
+    "level": "B2",
+    "priority": 3,
+    "relation": "An atom is the thing: the smallest piece of a chemical element. Atomic describes anything connected with atoms or with the energy inside them.",
+    "root": { "form": "a- + tomos", "origin": "Greek", "meaning": "that cannot be cut" },
+    "usage": {
+      "basic": "Everything around us is made of extremely small pieces.",
+      "improved": "Everything around us is made of atoms.",
+      "target": "atoms",
+      "why": "\"Atoms\" is the exact scientific name for these pieces. One word shows that you know the correct term.",
+      "avoid": "Do not use \"atom\" for any small bit in daily talk. \"An atom of dust\" sounds strange — say \"a speck of dust\". For power stations, \"nuclear energy\" is now more common than \"atomic energy\"."
+    },
+    "related": [
+      { "word": "molecule", "note": "Two or more atoms joined together. A water molecule has two hydrogen atoms and one oxygen atom." },
+      { "word": "particle", "note": "A very small piece of anything. More general than atom: dust particles, particles of sand." },
+      { "word": "nuclear", "note": "Connected with the center (nucleus) of an atom. \"Nuclear power\" and \"nuclear weapons\" are the usual modern phrases." }
+    ],
+    "members": [
+      {
+        "word": "atom",
+        "pos": "noun",
+        "role": "base",
+        "def": "The smallest piece of a chemical element that still is that element.",
+        "bn": "পরমাণু",
+        "ipa": "/ˈætəm/",
+        "say": "AT-um",
+        "ex": {
+          "everyday": "My son learned at school that everything is made of atoms.",
+          "professional": "The lab has a machine that can show single atoms on a screen.",
+          "speaking": "I remember being amazed in science class when I learned how small an atom is.",
+          "writing": "Understanding how atoms join together has allowed scientists to create new medicines and materials."
+        },
+        "syn": [],
+        "ant": [],
+        "col": ["a hydrogen atom", "carbon atoms", "split the atom", "atoms and molecules", "a single atom"],
+        "grammar": "Countable noun: an atom, two atoms. Pattern: an atom OF oxygen, or an oxygen atom.",
+        "mistakes": "Do not confuse atom with molecule. A molecule is a group of atoms. Say \"an atom\", not \"a atom\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A-TOM = \"not cut\" in Greek. People once believed an atom was too small to cut.",
+        "formation": "Greek a- (not) + tomos (cut) → atom, something that cannot be cut.",
+        "affixes": [],
+        "forms": ["atoms"]
+      },
+      {
+        "word": "atomic",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with atoms or with the energy that comes from splitting them.",
+        "bn": "পারমাণবিক",
+        "ipa": "/əˈtɑːmɪk/",
+        "say": "uh-TOM-ik",
+        "ex": {
+          "everyday": "We watched a documentary about the first atomic bomb.",
+          "professional": "The atomic clock in the laboratory loses less than one second in a million years.",
+          "speaking": "I found atomic structure quite difficult when I studied chemistry at school.",
+          "writing": "Some people argue that atomic energy is cleaner than coal, while others worry about its safety."
+        },
+        "syn": ["nuclear"],
+        "ant": [],
+        "col": ["atomic bomb", "atomic energy", "atomic structure", "atomic number", "atomic clock"],
+        "grammar": "Adjective. Almost always used before a noun: atomic energy, atomic weapons. It is not used with \"very\".",
+        "mistakes": "The stress moves: AT-um (atom) but uh-TOM-ik (atomic). Do not say \"AT-um-ik\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Add -ic and the stress jumps forward: AT-om → a-TOM-ic, like HERO → he-RO-ic.",
+        "formation": "atom (noun) + -ic (adjective ending) → atomic.",
+        "affixes": ["-ic"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "cell",
+    "base": "cell",
+    "lists": ["science", "healthcare", "oxford3000"],
+    "topics": ["science", "healthcare"],
+    "level": "B1",
+    "priority": 2,
+    "relation": "A cell is the thing: the smallest living unit of a plant or animal, or a small locked room. Cellular describes things made of cells or connected with them, and also mobile phone networks.",
+    "root": { "form": "cella", "origin": "Latin", "meaning": "a small room" },
+    "usage": {
+      "basic": "The human body is made of trillions of tiny living parts.",
+      "improved": "The human body is made of trillions of tiny cells.",
+      "target": "cells",
+      "why": "\"Cells\" is the correct scientific word. It is shorter and shows exactly which \"tiny living parts\" you mean.",
+      "avoid": "Do not use \"cell\" for an ordinary room. A cell is a small locked room in a prison or police station, so calling a hotel room or bedroom \"a cell\" sounds like a complaint or a joke."
+    },
+    "related": [
+      { "word": "tissue", "note": "A group of similar cells that work together, such as muscle tissue." },
+      { "word": "organ", "note": "A part of the body with a special job, such as the heart. Cells make tissues, and tissues make organs." }
+    ],
+    "lookalikes": [
+      { "word": "sell", "note": "A verb meaning to give something for money. It sounds exactly the same as cell but the spelling and meaning are different." },
+      { "word": "cellar", "note": "A room under a house, used for storing things. It comes from the same Latin root, but it is a separate word." }
+    ],
+    "members": [
+      {
+        "word": "cell",
+        "pos": "noun",
+        "role": "base",
+        "def": "The smallest living part of a plant or animal; also a small locked room in a prison.",
+        "bn": "কোষ; (কারাগারের) ছোট কক্ষ",
+        "ipa": "/sel/",
+        "say": "SEL",
+        "ex": {
+          "everyday": "The man spent the night in a police cell.",
+          "professional": "The lab is testing how cancer cells react to the new drug.",
+          "speaking": "I recently read that our skin cells are replaced every few weeks, which I found fascinating.",
+          "writing": "Research on stem cells may allow doctors to repair damaged organs in the future."
+        },
+        "syn": [],
+        "ant": [],
+        "col": ["blood cells", "cancer cells", "brain cells", "stem cells", "a prison cell", "a cell phone"],
+        "grammar": "Countable noun. Often has a noun before it that shows the type: skin cells, nerve cells. In American English a mobile phone is a \"cell phone\". A box in a spreadsheet is also a cell.",
+        "mistakes": "Do not write \"sell\" for \"cell\". \"Blood sells\" is wrong — write \"blood cells\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Latin \"cella\" meant a small room. A living cell is a tiny room of life; a prison cell is a tiny locked room.",
+        "formation": "From Latin cella (small room). Scientists chose the word because cells under a microscope looked like tiny rooms.",
+        "affixes": [],
+        "forms": ["cells"]
+      },
+      {
+        "word": "cellular",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with the cells of living things; also describing a phone system that works by radio signals.",
+        "bn": "কোষীয়; কোষ-সংক্রান্ত; সেলুলার (মোবাইল নেটওয়ার্ক-সংক্রান্ত)",
+        "ipa": "/ˈseljələr/",
+        "say": "SEL-yuh-lur",
+        "ex": {
+          "everyday": "My cellular data ran out before the end of the month.",
+          "professional": "The company plans to extend its cellular network to rural areas.",
+          "speaking": "Where I live, the cellular signal is quite weak, so calls often drop.",
+          "writing": "Aging causes damage at the cellular level, which explains why older people recover more slowly."
+        },
+        "syn": ["mobile"],
+        "ant": [],
+        "col": ["cellular network", "cellular data", "at the cellular level", "cellular structure", "cellular phone"],
+        "grammar": "Adjective. Used only before a noun: cellular data, cellular biology. It has no comparative form.",
+        "mistakes": "Do not say \"a cellular\" for a phone. Say \"a cell phone\" (American) or \"a mobile phone\" (British).",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "A cellular network cuts the country into small areas called cells, each with its own tower.",
+        "formation": "cell (noun) + -ular (adjective ending) → cellular.",
+        "affixes": ["-ular"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "explode",
+    "base": "explode",
+    "lists": ["science", "ielts", "oxford3000"],
+    "topics": ["science", "crime"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Explode is the action. An explosion is the event. Explosive describes something that can explode, or a situation that grows very fast or could suddenly become violent.",
+    "root": { "form": "ex- + plaudere", "origin": "Latin", "meaning": "to drive out with loud noise (ex- = out, plaudere = to clap)" },
+    "usage": {
+      "basic": "The gas tank got too hot and broke apart with a loud bang.",
+      "improved": "The gas tank got too hot and exploded.",
+      "target": "exploded",
+      "why": "\"Exploded\" already includes the ideas of sudden force and loud noise. One word replaces a long description.",
+      "avoid": "Do not use \"explode\" for things that simply break or open. A balloon or a tire \"bursts\" and a glass \"breaks\". Explode needs real force, fire or a bomb, or a very sudden increase."
+    },
+    "related": [
+      { "word": "burst", "note": "To break open suddenly because of pressure inside: a balloon, a pipe, a tire. Smaller and less violent than explode." },
+      { "word": "erupt", "note": "Used for volcanoes, and for violence or anger that starts suddenly." },
+      { "word": "blast", "note": "A noun for an explosion or a strong rush of air: \"a bomb blast\". Common in news reports." }
+    ],
+    "lookalikes": [
+      { "word": "explore", "note": "To travel around a place or look at a subject to learn about it. Only one letter is different, but the meaning has no connection." },
+      { "word": "exploit", "note": "To use something or someone for your own advantage, often unfairly." }
+    ],
+    "members": [
+      {
+        "word": "explode",
+        "pos": "verb",
+        "role": "base",
+        "def": "To break apart suddenly with a loud noise and great force; also to grow very quickly.",
+        "bn": "বিস্ফোরিত হওয়া; বিস্ফোরণ ঘটানো",
+        "ipa": "/ɪkˈsploʊd/",
+        "say": "ik-SPLOHD",
+        "ex": {
+          "everyday": "The fireworks exploded high above the river.",
+          "professional": "Online sales exploded after the company launched its mobile app.",
+          "speaking": "In my city, the population has exploded over the last twenty years.",
+          "writing": "The use of social media has exploded in the last decade, changing the way people communicate."
+        },
+        "syn": ["blow up", "burst", "go off"],
+        "ant": [],
+        "col": ["a bomb explodes", "explode with anger", "explode into laughter", "the population exploded", "explode a myth"],
+        "grammar": "Usually intransitive: \"The bomb exploded.\" Transitive use is possible: \"They exploded the bomb safely.\" For feelings: explode WITH anger, explode INTO laughter.",
+        "mistakes": "Do not say \"The bomb was exploded\" when it happened by itself. Say \"The bomb exploded.\" Do not confuse explode with explore.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "EX = out. When something EXplodes, everything inside flies OUT.",
+        "formation": "Latin ex- (out) + plaudere (to clap) → explode. The modern meaning developed later.",
+        "affixes": ["ex-"],
+        "forms": ["explodes", "exploded", "exploding"]
+      },
+      {
+        "word": "explosion",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The sudden, loud breaking apart of something such as a bomb; also a sudden large increase.",
+        "bn": "বিস্ফোরণ",
+        "ipa": "/ɪkˈsploʊʒən/",
+        "say": "ik-SPLOH-zhun",
+        "ex": {
+          "everyday": "We heard a loud explosion from the building site.",
+          "professional": "The engineers are investigating the cause of the explosion at the plant.",
+          "speaking": "My hometown has seen an explosion of new cafés in the last few years.",
+          "writing": "The population explosion in large cities has put great pressure on housing and transport."
+        },
+        "syn": ["blast", "bang"],
+        "ant": [],
+        "col": ["a loud explosion", "a gas explosion", "population explosion", "cause an explosion", "an explosion of interest"],
+        "grammar": "Countable noun. Pattern: an explosion OF something (an explosion of anger, an explosion in the number of users).",
+        "mistakes": "The verb ends in -de but the noun has -sion: explode → explosion, not \"explodion\" or \"explotion\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "explo-DE → explo-SION, the same change as decide → decision.",
+        "formation": "explode (verb) → explos- + -ion → explosion (noun). The d changes to s.",
+        "affixes": ["ex-", "-ion"],
+        "forms": ["explosions"]
+      },
+      {
+        "word": "explosive",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Able to explode easily; also growing very fast, or likely to cause sudden anger or violence.",
+        "bn": "বিস্ফোরক; বিস্ফোরণোন্মুখ",
+        "ipa": "/ɪkˈsploʊsɪv/",
+        "say": "ik-SPLOH-siv",
+        "ex": {
+          "everyday": "Keep the gas cylinder away from the stove because it is highly explosive.",
+          "professional": "The start-up has enjoyed explosive growth since last year.",
+          "speaking": "I try to stay calm, but my older brother has quite an explosive temper.",
+          "writing": "The explosive growth of online shopping has forced many traditional stores to close."
+        },
+        "syn": ["volatile", "unstable", "rapid"],
+        "ant": ["stable", "calm"],
+        "col": ["explosive growth", "explosive device", "explosive temper", "highly explosive", "an explosive situation"],
+        "grammar": "Adjective. Also used as a noun for a substance that can explode, usually plural: \"The police found explosives in the car.\"",
+        "mistakes": "Do not say \"explosion growth\". The adjective is needed before the noun: \"explosive growth\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Business reports love \"explosive growth\": growth as fast as an explosion.",
+        "formation": "explode (verb) → explos- + -ive (adjective ending) → explosive.",
+        "affixes": ["ex-", "-ive"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "freeze",
+    "base": "freeze",
+    "lists": ["everyday", "science", "oxford3000"],
+    "topics": ["science", "environment"],
+    "level": "B1",
+    "priority": 2,
+    "relation": "Freeze is the action. Frozen describes something that has already turned to ice or is kept very cold. Freezing describes weather or a place that is extremely cold. A freezer is the machine that keeps food frozen.",
+    "usage": {
+      "basic": "The lake becomes ice every winter.",
+      "improved": "The lake freezes every winter.",
+      "target": "freezes",
+      "why": "\"Freezes\" is the exact verb for water turning into ice. It is shorter and sounds more natural than \"becomes ice\".",
+      "avoid": "Do not use \"freeze\" when you only mean to make something cool. You \"chill\" a drink in the fridge. If you freeze it, it becomes hard ice."
+    },
+    "related": [
+      { "word": "melt", "note": "The opposite process: ice melts and becomes water." },
+      { "word": "chill", "note": "To make something cold but not frozen: chill the juice before serving." },
+      { "word": "fridge", "note": "A refrigerator keeps food cool. A freezer keeps food frozen. They are different machines or different parts of one machine." }
+    ],
+    "lookalikes": [
+      { "word": "breeze", "note": "A light, gentle wind. It rhymes with freeze but is not related." }
+    ],
+    "members": [
+      {
+        "word": "freeze",
+        "pos": "verb",
+        "role": "base",
+        "def": "To turn into ice because of cold; to make food very cold to keep it; also to stop moving suddenly.",
+        "bn": "জমে যাওয়া; জমিয়ে বরফ করা; থমকে যাওয়া",
+        "ipa": "/friːz/",
+        "say": "FREEZ",
+        "ex": {
+          "everyday": "Water freezes at zero degrees Celsius.",
+          "professional": "The company decided to freeze salaries until sales improve.",
+          "speaking": "When I had to speak in front of the whole class, I completely froze.",
+          "writing": "Some economists argue that governments should freeze rents to keep housing affordable."
+        },
+        "syn": ["ice over", "solidify"],
+        "ant": ["melt", "thaw"],
+        "col": ["freeze food", "freeze to death", "freeze prices", "freeze a bank account", "freeze with fear", "the screen froze"],
+        "grammar": "Irregular verb: freeze – froze – frozen. Used with or without an object: \"The river froze\" / \"We froze the fish.\" Also a noun: a pay freeze.",
+        "mistakes": "Do not say \"freezed\". The past is \"froze\" and the past participle is \"frozen\": \"The pipes have frozen.\"",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "freeze – froze – frozen follows the same pattern as speak – spoke – spoken.",
+        "formation": "An old English verb. The vowel changes in the past forms: freeze → froze → frozen.",
+        "affixes": [],
+        "forms": ["freezes", "froze", "frozen", "freezing"]
+      },
+      {
+        "word": "frozen",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Turned into ice, or kept at a very low temperature so that it stays fresh.",
+        "bn": "জমাট বাঁধা; হিমায়িত",
+        "ipa": "/ˈfroʊzən/",
+        "say": "FROH-zun",
+        "ex": {
+          "everyday": "We bought a bag of frozen peas for dinner.",
+          "professional": "The supermarket chain imports frozen fish from Norway.",
+          "speaking": "On busy days I just heat up some frozen food instead of cooking.",
+          "writing": "Many families now rely on frozen meals because they have little time to cook."
+        },
+        "syn": ["icy", "iced"],
+        "ant": ["fresh", "melted"],
+        "col": ["frozen food", "frozen vegetables", "a frozen lake", "frozen assets", "frozen with fear"],
+        "grammar": "Adjective, and also the past participle of freeze. Before a noun (frozen fish) or after be (The lake is frozen). Informally, \"My hands are frozen\" means they are very cold.",
+        "mistakes": "Do not say \"freezed food\" or \"freezing food\" for food from the freezer. Say \"frozen food\". The weather is \"freezing\", not \"frozen\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "FROZEN = the result. The work of freezing is finished and the thing is now hard as ice.",
+        "formation": "Past participle of freeze (freeze → froze → frozen), used as an adjective.",
+        "affixes": ["-en"],
+        "forms": []
+      },
+      {
+        "word": "freezing",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Extremely cold.",
+        "bn": "হাড়-কাঁপানো ঠান্ডা; প্রচণ্ড ঠান্ডা",
+        "ipa": "/ˈfriːzɪŋ/",
+        "say": "FREE-zing",
+        "ex": {
+          "everyday": "Close the window, please. It's freezing in here.",
+          "professional": "The workers had to repair the power lines in freezing conditions.",
+          "speaking": "I visited Darjeeling in January and it was absolutely freezing.",
+          "writing": "Homeless people are at serious risk during freezing weather, so cities must provide shelters."
+        },
+        "syn": ["icy", "bitterly cold"],
+        "ant": ["boiling", "hot"],
+        "col": ["freezing cold", "freezing weather", "freezing temperatures", "absolutely freezing", "below freezing"],
+        "grammar": "A strong adjective, so use \"absolutely freezing\", not \"very freezing\". \"I'm freezing\" means I feel very cold. As a noun, \"freezing\" means 0°C: five degrees below freezing.",
+        "mistakes": "Do not say \"very freezing\". Say \"absolutely freezing\" or \"freezing cold\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "FreezING = the cold is happenING to you now. FrozEN = it is already done.",
+        "formation": "freeze (verb) + -ing → freezing (adjective). The final e is dropped.",
+        "affixes": ["-ing"],
+        "forms": []
+      },
+      {
+        "word": "freezer",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A machine, or a part of a refrigerator, that keeps food frozen.",
+        "bn": "ফ্রিজার; ডিপ ফ্রিজ (খাবার জমিয়ে রাখার যন্ত্র)",
+        "ipa": "/ˈfriːzər/",
+        "say": "FREE-zur",
+        "ex": {
+          "everyday": "Put the ice cream back in the freezer before it melts.",
+          "professional": "The restaurant bought a larger freezer to store meat safely.",
+          "speaking": "I always keep some bread in the freezer in case I run out.",
+          "writing": "Household machines such as freezers have reduced food waste by allowing people to store food for months."
+        },
+        "syn": ["deep freeze"],
+        "ant": [],
+        "col": ["in the freezer", "a chest freezer", "freezer bag", "fridge-freezer", "freezer compartment"],
+        "grammar": "Countable noun. Use the preposition IN: \"The fish is in the freezer.\"",
+        "mistakes": "Do not call it a \"deep fridge\". The English word is \"freezer\" (or \"deep freezer\"). A fridge only keeps food cool.",
+        "cefr": "B1",
+        "freq": "medium",
+        "memory": "-er makes a machine that does the job: heater, cooler, freezer.",
+        "formation": "freeze (verb) + -er (a machine that does something) → freezer. The final e is dropped.",
+        "affixes": ["-er"],
+        "forms": ["freezers"]
+      }
+    ]
+  }
+]

@@ -1,0 +1,985 @@
+[
+ {
+  "id": "drop",
+  "base": "drop",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "education",
+   "economy"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Drop is the action: to let something fall, or to fall or become lower. A drop (noun) is a fall in an amount, or a very small round bit of liquid. A droplet is a very small drop of liquid. A dropout is a person who leaves school or college before finishing the course.",
+  "root": {
+   "form": "dropa",
+   "origin": "Old English",
+   "meaning": "a drop of liquid"
+  },
+  "usage": {
+   "basic": "The number of visitors went down a lot after the bridge closed.",
+   "improved": "The number of visitors dropped sharply after the bridge closed.",
+   "target": "dropped",
+   "why": "\"Dropped\" shows a clear, quick fall, and it joins naturally with adverbs such as sharply, slightly and suddenly. It is a useful verb for describing changes in numbers.",
+   "avoid": "Drop suggests a fairly quick fall. For a slow change over many years, \"decline\" or \"decrease gradually\" fits better. In formal writing, also avoid casual phrases such as \"drop me a line\" and \"drop by\"; write \"contact me\" and \"visit\"."
+  },
+  "related": [
+   {
+    "word": "fall",
+    "note": "Very close in meaning, for both objects and numbers. Drop often sounds a little more sudden."
+   },
+   {
+    "word": "decline",
+    "note": "A more formal word for becoming smaller or weaker, often slowly: a decline in the birth rate."
+   },
+   {
+    "word": "spill",
+    "note": "To let liquid fall out of its container by accident: I spilled tea on my shirt."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "droop",
+    "note": "To bend or hang down weakly: the flowers drooped in the heat. Two o's and a long vowel (DROOP); nothing actually falls."
+   }
+  ],
+  "members": [
+   {
+    "word": "drop",
+    "pos": "verb",
+    "role": "base",
+    "def": "To let something fall, often by accident; also to fall, or to become lower in amount or level.",
+    "bn": "ফেলে দেওয়া; পড়ে যাওয়া; কমে যাওয়া",
+    "ipa": "/drɑːp/",
+    "say": "DRAHP",
+    "ex": {
+     "everyday": "Be careful not to drop that plate; it belonged to my mother.",
+     "professional": "Sales dropped by a tenth after the price increase.",
+     "speaking": "I dropped my phone in the street last week, and now the screen is cracked.",
+     "writing": "When public transport is cheap and reliable, the number of cars on the road drops."
+    },
+    "syn": [
+     "fall",
+     "decrease",
+     "let go of"
+    ],
+    "ant": [
+     "rise",
+     "lift",
+     "pick up"
+    ],
+    "col": [
+     "drop sharply",
+     "prices drop",
+     "drop by ten percent",
+     "drop to zero",
+     "drop a hint",
+     "drop someone off"
+    ],
+    "grammar": "Transitive (drop a glass) or intransitive (prices dropped). Double the p: dropped, dropping. For numbers: drop by + amount, drop to + new level, drop from … to …. Phrasal verbs: drop off (take someone somewhere by car and leave them there), drop out (leave a course before the end), drop by / drop in (make a short visit).",
+    "mistakes": "With numbers, by and to mean different things: \"The price dropped by 5 dollars\" gives the size of the change; \"The price dropped to 5 dollars\" gives the new price. Do not mix them up.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "A drop of rain drops from the sky: the noun and the verb are the same word, and both go down.",
+    "formation": "Base word. From Old English dropa (a drop of liquid); the verb first meant to fall in drops.",
+    "affixes": [],
+    "forms": [
+     "drops",
+     "dropped",
+     "dropping"
+    ]
+   },
+   {
+    "word": "drop",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A fall in an amount, level or number; also a very small round bit of liquid.",
+    "bn": "হ্রাস; পতন; ফোঁটা",
+    "ipa": "/drɑːp/",
+    "say": "DRAHP",
+    "ex": {
+     "everyday": "There was not a drop of milk left in the fridge.",
+     "professional": "The report shows a sharp drop in complaints since the new system began.",
+     "speaking": "I felt a few drops of rain, so I ran back for my umbrella.",
+     "writing": "A drop in the cost of solar panels has brought clean energy within reach of many more households."
+    },
+    "syn": [
+     "fall",
+     "decrease",
+     "decline"
+    ],
+    "ant": [
+     "rise",
+     "increase"
+    ],
+    "col": [
+     "a sharp drop",
+     "a drop in prices",
+     "a drop in temperature",
+     "a drop of water",
+     "a drop of rain",
+     "eye drops"
+    ],
+    "grammar": "Countable noun. A drop in + the thing that falls (a drop in sales); a drop of + amount (a drop of 10 percent) or + liquid (a drop of oil). Common adjectives: a sharp / sudden / slight / steady drop. The plural \"drops\" also means liquid medicine: eye drops.",
+    "mistakes": "Use in for the thing that goes down and of for the size of the fall: \"a drop in prices\" and \"a drop of 10 percent\", not \"a drop of prices\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "\"A drop in the ocean\" is an amount too small to matter: one tiny drop of water in all that sea.",
+    "formation": "drop (verb) and drop (noun) share one spelling. The noun names the fall itself (a drop in prices) or the small bit of liquid that falls (a drop of rain).",
+    "affixes": [],
+    "forms": [
+     "drops"
+    ]
+   },
+   {
+    "word": "droplet",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A very small drop of liquid.",
+    "bn": "অতি ক্ষুদ্র ফোঁটা; জলকণা",
+    "ipa": "/ˈdrɑːplət/",
+    "say": "DRAHP-lut",
+    "ex": {
+     "everyday": "Droplets of water ran down the outside of the cold glass.",
+     "professional": "The machine sprays the paint as fine droplets to give an even coat.",
+     "speaking": "I love early mornings in winter, when tiny droplets of dew shine on the grass.",
+     "writing": "Clouds are made of very small water droplets that are light enough to stay in the air."
+    },
+    "syn": [
+     "drop",
+     "bead"
+    ],
+    "ant": [],
+    "col": [
+     "water droplets",
+     "tiny droplets",
+     "fine droplets",
+     "droplets of water",
+     "droplets of sweat"
+    ],
+    "grammar": "Countable noun, usually plural: droplets of + liquid (droplets of rain) or noun + droplets (water droplets, oil droplets).",
+    "mistakes": "A droplet is only liquid and only very small. For a fall in numbers use drop, not droplet: \"a small drop in sales\", not \"a droplet in sales\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-let means small: a booklet is a small book, a piglet is a small pig, and a droplet is a small drop.",
+    "formation": "drop (noun) + -let (small) → droplet (noun, a very small drop).",
+    "affixes": [
+     "-let"
+    ],
+    "forms": [
+     "droplets"
+    ]
+   },
+   {
+    "word": "dropout",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who leaves school, college or a course before finishing it.",
+    "bn": "ঝরে পড়া শিক্ষার্থী; মাঝপথে পড়াশোনা ছেড়ে দেওয়া ব্যক্তি",
+    "ipa": "/ˈdrɑːpaʊt/",
+    "say": "DRAHP-owt",
+    "ex": {
+     "everyday": "My cousin was a college dropout, but he later went back and finished his degree.",
+     "professional": "The school hired two counselors to reduce the dropout rate.",
+     "speaking": "In my village there were many dropouts, because children had to work on the farms.",
+     "writing": "Free school meals are one practical way to lower the dropout rate among children from poor families."
+    },
+    "syn": [],
+    "ant": [
+     "graduate"
+    ],
+    "col": [
+     "a high school dropout",
+     "a college dropout",
+     "the dropout rate",
+     "reduce the dropout rate",
+     "school dropouts"
+    ],
+    "grammar": "Countable noun, written as one word. It is often used before another noun: the dropout rate, the dropout problem. The verb is two words: drop out (of school). The noun can sound negative about the person, so formal writing often prefers \"students who leave school early\".",
+    "mistakes": "Write the noun as one word and the verb as two: \"She is a dropout\" but \"She dropped out\". The verb takes \"of\": \"He dropped out of college\", not \"He dropout from college\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A dropout has dropped out: the two words of the phrasal verb, drop + out, join to make the noun.",
+    "formation": "drop (verb) + out → dropout (noun), from the phrasal verb \"drop out\": a person who drops out of school.",
+    "affixes": [],
+    "forms": [
+     "dropouts"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dress",
+  "base": "dress",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday"
+  ],
+  "topics": [
+   "culture",
+   "society"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "A dress is a piece of clothing for a woman or girl that covers the body and part of the legs. To dress is to put clothes on yourself or on another person. Dressed is the adjective: wearing clothes, or wearing a certain kind of clothes (well dressed). To undress is the opposite action: to take clothes off.",
+  "root": {
+   "form": "dresser",
+   "origin": "Old French",
+   "meaning": "to arrange, to prepare, to set straight"
+  },
+  "usage": {
+   "basic": "Everyone at the wedding was wearing very nice clothes.",
+   "improved": "Everyone at the wedding was beautifully dressed.",
+   "target": "dressed",
+   "why": "\"Dressed\" with an adverb (well, beautifully, smartly, casually) describes how a person's clothes look in a short, natural way.",
+   "avoid": "In everyday speech \"get dressed\" is the natural phrase; \"I dress myself\" suggests a small child or a patient who has just become able to do it alone. Do not use \"dress up\" for ordinary clothes either: it means to wear special or formal clothes, or a costume."
+  },
+  "related": [
+   {
+    "word": "wear",
+    "note": "To have clothes on your body. You wear clothes; you dress a person: she wore a green scarf."
+   },
+   {
+    "word": "clothes",
+    "note": "The general word for the things people wear. A dress is only one kind of clothes."
+   },
+   {
+    "word": "outfit",
+    "note": "A set of clothes worn together, often for a special occasion: a new outfit for the party."
+   }
+  ],
+  "members": [
+   {
+    "word": "dress",
+    "pos": "noun",
+    "role": "base",
+    "def": "A piece of clothing for a woman or girl that covers the top of the body and hangs down over the legs.",
+    "bn": "পোশাক; জামা; ফ্রক",
+    "ipa": "/drɛs/",
+    "say": "DRES",
+    "ex": {
+     "everyday": "She wore a blue dress to her cousin's wedding.",
+     "professional": "The store sells dresses for both daily wear and special events.",
+     "speaking": "I bought a simple cotton dress last summer, and I wear it almost every week.",
+     "writing": "In many cultures, traditional dress is worn at festivals as a sign of shared identity."
+    },
+    "syn": [
+     "gown",
+     "frock"
+    ],
+    "ant": [],
+    "col": [
+     "wear a dress",
+     "a wedding dress",
+     "a summer dress",
+     "a cotton dress",
+     "traditional dress",
+     "dress code"
+    ],
+    "grammar": "Countable for the piece of clothing: a dress, two dresses. Uncountable in a few formal phrases that mean a style of clothing for men or women: traditional dress, formal dress, national dress. A dress code is a set of rules about what to wear.",
+    "mistakes": "A dress is one special kind of clothing, not clothing in general. Do not say \"He wore a nice dress to the office\" about a man's shirt and pants, or \"school dress\" for what students wear; say \"clothes\", \"an outfit\" or \"school uniform\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "Picture a wedding dress: one piece, from the shoulders down. That one-piece picture is what \"a dress\" means.",
+    "formation": "Base word of the family. The noun comes from the verb dress, which came into English from Old French dresser (to arrange, to prepare).",
+    "affixes": [],
+    "forms": [
+     "dresses"
+    ]
+   },
+   {
+    "word": "dress",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To put clothes on yourself or on someone else; also to wear a certain kind of clothes.",
+    "bn": "পোশাক পরা; পোশাক পরানো",
+    "ipa": "/drɛs/",
+    "say": "DRES",
+    "ex": {
+     "everyday": "It takes me ten minutes to shower and dress in the morning.",
+     "professional": "Staff are asked to dress formally when clients visit the office.",
+     "speaking": "I usually dress casually, in jeans and a T-shirt, unless I have a meeting.",
+     "writing": "Some schools argue that students behave better when they all dress in the same uniform."
+    },
+    "syn": [
+     "clothe",
+     "get dressed"
+    ],
+    "ant": [
+     "undress"
+    ],
+    "col": [
+     "dress casually",
+     "dress formally",
+     "dress well",
+     "dress up",
+     "dress a child",
+     "dress for the weather"
+    ],
+    "grammar": "Intransitive (I dressed quickly) or transitive with a person as the object (dress the baby). Dress + adverb gives the style: dress well, dress casually. Dress in + clothes or a color: she dresses in black. Dress up = wear special or formal clothes. In daily speech \"get dressed\" is more common than \"dress\". Other uses: dress a wound (clean and cover it) and dress a salad (add a sauce; the sauce is called dressing).",
+    "mistakes": "The object of dress is a person, never the clothes. Say \"She wore a red sari\" or \"She put on a red sari\", not \"She dressed a red sari\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "You dress a person, and the person wears the clothes. Dress the baby; the baby wears a hat.",
+    "formation": "dress (verb) and dress (noun) share one spelling. The verb is the older word: to dress first meant to arrange or prepare, and later to put clothes on.",
+    "affixes": [],
+    "forms": [
+     "dresses",
+     "dressed",
+     "dressing"
+    ]
+   },
+   {
+    "word": "dressed",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Wearing clothes, not naked or still in night clothes; also wearing clothes of a certain kind.",
+    "bn": "পোশাক পরা; পরিহিত",
+    "ipa": "/drɛst/",
+    "say": "DREST",
+    "ex": {
+     "everyday": "Are you dressed yet? The taxi is waiting outside.",
+     "professional": "The guide advises candidates to arrive early and to be neatly dressed.",
+     "speaking": "I like to get dressed before breakfast, because then I feel ready for the day.",
+     "writing": "It is hardly fair to judge a person's ability by how expensively he or she is dressed."
+    },
+    "syn": [
+     "clothed"
+    ],
+    "ant": [
+     "undressed",
+     "naked"
+    ],
+    "col": [
+     "get dressed",
+     "well dressed",
+     "fully dressed",
+     "smartly dressed",
+     "dressed in black",
+     "dressed for work"
+    ],
+    "grammar": "Adjective, usually after be or get: I am dressed; get dressed. Dressed in + clothes or a color: dressed in white. Dressed as + a person or thing: dressed as a clown. With an adverb before a noun it takes a hyphen: a well-dressed man. The opposite is undressed.",
+    "mistakes": "Say \"get dressed\", not \"get dress\" or \"wear dress\": \"I got dressed and left.\" Use in, not with: \"dressed in a suit\", not \"dressed with a suit\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Getting dressed is the first job of the morning: when you are dressed, you are ready to leave the house.",
+    "formation": "dress (verb) + -ed → dressed (adjective): the past participle of dress, used as an adjective for a person who has clothes on.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "undress",
+    "pos": "verb",
+    "role": "negative",
+    "def": "To take off your clothes, or to take off another person's clothes.",
+    "bn": "পোশাক খোলা; কাপড় ছাড়া",
+    "ipa": "/ʌnˈdrɛs/",
+    "say": "un-DRES",
+    "ex": {
+     "everyday": "He was so tired that he fell asleep before he could undress.",
+     "professional": "The nurse helped the patient undress for the examination.",
+     "speaking": "When my nephew was two, he hated baths and would never let anyone undress him.",
+     "writing": "Patients may feel uncomfortable when they are asked to undress, so clinics should offer proper privacy."
+    },
+    "syn": [
+     "strip",
+     "take off your clothes"
+    ],
+    "ant": [
+     "dress"
+    ],
+    "col": [
+     "undress quickly",
+     "undress for bed",
+     "undress a child",
+     "help someone undress",
+     "undress completely"
+    ],
+    "grammar": "Intransitive (he undressed and went to bed) or transitive with a person as the object (undress the baby). In daily speech \"get undressed\" or \"take off your clothes\" is more common. The adjective is undressed: he was half undressed.",
+    "mistakes": "Undress is for all or most of your clothes, and its object is a person. For one piece of clothing use take off: \"He took off his jacket\", not \"He undressed his jacket\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "un- turns an action backward: lock, unlock; pack, unpack; dress, undress.",
+    "formation": "un- (reverse the action) + dress (verb) → undress (verb): to do the opposite of dressing.",
+    "affixes": [
+     "un-"
+    ],
+    "forms": [
+     "undresses",
+     "undressed",
+     "undressing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "duty",
+  "base": "duty",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "employment",
+   "government",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A duty is something you must do because it is right, because the law says so, or because it is part of your job. Dutiful describes a person who does what is expected of them. Dutifully is the adverb: in an obedient, responsible way. Duty-free describes goods you can buy without paying the tax called duty, for example at an airport.",
+  "root": {
+   "form": "dueté",
+   "origin": "Anglo-French (the French once used in England)",
+   "meaning": "what is owed, from \"due\" (owed)"
+  },
+  "usage": {
+   "basic": "Parents must make sure their children go to school, because it is right and the law says so.",
+   "improved": "Parents have a duty to make sure their children go to school.",
+   "target": "duty",
+   "why": "\"Have a duty to\" says in a few words that something is a moral or legal responsibility, not a free choice.",
+   "avoid": "Duty is a strong, serious word. For small everyday tasks it sounds too heavy, unless you are joking: say \"It's my turn to wash the dishes\" or talk about \"chores\", not \"It is my duty to wash the dishes tonight\"."
+  },
+  "related": [
+   {
+    "word": "responsibility",
+    "note": "Something that it is your job to look after or decide. It is a little softer and wider than duty."
+   },
+   {
+    "word": "obligation",
+    "note": "A formal word for something you must do because of a law, a contract or a promise."
+   },
+   {
+    "word": "tariff",
+    "note": "A tax on goods coming into a country. It is close to the tax meaning of duty (customs duty)."
+   }
+  ],
+  "members": [
+   {
+    "word": "duty",
+    "pos": "noun",
+    "role": "base",
+    "def": "Something you must do because it is right, because the law requires it, or because it is part of your job. Also: a tax on goods brought into a country.",
+    "bn": "কর্তব্য; দায়িত্ব; শুল্ক",
+    "ipa": "/ˈduːti/",
+    "say": "DOO-tee",
+    "ex": {
+     "everyday": "It is every driver's duty to stop when someone is crossing the road.",
+     "professional": "Her duties include answering emails and preparing the weekly report.",
+     "speaking": "I feel it is my duty to look after my parents now that they are getting old.",
+     "writing": "The state has a duty to protect its citizens from unsafe food and medicine."
+    },
+    "syn": [
+     "responsibility",
+     "obligation",
+     "task"
+    ],
+    "ant": [],
+    "col": [
+     "have a duty to",
+     "do your duty",
+     "a sense of duty",
+     "on duty",
+     "off duty",
+     "customs duty"
+    ],
+    "grammar": "Countable or uncountable. A duty to do something: a duty to help. The plural duties means the tasks of a job: my duties include … . On duty = working now; off duty = not working (used for nurses, police officers, guards and similar jobs). Duty on + goods is a tax: duty on imported cars.",
+    "mistakes": "Duty does not mean your workplace or your job in general. Say \"I am going to work\" or \"I am on duty tonight\", not \"I am going to duty\". The verb is do, not make: \"do your duty\", not \"make your duty\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Duty comes from due: your duty is what is due from you, what you owe to other people.",
+    "formation": "Base word. From Anglo-French dueté, built on due (owed): a duty is what you owe.",
+    "affixes": [],
+    "forms": [
+     "duties"
+    ]
+   },
+   {
+    "word": "dutiful",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Doing what you are expected to do, and showing respect and obedience, especially to parents or to people in charge.",
+    "bn": "কর্তব্যপরায়ণ; বাধ্য; অনুগত",
+    "ipa": "/ˈduːtɪfəl/",
+    "say": "DOO-tih-ful",
+    "ex": {
+     "everyday": "He is a dutiful son who calls his mother every evening.",
+     "professional": "She was a dutiful employee who did not miss a deadline in ten years.",
+     "speaking": "I was a dutiful student at school; I did every piece of homework, even the boring ones.",
+     "writing": "Traditional stories often praise the dutiful child who puts the family's needs before personal wishes."
+    },
+    "syn": [
+     "obedient",
+     "responsible",
+     "loyal"
+    ],
+    "ant": [
+     "disobedient"
+    ],
+    "col": [
+     "a dutiful son",
+     "a dutiful daughter",
+     "a dutiful employee",
+     "a dutiful student",
+     "a dutiful smile"
+    ],
+    "grammar": "Adjective, mostly before a noun for a person in a role: a dutiful son, a dutiful citizen. It can suggest that the person acts from duty more than from pleasure: a dutiful smile is a polite smile, not a happy one.",
+    "mistakes": "Spelling: the y of duty changes to i (dutiful, not \"dutyful\"), and -ful has one l. Do not use dutiful for a job or a task: say \"an important duty\", not \"a dutiful task\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "dutiful = full of duty. A dutiful person is full of the feeling \"I must do what is right\".",
+    "formation": "duty (noun) + -ful → dutiful (adjective). The y changes to i.",
+    "affixes": [
+     "-ful"
+    ],
+    "forms": []
+   },
+   {
+    "word": "dutifully",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that shows you are doing what is expected of you, even if you do not really want to.",
+    "bn": "কর্তব্যপরায়ণভাবে; নিষ্ঠার সঙ্গে",
+    "ipa": "/ˈduːtɪfəli/",
+    "say": "DOO-tih-fuh-lee",
+    "ex": {
+     "everyday": "The children dutifully ate their vegetables before asking for dessert.",
+     "professional": "He dutifully wrote down every point the manager made in the meeting.",
+     "speaking": "Every Friday I dutifully call my aunt, although we never have much to say.",
+     "writing": "Citizens who dutifully pay their taxes expect public money to be spent with care."
+    },
+    "syn": [
+     "obediently",
+     "faithfully"
+    ],
+    "ant": [],
+    "col": [
+     "dutifully follow the rules",
+     "dutifully attend",
+     "dutifully report",
+     "dutifully pay",
+     "nod dutifully"
+    ],
+    "grammar": "Adverb, usually before the main verb: she dutifully signed the form. It often carries a small hint that the person did the right thing without much joy or interest.",
+    "mistakes": "Two l's: dutiful + -ly = dutifully, not \"dutifuly\". It does not mean \"very well\": \"He dutifully finished the report\" says he did it because it was expected, not that the report was good.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Picture a student who dutifully copies every word from the board: not excited, but doing exactly what is expected.",
+    "formation": "dutiful (adjective) + -ly → dutifully (adverb).",
+    "affixes": [
+     "-ful",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "duty-free",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "(Of goods) sold without the tax that is normally paid when goods enter a country, for example in an airport store.",
+    "bn": "শুল্কমুক্ত",
+    "ipa": "/ˌduːti ˈfriː/",
+    "say": "doo-tee-FREE",
+    "ex": {
+     "everyday": "We bought chocolates at the duty-free shop while we waited for our flight.",
+     "professional": "Travelers may bring a limited amount of duty-free goods into the country.",
+     "speaking": "I always look around the duty-free shops at the airport, but I rarely buy anything.",
+     "writing": "Duty-free access to foreign markets can help small exporters compete with larger producers."
+    },
+    "syn": [
+     "tax-free"
+    ],
+    "ant": [
+     "taxable"
+    ],
+    "col": [
+     "a duty-free shop",
+     "duty-free goods",
+     "duty-free shopping",
+     "duty-free allowance",
+     "duty-free access",
+     "duty-free imports"
+    ],
+    "grammar": "Adjective written with a hyphen, usually before a noun: duty-free goods. It can also be an adverb (buy something duty-free) and an informal noun for the airport shop or the goods (I got it in duty-free).",
+    "mistakes": "Duty-free is about tax, not about work. A person who is not working is \"off duty\", not \"duty-free\": \"The nurse is off duty today.\"",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "sugar-free = without sugar; duty-free = without duty (the tax).",
+    "formation": "duty (noun, a tax on goods) + free (without) → duty-free (adjective): without duty.",
+    "affixes": [
+     "-free"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "east",
+  "base": "east",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday"
+  ],
+  "topics": [
+   "culture",
+   "globalization"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "East is the direction where the sun rises, and also the part of a country or of the world that lies in that direction. Eastern is the adjective: in or from the east (the eastern coast, eastern Europe). Eastward is the adverb for movement: toward the east.",
+  "root": {
+   "form": "ēast",
+   "origin": "Old English",
+   "meaning": "the direction of the sunrise, from a very old root meaning dawn"
+  },
+  "usage": {
+   "basic": "The storm is moving in the direction of the east at about twenty miles an hour.",
+   "improved": "The storm is moving eastward at about twenty miles an hour.",
+   "target": "eastward",
+   "why": "\"Eastward\" gives the direction of movement in one word, so the sentence is shorter and sounds like a real weather report.",
+   "avoid": "Be careful with \"the East\" and \"Eastern people\" for Asia. These labels put many very different countries into one group and can sound old-fashioned; name the country or region when you can (\"in Japan\", \"in South Asia\")."
+  },
+  "related": [
+   {
+    "word": "west",
+    "note": "The opposite direction, where the sun sets."
+   },
+   {
+    "word": "sunrise",
+    "note": "The time in the morning when the sun comes up. It always happens in the east."
+   },
+   {
+    "word": "northeast",
+    "note": "The direction halfway between north and east: the northeast of the country."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "Easter",
+    "note": "A Christian festival in spring. It looks like east + er, but it is the name of a holiday, not a direction word."
+   }
+  ],
+  "members": [
+   {
+    "word": "east",
+    "pos": "noun",
+    "role": "base",
+    "def": "The direction where the sun rises; also the part of a place, a country or the world that is in this direction.",
+    "bn": "পূর্ব; পূর্ব দিক; পূর্বাঞ্চল",
+    "ipa": "/iːst/",
+    "say": "EEST",
+    "ex": {
+     "everyday": "Our balcony faces east, so we get the morning sun.",
+     "professional": "The company plans to open two new stores in the east of the country.",
+     "speaking": "I grew up in the east of the city, close to the river.",
+     "writing": "Trade between the east and the west of the continent grew quickly once the railway was built."
+    },
+    "syn": [],
+    "ant": [
+     "west"
+    ],
+    "col": [
+     "in the east",
+     "to the east of",
+     "from the east",
+     "face east",
+     "the east coast",
+     "an east wind"
+    ],
+    "grammar": "Noun, usually with \"the\": the sun rises in the east. In the east of a place = inside it (in the east of India); to the east of a place = outside it, on that side (a village to the east of the city). East is also an adjective before a noun (the east gate, East Africa) and an adverb with no preposition (drive east; the window faces east). Use a capital letter in names (East Asia) and for the East as a region of the world.",
+    "mistakes": "The usual preposition is in: \"The sun rises in the east\" (learners often say \"from the east\" here). After a verb of movement use east alone or \"to the east\": \"We drove east\", not \"We drove to east\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "The sun comes up EArly in the EAst: both words begin with EA.",
+    "formation": "Base word. From Old English ēast, from a very old root meaning dawn, because the sun rises there.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "eastern",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "In, from or connected with the east part of a place, a country or the world.",
+    "bn": "পূর্বাঞ্চলীয়; পূর্ব দিকের; প্রাচ্যের",
+    "ipa": "/ˈiːstərn/",
+    "say": "EE-sturn",
+    "ex": {
+     "everyday": "The eastern side of the park is quieter and has more trees.",
+     "professional": "Our eastern region had the best sales this year.",
+     "speaking": "I come from the eastern part of the country, where most people grow rice.",
+     "writing": "Rainfall is much heavier in the eastern districts, which affects what farmers there can grow."
+    },
+    "syn": [],
+    "ant": [
+     "western"
+    ],
+    "col": [
+     "the eastern side",
+     "the eastern part of",
+     "the eastern region",
+     "the eastern coast",
+     "eastern Europe",
+     "eastern culture"
+    ],
+    "grammar": "Adjective, only before a noun: the eastern border. It names a wide area, not an exact point, so it is common with part, side, region, half and edge. Use a capital letter in the names of regions: Eastern Europe. It has no comparative form; the word for \"farthest east\" is easternmost.",
+    "mistakes": "East or eastern? Use East in fixed names (East Asia, the East Coast) and eastern for a general area (eastern Canada, the eastern hills). Do not use eastern as an adverb: \"The road goes east\", not \"The road goes eastern\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Add -ern to any of the four directions to get its adjective: northern, southern, eastern, western.",
+    "formation": "east (noun) + -ern → eastern (adjective). The ending -ern makes adjectives from the four directions.",
+    "affixes": [
+     "-ern"
+    ],
+    "forms": []
+   },
+   {
+    "word": "eastward",
+    "alt": [
+     "eastwards"
+    ],
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Toward the east.",
+    "bn": "পূর্ব দিকে; পূর্বাভিমুখে",
+    "ipa": "/ˈiːstwərd/",
+    "say": "EEST-wurd",
+    "ex": {
+     "everyday": "We followed the river eastward until we reached the old bridge.",
+     "professional": "The delivery network is expanding eastward into three new districts.",
+     "speaking": "On my last trip I traveled eastward by train for two days, and the scenery kept changing.",
+     "writing": "As the city grew eastward, farmland on its edge was replaced by housing."
+    },
+    "syn": [
+     "east"
+    ],
+    "ant": [
+     "westward"
+    ],
+    "col": [
+     "move eastward",
+     "travel eastward",
+     "head eastward",
+     "expand eastward",
+     "spread eastward",
+     "look eastward"
+    ],
+    "grammar": "Adverb after a verb of movement or looking: move / travel / flow / look eastward. No preposition comes before it. American English prefers eastward; British English often uses eastwards for the adverb. Eastward can also be an adjective before a noun: the eastward journey.",
+    "mistakes": "Do not put \"to\" or \"toward\" before it: \"The birds flew eastward\", not \"flew to eastward\" or \"flew toward eastward\". The word already means \"toward the east\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "-ward means \"in the direction of\": forward, backward, homeward, eastward.",
+    "formation": "east (noun) + -ward (in the direction of) → eastward (adverb).",
+    "affixes": [
+     "-ward"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "elder",
+  "base": "elder",
+  "lists": [
+   "everyday",
+   "ielts",
+   "healthcare"
+  ],
+  "topics": [
+   "society",
+   "healthcare",
+   "culture"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Elder is used inside a family to mean older: my elder sister. As a noun, the elder is the older of two people, and elders are the older, respected people of a family or community. Eldest means the oldest of three or more family members. Elderly is a polite adjective for people who are old.",
+  "root": {
+   "form": "eldra",
+   "origin": "Old English",
+   "meaning": "older: the comparative form of eald (old)"
+  },
+  "usage": {
+   "basic": "Many old people live alone and need help with shopping.",
+   "improved": "Many elderly people live alone and need help with shopping.",
+   "target": "elderly",
+   "why": "\"Elderly\" is a more polite and respectful word than \"old\" when you talk about people. It is a normal choice in formal writing about society and health.",
+   "avoid": "Do not call a person \"elderly\" to his or her face; many people over sixty do not like the label, and \"older people\" is often the kinder phrase. And keep elder and eldest for people, mainly family members: a building or a tree is \"older\" or \"the oldest\", never \"elder\" or \"eldest\"."
+  },
+  "related": [
+   {
+    "word": "older",
+    "note": "The ordinary comparative of old, for people and things, and the only choice before \"than\": she is older than me."
+   },
+   {
+    "word": "senior",
+    "note": "Older, or higher in rank. A senior citizen is a polite name for an old person; a senior manager has a high position."
+   },
+   {
+    "word": "aging",
+    "note": "Becoming old: an aging population is one in which the share of old people is growing."
+   }
+  ],
+  "members": [
+   {
+    "word": "elder",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Older than another person in the same family; used for the older of two brothers, sisters, sons or daughters.",
+    "bn": "বড়; বয়সে বড়; অগ্রজ",
+    "ipa": "/ˈɛldər/",
+    "say": "EL-dur",
+    "ex": {
+     "everyday": "My elder brother taught me how to ride a bicycle.",
+     "professional": "The founder's elder daughter now manages the family business.",
+     "speaking": "I share a room with my elder sister, who is three years older than me.",
+     "writing": "In many families the elder child is expected to set an example for younger brothers and sisters."
+    },
+    "syn": [
+     "older"
+    ],
+    "ant": [
+     "younger"
+    ],
+    "col": [
+     "elder brother",
+     "elder sister",
+     "elder son",
+     "elder daughter",
+     "elder child"
+    ],
+    "grammar": "Adjective, only before a noun and only for people, mostly family members: my elder sister. It cannot follow be and cannot take \"than\"; for that, use older: she is older than me. In American English \"older brother\" is more common in daily speech, and \"elder\" sounds a little more formal.",
+    "mistakes": "Do not use elder with than or after be: \"My brother is older than me\", not \"My brother is elder than me\" and not \"My brother is elder\". Do not use it for things: \"the older building\", not \"the elder building\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "ELder is for famiLy: both words have an L. Elder brother, elder sister. For everything else, use older.",
+    "formation": "Base word. From Old English eldra, the old comparative form of eald (old). Later English made a new regular form, older, and kept elder for family members.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "elder",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An older person who is respected in a family or community; also the older of two people.",
+    "bn": "গুরুজন; বয়োজ্যেষ্ঠ; মুরব্বি",
+    "ipa": "/ˈɛldər/",
+    "say": "EL-dur",
+    "ex": {
+     "everyday": "We were taught to listen quietly when our elders were speaking.",
+     "professional": "The project team met the village elders before any building work began.",
+     "speaking": "In my culture we greet our elders first when we enter a room.",
+     "writing": "In some societies, community elders settle small disputes without involving the courts."
+    },
+    "syn": [
+     "senior"
+    ],
+    "ant": [],
+    "col": [
+     "respect your elders",
+     "village elders",
+     "community elders",
+     "family elders",
+     "the elder of the two"
+    ],
+    "grammar": "Countable noun, usually plural: our elders, the village elders. With a possessive it means people older than you: my elders. \"The elder\" means the older of two people: Rima is the elder of the two sisters. \"The elderly\" is different: it means old people as a group.",
+    "mistakes": "Elders and the elderly are not the same. Elders are older people seen with respect, in relation to you or to a community (\"respect your elders\"). For old people in general, the usual phrases are \"the elderly\" or \"older people\": \"care for the elderly\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Elders are the people you look up to at a family gathering: grandparents, uncles and aunts, the ones who are served first.",
+    "formation": "elder (adjective) → elder (noun), with no change in spelling: an elder is an elder person. The plural adds -s: elders.",
+    "affixes": [],
+    "forms": [
+     "elders"
+    ]
+   },
+   {
+    "word": "elderly",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "A polite word for old, used about people.",
+    "bn": "বয়স্ক; প্রবীণ; বৃদ্ধ",
+    "ipa": "/ˈɛldərli/",
+    "say": "EL-dur-lee",
+    "ex": {
+     "everyday": "An elderly man asked me to help him read the bus timetable.",
+     "professional": "The clinic offers home visits for elderly patients who cannot travel.",
+     "speaking": "My elderly neighbor lives alone, so I check on her every few days.",
+     "writing": "As people live longer, governments must spend more on the care of elderly citizens."
+    },
+    "syn": [
+     "old",
+     "aged",
+     "senior"
+    ],
+    "ant": [
+     "young"
+    ],
+    "col": [
+     "elderly people",
+     "elderly patients",
+     "elderly parents",
+     "elderly relatives",
+     "an elderly couple",
+     "care for the elderly"
+    ],
+    "grammar": "Adjective, before a noun (an elderly woman) or after be (he is quite elderly). Although it ends in -ly, it is not an adverb. \"The elderly\" (with the, and no noun) means old people as a group and takes a plural verb: the elderly need support.",
+    "mistakes": "\"The elderly\" is already plural: say \"The elderly are …\", not \"the elderlies\", and not \"an elderly\" for one person; say \"an elderly man\" or \"an elderly woman\". Elderly is for people, not things: \"an old house\", not \"an elderly house\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Elderly is \"old\" said gently, like offering your seat on the bus: polite, soft and respectful.",
+    "formation": "elder (adjective or noun) + -ly → elderly (adjective). Here -ly makes an adjective, as in friendly and lovely, not an adverb.",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "eldest",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Oldest of three or more people in a family.",
+    "bn": "সবচেয়ে বড়; জ্যেষ্ঠ",
+    "ipa": "/ˈɛldɪst/",
+    "say": "EL-dist",
+    "ex": {
+     "everyday": "Their eldest daughter has just started university.",
+     "professional": "The shop is now run by the owner's eldest son.",
+     "speaking": "I am the eldest of four children, so I often looked after the younger ones.",
+     "writing": "In the past, the eldest son often took over the family's land, while younger children had to find other work."
+    },
+    "syn": [
+     "oldest",
+     "firstborn"
+    ],
+    "ant": [
+     "youngest"
+    ],
+    "col": [
+     "eldest son",
+     "eldest daughter",
+     "eldest child",
+     "eldest brother",
+     "the eldest of three"
+    ],
+    "grammar": "Adjective before a noun, for family members: my eldest sister. It is also used alone with \"the\": she is the eldest (of five). Use eldest for three or more people; for two, use elder. \"Oldest\" is always possible too and is more common in American speech.",
+    "mistakes": "Eldest is only for people, mainly in a family. For things and places use oldest: \"the oldest building in the city\", not \"the eldest building\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "elder (of two), eldest (of three or more), just like older and oldest.",
+    "formation": "From Old English, where it was the superlative form of eald (old): eld- + -est → eldest. It is the partner of elder, the old comparative.",
+    "affixes": [
+     "-est"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

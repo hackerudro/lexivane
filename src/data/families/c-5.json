@@ -1,0 +1,1351 @@
+[
+ {
+  "id": "market",
+  "base": "market",
+  "lists": [
+   "business",
+   "ielts",
+   "oxford3000",
+   "essential"
+  ],
+  "topics": [
+   "economy",
+   "globalization",
+   "employment"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A market (noun) is a place where people buy and sell, or all the people who might buy a product. Market (verb) is the action of presenting and advertising a product so that people want to buy it. Marketing is the business activity of doing this. A marketer is a person who does this work. Marketable describes a product or skill that people want to buy or pay for.",
+  "root": {
+   "form": "mercatus",
+   "origin": "Latin",
+   "meaning": "trade, a place for buying and selling (from merx \"goods\")"
+  },
+  "usage": {
+   "basic": "There are many people who want to buy electric cars now.",
+   "improved": "There is a growing market for electric cars.",
+   "target": "market",
+   "why": "In business English, \"a market for something\" means the group of people who want to buy it. The sentence becomes shorter and sounds like a real business report.",
+   "avoid": "Do not use the verb \"market\" when you only mean \"sell\". \"The shopkeeper marketed me a pen\" is wrong — say \"sold me a pen\". To market a product is to plan how to advertise and present it. Also, do not say \"I am going to marketing\" for buying food — say \"I am going shopping\" or \"going to the market\"."
+  },
+  "related": [
+   {
+    "word": "advertise",
+    "note": "To tell the public about a product. Advertising is only one part of marketing."
+   },
+   {
+    "word": "promote",
+    "note": "To help a product become known and sell more."
+   },
+   {
+    "word": "sell",
+    "note": "To give something in exchange for money. Marketing comes first and makes people want to buy; selling is the final step."
+   },
+   {
+    "word": "trade",
+    "note": "The buying and selling of goods, especially between countries."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "merchant",
+    "note": "A person who buys and sells goods. It comes from the same Latin root but is not part of this family in modern English."
+   },
+   {
+    "word": "supermarket",
+    "note": "A large shop that sells food and things for the home. A compound word built with market, with its own meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "market",
+    "pos": "noun",
+    "role": "base",
+    "def": "A place where people buy and sell things; also, the people or area where a product can be sold, or the amount of demand for it.",
+    "bn": "বাজার",
+    "ipa": "/ˈmɑːrkɪt/",
+    "say": "MAR-kit",
+    "ex": {
+     "everyday": "We buy fresh fish from the market every Friday morning.",
+     "professional": "Our new phone will be on the market in September.",
+     "speaking": "The job market in my country is very difficult for new graduates at the moment.",
+     "writing": "Global markets allow consumers to buy products from almost any country in the world."
+    },
+    "syn": [
+     "marketplace",
+     "bazaar",
+     "demand",
+     "trade"
+    ],
+    "ant": [],
+    "col": [
+     "job market",
+     "stock market",
+     "housing market",
+     "global market",
+     "market share",
+     "on the market"
+    ],
+    "grammar": "Countable noun. Patterns: a market FOR a product (a market for used cars); ON the market = available to buy; AT / IN the market for the physical place.",
+    "mistakes": "Do not say \"a market of electric cars\" when you mean demand. Say \"a market for electric cars\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Start with the place you know — the local bazaar — and make it bigger: the whole world of buyers is also a market.",
+    "formation": "Base noun, from Latin mercatus (trade, marketplace).",
+    "affixes": [],
+    "forms": [
+     "markets"
+    ]
+   },
+   {
+    "word": "market",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To present and advertise a product or service in a planned way so that people want to buy it.",
+    "bn": "বাজারজাত করা; বিপণন করা",
+    "ipa": "/ˈmɑːrkɪt/",
+    "say": "MAR-kit",
+    "ex": {
+     "everyday": "The drink is marketed as a healthy choice, but it is full of sugar.",
+     "professional": "We need to market this service to small business owners.",
+     "speaking": "My friend makes beautiful handmade bags, but she does not know how to market them online.",
+     "writing": "Unhealthy food should not be marketed to young children."
+    },
+    "syn": [
+     "promote",
+     "advertise",
+     "sell",
+     "publicize"
+    ],
+    "ant": [],
+    "col": [
+     "market a product",
+     "market a service",
+     "market something as",
+     "market to young people",
+     "market online",
+     "aggressively marketed"
+    ],
+    "grammar": "Transitive verb. Patterns: market something TO a group; market something AS + description (marketed as a luxury brand). Often passive.",
+    "mistakes": "Spelling: marketed, marketing — only one t. Do not say \"market for the product\" as a verb; say \"market the product\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "To market a product = to take it to the market in people's minds.",
+    "formation": "The noun market used as a verb with no change in spelling.",
+    "affixes": [],
+    "forms": [
+     "markets",
+     "marketed",
+     "marketing"
+    ]
+   },
+   {
+    "word": "marketing",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The business activity of presenting, advertising and selling a company's products in the best way.",
+    "bn": "বিপণন",
+    "ipa": "/ˈmɑːrkɪtɪŋ/",
+    "say": "MAR-kih-ting",
+    "ex": {
+     "everyday": "That shoe brand has very clever marketing; everyone at my gym wears it.",
+     "professional": "We have increased our marketing budget for the next quarter.",
+     "speaking": "I work in marketing, so I spend a lot of time studying what customers like.",
+     "writing": "Aggressive marketing persuades many people to spend more than they can afford."
+    },
+    "syn": [
+     "promotion",
+     "advertising",
+     "publicity"
+    ],
+    "ant": [],
+    "col": [
+     "digital marketing",
+     "marketing strategy",
+     "marketing campaign",
+     "marketing department",
+     "marketing manager",
+     "work in marketing"
+    ],
+    "grammar": "Uncountable noun. Often used before another noun: marketing team, marketing plan. Pattern: work IN marketing.",
+    "mistakes": "Do not say \"a marketing\" or \"marketings\". Do not use it to mean shopping: \"I did some marketing\" for buying vegetables is not standard international English.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Marketing is more than advertising: it is finding out what people want and showing them that you have it.",
+    "formation": "market (verb) + -ing (noun ending for an activity) → marketing.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "marketable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Easy to sell, or wanted by buyers or employers.",
+    "bn": "বাজারে চাহিদা আছে এমন; বিক্রয়যোগ্য",
+    "ipa": "/ˈmɑːrkɪtəbəl/",
+    "say": "MAR-kih-tuh-bul",
+    "ex": {
+     "everyday": "Fluent English is a very marketable skill these days.",
+     "professional": "We need to turn this idea into a marketable product.",
+     "speaking": "I chose computer science because I wanted a degree that gives me marketable skills.",
+     "writing": "Universities should teach marketable skills so that graduates can find work quickly."
+    },
+    "syn": [
+     "sellable",
+     "in demand",
+     "commercial",
+     "sought-after"
+    ],
+    "ant": [
+     "unmarketable"
+    ],
+    "col": [
+     "marketable skills",
+     "marketable product",
+     "highly marketable",
+     "marketable qualification",
+     "marketable idea"
+    ],
+    "grammar": "Adjective. Before a noun (marketable skills) or after be (The design is not marketable yet).",
+    "mistakes": "Do not say \"marketing skills\" when you mean skills that employers want — that means skills in doing marketing. Say \"marketable skills\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "market + able = ABLE to be sold in the MARKET.",
+    "formation": "market (verb) + -able (can be done) → marketable.",
+    "affixes": [
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "marketer",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person or company whose job is to present and promote products so that people buy them.",
+    "bn": "বিপণনকারী; বিপণনকর্মী",
+    "ipa": "/ˈmɑːrkɪtər/",
+    "say": "MAR-kih-ter",
+    "ex": {
+     "everyday": "My cousin is a freelance digital marketer who works from home.",
+     "professional": "Good marketers always start with what the customer needs.",
+     "speaking": "I would like to become a digital marketer because I enjoy both writing and data.",
+     "writing": "Marketers increasingly use personal data to target advertisements at individual consumers."
+    },
+    "syn": [
+     "promoter",
+     "advertiser",
+     "seller"
+    ],
+    "ant": [],
+    "col": [
+     "digital marketer",
+     "online marketer",
+     "content marketer",
+     "successful marketer",
+     "experienced marketer"
+    ],
+    "grammar": "Countable noun for a person or company. Usually has a word before it that shows the type: a digital marketer.",
+    "mistakes": "Do not say \"marketing man\" or \"marketist\". The person is a \"marketer\"; the usual job title is \"marketing manager\" or \"marketing executive\".",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "-er = the doer: a marketer markets, as a teacher teaches.",
+    "formation": "market (verb) + -er (a person who does something) → marketer.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "marketers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "operate",
+  "base": "operate",
+  "lists": [
+   "business",
+   "ielts",
+   "oxford3000",
+   "technology",
+   "healthcare"
+  ],
+  "topics": [
+   "employment",
+   "technology",
+   "healthcare",
+   "transportation",
+   "economy"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Operate is the action of working, running a business or controlling a machine (or, for a doctor, cutting the body to repair it). An operation is an organized activity, a business activity or a medical procedure. Operational describes something that is working, or connected with daily activities. An operator is a person or company that controls a machine or runs a service.",
+  "root": {
+   "form": "operari",
+   "origin": "Latin",
+   "meaning": "to work (from opus \"work\")"
+  },
+  "usage": {
+   "basic": "The company does business in twelve countries.",
+   "improved": "The company operates in twelve countries.",
+   "target": "operates",
+   "why": "\"Operate\" is the standard business verb for a company being active and running its work in a place. It is more exact and more formal than \"does business\".",
+   "avoid": "Do not use \"operate\" for simple everyday devices in conversation. \"I operated the light switch\" sounds like a robot — say \"I turned on the light\". Use \"operate\" for machines that need skill, and for businesses and systems. Also, a doctor \"operates ON a patient\" — never \"operates a patient\"."
+  },
+  "related": [
+   {
+    "word": "run",
+    "note": "The everyday word: run a business, run a machine. Operate is more formal."
+   },
+   {
+    "word": "function",
+    "note": "To work in the correct way. A machine functions (by itself); a person operates it."
+   },
+   {
+    "word": "surgery",
+    "note": "Medical treatment in which a doctor cuts the body. \"An operation\" is one event of surgery."
+   },
+   {
+    "word": "cooperate",
+    "note": "To work together (co- + operate). Built from operate, but now treated as its own word with its own family."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "opera",
+    "note": "A play in which the words are sung. It comes from the same Latin word for \"work\" but is not part of this family."
+   },
+   {
+    "word": "operative",
+    "note": "A formal word for a worker or a secret agent, or an adjective meaning \"in effect\". Related, but uncommon — do not use it when you mean operational."
+   }
+  ],
+  "members": [
+   {
+    "word": "operate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To work or make something work; to run a business or service; (of a doctor) to cut a body open to repair or remove a part.",
+    "bn": "চালানো; পরিচালনা করা; অস্ত্রোপচার করা",
+    "ipa": "/ˈɑːpəreɪt/",
+    "say": "AH-puh-rayt",
+    "ex": {
+     "everyday": "My grandmother has learned to operate her new smartphone quite well.",
+     "professional": "The airline operates daily flights between Dhaka and Dubai.",
+     "speaking": "In my first job, I operated a packaging machine in a food factory.",
+     "writing": "Businesses that operate in several countries should pay fair taxes in each of them."
+    },
+    "syn": [
+     "run",
+     "work",
+     "function",
+     "manage"
+    ],
+    "ant": [
+     "shut down",
+     "break down"
+    ],
+    "col": [
+     "operate a machine",
+     "operate a business",
+     "operate in a market",
+     "operate on a patient",
+     "operate efficiently",
+     "operate at full capacity"
+    ],
+    "grammar": "Transitive (operate a machine / a service) or intransitive (The company operates in Asia). Medical meaning: operate ON a person / a body part.",
+    "mistakes": "Do not say \"The doctor operated my father\". Say \"The doctor operated on my father\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "OPERate comes from Latin opus (work): when something operates, it works.",
+    "formation": "From Latin operari (to work). The ending -ate marks the verb.",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "operates",
+     "operated",
+     "operating"
+    ]
+   },
+   {
+    "word": "operation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An organized activity that involves many people; the work of a business; or the act of cutting a body open to repair it.",
+    "bn": "কার্যক্রম; পরিচালনা; অস্ত্রোপচার",
+    "ipa": "/ˌɑːpəˈreɪʃən/",
+    "say": "ah-puh-RAY-shun",
+    "ex": {
+     "everyday": "My father had an operation on his knee last month.",
+     "professional": "We are moving our operations to a larger site near the port.",
+     "speaking": "My uncle had a heart operation two years ago, and he is much healthier now.",
+     "writing": "Rescue operations after natural disasters require close cooperation between countries."
+    },
+    "syn": [
+     "procedure",
+     "surgery",
+     "activity",
+     "process"
+    ],
+    "ant": [],
+    "col": [
+     "have an operation",
+     "rescue operation",
+     "business operations",
+     "in operation",
+     "day-to-day operations",
+     "perform an operation"
+    ],
+    "grammar": "Countable for an activity or a medical procedure; often plural for business activities (our operations in Asia). Patterns: an operation ON a body part; IN operation = working.",
+    "mistakes": "The patient \"has\" an operation; the doctor \"performs\" it. Do not say \"I did an operation\" if you were the patient.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "One word, three uses with the same idea of organized work: a hospital operation, a rescue operation, business operations.",
+    "formation": "operate (verb) + -ion (noun ending) → operation. Drop the final e.",
+    "affixes": [
+     "-ate",
+     "-ion"
+    ],
+    "forms": [
+     "operations"
+    ]
+   },
+   {
+    "word": "operational",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Working and ready to be used; also, connected with the daily activities of a business or organization.",
+    "bn": "চালু; কার্যক্রম-সংক্রান্ত",
+    "ipa": "/ˌɑːpəˈreɪʃənəl/",
+    "say": "ah-puh-RAY-shuh-nul",
+    "ex": {
+     "everyday": "The new bridge will be operational by the end of the year.",
+     "professional": "We must reduce our operational costs by ten percent.",
+     "speaking": "The metro line near my home became operational last year, and it has made my commute much shorter.",
+     "writing": "Hospitals in rural areas often cannot remain fully operational because of staff shortages."
+    },
+    "syn": [
+     "working",
+     "functioning",
+     "in use",
+     "running"
+    ],
+    "ant": [
+     "out of service",
+     "non-operational"
+    ],
+    "col": [
+     "fully operational",
+     "become operational",
+     "operational costs",
+     "operational efficiency",
+     "operational problems"
+    ],
+    "grammar": "Adjective. After be / become when it means \"working\" (The system is operational). Before a noun when it means \"about daily activities\" (operational costs).",
+    "mistakes": "Do not use \"operational\" for a person who is working. \"I am operational today\" is wrong — say \"I am working today\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "\"Fully OPERATIONAL\" = the green light is on; everything is running.",
+    "formation": "operation (noun) + -al (adjective ending) → operational.",
+    "affixes": [
+     "-ate",
+     "-ion",
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "operator",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who controls a machine or works on a telephone system; also, a company that runs a service.",
+    "bn": "চালক; অপারেটর; পরিচালনাকারী প্রতিষ্ঠান",
+    "ipa": "/ˈɑːpəreɪtər/",
+    "say": "AH-puh-ray-ter",
+    "ex": {
+     "everyday": "I changed my mobile operator because the network was too slow.",
+     "professional": "All machine operators must wear safety glasses.",
+     "speaking": "My father worked as a crane operator at the port for more than twenty years.",
+     "writing": "Tour operators have a responsibility to protect the natural places that they sell to tourists."
+    },
+    "syn": [
+     "driver",
+     "controller",
+     "worker",
+     "provider"
+    ],
+    "ant": [],
+    "col": [
+     "machine operator",
+     "tour operator",
+     "mobile operator",
+     "telephone operator",
+     "computer operator",
+     "bus operator"
+    ],
+    "grammar": "Countable noun for a person or a company. Usually has a word before it that shows the type: a tour operator.",
+    "mistakes": "Spelling: operator ends in -or, not -er. Do not call a doctor who operates an \"operator\" — that person is a \"surgeon\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-or = the doer: a machine operator operates a machine.",
+    "formation": "operate (verb) + -or (a person or thing that does something) → operator. Drop the final e.",
+    "affixes": [
+     "-ate",
+     "-or"
+    ],
+    "forms": [
+     "operators"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "motivate",
+  "base": "motivate",
+  "lists": [
+   "awl",
+   "leadership",
+   "business",
+   "ielts",
+   "oxford3000"
+  ],
+  "topics": [
+   "employment",
+   "education",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Motivate is the action of making someone want to do something. Motivation is the wish or reason to do it. Motivated describes a person who has that wish. Motivational describes something that is designed to give people that wish. Unmotivated describes a person without it.",
+  "root": {
+   "form": "movere / motivus",
+   "origin": "Latin",
+   "meaning": "to move — something that moves a person to act"
+  },
+  "usage": {
+   "basic": "A good teacher makes students want to learn.",
+   "improved": "A good teacher motivates students to learn.",
+   "target": "motivates",
+   "why": "\"Motivate\" names the exact idea of giving someone the wish and energy to act. It is one clear verb instead of \"makes … want to\".",
+   "avoid": "Do not use \"motivate\" when someone is forced or ordered. \"The police motivated him to stop the car\" is wrong — say \"The police ordered him to stop\". Motivation comes from wanting to, not from having to. Also, do not use \"motivate\" for a physical cause: \"The rain motivated the flood\" is wrong — say \"The rain caused the flood\"."
+  },
+  "related": [
+   {
+    "word": "inspire",
+    "note": "To fill someone with the wish to do something great. Stronger and more emotional than motivate."
+   },
+   {
+    "word": "encourage",
+    "note": "To give someone hope or confidence with kind words. Softer than motivate."
+   },
+   {
+    "word": "motive",
+    "note": "A reason for doing something, often used about crime: the motive for the murder. Motivation is the general wish to act; a motive is one specific reason."
+   },
+   {
+    "word": "incentive",
+    "note": "Something, often money or a reward, that makes people want to work harder."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "motive",
+    "note": "Looks like the start of motivate and shares its root, but it means a specific reason, especially for a crime. Do not say \"I have a lot of motive to study\" — say \"motivation\"."
+   },
+   {
+    "word": "motion",
+    "note": "Movement. Same Latin root (to move), different meaning."
+   },
+   {
+    "word": "activate",
+    "note": "To switch something on or make it start working. Same ending, different word."
+   }
+  ],
+  "members": [
+   {
+    "word": "motivate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To make someone want to do something, especially something that needs hard work.",
+    "bn": "অনুপ্রাণিত করা; উৎসাহিত করা",
+    "ipa": "/ˈmoʊtɪveɪt/",
+    "say": "MOH-tih-vayt",
+    "ex": {
+     "everyday": "My friend motivates me to go jogging even on cold mornings.",
+     "professional": "A good manager knows how to motivate each member of the team.",
+     "speaking": "What motivates me most is the thought of giving my parents a better life.",
+     "writing": "Higher salaries alone do not always motivate employees to perform better."
+    },
+    "syn": [
+     "inspire",
+     "encourage",
+     "drive",
+     "stimulate"
+    ],
+    "ant": [
+     "demotivate",
+     "discourage"
+    ],
+    "col": [
+     "motivate someone to do something",
+     "motivate students",
+     "motivate staff",
+     "motivate a team",
+     "motivate yourself",
+     "be motivated by"
+    ],
+    "grammar": "Transitive verb: motivate + person (+ TO + verb): motivate students to read. Passive: be motivated BY something (motivated by money).",
+    "mistakes": "Do not say \"motivate me for studying\". Say \"motivate me to study\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "MOTivate has the same start as MOTor: it is the engine that makes a person move.",
+    "formation": "motive (a reason to act) + -ate (verb ending) → motivate. Drop the final e.",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "motivates",
+     "motivated",
+     "motivating"
+    ]
+   },
+   {
+    "word": "motivation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The wish and energy to do something; also, the reason why someone does something.",
+    "bn": "অনুপ্রেরণা; প্রেরণা",
+    "ipa": "/ˌmoʊtɪˈveɪʃən/",
+    "say": "moh-tih-VAY-shun",
+    "ex": {
+     "everyday": "I lost my motivation to exercise during the winter.",
+     "professional": "Regular feedback helps to keep staff motivation high.",
+     "speaking": "My main motivation for learning English is to study abroad.",
+     "writing": "Without motivation, even the most talented students may fail to reach their potential."
+    },
+    "syn": [
+     "drive",
+     "inspiration",
+     "enthusiasm",
+     "incentive"
+    ],
+    "ant": [
+     "apathy",
+     "discouragement"
+    ],
+    "col": [
+     "lack of motivation",
+     "strong motivation",
+     "lose motivation",
+     "main motivation",
+     "motivation to learn",
+     "self-motivation"
+    ],
+    "grammar": "Usually uncountable (lack motivation). Countable when it means a reason (my main motivation). Patterns: motivation TO + verb; motivation FOR + -ing / noun.",
+    "mistakes": "Do not say \"I have no motive to study\" in this sense. Say \"I have no motivation to study\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Motivation is the fuel; discipline is the steering wheel. No fuel, no trip.",
+    "formation": "motivate (verb) + -ion (noun ending) → motivation. Drop the final e.",
+    "affixes": [
+     "-ate",
+     "-ion"
+    ],
+    "forms": [
+     "motivations"
+    ]
+   },
+   {
+    "word": "motivated",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Wanting very much to do something well and ready to work hard for it.",
+    "bn": "অনুপ্রাণিত; উদ্যমী",
+    "ipa": "/ˈmoʊtɪveɪtɪd/",
+    "say": "MOH-tih-vay-tid",
+    "ex": {
+     "everyday": "She is really motivated to learn to drive before the summer.",
+     "professional": "We are looking for a highly motivated sales assistant.",
+     "speaking": "I feel more motivated when I study with a friend than when I study alone.",
+     "writing": "Motivated teachers can make a great difference in schools with few resources."
+    },
+    "syn": [
+     "driven",
+     "enthusiastic",
+     "keen",
+     "determined"
+    ],
+    "ant": [
+     "unmotivated",
+     "demotivated",
+     "lazy"
+    ],
+    "col": [
+     "highly motivated",
+     "self-motivated",
+     "motivated to succeed",
+     "stay motivated",
+     "politically motivated",
+     "motivated staff"
+    ],
+    "grammar": "Adjective. After be / feel / stay (I feel motivated) or before a noun (a motivated team). Pattern: motivated TO + verb.",
+    "mistakes": "Do not say \"I am motivating\" when you mean you feel the wish to work. Say \"I am motivated\". (\"Motivating\" describes the thing that gives you the feeling.)",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "-ed = how you feel (motivated, interested); -ing = what causes the feeling (motivating, interesting).",
+    "formation": "motivate (verb) + -d → motivated. The past participle is used as a true adjective.",
+    "affixes": [
+     "-ate",
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "motivational",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Designed to make people want to work hard or try something.",
+    "bn": "অনুপ্রেরণামূলক; প্রেরণাদায়ক",
+    "ipa": "/ˌmoʊtɪˈveɪʃənəl/",
+    "say": "moh-tih-VAY-shuh-nul",
+    "ex": {
+     "everyday": "I listen to motivational talks while I cook.",
+     "professional": "The company invited a motivational speaker to open the annual conference.",
+     "speaking": "I sometimes watch motivational videos before an exam, and they help me calm down.",
+     "writing": "Motivational posters are of little value if working conditions remain poor."
+    },
+    "syn": [
+     "inspiring",
+     "encouraging",
+     "uplifting"
+    ],
+    "ant": [
+     "discouraging"
+    ],
+    "col": [
+     "motivational speaker",
+     "motivational video",
+     "motivational quote",
+     "motivational talk",
+     "motivational book"
+    ],
+    "grammar": "Adjective used only before a noun (a motivational speech). For a person or thing that makes you feel motivated, you can also say \"motivating\" or \"inspiring\".",
+    "mistakes": "Do not say \"I feel motivational\". Say \"I feel motivated\". Motivational describes speeches, books and videos, not your own feeling.",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "Think of the fixed pair: \"MOTIVATIONAL speaker\".",
+    "formation": "motivation (noun) + -al (adjective ending) → motivational.",
+    "affixes": [
+     "-ate",
+     "-ion",
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unmotivated",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Having no wish or energy to do something.",
+    "bn": "উদ্যমহীন; অনুপ্রেরণাহীন",
+    "ipa": "/ʌnˈmoʊtɪveɪtɪd/",
+    "say": "un-MOH-tih-vay-tid",
+    "ex": {
+     "everyday": "I feel tired and unmotivated on rainy Monday mornings.",
+     "professional": "Unmotivated employees often make more mistakes and take more sick days.",
+     "speaking": "I was quite unmotivated in high school because I could not see the purpose of my subjects.",
+     "writing": "Large classes can leave weaker students feeling ignored and unmotivated."
+    },
+    "syn": [
+     "uninterested",
+     "unenthusiastic",
+     "apathetic"
+    ],
+    "ant": [
+     "motivated",
+     "driven",
+     "enthusiastic"
+    ],
+    "col": [
+     "feel unmotivated",
+     "unmotivated students",
+     "unmotivated employees",
+     "bored and unmotivated",
+     "completely unmotivated"
+    ],
+    "grammar": "Adjective. After be / feel / become (I feel unmotivated) or before a noun (unmotivated staff).",
+    "mistakes": "Unmotivated = without the wish to act, for any reason. Demotivated = had the wish but lost it because of something. \"Inmotivated\" does not exist.",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "un- = not: not motivated → unmotivated. Picture a car with an empty fuel tank.",
+    "formation": "un- (not) + motivated → unmotivated.",
+    "affixes": [
+     "un-",
+     "-ate",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "coordinate",
+  "base": "coordinate",
+  "lists": [
+   "awl",
+   "business",
+   "leadership",
+   "ielts"
+  ],
+  "topics": [
+   "employment",
+   "government",
+   "healthcare"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Coordinate is the action of organizing different people or parts so that they work well together. Coordination is the act or result of doing this. A coordinator is the person whose job is to do it. Coordinated describes an effort that has been organized in this way.",
+  "root": {
+   "form": "co- + ordinare",
+   "origin": "Latin",
+   "meaning": "to arrange in order together (co- \"together\" + ordo \"order\")"
+  },
+  "usage": {
+   "basic": "She makes sure that the three teams know what the others are doing and work together well.",
+   "improved": "She coordinates the work of the three teams.",
+   "target": "coordinates",
+   "why": "\"Coordinate\" means to organize several people or groups so that their separate work fits together. One verb replaces a whole clause.",
+   "avoid": "Do not use \"coordinate\" when only one person or one simple task is involved. \"I coordinated my homework\" is wrong — say \"I organized\" or \"I did my homework\". Coordination always needs two or more parts that must fit together."
+  },
+  "related": [
+   {
+    "word": "organize",
+    "note": "To plan and arrange something. Coordinate is narrower: making separate people or parts fit together."
+   },
+   {
+    "word": "cooperate",
+    "note": "To work together helpfully. People cooperate with each other; a coordinator coordinates them."
+   },
+   {
+    "word": "synchronize",
+    "note": "To make things happen at exactly the same time."
+   },
+   {
+    "word": "liaise",
+    "note": "To keep two groups in contact and pass information between them. Formal business word."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "coordinates (noun)",
+    "note": "The numbers that show an exact position on a map (latitude and longitude). Same spelling as the verb, but the last syllable is weak: koh-OR-dih-nuts."
+   },
+   {
+    "word": "subordinate",
+    "note": "A person with a lower position than you at work. Same -ordinate ending, different meaning."
+   },
+   {
+    "word": "cooperate",
+    "note": "Similar start and a close meaning, but a different word: you cooperate WITH people; you coordinate things or people."
+   }
+  ],
+  "members": [
+   {
+    "word": "coordinate",
+    "alt": [
+     "co-ordinate"
+    ],
+    "pos": "verb",
+    "role": "base",
+    "def": "To organize different people, groups or activities so that they work well together.",
+    "bn": "সমন্বয় করা",
+    "ipa": "/koʊˈɔːrdɪneɪt/",
+    "say": "koh-OR-dih-nayt",
+    "ex": {
+     "everyday": "My sister coordinated the whole family trip, from the tickets to the hotel rooms.",
+     "professional": "Rahim will coordinate the work of the design and engineering teams.",
+     "speaking": "In my current role, I coordinate with suppliers to make sure deliveries arrive on time.",
+     "writing": "Governments need to coordinate their efforts to stop the spread of infectious diseases."
+    },
+    "syn": [
+     "organize",
+     "manage",
+     "arrange",
+     "harmonize"
+    ],
+    "ant": [
+     "disorganize"
+    ],
+    "col": [
+     "coordinate efforts",
+     "coordinate activities",
+     "coordinate a response",
+     "coordinate with someone",
+     "coordinate a project",
+     "closely coordinated"
+    ],
+    "grammar": "Transitive: coordinate + noun (coordinate the event). Intransitive: coordinate WITH someone (coordinate with the sales team).",
+    "mistakes": "Do not say \"coordinate about the event\". Say \"coordinate the event\" or \"coordinate with the team\". The British spelling sometimes has a hyphen: co-ordinate.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "CO (together) + ORDer: to coordinate is to put many things in ORDER together.",
+    "formation": "co- (together) + Latin ordinare (to put in order). The ending -ate marks the verb and is said \"ayt\".",
+    "affixes": [
+     "co-",
+     "-ate"
+    ],
+    "forms": [
+     "coordinates",
+     "coordinated",
+     "coordinating"
+    ]
+   },
+   {
+    "word": "coordination",
+    "alt": [
+     "co-ordination"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of organizing different people or things so that they work well together; also, the ability to control your body's movements well.",
+    "bn": "সমন্বয়",
+    "ipa": "/koʊˌɔːrdɪˈneɪʃən/",
+    "say": "koh-or-dih-NAY-shun",
+    "ex": {
+     "everyday": "Playing table tennis improves your hand-eye coordination.",
+     "professional": "Better coordination between departments would prevent these delays.",
+     "speaking": "Organizing my sister's wedding needed a lot of coordination between both families.",
+     "writing": "A lack of coordination between aid agencies can slow down help for disaster victims."
+    },
+    "syn": [
+     "organization",
+     "cooperation",
+     "harmony",
+     "teamwork"
+    ],
+    "ant": [
+     "disorganization",
+     "confusion"
+    ],
+    "col": [
+     "close coordination",
+     "lack of coordination",
+     "in coordination with",
+     "hand-eye coordination",
+     "coordination between teams",
+     "improve coordination"
+    ],
+    "grammar": "Uncountable noun. Patterns: coordination BETWEEN / AMONG groups; coordination OF activities; IN coordination WITH someone.",
+    "mistakes": "Do not say \"a coordination\" or \"coordinations\". Say \"good coordination\" or \"close coordination\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A football team without coordination is just eleven people running in different directions.",
+    "formation": "coordinate (verb) + -ion (noun ending) → coordination. Drop the final e.",
+    "affixes": [
+     "co-",
+     "-ate",
+     "-ion"
+    ],
+    "forms": []
+   },
+   {
+    "word": "coordinator",
+    "alt": [
+     "co-ordinator"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is to organize people and activities so that they work well together.",
+    "bn": "সমন্বয়কারী; সমন্বয়ক",
+    "ipa": "/koʊˈɔːrdɪneɪtər/",
+    "say": "koh-OR-dih-nay-ter",
+    "ex": {
+     "everyday": "The volunteer coordinator told us where to stand and what to do.",
+     "professional": "Please send your travel details to the event coordinator.",
+     "speaking": "I work as a project coordinator, so I talk to many different teams every day.",
+     "writing": "Each school should appoint a coordinator to support students with special needs."
+    },
+    "syn": [
+     "organizer",
+     "manager",
+     "supervisor",
+     "facilitator"
+    ],
+    "ant": [],
+    "col": [
+     "project coordinator",
+     "event coordinator",
+     "program coordinator",
+     "volunteer coordinator",
+     "training coordinator"
+    ],
+    "grammar": "Countable noun for a person. Usually has a word before it that shows the area: a project coordinator.",
+    "mistakes": "Spelling: coordinator ends in -or, not -er.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-or = the doer: the coordinator coordinates. A very common job title.",
+    "formation": "coordinate (verb) + -or (a person who does something) → coordinator. Drop the final e.",
+    "affixes": [
+     "co-",
+     "-ate",
+     "-or"
+    ],
+    "forms": [
+     "coordinators"
+    ]
+   },
+   {
+    "word": "coordinated",
+    "alt": [
+     "co-ordinated"
+    ],
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Organized so that all the different parts work well together; also, able to control your body movements well.",
+    "bn": "সমন্বিত",
+    "ipa": "/koʊˈɔːrdɪneɪtɪd/",
+    "say": "koh-OR-dih-nay-tid",
+    "ex": {
+     "everyday": "I am not very coordinated, so I am terrible at dancing.",
+     "professional": "We need a coordinated approach across all five offices.",
+     "speaking": "Our group presentation went well because it was carefully coordinated from the start.",
+     "writing": "Only a coordinated international effort can reduce plastic pollution in the oceans."
+    },
+    "syn": [
+     "organized",
+     "joint",
+     "combined",
+     "harmonized"
+    ],
+    "ant": [
+     "uncoordinated",
+     "disorganized"
+    ],
+    "col": [
+     "coordinated effort",
+     "coordinated approach",
+     "coordinated response",
+     "well coordinated",
+     "coordinated action",
+     "poorly coordinated"
+    ],
+    "grammar": "Adjective. Before a noun (a coordinated effort) or after be (The response was well coordinated). Often used with well or poorly.",
+    "mistakes": "Do not say \"a coordinate effort\" or \"a coordination effort\". The adjective is \"coordinated\": \"a coordinated effort\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Learn it in the IELTS phrase \"a COORDINATED effort\" = many people, one plan.",
+    "formation": "coordinate (verb) + -d → coordinated. The past participle is used as a true adjective.",
+    "affixes": [
+     "co-",
+     "-ate",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "economy",
+  "base": "economy",
+  "lists": [
+   "awl",
+   "ielts",
+   "business",
+   "oxford3000",
+   "essential"
+  ],
+  "topics": [
+   "economy",
+   "government",
+   "globalization",
+   "employment"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "The economy is the system of money, trade and industry in a country. Economic describes things connected with that system (economic growth). Economical looks almost the same but has a different meaning: it describes something that saves money and is not wasteful (an economical car). Economically is the adverb for both adjectives. Economics is the subject that studies the economy. An economist is an expert in that subject.",
+  "root": {
+   "form": "oikonomia",
+   "origin": "Greek",
+   "meaning": "managing a household (oikos \"house\" + nemein \"to manage\")"
+  },
+  "usage": {
+   "basic": "The country is making and selling more things, and people have more money and jobs.",
+   "improved": "The country's economy is growing.",
+   "target": "economy",
+   "why": "\"The economy\" is one word for the whole system of producing, selling, earning and spending in a country. It lets you express a big idea in a short, formal sentence.",
+   "avoid": "Do not use \"economic\" when you mean cheap to use. \"This car is very economic\" is wrong — say \"This car is very economical\". And do not use \"economy\" for one person's money: \"My economy is bad this month\" is wrong — say \"My finances are tight\" or \"I am short of money\"."
+  },
+  "related": [
+   {
+    "word": "financial",
+    "note": "Connected with money and its management. A company has financial problems; a country has economic problems."
+   },
+   {
+    "word": "trade",
+    "note": "Buying and selling goods and services, especially between countries. One part of the economy."
+   },
+   {
+    "word": "industry",
+    "note": "The production of goods or one type of business. Another part of the economy."
+   },
+   {
+    "word": "recession",
+    "note": "A period when the economy becomes smaller and many people lose their jobs."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "ecology",
+    "note": "The study of living things and their environment. It shares the Greek part eco- (house) but belongs to a different family."
+   },
+   {
+    "word": "ergonomic",
+    "note": "Designed to be comfortable and easy to use (an ergonomic chair). It looks like economic but has nothing to do with money."
+   }
+  ],
+  "members": [
+   {
+    "word": "economy",
+    "pos": "noun",
+    "role": "base",
+    "def": "The system by which a country or area produces, sells and uses goods and money.",
+    "bn": "অর্থনীতি",
+    "ipa": "/ɪˈkɑːnəmi/",
+    "say": "ih-KAH-nuh-mee",
+    "ex": {
+     "everyday": "When the economy is weak, people spend less on eating out.",
+     "professional": "Our sales depend heavily on the state of the local economy.",
+     "speaking": "The economy of my country depends mainly on the garment industry and on money sent home by workers abroad.",
+     "writing": "Tourism can boost the economy, but it may also damage the natural environment."
+    },
+    "syn": [
+     "financial system",
+     "market",
+     "commerce"
+    ],
+    "ant": [],
+    "col": [
+     "global economy",
+     "national economy",
+     "boost the economy",
+     "strong economy",
+     "the economy grows",
+     "developing economy"
+    ],
+    "grammar": "Countable noun; usually \"the economy\" for one country. Plural for several systems: developing economies. Also \"economy class\" (the cheapest seats) and \"an economy\" = a saving (formal).",
+    "mistakes": "Do not forget \"the\": \"The economy is growing\", not \"Economy is growing\". Do not confuse with \"economics\" (the subject).",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Greek oikos = house. The economy is how a whole country runs its \"household\" of money.",
+    "formation": "Base noun, from Greek oikonomia (household management).",
+    "affixes": [],
+    "forms": [
+     "economies"
+    ]
+   },
+   {
+    "word": "economic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with the economy, trade, industry and money of a country or area.",
+    "bn": "অর্থনৈতিক",
+    "ipa": "/ˌekəˈnɑːmɪk/",
+    "say": "ek-uh-NAH-mik",
+    "ex": {
+     "everyday": "Many families are worried about the current economic situation.",
+     "professional": "Economic conditions in the region have improved since last year.",
+     "speaking": "I think economic growth has changed my city a lot; there are new buildings everywhere.",
+     "writing": "Economic development should not come at the cost of the natural environment."
+    },
+    "syn": [
+     "financial",
+     "commercial",
+     "monetary"
+    ],
+    "ant": [],
+    "col": [
+     "economic growth",
+     "economic development",
+     "economic crisis",
+     "economic policy",
+     "economic benefits",
+     "economic conditions"
+    ],
+    "grammar": "Adjective used only before a noun (economic growth). It is not normally used after be.",
+    "mistakes": "Do not say \"economical growth\" or \"economical crisis\". For the economy, always use \"economic\": \"economic growth\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "The shorter word goes with the bigger topic: economic = about a whole country's economy. The longer word, economical, is about saving money at home.",
+    "formation": "economy (noun) → drop -y, add -ic (adjective ending) → economic. The stress moves to NAH.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "economical",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Using little money, fuel or time; giving good value for what you spend.",
+    "bn": "সাশ্রয়ী; মিতব্যয়ী",
+    "ipa": "/ˌekəˈnɑːmɪkəl/",
+    "say": "ek-uh-NAH-mih-kul",
+    "ex": {
+     "everyday": "It is more economical to cook at home than to order food every day.",
+     "professional": "Shipping by sea is the most economical option for large orders.",
+     "speaking": "I bought a small car because it is economical and easy to park in the city.",
+     "writing": "Public transportation is a more economical and environmentally friendly choice than private cars."
+    },
+    "syn": [
+     "cheap to run",
+     "cost-effective",
+     "money-saving",
+     "thrifty"
+    ],
+    "ant": [
+     "wasteful",
+     "expensive",
+     "uneconomical"
+    ],
+    "col": [
+     "economical car",
+     "economical to run",
+     "economical way",
+     "economical use of fuel",
+     "more economical",
+     "economical option"
+    ],
+    "grammar": "Adjective. Before a noun (an economical car) or after be (It is economical to buy in bulk). Patterns: economical TO + verb; economical WITH something.",
+    "mistakes": "Do not say \"economical problems\" for a country's problems — that is \"economic problems\". Economical only means saving money or resources.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "economiCAL is praCtiCAL: it is about saving money in daily life.",
+    "formation": "economic (adjective) + -al → economical. The longer form has the narrower meaning: not wasteful.",
+    "affixes": [
+     "-ical"
+    ],
+    "forms": []
+   },
+   {
+    "word": "economically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is connected with the economy and money; also, in a way that does not waste money or resources.",
+    "bn": "অর্থনৈতিকভাবে; সাশ্রয়ীভাবে",
+    "ipa": "/ˌekəˈnɑːmɪkli/",
+    "say": "ek-uh-NAH-mik-lee",
+    "ex": {
+     "everyday": "We try to live economically and avoid buying things we do not need.",
+     "professional": "The project is not economically viable at current prices.",
+     "speaking": "My region is economically weaker than the capital, so many young people move away.",
+     "writing": "Economically developed countries should help poorer nations to deal with climate change."
+    },
+    "syn": [
+     "financially",
+     "cheaply",
+     "efficiently"
+    ],
+    "ant": [
+     "wastefully"
+    ],
+    "col": [
+     "economically developed",
+     "economically viable",
+     "economically active",
+     "economically independent",
+     "economically disadvantaged",
+     "live economically"
+    ],
+    "grammar": "Adverb. Before an adjective or participle (economically developed) or after a verb (live economically). It is the adverb of both economic and economical.",
+    "mistakes": "Spelling: economically, not \"economicly\". There is only one adverb for both adjectives.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Words ending in -ic add -ally: basic → basically, economic → economically.",
+    "formation": "economic (adjective) + -ally → economically (adverb). The same adverb also serves economical.",
+    "affixes": [
+     "-ic",
+     "-ally"
+    ],
+    "forms": []
+   },
+   {
+    "word": "economics",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The study of how money, trade and industry work; also, the money side of a plan or business.",
+    "bn": "অর্থনীতি (বিষয়); অর্থশাস্ত্র",
+    "ipa": "/ˌekəˈnɑːmɪks/",
+    "say": "ek-uh-NAH-miks",
+    "ex": {
+     "everyday": "My daughter wants to study economics at university.",
+     "professional": "We need to look at the economics of the project before we approve it.",
+     "speaking": "I studied economics for four years, and it taught me to think about costs and benefits.",
+     "writing": "A basic knowledge of economics helps citizens to understand government decisions about taxes."
+    },
+    "syn": [
+     "economic science",
+     "finance"
+    ],
+    "ant": [],
+    "col": [
+     "study economics",
+     "degree in economics",
+     "professor of economics",
+     "the economics of a project",
+     "home economics"
+    ],
+    "grammar": "Uncountable noun with a singular verb when it means the subject: Economics IS interesting. No article: study economics.",
+    "mistakes": "Do not say \"Economics are difficult\" for the subject. Say \"Economics is difficult\". It ends in -s but it is singular, like mathematics.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "School subjects in -ics are singular: physics, mathematics, economics.",
+    "formation": "economic (adjective) + -s → economics (a field of study, like physics).",
+    "affixes": [
+     "-ics"
+    ],
+    "forms": []
+   },
+   {
+    "word": "economist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who studies or has special knowledge of how money, trade and industry work.",
+    "bn": "অর্থনীতিবিদ",
+    "ipa": "/ɪˈkɑːnəmɪst/",
+    "say": "ih-KAH-nuh-mist",
+    "ex": {
+     "everyday": "An economist on the news explained why food prices are rising.",
+     "professional": "The bank's chief economist expects interest rates to fall next year.",
+     "speaking": "I admire one famous economist from my country who started a bank for poor people.",
+     "writing": "Many economists argue that investment in education brings the highest return for a society."
+    },
+    "syn": [
+     "financial expert",
+     "analyst"
+    ],
+    "ant": [],
+    "col": [
+     "chief economist",
+     "leading economist",
+     "many economists believe",
+     "senior economist",
+     "government economist"
+    ],
+    "grammar": "Countable noun for a person. Common in the pattern: Economists argue / believe / predict that…",
+    "mistakes": "Stress the second syllable, like economy: ih-KAH-nuh-mist, not ek-uh-NAH-mist.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ist is a person: scientist, artist, economist. The stress stays where it is in economy.",
+    "formation": "economy (noun) → drop -y, add -ist (a person) → economist.",
+    "affixes": [
+     "-ist"
+    ],
+    "forms": [
+     "economists"
+    ]
+   }
+  ]
+ }
+]

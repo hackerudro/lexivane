@@ -1,0 +1,952 @@
+[
+ {
+  "id": "empirical",
+  "base": "empirical",
+  "lists": [
+   "awl",
+   "science",
+   "ielts"
+  ],
+  "topics": [
+   "research",
+   "science",
+   "education"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Empirical is the adjective: based on what people have observed, measured or tested, not only on ideas. Empirically is the adverb: by observing or testing. Empiricism is the noun for the idea that knowledge should come from experience and evidence.",
+  "root": {
+   "form": "empeiria",
+   "origin": "Greek",
+   "meaning": "experience: knowledge that comes from trying and seeing"
+  },
+  "usage": {
+   "basic": "There are no facts from real tests to show that the new teaching method works.",
+   "improved": "There is no empirical evidence that the new teaching method works.",
+   "target": "empirical",
+   "why": "\"Empirical evidence\" is the exact name for facts that come from observation, measurement or experiment. It tells the reader what kind of proof is missing.",
+   "avoid": "Do not use \"empirical\" for ordinary personal experience. \"I have empirical knowledge of this restaurant\" sounds strange; say \"I have eaten there many times\"."
+  },
+  "related": [
+   {
+    "word": "evidence",
+    "note": "The facts that show something is true. Empirical evidence is evidence that comes from observation or testing."
+   },
+   {
+    "word": "theoretical",
+    "note": "Based on ideas and reasoning, not on tests. It is the usual contrast: a theoretical model, but an empirical study."
+   },
+   {
+    "word": "anecdotal",
+    "note": "Based on a few personal stories, not on careful study. Anecdotal evidence is much weaker than empirical evidence."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "imperial",
+    "note": "Connected with an empire or an emperor. The letters are similar, but the meaning has nothing to do with evidence."
+   }
+  ],
+  "members": [
+   {
+    "word": "empirical",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Based on what people have observed, measured or tested, not only on ideas or opinions.",
+    "bn": "অভিজ্ঞতালব্ধ; পর্যবেক্ষণ ও পরীক্ষানির্ভর",
+    "ipa": "/ɪmˈpɪrɪkəl/",
+    "say": "im-PEER-ih-kul",
+    "ex": {
+     "everyday": "My grandmother's advice is wise, but it is not empirical proof that the remedy works.",
+     "professional": "The report gives empirical data from three years of customer surveys.",
+     "speaking": "I think teachers should choose methods that have some empirical support, not just methods that are fashionable.",
+     "writing": "Any claim that longer school days improve results should be supported by empirical evidence."
+    },
+    "syn": [
+     "observed",
+     "experimental",
+     "evidence-based"
+    ],
+    "ant": [
+     "theoretical",
+     "speculative"
+    ],
+    "col": [
+     "empirical evidence",
+     "empirical data",
+     "empirical research",
+     "empirical study",
+     "empirical support",
+     "empirical findings"
+    ],
+    "grammar": "Adjective, almost always before a noun: empirical evidence, empirical research. It is rarely used with \"very\".",
+    "mistakes": "Do not confuse empirical with imperial (connected with an empire). In modern English the usual adjective is empirical, so write \"empirical evidence\", not \"empiric evidence\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "EMPIRical sounds a little like EXPERIence, and that is its meaning: knowledge from experience and experiments, not from the armchair.",
+    "formation": "From Greek empeiria (experience), through Latin empiricus. The ending -ical makes the adjective.",
+    "affixes": [
+     "-ical"
+    ],
+    "forms": []
+   },
+   {
+    "word": "empirically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "By observing, measuring or testing something in the real world.",
+    "bn": "পর্যবেক্ষণ ও পরীক্ষার ভিত্তিতে",
+    "ipa": "/ɪmˈpɪrɪkli/",
+    "say": "im-PEER-ik-lee",
+    "ex": {
+     "everyday": "You can check empirically whether the shortcut is faster: just time both routes.",
+     "professional": "The team tested the idea empirically before spending money on it.",
+     "speaking": "I like to test study tips empirically, so I try each one for a week and compare my scores.",
+     "writing": "A theory of learning has little value unless it can be tested empirically."
+    },
+    "syn": [
+     "experimentally",
+     "by observation"
+    ],
+    "ant": [
+     "theoretically"
+    ],
+    "col": [
+     "test empirically",
+     "empirically supported",
+     "empirically based",
+     "verify empirically",
+     "demonstrate empirically"
+    ],
+    "grammar": "Adverb. After the verb (test something empirically) or before a past participle or adjective (empirically supported, empirically based).",
+    "mistakes": "Spelling: empirical + -ly = empirically, with -ally at the end. Do not write \"empiricly\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "empirical + ly. If you can check it with your eyes or with a measuring tool, you can check it empirically.",
+    "formation": "empirical (adjective) + -ly → empirically (adverb).",
+    "affixes": [
+     "-ical",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "empiricism",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The idea that knowledge should come from experience, observation and tests, not from theory alone.",
+    "bn": "অভিজ্ঞতাবাদ",
+    "ipa": "/ɪmˈpɪrɪsɪzəm/",
+    "say": "im-PEER-ih-siz-um",
+    "ex": {
+     "everyday": "My uncle's empiricism is simple: he believes nothing until he has seen it himself.",
+     "professional": "The company's culture of empiricism means that every new idea is tried with real users first.",
+     "speaking": "I admire scientists for their empiricism, because they keep checking ideas against the facts.",
+     "writing": "Modern science grew out of empiricism, the view that claims must be checked against observation."
+    },
+    "syn": [],
+    "ant": [
+     "rationalism"
+    ],
+    "col": [
+     "scientific empiricism",
+     "strict empiricism",
+     "a tradition of empiricism",
+     "the principles of empiricism"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"an\". A person who follows this idea is an empiricist.",
+    "mistakes": "Do not use empiricism to mean \"experience\". Say \"She has a lot of experience\", not \"She has a lot of empiricism\". Empiricism is the name of an idea about knowledge.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "-ism is the ending for a belief or a system of ideas (realism, optimism). Empiricism is the belief in evidence from experience.",
+    "formation": "empiric- (the stem of empirical) + -ism (a belief or system of ideas) → empiricism.",
+    "affixes": [
+     "-ism"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "replicate",
+  "base": "replicate",
+  "lists": [
+   "science",
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "research",
+   "science"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Replicate is the action: to do a study again in the same way to see whether the result is the same, or to copy something exactly. Replication is the act of doing this, or the repeated study. Replicable describes a result or method that other people can repeat. A replica is an exact copy of an object.",
+  "root": {
+   "form": "re- + plicare",
+   "origin": "Latin",
+   "meaning": "back, again + to fold: to fold back, to repeat"
+  },
+  "usage": {
+   "basic": "Other scientists did the same experiment again in the same way, but they did not get the same result.",
+   "improved": "Other scientists could not replicate the result.",
+   "target": "replicate",
+   "why": "\"Replicate\" says in one word that the study was repeated in the same way in order to check the result. It is the standard verb in research writing.",
+   "avoid": "Do not use \"replicate\" for simply saying or doing something a second time. \"Can you replicate your phone number?\" is wrong; say \"Can you repeat your phone number?\""
+  },
+  "related": [
+   {
+    "word": "repeat",
+    "note": "The everyday word: to say or do something again. Replicate is narrower: to produce the same thing or the same result again."
+   },
+   {
+    "word": "reproduce",
+    "note": "To produce the same result or a copy again. In research it is very close to replicate."
+   },
+   {
+    "word": "duplicate",
+    "note": "To make an exact copy of something, such as a key or a document."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "replace",
+    "note": "To put a new thing in the place of an old one. It does not mean to copy."
+   }
+  ],
+  "members": [
+   {
+    "word": "replicate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To do a study or test again in the same way to check that the result is the same; also to copy something exactly.",
+    "bn": "(গবেষণা বা পরীক্ষা) হুবহু আবার করা; অবিকল নকল করা",
+    "ipa": "/ˈreplɪkeɪt/",
+    "say": "REP-lih-kayt",
+    "ex": {
+     "everyday": "I tried to replicate my mother's biryani, but hers still tastes better.",
+     "professional": "We hope to replicate the success of the pilot project in our other branches.",
+     "speaking": "When I see a good study routine online, I try to replicate it for a week to see if it works for me.",
+     "writing": "A finding should not be treated as reliable until independent researchers have replicated it."
+    },
+    "syn": [
+     "repeat",
+     "reproduce",
+     "copy",
+     "duplicate"
+    ],
+    "ant": [],
+    "col": [
+     "replicate a study",
+     "replicate the results",
+     "replicate the findings",
+     "replicate the success",
+     "difficult to replicate",
+     "successfully replicate"
+    ],
+    "grammar": "Transitive verb: replicate + noun (replicate a study, replicate the results). Often passive: The results were replicated in a larger study.",
+    "mistakes": "Do not use replicate for saying or doing something a second time in daily life. Say \"Please repeat the question\", not \"Please replicate the question\". Replicate means producing the same thing or the same result again.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "REPLIcate → REPLIca: to replicate is to make a replica of a study or of a result.",
+    "formation": "From Latin replicare (to fold back, to repeat): re- (again) + plicare (to fold). The ending -ate marks the verb.",
+    "affixes": [
+     "re-",
+     "-ate"
+    ],
+    "forms": [
+     "replicates",
+     "replicated",
+     "replicating"
+    ]
+   },
+   {
+    "word": "replication",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of doing a study again to check its result, or of copying something exactly; also the repeated study itself.",
+    "bn": "পুনরাবৃত্তি; একই গবেষণা আবার করে দেখা",
+    "ipa": "/ˌreplɪˈkeɪʃən/",
+    "say": "rep-lih-KAY-shun",
+    "ex": {
+     "everyday": "Exact replication of my aunt's recipe is impossible because she never measures anything.",
+     "professional": "Clear written procedures make replication of the process possible at every factory.",
+     "speaking": "I learned in my research methods class that replication is how scientists check each other's work.",
+     "writing": "Journals should encourage replication, since a single study rarely settles a question."
+    },
+    "syn": [
+     "repetition",
+     "reproduction",
+     "duplication"
+    ],
+    "ant": [],
+    "col": [
+     "replication study",
+     "replication of the results",
+     "independent replication",
+     "allow replication",
+     "exact replication",
+     "an attempt at replication"
+    ],
+    "grammar": "Uncountable for the process (replication of a study); countable for one repeated study (two replications). Pattern: the replication OF something.",
+    "mistakes": "Do not say \"make a replication\" for copying a document; say \"make a copy\". Replication is used for studies, results and processes, and in biology for cells or viruses copying themselves.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "replicate + ion: drop the e and add -ion. Replication is the act of replicating.",
+    "formation": "replicate (verb) → drop -e + -ion → replication (noun).",
+    "affixes": [
+     "re-",
+     "-ation"
+    ],
+    "forms": [
+     "replications"
+    ]
+   },
+   {
+    "word": "replicable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Able to be done again by other people in the same way, with the same result.",
+    "bn": "পুনরাবৃত্তিযোগ্য; আবার করলে একই ফল পাওয়া যায় এমন",
+    "ipa": "/ˈreplɪkəbəl/",
+    "say": "REP-lih-kuh-bul",
+    "ex": {
+     "everyday": "A good recipe should be replicable, so that anyone who follows it gets the same cake.",
+     "professional": "We need a replicable process, not a result that depends on one talented employee.",
+     "speaking": "In my opinion, a result is only convincing if it is replicable by people who were not part of the first study.",
+     "writing": "Research methods must be described in enough detail to make the findings replicable."
+    },
+    "syn": [
+     "repeatable",
+     "reproducible"
+    ],
+    "ant": [
+     "unrepeatable"
+    ],
+    "col": [
+     "replicable results",
+     "replicable findings",
+     "a replicable method",
+     "easily replicable",
+     "a replicable model"
+    ],
+    "grammar": "Adjective. Before a noun (a replicable result) or after be (The findings are replicable). Often with BY: replicable by other teams.",
+    "mistakes": "Do not write \"replicatable\". The -ate ending disappears: replicate → replicable.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "replic(ate) + able = able to be replicated.",
+    "formation": "replicate (verb) → replic- + -able (can be done) → replicable. The -ate ending is dropped.",
+    "affixes": [
+     "re-",
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "replica",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An exact copy of an object, often in a smaller size.",
+    "bn": "হুবহু নকল; প্রতিরূপ",
+    "ipa": "/ˈreplɪkə/",
+    "say": "REP-lih-kuh",
+    "ex": {
+     "everyday": "He keeps a small replica of a rickshaw on his desk.",
+     "professional": "The museum shop sells replicas of the most famous statues in its collection.",
+     "speaking": "When I visited the museum, I bought a tiny replica of an old sailing ship as a souvenir.",
+     "writing": "Displaying a replica allows the public to see a fragile object while the original is kept safe."
+    },
+    "syn": [
+     "copy",
+     "model",
+     "reproduction"
+    ],
+    "ant": [
+     "original"
+    ],
+    "col": [
+     "an exact replica",
+     "a replica of",
+     "a full-size replica",
+     "a scale replica",
+     "a faithful replica"
+    ],
+    "grammar": "Countable noun. Pattern: a replica OF something (a replica of the old bridge).",
+    "mistakes": "Do not use replica for a copy of a document or a file; say \"a copy of the letter\". A replica is a carefully made copy of an object, such as a building, a ship or a statue.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A replica REPLIcates the original: the same shape and the same look.",
+    "formation": "From Italian replica (a repeat), from the same Latin verb replicare that gives replicate. It belongs to the family by its root; it is not formed by adding an ending to replicate.",
+    "affixes": [],
+    "forms": [
+     "replicas"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "statistic",
+  "base": "statistic",
+  "lists": [
+   "awl",
+   "science",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "research",
+   "science",
+   "economy",
+   "education"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "A statistic is one number that shows a fact about a group. Statistics (the plural) are such numbers, and statistics is also the science of collecting and studying them. Statistical describes things connected with these numbers. Statistically is the adverb. A statistician is a person who works with statistics.",
+  "root": {
+   "form": "status",
+   "origin": "Latin, through German Statistik",
+   "meaning": "state: statistics were at first facts collected about a state"
+  },
+  "usage": {
+   "basic": "The numbers show that more people are using public transport.",
+   "improved": "The statistics show that more people are using public transport.",
+   "target": "statistics",
+   "why": "\"Statistics\" tells the reader that the numbers were collected and counted in an organized way. \"Numbers\" is vague and could mean anything.",
+   "avoid": "Do not use \"statistics\" for a simple fact you can just state. \"The statistics of my family is five people\" is wrong; say \"There are five people in my family\"."
+  },
+  "related": [
+   {
+    "word": "data",
+    "note": "Facts or numbers collected for study. Statistics are what you produce when you count and summarize data."
+   },
+   {
+    "word": "figure",
+    "note": "A number, especially an official one: unemployment figures. Less technical than statistic."
+   },
+   {
+    "word": "percentage",
+    "note": "An amount shown as a part of 100. Many statistics are given as percentages."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "static",
+    "note": "Not moving or changing. It looks like the start of statistic but is a different word."
+   },
+   {
+    "word": "status",
+    "note": "The position or state of a person or thing (marital status). It shares the Latin root but is not in this family."
+   }
+  ],
+  "members": [
+   {
+    "word": "statistic",
+    "pos": "noun",
+    "role": "base",
+    "def": "A number that shows a fact about a group of people or things. The plural, statistics, is also the name of the science of collecting and studying such numbers.",
+    "bn": "পরিসংখ্যান; সংখ্যায় প্রকাশিত তথ্য",
+    "ipa": "/stəˈtɪstɪk/",
+    "say": "stuh-TIS-tik",
+    "ex": {
+     "everyday": "One statistic in the news report surprised everyone at the dinner table.",
+     "professional": "The sales statistics for the last quarter will be presented on Monday.",
+     "speaking": "I studied statistics for one semester, and it changed how I read the news.",
+     "writing": "Official statistics on road accidents can help governments decide where to spend money on safety."
+    },
+    "syn": [
+     "figure",
+     "number"
+    ],
+    "ant": [],
+    "col": [
+     "official statistics",
+     "statistics show",
+     "according to statistics",
+     "a key statistic",
+     "crime statistics",
+     "collect statistics"
+    ],
+    "grammar": "Countable: a statistic, the statistics. Statistics meaning numbers takes a plural verb (The statistics show...). Statistics meaning the subject of study takes a singular verb (Statistics is a difficult subject).",
+    "mistakes": "Do not say \"The statistics shows\" when you mean the numbers; say \"The statistics show\". Use a singular verb only for the subject of study: \"Statistics is my favorite course\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "STATistics began as numbers about the STATe: population, births and taxes.",
+    "formation": "From German Statistik, from Latin status (state): at first, facts collected about a state. The singular statistic was formed later from statistics.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": [
+     "statistics"
+    ]
+   },
+   {
+    "word": "statistical",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with numbers that have been collected to show facts about a group.",
+    "bn": "পরিসংখ্যানগত; পরিসংখ্যান-সংক্রান্ত",
+    "ipa": "/stəˈtɪstɪkəl/",
+    "say": "stuh-TIS-tih-kul",
+    "ex": {
+     "everyday": "The weather app uses statistical records from the last thirty years.",
+     "professional": "Our analysts ran a statistical test on the customer data.",
+     "speaking": "I'm not good at statistical work, so I usually ask my friend to check my numbers.",
+     "writing": "Statistical analysis can reveal patterns that are impossible to see in individual cases."
+    },
+    "syn": [
+     "numerical"
+    ],
+    "ant": [],
+    "col": [
+     "statistical analysis",
+     "statistical data",
+     "statistical evidence",
+     "statistical methods",
+     "statistical test",
+     "statistical significance"
+    ],
+    "grammar": "Adjective, used before a noun: statistical analysis, statistical methods. It is not used with \"very\".",
+    "mistakes": "In formal writing, use the adjective before a noun: \"statistical analysis\", not \"statistic analysis\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "statistic + al: the ending -al means \"connected with\", as in musical and national.",
+    "formation": "statistic (noun) + -al → statistical (adjective).",
+    "affixes": [
+     "-ic",
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "statistically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is connected with, or shown by, collected numbers.",
+    "bn": "পরিসংখ্যানগতভাবে; পরিসংখ্যানের বিচারে",
+    "ipa": "/stəˈtɪstɪkli/",
+    "say": "stuh-TIS-tik-lee",
+    "ex": {
+     "everyday": "My brother kept a record all year and says that, statistically, our bus is late one day in five.",
+     "professional": "The difference between the two groups was not statistically significant.",
+     "speaking": "I know that statistically my chances of winning are tiny, but I still enjoy entering competitions.",
+     "writing": "A sample must be large enough to produce statistically reliable results."
+    },
+    "syn": [
+     "numerically"
+    ],
+    "ant": [],
+    "col": [
+     "statistically significant",
+     "statistically speaking",
+     "statistically reliable",
+     "statistically likely",
+     "statistically valid"
+    ],
+    "grammar": "Adverb. Before an adjective (statistically significant) or at the start of a sentence or clause, with a comma (Statistically, ...).",
+    "mistakes": "Spelling: statistical + -ly = statistically, not \"statisticly\". Before an adjective use the adverb: \"statistically significant\", not \"statistical significant\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "statistical + ly. Remember the famous pair: statistically significant.",
+    "formation": "statistical (adjective) + -ly → statistically (adverb).",
+    "affixes": [
+     "-ical",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "statistician",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is to collect and study numbers that show facts about groups.",
+    "bn": "পরিসংখ্যানবিদ",
+    "ipa": "/ˌstætɪˈstɪʃən/",
+    "say": "stat-ih-STISH-un",
+    "ex": {
+     "everyday": "My cousin works as a statistician for a health organization.",
+     "professional": "We hired a statistician to check the design of our customer survey.",
+     "speaking": "If I were better at math, I would love to be a statistician, because I enjoy finding patterns.",
+     "writing": "Statisticians play an important role in planning studies and in checking their conclusions."
+    },
+    "syn": [
+     "data analyst"
+    ],
+    "ant": [],
+    "col": [
+     "a government statistician",
+     "a professional statistician",
+     "a medical statistician",
+     "consult a statistician",
+     "work as a statistician"
+    ],
+    "grammar": "Countable noun for a person: a statistician, two statisticians. The main stress moves to the third syllable: stat-ih-STISH-un.",
+    "mistakes": "Do not say \"statistic expert\" or \"statisticist\". The word for the person is statistician, like musician and politician.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ician is the ending for an expert: music → musician, statistics → statistician.",
+    "formation": "statistic (noun) + -ian (a person who works with something) → statistician.",
+    "affixes": [
+     "-ician"
+    ],
+    "forms": [
+     "statisticians"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "infer",
+  "base": "infer",
+  "lists": [
+   "awl",
+   "science",
+   "ielts"
+  ],
+  "topics": [
+   "research",
+   "science",
+   "education"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Infer is the action: to form an opinion from the facts you have, when nobody tells you directly. An inference is the opinion you reach, or the act of reaching it. Inferential describes reasoning or statistics that work in this way.",
+  "root": {
+   "form": "in- + ferre",
+   "origin": "Latin",
+   "meaning": "in + to carry: to bring in a conclusion"
+  },
+  "usage": {
+   "basic": "From the number of empty seats, we can make a careful guess that the tickets are too expensive.",
+   "improved": "From the number of empty seats, we can infer that the tickets are too expensive.",
+   "target": "infer",
+   "why": "\"Infer\" shows that the conclusion comes from evidence and reasoning. \"Guess\" suggests that there is little or no evidence.",
+   "avoid": "Do not use \"infer\" for what a speaker does. The speaker implies; the listener infers. In a relaxed chat, \"I guess\" or \"I suppose\" sounds more natural than \"I infer\"."
+  },
+  "related": [
+   {
+    "word": "imply",
+    "note": "To suggest something without saying it directly. It is the other side of infer: the writer implies, the reader infers."
+   },
+   {
+    "word": "conclude",
+    "note": "To decide that something is true after thinking about the facts. More general and more common than infer."
+   },
+   {
+    "word": "deduce",
+    "note": "To reach an answer by careful reasoning from what is known. Very close to infer, with a stronger sense of step-by-step logic."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "inferior",
+    "note": "Lower in quality or rank. It starts with the same letters but has no connection with reasoning."
+   },
+   {
+    "word": "interfere",
+    "note": "To get involved in a situation where you are not wanted. Similar sound, different meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "infer",
+    "pos": "verb",
+    "role": "base",
+    "def": "To form an opinion from the facts you have, although nobody has told you directly.",
+    "bn": "(তথ্য বা লক্ষণ দেখে) অনুমান করা; সিদ্ধান্তে পৌঁছানো",
+    "ipa": "/ɪnˈfɜːr/",
+    "say": "in-FUR",
+    "ex": {
+     "everyday": "From her big smile, I inferred that the interview had gone well.",
+     "professional": "We can infer from the sales figures that customers prefer the smaller size.",
+     "speaking": "When my friend stopped answering my messages, I inferred that she was busy with her exams.",
+     "writing": "It would be wrong to infer a cause from a single survey of this kind."
+    },
+    "syn": [
+     "conclude",
+     "deduce",
+     "gather"
+    ],
+    "ant": [],
+    "col": [
+     "infer from",
+     "infer that",
+     "infer the meaning",
+     "reasonably infer",
+     "can be inferred",
+     "infer a conclusion"
+    ],
+    "grammar": "Transitive verb. Patterns: infer + that clause (I inferred that he was tired); infer something FROM something (infer a rule from examples). The r is doubled: inferred, inferring.",
+    "mistakes": "Do not confuse infer and imply. The speaker implies (suggests without saying); the listener infers (works it out). In careful English, say \"Are you implying that I am lazy?\", not \"Are you inferring that I am lazy?\"",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "INfer = bring a conclusion IN from the evidence. IMply = the speaker puts a hidden message into the words.",
+    "formation": "From Latin inferre: in- (in) + ferre (to carry). The same root is in refer, prefer and transfer.",
+    "affixes": [
+     "in-"
+    ],
+    "forms": [
+     "infers",
+     "inferred",
+     "inferring"
+    ]
+   },
+   {
+    "word": "inference",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An opinion that you form from the facts you have; also the act of forming it.",
+    "bn": "অনুমান; তথ্য থেকে টানা সিদ্ধান্ত",
+    "ipa": "/ˈɪnfərəns/",
+    "say": "IN-fer-uns",
+    "ex": {
+     "everyday": "His inference that I was angry was wrong; I was only tired.",
+     "professional": "The manager drew the wrong inference from one bad month of sales.",
+     "speaking": "In reading tests, I find questions about inference harder than questions about facts.",
+     "writing": "Any inference about the whole population depends on how the sample was chosen."
+    },
+    "syn": [
+     "conclusion",
+     "deduction"
+    ],
+    "ant": [],
+    "col": [
+     "draw an inference",
+     "make an inference",
+     "a reasonable inference",
+     "by inference",
+     "an inference from the data"
+    ],
+    "grammar": "Countable (draw an inference, two inferences) and uncountable (a process of inference). Verbs: draw or make an inference. Patterns: an inference FROM the facts; an inference ABOUT something.",
+    "mistakes": "Do not say \"do an inference\" or \"take an inference\". Say \"draw an inference\" or \"make an inference\". Spelling: one r in inference, although inferred has two.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "inFER → INference: the stress moves to the first syllable, as in reFER → REFerence.",
+    "formation": "infer (verb) + -ence → inference (noun). Only one r, and the stress moves to the first syllable.",
+    "affixes": [
+     "in-",
+     "-ence"
+    ],
+    "forms": [
+     "inferences"
+    ]
+   },
+   {
+    "word": "inferential",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Based on forming opinions from facts, or connected with this kind of reasoning.",
+    "bn": "অনুমানমূলক; অনুমাননির্ভর",
+    "ipa": "/ˌɪnfəˈrenʃəl/",
+    "say": "in-fuh-REN-shul",
+    "ex": {
+     "everyday": "The detective in the story uses inferential thinking to work out who took the money.",
+     "professional": "The course covers descriptive and inferential statistics for business students.",
+     "speaking": "I think inferential questions are the hardest part of a reading test, because the answer is not written in the text.",
+     "writing": "Inferential statistics allow researchers to draw conclusions about a population from a sample."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "inferential statistics",
+     "inferential reasoning",
+     "inferential questions",
+     "inferential thinking",
+     "inferential skills"
+    ],
+    "grammar": "Adjective, used before a noun: inferential statistics, inferential reasoning. It is a technical word, found mostly in research and education.",
+    "mistakes": "Do not use inferential to describe a person (\"an inferential student\"). It describes reasoning, questions, skills or statistics.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "inference → inferential, like influence → influential: -ce changes to -tial.",
+    "formation": "inference (noun) → inferen- + -tial → inferential (adjective). The c changes to t.",
+    "affixes": [
+     "in-",
+     "-ial"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "deduce",
+  "base": "deduce",
+  "lists": [
+   "awl",
+   "science",
+   "ielts"
+  ],
+  "topics": [
+   "research",
+   "science",
+   "education"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Deduce is the action: to reach an answer by reasoning carefully from facts or rules you already know. A deduction is the answer you reach, or this way of reasoning. Deductive describes reasoning that moves from a general rule to a particular case.",
+  "root": {
+   "form": "de- + ducere",
+   "origin": "Latin",
+   "meaning": "down, away + to lead: to lead a conclusion down from what is known"
+  },
+  "usage": {
+   "basic": "From the wet umbrella by the door, I worked out by thinking that she had just come home.",
+   "improved": "From the wet umbrella by the door, I deduced that she had just come home.",
+   "target": "deduced",
+   "why": "\"Deduced\" shows that the conclusion was reached step by step from evidence. It is shorter and more exact than \"worked out by thinking\".",
+   "avoid": "\"Deduce\" is formal. With friends, \"work out\" or \"figure out\" is more natural. And do not use it for taking money away from a total: that verb is \"deduct\"."
+  },
+  "related": [
+   {
+    "word": "infer",
+    "note": "To form an opinion from the facts you have. Very close to deduce; deduce suggests stricter, step-by-step logic."
+   },
+   {
+    "word": "conclude",
+    "note": "To decide that something is true after thinking about it. The general, common word."
+   },
+   {
+    "word": "work out",
+    "note": "The everyday phrasal verb: \"I worked out who had sent the card.\""
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "deduct",
+    "note": "To take an amount away from a total (deduct tax from wages). It shares the noun deduction, but the verb is different."
+   },
+   {
+    "word": "reduce",
+    "note": "To make something smaller or less. Same Latin root, different prefix and meaning."
+   },
+   {
+    "word": "induce",
+    "note": "To cause something or persuade someone. Inductive reasoning is the partner of deductive reasoning."
+   }
+  ],
+  "members": [
+   {
+    "word": "deduce",
+    "pos": "verb",
+    "role": "base",
+    "def": "To reach an answer or opinion by thinking carefully about the facts or rules you already know.",
+    "bn": "যুক্তি দিয়ে সিদ্ধান্তে পৌঁছানো; বিচার-বিবেচনা করে বুঝে নেওয়া",
+    "ipa": "/dɪˈduːs/",
+    "say": "dih-DOOS",
+    "ex": {
+     "everyday": "From the muddy shoes in the hall, I deduced that the children had been playing outside.",
+     "professional": "The engineer deduced the cause of the fault from the error log.",
+     "speaking": "I looked at the clues one by one and finally deduced who had sent me the unsigned birthday card.",
+     "writing": "From these two general principles, we can deduce what will happen in a particular case."
+    },
+    "syn": [
+     "conclude",
+     "infer",
+     "work out",
+     "reason"
+    ],
+    "ant": [],
+    "col": [
+     "deduce from",
+     "deduce that",
+     "deduce the cause",
+     "deduce the meaning",
+     "be deduced from",
+     "logically deduce"
+    ],
+    "grammar": "Transitive verb. Patterns: deduce + that clause; deduce something FROM something (deduce the answer from the clues); deduce + wh- clause (deduce what happened).",
+    "mistakes": "Do not confuse deduce and deduct. \"The bank deduced a fee\" is wrong; say \"The bank deducted a fee\". Deduce is about reasoning; deduct is about taking an amount away.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A DEtective DEduces: clue by clue, the facts lead down to one answer.",
+    "formation": "From Latin deducere: de- (down, away) + ducere (to lead). The same root is in reduce, produce and introduce.",
+    "affixes": [
+     "de-"
+    ],
+    "forms": [
+     "deduces",
+     "deduced",
+     "deducing"
+    ]
+   },
+   {
+    "word": "deduction",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An answer or opinion reached by careful reasoning from known facts; also this way of reasoning. The same word also means an amount taken away from a total.",
+    "bn": "যুক্তিনির্ভর সিদ্ধান্ত, অবরোহ; (টাকার ক্ষেত্রে) কর্তন",
+    "ipa": "/dɪˈdʌkʃən/",
+    "say": "dih-DUK-shun",
+    "ex": {
+     "everyday": "Her deduction was correct: the cat had eaten the fish.",
+     "professional": "By a process of deduction, the auditors found where the money had gone.",
+     "speaking": "I enjoy detective stories because I like to follow each deduction and test it against the clues.",
+     "writing": "Scientific knowledge depends on both observation and logical deduction."
+    },
+    "syn": [
+     "conclusion",
+     "inference",
+     "reasoning"
+    ],
+    "ant": [],
+    "col": [
+     "logical deduction",
+     "a process of deduction",
+     "by deduction",
+     "make a deduction",
+     "powers of deduction",
+     "tax deduction"
+    ],
+    "grammar": "Countable for one conclusion (a clever deduction) and uncountable for the method (by deduction). It is the noun of two verbs, deduce (to reason) and deduct (to take away), so \"a tax deduction\" is also correct.",
+    "mistakes": "Do not write \"deducement\". The noun is deduction. Say \"make a deduction\", not \"do a deduction\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "deduCe → deduCTion, like produce → production and reduce → reduction.",
+    "formation": "deduce (verb) → deduc- + -tion → deduction (noun), like reduce → reduction.",
+    "affixes": [
+     "de-",
+     "-tion"
+    ],
+    "forms": [
+     "deductions"
+    ]
+   },
+   {
+    "word": "deductive",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Using general rules or known facts to reach a conclusion about a particular case.",
+    "bn": "অবরোহী; সাধারণ নিয়ম থেকে বিশেষ সিদ্ধান্তে পৌঁছানোর (যুক্তি)",
+    "ipa": "/dɪˈdʌktɪv/",
+    "say": "dih-DUK-tiv",
+    "ex": {
+     "everyday": "Solving a number puzzle is good practice in deductive thinking.",
+     "professional": "The training uses a deductive approach: first the rule, then the examples.",
+     "speaking": "My grammar teacher used a deductive method, so she always explained the rule before we practiced.",
+     "writing": "Deductive reasoning begins with a general statement and applies it to individual cases."
+    },
+    "syn": [],
+    "ant": [
+     "inductive"
+    ],
+    "col": [
+     "deductive reasoning",
+     "deductive logic",
+     "deductive approach",
+     "deductive method",
+     "deductive argument"
+    ],
+    "grammar": "Adjective, used before a noun: deductive reasoning, a deductive approach. Its partner word is inductive (from particular cases to a general rule).",
+    "mistakes": "Do not mix up deductive and inductive. Deductive: from a general rule to a particular case. Inductive: from many particular cases to a general rule.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Deductive goes DOWN (de-) from the rule to the case; inductive goes IN to a rule from the cases.",
+    "formation": "deduct- (the stem of deduction) + -ive → deductive (adjective).",
+    "affixes": [
+     "de-",
+     "-ive"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

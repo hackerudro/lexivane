@@ -1,0 +1,999 @@
+[
+ {
+  "id": "exploit",
+  "base": "exploit",
+  "lists": [
+   "awl",
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "society",
+   "employment",
+   "economy",
+   "environment"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Exploit is the action: to treat someone unfairly in order to gain from their work, or to make full use of a chance or a resource. Exploitation is the noun for this unfair treatment or this use. Exploitative describes a person, a job or a system that treats people unfairly for profit.",
+  "root": {
+   "form": "explicitum (from explicare)",
+   "origin": "Latin, through Old French esploit",
+   "meaning": "something unfolded or carried out: an achievement, and later the idea of getting use out of something"
+  },
+  "usage": {
+   "basic": "Some factories make people work very long hours for very little money because these people have no other choice.",
+   "improved": "Some factories exploit workers who have no other choice, with very long hours and very low pay.",
+   "target": "exploit",
+   "why": "\"Exploit\" says in one word that the treatment is unfair and that someone is gaining from it. It is the usual word in writing about work, poverty and rights.",
+   "avoid": "Be careful when the object is a person. \"The manager exploits his staff\" is a strong criticism. If you only mean that someone uses another person's skills well, say \"She makes good use of her assistant's skills\", not \"She exploits her assistant\"."
+  },
+  "related": [
+   {
+    "word": "take advantage of",
+    "note": "The everyday phrase. With a chance it is positive (take advantage of an offer); with a person it is negative, like exploit."
+   },
+   {
+    "word": "abuse",
+    "note": "To treat someone badly or to use power in a wrong way. It is wider than exploit, which is about gaining from someone unfairly."
+   },
+   {
+    "word": "utilize",
+    "note": "A formal word for \"use\". It is neutral, so it is safer than exploit when you only mean \"make use of\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "exploit",
+    "pos": "verb",
+    "role": "base",
+    "def": "To treat a person unfairly in order to gain money or an advantage from their work or their weak position.",
+    "bn": "শোষণ করা; অন্যায় সুবিধা নেওয়া",
+    "ipa": "/ɪkˈsplɔɪt/",
+    "say": "ik-SPLOYT",
+    "ex": {
+     "everyday": "That landlord exploits students by charging high rent for tiny rooms.",
+     "professional": "The audit found that one supplier had exploited its workers by not paying them for overtime.",
+     "speaking": "I think some online shops exploit people's fear of missing out to make them buy quickly.",
+     "writing": "Stronger laws are needed to stop employers from exploiting workers who do not know their rights."
+    },
+    "syn": [
+     "take advantage of",
+     "abuse",
+     "use"
+    ],
+    "ant": [],
+    "col": [
+     "exploit workers",
+     "exploit a weakness",
+     "exploit an opportunity",
+     "exploit natural resources",
+     "exploit a loophole",
+     "fully exploit"
+    ],
+    "grammar": "Transitive verb: exploit someone or something. With people it is negative (exploit workers). With things it can be neutral or positive (exploit an opportunity, exploit natural resources). There is also a noun, an exploit, stressed on the first part (EK-sployt): a brave or exciting act, usually in the plural (\"his exploits at sea\").",
+    "mistakes": "Do not use exploit about a person when you only mean \"get help from\". \"I exploited my teacher to improve my English\" sounds as if you treated the teacher badly. Say \"My teacher helped me to improve my English\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Think of squeezing an orange until every drop is OUT (ex-). You can squeeze a good chance like that, but squeezing people like that is unfair. Both are \"exploit\".",
+    "formation": "The base word of the family. It came into English from Old French esploit, which first meant an achievement or a success.",
+    "affixes": [],
+    "forms": [
+     "exploits",
+     "exploited",
+     "exploiting"
+    ],
+    "senses": [
+     {
+      "id": "exploit|verb#2",
+      "def": "To make full and good use of a chance, a skill or a resource.",
+      "bn": "পুরোপুরি কাজে লাগানো",
+      "ex": "The team exploited every chance to score in the second half."
+     }
+    ]
+   },
+   {
+    "word": "exploitation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Unfair treatment of people in order to gain from their work; also, the use of land, oil or other resources.",
+    "bn": "শোষণ; (সম্পদের) আহরণ ও ব্যবহার",
+    "ipa": "/ˌɛksplɔɪˈteɪʃən/",
+    "say": "ek-sploy-TAY-shun",
+    "ex": {
+     "everyday": "The film is about the exploitation of young workers in a clothing factory.",
+     "professional": "Our company checks every supplier for signs of worker exploitation.",
+     "speaking": "In my view, an unpaid internship that lasts a whole year is a form of exploitation.",
+     "writing": "The exploitation of forests for short-term profit often causes long-term damage to local communities."
+    },
+    "syn": [
+     "abuse",
+     "mistreatment",
+     "use"
+    ],
+    "ant": [],
+    "col": [
+     "the exploitation of workers",
+     "labor exploitation",
+     "economic exploitation",
+     "the exploitation of natural resources",
+     "commercial exploitation",
+     "protect someone from exploitation"
+    ],
+    "grammar": "Uncountable noun, usually followed by \"of\": the exploitation of workers, the exploitation of natural resources. With people it is always negative; with resources it can be neutral.",
+    "mistakes": "The noun is exploitation. Do not write \"exploitment\": say \"the exploitation of workers\", not \"the exploitment of workers\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "exploit + ation, like explore → exploration. The stress moves to TAY: ek-sploy-TAY-shun.",
+    "formation": "exploit (verb) + -ation → exploitation (noun).",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": []
+   },
+   {
+    "word": "exploitative",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Treating people unfairly in order to make money or gain an advantage from them.",
+    "bn": "শোষণমূলক",
+    "ipa": "/ɪkˈsplɔɪtətɪv/",
+    "say": "ik-SPLOY-tuh-tiv",
+    "ex": {
+     "everyday": "She left the job because the hours were long and the pay was exploitative.",
+     "professional": "The agency was criticized for the exploitative contracts it gave to new models.",
+     "speaking": "I try not to buy from brands with exploitative working conditions, although it is hard to know for sure.",
+     "writing": "Clear labor laws can protect migrant workers from exploitative employers."
+    },
+    "syn": [
+     "unfair",
+     "abusive"
+    ],
+    "ant": [
+     "fair"
+    ],
+    "col": [
+     "an exploitative employer",
+     "exploitative practices",
+     "exploitative working conditions",
+     "an exploitative relationship",
+     "an exploitative contract"
+    ],
+    "grammar": "Adjective, before a noun (exploitative practices) or after \"be\" (the contract is exploitative). A shorter form, exploitive, also exists, mainly in American English, but exploitative is more common.",
+    "mistakes": "Do not use exploited when you mean exploitative. An exploited worker is the person who is treated unfairly; an exploitative employer is the one who treats others unfairly.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "The ending -ative describes what someone tends to do: a talkative person tends to talk, and an exploitative boss tends to exploit people.",
+    "formation": "exploit (verb) + -ative → exploitative (adjective).",
+    "affixes": [
+     "-ative"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "extend",
+  "base": "extend",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "education",
+   "employment",
+   "economy"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Extend is the action: to make something longer, larger or last for more time, or to reach as far as a place. Extension is the act of extending, or the extra part or extra time that is added. Extensive describes something that covers a large area or a large amount. Extensively is the adverb: a lot, or over a wide area. Extent is how large, serious or important something is.",
+  "root": {
+   "form": "extendere (ex- + tendere)",
+   "origin": "Latin",
+   "meaning": "to stretch out: ex- (out) + tendere (to stretch)"
+  },
+  "usage": {
+   "basic": "The library decided to stay open for more hours during the exam period.",
+   "improved": "The library decided to extend its opening hours during the exam period.",
+   "target": "extend",
+   "why": "\"Extend\" is the exact verb for making a period of time, a deadline or a service longer. It is short, clear and common in formal writing.",
+   "avoid": "Do not use \"extend\" when something grows in number or in every direction; that is \"increase\" or \"expand\". Say \"The company expanded its sales team\", not \"extended its sales team\". In casual talk \"extend your hand\" sounds stiff; say \"hold out your hand\"."
+  },
+  "related": [
+   {
+    "word": "expand",
+    "note": "To become bigger in size, number or range. A business expands; a deadline or a road is extended."
+   },
+   {
+    "word": "prolong",
+    "note": "To make something last longer, often something unpleasant or something that should end: prolong a war, prolong the pain."
+   },
+   {
+    "word": "widespread",
+    "note": "Existing or happening over a large area or among many people. Close to extensive, but used for things that have spread: widespread support."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "intensive",
+    "note": "A lot of effort or activity in a short time or a small area: an intensive course. Extensive is the opposite idea: spread over a wide area or a long time."
+   },
+   {
+    "word": "expensive",
+    "note": "Costing a lot of money. Only two letters are different from extensive, so read carefully: extensive repairs are large, expensive repairs cost a lot."
+   }
+  ],
+  "members": [
+   {
+    "word": "extend",
+    "pos": "verb",
+    "role": "base",
+    "def": "To make something longer or larger, or to make it last for more time.",
+    "bn": "বাড়ানো; প্রসারিত করা; মেয়াদ বাড়ানো",
+    "ipa": "/ɪkˈstɛnd/",
+    "say": "ik-STEND",
+    "ex": {
+     "everyday": "We extended our holiday by two days because the weather was so good.",
+     "professional": "The bank agreed to extend the loan for another six months.",
+     "speaking": "If I could change one thing in my city, I would extend the metro line to the suburbs.",
+     "writing": "Governments should extend free education to cover the first two years of university."
+    },
+    "syn": [
+     "lengthen",
+     "prolong",
+     "enlarge"
+    ],
+    "ant": [
+     "shorten",
+     "reduce"
+    ],
+    "col": [
+     "extend a deadline",
+     "extend a visa",
+     "extend opening hours",
+     "extend a contract",
+     "extend an invitation",
+     "extend an offer to someone"
+    ],
+    "grammar": "Mostly transitive: extend something (a deadline, a road, a visa). Patterns: extend something by two weeks; extend something to a group (extend the offer to all students). Without an object, for space and time: the forest extends for miles; the course extends over two years. Formal: extend a welcome, thanks or an invitation to someone. The -ed form is common as an adjective: an extended family, an extended period.",
+    "mistakes": "Do not use extend when you mean \"move to a later date\". \"Extend the meeting\" means make it longer. If the meeting will happen next week instead, say \"postpone the meeting until next week\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "ex- (out) + tend (stretch): to stretch something out, like pulling out a folding table to make it longer for guests.",
+    "formation": "The base word of the family. From Latin extendere: ex- (out) + tendere (to stretch).",
+    "affixes": [
+     "ex-"
+    ],
+    "forms": [
+     "extends",
+     "extended",
+     "extending"
+    ],
+    "senses": [
+     {
+      "id": "extend|verb#2",
+      "def": "To continue for a certain distance or time; to reach as far as a place.",
+      "bn": "বিস্তৃত থাকা; পর্যন্ত পৌঁছানো",
+      "ex": "The beach extends for five kilometers along the coast."
+     }
+    ]
+   },
+   {
+    "word": "extension",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of making something longer or larger, or the extra part or extra time that is added.",
+    "bn": "সম্প্রসারণ; বর্ধিত অংশ; বাড়তি সময়",
+    "ipa": "/ɪkˈstɛnʃən/",
+    "say": "ik-STEN-shun",
+    "ex": {
+     "everyday": "They built an extension at the back of the house for a bigger kitchen.",
+     "professional": "The client asked for a two-week extension on the delivery date.",
+     "speaking": "I once asked my teacher for an extension because I was sick, and luckily she agreed.",
+     "writing": "The extension of the railway to rural areas would give farmers easier access to city markets."
+    },
+    "syn": [
+     "addition",
+     "expansion",
+     "continuation"
+    ],
+    "ant": [],
+    "col": [
+     "ask for an extension",
+     "grant an extension",
+     "a deadline extension",
+     "a visa extension",
+     "build an extension",
+     "the extension of a contract"
+    ],
+    "grammar": "Countable for an extra part or extra time (a two-week extension, an extension to the house); uncountable for the process (the extension of the law to small firms). Prepositions: an extension of the deadline; an extension on an essay; an extension to a building. In an office, an extension is also a telephone line inside the building (\"extension 204\").",
+    "mistakes": "Spelling: extension ends in -sion, not -tion. The d of extend changes to s: extend → extension, not \"extention\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "An extension cable makes a wire longer; an extension on your essay makes your time longer.",
+    "formation": "extend (verb) + -ion → extension (noun). The d changes to s.",
+    "affixes": [
+     "ex-",
+     "-ion"
+    ],
+    "forms": [
+     "extensions"
+    ]
+   },
+   {
+    "word": "extensive",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Covering a large area, or large in amount, detail or range.",
+    "bn": "ব্যাপক; বিস্তৃত",
+    "ipa": "/ɪkˈstɛnsɪv/",
+    "say": "ik-STEN-siv",
+    "ex": {
+     "everyday": "The storm caused extensive damage to houses near the river.",
+     "professional": "She has extensive experience in managing international projects.",
+     "speaking": "My hometown has an extensive bus network, so I rarely need a car.",
+     "writing": "Extensive reading in a second language is widely recommended as a way to build vocabulary."
+    },
+    "syn": [
+     "wide",
+     "broad",
+     "large-scale",
+     "thorough"
+    ],
+    "ant": [
+     "limited",
+     "narrow"
+    ],
+    "col": [
+     "extensive damage",
+     "extensive experience",
+     "extensive research",
+     "extensive knowledge",
+     "an extensive range",
+     "extensive use"
+    ],
+    "grammar": "Adjective, usually before a noun: extensive damage, extensive research. It can also follow \"be\": the damage was extensive. It describes amount, area or range, not people: a person has extensive knowledge, but is not \"an extensive person\".",
+    "mistakes": "Do not confuse extensive with expensive. \"Extensive repairs\" are repairs to a large part of the building; \"expensive repairs\" cost a lot. Often both are true, but the words are different.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Something extensive EXTENDS a long way: extensive damage is damage that extends over a wide area.",
+    "formation": "extend (verb) + -ive → extensive (adjective). The d changes to s.",
+    "affixes": [
+     "ex-",
+     "-ive"
+    ],
+    "forms": []
+   },
+   {
+    "word": "extensively",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "A lot, in great detail, or over a wide area.",
+    "bn": "ব্যাপকভাবে; বিস্তারিতভাবে",
+    "ipa": "/ɪkˈstɛnsɪvli/",
+    "say": "ik-STEN-siv-lee",
+    "ex": {
+     "everyday": "My aunt has traveled extensively in South Asia and has a story about every city.",
+     "professional": "The software was tested extensively before it was released to customers.",
+     "speaking": "I read extensively about the university before I applied, so I knew what to expect.",
+     "writing": "Although the problem has been discussed extensively in the media, few practical solutions have been proposed."
+    },
+    "syn": [
+     "widely",
+     "thoroughly",
+     "at length"
+    ],
+    "ant": [
+     "briefly"
+    ],
+    "col": [
+     "travel extensively",
+     "write extensively about",
+     "be used extensively",
+     "extensively tested",
+     "extensively damaged",
+     "discuss something extensively"
+    ],
+    "grammar": "Adverb. It usually follows the verb (travel extensively, write extensively about something) or comes before a past participle (extensively tested, extensively damaged).",
+    "mistakes": "Do not use extensively to mean \"very\" before an ordinary adjective. Say \"very tired\" or \"extremely tired\", not \"extensively tired\". It goes with actions: used extensively, traveled extensively.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "extensive + ly. If you have traveled extensively, your journeys extend over a large part of the map.",
+    "formation": "extensive (adjective) + -ly → extensively (adverb).",
+    "affixes": [
+     "ex-",
+     "-ive",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "extent",
+    "pos": "noun",
+    "role": "derived",
+    "def": "How large, serious or important something is; the size or limit of something.",
+    "bn": "মাত্রা; পরিধি; ব্যাপ্তি",
+    "ipa": "/ɪkˈstɛnt/",
+    "say": "ik-STENT",
+    "ex": {
+     "everyday": "We did not understand the full extent of the damage until the water went down.",
+     "professional": "The report measures the extent of the delay and explains its causes.",
+     "speaking": "To some extent I agree, because online classes do save a lot of travel time.",
+     "writing": "To a large extent, a child's attitude to reading is shaped at home rather than at school."
+    },
+    "syn": [
+     "degree",
+     "scale",
+     "size",
+     "range"
+    ],
+    "ant": [],
+    "col": [
+     "to some extent",
+     "to a large extent",
+     "to a certain extent",
+     "the full extent of",
+     "the extent of the damage",
+     "to what extent"
+    ],
+    "grammar": "Noun, usually singular. Main patterns: the extent of something (the extent of the problem); to some / a large / a certain extent (partly, mostly); to what extent ...? (how much?); to the extent that ... (so much that). The phrases with \"to\" are very useful for giving a balanced opinion.",
+    "mistakes": "A very common spelling mistake is \"to a large extend\". Extend (with d) is the verb; the noun in these phrases is extent (with t): \"to a large extent\", \"to some extent\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "ExtenD is what you Do (the verb); extenT is the amounT (the noun). \"To some extenT\" always ends in T.",
+    "formation": "From the same Latin verb as extend. Extent (noun) is the distance or amount that something extends. It was not made with an English suffix; it came from an old past form of the Latin verb.",
+    "affixes": [
+     "ex-"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "fabric",
+  "base": "fabric",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "culture",
+   "society",
+   "research",
+   "crime"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "Fabric is cloth, and also the basic structure that holds something together (the fabric of society). Fabricate looks as if it means \"to make fabric\", but it does not: it means to invent false information, or, in industry, to build something from parts. Fabrication is the noun: an invented story or fact, or the building of a product. The link is the Latin word fabrica, a workshop or a thing made with skill: fabric was first \"a thing that is made\", and fabricate was \"to make\". Today the meanings have moved apart, so learn fabric separately from fabricate and fabrication.",
+  "root": {
+   "form": "fabrica",
+   "origin": "Latin",
+   "meaning": "a workshop; something made with skill (from faber, a person who makes things)"
+  },
+  "usage": {
+   "basic": "Crime and distrust can slowly damage the things that hold a community together.",
+   "improved": "Crime and distrust can slowly damage the social fabric of a community.",
+   "target": "fabric",
+   "why": "\"The social fabric\" is a common picture in formal writing: a society is like cloth, made of many threads (families, friendships, shared rules) woven together. One short phrase replaces a long explanation.",
+   "avoid": "Do not use \"fabric\" for a finished piece of clothing: if you mean the whole shirt, say \"I like this shirt\", not \"I like this fabric\". And do not use \"fabricate\" to mean simply \"make\": \"My mother fabricated a cake\" is wrong; say \"made a cake\"."
+  },
+  "related": [
+   {
+    "word": "cloth",
+    "note": "The everyday word for woven material. Fabric is a little more technical and is the usual word in shops and in the clothing industry."
+   },
+   {
+    "word": "textile",
+    "note": "Any cloth made by weaving or knitting; mostly used for the industry: the textile industry, textile workers."
+   },
+   {
+    "word": "make up",
+    "note": "The everyday phrasal verb for inventing a story or an excuse. Fabricate is the formal word, and it suggests a serious lie."
+   },
+   {
+    "word": "forge",
+    "note": "To make a false copy of a document, a signature or money. You forge a passport, but you fabricate a story or evidence."
+   }
+  ],
+  "members": [
+   {
+    "word": "fabric",
+    "pos": "noun",
+    "role": "base",
+    "def": "Cloth: material made by weaving or knitting threads, used for clothes, curtains and furniture.",
+    "bn": "কাপড়; বস্ত্র",
+    "ipa": "/ˈfæbrɪk/",
+    "say": "FAB-rik",
+    "ex": {
+     "everyday": "I chose a light cotton fabric for the summer curtains.",
+     "professional": "The designer ordered samples of three fabrics before choosing one for the staff uniforms.",
+     "speaking": "I prefer natural fabrics like cotton because they feel cooler in hot weather.",
+     "writing": "Volunteering strengthens the social fabric by bringing together people who would not otherwise meet."
+    },
+    "syn": [
+     "cloth",
+     "material",
+     "textile"
+    ],
+    "ant": [],
+    "col": [
+     "cotton fabric",
+     "synthetic fabric",
+     "a piece of fabric",
+     "woven fabric",
+     "the social fabric",
+     "the fabric of society"
+    ],
+    "grammar": "Countable for a type (cotton and other natural fabrics) and uncountable for the material in general (two meters of fabric). In the sense of basic structure it is singular with \"the\": the fabric of society, the social fabric, the fabric of the building.",
+    "mistakes": "Do not say \"a fabric\" for one piece. Say \"a piece of fabric\" or \"some fabric\". \"A fabric\" means a type of cloth: \"Silk is an expensive fabric\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Cloth is many threads woven together. In the same way, the fabric of society is many people, families and rules woven together.",
+    "formation": "The base word of the family. From Latin fabrica (a workshop; a thing that is made), through French. It first meant a building or a thing that was made, later factory-made material, and now cloth.",
+    "affixes": [],
+    "forms": [
+     "fabrics"
+    ],
+    "senses": [
+     {
+      "id": "fabric|noun#2",
+      "def": "The basic structure of a society, a system or a building, which holds it together.",
+      "bn": "মূল কাঠামো; (সমাজের) বুনন",
+      "ex": "Shared festivals are part of the fabric of village life."
+     }
+    ]
+   },
+   {
+    "word": "fabricate",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To invent false information, a false story or false evidence in order to trick people.",
+    "bn": "বানিয়ে বলা; মিথ্যা সাজানো; জাল করা",
+    "ipa": "/ˈfæbrɪkeɪt/",
+    "say": "FAB-rih-kayt",
+    "ex": {
+     "everyday": "He fabricated an excuse about a broken phone because he had forgotten to call.",
+     "professional": "The employee was dismissed for fabricating sales figures in her monthly reports.",
+     "speaking": "I would never fabricate a story in a job interview, because the truth usually comes out later.",
+     "writing": "A researcher who fabricates data damages public trust in science as a whole."
+    },
+    "syn": [
+     "invent",
+     "make up",
+     "falsify"
+    ],
+    "ant": [],
+    "col": [
+     "fabricate evidence",
+     "fabricate data",
+     "fabricate a story",
+     "fabricate an excuse",
+     "fabricate results",
+     "completely fabricated"
+    ],
+    "grammar": "Transitive verb: fabricate something (evidence, a story, results). Often passive: the evidence was fabricated. It is formal; in conversation people say \"make up\". In engineering it has a neutral meaning: to build something from parts or materials.",
+    "mistakes": "Fabricate does not mean \"make fabric\", and it is not a general word for \"make\". For clothes and everyday products say \"make\" or \"produce\": \"The factory makes shirts\". Use fabricate mainly for invented facts, or for building technical parts.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A liar fabricates a story the way a workshop builds a product: piece by piece, until it looks real.",
+    "formation": "From Latin fabricare (to make, to build), from fabrica (a workshop), the same root as fabric. The ending -ate marks the verb: fabricate. It is a root relative of fabric; its meaning is not \"fabric + -ate\".",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "fabricates",
+     "fabricated",
+     "fabricating"
+    ],
+    "senses": [
+     {
+      "id": "fabricate|verb#2",
+      "def": "To build or make a product from parts or materials, especially in a factory or workshop.",
+      "bn": "(যন্ত্রাংশ ইত্যাদি) তৈরি করা; নির্মাণ করা",
+      "ex": "The workshop fabricates steel frames for bridges."
+     }
+    ]
+   },
+   {
+    "word": "fabrication",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A false story, fact or piece of evidence that someone has invented; also the act of inventing it.",
+    "bn": "বানোয়াট কথা; মনগড়া তথ্য",
+    "ipa": "/ˌfæbrɪˈkeɪʃən/",
+    "say": "fab-rih-KAY-shun",
+    "ex": {
+     "everyday": "His story about meeting a film star turned out to be a complete fabrication.",
+     "professional": "The journal withdrew the article after finding signs of data fabrication.",
+     "speaking": "I check the source before I share news online, because some stories are pure fabrication.",
+     "writing": "The fabrication of evidence by officials weakens public confidence in the justice system."
+    },
+    "syn": [
+     "invention",
+     "lie",
+     "falsehood"
+    ],
+    "ant": [
+     "truth",
+     "fact"
+    ],
+    "col": [
+     "a complete fabrication",
+     "pure fabrication",
+     "data fabrication",
+     "the fabrication of evidence",
+     "a total fabrication",
+     "metal fabrication"
+    ],
+    "grammar": "Countable for one invented story (the claim was a fabrication) and uncountable for the act (the fabrication of evidence). In industry it is uncountable and neutral: the building of products from parts (metal fabrication).",
+    "mistakes": "Do not use fabrication for an honest mistake. A fabrication is invented on purpose. If someone simply got a number wrong, say \"an error\" or \"a mistake\", not \"a fabrication\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "fabricate + ion. A \"complete fabrication\" is a story built from nothing, with no true parts in it.",
+    "formation": "fabricate (verb) + -ion → fabrication (noun). The final e of fabricate is dropped.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "fabrications"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "faint",
+  "base": "faint",
+  "lists": [
+   "ielts",
+   "everyday",
+   "healthcare"
+  ],
+  "topics": [
+   "healthcare"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "Faint as an adjective describes something weak and hard to notice: a faint sound, a faint smell, a faint hope. It also describes a person who feels weak and dizzy. Faint as a verb means to lose consciousness for a short time, usually because of heat, hunger or shock. Faintly is the adverb: in a weak way, or only slightly.",
+  "root": {
+   "form": "faint, feint",
+   "origin": "Old French",
+   "meaning": "weak, without energy (at first: pretended)"
+  },
+  "usage": {
+   "basic": "I could hear music from far away, but it was very quiet and hard to hear.",
+   "improved": "I could hear faint music in the distance.",
+   "target": "faint",
+   "why": "\"Faint\" means weak and only just noticeable. It works for sounds, smells, light, colors and feelings, so one word replaces \"very quiet and hard to hear\".",
+   "avoid": "Do not use \"faint\" for a person who is generally weak or unwell. \"My grandfather is faint these days\" is wrong; say \"weak\" or \"frail\". For a person, \"feel faint\" means only that you feel you may lose consciousness right now."
+  },
+  "related": [
+   {
+    "word": "dim",
+    "note": "Not bright. Used for light and for places with little light: a dim lamp, a dim room. A faint light is weak and far away; a dim light is simply not bright."
+   },
+   {
+    "word": "pass out",
+    "note": "The informal phrasal verb for the verb faint: \"He passed out in the heat\"."
+   },
+   {
+    "word": "vague",
+    "note": "Not clear in the mind or in words: a vague answer, a vague idea. A faint memory is weak; a vague memory has no clear details."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "feint",
+    "note": "It sounds exactly the same. A feint is a pretended move in sports such as boxing or football, made to trick the other player. For \"weak\" and \"lose consciousness\" the spelling is faint."
+   }
+  ],
+  "members": [
+   {
+    "word": "faint",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Weak and not easy to see, hear, smell or feel.",
+    "bn": "ক্ষীণ; অস্পষ্ট; আবছা",
+    "ipa": "/feɪnt/",
+    "say": "FAYNT",
+    "ex": {
+     "everyday": "There was a faint smell of smoke in the kitchen, so I checked the stove.",
+     "professional": "The scan showed a faint line that the doctor wanted to look at again.",
+     "speaking": "I have only a faint memory of my first day at school, mostly of the noise.",
+     "writing": "Even a faint hope of finding work in the city is enough to draw many young people away from their villages."
+    },
+    "syn": [
+     "weak",
+     "slight",
+     "dim"
+    ],
+    "ant": [
+     "strong",
+     "clear",
+     "loud"
+    ],
+    "col": [
+     "a faint smell",
+     "a faint sound",
+     "a faint smile",
+     "a faint hope",
+     "a faint light",
+     "feel faint"
+    ],
+    "grammar": "Adjective, before a noun (a faint sound) or after a verb (the signal is faint; I feel faint). \"Feel faint\" describes a person who is dizzy and may lose consciousness. Fixed phrase: \"I haven't the faintest idea\" means \"I do not know at all\".",
+    "mistakes": "Faint does not mean generally weak. Do not say \"He is a faint person\" or \"I am faint after my illness\"; say \"weak\". For the feeling just before you lose consciousness, say \"I feel faint\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "FAINT rhymes with PAINT. Think of old paint on a wall: after many years the color is so faint that you can hardly see it.",
+    "formation": "The base word of the family. From Old French faint (weak, without energy).",
+    "affixes": [],
+    "forms": [
+     "fainter",
+     "faintest"
+    ],
+    "senses": [
+     {
+      "id": "faint|adjective#2",
+      "def": "Feeling weak and dizzy, as if you are about to lose consciousness.",
+      "bn": "মাথা ঘুরে পড়ে যাওয়ার মতো দুর্বল",
+      "ex": "I felt faint after standing in the sun for an hour."
+     }
+    ]
+   },
+   {
+    "word": "faint",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To lose consciousness suddenly for a short time, usually because of heat, hunger, pain or shock.",
+    "bn": "অজ্ঞান হয়ে যাওয়া; মূর্ছা যাওয়া",
+    "ipa": "/feɪnt/",
+    "say": "FAYNT",
+    "ex": {
+     "everyday": "A boy fainted in the morning assembly because he had not eaten breakfast.",
+     "professional": "The nurse asked whether I had ever fainted during a blood test.",
+     "speaking": "I nearly fainted when I saw the price of the flight, so I took the train instead.",
+     "writing": "In extreme heat, outdoor workers may faint unless they are given regular breaks and enough water."
+    },
+    "syn": [
+     "pass out",
+     "black out",
+     "collapse"
+    ],
+    "ant": [],
+    "col": [
+     "faint from hunger",
+     "faint in the heat",
+     "nearly faint",
+     "faint at the sight of blood",
+     "be about to faint"
+    ],
+    "grammar": "Intransitive verb: it has no object. Someone faints; you cannot \"faint someone\". Common patterns: faint from hunger or heat; faint at the sight of blood; nearly or almost faint. In conversation, \"I nearly fainted\" is often a joke about a big surprise.",
+    "mistakes": "Do not use faint for colors or sounds that become weaker. Say \"The colors faded in the sun\", not \"The colors fainted\". Only people and animals faint. It is also not passive: \"She fainted\", not \"She was fainted\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Just before you faint, everything becomes faint: sounds go quiet and the light goes dim. Then you fall.",
+    "formation": "faint (adjective, weak) → faint (verb, to become so weak that you lose consciousness). The form does not change.",
+    "affixes": [],
+    "forms": [
+     "faints",
+     "fainted",
+     "fainting"
+    ]
+   },
+   {
+    "word": "faintly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a weak way that is hard to notice; only slightly.",
+    "bn": "ক্ষীণভাবে; আবছাভাবে; সামান্য",
+    "ipa": "/ˈfeɪntli/",
+    "say": "FAYNT-lee",
+    "ex": {
+     "everyday": "The room smelled faintly of roses long after the guests had left.",
+     "professional": "The old stamp on the document was only faintly visible.",
+     "speaking": "I can faintly remember my grandfather's voice, although he died when I was five.",
+     "writing": "A policy that seems even faintly unfair will quickly lose public support."
+    },
+    "syn": [
+     "slightly",
+     "weakly",
+     "dimly"
+    ],
+    "ant": [
+     "strongly",
+     "clearly"
+    ],
+    "col": [
+     "smell faintly of",
+     "faintly visible",
+     "smile faintly",
+     "faintly remember",
+     "glow faintly",
+     "faintly ridiculous"
+    ],
+    "grammar": "Adverb. With verbs: smile faintly, glow faintly, smell faintly of something. Before an adjective it means \"slightly\": faintly visible, faintly amused, faintly ridiculous.",
+    "mistakes": "Faintly has nothing to do with losing consciousness. \"She fell faintly\" does not mean \"She fainted\". Faintly only means weakly or slightly.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "faint + ly. A faintly sweet tea has just a little sugar: you notice it, but only just.",
+    "formation": "faint (adjective) + -ly → faintly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "fancy",
+  "base": "fancy",
+  "lists": [
+   "everyday",
+   "oxford3000"
+  ],
+  "topics": [
+   "culture"
+  ],
+  "level": "B1",
+  "priority": 3,
+  "relation": "Fancy as an adjective describes something expensive, special or highly decorated, not plain or simple. Fancy as a verb is informal British English: to want something or to feel like doing something. Fanciful describes an idea that comes from the imagination and is not realistic. All three go back to an old noun, fancy, meaning imagination or a sudden liking, which was a short form of the word fantasy.",
+  "root": {
+   "form": "phantasia",
+   "origin": "Greek, through Latin and French",
+   "meaning": "imagination; a picture in the mind. English shortened \"fantasy\" to \"fancy\"."
+  },
+  "usage": {
+   "basic": "We don't need a very expensive restaurant with special decorations; a simple place is fine.",
+   "improved": "We don't need a fancy restaurant; a simple place is fine.",
+   "target": "fancy",
+   "why": "\"Fancy\" covers expensive, fashionable and decorated in one short, friendly word. It is very natural in conversation.",
+   "avoid": "\"Fancy\" is informal. In an essay write \"luxury hotels\" or \"expensive equipment\", not \"fancy hotels\" or \"fancy equipment\", unless you want a light tone. The verb (\"Do you fancy a coffee?\") is British and informal; American speakers say \"Do you feel like a coffee?\" or \"Would you like a coffee?\""
+  },
+  "related": [
+   {
+    "word": "fantasy",
+    "note": "The full word from which fancy was shortened. Today a fantasy is an imagined situation, or a kind of story with magic. It has its own family in this library."
+   },
+   {
+    "word": "elaborate",
+    "note": "With many carefully made details. The neutral or formal word where fancy would be too informal: an elaborate design."
+   },
+   {
+    "word": "luxurious",
+    "note": "Very comfortable and expensive: a luxurious hotel. More formal and more exact than fancy."
+   },
+   {
+    "word": "feel like",
+    "note": "The usual way to say the verb fancy in any kind of English: \"I feel like a walk\", \"I feel like going out\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "fancy",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Expensive, fashionable or with a lot of decoration; not plain or simple.",
+    "bn": "শৌখিন; জমকালো; বাহারি",
+    "ipa": "/ˈfænsi/",
+    "say": "FAN-see",
+    "ex": {
+     "everyday": "You don't need to wear anything fancy; it is just a family dinner.",
+     "professional": "The presentation does not need fancy graphics, only clear numbers.",
+     "speaking": "I'm not really into fancy restaurants; I'd rather eat good street food with friends.",
+     "writing": "A school does not need fancy equipment to teach well; it needs trained and motivated teachers."
+    },
+    "syn": [
+     "elaborate",
+     "luxurious",
+     "decorative"
+    ],
+    "ant": [
+     "plain",
+     "simple"
+    ],
+    "col": [
+     "a fancy restaurant",
+     "a fancy hotel",
+     "fancy clothes",
+     "a fancy car",
+     "nothing fancy",
+     "fancy dress"
+    ],
+    "grammar": "Adjective, informal. Before a noun (a fancy hotel) or after \"be\" (the hotel is too fancy). Comparative fancier, superlative fanciest. \"Nothing fancy\" means simple and ordinary. In British English, \"fancy dress\" means a costume for a party, not elegant clothes.",
+    "mistakes": "Fancy is not a general word for \"good\" or \"beautiful\". Do not say \"a fancy view\" or \"fancy weather\"; say \"a beautiful view\" and \"lovely weather\". Fancy is for things that look expensive or are highly decorated.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "A plain white cup is simple. A gold cup with painted flowers is fancy. Fancy = more decoration, more money.",
+    "formation": "The base word of the family. Fancy began as a noun, a short form of fantasy (imagination). The adjective first described things made to please the imagination, that is, decorated and not plain.",
+    "affixes": [],
+    "forms": [
+     "fancier",
+     "fanciest"
+    ]
+   },
+   {
+    "word": "fancy",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To want something or to feel like doing something (informal, mainly British English).",
+    "bn": "(কিছু পেতে বা করতে) ইচ্ছে করা; মন চাওয়া",
+    "ipa": "/ˈfænsi/",
+    "say": "FAN-see",
+    "ex": {
+     "everyday": "Do you fancy a cup of tea before we start?",
+     "professional": "After the long meeting a few of us fancied some fresh air, so we walked to the park.",
+     "speaking": "On Friday evenings I usually fancy something easy, like watching a film at home.",
+     "writing": "Few people fancy cycling to work in heavy rain, so a city also needs reliable public transport."
+    },
+    "syn": [
+     "feel like",
+     "want",
+     "like"
+    ],
+    "ant": [],
+    "col": [
+     "fancy a drink",
+     "fancy a walk",
+     "fancy a change",
+     "fancy going out",
+     "not fancy the idea",
+     "fancy someone"
+    ],
+    "grammar": "Transitive verb, informal and mainly British. Patterns: fancy + noun (fancy a coffee); fancy + -ing (fancy going out). \"Fancy someone\" means to find a person attractive. \"Fancy that!\" shows surprise. Because it is informal, it is rare in essays. The old noun survives in phrases such as \"take a fancy to something\" (start to like it).",
+    "mistakes": "After fancy, use the -ing form, not \"to\": \"Do you fancy going for a walk?\", not \"Do you fancy to go for a walk?\"",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "\"Fancy a cuppa?\" (a cup of tea) is a very British question. Fancy = feel like.",
+    "formation": "fancy (noun, an old word for imagination or a sudden liking) → fancy (verb, to have a liking or a wish for something). The form does not change.",
+    "affixes": [],
+    "forms": [
+     "fancies",
+     "fancied",
+     "fancying"
+    ]
+   },
+   {
+    "word": "fanciful",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Coming from the imagination and not based on facts or good sense; not realistic.",
+    "bn": "কাল্পনিক; অবাস্তব; খেয়ালি",
+    "ipa": "/ˈfænsɪfəl/",
+    "say": "FAN-sih-ful",
+    "ex": {
+     "everyday": "My little cousin tells fanciful stories about a dragon that lives under her bed.",
+     "professional": "The investors rejected the plan because its sales forecasts were fanciful.",
+     "speaking": "It may sound fanciful, but I would love to open a small bookshop by the sea one day.",
+     "writing": "The idea that technology alone will end poverty is fanciful unless it is supported by education and fair policies."
+    },
+    "syn": [
+     "unrealistic",
+     "imaginary",
+     "far-fetched"
+    ],
+    "ant": [
+     "realistic",
+     "practical"
+    ],
+    "col": [
+     "a fanciful idea",
+     "a fanciful story",
+     "a fanciful notion",
+     "fanciful names",
+     "fanciful designs",
+     "sound fanciful"
+    ],
+    "grammar": "Adjective, before a noun (a fanciful idea) or after a verb (the plan sounds fanciful). About ideas and plans it is a criticism: not realistic. About stories, names and designs it can be neutral or positive: full of imagination.",
+    "mistakes": "Do not use fanciful to mean fancy. A fancy hotel is expensive and elegant; a fanciful hotel would be one with strange, imaginative decoration. And \"a fanciful plan\" is a criticism, not praise.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "fanciFUL = FULL of fancy, and fancy once meant imagination. A fanciful plan is full of imagination but short of facts.",
+    "formation": "fancy (noun, imagination) + -ful → fanciful (adjective). The y changes to i.",
+    "affixes": [
+     "-ful"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

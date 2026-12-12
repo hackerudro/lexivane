@@ -1,0 +1,689 @@
+[
+  {
+    "id": "corrupt",
+    "base": "corrupt",
+    "lists": ["oxford5000", "ielts", "business"],
+    "topics": ["government", "crime", "society"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Corrupt (adjective) describes a person or system that uses power dishonestly for money or personal gain. To corrupt (verb) is to make someone or something dishonest or damaged. Corruption is the dishonest behavior itself.",
+    "root": { "form": "cor- + rumpere (rupt-)", "origin": "Latin", "meaning": "to break completely, to spoil" },
+    "usage": {
+      "basic": "Some officials are dishonest and take money to do favors.",
+      "improved": "Some officials are corrupt.",
+      "target": "corrupt",
+      "why": "\"Corrupt\" means exactly this: using an official position dishonestly for personal gain. One word replaces a whole explanation and sounds precise in essays about government.",
+      "avoid": "Do not use \"corrupt\" for ordinary dishonesty between friends. \"My brother is corrupt; he ate my chocolate\" is wrong — say \"dishonest\" or \"sneaky\". Corrupt is about power, money and public duty."
+    },
+    "related": [
+      { "word": "dishonest", "note": "Not telling the truth or not acting fairly. Any person can be dishonest; \"corrupt\" is used for people with power or official duties." },
+      { "word": "bribery", "note": "Giving or taking money for an unfair favor. Bribery is one common form of corruption." },
+      { "word": "integrity", "note": "The quality of being honest and having strong moral principles — the opposite of corruption in a person." },
+      { "word": "nepotism", "note": "Giving jobs to your relatives instead of the best candidates. Another form of corruption." }
+    ],
+    "lookalikes": [
+      { "word": "disrupt", "note": "To stop something from continuing normally. It shares the Latin root rupt (break) with corrupt, interrupt and erupt, but it is a different word." },
+      { "word": "correct", "note": "Right, without mistakes. It starts with corr- too, but the meaning is nearly the opposite." }
+    ],
+    "members": [
+      {
+        "word": "corrupt",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Using power in a dishonest or illegal way to get money or an advantage.",
+        "bn": "দুর্নীতিগ্রস্ত; দুর্নীতিবাজ; অসৎ",
+        "ipa": "/kəˈrʌpt/",
+        "say": "kuh-RUPT",
+        "ex": {
+          "everyday": "Everyone knew the corrupt officer let drivers go if they paid him.",
+          "professional": "The firm refused to work with a corrupt supplier who offered secret payments.",
+          "speaking": "In my opinion, corrupt politicians are the main reason why some countries stay poor.",
+          "writing": "When the courts themselves are corrupt, ordinary citizens lose all trust in the law."
+        },
+        "syn": ["dishonest", "crooked", "bribable"],
+        "ant": ["honest", "upright", "incorruptible"],
+        "col": ["corrupt official", "corrupt politician", "corrupt system", "corrupt government", "corrupt practices", "deeply corrupt"],
+        "grammar": "Adjective. Used before a noun (a corrupt judge) or after be (The system is corrupt). For a damaged computer file, the adjective is usually \"corrupted\": a corrupted file.",
+        "mistakes": "The adjective is \"corrupt\", not \"corrupted\", for people: \"a corrupt minister\", not \"a corrupted minister\". Do not say \"He is a corruption\" — say \"He is corrupt\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "RUPT = break (interRUPT, eRUPT). A corRUPT official has broken his duty.",
+        "formation": "From Latin corruptus: cor- (completely) + rupt (broken). The adjective and the verb have the same form.",
+        "affixes": ["cor-"],
+        "forms": []
+      },
+      {
+        "word": "corrupt",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To make a person behave dishonestly or badly; also to damage computer data so it cannot be used.",
+        "bn": "দুর্নীতিগ্রস্ত করা; নষ্ট করা; বিপথে নেওয়া",
+        "ipa": "/kəˈrʌpt/",
+        "say": "kuh-RUPT",
+        "ex": {
+          "everyday": "The power cut corrupted the file I was working on.",
+          "professional": "A virus corrupted several important files on the shared drive.",
+          "speaking": "Some people say that too much money corrupts young athletes, and I partly agree.",
+          "writing": "It is often said that power corrupts, which is why leaders must be watched closely by the press."
+        },
+        "syn": ["spoil", "damage", "bribe"],
+        "ant": ["purify", "reform"],
+        "col": ["power corrupts", "corrupt a file", "corrupt the data", "corrupt young people", "be corrupted by money"],
+        "grammar": "Transitive verb: corrupt + person / system / data. Often passive: \"The data was corrupted.\" The saying \"Power corrupts\" has no object.",
+        "mistakes": "Do not use the verb when you mean \"take bribes\". \"He corrupts\" is incomplete. Say \"He is corrupt\" or \"He takes bribes\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "A corrupted file is a \"broken\" file; a corrupted official is a \"broken\" official.",
+        "formation": "The same form as the adjective corrupt, used as a verb.",
+        "affixes": ["cor-"],
+        "forms": ["corrupts", "corrupted", "corrupting"]
+      },
+      {
+        "word": "corruption",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Dishonest or illegal behavior by people in power, especially taking money for favors.",
+        "bn": "দুর্নীতি",
+        "ipa": "/kəˈrʌpʃən/",
+        "say": "kuh-RUP-shun",
+        "ex": {
+          "everyday": "People are tired of corruption in the local land office.",
+          "professional": "The company has a strict policy against corruption and gifts from suppliers.",
+          "speaking": "I believe corruption is one of the biggest problems facing my country today.",
+          "writing": "Corruption wastes public money that could otherwise be spent on schools and hospitals."
+        },
+        "syn": ["dishonesty", "bribery", "fraud"],
+        "ant": ["honesty", "integrity"],
+        "col": ["fight corruption", "widespread corruption", "political corruption", "corruption scandal", "accused of corruption", "tackle corruption", "anti-corruption"],
+        "grammar": "Uncountable noun. Patterns: corruption IN an organization; corruption AMONG officials. Used before nouns: corruption charges, a corruption scandal.",
+        "mistakes": "Uncountable: do not say \"a corruption\" or \"many corruptions\". Say \"a case of corruption\" or \"a lot of corruption\". People \"are involved in\" corruption; \"do corruption\" is not standard English.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "corrupt + ion: the noun for the whole problem, like pollute → pollution.",
+        "formation": "corrupt + -ion → corruption (noun). The t + ion is pronounced \"shun\".",
+        "affixes": ["cor-", "-ion"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "bribe",
+    "base": "bribe",
+    "lists": ["oxford5000", "ielts", "business"],
+    "topics": ["crime", "government", "society"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "A bribe is money or a gift given to someone so that they do something dishonest for you. To bribe is to give it. Bribery is the crime of giving or taking bribes.",
+    "usage": {
+      "basic": "He gave money to the officer so that his file would be passed quickly.",
+      "improved": "He bribed the officer to pass his file quickly.",
+      "target": "bribed",
+      "why": "\"Bribe\" names the dishonest act directly. The pattern \"bribe someone to do something\" says who paid, who was paid and what was bought in a few words.",
+      "avoid": "Do not use \"bribe\" for an honest reward or a tip. \"I gave the waiter a bribe for good service\" is wrong — that is a \"tip\". A bribe is always meant to buy an unfair or illegal favor."
+    },
+    "related": [
+      { "word": "corruption", "note": "The wider problem of people in power acting dishonestly. Bribery is one kind of corruption." },
+      { "word": "tip", "note": "A small amount of extra money given to thank someone for good service. A tip is legal and open; a bribe is secret and dishonest." },
+      { "word": "kickback", "note": "Money secretly paid back to someone who helped you win a contract. An informal business word for a type of bribe." },
+      { "word": "incentive", "note": "Something that encourages a person to do something, in an honest way: a bonus is an incentive, not a bribe." }
+    ],
+    "lookalikes": [
+      { "word": "bride", "note": "A woman on her wedding day. Only one letter is different from bribe." },
+      { "word": "tribe", "note": "A group of people with the same language and customs. It rhymes with bribe." }
+    ],
+    "members": [
+      {
+        "word": "bribe",
+        "pos": "noun",
+        "role": "base",
+        "def": "Money or a gift given to someone to make them do something dishonest or unfair for you.",
+        "bn": "ঘুষ; উৎকোচ",
+        "ipa": "/braɪb/",
+        "say": "BRYB",
+        "ex": {
+          "everyday": "The clerk refused to take a bribe and reported the man to his boss.",
+          "professional": "Employees who accept bribes from contractors will be dismissed immediately.",
+          "speaking": "Sadly, in some offices people still expect a bribe before they do their normal job.",
+          "writing": "Officials who are paid a fair salary are less likely to accept bribes."
+        },
+        "syn": ["payoff", "kickback", "backhander"],
+        "ant": [],
+        "col": ["take a bribe", "accept a bribe", "offer a bribe", "pay a bribe", "refuse a bribe", "a bribe of $500"],
+        "grammar": "Countable noun. Verbs: offer / pay / give a bribe (the giver); take / accept a bribe (the receiver). Pattern: a bribe OF + amount.",
+        "mistakes": "People \"take\" or \"accept\" a bribe; they do not \"eat\" a bribe. (This is a direct translation from Bengali and several other languages and is not used in English.)",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "BRIBE rhymes with tribe: imagine paying a whole tribe to keep a secret.",
+        "formation": "From an Old French word for a piece of bread given to a beggar; later it came to mean a dishonest gift.",
+        "affixes": [],
+        "forms": ["bribes"]
+      },
+      {
+        "word": "bribe",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To give someone money or a gift so that they will do something dishonest or unfair for you.",
+        "bn": "ঘুষ দেওয়া",
+        "ipa": "/braɪb/",
+        "say": "BRYB",
+        "ex": {
+          "everyday": "I bribed my little brother with ice cream to keep him quiet.",
+          "professional": "The contractor tried to bribe an inspector to ignore the safety problems.",
+          "speaking": "I have heard of drivers who bribe the traffic police instead of paying the official fine.",
+          "writing": "Companies that bribe foreign officials to win contracts should be banned from public projects."
+        },
+        "syn": ["pay off", "buy off", "corrupt"],
+        "ant": [],
+        "col": ["bribe an official", "bribe a judge", "try to bribe", "bribe someone to do something", "bribe your way in"],
+        "grammar": "Transitive verb. Patterns: bribe someone TO do something; bribe someone WITH money / a gift. In informal speech it can be used jokingly for small rewards to children.",
+        "mistakes": "The object is the person, not the money: \"He bribed the guard\", not \"He bribed money to the guard\". For the money, say \"He paid a bribe\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "To BRIBE is to BUY a person: both start with b.",
+        "formation": "The same word as the noun bribe, used as a verb. Drop the e before -ing: bribing.",
+        "affixes": [],
+        "forms": ["bribes", "bribed", "bribing"]
+      },
+      {
+        "word": "bribery",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The crime of giving or taking money or gifts in exchange for a dishonest favor.",
+        "bn": "ঘুষ লেনদেন; ঘুষ দেওয়া-নেওয়া",
+        "ipa": "/ˈbraɪbəri/",
+        "say": "BRY-buh-ree",
+        "ex": {
+          "everyday": "The mayor lost his job after he was found guilty of bribery.",
+          "professional": "All staff must complete the online course on preventing bribery.",
+          "speaking": "I think bribery will only stop when ordinary people refuse to pay.",
+          "writing": "Bribery in public hospitals means that the poorest patients often receive the worst care."
+        },
+        "syn": ["corruption", "payoffs"],
+        "ant": [],
+        "col": ["bribery and corruption", "accused of bribery", "charged with bribery", "bribery scandal", "anti-bribery laws", "an act of bribery"],
+        "grammar": "Uncountable noun. Often joined with corruption: \"bribery and corruption\". Used before nouns: bribery charges, a bribery case.",
+        "mistakes": "Bribery is the crime (uncountable); a bribe is the money (countable). Say \"He took a bribe\", not \"He took a bribery\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "-ery names the crime: rob → robbery, bribe → bribery.",
+        "formation": "bribe + -ery (noun ending for an activity) → bribery. The final e of bribe joins the ending.",
+        "affixes": ["-ery"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "fraud",
+    "base": "fraud",
+    "lists": ["oxford5000", "ielts", "business"],
+    "topics": ["crime", "economy", "technology"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Fraud is the crime of tricking people to get money. Fraudulent describes an action or document that is meant to trick people. Fraudulently describes doing something in this dishonest way. A fraudster is a person who commits fraud.",
+    "root": { "form": "fraus (fraud-)", "origin": "Latin", "meaning": "cheating, a trick" },
+    "usage": {
+      "basic": "The bank stopped a payment that looked fake and dishonest.",
+      "improved": "The bank stopped a fraudulent payment.",
+      "target": "fraudulent",
+      "why": "\"Fraudulent\" means \"done to trick someone and get money illegally\". It is the exact banking and legal word, and it replaces loose words like \"fake\" or \"dishonest\".",
+      "avoid": "Do not use \"fraud\" for a small lie or a broken promise. \"My friend did a fraud; he came late\" is wrong. Fraud is a serious crime about money or official documents."
+    },
+    "related": [
+      { "word": "scam", "note": "An informal word for a dishonest plan to get money from people, especially online or by phone." },
+      { "word": "forgery", "note": "The crime of copying a signature, document or banknote to trick people. Forgery is one way to commit fraud." },
+      { "word": "deception", "note": "Making someone believe something that is not true. Fraud is deception used to get money." },
+      { "word": "embezzle", "note": "To secretly take money that you are responsible for at work. A type of financial crime close to fraud." }
+    ],
+    "lookalikes": [
+      { "word": "flawed", "note": "Having a mistake or weakness. \"A flawed plan\" is imperfect, not criminal. It sounds a little like fraud, so listen for the r." }
+    ],
+    "members": [
+      {
+        "word": "fraud",
+        "pos": "noun",
+        "role": "base",
+        "def": "The crime of tricking people in order to get money or goods illegally.",
+        "bn": "প্রতারণা; জালিয়াতি",
+        "ipa": "/frɔːd/",
+        "say": "FRAWD",
+        "ex": {
+          "everyday": "My uncle lost his savings in an online fraud.",
+          "professional": "The bank's software detects credit card fraud within seconds.",
+          "speaking": "I am very careful with my passwords because online fraud is so common nowadays.",
+          "writing": "As more shopping moves online, identity fraud has become a serious threat to consumers."
+        },
+        "syn": ["deception", "scam", "cheating"],
+        "ant": ["honesty"],
+        "col": ["commit fraud", "credit card fraud", "online fraud", "tax fraud", "identity fraud", "a victim of fraud", "fraud case"],
+        "grammar": "Uncountable for the crime in general (He was jailed for fraud); countable for one act (a two-million-dollar fraud). A person can also be called \"a fraud\" if they pretend to be something they are not.",
+        "mistakes": "Say \"commit fraud\", not \"do fraud\" or \"make fraud\". And a person \"is a fraud\" or \"is a fraudster\"; \"He is fraud\" is wrong.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "FRAUD has AU like \"fault\": fraud is always someone's fault — a planned trick.",
+        "formation": "From Latin fraus (cheating). The au is pronounced \"aw\", as in law.",
+        "affixes": [],
+        "forms": ["frauds"]
+      },
+      {
+        "word": "fraudulent",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Done to trick someone, usually to get money illegally; not real or honest.",
+        "bn": "প্রতারণামূলক; জাল",
+        "ipa": "/ˈfrɔːdʒələnt/",
+        "say": "FRAW-juh-lunt",
+        "ex": {
+          "everyday": "I received a fraudulent email that pretended to come from my bank.",
+          "professional": "Please report any fraudulent transaction on your account within 24 hours.",
+          "speaking": "Someone once made a fraudulent purchase with my card, and the bank returned the money.",
+          "writing": "Fraudulent insurance claims raise prices for every honest customer."
+        },
+        "syn": ["dishonest", "fake", "deceptive"],
+        "ant": ["genuine", "honest", "legitimate"],
+        "col": ["fraudulent claim", "fraudulent transaction", "fraudulent activity", "fraudulent documents", "fraudulent use of a card"],
+        "grammar": "Adjective, used mostly before a noun: a fraudulent claim. Formal; common in banking, insurance and law.",
+        "mistakes": "The d is pronounced like j: FRAW-juh-lunt. Do not say \"fraud-u-lent\" with a hard d, and do not write \"fraudlent\" — keep the u.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Your bank's text message: \"We noticed FRAUDULENT activity on your card.\"",
+        "formation": "fraud (noun) + -ulent (full of) → fraudulent (adjective).",
+        "affixes": ["-ulent"],
+        "forms": []
+      },
+      {
+        "word": "fraudulently",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that is meant to trick someone, usually to get money illegally.",
+        "bn": "প্রতারণা করে; জালিয়াতির মাধ্যমে",
+        "ipa": "/ˈfrɔːdʒələntli/",
+        "say": "FRAW-juh-lunt-lee",
+        "ex": {
+          "everyday": "He fraudulently used his neighbor's name to get a loan.",
+          "professional": "The manager was dismissed for fraudulently claiming travel expenses.",
+          "speaking": "I read about a man who fraudulently sold the same piece of land to three different buyers.",
+          "writing": "People who fraudulently obtain public benefits take resources away from those in real need."
+        },
+        "syn": ["dishonestly", "illegally", "deceptively"],
+        "ant": ["honestly", "legitimately"],
+        "col": ["fraudulently obtain", "fraudulently claim", "fraudulently use", "act fraudulently", "fraudulently transfer"],
+        "grammar": "Adverb of manner. Usually placed before the main verb: \"fraudulently obtained\", \"fraudulently claimed\". Formal and legal.",
+        "mistakes": "Do not use it in casual talk. \"He fraudulently told me he was busy\" is too heavy — say \"He lied to me\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "fraudulent + ly — simply add -ly to the adjective.",
+        "formation": "fraudulent (adjective) + -ly → fraudulently (adverb).",
+        "affixes": ["-ulent", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "fraudster",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who tricks people to get their money.",
+        "bn": "প্রতারক; জালিয়াত",
+        "ipa": "/ˈfrɔːdstər/",
+        "say": "FRAWD-ster",
+        "ex": {
+          "everyday": "A fraudster phoned my mother and pretended to be from the bank.",
+          "professional": "Fraudsters often copy a company's logo to make their emails look real.",
+          "speaking": "My grandfather almost gave his card number to a fraudster, but I stopped him in time.",
+          "writing": "Elderly people are a favorite target of online fraudsters because they are less familiar with technology."
+        },
+        "syn": ["scammer", "con artist", "swindler"],
+        "ant": ["victim"],
+        "col": ["online fraudsters", "a convicted fraudster", "targeted by fraudsters", "phone fraudster", "fraudsters posing as bank staff"],
+        "grammar": "Countable noun for a person. It is used mainly in British and South Asian English; American English more often says \"scammer\" or \"con artist\".",
+        "mistakes": "The crime is \"fraud\"; the person is a \"fraudster\". Do not say \"He is a frauder\" or \"He is a fraud man\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "-ster is a person, often a bad one: gangster, trickster, fraudster.",
+        "formation": "fraud (noun) + -ster (a person connected with something) → fraudster.",
+        "affixes": ["-ster"],
+        "forms": ["fraudsters"]
+      }
+    ]
+  },
+  {
+    "id": "terror",
+    "base": "terror",
+    "lists": ["oxford3000", "ielts", "everyday"],
+    "topics": ["crime", "government", "society"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Terror is very great fear. Terrorism is the use of violence to create fear for political aims, and a terrorist is a person who does this. To terrify is to make someone very afraid. Terrifying describes the thing that causes the fear; terrified describes the person who feels it. Terrible has moved away from fear: today it usually means \"very bad\".",
+    "root": { "form": "terrere", "origin": "Latin", "meaning": "to frighten, to make someone shake with fear" },
+    "usage": {
+      "basic": "The storm was very, very scary.",
+      "improved": "The storm was terrifying.",
+      "target": "terrifying",
+      "why": "\"Terrifying\" is a strong adjective that already means \"extremely frightening\", so you do not need \"very, very\". Strong adjectives make your speaking sound more natural.",
+      "avoid": "Do not use \"terrified\" or \"terrifying\" for small worries. \"I am terrified that I will be five minutes late\" is too strong for a normal situation — say \"worried\". And do not say \"very terrifying\"; use \"absolutely terrifying\"."
+    },
+    "related": [
+      { "word": "fear", "note": "The general word for the feeling of being afraid. Terror is fear at its strongest." },
+      { "word": "horror", "note": "A strong feeling of shock and fear, often mixed with disgust. A horror film shows things that are shocking to see." },
+      { "word": "panic", "note": "A sudden fear that stops people from thinking clearly, often in a crowd." },
+      { "word": "extremism", "note": "Political or religious ideas that are far from what most people accept. Extremism can lead to terrorism." }
+    ],
+    "lookalikes": [
+      { "word": "terrific", "note": "It comes from the same root, but in modern English it means \"excellent\": \"a terrific idea\" is a very good idea. Do not use it to mean frightening." },
+      { "word": "territory", "note": "An area of land that belongs to a country or a group. It comes from Latin terra (earth), not from terror." }
+    ],
+    "members": [
+      {
+        "word": "terror",
+        "pos": "noun",
+        "role": "base",
+        "def": "A feeling of very great fear; also violence used to frighten people for political reasons.",
+        "bn": "চরম আতঙ্ক; ত্রাস; সন্ত্রাস",
+        "ipa": "/ˈterər/",
+        "say": "TER-er",
+        "ex": {
+          "everyday": "The children screamed in terror when the lights went out.",
+          "professional": "The security team practiced how to respond to a terror attack on the building.",
+          "speaking": "I still remember the terror I felt when our boat nearly turned over in a storm.",
+          "writing": "Groups that use terror to achieve political goals rarely win the support of ordinary people."
+        },
+        "syn": ["fear", "horror", "panic", "dread"],
+        "ant": ["calm", "peace"],
+        "col": ["in terror", "terror attack", "live in terror", "sheer terror", "strike terror into someone", "a reign of terror"],
+        "grammar": "Usually uncountable: scream in terror, live in terror OF something. Used before nouns in news English to mean \"terrorist\": a terror attack, a terror suspect.",
+        "mistakes": "Terror is much stronger than fear. Do not say \"I have terror of exams\" — say \"I am afraid of exams\" or \"Exams terrify me\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "TERRor makes you TREMble: both words are about shaking with fear.",
+        "formation": "From Latin terror, from terrere (to frighten). Terrify, terrible and terrorism are all built on the same root terr-.",
+        "affixes": [],
+        "forms": ["terrors"]
+      },
+      {
+        "word": "terrorism",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The use of violence against ordinary people to create fear and force political change.",
+        "bn": "সন্ত্রাসবাদ",
+        "ipa": "/ˈterərɪzəm/",
+        "say": "TER-er-iz-um",
+        "ex": {
+          "everyday": "Airport checks became much stricter because of the threat of terrorism.",
+          "professional": "The conference discussed how banks can help stop the financing of terrorism.",
+          "speaking": "I think education is the best long-term weapon against terrorism.",
+          "writing": "International cooperation is essential because terrorism does not respect national borders."
+        },
+        "syn": ["political violence", "extremism"],
+        "ant": [],
+        "col": ["fight terrorism", "an act of terrorism", "the threat of terrorism", "international terrorism", "combat terrorism", "counter-terrorism"],
+        "grammar": "Uncountable noun. No article in general statements: \"Terrorism is a global problem.\" For one event say \"an act of terrorism\" or \"a terrorist attack\".",
+        "mistakes": "Uncountable: do not say \"a terrorism\" or \"terrorisms\". Use \"an act of terrorism\" to count.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "-ism names a system or practice: tourism, racism, terrorism.",
+        "formation": "terror (noun) + -ism (a practice or system) → terrorism.",
+        "affixes": ["-ism"],
+        "forms": []
+      },
+      {
+        "word": "terrorist",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who uses violence against ordinary people to create fear for political reasons.",
+        "bn": "সন্ত্রাসী",
+        "ipa": "/ˈterərɪst/",
+        "say": "TER-er-ist",
+        "ex": {
+          "everyday": "The police arrested two suspected terrorists near the station.",
+          "professional": "The new law allows banks to freeze money that belongs to terrorist groups.",
+          "speaking": "After the terrorist attack in the capital, people were afraid to go to crowded places.",
+          "writing": "Poverty and a lack of opportunity make it easier for terrorists to attract young followers."
+        },
+        "syn": ["extremist", "militant", "bomber"],
+        "ant": [],
+        "col": ["terrorist attack", "terrorist group", "suspected terrorist", "terrorist organization", "terrorist threat"],
+        "grammar": "Countable noun for a person. Very often used before another noun like an adjective: a terrorist attack, terrorist activity.",
+        "mistakes": "Terrorist = the person. Terrorism = the activity. Say \"an act of terrorism\" or \"a terrorist attack\", not \"a terrorism attack\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "-ist is a person: tourist, artist, terrorist.",
+        "formation": "terror (noun) + -ist (a person who does or believes in something) → terrorist.",
+        "affixes": ["-ist"],
+        "forms": ["terrorists"]
+      },
+      {
+        "word": "terrify",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To make someone feel extremely afraid.",
+        "bn": "ভীষণ ভয় পাইয়ে দেওয়া; আতঙ্কিত করা",
+        "ipa": "/ˈterɪfaɪ/",
+        "say": "TER-ih-fy",
+        "ex": {
+          "everyday": "Loud fireworks terrify my dog every year.",
+          "professional": "The idea of speaking in front of the whole board terrifies some new managers.",
+          "speaking": "Heights terrify me, so I never go near the edge of a tall building.",
+          "writing": "News reports that terrify the public without giving useful facts can do more harm than good."
+        },
+        "syn": ["frighten", "scare", "horrify"],
+        "ant": ["calm", "comfort", "reassure"],
+        "col": ["terrify someone", "it terrifies me", "terrify the public", "the thought terrifies me", "terrify children"],
+        "grammar": "Transitive verb: something terrifies a person. The person who feels the fear is the object: \"Spiders terrify me\", not \"I terrify spiders\".",
+        "mistakes": "\"I terrify of snakes\" is wrong. Say \"Snakes terrify me\" or \"I am terrified of snakes\". Spelling: terrify → terrifies, terrified (y → i).",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "-ify means \"to make\": simplify = make simple, terrify = make someone feel terror.",
+        "formation": "terr- (fear) + -ify (to make) → terrify (verb).",
+        "affixes": ["-ify"],
+        "forms": ["terrifies", "terrified", "terrifying"]
+      },
+      {
+        "word": "terrifying",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Making you feel extremely afraid.",
+        "bn": "ভয়ংকর; অত্যন্ত ভীতিকর",
+        "ipa": "/ˈterɪfaɪɪŋ/",
+        "say": "TER-ih-fy-ing",
+        "ex": {
+          "everyday": "The roller coaster was terrifying, but I want to ride it again.",
+          "professional": "Losing all the customer data would be a terrifying situation for any company.",
+          "speaking": "The most terrifying experience of my life was getting lost in a forest at night.",
+          "writing": "For many older people, the speed of technological change is a terrifying prospect."
+        },
+        "syn": ["frightening", "scary", "horrifying"],
+        "ant": ["comforting", "calming", "reassuring"],
+        "col": ["absolutely terrifying", "a terrifying experience", "a terrifying thought", "terrifying moment", "truly terrifying"],
+        "grammar": "Adjective for the THING that causes fear. It is a strong adjective: use \"absolutely\" or \"truly\" with it, not \"very\". This is the -ing form of terrify used as a real adjective.",
+        "mistakes": "-ing = the cause; -ed = the feeling. \"The film was terrifying\" but \"I was terrified\". \"I was terrifying\" means YOU frightened other people.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Same pattern as boring / bored: the film is terrifyING, the viewer is terrifiED.",
+        "formation": "terrify (verb) + -ing → terrifying (adjective describing the cause of fear).",
+        "affixes": ["-ify", "-ing"],
+        "forms": []
+      },
+      {
+        "word": "terrified",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Feeling extremely afraid.",
+        "bn": "ভীষণ ভীত; আতঙ্কিত",
+        "ipa": "/ˈterɪfaɪd/",
+        "say": "TER-ih-fyd",
+        "ex": {
+          "everyday": "My sister is terrified of spiders, even tiny ones.",
+          "professional": "Many new employees are terrified of making a mistake in their first week.",
+          "speaking": "I was terrified before my first job interview, but the manager was very kind.",
+          "writing": "Residents who are terrified of crime may stop going out at night, which weakens community life."
+        },
+        "syn": ["frightened", "scared", "petrified"],
+        "ant": ["calm", "fearless", "unafraid"],
+        "col": ["terrified of something", "absolutely terrified", "terrified that", "a terrified child", "too terrified to move"],
+        "grammar": "Adjective for the PERSON who feels fear. Patterns: terrified OF something / OF doing something; terrified THAT + clause; too terrified TO + verb. Use \"absolutely\", not \"very\".",
+        "mistakes": "The preposition is OF: \"terrified of dogs\", not \"terrified from dogs\" or \"terrified with dogs\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "-ed = how you feel: tired, bored, terrified.",
+        "formation": "terrify (verb) + -ed → terrified (adjective describing the feeling). The y changes to i.",
+        "affixes": ["-ify", "-ed"],
+        "forms": []
+      },
+      {
+        "word": "terrible",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Very bad or unpleasant; also very serious.",
+        "bn": "খুব খারাপ; জঘন্য; ভয়াবহ",
+        "ipa": "/ˈterəbəl/",
+        "say": "TER-uh-bul",
+        "ex": {
+          "everyday": "The food at that restaurant was terrible; we will not go back.",
+          "professional": "The launch went badly because of terrible communication between the two teams.",
+          "speaking": "The traffic in my city is terrible during the rainy season.",
+          "writing": "The terrible conditions in some factories show why stronger labor laws are needed."
+        },
+        "syn": ["awful", "dreadful", "horrible"],
+        "ant": ["wonderful", "excellent", "great"],
+        "col": ["a terrible mistake", "feel terrible", "terrible weather", "a terrible accident", "terrible news", "terrible at something"],
+        "grammar": "Adjective. \"Feel terrible\" = feel ill or feel sorry. \"Terrible AT something\" = very bad at it. It is already strong, so say \"absolutely terrible\", not \"very terrible\". The adverb \"terribly\" often just means \"very\": terribly sorry.",
+        "mistakes": "Terrible does not mean \"frightening\" in modern English — it means \"very bad\". For something that causes fear, use \"terrifying\". \"A terrible film\" is a bad film; \"a terrifying film\" is a scary one.",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "Terrible = very bad. Terrific = very good. Terrifying = very scary. Three different meanings from one root.",
+        "formation": "terr- (fear) + -ible → terrible. Long ago it meant \"causing terror\"; now the meaning is weaker: very bad.",
+        "affixes": ["-ible"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "murder",
+    "base": "murder",
+    "lists": ["oxford3000", "ielts"],
+    "topics": ["crime", "society"],
+    "level": "B1",
+    "priority": 2,
+    "relation": "Murder (noun) is the crime of killing a person on purpose. To murder is to do this. A murderer is the person who does it. Murderous describes a person or action that is likely to kill or is extremely violent.",
+    "usage": {
+      "basic": "The police think someone killed him on purpose, so it was a crime.",
+      "improved": "The police are treating his death as murder.",
+      "target": "murder",
+      "why": "\"Murder\" includes three ideas in one word: a person was killed, it was done on purpose, and it is a crime. \"Kill\" alone does not tell you either of the last two.",
+      "avoid": "Do not use \"murder\" for accidents, wars or animals. \"The bus accident murdered five people\" is wrong — say \"killed five people\". Murder needs a person who planned to kill."
+    },
+    "related": [
+      { "word": "kill", "note": "To make a person or animal die, for any reason. Accidents and diseases kill; only a person who intends it murders." },
+      { "word": "homicide", "note": "The legal word, common in American English, for any killing of one person by another." },
+      { "word": "manslaughter", "note": "The crime of killing someone without planning or intending it. Less serious than murder in law." },
+      { "word": "assassinate", "note": "To murder an important or famous person, usually for political reasons." }
+    ],
+    "lookalikes": [
+      { "word": "murmur", "note": "To speak very quietly. It begins with the same letters but has a completely different meaning." }
+    ],
+    "members": [
+      {
+        "word": "murder",
+        "pos": "noun",
+        "role": "base",
+        "def": "The crime of killing a person on purpose.",
+        "bn": "হত্যা; খুন",
+        "ipa": "/ˈmɜːrdər/",
+        "say": "MUR-der",
+        "ex": {
+          "everyday": "The whole town was shocked by the murder of the young shopkeeper.",
+          "professional": "The detective has worked on more than thirty murder cases in her career.",
+          "speaking": "I enjoy reading murder mysteries because I like guessing who did it.",
+          "writing": "Countries with strict gun laws generally record far fewer murders each year."
+        },
+        "syn": ["killing", "homicide"],
+        "ant": [],
+        "col": ["commit murder", "murder case", "murder trial", "charged with murder", "murder victim", "attempted murder", "murder rate"],
+        "grammar": "Uncountable for the crime in general (guilty of murder); countable for one event (three murders). Patterns: the murder OF a person; be charged WITH murder.",
+        "mistakes": "Say \"commit murder\" / \"commit a murder\", not \"do a murder\" or \"make a murder\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "A \"MURDER mystery\" is a story that asks one question: who committed the murder?",
+        "formation": "An old English word. The noun and the verb have the same spelling and the same stress.",
+        "affixes": [],
+        "forms": ["murders"]
+      },
+      {
+        "word": "murder",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To kill a person on purpose and illegally.",
+        "bn": "হত্যা করা; খুন করা",
+        "ipa": "/ˈmɜːrdər/",
+        "say": "MUR-der",
+        "ex": {
+          "everyday": "In the film, a rich man is murdered on a train.",
+          "professional": "The court heard that the victim had been murdered for his land.",
+          "speaking": "I watched a true-crime series about a man who murdered his business partner for money.",
+          "writing": "A person who murders a child should, many people argue, never be released from prison."
+        },
+        "syn": ["kill", "assassinate", "slay"],
+        "ant": [],
+        "col": ["brutally murdered", "be murdered by someone", "murder someone in cold blood", "murdered for money"],
+        "grammar": "Transitive verb: murder + person. Often passive: \"He was murdered in 1990.\" The object must be a person.",
+        "mistakes": "Do not use it without an object or for accidents. \"Five people murdered in the crash\" is wrong; say \"Five people were killed in the crash\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Kill = any death caused. Murder = kill + plan + crime.",
+        "formation": "The same word as the noun murder, used as a verb. The r is not doubled: murdered, murdering.",
+        "affixes": [],
+        "forms": ["murders", "murdered", "murdering"]
+      },
+      {
+        "word": "murderer",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who has killed someone on purpose and illegally.",
+        "bn": "খুনি; হত্যাকারী",
+        "ipa": "/ˈmɜːrdərər/",
+        "say": "MUR-der-er",
+        "ex": {
+          "everyday": "The murderer was caught two days later in another city.",
+          "professional": "DNA evidence helped the police identify the murderer after twenty years.",
+          "speaking": "In the novel I am reading, the murderer turns out to be the victim's own doctor.",
+          "writing": "Some people believe that convicted murderers should spend the rest of their lives in prison."
+        },
+        "syn": ["killer", "assassin"],
+        "ant": ["victim"],
+        "col": ["convicted murderer", "mass murderer", "catch the murderer", "a suspected murderer", "the murderer's identity"],
+        "grammar": "Countable noun for a person. \"Convicted murderer\" = a person a court has found guilty of murder.",
+        "mistakes": "Spelling and sound: murder + er = murderer, with three r's and three syllables (MUR-der-er). Do not shorten it to \"murder\" for the person.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "murder + er: the person who murders. Say every syllable: MUR-der-er.",
+        "formation": "murder (verb) + -er (a person who does it) → murderer (noun).",
+        "affixes": ["-er"],
+        "forms": ["murderers"]
+      },
+      {
+        "word": "murderous",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Likely to kill someone, or showing a wish to kill; extremely violent.",
+        "bn": "খুনে; প্রাণঘাতী; হিংস্র",
+        "ipa": "/ˈmɜːrdərəs/",
+        "say": "MUR-der-us",
+        "ex": {
+          "everyday": "She gave him a murderous look when he spilled coffee on her laptop.",
+          "professional": "The report describes the murderous violence that forced thousands of families to leave their homes.",
+          "speaking": "The villain in that film was a murderous gang leader who trusted nobody.",
+          "writing": "History shows that murderous regimes often begin by silencing journalists and judges."
+        },
+        "syn": ["deadly", "homicidal", "savage"],
+        "ant": ["harmless", "gentle", "peaceful"],
+        "col": ["murderous attack", "murderous regime", "murderous rage", "a murderous look", "murderous intent"],
+        "grammar": "Adjective, used mostly before a noun. Fairly formal or literary. \"A murderous look\" is a common half-joking phrase for a very angry face.",
+        "mistakes": "Murderous describes violence or anger, not the legal crime. For things connected with the crime use \"murder\" before the noun: \"a murder case\", not \"a murderous case\".",
+        "cefr": "C2",
+        "freq": "low",
+        "memory": "-ous = full of: dangerous (full of danger), murderous (full of the wish to murder).",
+        "formation": "murder (noun) + -ous (full of) → murderous (adjective).",
+        "affixes": ["-ous"],
+        "forms": []
+      }
+    ]
+  }
+]

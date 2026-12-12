@@ -1,0 +1,577 @@
+[
+  {
+    "id": "fame",
+    "base": "fame",
+    "lists": ["oxford3000", "ielts", "everyday"],
+    "topics": ["culture", "society"],
+    "level": "B1",
+    "priority": 2,
+    "relation": "Fame is the state of being known by many people. Famous describes a person or thing that has fame. Famously points to a fact that many people know. Infamous does NOT mean \"not famous\" — it means famous for something bad.",
+    "root": { "form": "fama", "origin": "Latin", "meaning": "what people say about someone; reputation" },
+    "usage": {
+      "basic": "The city is known by a lot of people because of its old university.",
+      "improved": "The city is famous for its old university.",
+      "target": "famous",
+      "why": "\"Famous for + reason\" says in three words that many people know the place and why they know it.",
+      "avoid": "Do not use \"famous\" for something that is only liked in your own circle: say \"popular\" (\"This café is popular with students\"). And never use \"infamous\" as a stronger form of famous — \"an infamous singer\" is a singer known for doing bad things."
+    },
+    "related": [
+      { "word": "popular", "note": "Liked by many people. Famous = known by many people. A famous person can be unpopular." },
+      { "word": "well-known", "note": "Known by many people, but weaker than famous. A well-known local doctor is not world-famous." },
+      { "word": "renowned", "note": "Formal: famous and respected for a skill or quality. \"A renowned surgeon.\"" },
+      { "word": "notorious", "note": "Famous for something bad. It means the same as infamous and is even more common." }
+    ],
+    "lookalikes": [
+      { "word": "famine", "note": "A time when very many people have no food. It starts with the same letters but is not connected with fame." }
+    ],
+    "members": [
+      {
+        "word": "fame", "pos": "noun", "role": "base",
+        "def": "The state of being known and talked about by many people.",
+        "bn": "খ্যাতি",
+        "ipa": "/feɪm/", "say": "FAYM",
+        "ex": {
+          "everyday": "He found fame as a singer on a TV talent show.",
+          "professional": "The brand's fame helped it enter new markets quickly.",
+          "speaking": "I would not like fame, because well-known people have almost no private life.",
+          "writing": "Many young people chase fame on social media instead of building real skills."
+        },
+        "syn": ["celebrity", "renown", "stardom"],
+        "ant": ["obscurity"],
+        "col": ["rise to fame", "win fame", "achieve fame", "fame and fortune", "international fame", "claim to fame"],
+        "grammar": "Uncountable noun: no \"a\" and no plural. Common verbs: rise to / win / achieve / find fame. \"Claim to fame\" = the reason someone or something is known.",
+        "mistakes": "Not \"He got a fame\" or \"many fames\" → \"He became famous\" or \"He won fame\".",
+        "cefr": "B2", "freq": "medium",
+        "memory": "FAME rhymes with NAME: fame is when everybody knows your name.",
+        "formation": "From Latin fama (what people say about you). The base of famous.",
+        "affixes": [], "forms": []
+      },
+      {
+        "word": "famous", "pos": "adjective", "role": "derived",
+        "def": "Known by very many people.",
+        "bn": "বিখ্যাত",
+        "ipa": "/ˈfeɪməs/", "say": "FAY-mus",
+        "ex": {
+          "everyday": "That restaurant is famous for its biryani.",
+          "professional": "The company became famous for its excellent customer service.",
+          "speaking": "The most famous person from my country is probably a cricketer.",
+          "writing": "Famous athletes have a responsibility to be good role models for children."
+        },
+        "syn": ["well-known", "renowned", "celebrated"],
+        "ant": ["unknown", "obscure"],
+        "col": ["famous for", "famous as", "world-famous", "become famous", "a famous actor", "rich and famous"],
+        "grammar": "Adjective. famous FOR + the reason (famous for its beaches); famous AS + the role (famous as a poet). Comparative: more famous.",
+        "mistakes": "Not \"famous of\" or \"famous by\" → \"Paris is famous for its museums\". Use \"popular\", not \"famous\", when you mean liked by many people.",
+        "cefr": "A2", "freq": "high",
+        "memory": "fame + ous = full of fame. Famous FOR = the reason people know it.",
+        "formation": "fame (noun) + -ous (full of) → famous (adjective). The final e of fame is dropped.",
+        "affixes": ["-ous"], "forms": []
+      },
+      {
+        "word": "famously", "pos": "adverb", "role": "derived",
+        "def": "In a way that many people know about; as everybody knows.",
+        "bn": "যা সবারই জানা, সুবিদিতভাবে",
+        "ipa": "/ˈfeɪməsli/", "say": "FAY-mus-lee",
+        "ex": {
+          "everyday": "My aunt is famously bad at keeping secrets.",
+          "professional": "The founder famously started the company in his parents' garage.",
+          "speaking": "My hometown is famously hot in summer, so most people stay indoors in the afternoon.",
+          "writing": "Einstein famously said that imagination is more important than knowledge."
+        },
+        "syn": ["notably"],
+        "ant": [],
+        "col": ["famously said", "famously described", "famously difficult", "as he famously put it", "get on famously"],
+        "grammar": "Adverb. Usually before the verb or adjective: famously said, famously expensive. Old-fashioned British idiom: get on famously = be very friendly with each other.",
+        "mistakes": "\"Famously\" does not describe how well someone does something. Not \"She sings famously\" → \"She is a famous singer\". Use it for well-known facts: \"He famously refused the prize\".",
+        "cefr": null, "freq": "low",
+        "memory": "Famously = \"as everybody knows\". Test it: \"He famously (as everybody knows) left school at 16.\"",
+        "formation": "famous (adjective) + -ly → famously (adverb).",
+        "affixes": ["-ly"], "forms": []
+      },
+      {
+        "word": "infamous", "pos": "adjective", "role": "negative",
+        "def": "Well known for something bad or evil. It does NOT mean \"not famous\".",
+        "bn": "কুখ্যাত",
+        "ipa": "/ˈɪnfəməs/", "say": "IN-fuh-mus",
+        "ex": {
+          "everyday": "That corner is infamous for car accidents.",
+          "professional": "The supplier is infamous for delivering late.",
+          "speaking": "My city is infamous for its traffic jams, which can last for hours.",
+          "writing": "Several infamous dictators of the twentieth century used the media to control public opinion."
+        },
+        "syn": ["notorious", "disreputable"],
+        "ant": ["respected", "reputable"],
+        "col": ["infamous for", "an infamous criminal", "an infamous case", "an infamous incident", "an infamous dictator"],
+        "grammar": "Adjective. Pattern: infamous FOR something bad. Sometimes used as a joke about small bad things: my infamous cooking. Noun: infamy (formal).",
+        "mistakes": "Two traps. Meaning: \"an infamous scientist\" is known for something bad — for \"not famous\" say \"unknown\" or \"little-known\". Sound: the stress is on IN and the a is weak (IN-fuh-mus); it does not sound like \"in\" + \"famous\".",
+        "cefr": "C1", "freq": "medium",
+        "memory": "INfamous = famous IN a bad way.",
+        "formation": "in- (not, bad) + famous → infamous: having a BAD name, not having no name. The stress moves to the first syllable.",
+        "affixes": ["in-", "-ous"], "forms": []
+      }
+    ]
+  },
+  {
+    "id": "fortune",
+    "base": "fortune",
+    "lists": ["oxford3000", "ielts", "business", "everyday"],
+    "topics": ["society", "economy"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Fortune means luck, and also a very large amount of money. Fortunate describes a lucky person or situation; fortunately introduces good news. The negatives are unfortunate and unfortunately, which introduce bad news. Misfortune is bad luck or an unlucky event.",
+    "root": { "form": "fortuna", "origin": "Latin", "meaning": "chance, luck" },
+    "usage": {
+      "basic": "It is sad that the project could not be finished on time.",
+      "improved": "Unfortunately, the project could not be finished on time.",
+      "target": "Unfortunately",
+      "why": "\"Unfortunately\" at the start of a sentence politely warns the listener that bad news is coming. It is the standard way to give bad news in emails and meetings.",
+      "avoid": "Do not use \"fortunate\" for small everyday luck in conversation — \"I was fortunate to catch the bus\" sounds too formal; say \"I was lucky\". And remember that \"a fortune\" means a lot of money, not a lot of luck."
+    },
+    "related": [
+      { "word": "luck", "note": "The everyday word. Fortune, fortunate and fortunately are the more formal partners of luck, lucky and luckily." },
+      { "word": "wealth", "note": "A large amount of money and property. \"A fortune\" is a more colorful way to say great wealth." },
+      { "word": "fate", "note": "A power that some people believe controls what happens. Fortune is chance; fate is something fixed in advance." }
+    ],
+    "members": [
+      {
+        "word": "fortune", "pos": "noun", "role": "base",
+        "def": "Luck, especially good luck; also a very large amount of money.",
+        "bn": "ভাগ্য; বিপুল ধনসম্পদ",
+        "ipa": "/ˈfɔːrtʃən/", "say": "FOR-chun",
+        "ex": {
+          "everyday": "That watch must have cost a fortune.",
+          "professional": "The family made its fortune in the shipping industry.",
+          "speaking": "I had the good fortune to study under a wonderful English teacher.",
+          "writing": "A person's success should depend on effort rather than on the good fortune of being born into a rich family."
+        },
+        "syn": ["luck", "wealth", "chance"],
+        "ant": ["misfortune"],
+        "col": ["make a fortune", "cost a fortune", "good fortune", "a small fortune", "fame and fortune", "have the good fortune to"],
+        "grammar": "Uncountable when it means luck (good fortune). Countable when it means a lot of money (make / spend / cost a fortune). Pattern: have the good fortune to do something.",
+        "mistakes": "\"He has a fortune\" means he has a lot of money, not that he is lucky. For luck say \"good fortune\" without \"a\": \"I had good fortune\", not \"a good fortune\".",
+        "cefr": "B2", "freq": "medium",
+        "memory": "A FORTUNE teller reads your luck; a FORTUNE in the bank is a mountain of money. Luck and money — both are fortune.",
+        "formation": "From Latin fortuna (luck, chance). The base of fortunate.",
+        "affixes": [], "forms": ["fortunes"]
+      },
+      {
+        "word": "fortunate", "pos": "adjective", "role": "derived",
+        "def": "Lucky; having or bringing good luck.",
+        "bn": "ভাগ্যবান, সৌভাগ্যবান",
+        "ipa": "/ˈfɔːrtʃənət/", "say": "FOR-chuh-nut",
+        "ex": {
+          "everyday": "We were fortunate with the weather on our wedding day.",
+          "professional": "I feel fortunate to work with such an experienced team.",
+          "speaking": "I consider myself fortunate to have parents who supported my education.",
+          "writing": "Wealthy nations have a duty to help those who are less fortunate."
+        },
+        "syn": ["lucky", "privileged", "blessed"],
+        "ant": ["unfortunate", "unlucky"],
+        "col": ["fortunate to have", "fortunate enough to", "less fortunate", "extremely fortunate", "feel fortunate", "a fortunate position"],
+        "grammar": "Adjective. Patterns: fortunate to do something; fortunate enough to...; fortunate that + clause; fortunate in / with something. \"The less fortunate\" is a polite, formal way to say poor people.",
+        "mistakes": "Not \"I am fortune to be here\" → \"I am fortunate to be here\". Fortune is the noun; fortunate is the adjective.",
+        "cefr": "B2", "freq": "medium",
+        "memory": "Fortunate is \"lucky\" wearing a suit: the same meaning, dressed for formal writing.",
+        "formation": "fortune (noun) + -ate (adjective ending) → fortunate. The e of fortune is dropped.",
+        "affixes": ["-ate"], "forms": []
+      },
+      {
+        "word": "fortunately", "pos": "adverb", "role": "derived",
+        "def": "By good luck; used to introduce good news or a happy result.",
+        "bn": "সৌভাগ্যক্রমে",
+        "ipa": "/ˈfɔːrtʃənətli/", "say": "FOR-chuh-nut-lee",
+        "ex": {
+          "everyday": "I forgot my umbrella, but fortunately it did not rain.",
+          "professional": "Fortunately, the error was found before the report was sent to the client.",
+          "speaking": "I missed the last bus, but fortunately my friend lives nearby and I stayed with her.",
+          "writing": "Fortunately, many of the health problems caused by poor diet can be prevented."
+        },
+        "syn": ["luckily", "happily", "thankfully"],
+        "ant": ["unfortunately", "sadly"],
+        "col": ["fortunately for me", "but fortunately", "fortunately, no one was hurt", "fortunately enough"],
+        "grammar": "Sentence adverb. Usually at the start of a sentence or clause, followed by a comma: Fortunately, ... Also: fortunately for + person.",
+        "mistakes": "It comments on the whole sentence, so put it at the start with a comma: \"Fortunately, he was at home\". Do not forget the e: fortunately, not \"fortunatly\".",
+        "cefr": "B1", "freq": "high",
+        "memory": "Fortunately = good news is coming. Unfortunately = bad news is coming.",
+        "formation": "fortunate (adjective) + -ly → fortunately (adverb).",
+        "affixes": ["-ly"], "forms": []
+      },
+      {
+        "word": "unfortunate", "pos": "adjective", "role": "negative",
+        "def": "Unlucky; or (of an event) causing regret, something you wish had not happened.",
+        "bn": "দুর্ভাগ্যজনক; হতভাগ্য",
+        "ipa": "/ʌnˈfɔːrtʃənət/", "say": "un-FOR-chuh-nut",
+        "ex": {
+          "everyday": "It was unfortunate that the rain started just as the picnic began.",
+          "professional": "This unfortunate delay was caused by a problem with our supplier.",
+          "speaking": "I had an unfortunate experience at a restaurant last month when the waiter spilled soup on me.",
+          "writing": "It is unfortunate that many talented students cannot afford higher education."
+        },
+        "syn": ["unlucky", "regrettable", "sad"],
+        "ant": ["fortunate", "lucky"],
+        "col": ["it is unfortunate that", "an unfortunate accident", "an unfortunate mistake", "an unfortunate situation", "an unfortunate choice of words", "most unfortunate"],
+        "grammar": "Adjective. Very common pattern: It is unfortunate that + clause — a polite, formal way to express regret or soft criticism. Also before a noun: an unfortunate incident.",
+        "mistakes": "Not \"infortunate\" or \"disfortunate\" — the prefix is un-. In formal writing, \"It is unfortunate that...\" is better than \"It is a bad luck that...\".",
+        "cefr": "B2", "freq": "medium",
+        "memory": "\"An unfortunate mistake\" is the polite office way to say \"a bad mistake\".",
+        "formation": "un- (not) + fortunate → unfortunate.",
+        "affixes": ["un-"], "forms": []
+      },
+      {
+        "word": "unfortunately", "pos": "adverb", "role": "negative",
+        "def": "Used to say that something is sad, disappointing or unlucky; it introduces bad news.",
+        "bn": "দুর্ভাগ্যবশত",
+        "ipa": "/ʌnˈfɔːrtʃənətli/", "say": "un-FOR-chuh-nut-lee",
+        "ex": {
+          "everyday": "Unfortunately, the shop was already closed when we arrived.",
+          "professional": "Unfortunately, we are unable to offer you the position at this time.",
+          "speaking": "I love playing cricket, but unfortunately I do not have much free time these days.",
+          "writing": "Unfortunately, economic growth has often been achieved at the cost of the environment."
+        },
+        "syn": ["sadly", "regrettably", "unluckily"],
+        "ant": ["fortunately", "luckily"],
+        "col": ["but unfortunately", "unfortunately for him", "unfortunately, I cannot", "unfortunately, it is not possible", "unfortunately not"],
+        "grammar": "Sentence adverb. Usually at the start, followed by a comma, or in the middle of the sentence. Short answer: \"Unfortunately not.\"",
+        "mistakes": "Spelling: un + fortunate + ly — keep the e: unfortunately, not \"unfortunatly\". Do not put it between the verb and its object: not \"I lost unfortunately my keys\" → \"Unfortunately, I lost my keys\".",
+        "cefr": "A2", "freq": "high",
+        "memory": "When an email begins \"Unfortunately,\" the reader already knows the answer is no.",
+        "formation": "unfortunate (adjective) + -ly → unfortunately (adverb).",
+        "affixes": ["un-", "-ly"], "forms": []
+      },
+      {
+        "word": "misfortune", "pos": "noun", "role": "negative",
+        "def": "Bad luck, or an unlucky event that causes trouble.",
+        "bn": "দুর্ভাগ্য, দুর্দশা",
+        "ipa": "/ˌmɪsˈfɔːrtʃən/", "say": "mis-FOR-chun",
+        "ex": {
+          "everyday": "He had the misfortune to lose his wallet on the first day of the trip.",
+          "professional": "The business survived several misfortunes, including a fire and a flood.",
+          "speaking": "I once had the misfortune of missing an important exam because of a traffic jam.",
+          "writing": "People should not be blamed for poverty that results from misfortune rather than from their own choices."
+        },
+        "syn": ["bad luck", "hardship", "trouble"],
+        "ant": ["good fortune", "luck"],
+        "col": ["have the misfortune to", "the misfortune of", "suffer misfortune", "a series of misfortunes", "great misfortune"],
+        "grammar": "Uncountable (bad luck in general) or countable (an unlucky event: a series of misfortunes). Pattern: have the misfortune to do / of doing something.",
+        "mistakes": "Not \"unfortune\" — that word does not exist. The noun for bad luck is \"misfortune\"; the adjective is \"unfortunate\".",
+        "cefr": "C1", "freq": "low",
+        "memory": "mis- = bad or wrong (mistake, misunderstand). mis + fortune = bad luck.",
+        "formation": "mis- (bad) + fortune → misfortune.",
+        "affixes": ["mis-"], "forms": ["misfortunes"]
+      }
+    ]
+  },
+  {
+    "id": "friend",
+    "base": "friend",
+    "lists": ["essential", "oxford3000", "ielts", "everyday"],
+    "topics": ["society", "culture"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "A friend is a person you know and like. Friendly describes someone who behaves like a friend: kind and pleasant. Friendship is the relationship between friends. Unfriendly is the opposite of friendly. To befriend someone is to become their friend, often to help them.",
+    "root": { "form": "freond", "origin": "Old English", "meaning": "one who loves" },
+    "usage": {
+      "basic": "The two countries have had a good relationship for many years.",
+      "improved": "The two countries have enjoyed a close friendship for many years.",
+      "target": "friendship",
+      "why": "\"A close friendship\" says more than \"a good relationship\": it shows warmth and trust, not just the absence of problems. It works for people, companies and countries.",
+      "avoid": "\"Friendly\" is an adjective, not an adverb: do not say \"She smiled friendly\" — say \"She gave a friendly smile\". And \"befriend\" is rather formal; in conversation say \"make friends with\"."
+    },
+    "related": [
+      { "word": "acquaintance", "note": "A person you know a little, but who is not a close friend." },
+      { "word": "colleague", "note": "A person you work with. A colleague may or may not be a friend." },
+      { "word": "companion", "note": "A person who spends time or travels with you." },
+      { "word": "sociable", "note": "Enjoying the company of other people. A friendly person is kind to others; a sociable person likes being with them." }
+    ],
+    "lookalikes": [
+      { "word": "fiend", "note": "An evil or cruel person. Only the letter r is missing — check your spelling of friend (fri-END)." }
+    ],
+    "members": [
+      {
+        "word": "friend", "pos": "noun", "role": "base",
+        "def": "A person you know well and like, who is usually not a member of your family.",
+        "bn": "বন্ধু",
+        "ipa": "/frend/", "say": "FREND",
+        "ex": {
+          "everyday": "I am meeting a friend for coffee after work.",
+          "professional": "A friend of mine recommended your company to me.",
+          "speaking": "My best friend and I have known each other since primary school.",
+          "writing": "Teenagers are strongly influenced by their friends, sometimes more than by their parents."
+        },
+        "syn": ["companion", "pal", "mate"],
+        "ant": ["enemy", "stranger"],
+        "col": ["best friend", "close friend", "an old friend", "make friends", "a friend of mine", "friends and family"],
+        "grammar": "Countable noun. Patterns: a friend of mine / of my sister's; make friends WITH someone (always plural \"friends\"); be friends with someone.",
+        "mistakes": "Not \"I made friend with him\" → \"I made friends with him\". Not \"a friend of me\" → \"a friend of mine\". Spelling: i before e — friend.",
+        "cefr": "A1", "freq": "high",
+        "memory": "A friEND stays with you to the END — and that is how you spell it: fri-END.",
+        "formation": "From Old English freond (one who loves). The base of the family.",
+        "affixes": [], "forms": ["friends"]
+      },
+      {
+        "word": "friendly", "pos": "adjective", "role": "derived",
+        "def": "Kind and pleasant to other people; behaving like a friend.",
+        "bn": "বন্ধুসুলভ, বন্ধুত্বপূর্ণ",
+        "ipa": "/ˈfrendli/", "say": "FREND-lee",
+        "ex": {
+          "everyday": "Our new neighbors are very friendly and always say hello.",
+          "professional": "The hotel is known for its friendly and helpful staff.",
+          "speaking": "People in my hometown are friendly, so visitors feel welcome there.",
+          "writing": "Cities should invest in environmentally friendly transport such as electric buses."
+        },
+        "syn": ["kind", "warm", "welcoming"],
+        "ant": ["unfriendly", "hostile", "cold"],
+        "col": ["friendly staff", "a friendly smile", "a friendly atmosphere", "friendly to", "user-friendly", "environmentally friendly"],
+        "grammar": "An ADJECTIVE, although it ends in -ly. Patterns: friendly to / toward someone; be friendly with someone (= be their friend). Compounds: user-friendly, eco-friendly, family-friendly. Comparative: friendlier or more friendly.",
+        "mistakes": "It is not an adverb. Not \"He spoke friendly\" → \"He spoke in a friendly way\". Not \"friendly for the environment\" → \"environmentally friendly\".",
+        "cefr": "A2", "freq": "high",
+        "memory": "friend + ly = like a friend. Here -ly makes an adjective, as in lovely and lonely.",
+        "formation": "friend (noun) + -ly (like a) → friendly (adjective). Because -ly is added to a noun, the result is an adjective, not an adverb.",
+        "affixes": ["-ly"], "forms": ["friendlier", "friendliest"]
+      },
+      {
+        "word": "friendship", "pos": "noun", "role": "derived",
+        "def": "The relationship between friends, or the state of being friends.",
+        "bn": "বন্ধুত্ব",
+        "ipa": "/ˈfrendʃɪp/", "say": "FREND-ship",
+        "ex": {
+          "everyday": "Their friendship began when they were only six years old.",
+          "professional": "Years of working together turned our business relationship into a real friendship.",
+          "speaking": "For me, honesty is the most important thing in a friendship.",
+          "writing": "Online communication makes it easier to maintain friendships across long distances."
+        },
+        "syn": ["companionship", "bond", "closeness"],
+        "ant": ["hostility"],
+        "col": ["a close friendship", "a lasting friendship", "a lifelong friendship", "form a friendship", "maintain a friendship", "friendship with"],
+        "grammar": "Countable (a friendship, friendships) or uncountable (the value of friendship). Patterns: friendship WITH someone; friendship BETWEEN two people. Verbs: form / build / develop / maintain a friendship.",
+        "mistakes": "Not \"make a friendship\" → \"form / build a friendship\" (but \"make friends\"). There is no word \"friendness\".",
+        "cefr": "B1", "freq": "high",
+        "memory": "A friendSHIP is the ship two friends sail in together. -ship = a relationship: partnership, relationship.",
+        "formation": "friend (noun) + -ship (state, relationship) → friendship.",
+        "affixes": ["-ship"], "forms": ["friendships"]
+      },
+      {
+        "word": "unfriendly", "pos": "adjective", "role": "negative",
+        "def": "Not kind or pleasant to other people; cold.",
+        "bn": "অবন্ধুসুলভ, রূঢ়",
+        "ipa": "/ʌnˈfrendli/", "say": "un-FREND-lee",
+        "ex": {
+          "everyday": "The shop assistant was so unfriendly that we left without buying anything.",
+          "professional": "An unfriendly reply to a customer can damage the company's image.",
+          "speaking": "At first my new classmates seemed unfriendly, but later I realized they were just shy.",
+          "writing": "Large cities can feel unfriendly to newcomers who have no family nearby."
+        },
+        "syn": ["cold", "hostile", "unwelcoming"],
+        "ant": ["friendly", "warm", "welcoming"],
+        "col": ["unfriendly to", "an unfriendly look", "an unfriendly tone", "unfriendly staff", "seem unfriendly", "rather unfriendly"],
+        "grammar": "Adjective (not an adverb). Pattern: unfriendly to / toward someone. Often after seem, look or sound.",
+        "mistakes": "Not \"He looked at me unfriendly\" → \"He gave me an unfriendly look\". \"Unfriend\" is a different, modern verb: to remove someone from your list of friends on social media.",
+        "cefr": "B1", "freq": "medium",
+        "memory": "un + friendly: a face with no smile and no hello.",
+        "formation": "un- (not) + friendly → unfriendly.",
+        "affixes": ["un-", "-ly"], "forms": []
+      },
+      {
+        "word": "befriend", "pos": "verb", "role": "derived",
+        "def": "To become a friend to someone, especially someone who needs help or is alone.",
+        "bn": "বন্ধু হয়ে পাশে দাঁড়ানো, বন্ধুত্ব করা",
+        "ipa": "/bɪˈfrend/", "say": "bih-FREND",
+        "ex": {
+          "everyday": "She befriended the new girl who was sitting alone at lunch.",
+          "professional": "The charity trains volunteers to befriend elderly people who live alone.",
+          "speaking": "When I started university, an older student befriended me and showed me around the campus.",
+          "writing": "Parents worry that strangers may befriend children online and gain their trust."
+        },
+        "syn": ["make friends with", "get to know"],
+        "ant": ["avoid"],
+        "col": ["befriend a stranger", "befriend a neighbor", "befriend the new student", "be befriended by", "quickly befriend"],
+        "grammar": "Transitive verb: befriend + person, with NO preposition. Slightly formal; common in writing and news. The passive is common: He was befriended by a local family.",
+        "mistakes": "Not \"befriend with him\" → \"befriend him\". In everyday speech \"make friends with him\" is more natural.",
+        "cefr": "C1", "freq": "low",
+        "memory": "be + friend = BEcome a FRIEND to someone.",
+        "formation": "be- (make, become) + friend → befriend (verb).",
+        "affixes": ["be-"], "forms": ["befriends", "befriended", "befriending"]
+      }
+    ]
+  },
+  {
+    "id": "generous",
+    "base": "generous",
+    "lists": ["oxford3000", "ielts", "everyday"],
+    "topics": ["society"],
+    "level": "B1",
+    "priority": 2,
+    "relation": "Generous describes a person who gives more than is usual — money, time or help. Generosity is the quality. Generously describes how someone gives.",
+    "root": { "form": "generosus", "origin": "Latin", "meaning": "of noble birth, noble in spirit" },
+    "usage": {
+      "basic": "My boss gives a lot of his time to help new workers.",
+      "improved": "My boss is generous with his time and always helps new workers.",
+      "target": "generous",
+      "why": "\"Generous with + time / money / praise\" shows that he gives freely and gladly, more than he has to. It describes his character, not just one action.",
+      "avoid": "Do not use generous simply to mean \"big\" with bad things: \"a generous problem\" is wrong. It works for giving, or for a pleasantly large amount (a generous portion, a generous salary)."
+    },
+    "related": [
+      { "word": "kind", "note": "Caring about other people. A generous person is kind in a special way: by giving." },
+      { "word": "charitable", "note": "Giving money or help to people in need; also connected with a charity." },
+      { "word": "stingy", "note": "The informal opposite: not willing to spend or give money." },
+      { "word": "selfless", "note": "Thinking of other people's needs before your own." }
+    ],
+    "lookalikes": [
+      { "word": "general", "note": "Common to most people or things; not detailed. It shares the first letters, but the meaning is not connected." },
+      { "word": "generate", "note": "To produce or create (generate electricity, generate income). Not a member of this family." }
+    ],
+    "members": [
+      {
+        "word": "generous", "pos": "adjective", "role": "base",
+        "def": "Willing to give money, time or help freely; also: larger than usual.",
+        "bn": "উদার, দানশীল",
+        "ipa": "/ˈdʒenərəs/", "say": "JEN-uh-rus",
+        "ex": {
+          "everyday": "My grandfather is generous and always pays for everyone's dinner.",
+          "professional": "The company offers a generous salary and six weeks of paid leave.",
+          "speaking": "The most generous person I know is my aunt, who helps poor students pay their school fees.",
+          "writing": "Generous government funding is needed to improve hospitals in rural areas."
+        },
+        "syn": ["giving", "charitable", "open-handed"],
+        "ant": ["mean", "stingy", "selfish"],
+        "col": ["generous with", "a generous offer", "a generous donation", "a generous portion", "generous support", "it was generous of you"],
+        "grammar": "Adjective. Patterns: generous WITH something (time, money, praise); generous TO someone; It is / was generous OF someone to do something. For amounts: a generous helping = a big one.",
+        "mistakes": "Not \"generous for his money\" → \"generous with his money\". Not \"It was generous from you\" → \"It was generous of you\".",
+        "cefr": "B1", "freq": "high",
+        "memory": "GENerous begins like GENie: a genie gives you three wishes — very generous.",
+        "formation": "From Latin generosus (of noble birth; noble people were expected to give freely). -ous is an adjective ending.",
+        "affixes": ["-ous"], "forms": []
+      },
+      {
+        "word": "generosity", "pos": "noun", "role": "derived",
+        "def": "The quality of being willing to give money, time or help freely.",
+        "bn": "উদারতা, দানশীলতা",
+        "ipa": "/ˌdʒenəˈrɑːsəti/", "say": "jen-uh-RAH-suh-tee",
+        "ex": {
+          "everyday": "We were touched by the generosity of our neighbors after the flood.",
+          "professional": "Thanks to the generosity of our donors, the clinic can stay open for another year.",
+          "speaking": "I really admire my father's generosity; he never refuses anyone who asks for help.",
+          "writing": "A society should not depend only on the generosity of rich individuals to support the poor."
+        },
+        "syn": ["kindness", "charity", "giving"],
+        "ant": ["meanness", "selfishness", "greed"],
+        "col": ["the generosity of", "an act of generosity", "show generosity", "great generosity", "thanks to the generosity of", "generosity toward"],
+        "grammar": "Uncountable noun. Patterns: the generosity OF someone; generosity TO / TOWARD someone.",
+        "mistakes": "Spelling and sound change: generous → generosity (the u disappears and the stress moves to -ROS-). Not \"generousity\" or \"generousness\".",
+        "cefr": "B2", "freq": "medium",
+        "memory": "The u is given away: generoUs → generosity. Even the spelling is generous.",
+        "formation": "generous (adjective) + -ity → generosity (noun). The -ous becomes -os-.",
+        "affixes": ["-ity"], "forms": []
+      },
+      {
+        "word": "generously", "pos": "adverb", "role": "derived",
+        "def": "In a way that gives freely, or in a large amount.",
+        "bn": "উদারভাবে, মুক্তহস্তে",
+        "ipa": "/ˈdʒenərəsli/", "say": "JEN-uh-rus-lee",
+        "ex": {
+          "everyday": "She generously offered to drive us to the airport at five in the morning.",
+          "professional": "Several local businesses generously supported the event.",
+          "speaking": "My teacher generously gave me extra lessons before the exam without asking for any money.",
+          "writing": "Countries that invest generously in education tend to enjoy stronger economic growth."
+        },
+        "syn": ["freely", "kindly", "liberally"],
+        "ant": ["meanly", "selfishly"],
+        "col": ["give generously", "generously offered", "generously donated", "generously funded", "generously supported", "tip generously"],
+        "grammar": "Adverb. Before the verb or past participle (generously donated, generously funded) or after the verb (give generously).",
+        "mistakes": "Not \"He gave generous\" → \"He gave generously\".",
+        "cefr": "B2", "freq": "medium",
+        "memory": "Charity posters say: \"Please GIVE GENEROUSLY.\"",
+        "formation": "generous (adjective) + -ly → generously (adverb).",
+        "affixes": ["-ly"], "forms": []
+      }
+    ]
+  },
+  {
+    "id": "gentle",
+    "base": "gentle",
+    "lists": ["oxford3000", "everyday"],
+    "topics": ["society", "healthcare"],
+    "level": "B1",
+    "priority": 2,
+    "relation": "Gentle describes a person, action or thing that is soft, calm and kind — not rough or strong. Gently describes how something is done. Gentleness is the quality.",
+    "root": { "form": "gentil", "origin": "Old French, from Latin gentilis", "meaning": "of a good family, noble" },
+    "usage": {
+      "basic": "Wash the baby's skin softly and with care using warm water.",
+      "improved": "Wash the baby's skin gently with warm water.",
+      "target": "gently",
+      "why": "\"Gently\" joins two ideas — softly and carefully — in one word. It is the natural word in instructions for anything that can be hurt or broken.",
+      "avoid": "Gentle is not the same as polite: a gentle person is soft and kind, while a polite person has good manners. And do not say \"a gentle noise\" for a quiet sound; say \"a soft sound\" (but \"a gentle voice\" and \"a gentle breeze\" are fine)."
+    },
+    "related": [
+      { "word": "soft", "note": "Not hard or loud. Soft describes how something feels or sounds; gentle describes how someone acts." },
+      { "word": "mild", "note": "Not strong or severe: mild weather, a mild illness. Gentle is used more for people and actions." },
+      { "word": "tender", "note": "Gentle and full of love: a tender look. Also used for meat that is easy to cut." },
+      { "word": "gentleman", "note": "A polite, well-behaved man. Built from gentle + man when gentle still meant \"of a good family\"." }
+    ],
+    "members": [
+      {
+        "word": "gentle", "pos": "adjective", "role": "base",
+        "def": "Calm, kind and soft; not rough, strong or violent.",
+        "bn": "কোমল, নম্র",
+        "ipa": "/ˈdʒentl/", "say": "JEN-tl",
+        "ex": {
+          "everyday": "Be gentle with the kitten; it is only two weeks old.",
+          "professional": "The nurse was gentle and patient with the frightened child.",
+          "speaking": "My grandfather is a gentle person who has never raised his voice at anyone.",
+          "writing": "Gentle exercise such as walking is recommended for elderly people."
+        },
+        "syn": ["soft", "mild", "kind", "tender"],
+        "ant": ["rough", "harsh", "violent"],
+        "col": ["gentle with", "a gentle voice", "gentle exercise", "a gentle breeze", "a gentle reminder", "a gentle slope"],
+        "grammar": "Adjective. Pattern: gentle WITH someone / something. Comparative gentler, superlative gentlest. \"A gentle reminder\" is a polite phrase in emails.",
+        "mistakes": "Say \"gentle with the baby\", not \"gentle to the baby\". Do not confuse gentle (soft, kind) with polite (having good manners).",
+        "cefr": "B1", "freq": "high",
+        "memory": "Think of a GENTLE giant: huge, but soft and kind.",
+        "formation": "From Old French gentil (noble, well-born). The meaning moved from \"noble\" to \"kind and soft\".",
+        "affixes": [], "forms": ["gentler", "gentlest"]
+      },
+      {
+        "word": "gently", "pos": "adverb", "role": "derived",
+        "def": "In a soft, calm and careful way.",
+        "bn": "আলতো করে, কোমলভাবে",
+        "ipa": "/ˈdʒentli/", "say": "JENT-lee",
+        "ex": {
+          "everyday": "She gently closed the door so the baby would not wake up.",
+          "professional": "The manager gently reminded the team about the deadline.",
+          "speaking": "When I cook rice, I stir it gently so the grains do not break.",
+          "writing": "Children should be gently encouraged, not forced, to try new activities."
+        },
+        "syn": ["softly", "carefully", "tenderly"],
+        "ant": ["roughly", "harshly"],
+        "col": ["gently remind", "speak gently", "gently touch", "stir gently", "gently encourage", "gently sloping"],
+        "grammar": "Adverb of manner. Before or after the verb: gently closed the door / closed the door gently.",
+        "mistakes": "Spelling: gentle → gently (drop the e and add y). Not \"gentlely\" or \"gentlly\".",
+        "cefr": "B2", "freq": "medium",
+        "memory": "Recipes say \"stir GENTLY\": slowly and softly.",
+        "formation": "gentle (adjective) + -ly → gently (adverb). The ending -le becomes -ly.",
+        "affixes": ["-ly"], "forms": []
+      },
+      {
+        "word": "gentleness", "pos": "noun", "role": "derived",
+        "def": "The quality of being soft, calm and kind.",
+        "bn": "কোমলতা, নম্রতা",
+        "ipa": "/ˈdʒentlnəs/", "say": "JEN-tl-nus",
+        "ex": {
+          "everyday": "The gentleness of her voice calmed the crying child.",
+          "professional": "Patients often remember the gentleness of a nurse more than the treatment itself.",
+          "speaking": "What I love most about my mother is her gentleness, even when she is tired.",
+          "writing": "Gentleness in teaching can build a child's confidence more effectively than strict punishment."
+        },
+        "syn": ["softness", "tenderness", "kindness"],
+        "ant": ["roughness", "harshness"],
+        "col": ["with gentleness", "great gentleness", "the gentleness of", "gentleness and patience", "treat with gentleness"],
+        "grammar": "Uncountable noun. Patterns: the gentleness OF something; treat someone WITH gentleness.",
+        "mistakes": "No plural and no \"a\": not \"a gentleness\". Keep the e: gentle + ness = gentleness.",
+        "cefr": null, "freq": "low",
+        "memory": "gentle + ness: the soft quality inside a gentle person.",
+        "formation": "gentle (adjective) + -ness → gentleness (noun).",
+        "affixes": ["-ness"], "forms": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,193 @@
+{
+  "batch": "02",
+  "reviewed": [
+    "emit",
+    "erode",
+    "forest",
+    "inhabit",
+    "irrigate",
+    "mountain",
+    "cycle",
+    "season",
+    "tropical",
+    "volcano",
+    "wild",
+    "commute",
+    "congestion",
+    "crowd",
+    "drive",
+    "fly",
+    "home",
+    "navigate",
+    "build",
+    "locate",
+    "accommodate",
+    "flood",
+    "allergy",
+    "cure",
+    "diet",
+    "digest",
+    "hygiene",
+    "ill"
+  ],
+  "patches": [
+    {
+      "family": "irrigate",
+      "field": "lookalike:irritate",
+      "category": "other",
+      "reason": "Irrigate and irritate differ by only one letter (g/t), not two.",
+      "old": "To make someone a little angry, or to make skin sore. Only two letters different from irrigate.",
+      "new": "To make someone a little angry, or to make skin sore. Only one letter different from irrigate (g becomes t)."
+    },
+    {
+      "family": "wild",
+      "word": "wilderness",
+      "pos": "noun",
+      "field": "memory",
+      "category": "etymology",
+      "reason": "The old meaning is a place of wild animals in general; in Old English \"deer\" meant any animal, as the formation note says.",
+      "old": "wild + deer + ness: the place where wild deer live — that is the old meaning of the word.",
+      "new": "wild + deer + ness: the place of wild \"deer\". In old English \"deer\" meant any animal, so a wilderness was the land of wild animals."
+    },
+    {
+      "family": "crowd",
+      "word": "overcrowding",
+      "pos": "noun",
+      "field": "memory",
+      "category": "grammar",
+      "reason": "\"Too much crowd\" is ungrammatical and is the very error the crowd entry warns against.",
+      "old": "over + crowd + ing: the situation of too much crowd.",
+      "new": "over + crowd + ing: the situation of too many people crowded into one place."
+    },
+    {
+      "family": "drive",
+      "word": "driving",
+      "pos": "noun",
+      "field": "grammar",
+      "category": "grammar",
+      "reason": "Implied that Americans say \"driving license\"; the American term is \"driver's license\", as the driver entry states.",
+      "old": "Uncountable noun. Used before nouns: driving school, driving license (British: driving licence). \"Driving\" is also an adjective meaning strong or powerful: driving rain, the driving force behind a project.",
+      "new": "Uncountable noun. Used before nouns: driving school, driving test, driving licence (British; Americans say driver's license). \"Driving\" is also an adjective meaning strong or powerful: driving rain, the driving force behind a project."
+    },
+    {
+      "family": "fly",
+      "word": "fly",
+      "pos": "verb",
+      "field": "memory",
+      "category": "pronunciation",
+      "reason": "Fly does not rhyme with blow or grow; only the past forms rhyme.",
+      "old": "fly – flew – flown rhymes with blow – blew – blown and grow – grew – grown.",
+      "new": "fly – flew – flown: the past forms rhyme with blew – blown (from blow) and grew – grown (from grow)."
+    },
+    {
+      "family": "cure",
+      "field": "lookalike:care",
+      "category": "etymology",
+      "reason": "Care is a native Old English word and is not related to Latin cura; they do not share an origin.",
+      "old": "Care means looking after someone. A nurse gives care; a medicine gives a cure. They look similar and come from the same old idea, but they are different words.",
+      "new": "Care means looking after someone. A nurse gives care; a medicine gives a cure. They look similar, and the Latin root of cure means \"care\", but the two English words are not related."
+    },
+    {
+      "family": "cure",
+      "word": "cure",
+      "pos": "verb",
+      "field": "memory",
+      "category": "etymology",
+      "reason": "Only cure comes from Latin cura; the English word care has a separate Germanic origin.",
+      "old": "A doctor's CARE leads to a CURE. Both words come from the Latin word for care.",
+      "new": "A doctor's CARE leads to a CURE. Cure comes from cura, the Latin word for care."
+    },
+    {
+      "family": "hygiene",
+      "word": "hygiene",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "spelling",
+      "reason": "The word has one i, so \"i before e twice\" is wrong; the real spelling trap is ie versus ei.",
+      "old": "Do not say \"a hygiene\" or \"hygienes\". Spelling: the i comes before the e twice (hyg-ie-ne). The g sounds like j: HY-jeen.",
+      "new": "Do not say \"a hygiene\" or \"hygienes\". Spelling: i comes before e (hyg-ie-ne), not \"hygeine\". The g sounds like j: HY-jeen."
+    }
+  ],
+  "flags": [
+    {
+      "family": "drive",
+      "word": "driven",
+      "pos": "adjective",
+      "field": "ex.writing",
+      "category": "example",
+      "issue": "The example uses the compound \"market-driven\" (= led by the market), not the defined sense \"very ambitious\". Either add the combining sense to the definition or replace the example with one about a driven person."
+    },
+    {
+      "family": "drive",
+      "word": "driving",
+      "pos": "noun",
+      "field": "memory",
+      "category": "spelling",
+      "issue": "\"driving license\" mixes the British term with American spelling; Americans say \"driver's license\" and British writers spell it \"driving licence\". Consider \"driving licence\" here or drop the third step."
+    },
+    {
+      "family": "cure",
+      "word": "incurable",
+      "pos": "adjective",
+      "field": "ex.everyday",
+      "category": "example",
+      "issue": "The example (\"an incurable optimist\") uses the figurative sense, but the definition covers only illness. I would add the figurative sense to the definition or use a medical everyday example."
+    },
+    {
+      "family": "cure",
+      "word": "curable",
+      "pos": "adjective",
+      "field": "syn",
+      "category": "other",
+      "issue": "\"treatable\" is listed as a synonym, but the same entry's mistakes note says treatable and curable are different. I would remove the synonym."
+    },
+    {
+      "family": "cycle",
+      "word": "recycle",
+      "pos": "verb",
+      "field": "syn",
+      "category": "other",
+      "issue": "\"reuse\" is listed as a synonym, but the entry's mistakes note and the usage.avoid note teach that recycle is not reuse. I would keep only \"reprocess\"."
+    },
+    {
+      "family": "cycle",
+      "word": "recyclable",
+      "pos": "adjective",
+      "field": "syn",
+      "category": "other",
+      "issue": "\"reusable\" is listed as a synonym although the family teaches that recycling and reusing are different; \"reprocessable\" is very rare. I would remove or replace this list."
+    },
+    {
+      "family": "fly",
+      "word": "fly",
+      "pos": "verb",
+      "field": "grammar",
+      "category": "other",
+      "issue": "The note names a real airline (\"I flew Emirates\"), and the flight entry's grammar note uses a real airline code (\"flight BA142\"). If real organizations are not allowed, replace with a neutral pattern such as \"fly + airline name\" and \"flight 142\"."
+    },
+    {
+      "family": "crowd",
+      "word": "crowd",
+      "pos": "verb",
+      "field": "formation",
+      "category": "etymology",
+      "issue": "This says the verb is the noun used as a verb, while the noun entry says the noun comes from an old verb meaning \"to push\". Historically the verb is older; the two notes and the base/derived roles are inconsistent."
+    },
+    {
+      "family": "allergy",
+      "word": "allergen",
+      "pos": "noun",
+      "field": "member",
+      "category": "other",
+      "issue": "The level value is missing (shown as \"-\"). An editor should assign a level (C1 would fit)."
+    },
+    {
+      "family": "diet",
+      "word": "dietitian",
+      "pos": "noun",
+      "field": "member",
+      "category": "other",
+      "issue": "The level value is missing (shown as \"-\"). An editor should assign a level (C1 would fit)."
+    }
+  ]
+}

@@ -1,0 +1,1273 @@
+[
+ {
+  "id": "document",
+  "base": "document",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts",
+   "business",
+   "technology"
+  ],
+  "topics": [
+   "research",
+   "government",
+   "technology",
+   "education"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A document (noun) is a paper or a computer file that gives information or proof. To document (verb) is to record something in writing, photographs or film so that there is proof of it. Documentation is the set of documents that prove something or explain how something works. A documentary is a film or program that documents real life: it shows real people, facts and events. Undocumented describes something that has not been recorded, or a person who does not have the official papers that a country requires.",
+  "root": {
+   "form": "documentum",
+   "origin": "Latin",
+   "meaning": "a lesson or a proof (from docere, to teach)"
+  },
+  "usage": {
+   "basic": "Nurses must write down every medicine they give to a patient.",
+   "improved": "Nurses must document every medicine they give to a patient.",
+   "target": "document",
+   "why": "\"Document\" means more than \"write down\". It means to make a careful, lasting record that can be checked later as proof. This is the word used in hospitals, offices and research.",
+   "avoid": "Do not use the verb \"document\" for quick personal notes. \"I documented the phone number\" sounds too heavy; say \"I wrote down the phone number\" or \"I saved the number\"."
+  },
+  "related": [
+   {
+    "word": "record",
+    "note": "A written account that is kept so that it can be looked at later, or the act of making one. To document something is to make a careful record of it."
+   },
+   {
+    "word": "file",
+    "note": "A collection of documents kept together, on paper or on a computer. One file may hold many documents."
+   },
+   {
+    "word": "certificate",
+    "note": "One special kind of official document: it proves a fact such as a birth, a marriage or a qualification."
+   }
+  ],
+  "members": [
+   {
+    "word": "document",
+    "pos": "noun",
+    "role": "base",
+    "def": "A paper or a computer file that gives information, or that is used as proof of something.",
+    "bn": "নথি; দলিল; কাগজপত্র",
+    "ipa": "/ˈdɑːkjəmənt/",
+    "say": "DOK-yuh-munt",
+    "ex": {
+     "everyday": "Keep your passport and other travel documents in a safe place.",
+     "professional": "Please attach the signed document to your email and send it by Friday.",
+     "speaking": "I keep all my important documents in one folder, so I can find them quickly.",
+     "writing": "Citizens should have the right to see any official document that affects their lives."
+    },
+    "syn": [
+     "paper",
+     "file",
+     "record"
+    ],
+    "ant": [],
+    "col": [
+     "an official document",
+     "a legal document",
+     "travel documents",
+     "sign a document",
+     "a confidential document",
+     "attach a document"
+    ],
+    "grammar": "Countable noun: a document, two documents. For the papers a person needs, it is usually plural: travel documents, identity documents. On a computer, you open, save, edit and share a document.",
+    "mistakes": "Document is countable, so do not say \"many document\" or \"much document\"; say \"many documents\". (Documentation is the uncountable word.) The noun ends with a weak sound: DOK-yuh-munt.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Think of a .doc file on a computer: a document is written information that you can save, keep and show to someone.",
+    "formation": "From Latin documentum (a lesson, a proof), from docere (to teach). Document (noun) is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "documents"
+    ]
+   },
+   {
+    "word": "document",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To record the details of something in writing, photographs or film, so that there is proof of it.",
+    "bn": "নথিভুক্ত করা; লিপিবদ্ধ করা",
+    "ipa": "/ˈdɑːkjəment/",
+    "say": "DOK-yuh-ment",
+    "ex": {
+     "everyday": "She documents her children's first years with a photo every month.",
+     "professional": "Engineers must document every change they make to the system.",
+     "speaking": "When I travel, I enjoy documenting the trip in a small notebook instead of only taking photos.",
+     "writing": "Historians depend on letters and diaries that documented daily life at the time."
+    },
+    "syn": [
+     "record",
+     "write down",
+     "register",
+     "chronicle"
+    ],
+    "ant": [],
+    "col": [
+     "document the process",
+     "well documented",
+     "carefully document",
+     "document the changes",
+     "document a case",
+     "document the evidence"
+    ],
+    "grammar": "Transitive verb: document + noun (document the changes). Very common in the passive and in the phrase \"well documented\": The problem is well documented. The stress stays on the first syllable, as in the noun, but the last syllable has a full vowel: DOK-yuh-ment.",
+    "mistakes": "Unlike record or present, the stress does not move to the end in the verb. Do not say \"doc-u-MENT\"; both noun and verb are stressed on DOK. Also not \"document about the changes\": the verb takes a direct object.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "To document something is to turn it into a document: you make a record that can be shown later as proof.",
+    "formation": "document (noun) → document (verb): the same spelling used as a verb, with no ending added. Only the last vowel is said more fully.",
+    "affixes": [],
+    "forms": [
+     "documents",
+     "documented",
+     "documenting"
+    ]
+   },
+   {
+    "word": "documentation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The documents that are needed to prove something, or the written instructions that explain how a product or a system works.",
+    "bn": "নথিপত্র; প্রমাণপত্র; ব্যবহার-নির্দেশিকা",
+    "ipa": "/ˌdɑːkjəmenˈteɪʃən/",
+    "say": "dok-yuh-men-TAY-shun",
+    "ex": {
+     "everyday": "The bank asked for documentation of my address before it opened the account.",
+     "professional": "Good documentation saves new developers hours of confusion.",
+     "speaking": "When I applied for my visa, collecting all the documentation took me almost a month.",
+     "writing": "Applicants who cannot provide the required documentation may be refused a place on the program."
+    },
+    "syn": [
+     "papers",
+     "paperwork",
+     "records",
+     "proof"
+    ],
+    "ant": [],
+    "col": [
+     "provide documentation",
+     "supporting documentation",
+     "the necessary documentation",
+     "technical documentation",
+     "proper documentation",
+     "lack of documentation"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Say \"the documentation\", \"some documentation\" or \"a piece of documentation\". It takes a singular verb: The documentation is incomplete.",
+    "mistakes": "Not \"documentations\" and not \"a documentation\". Say \"the documentation\" or, for separate papers, \"the documents\": \"Please bring all the necessary documentation.\"",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "One document is a single paper; documentation is the whole pile of papers, or the whole guide, taken together.",
+    "formation": "document (verb) + -ation → documentation (noun).",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": []
+   },
+   {
+    "word": "documentary",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A film or a television or radio program that gives facts about real people, events or nature.",
+    "bn": "প্রামাণ্যচিত্র; তথ্যচিত্র",
+    "ipa": "/ˌdɑːkjəˈmentəri/",
+    "say": "dok-yuh-MEN-tuh-ree",
+    "ex": {
+     "everyday": "We watched a documentary about elephants last night.",
+     "professional": "The charity made a short documentary to show donors how the money is spent.",
+     "speaking": "I love nature documentaries, because I learn something new while I relax.",
+     "writing": "A well-made documentary can raise public awareness of an issue more effectively than a written report."
+    },
+    "syn": [
+     "factual film",
+     "factual program"
+    ],
+    "ant": [],
+    "col": [
+     "a documentary about",
+     "watch a documentary",
+     "a nature documentary",
+     "a documentary film",
+     "make a documentary",
+     "a television documentary"
+    ],
+    "grammar": "Countable noun: a documentary, two documentaries. The usual pattern is a documentary about (or on) something. The word is also an adjective before a noun: a documentary film; documentary evidence (evidence in the form of documents).",
+    "mistakes": "The usual preposition is about (or on): \"a documentary about village life\". Do not call it \"a document film\" or \"a documental\". The stress moves to MEN: dok-yuh-MEN-tuh-ree.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "A documentary documents real life: the camera records what really happened, the way a document records facts on paper.",
+    "formation": "document (noun) + -ary → documentary. It was first an adjective (a documentary film is a film that documents real life) and then became a noun on its own.",
+    "affixes": [
+     "-ary"
+    ],
+    "forms": [
+     "documentaries"
+    ]
+   },
+   {
+    "word": "undocumented",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not recorded or not supported by written proof; (of a person) not having the official papers needed to live or work in a country.",
+    "bn": "নথিভুক্ত নয় এমন; বৈধ কাগজপত্রহীন",
+    "ipa": "/ˌʌnˈdɑːkjəmentɪd/",
+    "say": "un-DOK-yuh-men-tid",
+    "ex": {
+     "everyday": "The old house had many undocumented repairs, so nobody knew where the pipes ran.",
+     "professional": "The software has several undocumented features that only experienced users know about.",
+     "speaking": "I think undocumented workers are often paid unfairly because they are afraid to complain.",
+     "writing": "Undocumented migrants may find it difficult to obtain health care and legal protection."
+    },
+    "syn": [
+     "unrecorded",
+     "unregistered"
+    ],
+    "ant": [
+     "documented",
+     "recorded"
+    ],
+    "col": [
+     "undocumented workers",
+     "undocumented migrants",
+     "undocumented features",
+     "undocumented changes",
+     "undocumented immigrants",
+     "remain undocumented"
+    ],
+    "grammar": "Adjective. Usually before a noun (undocumented workers, undocumented features); also after a verb (The changes went undocumented). It is not normally used with \"very\".",
+    "mistakes": "For people, undocumented is about legal status in a country, not about a paper you left at home. \"I am undocumented today\" does not mean that you forgot your ID card; say \"I don't have my ID with me\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "un- (not) + documented: no document exists. There is no record of the change, or the person has no official papers.",
+    "formation": "un- (not) + documented (the -ed form of the verb document) → undocumented (adjective).",
+    "affixes": [
+     "un-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "credible",
+  "base": "credible",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "research",
+   "politics",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Credible is the adjective: able to be believed or trusted. Credibility is the noun: the quality of being believed and trusted. Credibly is the adverb. Incredible is built as the opposite (in- = not), and it can still mean \"impossible to believe\", but today it usually means \"amazing\" or \"very great\". Incredibly is its adverb and usually means \"extremely\". To say that something cannot be believed, the safe choice is \"not credible\".",
+  "root": {
+   "form": "credere",
+   "origin": "Latin",
+   "meaning": "to believe, to trust"
+  },
+  "usage": {
+   "basic": "The police did not think the witness could be believed.",
+   "improved": "The police did not think the witness was credible.",
+   "target": "credible",
+   "why": "\"Credible\" means that there are good reasons to believe a person, a source or a claim. It is the standard word for judging witnesses, evidence and sources of information.",
+   "avoid": "Do not use \"incredible\" as the opposite of \"credible\" in serious writing. \"The witness was incredible\" will be understood as \"The witness was amazing\". Write \"The witness was not credible\". Also, \"credible\" is about belief, not about praise: do not say \"a credible meal\" for a good meal."
+  },
+  "related": [
+   {
+    "word": "believable",
+    "note": "Easy to believe. It is the everyday word and is often used for stories and characters; credible is more formal and is used for sources, witnesses and evidence."
+   },
+   {
+    "word": "plausible",
+    "note": "Seeming reasonable and possibly true: a plausible explanation. A plausible idea sounds right; a credible one also comes from someone or something you can trust."
+   },
+   {
+    "word": "trustworthy",
+    "note": "Able to be trusted to be honest and to do what is right. Mostly used for people and organizations."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "credulous",
+    "note": "Too ready to believe things, and so easy to trick. A credible story can be believed; a credulous person believes too easily."
+   },
+   {
+    "word": "creditable",
+    "note": "Good enough to deserve praise: a creditable performance. It is about praise, not about belief."
+   }
+  ],
+  "members": [
+   {
+    "word": "credible",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Able to be believed or trusted, because there are good reasons to think it is true or honest.",
+    "bn": "বিশ্বাসযোগ্য; নির্ভরযোগ্য",
+    "ipa": "/ˈkredəbəl/",
+    "say": "KRED-uh-bul",
+    "ex": {
+     "everyday": "His excuse for being late was not very credible, since he lives next door.",
+     "professional": "We need a credible plan to show the investors, not just hopeful numbers.",
+     "speaking": "Before I believe a health tip online, I check whether it comes from a credible source.",
+     "writing": "Academic essays should rely on credible sources and not on anonymous websites."
+    },
+    "syn": [
+     "believable",
+     "trustworthy",
+     "reliable",
+     "convincing"
+    ],
+    "ant": [
+     "unbelievable",
+     "unreliable"
+    ],
+    "col": [
+     "a credible source",
+     "a credible witness",
+     "credible evidence",
+     "a credible threat",
+     "a credible explanation",
+     "a credible alternative"
+    ],
+    "grammar": "Adjective. Before a noun (a credible source) or after be (The story is credible). The usual negative is \"not credible\". It can also describe a choice that people take seriously: a credible candidate, a credible alternative.",
+    "mistakes": "Learners use incredible as the negative: \"His story was incredible\" to mean \"I did not believe it\". Most listeners will hear \"His story was amazing\". Say \"His story was not credible.\"",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "CREDible shares CRED with CREDit: a bank gives credit to people it believes will pay. A credible person is one you can believe.",
+    "formation": "From Latin credibilis, from credere (to believe) + the ending -ible (able to be). Credible is the base adjective of the family.",
+    "affixes": [
+     "-ible"
+    ],
+    "forms": []
+   },
+   {
+    "word": "credibility",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being believed and trusted by other people.",
+    "bn": "বিশ্বাসযোগ্যতা; গ্রহণযোগ্যতা",
+    "ipa": "/ˌkredəˈbɪləti/",
+    "say": "kred-uh-BIL-uh-tee",
+    "ex": {
+     "everyday": "After he broke three promises, he lost all credibility with his friends.",
+     "professional": "One false claim in an advertisement can damage a company's credibility for years.",
+     "speaking": "I think a teacher gains credibility when she admits that she doesn't know something.",
+     "writing": "A government that hides information from the public risks losing its credibility."
+    },
+    "syn": [
+     "trustworthiness",
+     "reliability",
+     "believability"
+    ],
+    "ant": [],
+    "col": [
+     "lose credibility",
+     "gain credibility",
+     "damage someone's credibility",
+     "lack credibility",
+     "restore credibility",
+     "credibility with voters"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Verbs: gain, lose, damage, restore credibility. Prepositions: credibility with someone (credibility with voters); the credibility of something (the credibility of the report).",
+    "mistakes": "Not \"a credibility\" or \"credibilities\"; the noun is uncountable. Spelling: it keeps the i of credible: credibility, not \"credability\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "credible → credibility, like possible → possibility and responsible → responsibility. The stress jumps to BIL.",
+    "formation": "credible (adjective) + -ity → credibility (noun). The ending -ible changes to -ibil-: credible, credibility.",
+    "affixes": [
+     "-ible",
+     "-ity"
+    ],
+    "forms": []
+   },
+   {
+    "word": "credibly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that can be believed or trusted.",
+    "bn": "বিশ্বাসযোগ্যভাবে",
+    "ipa": "/ˈkredəbli/",
+    "say": "KRED-uh-blee",
+    "ex": {
+     "everyday": "Nobody can credibly claim that they have never told a small lie.",
+     "professional": "The firm cannot credibly promise delivery in two days with its current staff.",
+     "speaking": "I don't think anyone can credibly say that learning a language is quick and easy.",
+     "writing": "A country cannot credibly demand cleaner air from its neighbors while it increases its own pollution."
+    },
+    "syn": [
+     "believably",
+     "convincingly",
+     "plausibly"
+    ],
+    "ant": [],
+    "col": [
+     "credibly claim",
+     "credibly argue",
+     "credibly accused",
+     "credibly promise",
+     "credibly threaten"
+    ],
+    "grammar": "Adverb, fairly formal. Usually before the verb, and very often with can or cannot: cannot credibly claim, can credibly argue. In news English: credibly accused of something.",
+    "mistakes": "Spelling: credible → credibly. Drop the -e and add -y; do not write \"crediblely\" or \"credibley\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "credible - e + y = credibly, the same pattern as possible → possibly and terrible → terribly.",
+    "formation": "credible (adjective) + -ly → credibly (adverb). The final -le becomes -ly.",
+    "affixes": [
+     "-ible",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "incredible",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Extremely good, great or surprising; amazing. This is its usual meaning today.",
+    "bn": "অসাধারণ; দারুণ; অবিশ্বাস্য",
+    "ipa": "/ɪnˈkredəbəl/",
+    "say": "in-KRED-uh-bul",
+    "ex": {
+     "everyday": "The view from the top of the hill was incredible.",
+     "professional": "The team did an incredible job to finish the order two days early.",
+     "speaking": "My trip to the mountains was an incredible experience, and I'd love to go back.",
+     "writing": "The incredible speed of technological change has transformed the way people communicate."
+    },
+    "syn": [
+     "amazing",
+     "wonderful",
+     "extraordinary",
+     "unbelievable"
+    ],
+    "ant": [
+     "ordinary"
+    ],
+    "col": [
+     "an incredible experience",
+     "an incredible amount of",
+     "an incredible story",
+     "absolutely incredible",
+     "an incredible journey",
+     "it is incredible that"
+    ],
+    "grammar": "Adjective. Before a noun (an incredible view) or after be (It was incredible). It is already very strong, so use \"absolutely\" or \"truly\" with it, not \"very\": absolutely incredible. Pattern: It is incredible that + clause.",
+    "mistakes": "Two points. First, \"very incredible\" is unnatural; say \"absolutely incredible\". Second, incredible is not a safe opposite of credible. \"The report is incredible\" sounds like praise; to say that it cannot be believed, write \"The report is not credible\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Something incredible is so good or so strange that you almost cannot believe it: \"I can't believe my eyes!\"",
+    "formation": "in- (not) + credible (adjective) → incredible (adjective). The form means \"not believable\", but the everyday meaning has moved to \"amazing\".",
+    "affixes": [
+     "in-",
+     "-ible"
+    ],
+    "forms": [],
+    "senses": [
+     {
+      "id": "incredible|adjective#2",
+      "def": "Impossible or very hard to believe (the older meaning, still used).",
+      "bn": "অবিশ্বাস্য",
+      "ex": "It seems incredible that nobody noticed the mistake for ten years."
+     }
+    ]
+   },
+   {
+    "word": "incredibly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Extremely; to a very great degree.",
+    "bn": "অত্যন্ত; ভীষণ; অবিশ্বাস্য রকমের",
+    "ipa": "/ɪnˈkredəbli/",
+    "say": "in-KRED-uh-blee",
+    "ex": {
+     "everyday": "The exam was incredibly difficult, but I think I passed.",
+     "professional": "Our support team has been incredibly busy since the new product came out.",
+     "speaking": "I'm incredibly lucky to have parents who always supported my studies.",
+     "writing": "Incredibly, some of the oldest bridges in the region are still in daily use."
+    },
+    "syn": [
+     "extremely",
+     "remarkably",
+     "amazingly",
+     "unbelievably"
+    ],
+    "ant": [],
+    "col": [
+     "incredibly difficult",
+     "incredibly important",
+     "incredibly lucky",
+     "incredibly hard",
+     "incredibly fast",
+     "incredibly well"
+    ],
+    "grammar": "Adverb. Before an adjective or adverb it is a strong \"very\": incredibly useful, incredibly quickly. At the start of a sentence, followed by a comma, it means \"it is hard to believe, but it is true\": Incredibly, nobody was hurt. In formal essays, \"extremely\" or \"highly\" is often a calmer choice.",
+    "mistakes": "Do not put it before a verb of liking in place of \"really\": not \"I incredibly like this film\"; say \"I really like this film\" or \"This film is incredibly good\". Spelling: incredible → incredibly, not \"incredibley\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Incredibly tired = so tired that it is hard to believe. The word keeps a little of its old meaning, \"in a way you can hardly believe\".",
+    "formation": "incredible (adjective) + -ly → incredibly (adverb). The final -le becomes -ly.",
+    "affixes": [
+     "in-",
+     "-ible",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "authentic",
+  "base": "authentic",
+  "lists": [
+   "ielts",
+   "oxford5000",
+   "technology"
+  ],
+  "topics": [
+   "research",
+   "culture",
+   "technology"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Authentic is the adjective: real and not a copy, or truly what it claims to be. Authentically is the adverb. Authenticity is the noun for the quality of being real and true. To authenticate something is to check and prove that it is real, or that a person really is who they say they are. Authentication is the act or process of doing this.",
+  "root": {
+   "form": "authentikos",
+   "origin": "Greek",
+   "meaning": "original, genuine: coming from the real maker"
+  },
+  "usage": {
+   "basic": "Experts checked the painting and said it was real, not a copy.",
+   "improved": "Experts checked the painting and said it was authentic.",
+   "target": "authentic",
+   "why": "\"Authentic\" means proved to be what it claims to be: made by the real artist, written by the real author, or cooked in the traditional way. \"Real\" is much wider and less exact.",
+   "avoid": "Do not use \"authentic\" where simple \"real\" or \"true\" is meant. \"My authentic brother\" or \"an authentic problem\" sounds wrong; say \"my real brother\", \"a real problem\". Use it when a copy or a fake is possible: documents, signatures, art, food traditions, and a person's honest character."
+  },
+  "related": [
+   {
+    "word": "genuine",
+    "note": "Real and exactly what it appears to be; also sincere. Genuine and authentic are very close: genuine leather, an authentic signature."
+   },
+   {
+    "word": "original",
+    "note": "The first one, from which copies are made. An original painting is authentic, but authentic food is not \"original\" food."
+   },
+   {
+    "word": "fake",
+    "note": "The opposite idea: made to look real in order to trick people. A fake signature is not authentic."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "authorize",
+    "note": "To give official permission. In computing, authentication checks who you are, and authorization decides what you are allowed to do."
+   }
+  ],
+  "members": [
+   {
+    "word": "authentic",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Real and not a copy; truly what it is said to be.",
+    "bn": "খাঁটি; আসল; প্রামাণিক",
+    "ipa": "/ɔːˈθentɪk/",
+    "say": "aw-THEN-tik",
+    "ex": {
+     "everyday": "This little restaurant serves authentic home-style food, just like my grandmother's.",
+     "professional": "The bank checked that the signature on the contract was authentic.",
+     "speaking": "When I travel, I look for authentic local food instead of eating at international chains.",
+     "writing": "Language learners benefit from authentic materials such as newspapers and radio interviews."
+    },
+    "syn": [
+     "genuine",
+     "real",
+     "original",
+     "true"
+    ],
+    "ant": [
+     "fake",
+     "counterfeit"
+    ],
+    "col": [
+     "authentic food",
+     "an authentic document",
+     "authentic materials",
+     "an authentic experience",
+     "an authentic signature",
+     "an authentic voice"
+    ],
+    "grammar": "Adjective. Before a noun (an authentic document) or after be (The letter is authentic). For people it means honest and true to themselves: an authentic leader.",
+    "mistakes": "Authentic is not a general word for \"good\" or \"correct\". Not \"Your answer is authentic\"; say \"Your answer is correct\". Use authentic when the question is \"real or fake?\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A memory link, not the history of the word: an AUTHentic painting is by the real AUTHor of the work, not by someone who copied it.",
+    "formation": "From Greek authentikos (original, genuine), through Latin and French. Authentic is the base adjective of the family.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "authentically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is real, true or faithful to the original.",
+    "bn": "খাঁটিভাবে; অকৃত্রিমভাবে",
+    "ipa": "/ɔːˈθentɪkli/",
+    "say": "aw-THEN-tik-lee",
+    "ex": {
+     "everyday": "The café is decorated authentically, with old wooden tables and clay cups.",
+     "professional": "Customers trust brands that speak authentically about their mistakes.",
+     "speaking": "I try to speak authentically in interviews, because pretending to be someone else never works for me.",
+     "writing": "A museum has a duty to present the past authentically, even when the facts are uncomfortable."
+    },
+    "syn": [
+     "genuinely",
+     "truly",
+     "faithfully"
+    ],
+    "ant": [
+     "artificially"
+    ],
+    "col": [
+     "live authentically",
+     "speak authentically",
+     "authentically recreated",
+     "authentically prepared",
+     "authentically represent"
+    ],
+    "grammar": "Adverb. After the verb (live authentically) or before a past participle (authentically recreated). The ending is -ally, although it is usually said as two syllables: -ik-lee.",
+    "mistakes": "Spelling: write authentically, with -ally, not \"authenticly\". Words ending in -ic add -ally: basic → basically, authentic → authentically.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "authentic + ally. \"Live authentically\" is the phrase to remember: live as the real you, not as a copy of someone else.",
+    "formation": "authentic (adjective) + -ally → authentically (adverb).",
+    "affixes": [
+     "-ic",
+     "-ally"
+    ],
+    "forms": []
+   },
+   {
+    "word": "authenticity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being real, true or not a copy.",
+    "bn": "অকৃত্রিমতা; প্রামাণিকতা; সত্যতা",
+    "ipa": "/ˌɔːθenˈtɪsəti/",
+    "say": "aw-then-TIS-uh-tee",
+    "ex": {
+     "everyday": "I doubted the authenticity of the autograph because the price was so low.",
+     "professional": "A specialist was hired to confirm the authenticity of the old manuscripts.",
+     "speaking": "What I value most in a friend is authenticity; I don't like people who act differently with everyone.",
+     "writing": "Mass tourism can threaten the authenticity of local traditions by turning them into shows for visitors."
+    },
+    "syn": [
+     "genuineness",
+     "validity"
+    ],
+    "ant": [],
+    "col": [
+     "the authenticity of",
+     "question the authenticity of",
+     "verify the authenticity of",
+     "doubt the authenticity of",
+     "cultural authenticity",
+     "a sense of authenticity"
+    ],
+    "grammar": "Uncountable noun. Almost always \"the authenticity of + noun\": the authenticity of the document. Verbs: check, confirm, verify, question, doubt the authenticity of something.",
+    "mistakes": "The c is said as /s/ here and the stress moves: aw-then-TIS-uh-tee, not \"aw-then-TIK-uh-tee\". The noun is authenticity, not \"authenticness\" or \"authentity\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "authentic → authenticity, like electric → electricity: the hard c becomes a soft s sound and the stress moves forward.",
+    "formation": "authentic (adjective) + -ity → authenticity (noun).",
+    "affixes": [
+     "-ic",
+     "-ity"
+    ],
+    "forms": []
+   },
+   {
+    "word": "authenticate",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To check and prove that something is real, or that a person really is who they say they are.",
+    "bn": "সত্যতা যাচাই করা; পরিচয় যাচাই করা",
+    "ipa": "/ɔːˈθentɪkeɪt/",
+    "say": "aw-THEN-tih-kayt",
+    "ex": {
+     "everyday": "The app sends a code to my phone to authenticate me before I can log in.",
+     "professional": "An expert was asked to authenticate the signature on the will.",
+     "speaking": "I had to authenticate my account with a fingerprint, which I find quicker than typing a password.",
+     "writing": "Museums must authenticate objects carefully before they are bought and displayed."
+    },
+    "syn": [
+     "verify",
+     "confirm",
+     "validate",
+     "certify"
+    ],
+    "ant": [],
+    "col": [
+     "authenticate a user",
+     "authenticate a document",
+     "authenticate a signature",
+     "authenticate a painting",
+     "authenticate your identity",
+     "authenticate a transaction"
+    ],
+    "grammar": "Transitive verb: authenticate + noun. Often passive: The painting was authenticated by two experts. In computing, the object is a user, a device or a request.",
+    "mistakes": "Do not confuse authenticate with authorize. To authenticate is to prove who someone is or that something is real; to authorize is to give permission. Not \"My manager authenticated my holiday\"; say \"My manager authorized my holiday\" or \"approved my holiday\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ate often makes a verb (activate, celebrate). AuthenticATE = to make sure that something is authentic.",
+    "formation": "authentic (adjective) + -ate → authenticate (verb).",
+    "affixes": [
+     "-ic",
+     "-ate"
+    ],
+    "forms": [
+     "authenticates",
+     "authenticated",
+     "authenticating"
+    ]
+   },
+   {
+    "word": "authentication",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act or process of proving that something is real, or that a person is who they say they are.",
+    "bn": "সত্যতা যাচাই; প্রমাণীকরণ; পরিচয় যাচাই",
+    "ipa": "/ɔːˌθentɪˈkeɪʃən/",
+    "say": "aw-then-tih-KAY-shun",
+    "ex": {
+     "everyday": "My email now asks for two-step authentication every time I use a new device.",
+     "professional": "All staff must use fingerprint authentication to enter the server room.",
+     "speaking": "I turned on two-factor authentication after a friend's account was stolen.",
+     "writing": "Stronger methods of authentication are needed as more financial services move online."
+    },
+    "syn": [
+     "verification",
+     "confirmation",
+     "validation"
+    ],
+    "ant": [],
+    "col": [
+     "two-factor authentication",
+     "user authentication",
+     "the authentication process",
+     "require authentication",
+     "authentication of documents",
+     "biometric authentication"
+    ],
+    "grammar": "Usually uncountable: Authentication is required. Patterns: authentication of + noun (authentication of documents); noun + authentication (user authentication, password authentication).",
+    "mistakes": "In computing, authentication and authorization are different steps. Authentication checks who you are (a password or a fingerprint); authorization decides what you are allowed to do. Do not use one word for the other.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Every time your phone asks for a code or a fingerprint, that step is authentication: proving that it is really you.",
+    "formation": "authenticate (verb) + -ion → authentication (noun). The final -e is dropped.",
+    "affixes": [
+     "-ic",
+     "-ate",
+     "-ion"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "phenomenon",
+  "base": "phenomenon",
+  "lists": [
+   "awl",
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "research",
+   "science",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A phenomenon is a fact or an event that can be seen or noticed, often one that people want to study or explain; the plural is phenomena. Phenomenal is the adjective: in everyday English it means extremely good or great. Phenomenally is the adverb: to a very great degree.",
+  "root": {
+   "form": "phainomenon",
+   "origin": "Greek",
+   "meaning": "a thing that appears or is seen"
+  },
+  "usage": {
+   "basic": "Working from home is a new thing that many researchers are studying.",
+   "improved": "Working from home is a new phenomenon that many researchers are studying.",
+   "target": "phenomenon",
+   "why": "\"Thing\" is empty. \"Phenomenon\" tells the reader that this is something which has been observed in the world and is worth describing and explaining. It is a standard word in academic writing.",
+   "avoid": "Do not use \"phenomenon\" for an ordinary object or a small event. \"My broken phone is a strange phenomenon\" is too grand, unless you are joking; say \"a strange problem\". And do not use \"phenomena\" for one thing: it is the plural."
+  },
+  "related": [
+   {
+    "word": "occurrence",
+    "note": "Something that happens. It is a plainer word: \"a common occurrence\". A phenomenon is usually larger and worth studying."
+   },
+   {
+    "word": "trend",
+    "note": "A general change in one direction over time. A trend is one kind of social phenomenon."
+   },
+   {
+    "word": "remarkable",
+    "note": "Unusual and worth noticing. It is close to the everyday meaning of phenomenal, but less strong."
+   }
+  ],
+  "members": [
+   {
+    "word": "phenomenon",
+    "pos": "noun",
+    "role": "base",
+    "def": "Something that happens or exists and can be seen or noticed, especially something that people study or find hard to explain.",
+    "bn": "ঘটনা; প্রপঞ্চ; লক্ষণীয় ব্যাপার",
+    "ipa": "/fəˈnɑːmənɑːn/",
+    "say": "fuh-NOM-uh-non",
+    "ex": {
+     "everyday": "A rainbow is a natural phenomenon that still makes people stop and look.",
+     "professional": "Online shopping is no longer a new phenomenon, so stores must offer something extra.",
+     "speaking": "In my country, young people moving abroad for work is a fairly recent phenomenon.",
+     "writing": "Urbanization is a global phenomenon that brings both economic opportunity and social problems."
+    },
+    "syn": [
+     "occurrence",
+     "event",
+     "happening"
+    ],
+    "ant": [],
+    "col": [
+     "a natural phenomenon",
+     "a social phenomenon",
+     "a recent phenomenon",
+     "a global phenomenon",
+     "a common phenomenon",
+     "explain a phenomenon",
+     "a cultural phenomenon"
+    ],
+    "grammar": "Countable noun with an irregular plural: one phenomenon, two phenomena. Use a singular verb with phenomenon (This phenomenon is common) and a plural verb with phenomena (These phenomena are common).",
+    "mistakes": "Learners often write \"a phenomena\" or \"this phenomena\". Phenomena is plural. Say \"a phenomenon\" and \"this phenomenon\", but \"these phenomena\". In careful writing the plural is phenomena, not \"phenomenons\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "One phenomenON, like ONe. The plural phenomenA ends in A, like the plural \"criteria\" (one criterion, several criteria).",
+    "formation": "From Greek phainomenon (a thing that appears). Phenomenon is the base noun of the family; its Greek plural, phenomena, is still used in English.",
+    "affixes": [],
+    "forms": [
+     "phenomena"
+    ],
+    "senses": [
+     {
+      "id": "phenomenon|noun#2",
+      "def": "A person or thing that is extremely successful or unusual.",
+      "bn": "বিস্ময়; অসাধারণ সাফল্য পাওয়া ব্যক্তি বা বস্তু",
+      "ex": "The young singer became a national phenomenon in less than a year."
+     }
+    ]
+   },
+   {
+    "word": "phenomenal",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Extremely good, great or impressive.",
+    "bn": "অসাধারণ; বিস্ময়কর; অভাবনীয়",
+    "ipa": "/fəˈnɑːmənəl/",
+    "say": "fuh-NOM-uh-nul",
+    "ex": {
+     "everyday": "The food at the wedding was phenomenal; everyone asked for more.",
+     "professional": "The company has seen phenomenal growth since it started selling online.",
+     "speaking": "My aunt has a phenomenal memory; she remembers every birthday in the family.",
+     "writing": "The phenomenal rise of mobile phones has changed how people work, shop and stay in touch."
+    },
+    "syn": [
+     "extraordinary",
+     "remarkable",
+     "outstanding",
+     "amazing"
+    ],
+    "ant": [
+     "ordinary",
+     "average"
+    ],
+    "col": [
+     "phenomenal growth",
+     "a phenomenal success",
+     "a phenomenal memory",
+     "a phenomenal amount of",
+     "a phenomenal achievement",
+     "absolutely phenomenal"
+    ],
+    "grammar": "Adjective. Before a noun (phenomenal success) or after be (The result was phenomenal). It is already very strong, so say \"absolutely phenomenal\", not \"very phenomenal\".",
+    "mistakes": "In everyday English phenomenal does not mean \"connected with a phenomenon\". \"A phenomenal study\" means an excellent study, not a study of phenomena. For the second idea say \"a study of this phenomenon\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A phenomenon is something people stop to look at. Phenomenal success is success so great that everyone stops to look.",
+    "formation": "phenomenon (noun) + -al → phenomenal (adjective). The ending -on is dropped: phenomen- + -al.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "phenomenally",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "To a very great degree; extremely, or extremely well.",
+    "bn": "অসাধারণভাবে; অত্যন্ত",
+    "ipa": "/fəˈnɑːmənəli/",
+    "say": "fuh-NOM-uh-nuh-lee",
+    "ex": {
+     "everyday": "Tickets for the concert sold phenomenally fast.",
+     "professional": "The new product has done phenomenally well in its first six months.",
+     "speaking": "My cousin is phenomenally good at math; he solves problems in his head.",
+     "writing": "A phenomenally successful film can influence fashion, language and tourism for years."
+    },
+    "syn": [
+     "extremely",
+     "remarkably",
+     "extraordinarily"
+    ],
+    "ant": [],
+    "col": [
+     "phenomenally successful",
+     "phenomenally well",
+     "phenomenally popular",
+     "phenomenally fast",
+     "grow phenomenally"
+    ],
+    "grammar": "Adverb. Before an adjective or adverb (phenomenally successful, phenomenally well) or after a verb (The business has grown phenomenally). It is strong and fairly informal; in academic writing \"remarkably\" or \"extremely\" is often a calmer choice.",
+    "mistakes": "Spelling: phenomenal + ly = phenomenally, with double l. Do not write \"phenomenaly\". It has five syllables: fuh-NOM-uh-nuh-lee.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "phenomenal + ly. \"Phenomenally successful\" is the chunk to remember: so successful that it becomes a phenomenon.",
+    "formation": "phenomenal (adjective) + -ly → phenomenally (adverb).",
+    "affixes": [
+     "-al",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "proportion",
+  "base": "proportion",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "research",
+   "science",
+   "economy"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Proportion is the noun: a part of a whole, or the relationship in size between two things. Proportional is the adjective for something that grows or shrinks at the same rate as something else, and proportionally is its adverb. Proportionate is an adjective that means of the right size or strength for the situation. Disproportionate is the negative: too large or too small compared with something else. Disproportionately is its adverb.",
+  "root": {
+   "form": "pro portione",
+   "origin": "Latin",
+   "meaning": "for its share: each thing according to its part"
+  },
+  "usage": {
+   "basic": "A big part of the people in the town work in tourism.",
+   "improved": "A large proportion of the people in the town work in tourism.",
+   "target": "proportion",
+   "why": "\"Proportion\" shows that you are comparing a part with the whole. It is the natural word when you describe the numbers in a chart, a survey or a report.",
+   "avoid": "Do not use \"proportion\" when there is no whole to compare with. \"A large proportion of rain fell last night\" is odd; say \"A lot of rain fell\". In casual talk, \"most of\" or \"a lot of\" sounds more natural than \"a large proportion of\"."
+  },
+  "related": [
+   {
+    "word": "percentage",
+    "note": "A proportion expressed as a number out of 100. \"A high percentage of voters\" and \"a high proportion of voters\" mean nearly the same thing."
+   },
+   {
+    "word": "ratio",
+    "note": "The relationship between two amounts, written like 3:1. A ratio compares two groups with each other; a proportion compares one group with the whole."
+   },
+   {
+    "word": "share",
+    "note": "The part of something that belongs to one person or group: a share of the profits. It is less formal than proportion."
+   },
+   {
+    "word": "fraction",
+    "note": "A small part of something, or a number such as 1/2 or 3/4."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "portion",
+    "note": "A part of something, or the amount of food served to one person. A portion is simply a piece; a proportion is a piece compared with the whole."
+   }
+  ],
+  "members": [
+   {
+    "word": "proportion",
+    "pos": "noun",
+    "role": "base",
+    "def": "A part of a whole, seen in comparison with the whole.",
+    "bn": "অনুপাত; অংশ",
+    "ipa": "/prəˈpɔrʃən/",
+    "say": "pruh-POR-shun",
+    "ex": {
+     "everyday": "A large proportion of my salary goes to rent and food.",
+     "professional": "The proportion of orders that arrive late has fallen since we changed our delivery company.",
+     "speaking": "I'd say a large proportion of my friends learned English mostly from films and songs.",
+     "writing": "If the proportion of elderly people in a population rises, the demand for health care is likely to increase."
+    },
+    "syn": [
+     "share",
+     "part",
+     "percentage",
+     "fraction"
+    ],
+    "ant": [],
+    "col": [
+     "a large proportion of",
+     "a small proportion of",
+     "a significant proportion",
+     "the proportion of women",
+     "in proportion to",
+     "out of proportion"
+    ],
+    "grammar": "Countable noun. Pattern: a / the proportion of + noun. With a plural noun the verb is usually plural (A large proportion of students work part-time); with an uncountable noun it is singular (A large proportion of the money is wasted). Fixed phrases: in proportion to (compared with) and out of proportion (too big or too small compared with something).",
+    "mistakes": "The preposition is of, not from: \"a large proportion of the students\", not \"a large proportion from the students\". In formal writing the usual adjectives are large, small, high, low and significant; \"a big proportion\" sounds casual.",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "proportion|noun#2",
+      "def": "The correct or pleasing relationship between the sizes of the different parts of something.",
+      "bn": "সামঞ্জস্য; পরিমিতি",
+      "ex": "The new windows are out of proportion with the rest of the house."
+     }
+    ],
+    "freq": "high",
+    "memory": "A PORTION is one piece of the pie. PRO-PORTION asks a second question: how big is that piece compared with the whole pie?",
+    "formation": "From Latin pro portione (for its share). Proportion is the base noun of this family.",
+    "affixes": [],
+    "forms": [
+     "proportions"
+    ]
+   },
+   {
+    "word": "proportional",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Growing or shrinking at the same rate as something else, so that the relationship between the two stays the same.",
+    "bn": "আনুপাতিক; সমানুপাতিক",
+    "ipa": "/prəˈpɔrʃənəl/",
+    "say": "pruh-POR-shuh-nul",
+    "ex": {
+     "everyday": "The tip you leave is usually proportional to the size of the bill.",
+     "professional": "Each partner's share of the profit is proportional to the money he or she invested.",
+     "speaking": "I believe the effort you put into a language is roughly proportional to the progress you make.",
+     "writing": "Many people argue that the tax a person pays should be proportional to his or her income."
+    },
+    "syn": [
+     "corresponding",
+     "relative",
+     "proportionate"
+    ],
+    "ant": [
+     "disproportionate"
+    ],
+    "col": [
+     "proportional to",
+     "directly proportional",
+     "inversely proportional",
+     "roughly proportional",
+     "a proportional increase",
+     "proportional representation"
+    ],
+    "grammar": "Adjective. The usual pattern is be proportional to + noun. In science and mathematics: directly proportional (both rise together) and inversely proportional (one rises as the other falls). \"Proportional representation\" is a voting system in which each party gets seats according to its share of the votes.",
+    "mistakes": "The preposition is to, not with or of: \"Pay is proportional to experience\", not \"proportional with experience\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Think of a recipe: twice as many guests need twice as much rice. The rice is proportional to the number of guests.",
+    "formation": "proportion (noun) + -al → proportional (adjective).",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "proportionally",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "At the same rate as something else; when measured against the whole.",
+    "bn": "আনুপাতিকভাবে; আনুপাতিক হারে",
+    "ipa": "/prəˈpɔrʃənəli/",
+    "say": "pruh-POR-shuh-nuh-lee",
+    "ex": {
+     "everyday": "If more friends come to dinner, the cost of the food goes up proportionally.",
+     "professional": "The budget of every office was cut proportionally, so no team lost more than the others.",
+     "speaking": "I earn more than I did five years ago, but my rent has gone up proportionally, so I don't feel any richer.",
+     "writing": "Small firms may spend proportionally more of their income on legal requirements than large ones do."
+    },
+    "syn": [
+     "proportionately",
+     "correspondingly",
+     "relatively"
+    ],
+    "ant": [
+     "disproportionately"
+    ],
+    "col": [
+     "increase proportionally",
+     "rise proportionally",
+     "proportionally more",
+     "proportionally less",
+     "proportionally higher",
+     "be reduced proportionally"
+    ],
+    "grammar": "Adverb. It follows a verb (costs rise proportionally) or comes before a comparative (proportionally more, proportionally higher). \"Proportionately\" means the same and is equally correct.",
+    "mistakes": "Spelling: proportional + -ly = proportionally, with double l. Do not write \"proportionaly\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "proportional + ly. \"Proportionally more\" means more when you compare each one with its own total, not more in simple numbers.",
+    "formation": "proportional (adjective) + -ly → proportionally (adverb).",
+    "affixes": [
+     "-al",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "proportionate",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Of a size, amount or strength that is right and fair for the situation: not too much and not too little.",
+    "bn": "সামঞ্জস্যপূর্ণ; যথোপযুক্ত মাত্রার",
+    "ipa": "/prəˈpɔrʃənət/",
+    "say": "pruh-POR-shuh-nut",
+    "ex": {
+     "everyday": "A small mistake deserves a proportionate reaction, not a week of shouting.",
+     "professional": "The manager's response to the complaint was calm and proportionate.",
+     "speaking": "I think punishments at school should be proportionate, so late homework shouldn't be treated like cheating.",
+     "writing": "Any limit on personal freedom should be proportionate to the danger it is meant to prevent."
+    },
+    "syn": [
+     "appropriate",
+     "balanced",
+     "measured",
+     "proportional"
+    ],
+    "ant": [
+     "disproportionate",
+     "excessive"
+    ],
+    "col": [
+     "a proportionate response",
+     "proportionate to",
+     "a proportionate punishment",
+     "reasonable and proportionate",
+     "proportionate measures"
+    ],
+    "grammar": "Adjective. Before a noun (a proportionate response) or after be with to (proportionate to the risk). It can mean the same as proportional, but it is the usual choice when you judge whether an action is fair and suitable in size, for example a punishment, a reaction or a rule. For relationships in mathematics and science, proportional is the usual word.",
+    "mistakes": "The ending is weak: it sounds like \"nut\", not like \"ate\" in \"late\". In science phrases the normal word is proportional: \"directly proportional to the temperature\"; \"directly proportionate\" is rare.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Picture a pair of scales with the problem on one side and the response on the other. When they balance, the response is proportionate.",
+    "formation": "proportion (noun) + -ate → proportionate (adjective).",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": []
+   },
+   {
+    "word": "disproportionate",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Too large or too small when compared with something else.",
+    "bn": "অসামঞ্জস্যপূর্ণ; অসমানুপাতিক",
+    "ipa": "/ˌdɪsprəˈpɔrʃənət/",
+    "say": "dis-pruh-POR-shuh-nut",
+    "ex": {
+     "everyday": "He spends a disproportionate amount of his free time on his phone.",
+     "professional": "A disproportionate share of our complaints comes from one small group of customers.",
+     "speaking": "I feel that exams get a disproportionate amount of attention compared with real learning.",
+     "writing": "Rising food prices tend to have a disproportionate effect on poor families, who spend most of their income on basic goods."
+    },
+    "syn": [
+     "excessive",
+     "unequal",
+     "unbalanced"
+    ],
+    "ant": [
+     "proportionate",
+     "proportional"
+    ],
+    "col": [
+     "a disproportionate amount of",
+     "a disproportionate number of",
+     "a disproportionate share",
+     "a disproportionate effect on",
+     "a disproportionate impact",
+     "disproportionate to"
+    ],
+    "grammar": "Adjective. Before a noun (a disproportionate amount of time) or after be with to (The punishment was disproportionate to the offense). In practice it nearly always means \"too large\".",
+    "mistakes": "The negative is made with dis-: disproportionate. Do not write \"unproportionate\" or \"unproportional\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Picture a tiny dog with a huge bark: the noise is disproportionate to the dog.",
+    "formation": "dis- (not) + proportionate (adjective) → disproportionate (adjective).",
+    "affixes": [
+     "dis-",
+     "-ate"
+    ],
+    "forms": []
+   },
+   {
+    "word": "disproportionately",
+    "pos": "adverb",
+    "role": "negative",
+    "def": "To a degree that is too large or too small when compared with something else.",
+    "bn": "অসামঞ্জস্যপূর্ণভাবে; মাত্রাতিরিক্তভাবে",
+    "ipa": "/ˌdɪsprəˈpɔrʃənətli/",
+    "say": "dis-pruh-POR-shuh-nut-lee",
+    "ex": {
+     "everyday": "The repair was disproportionately expensive for such an old bicycle.",
+     "professional": "Delays at the port disproportionately affect our smaller customers, who keep very little stock.",
+     "speaking": "In group projects, I feel that one or two people often end up doing a disproportionately large share of the work.",
+     "writing": "The costs of pollution often fall disproportionately on those who live closest to factories and main roads."
+    },
+    "syn": [
+     "excessively",
+     "unduly",
+     "unequally"
+    ],
+    "ant": [
+     "proportionally",
+     "proportionately"
+    ],
+    "col": [
+     "disproportionately affected",
+     "disproportionately high",
+     "disproportionately large",
+     "fall disproportionately on",
+     "suffer disproportionately",
+     "disproportionately represented"
+    ],
+    "grammar": "Adverb. Before an adjective (disproportionately high) or a past participle (disproportionately affected), or after a verb (suffer disproportionately). It is common in reports that compare how different groups are affected.",
+    "mistakes": "A long word that is easy to misspell. Build it in pieces: dis + proportion + ate + ly. Keep the e before -ly: not \"disproportionatly\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Four blocks: dis (not) + proportion + ate + ly. Say them slowly once, and the long word becomes easy.",
+    "formation": "disproportionate (adjective) + -ly → disproportionately (adverb).",
+    "affixes": [
+     "dis-",
+     "-ate",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

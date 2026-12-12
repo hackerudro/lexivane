@@ -1,0 +1,1193 @@
+[
+ {
+  "id": "seed",
+  "base": "seed",
+  "lists": [
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "environment",
+   "science"
+  ],
+  "level": "B1",
+  "priority": 3,
+  "relation": "A seed is the small hard part of a plant from which a new plant grows. A seedling is a very young plant that has just grown from a seed. Seedless describes fruit that has no seeds inside.",
+  "root": {
+   "form": "sæd",
+   "origin": "Old English",
+   "meaning": "something that is sown: put in the ground so that it will grow"
+  },
+  "usage": {
+   "basic": "The farmer moved the very young plants that had just come up from seeds into the field.",
+   "improved": "The farmer moved the seedlings into the field.",
+   "target": "seedlings",
+   "why": "Seedling is the exact word for a plant at this first stage of life. One word replaces a long description.",
+   "avoid": "A seedling is only a plant that has just come up from a seed. A young tree that is already as tall as a person is a sapling, and a piece cut from one plant to grow another is a cutting, not a seedling."
+  },
+  "related": [
+   {
+    "word": "sow",
+    "note": "To put seeds in the ground: sow rice, sow seeds. Past participle: sown."
+   },
+   {
+    "word": "grain",
+    "note": "The seeds of food plants such as rice and wheat, or one of those seeds."
+   },
+   {
+    "word": "sprout",
+    "note": "To begin to grow from a seed; also the first small shoot that appears."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "seedy",
+    "note": "Informal: dirty, cheap and not respectable (a seedy hotel). It does not mean \"full of seeds\" in everyday use."
+   }
+  ],
+  "members": [
+   {
+    "word": "seed",
+    "pos": "noun",
+    "role": "base",
+    "def": "The small hard part of a plant from which a new plant can grow.",
+    "bn": "বীজ",
+    "ipa": "/siːd/",
+    "say": "SEED",
+    "ex": {
+     "everyday": "We planted tomato seeds in small pots on the balcony.",
+     "professional": "The shop supplies rice and vegetable seeds to farmers across the district.",
+     "speaking": "My mother saves the seeds from her best pumpkins and plants them the next year.",
+     "writing": "Farmers who cannot afford good seeds may harvest less, which makes it harder for them to escape poverty."
+    },
+    "senses": [
+     {
+      "id": "seed|noun#2",
+      "def": "The small beginning of a feeling or situation that grows later.",
+      "bn": "সূচনা; বীজ",
+      "ex": "That one conversation planted the seeds of a new idea."
+     }
+    ],
+    "syn": [],
+    "ant": [],
+    "col": [
+     "plant seeds",
+     "sow seeds",
+     "sunflower seeds",
+     "grow from seed",
+     "a packet of seeds",
+     "the seeds of doubt"
+    ],
+    "grammar": "Countable (five seeds) and uncountable (grass seed; grown from seed). Verbs: plant or sow seeds. Figurative: \"the seeds of something\" means the small beginning of a feeling or situation: the seeds of doubt, the seeds of change.",
+    "mistakes": "The usual verbs are plant and sow: \"We planted the seeds.\" \"We put the seeds\" alone is not complete; it needs a place (\"in the soil\"). In \"grow something from seed\" there is no article.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "A SEED is what you nEED to grow a plant.",
+    "formation": "Base word. From Old English sæd, related to the verb sow.",
+    "affixes": [],
+    "forms": [
+     "seeds"
+    ]
+   },
+   {
+    "word": "seedling",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A very young plant that has just grown from a seed.",
+    "bn": "চারা; চারাগাছ",
+    "ipa": "/ˈsiːdlɪŋ/",
+    "say": "SEED-ling",
+    "ex": {
+     "everyday": "Water the seedlings gently, or the soil will wash away.",
+     "professional": "The nursery sells vegetable seedlings to local farmers at the start of each season.",
+     "speaking": "In my village, people grow rice seedlings in one small field and then move them to the big fields.",
+     "writing": "Planting seedlings is only the first step; young trees must be protected for years before a forest returns."
+    },
+    "syn": [
+     "young plant",
+     "sprout"
+    ],
+    "ant": [],
+    "col": [
+     "rice seedlings",
+     "tree seedlings",
+     "plant seedlings",
+     "transplant seedlings",
+     "raise seedlings",
+     "young seedlings"
+    ],
+    "grammar": "Countable noun. A noun before it names the plant: tomato seedlings, tree seedlings. Verbs: raise, plant, water, transplant (move to a new place).",
+    "mistakes": "A seedling is the young plant, not the seed. You sow seeds, but you plant or transplant seedlings: \"We transplanted the seedlings\", not \"We sowed the seedlings\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ling means a small or young one: a duckling is a young duck, and a seedling is a young plant from a seed.",
+    "formation": "seed (noun) + -ling (a small or young one) → seedling (noun).",
+    "affixes": [
+     "-ling"
+    ],
+    "forms": [
+     "seedlings"
+    ]
+   },
+   {
+    "word": "seedless",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having no seeds inside.",
+    "bn": "বীজহীন; বীজ ছাড়া",
+    "ipa": "/ˈsiːdləs/",
+    "say": "SEED-lus",
+    "ex": {
+     "everyday": "I always buy seedless grapes because the children refuse to eat the other kind.",
+     "professional": "The farm grows a seedless watermelon that sells for a higher price in city markets.",
+     "speaking": "I prefer seedless oranges, because I am too lazy to pick out the seeds.",
+     "writing": "Seedless fruit is convenient for consumers, but such plants cannot be grown again from their own seed."
+    },
+    "syn": [],
+    "ant": [
+     "seeded"
+    ],
+    "col": [
+     "seedless grapes",
+     "seedless watermelon",
+     "seedless oranges",
+     "seedless fruit",
+     "a seedless variety"
+    ],
+    "grammar": "Adjective, almost always before the name of a fruit: seedless grapes. It has no comparative: a fruit is seedless or it is not.",
+    "mistakes": "The natural phrase is \"seedless grapes\"; \"grapes without seeds\" is correct but less common. Do not say \"very seedless\" or \"more seedless\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-less means without: careless is without care, and seedless is without seeds.",
+    "formation": "seed (noun) + -less (without) → seedless (adjective).",
+    "affixes": [
+     "-less"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "self",
+  "base": "self",
+  "lists": [
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "psychology",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Self is the noun: the person that you are, different from everyone else. Selfish describes a person who thinks only about what he or she wants. Selfishly is the adverb, and selfishness is the noun for that quality. Unselfish is the opposite: thinking about what other people need too. Selfless is stronger: caring about other people more than about yourself.",
+  "root": {
+   "form": "self",
+   "origin": "Old English",
+   "meaning": "one's own person; the same one"
+  },
+  "usage": {
+   "basic": "He ate all the food and did not think about anyone else.",
+   "improved": "It was selfish of him to eat all the food.",
+   "target": "selfish",
+   "why": "Selfish names the fault exactly: thinking only of yourself. The pattern \"it was selfish of him to …\" judges the action in a few words.",
+   "avoid": "Selfish is a strong criticism, so do not use it for someone who simply rests or takes time alone. \"She is selfish because she sleeps late on Sundays\" is unfair; the word is for people who ignore what others need. And do not write selfless when you mean selfish: selfless is high praise."
+  },
+  "related": [
+   {
+    "word": "generous",
+    "note": "Happy to give money, time or help to others. A common opposite of selfish."
+   },
+   {
+    "word": "considerate",
+    "note": "Careful not to hurt or trouble other people; thinking about their feelings."
+   },
+   {
+    "word": "greedy",
+    "note": "Wanting more food, money or power than you need. A greedy person is usually selfish too."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "shellfish",
+    "note": "Sea animals with a shell, such as shrimp and crabs. It sounds a little like selfish, but it starts with sh."
+   },
+   {
+    "word": "shelf",
+    "note": "A flat board on a wall or in a cupboard for keeping things on. Self starts with s, shelf with sh."
+   }
+  ],
+  "members": [
+   {
+    "word": "self",
+    "pos": "noun",
+    "role": "base",
+    "def": "The person that you are: your own character and nature, which make you different from other people.",
+    "bn": "নিজ সত্তা; স্বরূপ",
+    "ipa": "/self/",
+    "say": "SELF",
+    "ex": {
+     "everyday": "After a week of rest, she was back to her usual cheerful self.",
+     "professional": "A good manager helps each person bring their best self to work.",
+     "speaking": "When I am with my oldest friends, I can be my true self and not worry about what I say.",
+     "writing": "A child's sense of self develops through relationships with family, friends and teachers."
+    },
+    "syn": [
+     "identity",
+     "character",
+     "nature"
+    ],
+    "ant": [],
+    "col": [
+     "a sense of self",
+     "your true self",
+     "your usual self",
+     "your old self",
+     "your former self",
+     "your inner self"
+    ],
+    "grammar": "Countable noun, plural selves, usually after my, your, his or her: her old self. As a first part of other words, self- is joined with a hyphen and means \"of or by yourself\": self-control, self-confidence, self-employed, self-study.",
+    "mistakes": "Do not use self alone as a pronoun. Say \"I did it myself\", not \"I did it self\" or \"I did it my self\". The pronouns are one word: myself, yourself, himself, herself, ourselves, themselves.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "A selfie is a photo of your SELF. Your self is you: the person in the picture.",
+    "formation": "Base word, from Old English. Plural: selves (f changes to v, as in shelf → shelves).",
+    "affixes": [],
+    "forms": [
+     "selves"
+    ]
+   },
+   {
+    "word": "selfish",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Thinking only about what you want, and not caring about what other people need.",
+    "bn": "স্বার্থপর",
+    "ipa": "/ˈselfɪʃ/",
+    "say": "SEL-fish",
+    "ex": {
+     "everyday": "Don't be selfish; share the cake with your brother.",
+     "professional": "Keeping useful information from your team for selfish reasons damages trust.",
+     "speaking": "I think I was quite selfish as a teenager, because I rarely helped my parents at home.",
+     "writing": "Some people argue that it is selfish to drive a private car when clean public transport is available."
+    },
+    "syn": [
+     "self-centered",
+     "greedy",
+     "inconsiderate"
+    ],
+    "ant": [
+     "unselfish",
+     "selfless",
+     "generous"
+    ],
+    "col": [
+     "a selfish person",
+     "selfish behavior",
+     "selfish reasons",
+     "a selfish act",
+     "purely selfish",
+     "selfish of someone"
+    ],
+    "grammar": "Adjective, before a noun (a selfish decision) or after be (he is selfish). Pattern: it is or was selfish of someone to do something. Comparative: more selfish.",
+    "mistakes": "In the pattern with it, the preposition is of, not for: \"It was selfish of me to leave early\", not \"It was selfish for me to leave early\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "A selfISH person is all about \"I\": I want, I need, I first.",
+    "formation": "self (noun) + -ish → selfish (adjective).",
+    "affixes": [
+     "-ish"
+    ],
+    "forms": []
+   },
+   {
+    "word": "selfishly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that shows you are thinking only about yourself.",
+    "bn": "স্বার্থপরের মতো; স্বার্থপরভাবে",
+    "ipa": "/ˈselfɪʃli/",
+    "say": "SEL-fish-lee",
+    "ex": {
+     "everyday": "He selfishly took the last seat and left his grandmother standing.",
+     "professional": "A leader who acts selfishly soon loses the respect of the team.",
+     "speaking": "Selfishly, I was glad the trip was canceled, because I wanted to stay home and rest.",
+     "writing": "When individuals behave selfishly with shared resources such as water, the whole community suffers."
+    },
+    "syn": [
+     "greedily",
+     "inconsiderately"
+    ],
+    "ant": [
+     "unselfishly",
+     "selflessly",
+     "generously"
+    ],
+    "col": [
+     "act selfishly",
+     "behave selfishly",
+     "think selfishly",
+     "selfishly refuse",
+     "selfishly keep something"
+    ],
+    "grammar": "Adverb. After the verb (behave selfishly) or before it (he selfishly refused). At the start of a sentence, \"Selfishly, I …\" is an honest way to admit that your reason is about yourself.",
+    "mistakes": "Use the adverb with a verb, not the adjective: \"He behaved selfishly\", not \"He behaved selfish\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "selfish + ly. How did he act? Selfishly: in the way a selfish person acts.",
+    "formation": "selfish (adjective) + -ly → selfishly (adverb).",
+    "affixes": [
+     "-ish",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "selfishness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of thinking only about yourself and not about other people.",
+    "bn": "স্বার্থপরতা",
+    "ipa": "/ˈselfɪʃnəs/",
+    "say": "SEL-fish-nus",
+    "ex": {
+     "everyday": "Her selfishness upset the whole family during the holiday.",
+     "professional": "The report blames the failure on the selfishness of a few senior managers.",
+     "speaking": "What I dislike most in a person is selfishness, especially when it hurts others.",
+     "writing": "Some writers claim that city life encourages selfishness, although many city residents still help their neighbors."
+    },
+    "syn": [
+     "greed",
+     "self-interest"
+    ],
+    "ant": [
+     "unselfishness",
+     "selflessness",
+     "generosity"
+    ],
+    "col": [
+     "pure selfishness",
+     "sheer selfishness",
+     "an act of selfishness",
+     "human selfishness",
+     "accuse someone of selfishness"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Often with a possessive: his selfishness, their selfishness. Pattern: the selfishness of someone.",
+    "mistakes": "Selfish is the adjective and selfishness is the noun: \"I was shocked by his selfishness\", not \"by his selfish\". It is uncountable, so do not say \"a selfishness\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ness turns an adjective into a quality: kind → kindness, selfish → selfishness.",
+    "formation": "selfish (adjective) + -ness → selfishness (noun).",
+    "affixes": [
+     "-ish",
+     "-ness"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unselfish",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Caring about what other people need or want, and not only about yourself.",
+    "bn": "নিঃস্বার্থ; স্বার্থপর নয় এমন",
+    "ipa": "/ʌnˈselfɪʃ/",
+    "say": "un-SEL-fish",
+    "ex": {
+     "everyday": "It was unselfish of her to give up her seat by the window.",
+     "professional": "He is an unselfish colleague who always shares the credit for good work.",
+     "speaking": "My father is the most unselfish person I know; he always puts the family first.",
+     "writing": "Volunteering is often described as an unselfish act, yet volunteers also gain skills and friendships."
+    },
+    "syn": [
+     "generous",
+     "selfless",
+     "considerate"
+    ],
+    "ant": [
+     "selfish"
+    ],
+    "col": [
+     "an unselfish act",
+     "an unselfish person",
+     "unselfish love",
+     "an unselfish player",
+     "unselfish of someone"
+    ],
+    "grammar": "Adjective, before a noun or after be. Pattern: it is or was unselfish of someone to do something. In team sports, an unselfish player passes the ball to others and does not try to score alone.",
+    "mistakes": "The negative takes un-: unselfish, not \"inselfish\", \"nonselfish\" or \"disselfish\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "un- means not. Unselfish = not selfish: you think of other people too.",
+    "formation": "un- (not) + selfish (adjective) → unselfish (adjective).",
+    "affixes": [
+     "un-",
+     "-ish"
+    ],
+    "forms": []
+   },
+   {
+    "word": "selfless",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Caring more about what other people need than about what you need yourself.",
+    "bn": "পরার্থপর; আত্মত্যাগী",
+    "ipa": "/ˈselfləs/",
+    "say": "SELF-lus",
+    "ex": {
+     "everyday": "The nurses who worked through the flood showed selfless care for their patients.",
+     "professional": "The award recognizes ten years of selfless service to the local community.",
+     "speaking": "My grandmother was a selfless woman who spent her whole life looking after others.",
+     "writing": "The selfless acts of ordinary citizens can do as much for a community as large official programs."
+    },
+    "syn": [
+     "unselfish",
+     "self-sacrificing",
+     "generous"
+    ],
+    "ant": [
+     "selfish",
+     "self-centered"
+    ],
+    "col": [
+     "selfless service",
+     "a selfless act",
+     "selfless devotion",
+     "selfless love",
+     "selfless dedication"
+    ],
+    "grammar": "Adjective, mostly before a noun: selfless service, a selfless act. It is stronger and more formal than unselfish, and it is often used to praise people. Other forms: selflessly (adverb), selflessness (noun).",
+    "mistakes": "Selfless does not mean \"with no personality\". It is praise: a selfless person gives a great deal to others. Do not mix it up with selfish, which is the opposite.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "self + less: without thought for your own self. Selfish has too much self; selfless has none.",
+    "formation": "self (noun) + -less (without) → selfless (adjective): without thought for yourself.",
+    "affixes": [
+     "-less"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "shade",
+  "base": "shade",
+  "lists": [
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "environment"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Shade is a darker, cooler area where the light of the sun does not fall directly. Shady describes a place that has shade. A shadow is the dark shape that a person or thing makes on a surface when it blocks the light. Shadowy describes something dark and hard to see, or secret and not well known. To overshadow is to make a person or thing seem less important, or to make an event less happy.",
+  "root": {
+   "form": "sceadu",
+   "origin": "Old English",
+   "meaning": "shade, darkness: shade and shadow both grew from this one word"
+  },
+  "usage": {
+   "basic": "The news of the accident made the wedding less happy.",
+   "improved": "The news of the accident overshadowed the wedding.",
+   "target": "overshadowed",
+   "why": "Overshadow gives a clear picture: something dark stands over a happy event and takes away its light. One verb replaces \"made … less happy\".",
+   "avoid": "Do not mix shade and shadow. For a cool place out of the sun, say \"Let's sit in the shade\", not \"in the shadow\". For the dark shape of one thing, say \"I saw my shadow on the wall\", not \"my shade\". And shady about a person or a deal is informal and means dishonest, so never use it as praise."
+  },
+  "related": [
+   {
+    "word": "shelter",
+    "note": "A place that protects you from rain, sun or danger. Shade protects only from the sun."
+   },
+   {
+    "word": "darkness",
+    "note": "The state of having no light at all. Shade and shadow are only partly dark."
+   },
+   {
+    "word": "eclipse",
+    "note": "A formal word close to overshadow: to make someone or something seem much less important."
+   }
+  ],
+  "members": [
+   {
+    "word": "shade",
+    "pos": "noun",
+    "role": "base",
+    "def": "An area that is darker and cooler because something blocks the direct light of the sun.",
+    "bn": "ছায়া",
+    "ipa": "/ʃeɪd/",
+    "say": "SHAYD",
+    "ex": {
+     "everyday": "It is too hot here; let's sit in the shade of that tree.",
+     "professional": "The café added large umbrellas to give its outdoor customers more shade.",
+     "speaking": "On summer afternoons I like to read in the shade of the mango tree behind our house.",
+     "writing": "Trees planted along city streets provide shade and can make public spaces more comfortable in hot weather."
+    },
+    "senses": [
+     {
+      "id": "shade|noun#2",
+      "def": "One kind of a color, lighter or darker than the others.",
+      "bn": "রঙের গাঢ়-হালকা ভেদ; আভা",
+      "ex": "She chose a lighter shade of green for the bedroom walls."
+     }
+    ],
+    "syn": [
+     "shelter",
+     "cover"
+    ],
+    "ant": [
+     "sunlight",
+     "glare"
+    ],
+    "col": [
+     "in the shade",
+     "the shade of a tree",
+     "give shade",
+     "provide shade",
+     "sit in the shade",
+     "a shade of blue"
+    ],
+    "grammar": "In the meaning \"area out of the sun\", shade is uncountable: in the shade, some shade. In the meaning \"kind of color\" it is countable: a shade of red, many shades. As a verb, shade means to protect from light: she shaded her eyes with her hand.",
+    "mistakes": "For a cool place out of the sun, use shade, not shadow: \"We ate lunch in the shade\", not \"in the shadow\". In this meaning it is uncountable: \"some shade\", not \"a shade\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Sunglasses are informally called \"shades\", because they give your eyes their own shade.",
+    "formation": "Base word. From Old English sceadu, the same word that gave shadow.",
+    "affixes": [],
+    "forms": [
+     "shades"
+    ]
+   },
+   {
+    "word": "shady",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Protected from the direct light of the sun by trees or buildings.",
+    "bn": "ছায়াঘেরা; ছায়াময়",
+    "ipa": "/ˈʃeɪdi/",
+    "say": "SHAY-dee",
+    "ex": {
+     "everyday": "We found a shady spot by the river for our picnic.",
+     "professional": "The school built a shady waiting area for parents near the main gate.",
+     "speaking": "I prefer to walk on the shady side of the street when the sun is strong.",
+     "writing": "Shady parks give city residents a place to rest during the hottest hours of the day."
+    },
+    "senses": [
+     {
+      "id": "shady|adjective#2",
+      "def": "(informal) Probably dishonest or not legal.",
+      "bn": "সন্দেহজনক; অসৎ",
+      "ex": "He lost his savings in a shady business deal."
+     }
+    ],
+    "syn": [
+     "shaded",
+     "sheltered",
+     "cool"
+    ],
+    "ant": [
+     "sunny",
+     "bright"
+    ],
+    "col": [
+     "a shady spot",
+     "a shady place",
+     "a shady tree",
+     "a shady garden",
+     "the shady side of the street",
+     "a shady deal"
+    ],
+    "grammar": "Adjective, before a noun or after be. Comparative shadier, superlative shadiest. A shady tree is a tree that gives shade. Informal second meaning: a shady deal or a shady character is probably dishonest.",
+    "mistakes": "Be careful with people: \"a shady man\" does not mean a man sitting in the shade; it means a man who seems dishonest. Spelling: drop the e of shade: shady, not \"shadey\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Things done in the shade are hard to see clearly, so a shady deal is one that somebody wants to hide.",
+    "formation": "shade (noun) + -y → shady (adjective). The final e is dropped.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "shadier",
+     "shadiest"
+    ]
+   },
+   {
+    "word": "shadow",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The dark shape that a person or thing makes on a surface when it stands between the light and that surface.",
+    "bn": "ছায়া (আলো আটকে যে আকৃতি পড়ে)",
+    "ipa": "/ˈʃædoʊ/",
+    "say": "SHAD-oh",
+    "ex": {
+     "everyday": "The cat jumped at its own shadow on the wall.",
+     "professional": "The photographer moved the lamp to remove the shadow from the product.",
+     "speaking": "As a child I loved making animal shadows on the wall with my hands.",
+     "writing": "Long working hours can cast a shadow over family life, even when the pay is good."
+    },
+    "syn": [
+     "silhouette",
+     "outline"
+    ],
+    "ant": [],
+    "col": [
+     "cast a shadow",
+     "a long shadow",
+     "in the shadows",
+     "in the shadow of something",
+     "a shadow falls",
+     "without a shadow of a doubt"
+    ],
+    "grammar": "Countable noun: a shadow, shadows. Pattern: something casts a shadow on or over something. \"In someone's shadow\" means getting less attention than that person. \"Cast a shadow over\" an event means to make it less happy. As a verb, shadow means to follow and watch someone closely.",
+    "mistakes": "Many languages use one word for both ideas, but English separates them. A shadow has a shape and belongs to one thing: \"the shadow of the tower\". For a cool area out of the sun, say shade: \"sit in the shade\", not \"sit in the shadow\". The usual verb is cast: \"The tree cast a long shadow.\"",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Your shadOW follOWs you: both words end in -ow. A shadow has your shape; shade has no shape.",
+    "formation": "From Old English sceadu, the same word as shade (noun). Shade and shadow grew from different forms of that one word, so no suffix is added.",
+    "affixes": [],
+    "forms": [
+     "shadows"
+    ]
+   },
+   {
+    "word": "shadowy",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Dark and full of shadows, or hard to see clearly; also secret and not well known.",
+    "bn": "ছায়াচ্ছন্ন; অস্পষ্ট; রহস্যময়",
+    "ipa": "/ˈʃædoʊi/",
+    "say": "SHAD-oh-ee",
+    "ex": {
+     "everyday": "I saw a shadowy figure at the end of the dark street and walked faster.",
+     "professional": "Investigators traced the money to a shadowy group with no office and no website.",
+     "speaking": "The old house has long, shadowy corridors that used to frighten me as a child.",
+     "writing": "The novel describes a shadowy world of spies in which nobody can be trusted."
+    },
+    "syn": [
+     "dim",
+     "dark",
+     "mysterious",
+     "vague"
+    ],
+    "ant": [
+     "bright",
+     "clear"
+    ],
+    "col": [
+     "a shadowy figure",
+     "a shadowy corner",
+     "a shadowy shape",
+     "a shadowy world",
+     "a shadowy group"
+    ],
+    "grammar": "Adjective, mostly before a noun. Two uses: dark and hard to see (a shadowy room, a shadowy figure), and secret, with little known about it (a shadowy organization). More common in stories and news than in conversation.",
+    "mistakes": "Do not use shadowy for a pleasant cool place; that is shady: \"a shady garden\", not \"a shadowy garden\" (which sounds dark and a little frightening).",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "shadow + y: full of shadows. In shadows you cannot see well, so shadowy also means \"not clearly known\".",
+    "formation": "shadow (noun) + -y → shadowy (adjective).",
+    "affixes": [
+     "-y"
+    ],
+    "forms": []
+   },
+   {
+    "word": "overshadow",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make a person or thing seem less important, or to make an event less happy.",
+    "bn": "ম্লান করে দেওয়া; আড়াল করে দেওয়া",
+    "ipa": "/ˌoʊvərˈʃædoʊ/",
+    "say": "oh-vur-SHAD-oh",
+    "ex": {
+     "everyday": "The argument at dinner overshadowed the whole birthday party.",
+     "professional": "The launch of the new phone was overshadowed by reports of battery problems.",
+     "speaking": "I grew up with a very talented older sister, so I often felt overshadowed at school.",
+     "writing": "Economic growth should not be allowed to overshadow the need to protect the environment."
+    },
+    "syn": [
+     "eclipse",
+     "outshine",
+     "dominate",
+     "spoil"
+    ],
+    "ant": [
+     "highlight"
+    ],
+    "col": [
+     "overshadowed by events",
+     "overshadow an achievement",
+     "completely overshadow",
+     "threaten to overshadow",
+     "tend to overshadow",
+     "overshadowed by an older brother"
+    ],
+    "grammar": "Transitive verb, very often passive: be overshadowed by something. The subject is the bigger or sadder thing; the object is what loses attention or joy. It can also be literal: tall buildings overshadow the street.",
+    "mistakes": "Overshadow is one word and takes a direct object with no preposition: \"The scandal overshadowed his success\", not \"overshadowed on his success\" or \"over shadowed his success\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A tall tree puts a small plant in its shadow, and nobody notices the plant. To overshadow is to do that to a person or an event.",
+    "formation": "over- (above, covering) + shadow (noun) → overshadow (verb): to cover with a shadow.",
+    "affixes": [
+     "over-"
+    ],
+    "forms": [
+     "overshadows",
+     "overshadowed",
+     "overshadowing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "shape",
+  "base": "shape",
+  "lists": [
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "culture"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Shape is the noun: the form of something that you can see or touch, such as a circle or a square. To shape is to give something a form, or to have a strong effect on how a person or thing develops. To reshape is to give something a new form. Shapeless describes something with no clear form.",
+  "root": {
+   "form": "gesceap",
+   "origin": "Old English",
+   "meaning": "a form; something that has been made or created"
+  },
+  "usage": {
+   "basic": "The things that happen to us as children have a big effect on what kind of adults we become.",
+   "improved": "Our childhood experiences shape the adults we become.",
+   "target": "shape",
+   "why": "As a verb, shape says that something slowly gives a person or thing its final character, the way hands form clay. It is shorter and stronger than \"have a big effect on\".",
+   "avoid": "Do not use the verb shape for a small or sudden effect. \"The rain shaped my plans for the afternoon\" is too grand; say \"changed my plans\". Shape is for deep, lasting influence: shape a child's character, shape public opinion."
+  },
+  "related": [
+   {
+    "word": "form",
+    "note": "Very close to shape as a noun and as a verb, but a little more formal: form a circle, in the form of a letter."
+   },
+   {
+    "word": "influence",
+    "note": "To have an effect on how someone thinks or behaves. Shape is stronger: it suggests a deep and lasting effect."
+   },
+   {
+    "word": "mold",
+    "note": "To press a soft material into a form; also to shape a person's character. British spelling: mould."
+   }
+  ],
+  "members": [
+   {
+    "word": "shape",
+    "pos": "noun",
+    "role": "base",
+    "def": "The form of something that you can see or feel, such as round, square, or long and thin.",
+    "bn": "আকার; আকৃতি; গড়ন",
+    "ipa": "/ʃeɪp/",
+    "say": "SHAYP",
+    "ex": {
+     "everyday": "The cookies were cut in the shape of stars and hearts.",
+     "professional": "The new bottle has a shape that is easier to hold with one hand.",
+     "speaking": "From my window I can see a hill that has the shape of a sleeping elephant.",
+     "writing": "The shape of a city is often decided by its rivers, hills and main roads."
+    },
+    "senses": [
+     {
+      "id": "shape|noun#2",
+      "def": "The physical condition of a person or thing: in good shape, in bad shape.",
+      "bn": "অবস্থা; শারীরিক অবস্থা",
+      "ex": "He walks for an hour every day to stay in shape."
+     }
+    ],
+    "syn": [
+     "form",
+     "outline",
+     "figure"
+    ],
+    "ant": [],
+    "col": [
+     "in the shape of a heart",
+     "a round shape",
+     "change shape",
+     "take shape",
+     "in good shape",
+     "stay in shape"
+    ],
+    "grammar": "Countable for form (a round shape, different shapes) and uncountable for condition (in good shape, out of shape). Patterns: in the shape of something; the shape of something. \"Take shape\" means to begin to have a clear form: the plan is taking shape.",
+    "mistakes": "Say \"in the shape of a circle\", not \"in a shape of circle\". To ask about form, say \"What shape is it?\", not \"How is its shape?\"",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Circle, square, triangle: the first shapes a child learns. A shape is the answer to \"What form does it have?\"",
+    "formation": "Base word. From Old English gesceap (a form, something created). The same form is also a verb.",
+    "affixes": [],
+    "forms": [
+     "shapes"
+    ]
+   },
+   {
+    "word": "shape",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To give something a particular form; also to have a strong effect on the way a person or thing develops.",
+    "bn": "আকার দেওয়া; গড়ে তোলা",
+    "ipa": "/ʃeɪp/",
+    "say": "SHAYP",
+    "ex": {
+     "everyday": "She shaped the dough into small balls and put them on a tray.",
+     "professional": "Customer feedback shaped the design of the new app.",
+     "speaking": "My grandfather's stories shaped the way I think about honesty and hard work.",
+     "writing": "Education plays a central role in shaping the values of the next generation."
+    },
+    "syn": [
+     "form",
+     "mold",
+     "influence",
+     "determine"
+    ],
+    "ant": [],
+    "col": [
+     "shape the future",
+     "shape public opinion",
+     "shape a child's character",
+     "shape policy",
+     "shape something into a ball",
+     "shaped by experience"
+    ],
+    "grammar": "Transitive verb. Literal: shape something into something (shape clay into a bowl). Figurative: shape the future, shape someone's views. Often passive: be shaped by something. With a noun and a hyphen it makes adjectives: heart-shaped, L-shaped.",
+    "mistakes": "In the passive, the preposition is by: \"Our habits are shaped by our family\", not \"shaped from our family\" or \"shaped with our family\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Hands shape clay slowly into a pot. In the same slow way, parents and teachers shape a child.",
+    "formation": "shape (noun) → shape (verb), the same form with no ending added.",
+    "affixes": [],
+    "forms": [
+     "shapes",
+     "shaped",
+     "shaping"
+    ]
+   },
+   {
+    "word": "reshape",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To give something a new form or a new way of working.",
+    "bn": "নতুন আকার দেওয়া; নতুন করে গড়া",
+    "ipa": "/ˌriːˈʃeɪp/",
+    "say": "ree-SHAYP",
+    "ex": {
+     "everyday": "The dentist reshaped the broken tooth so that it looks normal again.",
+     "professional": "The new director plans to reshape the sales team around three regional offices.",
+     "speaking": "Living abroad for a year completely reshaped my ideas about my own country.",
+     "writing": "Online shopping has reshaped the way people buy everyday goods."
+    },
+    "syn": [
+     "restructure",
+     "transform",
+     "remodel"
+    ],
+    "ant": [],
+    "col": [
+     "reshape the economy",
+     "reshape an industry",
+     "reshape the future",
+     "reshape public opinion",
+     "completely reshape",
+     "reshape the way people work"
+    ],
+    "grammar": "Transitive verb: reshape something. Common in the present perfect for changes that we can see now: technology has reshaped education. It is more formal and stronger than change: the basic form becomes different.",
+    "mistakes": "Reshape is for a big change in form or structure, not for a small one. Say \"I changed my password\", not \"I reshaped my password\". The stress is on the second part: ree-SHAYP.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "re- means again (redo, rewrite). Reshape = shape again, into something new.",
+    "formation": "re- (again) + shape (verb) → reshape (verb).",
+    "affixes": [
+     "re-"
+    ],
+    "forms": [
+     "reshapes",
+     "reshaped",
+     "reshaping"
+    ]
+   },
+   {
+    "word": "shapeless",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having no clear or regular form.",
+    "bn": "আকারহীন; বেঢপ",
+    "ipa": "/ˈʃeɪpləs/",
+    "say": "SHAYP-lus",
+    "ex": {
+     "everyday": "He was wearing an old, shapeless sweater that was two sizes too big.",
+     "professional": "The first draft was a shapeless collection of notes, so we gave it clear sections.",
+     "speaking": "I'm not good at baking; my bread always comes out as a shapeless lump.",
+     "writing": "Without a clear plan, an essay becomes a shapeless list of ideas that is hard to follow."
+    },
+    "syn": [
+     "formless",
+     "baggy",
+     "unstructured"
+    ],
+    "ant": [
+     "structured",
+     "well-formed"
+    ],
+    "col": [
+     "a shapeless dress",
+     "a shapeless coat",
+     "shapeless clothes",
+     "a shapeless mass",
+     "a shapeless lump"
+    ],
+    "grammar": "Adjective, before a noun or after be and look. Often for loose clothes (a shapeless coat) and for things with no clear outline (a shapeless mass). It can also describe writing or plans that have no clear structure.",
+    "mistakes": "Shapeless does not mean \"not fit\". \"I am shapeless after the holidays\" is wrong; say \"I am out of shape\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-less means without. Shapeless = without a clear shape, like an empty bag.",
+    "formation": "shape (noun) + -less (without) → shapeless (adjective).",
+    "affixes": [
+     "-less"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "shine",
+  "base": "shine",
+  "lists": [
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Shine is the action: to give out light, or to look bright because light falls on a smooth surface; it also means to do something very well. A shine is the bright look of a clean, smooth surface. Shiny describes a surface that is smooth and bright. To outshine is to be much better than someone else.",
+  "root": {
+   "form": "scinan",
+   "origin": "Old English",
+   "meaning": "to give out light, to be bright"
+  },
+  "usage": {
+   "basic": "She was much better than all the other candidates in the interview.",
+   "improved": "She outshone all the other candidates in the interview.",
+   "target": "outshone",
+   "why": "Outshine says in one word that someone was so good that the others looked weak beside her. The picture of a brighter light makes the sentence strong.",
+   "avoid": "Do not use shiny for something that gives out light or for the weather. The sun and a lamp are bright, and a day is sunny: \"a bright lamp\", \"a sunny day\", not \"a shiny lamp\" (unless you mean its polished metal) or \"a shiny day\". Shiny is for surfaces such as metal, hair or a clean floor."
+  },
+  "related": [
+   {
+    "word": "glow",
+    "note": "To give out a soft, steady light, often with warmth: the fire glowed in the dark."
+   },
+   {
+    "word": "sparkle",
+    "note": "To shine with many small flashes of light, as water does in the sun."
+   },
+   {
+    "word": "polish",
+    "note": "To rub a surface until it shines: polish your shoes."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "shown",
+    "note": "The past participle of show. In American English it sounds the same as shone, the past form of shine."
+   },
+   {
+    "word": "shin",
+    "note": "The front part of your leg below the knee. Short i, and no e at the end."
+   }
+  ],
+  "members": [
+   {
+    "word": "shine",
+    "pos": "verb",
+    "role": "base",
+    "def": "To give out light, or to look bright because light falls on a smooth surface.",
+    "bn": "আলো দেওয়া; ঝলমল করা; চকচক করা",
+    "ipa": "/ʃaɪn/",
+    "say": "SHYN",
+    "ex": {
+     "everyday": "The sun is shining, so let's have lunch outside.",
+     "professional": "A small green light shines on the panel when the machine is ready to use.",
+     "speaking": "After the rain stopped, the wet road shone under the street lights, and it looked beautiful.",
+     "writing": "Schools should give every child a chance to shine, not only those who are good at exams."
+    },
+    "senses": [
+     {
+      "id": "shine|verb#2",
+      "def": "To be very good at something, so that people notice you.",
+      "bn": "কৃতিত্ব দেখানো; উজ্জ্বল হয়ে ওঠা",
+      "ex": "She is quiet in class, but she really shines on the sports field."
+     }
+    ],
+    "syn": [
+     "glow",
+     "gleam",
+     "sparkle",
+     "excel"
+    ],
+    "ant": [
+     "fade",
+     "dim"
+    ],
+    "col": [
+     "the sun shines",
+     "shine brightly",
+     "shine in the dark",
+     "shine a light on something",
+     "a chance to shine",
+     "shine your shoes"
+    ],
+    "grammar": "Usually without an object: the moon shone. With an object it means to point a light (shine a flashlight on the door) or to polish (shine your shoes). Past forms: shone for giving light (the sun shone); shined for polishing (he shined his shoes). \"Shine at or in something\" means to be very good at it.",
+    "mistakes": "Spelling: shining has one n, not \"shinning\". For the sun and for lights, the usual past form in careful writing is shone: \"The sun shone all day.\"",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "\"Rise and shine!\" is what people say to wake someone up: get out of bed (rise) and be bright like the morning sun (shine).",
+    "formation": "Base word. From Old English scinan (to give light). The same form is also a noun (a shine).",
+    "affixes": [],
+    "forms": [
+     "shines",
+     "shone",
+     "shined",
+     "shining"
+    ]
+   },
+   {
+    "word": "shine",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The bright look that a clean, smooth surface has when light falls on it.",
+    "bn": "চাকচিক্য; ঔজ্জ্বল্য; জেল্লা",
+    "ipa": "/ʃaɪn/",
+    "say": "SHYN",
+    "ex": {
+     "everyday": "This oil gives dry hair a healthy shine.",
+     "professional": "The cleaning team polishes the lobby floor every night to keep its shine.",
+     "speaking": "I polished my old shoes before the interview, and they had a lovely shine.",
+     "writing": "Cheap furniture may lose its shine within a year, while well-made pieces often look better with age."
+    },
+    "syn": [
+     "gloss",
+     "polish",
+     "luster"
+    ],
+    "ant": [
+     "dullness"
+    ],
+    "col": [
+     "a healthy shine",
+     "a deep shine",
+     "a high shine",
+     "give something a shine",
+     "lose its shine",
+     "add shine"
+    ],
+    "grammar": "Singular or uncountable; the plural is not normally used: a nice shine; add shine to your hair. Pattern: give something a shine (polish it). Informal idiom: take a shine to someone = begin to like them quickly. \"Rain or shine\" means whatever the weather is.",
+    "mistakes": "Do not use shine for the light that comes from a lamp or from the sun; that is light or sunshine: \"the light of the lamp\", not \"the shine of the lamp\". Shine is the bright look of a surface.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Hair products promise it on every bottle: shine. The noun is the result you see; the verb is the action.",
+    "formation": "shine (verb) → shine (noun), the same form with no ending added.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "shiny",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Smooth and bright, so that light comes back from the surface.",
+    "bn": "চকচকে; ঝকঝকে",
+    "ipa": "/ˈʃaɪni/",
+    "say": "SHY-nee",
+    "ex": {
+     "everyday": "The children were excited about their shiny new bicycles.",
+     "professional": "A shiny brochure will not help if the product itself is weak.",
+     "speaking": "I like to keep my kitchen clean, with shiny pots hanging on the wall.",
+     "writing": "Advertisers know that shiny packaging attracts attention, whatever the quality of the goods inside."
+    },
+    "syn": [
+     "glossy",
+     "gleaming",
+     "polished",
+     "bright"
+    ],
+    "ant": [
+     "dull",
+     "matte"
+    ],
+    "col": [
+     "shiny hair",
+     "shiny shoes",
+     "a shiny surface",
+     "a shiny coin",
+     "shiny new",
+     "shiny black"
+    ],
+    "grammar": "Adjective, before a noun or after be and look. Comparative shinier, superlative shiniest. \"Shiny new\" is a common pair: a shiny new car. It describes surfaces, not things that give out light.",
+    "mistakes": "Do not use shiny for the sun, a light or a day. Say \"a bright light\" and \"a sunny day\", not \"a shiny light\" or \"a shiny day\". Spelling: drop the e of shine: shiny, not \"shiney\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "If you can almost see your face in it, it is shiny: a mirror, a new coin, a polished shoe.",
+    "formation": "shine (noun) + -y → shiny (adjective). The final e is dropped.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "shinier",
+     "shiniest"
+    ]
+   },
+   {
+    "word": "outshine",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To be much better or more impressive than someone or something else.",
+    "bn": "ছাড়িয়ে যাওয়া; ম্লান করে দেওয়া",
+    "ipa": "/ˌaʊtˈʃaɪn/",
+    "say": "owt-SHYN",
+    "ex": {
+     "everyday": "My little sister outshone everyone at the school talent show.",
+     "professional": "The small local firm outshines its larger rivals in customer service.",
+     "speaking": "I never try to outshine my friends; I am happy when we all do well together.",
+     "writing": "In some families, one talented child outshines the others, who may then receive less encouragement."
+    },
+    "syn": [
+     "surpass",
+     "outdo",
+     "eclipse",
+     "overshadow"
+    ],
+    "ant": [],
+    "col": [
+     "outshine the competition",
+     "outshine your rivals",
+     "outshine everyone",
+     "outshine the rest",
+     "easily outshine"
+    ],
+    "grammar": "Transitive verb: A outshines B, with no preposition. Past tense and past participle: outshone. Many verbs with out- mean \"do better than\": outrun, outperform, outnumber.",
+    "mistakes": "Do not add than: \"She outshone her classmates\", not \"She outshone than her classmates\". The usual past form is outshone.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Put a bright lamp beside a candle: the lamp outshines the candle. A person can do the same with talent.",
+    "formation": "out- (more than, better than) + shine (verb) → outshine (verb).",
+    "affixes": [
+     "out-"
+    ],
+    "forms": [
+     "outshines",
+     "outshone",
+     "outshining"
+    ]
+   }
+  ]
+ }
+]

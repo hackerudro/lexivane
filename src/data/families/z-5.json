@@ -1,0 +1,660 @@
+[
+  {
+    "id": "diligent",
+    "base": "diligent",
+    "lists": ["ielts", "business"],
+    "topics": ["education", "employment"],
+    "level": "C1",
+    "priority": 2,
+    "relation": "Diligent describes a person who works carefully and steadily, with a lot of effort. Diligence is that quality. Diligently describes how the work is done.",
+    "root": { "form": "diligere", "origin": "Latin", "meaning": "to value or love — to do something with care because you value it" },
+    "usage": {
+      "basic": "She is a student who works hard and carefully all the time.",
+      "improved": "She is a diligent student.",
+      "target": "diligent",
+      "why": "\"Diligent\" combines three ideas in one word: hard work, care, and steadiness over time. \"Hard-working\" gives only the first.",
+      "avoid": "It is a formal word of praise, good for references, reports and essays. In casual speech it can sound stiff or bookish; say \"She works really hard\". Do not use it for machines or for one short burst of effort."
+    },
+    "related": [
+      { "word": "hard-working", "note": "The everyday word for a person who puts a lot of effort into work. Less formal than diligent." },
+      { "word": "conscientious", "note": "Careful to do your work and duty properly. Very close to diligent, with more stress on doing what is right." },
+      { "word": "thorough", "note": "Doing something completely, with attention to every detail." }
+    ],
+    "lookalikes": [
+      { "word": "negligent", "note": "Not giving enough care to a duty. It has the same ending but the opposite meaning." },
+      { "word": "delegate", "note": "To give part of your work to another person. A similar beginning sound, but an unrelated word." }
+    ],
+    "members": [
+      {
+        "word": "diligent",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Working hard and carefully, and continuing to do so over time.",
+        "bn": "পরিশ্রমী; অধ্যবসায়ী; যত্নবান",
+        "ipa": "/ˈdɪlɪdʒənt/",
+        "say": "DIL-ih-junt",
+        "ex": {
+          "everyday": "My neighbor is a diligent gardener who waters her plants every morning.",
+          "professional": "He is a diligent employee who checks every figure twice.",
+          "speaking": "I was not the smartest student in my class, but I was diligent and never missed an assignment.",
+          "writing": "Diligent students often achieve better results than talented ones who make little effort."
+        },
+        "syn": ["hard-working", "conscientious", "industrious", "careful", "thorough"],
+        "ant": ["lazy", "careless", "negligent"],
+        "col": ["diligent student", "diligent worker", "diligent efforts", "diligent research", "diligent in your work", "diligent about checking"],
+        "grammar": "Adjective. Before a noun (a diligent worker) or after be. Patterns: diligent IN + noun or -ing (diligent in her studies); diligent ABOUT + -ing.",
+        "mistakes": "Do not confuse it with \"intelligent\": diligent is about effort and care, not about how clever a person is. The g sounds like j: DIL-ih-junt.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "A DILIgent student DIGS deep and does not stop until the work is done.",
+        "formation": "From Latin diligens (careful, attentive), from diligere (to value, to love). The base adjective of the family.",
+        "affixes": ["-ent"],
+        "forms": []
+      },
+      {
+        "word": "diligence",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Careful, steady hard work.",
+        "bn": "অধ্যবসায়; নিষ্ঠা",
+        "ipa": "/ˈdɪlɪdʒəns/",
+        "say": "DIL-ih-juns",
+        "ex": {
+          "everyday": "She learned to play the violin through patience and diligence.",
+          "professional": "We thank the audit team for their diligence in checking every account.",
+          "speaking": "I believe my diligence, more than my talent, helped me get a scholarship.",
+          "writing": "Success in any profession depends on diligence as much as on natural ability."
+        },
+        "syn": ["hard work", "perseverance", "care", "dedication"],
+        "ant": ["laziness", "carelessness", "negligence"],
+        "col": ["due diligence", "with diligence", "show diligence", "great diligence", "require diligence", "diligence in your work"],
+        "grammar": "Uncountable noun: no \"a\", no plural. Patterns: diligence IN + noun or -ing; do something WITH diligence. \"Due diligence\" is a fixed business and legal term for the careful checks made before a deal.",
+        "mistakes": "Do not say \"a diligence\" or \"diligences\". With the business term, say \"do\" or \"carry out due diligence\", not \"make due diligence\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "diligENT → diligENCE, like patient → patience and silent → silence.",
+        "formation": "diligent (adjective) → diligence (noun): -ent changes to -ence.",
+        "affixes": ["-ence"],
+        "forms": []
+      },
+      {
+        "word": "diligently",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a careful, steady and hard-working way.",
+        "bn": "নিষ্ঠার সঙ্গে; অধ্যবসায়ের সঙ্গে",
+        "ipa": "/ˈdɪlɪdʒəntli/",
+        "say": "DIL-ih-junt-lee",
+        "ex": {
+          "everyday": "He saved diligently for five years to buy a small plot of land.",
+          "professional": "The team worked diligently to meet the client's deadline.",
+          "speaking": "I have been studying diligently for the IELTS exam for the past three months.",
+          "writing": "Employees who work diligently deserve fair pay and recognition."
+        },
+        "syn": ["hard", "carefully", "conscientiously", "steadily"],
+        "ant": ["lazily", "carelessly"],
+        "col": ["work diligently", "study diligently", "practice diligently", "diligently check", "diligently save"],
+        "grammar": "Adverb of manner. Usually after the verb (work diligently) or before it (She diligently checked each page).",
+        "mistakes": "Do not use the adjective in place of the adverb: not \"She works diligent\" but \"She works diligently\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "diligent + ly: just add -ly to the adjective.",
+        "formation": "diligent (adjective) + -ly → diligently (adverb).",
+        "affixes": ["-ent", "-ly"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "discipline",
+    "base": "discipline",
+    "lists": ["oxford5000", "ielts", "business", "leadership"],
+    "topics": ["education", "employment", "society"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Discipline (noun) is training people to follow rules and control their behavior, or the ability to control yourself; it is also a subject of study. To discipline is to punish someone or to train them to behave well. Disciplined describes a person who controls their behavior and works in an orderly way. Disciplinary describes things connected with punishing people who break rules. Undisciplined is the negative: lacking control and order.",
+    "root": { "form": "disciplina", "origin": "Latin", "meaning": "teaching and training (from discipulus, a learner)" },
+    "usage": {
+      "basic": "She controls herself well and follows her study plan every day.",
+      "improved": "She is very disciplined and follows her study plan every day.",
+      "target": "disciplined",
+      "why": "\"Disciplined\" says in one word that a person controls their own behavior and keeps to a plan. It is strong praise in interviews and references.",
+      "avoid": "Do not use the verb \"discipline\" as a soft word for teaching: \"The teacher disciplined the class\" means she punished them, not that she taught them. And for an academic subject, \"discipline\" is formal — in conversation say \"subject\" or \"field\"."
+    },
+    "related": [
+      { "word": "self-control", "note": "The ability to control your own feelings and actions. Self-discipline adds the idea of making yourself work." },
+      { "word": "punish", "note": "To make someone suffer for doing wrong. \"Discipline\" (verb) is a more formal, official word for this." },
+      { "word": "order", "note": "A state in which rules are followed and everything is in its place: law and order." }
+    ],
+    "lookalikes": [
+      { "word": "disciple", "note": "A follower of a teacher or leader (dih-SY-pul). It shares the Latin root \"learner\" but is not used for rules or punishment." }
+    ],
+    "members": [
+      {
+        "word": "discipline",
+        "pos": "noun",
+        "role": "base",
+        "def": "The practice of making people follow rules, or the ability to control your own behavior; also a subject of study.",
+        "bn": "শৃঙ্খলা; নিয়মানুবর্তিতা; (জ্ঞানের) শাখা",
+        "ipa": "/ˈdɪsəplɪn/",
+        "say": "DIS-uh-plin",
+        "ex": {
+          "everyday": "It takes discipline to get up at five every morning for a run.",
+          "professional": "The new manager brought discipline to a team that had been missing deadlines.",
+          "speaking": "Learning a language requires a lot of discipline, so I study for half an hour every single day.",
+          "writing": "Some people argue that strict discipline in schools prepares children for adult life."
+        },
+        "syn": ["self-control", "order", "control", "training", "field"],
+        "ant": ["disorder", "chaos", "indiscipline"],
+        "col": ["self-discipline", "strict discipline", "maintain discipline", "lack of discipline", "financial discipline", "academic discipline"],
+        "grammar": "Uncountable when it means control and order (strict discipline). Countable when it means a subject of study or a kind of training (academic disciplines such as physics and history).",
+        "mistakes": "Spelling: di-SC-ipline — s, then c. Do not say \"He has no disciplines\" for self-control; say \"He has no discipline\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "A DISCIPLE follows a teacher; DISCIPLINE is following the rules the teacher gives.",
+        "formation": "From Latin disciplina (teaching, training), from discipulus (a learner). The base noun of the family.",
+        "affixes": [],
+        "forms": ["disciplines"]
+      },
+      {
+        "word": "discipline",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To punish someone for breaking a rule; or to train someone, or yourself, to behave in a controlled way.",
+        "bn": "শাস্তি দেওয়া; শাসন করা; শৃঙ্খলায় আনা",
+        "ipa": "/ˈdɪsəplɪn/",
+        "say": "DIS-uh-plin",
+        "ex": {
+          "everyday": "Parents today discipline their children differently from the way my grandparents did.",
+          "professional": "Two employees were disciplined for sharing customer data.",
+          "speaking": "I had to discipline myself to stop checking my phone while I was studying.",
+          "writing": "Schools should discipline students fairly and explain the reason for every punishment."
+        },
+        "syn": ["punish", "correct", "train", "control"],
+        "ant": ["reward", "praise"],
+        "col": ["discipline a child", "discipline yourself", "be disciplined for", "discipline staff", "discipline an employee"],
+        "grammar": "Transitive: discipline someone (FOR something). Often passive: He was disciplined for being late. discipline yourself TO DO something = train yourself.",
+        "mistakes": "No preposition before the person: not \"discipline to him\" but \"The company disciplined him\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "The noun gives the rules; the verb acts when the rules are broken.",
+        "formation": "The noun discipline used as a verb with no change in spelling.",
+        "affixes": [],
+        "forms": ["disciplines", "disciplined", "disciplining"]
+      },
+      {
+        "word": "disciplined",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Able to control your own behavior and to work in an orderly, steady way.",
+        "bn": "শৃঙ্খলাপরায়ণ; সুশৃঙ্খল; নিয়মনিষ্ঠ",
+        "ipa": "/ˈdɪsəplɪnd/",
+        "say": "DIS-uh-plind",
+        "ex": {
+          "everyday": "My sister is so disciplined that she never eats sweets during the week.",
+          "professional": "We need a disciplined approach to spending this year.",
+          "speaking": "I am quite disciplined about exercise; I go for a run four times a week, even in winter.",
+          "writing": "A disciplined workforce is one of the main reasons for the country's rapid industrial growth."
+        },
+        "syn": ["self-controlled", "orderly", "organized", "controlled"],
+        "ant": ["undisciplined", "disorganized"],
+        "col": ["highly disciplined", "well disciplined", "a disciplined approach", "disciplined about money", "a disciplined team", "self-disciplined"],
+        "grammar": "Adjective. Before a noun (a disciplined approach) or after be. Patterns: disciplined ABOUT + noun or -ing; disciplined IN + -ing. It is also the past form of the verb.",
+        "mistakes": "The context decides the meaning: \"He is disciplined\" (adjective) = he has self-control; \"He was disciplined by his boss\" (passive verb) = he was punished.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A disciplinED person has already trainED themselves — the control comes from inside.",
+        "formation": "discipline + -d → disciplined (adjective). Only -d is added because the word ends in e.",
+        "affixes": ["-ed"],
+        "forms": []
+      },
+      {
+        "word": "disciplinary",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with punishing people who break rules.",
+        "bn": "শৃঙ্খলামূলক; শাস্তিমূলক",
+        "ipa": "/ˈdɪsəpləneri/",
+        "say": "DIS-uh-pluh-ner-ee",
+        "ex": {
+          "everyday": "The player missed two games for disciplinary reasons.",
+          "professional": "The company has started disciplinary action against the two managers.",
+          "speaking": "I have never faced a disciplinary problem at work because I always follow the rules.",
+          "writing": "Clear disciplinary procedures protect both employers and employees from unfair treatment."
+        },
+        "syn": ["corrective", "punitive"],
+        "ant": [],
+        "col": ["disciplinary action", "disciplinary procedure", "disciplinary hearing", "disciplinary measures", "disciplinary committee", "disciplinary reasons"],
+        "grammar": "Adjective used only BEFORE a noun (disciplinary action). Formal; common in workplaces, schools, sport and the army. In \"interdisciplinary\" the meaning is \"subject of study\": interdisciplinary research joins several subjects.",
+        "mistakes": "Do not use it to describe a person: not \"He is very disciplinary\" but \"He is very disciplined\" (self-controlled) or \"He is very strict\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "DISCIPLINARY ACTION: learn the two words as one block — it is what a company takes when rules are broken.",
+        "formation": "discipline (noun) + -ary (adjective ending) → disciplinary. The final e is dropped.",
+        "affixes": ["-ary"],
+        "forms": []
+      },
+      {
+        "word": "undisciplined",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Lacking control and order; not behaving in a controlled way.",
+        "bn": "উচ্ছৃঙ্খল; শৃঙ্খলাহীন",
+        "ipa": "/ʌnˈdɪsəplɪnd/",
+        "say": "un-DIS-uh-plind",
+        "ex": {
+          "everyday": "The puppy is sweet but completely undisciplined.",
+          "professional": "Undisciplined spending in the first quarter left us short of cash.",
+          "speaking": "I used to be undisciplined with my time, so I started using a daily planner.",
+          "writing": "An undisciplined classroom makes it difficult for even the best teachers to teach effectively."
+        },
+        "syn": ["unruly", "disorderly", "wild", "uncontrolled"],
+        "ant": ["disciplined", "orderly", "controlled"],
+        "col": ["undisciplined behavior", "undisciplined children", "undisciplined spending", "undisciplined team", "undisciplined approach"],
+        "grammar": "Adjective. Before a noun or after be. Used for people, groups, behavior and habits such as spending or eating.",
+        "mistakes": "The negative adjective is undisciplined (un-), but the negative noun is indiscipline (in-). Do not write \"indisciplined\" in American or British standard English.",
+        "cefr": null,
+        "freq": "low",
+        "memory": "un- = not: undisciplined = not disciplined, like untidy = not tidy.",
+        "formation": "un- (not) + disciplined → undisciplined.",
+        "affixes": ["un-", "-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "busy",
+    "base": "busy",
+    "lists": ["essential", "oxford3000", "everyday", "business", "ielts"],
+    "topics": ["employment", "economy"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Busy describes a person who has a lot to do, or a place that is full of activity. Busily describes doing something in a busy, active way. Business began as \"busy-ness\" (the state of being busy), but its meaning has moved: today it means the activity of buying and selling, a company, or work in general. A businessman or businesswoman is a person who works in business, especially as an owner or manager.",
+    "root": { "form": "bisig", "origin": "Old English", "meaning": "occupied, active, careful" },
+    "usage": {
+      "basic": "My father buys and sells cloth to earn money.",
+      "improved": "My father runs a cloth business.",
+      "target": "business",
+      "why": "\"Run a business\" names the whole organized activity — buying, selling, staff and money — in one natural phrase. It sounds more exact and more professional.",
+      "avoid": "Do not say \"I am busy with doing my homework\" or \"I am very busy to help you\"; say \"I am busy doing my homework\" and \"I am too busy to help you\". And do not use \"business\" for the state of being busy — that rare word is spelled \"busyness\"."
+    },
+    "related": [
+      { "word": "occupied", "note": "A more formal word for busy or in use. Part of the occupy family in this app." },
+      { "word": "hectic", "note": "Very busy and rushed, with too many things happening: a hectic week." },
+      { "word": "company", "note": "A business organization. \"Business\" can also mean the activity itself; \"company\" is only the organization." },
+      { "word": "entrepreneur", "note": "A person who starts a business and takes the financial risk. A modern word that fits both men and women." }
+    ],
+    "lookalikes": [
+      { "word": "busyness", "note": "The state of being busy (BIZ-ee-nus, three syllables). Rare. Do not confuse it with business (BIZ-nus, two syllables)." }
+    ],
+    "members": [
+      {
+        "word": "busy",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Having a lot of things to do; (of a place or time) full of people and activity.",
+        "bn": "ব্যস্ত; কর্মচঞ্চল",
+        "ipa": "/ˈbɪzi/",
+        "say": "BIZ-ee",
+        "ex": {
+          "everyday": "The market is always busy on Friday mornings.",
+          "professional": "I am busy with a client until three, but I can call you after that.",
+          "speaking": "I have been so busy preparing for my exam that I have hardly seen my friends.",
+          "writing": "People in modern cities are often too busy to cook, so they rely on fast food."
+        },
+        "syn": ["occupied", "active", "hectic", "crowded"],
+        "ant": ["free", "idle", "quiet"],
+        "col": ["busy with work", "a busy day", "a busy street", "busy schedule", "keep busy", "too busy to"],
+        "grammar": "Adjective: busier, busiest. Patterns: busy WITH + noun (busy with work); busy + -ing with no preposition (busy cooking); too busy TO DO something. In American English a phone line can be busy (British: engaged).",
+        "mistakes": "The u sounds like a short i: BIZ-ee, not \"byoo-zee\". Do not say \"busy to cook\" or \"busy with cooking dinner\"; say \"busy cooking dinner\".",
+        "cefr": "A1",
+        "freq": "high",
+        "memory": "Think of a BUSY bee going bzzz: say BIZ-ee.",
+        "formation": "From Old English bisig (occupied, active). The base adjective of the family.",
+        "affixes": [],
+        "forms": ["busier", "busiest"]
+      },
+      {
+        "word": "busily",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a busy, active way.",
+        "bn": "ব্যস্তভাবে; ব্যস্ত হয়ে",
+        "ipa": "/ˈbɪzəli/",
+        "say": "BIZ-uh-lee",
+        "ex": {
+          "everyday": "The children were busily building a sandcastle on the beach.",
+          "professional": "The team is busily preparing for next week's product launch.",
+          "speaking": "When I got home, my mother was busily cooking for twenty guests.",
+          "writing": "While governments are busily debating the issue, the problem of plastic waste keeps growing."
+        },
+        "syn": ["actively", "energetically", "industriously"],
+        "ant": ["idly", "lazily"],
+        "col": ["busily working", "busily preparing", "busily writing", "busily engaged in", "busily making"],
+        "grammar": "Adverb of manner. Almost always used before an -ing verb in a continuous tense: was busily writing, are busily preparing.",
+        "mistakes": "Spelling: busy → busily (the y changes to i before -ly), not \"busyly\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "happy → happily, easy → easily, busy → busily: y becomes i.",
+        "formation": "busy (adjective) + -ly → busily (adverb). The y changes to i.",
+        "affixes": ["-ly"],
+        "forms": []
+      },
+      {
+        "word": "business",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The activity of making, buying or selling goods or services for money; a company or shop; also work that is part of your job.",
+        "bn": "ব্যবসা; ব্যবসা প্রতিষ্ঠান; কাজকর্ম",
+        "ipa": "/ˈbɪznəs/",
+        "say": "BIZ-nus",
+        "ex": {
+          "everyday": "My aunt runs a small tailoring business from her home.",
+          "professional": "We do a lot of business with companies in the Middle East.",
+          "speaking": "I would love to start my own business one day, probably a small café near a university.",
+          "writing": "Small businesses create most of the new jobs in developing economies."
+        },
+        "syn": ["trade", "commerce", "company", "firm", "enterprise"],
+        "ant": [],
+        "col": ["run a business", "start a business", "do business with", "small business", "business trip", "go out of business"],
+        "grammar": "Uncountable when it means the activity (Business is good; do business). Countable when it means a company (a business, two businesses). Fixed phrases: on business (traveling for work), in business, none of your business.",
+        "mistakes": "Only two syllables: BIZ-nus — the i in the middle is silent. Say \"do business\", not \"make business\"; and \"I am here on business\", not \"for business purpose\".",
+        "cefr": "A1",
+        "freq": "high",
+        "memory": "BUSI-ness was once BUSY-ness: the thing that keeps you busy became your business.",
+        "formation": "busy (adjective) + -ness (state) → business. The y changed to i, and the meaning moved from \"being busy\" to \"trade and work\".",
+        "affixes": ["-ness"],
+        "forms": ["businesses"]
+      },
+      {
+        "word": "businessman",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A man who works in business, especially one who owns or manages a company.",
+        "bn": "ব্যবসায়ী",
+        "ipa": "/ˈbɪznəsmæn/",
+        "say": "BIZ-nus-man",
+        "ex": {
+          "everyday": "Our landlord is a local businessman who owns three shops.",
+          "professional": "A group of foreign businessmen visited the factory last week.",
+          "speaking": "My grandfather was a successful businessman who started with a single rice mill.",
+          "writing": "A wise businessman considers the long-term effects of his decisions on the community."
+        },
+        "syn": ["entrepreneur", "trader", "executive", "businessperson"],
+        "ant": [],
+        "col": ["successful businessman", "local businessman", "wealthy businessman", "leading businessman", "a good businessman"],
+        "grammar": "Countable noun for a man; plural businessmen. When the person's sex is unknown or not important, modern English prefers businessperson (plural: business people) or a specific word such as entrepreneur or executive.",
+        "mistakes": "The plural is \"businessmen\", not \"businessmans\". Write it as one word. Do not use it for a mixed group; say \"business people\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "business + man: a MAN whose work is BUSINESS.",
+        "formation": "Compound noun: business + man → businessman.",
+        "affixes": [],
+        "forms": ["businessmen"]
+      },
+      {
+        "word": "businesswoman",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A woman who works in business, especially one who owns or manages a company.",
+        "bn": "নারী ব্যবসায়ী",
+        "ipa": "/ˈbɪznəswʊmən/",
+        "say": "BIZ-nus-wuum-un",
+        "ex": {
+          "everyday": "The café is owned by a young businesswoman from our neighborhood.",
+          "professional": "She is a respected businesswoman with twenty years of experience in retail.",
+          "speaking": "My role model is a businesswoman from my city who built a clothing brand from nothing.",
+          "writing": "Successful businesswomen can inspire girls to aim for leadership positions."
+        },
+        "syn": ["entrepreneur", "executive", "businessperson"],
+        "ant": [],
+        "col": ["successful businesswoman", "leading businesswoman", "local businesswoman", "a self-made businesswoman", "a respected businesswoman"],
+        "grammar": "Countable noun for a woman; plural businesswomen (said BIZ-nus-wim-in). For a mixed group say business people.",
+        "mistakes": "The plural is \"businesswomen\", not \"businesswomans\". Write it as one word, not \"business woman\".",
+        "cefr": "B1",
+        "freq": "medium",
+        "memory": "business + woman: a WOMAN whose work is BUSINESS.",
+        "formation": "Compound noun: business + woman → businesswoman.",
+        "affixes": [],
+        "forms": ["businesswomen"]
+      }
+    ]
+  },
+  {
+    "id": "hire",
+    "base": "hire",
+    "lists": ["oxford3000", "business", "ielts", "everyday"],
+    "topics": ["employment", "economy"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Hire (verb) is the action of giving someone a job, or (mainly in British English) paying to use something for a short time. A hire (noun) is a person who has just been given a job; in British English \"hire\" also means the act of renting something. Hiring is the activity of taking on new workers.",
+    "root": { "form": "hyrian", "origin": "Old English", "meaning": "to pay for someone's work or for the use of something" },
+    "usage": {
+      "basic": "The company gave jobs to twenty new engineers this year.",
+      "improved": "The company hired twenty new engineers this year.",
+      "target": "hired",
+      "why": "\"Hire\" is the direct, active business verb for giving someone a job. It is shorter and clearer than \"gave jobs to\".",
+      "avoid": "In American English, do not use \"hire\" for things — you \"rent\" a car or an apartment. In British English you \"hire\" a car for a short time but \"rent\" a flat for a long time. For a senior position in very formal writing, \"appoint\" or \"recruit\" is better than \"hire\"."
+    },
+    "related": [
+      { "word": "employ", "note": "To give someone paid work, or to have them on your staff. More formal than hire, and a separate family in this app." },
+      { "word": "recruit", "note": "To find and attract new people to join a company or organization. Recruiting comes before hiring." },
+      { "word": "appoint", "note": "To choose someone officially for a job or position. Formal; used for senior roles." },
+      { "word": "rent", "note": "To pay to use something. American English uses rent where British English often uses hire." }
+    ],
+    "lookalikes": [
+      { "word": "higher", "note": "The comparative of high. It sounds exactly the same as hire: HY-er." }
+    ],
+    "members": [
+      {
+        "word": "hire",
+        "pos": "verb",
+        "role": "base",
+        "def": "To give someone a job; also (British English) to pay to use something for a short time.",
+        "bn": "নিয়োগ দেওয়া; ভাড়া করা",
+        "ipa": "/ˈhaɪər/",
+        "say": "HY-er",
+        "ex": {
+          "everyday": "We hired a carpenter to fix the kitchen door.",
+          "professional": "The company plans to hire fifty graduates this year.",
+          "speaking": "My current employer hired me straight after my internship, which was a big relief.",
+          "writing": "Employers should hire people on the basis of ability rather than family connections."
+        },
+        "syn": ["employ", "recruit", "take on", "appoint", "engage"],
+        "ant": ["fire", "dismiss", "lay off"],
+        "col": ["hire staff", "hire a lawyer", "hire and fire", "hire new workers", "hire someone to do something", "hire a car"],
+        "grammar": "Transitive: hire someone (AS + job / TO DO something). The passive is common: I was hired as an assistant. British English also: hire a car / a hall (pay to use it for a short time); hire something out = let others pay to use it.",
+        "mistakes": "Do not say \"The company hired to me\" or \"I was hired like a clerk\". Say \"The company hired me\" and \"I was hired as a clerk\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "HIRE and HIGHER sound the same: when a company wants to go higher, it hires more people.",
+        "formation": "From Old English hyrian (to pay for work or use). The base verb of the family.",
+        "affixes": [],
+        "forms": ["hires", "hired", "hiring"]
+      },
+      {
+        "word": "hire",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who has recently been given a job; also (British English) the act of paying to use something for a short time.",
+        "bn": "নতুন নিয়োগপ্রাপ্ত কর্মী; ভাড়া",
+        "ipa": "/ˈhaɪər/",
+        "say": "HY-er",
+        "ex": {
+          "everyday": "There is a bicycle hire shop next to the station.",
+          "professional": "All new hires attend a two-day orientation.",
+          "speaking": "As a new hire, I was nervous for the first few weeks, but my team was very welcoming.",
+          "writing": "Companies often expect recent hires to learn their duties with very little formal support."
+        },
+        "syn": ["recruit", "newcomer", "new employee", "rental"],
+        "ant": [],
+        "col": ["new hire", "recent hire", "a good hire", "car hire", "for hire", "bike hire"],
+        "grammar": "Countable for a person (a new hire, three new hires) — common in American business English. Uncountable for renting in British English (car hire; boats for hire).",
+        "mistakes": "In American English say \"car rental\", not \"car hire\". \"A new hire\" is a person, not the process; the process is \"hiring\" or \"recruitment\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "A person the company HIRED last week is a new HIRE.",
+        "formation": "The verb hire used as a noun with no change in spelling.",
+        "affixes": [],
+        "forms": ["hires"]
+      },
+      {
+        "word": "hiring",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The activity of finding and taking on new workers.",
+        "bn": "নিয়োগ; নিয়োগ প্রক্রিয়া",
+        "ipa": "/ˈhaɪərɪŋ/",
+        "say": "HY-er-ing",
+        "ex": {
+          "everyday": "Hiring at the new mall begins next month, so my cousin is preparing her CV.",
+          "professional": "We have a hiring freeze until the end of the year.",
+          "speaking": "In my field, hiring usually slows down in winter and picks up again in spring.",
+          "writing": "Fair hiring practices give every candidate an equal chance, whatever their background."
+        },
+        "syn": ["recruitment", "staffing"],
+        "ant": ["firing", "layoffs"],
+        "col": ["hiring process", "hiring freeze", "hiring manager", "hiring decision", "hiring practices", "hiring and firing"],
+        "grammar": "Uncountable noun. Very often used before another noun: hiring process, hiring manager. A more formal word is recruitment. The same form is also the -ing form of the verb (We are hiring).",
+        "mistakes": "Do not say \"a hiring\" for one new person; say \"a new hire\". Hiring is the activity; a hire is the person.",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "A \"WE ARE HIRING\" sign in a shop window means jobs are open. Hiring is the activity behind that sign.",
+        "formation": "hire (verb) + -ing → hiring (noun). The final e is dropped.",
+        "affixes": ["-ing"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "manufacture",
+    "base": "manufacture",
+    "lists": ["oxford5000", "business", "ielts", "technology"],
+    "topics": ["economy", "employment", "technology", "globalization"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Manufacture (verb) is the action of making goods in large numbers, usually in a factory with machines. Manufacture (noun) is the process of making them. A manufacturer is a company or person that makes goods. Manufacturing is the business or industry of making goods.",
+    "root": { "form": "manu factum", "origin": "Latin", "meaning": "made by hand (manus, hand + facere, to make)" },
+    "usage": {
+      "basic": "The company makes car parts in a big factory in Thailand.",
+      "improved": "The company manufactures car parts in Thailand.",
+      "target": "manufactures",
+      "why": "\"Manufacture\" already includes the ideas \"in a factory\", \"with machines\" and \"in large numbers\". One exact verb replaces a longer description.",
+      "avoid": "Do not use \"manufacture\" for things made at home, by hand or one at a time: you \"make\" a cake and \"build\" a house. \"My mother manufactured dinner\" is wrong. Note also that \"manufacture an excuse\" means to invent a false one."
+    },
+    "related": [
+      { "word": "produce", "note": "To make or grow something. Wider than manufacture: farms produce food, factories produce goods, studios produce films." },
+      { "word": "assemble", "note": "To put the parts of something together. Often the last step of manufacturing." },
+      { "word": "industry", "note": "The production of goods in factories, or all the companies in one field: the car industry." }
+    ],
+    "lookalikes": [
+      { "word": "manual", "note": "Done by hand, or a book of instructions. It shares the root manu- (hand) but is not about factories." }
+    ],
+    "members": [
+      {
+        "word": "manufacture",
+        "pos": "verb",
+        "role": "base",
+        "def": "To make goods in large numbers, usually in a factory using machines.",
+        "bn": "(কারখানায়) উৎপাদন করা; তৈরি করা",
+        "ipa": "/ˌmænjuˈfæktʃər/",
+        "say": "man-yuh-FAK-cher",
+        "ex": {
+          "everyday": "This phone was manufactured in Vietnam.",
+          "professional": "We manufacture packaging for the food industry.",
+          "speaking": "The town where I grew up is famous for manufacturing leather shoes.",
+          "writing": "Many Western companies manufacture their goods in countries where labor is cheap."
+        },
+        "syn": ["produce", "make", "mass-produce", "assemble"],
+        "ant": [],
+        "col": ["manufacture goods", "manufacture cars", "manufacture products", "manufactured in China", "locally manufactured", "manufacture under license"],
+        "grammar": "Transitive verb: manufacture + goods. Very often passive: The parts are manufactured in Japan. A second meaning is to invent a false story or excuse (manufacture evidence).",
+        "mistakes": "Stress the third syllable: man-yuh-FAK-cher. Do not use it for handmade or single items: not \"She manufactured a dress for me\" but \"She made a dress for me\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "MANU (hand) + FACT (make), as in FACTory: long ago \"made by hand\", today made in a factory.",
+        "formation": "From Latin manu factum (made by hand): manus (hand) + facere (to make). The base verb of the family.",
+        "affixes": [],
+        "forms": ["manufactures", "manufactured", "manufacturing"]
+      },
+      {
+        "word": "manufacture",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The process of making goods in large numbers, usually in factories.",
+        "bn": "(কারখানায়) উৎপাদন; প্রস্তুতকরণ",
+        "ipa": "/ˌmænjuˈfæktʃər/",
+        "say": "man-yuh-FAK-cher",
+        "ex": {
+          "everyday": "The date of manufacture is printed on the bottom of the bottle.",
+          "professional": "The firm specializes in the manufacture of medical equipment.",
+          "speaking": "My city is known for the manufacture of garments, and thousands of people work in that industry.",
+          "writing": "The manufacture of plastic goods consumes large amounts of oil and energy."
+        },
+        "syn": ["production", "making", "assembly"],
+        "ant": [],
+        "col": ["the manufacture of", "date of manufacture", "country of manufacture", "car manufacture", "the manufacture and sale of"],
+        "grammar": "Uncountable noun, formal. Almost always in the pattern the manufacture OF + goods. For the industry in general, \"manufacturing\" is more common.",
+        "mistakes": "Do not confuse manufacture (the process) with manufacturer (the company). Not \"Toyota is a car manufacture\" but \"Toyota is a car manufacturer\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Look at any packet: \"Date of MANUFACTURE\" — the day the product was made.",
+        "formation": "The same form as the verb, used as a noun.",
+        "affixes": [],
+        "forms": []
+      },
+      {
+        "word": "manufacturer",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A company or person that makes goods in large numbers.",
+        "bn": "প্রস্তুতকারক; উৎপাদনকারী প্রতিষ্ঠান",
+        "ipa": "/ˌmænjuˈfæktʃərər/",
+        "say": "man-yuh-FAK-cher-er",
+        "ex": {
+          "everyday": "If the kettle breaks within a year, send it back to the manufacturer.",
+          "professional": "We buy directly from the manufacturer to keep our prices low.",
+          "speaking": "I work for a furniture manufacturer, where I am responsible for quality control.",
+          "writing": "Car manufacturers are under growing pressure to produce cleaner vehicles."
+        },
+        "syn": ["maker", "producer"],
+        "ant": ["consumer"],
+        "col": ["car manufacturer", "leading manufacturer", "drug manufacturer", "the manufacturer's instructions", "clothing manufacturer", "aircraft manufacturer"],
+        "grammar": "Countable noun. Usually a company, not a single person. Often has a word before it that shows the product: a car manufacturer. Pattern: a manufacturer OF + goods.",
+        "mistakes": "Spelling: manufacture + r → manufacturer (two r's near the end, both pronounced). A manufacturer makes goods; a retailer sells them to the public.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "-er is the doer: the manufacturER manufactures.",
+        "formation": "manufacture (verb) + -er → manufacturer. Only -r is added because the verb ends in e.",
+        "affixes": ["-er"],
+        "forms": ["manufacturers"]
+      },
+      {
+        "word": "manufacturing",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The business or industry of making goods in factories.",
+        "bn": "উৎপাদন শিল্প; শিল্পোৎপাদন",
+        "ipa": "/ˌmænjuˈfæktʃərɪŋ/",
+        "say": "man-yuh-FAK-cher-ing",
+        "ex": {
+          "everyday": "Most of the jobs in my town are in manufacturing.",
+          "professional": "Manufacturing accounts for a quarter of the region's exports.",
+          "speaking": "My country's economy depends heavily on manufacturing, especially of clothes.",
+          "writing": "The decline of manufacturing has left many industrial cities with high unemployment."
+        },
+        "syn": ["industry", "production"],
+        "ant": [],
+        "col": ["manufacturing industry", "manufacturing sector", "manufacturing jobs", "manufacturing plant", "manufacturing process", "manufacturing costs"],
+        "grammar": "Uncountable noun. Very often used before another noun: manufacturing sector, manufacturing jobs. Pattern: work IN manufacturing.",
+        "mistakes": "Do not say \"a manufacturing\" or \"manufacturings\". Say \"a manufacturing company\" or \"the manufacturing industry\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Economies have three big parts: farming, MANUFACTURING and services.",
+        "formation": "manufacture (verb) + -ing → manufacturing (noun). The final e is dropped.",
+        "affixes": ["-ing"],
+        "forms": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,713 @@
+[
+  {
+    "id": "combine",
+    "base": "combine",
+    "lists": ["essential", "oxford3000", "ielts", "everyday"],
+    "topics": ["science", "education", "employment"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Combine is the action of joining two or more things so that they work as one. A combination is the result: the things joined together. Combined describes something that was made or done by joining things or people together.",
+    "root": { "form": "com- + bini", "origin": "Latin", "meaning": "two by two, together" },
+    "usage": {
+      "basic": "The course has classroom lessons and also practical work.",
+      "improved": "The course combines classroom lessons with practical work.",
+      "target": "combines",
+      "why": "\"Combine\" shows that the two parts are joined on purpose and work together as one program. \"Has ... and also\" only lists them.",
+      "avoid": "Do not use \"combine\" for people meeting each other. \"I combined with my friends at the mall\" is wrong — say \"I met my friends\" or \"I joined my friends\"."
+    },
+    "related": [
+      { "word": "mix", "note": "To put things together so that they become one substance (mix flour and water). More physical and more casual than combine." },
+      { "word": "merge", "note": "When two things, especially companies or roads, join and become one." },
+      { "word": "integrate", "note": "To make something a full part of a larger system. More formal than combine." }
+    ],
+    "lookalikes": [
+      { "word": "compile", "note": "To collect information and arrange it in a list, report or book. Not the same as joining things." },
+      { "word": "compare", "note": "To look at how two things are similar or different. You compare A with B to judge them; you combine A with B to join them." }
+    ],
+    "members": [
+      {
+        "word": "combine",
+        "pos": "verb",
+        "role": "base",
+        "def": "To join two or more things together so that they work as one.",
+        "bn": "একত্র করা; মেলানো; সমন্বয় করা",
+        "ipa": "/kəmˈbaɪn/",
+        "say": "kum-BYNE",
+        "ex": {
+          "everyday": "Combine the flour and eggs in a large bowl.",
+          "professional": "The new role combines sales and customer support.",
+          "speaking": "I try to combine my studies with a part-time job, which is not always easy.",
+          "writing": "The best education systems combine academic knowledge with practical skills."
+        },
+        "syn": ["join", "mix", "merge", "unite", "blend"],
+        "ant": ["separate", "divide", "split"],
+        "col": ["combine A with B", "combine A and B", "combine to form", "combine work and family", "combine forces", "successfully combine"],
+        "grammar": "combine A WITH B, or combine A AND B. Without an object: Hydrogen and oxygen combine to form water.",
+        "mistakes": "Do not say \"combine together\"; combine already means \"join together\". Say \"combine A WITH B\", not \"combine A to B\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "A COMBO meal COMBInes a burger, fries and a drink in one order.",
+        "formation": "Base verb, from Latin combinare (to join two by two).",
+        "affixes": ["com-"],
+        "forms": ["combines", "combined", "combining"]
+      },
+      {
+        "word": "combination",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Two or more things joined or used together; the act of joining them.",
+        "bn": "সমন্বয়; সংমিশ্রণ",
+        "ipa": "/ˌkɑmbəˈneɪʃən/",
+        "say": "kahm-buh-NAY-shun",
+        "ex": {
+          "everyday": "Rice and lentils are a perfect combination.",
+          "professional": "Our success comes from a combination of low prices and fast service.",
+          "speaking": "I love the combination of sweet and spicy flavors in street food.",
+          "writing": "Obesity is usually caused by a combination of poor diet and lack of exercise."
+        },
+        "syn": ["mixture", "blend", "mix"],
+        "ant": [],
+        "col": ["a combination of", "in combination with", "perfect combination", "winning combination", "a combination of factors", "color combination"],
+        "grammar": "Countable noun. Patterns: a combination OF A and B; in combination WITH something.",
+        "mistakes": "Say \"a combination OF diet and exercise\", not \"a combination between diet and exercise\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "\"A combination of factors\" is a very useful essay phrase when a problem has more than one cause.",
+        "formation": "combine (verb) + -ation → combination (noun). The stress moves to NAY.",
+        "affixes": ["com-", "-ation"],
+        "forms": ["combinations"]
+      },
+      {
+        "word": "combined",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Made or done by two or more people or things together; added together.",
+        "bn": "সম্মিলিত; মিলিত",
+        "ipa": "/kəmˈbaɪnd/",
+        "say": "kum-BYND",
+        "ex": {
+          "everyday": "Our combined savings were enough to buy a small car.",
+          "professional": "The two firms have a combined workforce of 3,000 people.",
+          "speaking": "Thanks to the combined efforts of my teachers and parents, I passed the exam.",
+          "writing": "The combined effect of pollution and overfishing is destroying life in the oceans."
+        },
+        "syn": ["joint", "total", "united"],
+        "ant": ["separate", "individual"],
+        "col": ["combined effort", "combined effect", "combined income", "combined total", "combined with"],
+        "grammar": "Adjective used before a noun (their combined income). \"Combined with\" can add a second cause: Low pay, combined with long hours, makes the job unpopular.",
+        "mistakes": "As a past tense it is a verb (They combined the two lists); before a noun it is an adjective (the combined list). Do not say \"the combining effort\" — say \"the combined effort\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "combined = 1 + 1 counted as one total: our combined income.",
+        "formation": "combine (verb) + -ed → combined (participle used as an adjective).",
+        "affixes": ["com-", "-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "complain",
+    "base": "complain",
+    "lists": ["essential", "oxford3000", "ielts", "everyday", "business"],
+    "topics": ["society", "employment"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Complain is the verb: to say that you are not happy with something. A complaint is the noun: the thing you say or write when you complain.",
+    "root": { "form": "com- + plangere", "origin": "Latin", "meaning": "to cry out in sorrow" },
+    "usage": {
+      "basic": "Many customers have said they are unhappy about the slow service.",
+      "improved": "Many customers have complained about the slow service.",
+      "target": "complained",
+      "why": "One verb, \"complained\", replaces \"said they are unhappy\". It is the exact word for telling someone that something is not good enough.",
+      "avoid": "With your manager, \"I want to complain about my workload\" can sound aggressive. A softer choice is \"I would like to raise a concern about my workload\"."
+    },
+    "related": [
+      { "word": "criticize", "note": "To say what is bad about someone or something. You criticize a person or plan; you complain about a problem that affects you." },
+      { "word": "grumble", "note": "To complain in a quiet, unhappy way, often about small things." },
+      { "word": "protest", "note": "To show strongly and publicly that you disagree with something." }
+    ],
+    "lookalikes": [
+      { "word": "compliant", "note": "Means obeying rules or requests. Only the letters a and i change places: complaint (noun, a problem you report) vs compliant (adjective, obeying)." },
+      { "word": "compliment", "note": "A nice thing you say to praise someone — almost the opposite of a complaint." }
+    ],
+    "members": [
+      {
+        "word": "complain",
+        "pos": "verb",
+        "role": "base",
+        "def": "To say that you are unhappy or not satisfied with something.",
+        "bn": "অভিযোগ করা; নালিশ করা",
+        "ipa": "/kəmˈpleɪn/",
+        "say": "kum-PLAYN",
+        "ex": {
+          "everyday": "My neighbors complained about the loud music.",
+          "professional": "Several clients have complained about late deliveries.",
+          "speaking": "I rarely complain in restaurants, but once I had to because the food was cold.",
+          "writing": "Residents often complain that public transport is unreliable and overcrowded."
+        },
+        "syn": ["grumble", "protest", "object", "moan"],
+        "ant": ["praise"],
+        "col": ["complain about", "complain to the manager", "complain of a headache", "complain that", "complain bitterly", "constantly complain"],
+        "grammar": "No direct object. complain ABOUT a problem; complain TO a person; complain THAT + clause; complain OF pain or illness (She complained of a headache).",
+        "mistakes": "Do not say \"He complained me\" or \"I complained the noise\". Say \"He complained to me\" and \"I complained about the noise\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "comPLAIN: you say your problem in PLAIN words — TO a person, ABOUT a thing.",
+        "formation": "Base verb, from Old French complaindre (to cry out in sorrow).",
+        "affixes": [],
+        "forms": ["complains", "complained", "complaining"]
+      },
+      {
+        "word": "complaint",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Something you say or write to show that you are unhappy or not satisfied.",
+        "bn": "অভিযোগ; নালিশ",
+        "ipa": "/kəmˈpleɪnt/",
+        "say": "kum-PLAYNT",
+        "ex": {
+          "everyday": "I made a complaint about the noise from the building site.",
+          "professional": "All customer complaints are answered within 24 hours.",
+          "speaking": "My only complaint about my hometown is the traffic.",
+          "writing": "The number of complaints about online fraud has risen sharply in recent years."
+        },
+        "syn": ["objection", "criticism", "protest"],
+        "ant": ["praise", "compliment"],
+        "col": ["make a complaint", "file a complaint", "customer complaint", "formal complaint", "deal with a complaint", "receive a complaint"],
+        "grammar": "Countable noun. a complaint ABOUT something; a complaint AGAINST a person or company; a complaint TO an authority.",
+        "mistakes": "Complaint is the noun, not the verb. \"I complaint to the manager\" is wrong — say \"I complained to the manager\". Say \"make a complaint\", not \"do / give a complaint\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "The verb ends in N, the noun adds a T: complain → complainT. T for \"Thing\" — a noun is a thing.",
+        "formation": "complain (verb) + -t → complaint (noun).",
+        "affixes": [],
+        "forms": ["complaints"]
+      }
+    ]
+  },
+  {
+    "id": "complete",
+    "base": "complete",
+    "lists": ["essential", "oxford3000", "ielts", "everyday", "business"],
+    "topics": ["education", "employment"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Complete (verb) means to finish something or fill in every part. Complete (adjective) means whole, with nothing missing. Completely means totally. Completion is the noun for finishing. Incomplete is the opposite of the adjective: with parts missing or not finished.",
+    "root": { "form": "com- + plere", "origin": "Latin", "meaning": "to fill up" },
+    "usage": {
+      "basic": "Please finish the form and send it back by Friday.",
+      "improved": "Please complete the form and send it back by Friday.",
+      "target": "complete",
+      "why": "\"Complete\" means to do every part of something, so it is the standard word for forms, courses, tasks and projects in professional English.",
+      "avoid": "Do not use \"complete\" for food, drinks or everyday activities. \"I completed my lunch\" sounds wrong — say \"I finished my lunch\"."
+    },
+    "related": [
+      { "word": "finish", "note": "The general everyday word. You can finish eating, but you complete a form or a project." },
+      { "word": "entire", "note": "Means whole (the entire day). Close to the adjective complete, but used only before a noun." },
+      { "word": "total", "note": "Used for amounts and for emphasis (total silence, a total failure)." }
+    ],
+    "lookalikes": [
+      { "word": "compete", "note": "To try to win against others. One letter l is the only difference in spelling." },
+      { "word": "complex", "note": "Means having many connected parts and being hard to understand. Same beginning, different word." }
+    ],
+    "members": [
+      {
+        "word": "complete",
+        "pos": "verb",
+        "role": "base",
+        "def": "To finish making or doing something; to write all the information that a form asks for.",
+        "bn": "সম্পূর্ণ করা; শেষ করা; পূরণ করা",
+        "ipa": "/kəmˈplit/",
+        "say": "kum-PLEET",
+        "ex": {
+          "everyday": "I want to complete this puzzle before dinner.",
+          "professional": "The team completed the project two weeks ahead of schedule.",
+          "speaking": "I completed my bachelor's degree three years ago, and then I started working.",
+          "writing": "Students who complete secondary school have far better job prospects."
+        },
+        "syn": ["finish", "finalize", "conclude", "fill in"],
+        "ant": ["start", "begin"],
+        "col": ["complete a form", "complete a course", "complete a task", "complete a degree", "successfully complete", "complete the work"],
+        "grammar": "Transitive verb: complete + noun. It is not followed by an -ing form; use \"finish\" for that (finish writing).",
+        "mistakes": "Do not say \"I completed writing the report\". Say \"I finished writing the report\" or \"I completed the report\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "comPLETE: when your PLATE is full, the meal is complete. The root means \"to fill up\".",
+        "formation": "Base word, from Latin completus (filled up).",
+        "affixes": [],
+        "forms": ["completes", "completed", "completing"]
+      },
+      {
+        "word": "complete",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Having all its parts, with nothing missing; total; finished.",
+        "bn": "সম্পূর্ণ; পুরো; পূর্ণাঙ্গ",
+        "ipa": "/kəmˈplit/",
+        "say": "kum-PLEET",
+        "ex": {
+          "everyday": "The party was a complete surprise to her.",
+          "professional": "Please send us a complete list of your requirements.",
+          "speaking": "My first attempt at cooking biryani was a complete disaster.",
+          "writing": "No education is complete without some knowledge of history."
+        },
+        "syn": ["whole", "entire", "full", "total"],
+        "ant": ["incomplete", "partial"],
+        "col": ["a complete list", "a complete set", "a complete surprise", "a complete waste of time", "complete control", "complete without"],
+        "grammar": "Before a noun it means whole (a complete set) or, for emphasis, total (a complete stranger). After be it means finished (The work is complete).",
+        "mistakes": "Do not say \"I am complete\" when you have finished a task. Say \"I have finished\" or \"The work is complete\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "A COMPLETE set has every piece. A COMPLETE disaster is 100% disaster.",
+        "formation": "The same form as the verb complete; both come from Latin completus.",
+        "affixes": [],
+        "forms": []
+      },
+      {
+        "word": "completely",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In every way; totally.",
+        "bn": "সম্পূর্ণভাবে; পুরোপুরি; একেবারে",
+        "ipa": "/kəmˈplitli/",
+        "say": "kum-PLEET-lee",
+        "ex": {
+          "everyday": "I completely forgot about your birthday; I am so sorry.",
+          "professional": "The system has been completely redesigned.",
+          "speaking": "My hometown has changed completely since I was a child.",
+          "writing": "Crime cannot be completely eliminated, but it can be greatly reduced."
+        },
+        "syn": ["totally", "entirely", "fully", "absolutely"],
+        "ant": ["partly", "partially"],
+        "col": ["completely different", "completely agree", "completely forget", "completely free", "completely new", "completely destroyed"],
+        "grammar": "Adverb of degree. Before an adjective or participle (completely different) and before or after a verb (I completely agree; it changed completely).",
+        "mistakes": "Use it with \"all or nothing\" ideas (different, wrong, empty), not with ordinary size or quality words: not \"completely big\" or \"completely good\". Spelling: keep the e — not \"completly\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "complete + ly. \"I completely agree\" is a strong, natural way to open an IELTS Speaking answer.",
+        "formation": "complete (adjective) + -ly → completely (adverb).",
+        "affixes": ["-ly"],
+        "forms": []
+      },
+      {
+        "word": "completion",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of finishing something, or the state of being finished.",
+        "bn": "সমাপ্তি; সম্পন্ন হওয়া",
+        "ipa": "/kəmˈpliʃən/",
+        "say": "kum-PLEE-shun",
+        "ex": {
+          "everyday": "The bridge is close to completion after three years of work.",
+          "professional": "Payment is due on completion of the project.",
+          "speaking": "After the completion of my degree, I plan to apply for a job abroad.",
+          "writing": "The completion of a university degree no longer guarantees a well-paid job."
+        },
+        "syn": ["finish", "end", "conclusion"],
+        "ant": ["start", "beginning"],
+        "col": ["on completion of", "near completion", "completion date", "successful completion", "completion of a course", "bring to completion"],
+        "grammar": "Uncountable, formal noun. Patterns: on / upon completion OF something; the completion OF a project.",
+        "mistakes": "In relaxed speech, the verb sounds more natural: \"when I finish my course\", not \"after the completion of my course\". Keep completion for formal writing.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Contracts say \"payment ON COMPLETION\": you are paid when everything is finished.",
+        "formation": "complete (verb) + -ion → completion (noun). The final e is dropped.",
+        "affixes": ["-ion"],
+        "forms": []
+      },
+      {
+        "word": "incomplete",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not having all its parts; not finished.",
+        "bn": "অসম্পূর্ণ; অসমাপ্ত",
+        "ipa": "/ˌɪnkəmˈplit/",
+        "say": "in-kum-PLEET",
+        "ex": {
+          "everyday": "The jigsaw is incomplete because two pieces are missing.",
+          "professional": "Incomplete applications will not be considered.",
+          "speaking": "My knowledge of my country's history is rather incomplete, to be honest.",
+          "writing": "Any discussion of climate change is incomplete without considering the role of industry."
+        },
+        "syn": ["unfinished", "partial", "lacking"],
+        "ant": ["complete", "finished"],
+        "col": ["incomplete information", "incomplete application", "incomplete data", "remain incomplete", "incomplete without"],
+        "grammar": "Adjective. Before a noun (incomplete data) or after be / remain. Pattern: incomplete WITHOUT something.",
+        "mistakes": "The negative is \"incomplete\", not \"uncomplete\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "in- = not: incorrect, inactive, incomplete.",
+        "formation": "in- (not) + complete → incomplete.",
+        "affixes": ["in-"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "continue",
+    "base": "continue",
+    "lists": ["essential", "oxford3000", "ielts", "everyday"],
+    "topics": ["education", "economy"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Continue is the action of going on without stopping. Continuous describes something with no break at all, and continuously is its adverb. Continual describes something that happens again and again, with breaks between. A continuation is the next part of something or the act of going on. Discontinue is the opposite verb: to stop making or providing something.",
+    "root": { "form": "con- + tenere", "origin": "Latin", "meaning": "to hold together, to make unbroken" },
+    "usage": {
+      "basic": "It rained for three days and did not stop at all.",
+      "improved": "It rained continuously for three days.",
+      "target": "continuously",
+      "why": "\"Continuously\" means without any break, so one adverb replaces \"and did not stop at all\".",
+      "avoid": "Do not use \"continuous\" for something that stops and starts. \"Continuous phone calls\" would be one call that never ends. For calls that come again and again, say \"continual phone calls\" or \"constant phone calls\"."
+    },
+    "related": [
+      { "word": "carry on", "note": "The informal phrasal verb for continue (Carry on with your work)." },
+      { "word": "resume", "note": "To start again after a pause. Continue can mean with or without a pause; resume always follows a pause." },
+      { "word": "persist", "note": "To continue even though it is difficult or other people want you to stop." }
+    ],
+    "lookalikes": [
+      { "word": "continent", "note": "One of the large land areas of the world (Asia, Africa). Same first letters, no link in modern meaning." },
+      { "word": "contain", "note": "To have something inside. It shares the old root but is a different family." }
+    ],
+    "members": [
+      {
+        "word": "continue",
+        "pos": "verb",
+        "role": "base",
+        "def": "To keep doing something or keep happening without stopping; to start again after a pause.",
+        "bn": "চালিয়ে যাওয়া; চলতে থাকা; অব্যাহত থাকা",
+        "ipa": "/kənˈtɪnju/",
+        "say": "kun-TIN-yoo",
+        "ex": {
+          "everyday": "Let's continue this conversation after lunch.",
+          "professional": "We will continue to monitor the situation closely.",
+          "speaking": "I want to continue learning English even after I pass the exam.",
+          "writing": "If current trends continue, cities will become even more crowded."
+        },
+        "syn": ["carry on", "go on", "keep on", "proceed"],
+        "ant": ["stop", "end", "discontinue"],
+        "col": ["continue to do something", "continue doing something", "continue to grow", "continue with", "continue your education", "continue for years"],
+        "grammar": "continue TO do or continue doing (same meaning); continue WITH something; continue + noun (continue the meeting). It can also have no object (The rain continued).",
+        "mistakes": "Do not mix the two patterns: \"He continued to walking\" is wrong. Say \"He continued walking\" or \"He continued to walk\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "At the end of a TV episode you see \"To be CONTINUED\": the story is not finished; it will go on.",
+        "formation": "Base verb, from Latin continuare (to make unbroken).",
+        "affixes": [],
+        "forms": ["continues", "continued", "continuing"]
+      },
+      {
+        "word": "continuous",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Happening or existing without any break or stop.",
+        "bn": "একটানা; অবিরাম; নিরবচ্ছিন্ন",
+        "ipa": "/kənˈtɪnjuəs/",
+        "say": "kun-TIN-yoo-us",
+        "ex": {
+          "everyday": "The continuous noise from the road keeps me awake.",
+          "professional": "The factory needs a continuous supply of electricity.",
+          "speaking": "After six hours of continuous driving, I was completely exhausted.",
+          "writing": "Continuous assessment gives a fairer picture of a student's ability than a single exam."
+        },
+        "syn": ["nonstop", "unbroken", "constant", "uninterrupted"],
+        "ant": ["interrupted", "occasional"],
+        "col": ["continuous improvement", "continuous assessment", "continuous supply", "continuous process", "continuous line", "continuous growth"],
+        "grammar": "Adjective, usually before a noun. In grammar, the \"continuous\" tenses (I am working) show an action in progress.",
+        "mistakes": "Continuous = with no break (a continuous line). Continual = again and again, with breaks (continual interruptions). Do not write \"continuous complaints\" for complaints that come every day; write \"continual complaints\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "continuoUS ends in O-U-S: One Uninterrupted Stream. A river flows continuously.",
+        "formation": "continue (verb) + -ous → continuous (adjective). The final e is dropped.",
+        "affixes": ["-ous"],
+        "forms": []
+      },
+      {
+        "word": "continuously",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "Without stopping and without a break.",
+        "bn": "একটানা; অবিরাম; নিরবচ্ছিন্নভাবে",
+        "ipa": "/kənˈtɪnjuəsli/",
+        "say": "kun-TIN-yoo-us-lee",
+        "ex": {
+          "everyday": "It rained continuously for three days.",
+          "professional": "The machines run continuously, twenty-four hours a day.",
+          "speaking": "I can't study continuously for more than two hours; I need short breaks.",
+          "writing": "Technology is continuously changing the way people work and communicate."
+        },
+        "syn": ["nonstop", "constantly", "without a break"],
+        "ant": ["occasionally"],
+        "col": ["run continuously", "work continuously", "continuously improve", "continuously changing", "continuously monitored"],
+        "grammar": "Adverb. After the verb (run continuously) or before the main verb or participle (is continuously changing).",
+        "mistakes": "For something that happens again and again with breaks, use \"continually\" or \"repeatedly\": \"He continually interrupts me\", not \"He continuously interrupts me\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A heart beats continuously: it never takes a break.",
+        "formation": "continuous (adjective) + -ly → continuously (adverb).",
+        "affixes": ["-ous", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "continual",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Happening again and again, often in an annoying way.",
+        "bn": "বারবার ঘটে এমন; লাগাতার; ঘন ঘন",
+        "ipa": "/kənˈtɪnjuəl/",
+        "say": "kun-TIN-yoo-ul",
+        "ex": {
+          "everyday": "I am tired of his continual complaints about the food.",
+          "professional": "Continual interruptions made it hard to finish the report.",
+          "speaking": "The continual power cuts in my area make it difficult to work from home.",
+          "writing": "Continual changes in education policy create confusion for teachers and students."
+        },
+        "syn": ["repeated", "frequent", "constant", "recurring"],
+        "ant": ["occasional", "rare"],
+        "col": ["continual complaints", "continual interruptions", "continual changes", "continual pressure", "continual problems"],
+        "grammar": "Adjective used only before a noun. Its adverb is \"continually\" (He continually arrives late).",
+        "mistakes": "Do not use it for things with no break at all. \"A continual line\" is wrong — a line with no gaps is \"a continuous line\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "continuAL ends like \"regulAR intervAL\": it comes back at intervals, again and again.",
+        "formation": "continue (verb) + -al → continual (adjective). The final e is dropped.",
+        "affixes": ["-al"],
+        "forms": []
+      },
+      {
+        "word": "continuation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of going on with something, or a thing that follows and is joined to another.",
+        "bn": "ধারাবাহিকতা; চালু থাকা; পরবর্তী অংশ",
+        "ipa": "/kənˌtɪnjuˈeɪʃən/",
+        "say": "kun-tin-yoo-AY-shun",
+        "ex": {
+          "everyday": "This movie is a continuation of the story from the first one.",
+          "professional": "The board approved the continuation of the training program.",
+          "speaking": "I see my master's degree as a continuation of what I studied before.",
+          "writing": "The continuation of current farming methods will lead to further loss of forests."
+        },
+        "syn": ["extension", "carrying on"],
+        "ant": ["ending", "interruption"],
+        "col": ["a continuation of", "the continuation of a policy", "a natural continuation", "ensure the continuation of", "continuation of the story"],
+        "grammar": "Usually singular or uncountable. Pattern: a / the continuation OF something. Formal.",
+        "mistakes": "Do not confuse it with \"continuity\", which means staying the same and connected over time (continuity of care). The next part of a story is a continuation, not a continuity.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "continue + ation. Part two of a story is the continuAtion of part one.",
+        "formation": "continue (verb) + -ation → continuation (noun). The final e is dropped.",
+        "affixes": ["-ation"],
+        "forms": ["continuations"]
+      },
+      {
+        "word": "discontinue",
+        "pos": "verb",
+        "role": "negative",
+        "def": "To stop doing, making or providing something, especially a product or a service.",
+        "bn": "বন্ধ করে দেওয়া; আর চালু না রাখা",
+        "ipa": "/ˌdɪskənˈtɪnju/",
+        "say": "dis-kun-TIN-yoo",
+        "ex": {
+          "everyday": "My favorite shampoo has been discontinued, so I need to find a new one.",
+          "professional": "The company decided to discontinue the product because of low sales.",
+          "speaking": "I was disappointed when the bus route to my village was discontinued.",
+          "writing": "Governments should discontinue subsidies for industries that damage the environment."
+        },
+        "syn": ["stop", "end", "cancel", "withdraw"],
+        "ant": ["continue", "maintain"],
+        "col": ["discontinue a product", "discontinue a service", "discontinue treatment", "discontinue production", "be discontinued", "discontinue the use of"],
+        "grammar": "Transitive, formal verb, very often passive (The model was discontinued). Used for products, services, treatment and official practices.",
+        "mistakes": "It is too formal for everyday actions. \"I discontinued watching the movie\" sounds strange — say \"I stopped watching the movie\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "A shop label \"DISCONTINUED\" means the product will not be made any more.",
+        "formation": "dis- (opposite) + continue → discontinue.",
+        "affixes": ["dis-"],
+        "forms": ["discontinues", "discontinued", "discontinuing"]
+      }
+    ]
+  },
+  {
+    "id": "correct",
+    "base": "correct",
+    "lists": ["essential", "oxford3000", "ielts", "everyday"],
+    "topics": ["education"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Correct (verb) means to make something right. Correct (adjective) means right, with no mistakes. Correctly is the adverb. A correction is a change that makes something right. Incorrect and incorrectly are the opposites: wrong, and in a wrong way.",
+    "root": { "form": "com- + regere", "origin": "Latin", "meaning": "to make straight, to set right" },
+    "usage": {
+      "basic": "Please fix the spelling mistakes in this report.",
+      "improved": "Please correct the spelling mistakes in this report.",
+      "target": "correct",
+      "why": "\"Correct\" is the exact verb for making mistakes right. \"Fix\" is more general and casual, and is mainly used for broken things.",
+      "avoid": "Do not use \"correct\" for machines or objects. \"Can you correct my phone?\" is wrong — say \"Can you fix / repair my phone?\" Also, answering a friend with only \"Correct.\" sounds cold; say \"Yes, that's right\"."
+    },
+    "related": [
+      { "word": "right", "note": "The everyday word. \"You are right\" is more natural than \"You are correct\" in conversation." },
+      { "word": "fix", "note": "To repair something broken or solve a problem. You fix a bike; you correct an error." },
+      { "word": "proper", "note": "Suitable and right for the situation (the proper way to greet a guest)." }
+    ],
+    "lookalikes": [
+      { "word": "collect", "note": "To bring things together. Only r and l are different, so take care with both the sound and the spelling." }
+    ],
+    "members": [
+      {
+        "word": "correct",
+        "pos": "verb",
+        "role": "base",
+        "def": "To make something right by removing its mistakes; to tell someone that they have made a mistake.",
+        "bn": "সংশোধন করা; ভুল ঠিক করা; শুধরে দেওয়া",
+        "ipa": "/kəˈrɛkt/",
+        "say": "kuh-REKT",
+        "ex": {
+          "everyday": "My teacher corrects my pronunciation every time I say that word.",
+          "professional": "Please correct the figures in the second table before we publish the report.",
+          "speaking": "Whenever I make a grammar mistake, I ask my friends to correct me.",
+          "writing": "Governments must act quickly to correct the mistakes of earlier policies."
+        },
+        "syn": ["fix", "put right", "amend", "revise"],
+        "ant": [],
+        "col": ["correct a mistake", "correct an error", "correct me if I'm wrong", "correct the problem", "correct someone's grammar", "correct the spelling"],
+        "grammar": "Transitive verb: correct + a thing (correct an error) or correct + a person (Please correct me). Useful phrase: \"Correct me if I'm wrong, but ...\"",
+        "mistakes": "Do not say \"correct the mistake of him\"; say \"correct his mistake\". For broken things use \"repair\" or \"fix\", not \"correct\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "A teacher's red pen makes every answer coRRECT: double R, like the two red lines under a mistake.",
+        "formation": "Base word, from Latin correctus (made straight).",
+        "affixes": [],
+        "forms": ["corrects", "corrected", "correcting"]
+      },
+      {
+        "word": "correct",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Right and true, with no mistakes; suitable for a particular situation.",
+        "bn": "সঠিক; ঠিক; নির্ভুল",
+        "ipa": "/kəˈrɛkt/",
+        "say": "kuh-REKT",
+        "ex": {
+          "everyday": "Is this the correct way to the station?",
+          "professional": "Please make sure that the delivery address is correct.",
+          "speaking": "I am not sure my answer was correct, but I tried my best.",
+          "writing": "There is no single correct answer to the problem of youth unemployment."
+        },
+        "syn": ["right", "accurate", "true", "proper"],
+        "ant": ["incorrect", "wrong"],
+        "col": ["correct answer", "correct information", "the correct way", "correct spelling", "grammatically correct", "absolutely correct"],
+        "grammar": "Adjective. Before a noun (the correct answer) or after be (That is correct). Stronger forms use absolutely / quite / entirely, not \"very\".",
+        "mistakes": "Avoid \"very correct\" and \"more correct\"; an answer is either correct or not. Say \"absolutely correct\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "A correct answer gets a tick; an incorrect answer gets a cross.",
+        "formation": "The same form as the verb correct; both come from Latin correctus.",
+        "affixes": [],
+        "forms": []
+      },
+      {
+        "word": "correctly",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that is right, with no mistakes.",
+        "bn": "সঠিকভাবে; ঠিকমতো; নির্ভুলভাবে",
+        "ipa": "/kəˈrɛktli/",
+        "say": "kuh-REKT-lee",
+        "ex": {
+          "everyday": "Did I spell your name correctly?",
+          "professional": "Make sure the form is filled in correctly.",
+          "speaking": "If I remember correctly, I started learning English when I was six.",
+          "writing": "If used correctly, technology can greatly improve the quality of teaching."
+        },
+        "syn": ["rightly", "accurately", "properly"],
+        "ant": ["incorrectly", "wrongly"],
+        "col": ["answer correctly", "spell correctly", "if I remember correctly", "used correctly", "work correctly", "correctly identify"],
+        "grammar": "Adverb of manner. After the verb or its object (spell it correctly) or before a participle (correctly labeled).",
+        "mistakes": "Do not say \"He answered correct\" or \"pronounce it correct\". Use the adverb: \"He answered correctly\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "\"If I remember correctly, ...\" is a natural way to begin a story in the Speaking test.",
+        "formation": "correct (adjective) + -ly → correctly (adverb).",
+        "affixes": ["-ly"],
+        "forms": []
+      },
+      {
+        "word": "correction",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A change that makes something right; the act of making something right.",
+        "bn": "সংশোধন; সংশোধনী",
+        "ipa": "/kəˈrɛkʃən/",
+        "say": "kuh-REK-shun",
+        "ex": {
+          "everyday": "My essay came back with corrections in red ink.",
+          "professional": "We have made a few minor corrections to the contract.",
+          "speaking": "I learn a lot from my teacher's corrections, so I read them carefully.",
+          "writing": "Early correction of bad habits is easier than changing them in adult life."
+        },
+        "syn": ["amendment", "revision", "adjustment"],
+        "ant": [],
+        "col": ["make a correction", "minor corrections", "spelling corrections", "correction of errors", "need correction"],
+        "grammar": "Countable for the changes (make corrections TO a text). Uncountable for the process (the correction of errors).",
+        "mistakes": "Say \"make corrections\", not \"do corrections\". Do not confuse it with \"correctness\", which is the quality of being right.",
+        "cefr": "B1",
+        "freq": "medium",
+        "memory": "Correction fluid (the white liquid for hiding errors) makes a CORRECTION on paper.",
+        "formation": "correct (verb) + -ion → correction (noun).",
+        "affixes": ["-ion"],
+        "forms": ["corrections"]
+      },
+      {
+        "word": "incorrect",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not right or true; containing mistakes.",
+        "bn": "ভুল; অশুদ্ধ; বেঠিক",
+        "ipa": "/ˌɪnkəˈrɛkt/",
+        "say": "in-kuh-REKT",
+        "ex": {
+          "everyday": "You entered an incorrect password.",
+          "professional": "The invoice shows an incorrect amount.",
+          "speaking": "I once gave a tourist incorrect directions by mistake, and I still feel bad about it.",
+          "writing": "It is incorrect to assume that all young people are skilled with technology."
+        },
+        "syn": ["wrong", "inaccurate", "mistaken", "false"],
+        "ant": ["correct", "right"],
+        "col": ["incorrect information", "incorrect answer", "incorrect password", "incorrect assumption", "factually incorrect", "it is incorrect to"],
+        "grammar": "Adjective. Before a noun or after be. More formal than \"wrong\", and used for facts, answers and data.",
+        "mistakes": "The negative is \"incorrect\", not \"uncorrect\". Do not use it for moral ideas: \"It is incorrect to steal\" is odd — say \"It is wrong to steal\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Every phone shows it: \"INCORRECT password. Try again.\"",
+        "formation": "in- (not) + correct → incorrect.",
+        "affixes": ["in-"],
+        "forms": []
+      },
+      {
+        "word": "incorrectly",
+        "pos": "adverb",
+        "role": "negative",
+        "def": "In a way that is not right or true.",
+        "bn": "ভুলভাবে; অশুদ্ধভাবে",
+        "ipa": "/ˌɪnkəˈrɛktli/",
+        "say": "in-kuh-REKT-lee",
+        "ex": {
+          "everyday": "My name was spelled incorrectly on the ticket.",
+          "professional": "The order was incorrectly entered into the system.",
+          "speaking": "For years I pronounced the word \"comfortable\" incorrectly.",
+          "writing": "Statistics are often incorrectly used to support weak arguments."
+        },
+        "syn": ["wrongly", "inaccurately", "mistakenly"],
+        "ant": ["correctly"],
+        "col": ["spelled incorrectly", "answer incorrectly", "incorrectly assume", "incorrectly labeled", "used incorrectly"],
+        "grammar": "Adverb of manner. After the verb (spelled incorrectly) or before a participle (incorrectly labeled).",
+        "mistakes": "Do not say \"He wrote it incorrect\". Use the adverb: \"He wrote it incorrectly\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "in + correct + ly: three blocks. The formal partner of \"wrongly\".",
+        "formation": "incorrect (adjective) + -ly → incorrectly (adverb).",
+        "affixes": ["in-", "-ly"],
+        "forms": []
+      }
+    ]
+  }
+]

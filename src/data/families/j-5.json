@@ -1,0 +1,647 @@
+[
+  {
+    "id": "poor",
+    "base": "poor",
+    "lists": ["oxford3000", "ielts", "essential", "everyday"],
+    "topics": ["society", "economy", "urbanization"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Poor describes a person with very little money, or something of low quality. Poverty is the state of being poor. Poorly describes something done badly. Impoverished is a formal adjective for people or places that have become very poor.",
+    "root": { "form": "pauper", "origin": "Latin", "meaning": "poor, having little" },
+    "usage": {
+      "basic": "Millions of people in the world still do not have enough money for food and a home.",
+      "improved": "Millions of people in the world still live in poverty.",
+      "target": "poverty",
+      "why": "\"Live in poverty\" is the standard academic phrase for not having enough money for basic needs. It is short, exact and respectful.",
+      "avoid": "Calling someone \"poor\" to their face can sound rude; in formal writing \"low-income families\" or \"people living in poverty\" is more respectful. \"Impoverished\" is a writing word — do not say \"I'm impoverished this month\"; say \"I'm short of money\"."
+    },
+    "related": [
+      { "word": "low-income", "note": "A polite, neutral adjective used in reports: low-income families." },
+      { "word": "deprived", "note": "Without the things needed for a good life, such as food, housing and education: a deprived area." },
+      { "word": "needy", "note": "Not having enough money or food; often used about people who receive help." },
+      { "word": "wealthy", "note": "The opposite: having a lot of money. More formal than \"rich\"." }
+    ],
+    "lookalikes": [
+      { "word": "pour", "note": "To make a liquid flow out of a container: pour the tea. Many speakers say it almost the same way as \"poor\"." },
+      { "word": "property", "note": "Things that a person owns, especially land and buildings. Learners often mix up \"poverty\" and \"property\"." }
+    ],
+    "members": [
+      {
+        "word": "poor",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Having very little money; also low in quality or not good at something.",
+        "bn": "গরিব, দরিদ্র; নিম্নমানের",
+        "ipa": "/pʊr/",
+        "say": "POOR",
+        "ex": {
+          "everyday": "He came from a poor family, but he studied hard and became a doctor.",
+          "professional": "The product was returned because of its poor quality.",
+          "speaking": "My English was quite poor when I started, but it has improved a lot.",
+          "writing": "The gap between rich and poor countries has grown wider in recent decades."
+        },
+        "syn": ["needy", "low-income", "bad"],
+        "ant": ["rich", "wealthy", "good"],
+        "col": ["poor family", "poor countries", "the poor", "poor quality", "poor health", "poor performance", "rich and poor"],
+        "grammar": "Adjective. \"The poor\" means poor people in general and takes a plural verb: The poor need help. Patterns: poor AT a skill (poor at math); poor IN something (soil poor in minerals).",
+        "mistakes": "Do not say \"the poors\" or \"a poor\" — say \"the poor\" or \"a poor person\". Do not say \"poor in English\" for a skill — say \"poor at English\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "One word, two uses: a poor man (no money) and poor work (no quality).",
+        "formation": "A short base adjective from Old French povre, originally Latin pauper. The noun poverty keeps the older v.",
+        "affixes": [],
+        "forms": ["poorer", "poorest"]
+      },
+      {
+        "word": "poverty",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The state of being poor and not having enough money for basic needs.",
+        "bn": "দারিদ্র্য",
+        "ipa": "/ˈpɑːvərti/",
+        "say": "PAH-vur-tee",
+        "ex": {
+          "everyday": "Her parents grew up in poverty and wanted a better life for her.",
+          "professional": "The organization runs training programs to help families escape poverty.",
+          "speaking": "I think education is the best way to reduce poverty in my country.",
+          "writing": "Despite rapid economic growth, millions of people still live below the poverty line."
+        },
+        "syn": ["hardship", "need", "deprivation"],
+        "ant": ["wealth", "prosperity"],
+        "col": ["live in poverty", "extreme poverty", "reduce poverty", "poverty line", "escape poverty", "poverty rate", "fight against poverty"],
+        "grammar": "Uncountable noun: no \"a\" and no plural. Common patterns: live IN poverty; lift people OUT OF poverty; below the poverty line.",
+        "mistakes": "Do not say \"poorness\" for lack of money — the noun is \"poverty\". Do not say \"live in a poverty\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "POVerty and POOR share p-o. The v comes from the old French word povre.",
+        "formation": "poor → pover- + -ty (noun ending). The spelling goes back to Old French poverte.",
+        "affixes": ["-ty"],
+        "forms": []
+      },
+      {
+        "word": "poorly",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that is not good enough; badly.",
+        "bn": "খারাপভাবে, দুর্বলভাবে",
+        "ipa": "/ˈpʊrli/",
+        "say": "POOR-lee",
+        "ex": {
+          "everyday": "I slept poorly last night because of the noise outside.",
+          "professional": "The project failed because it was poorly planned from the start.",
+          "speaking": "I did poorly in my first speaking test, so I started practicing every day.",
+          "writing": "Poorly paid workers often have to take a second job to support their families."
+        },
+        "syn": ["badly", "inadequately", "weakly"],
+        "ant": ["well"],
+        "col": ["poorly paid", "poorly designed", "poorly educated", "poorly managed", "perform poorly", "do poorly"],
+        "grammar": "Adverb. After a verb (perform poorly) or before a past participle (poorly paid, poorly lit).",
+        "mistakes": "\"Poorly\" means \"badly\", not \"without money\". \"They live poorly\" is unusual — say \"They live in poverty\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Poorly = badly. The opposite of \"poorly paid\" is \"well paid\".",
+        "formation": "poor (adjective) + -ly → poorly (adverb).",
+        "affixes": ["-ly"],
+        "forms": []
+      },
+      {
+        "word": "impoverished",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Very poor; also made worse in quality (a formal word).",
+        "bn": "দারিদ্র্যপীড়িত, নিঃস্ব",
+        "ipa": "/ɪmˈpɑːvərɪʃt/",
+        "say": "im-PAH-vur-isht",
+        "ex": {
+          "everyday": "The film tells the story of a boy from an impoverished village.",
+          "professional": "The fund provides small loans to women in impoverished communities.",
+          "speaking": "I once volunteered in an impoverished area, and it changed the way I see my own life.",
+          "writing": "Children in impoverished regions often leave school early in order to work."
+        },
+        "syn": ["poor", "deprived", "destitute"],
+        "ant": ["wealthy", "prosperous", "rich"],
+        "col": ["impoverished families", "impoverished areas", "impoverished communities", "impoverished country", "impoverished regions"],
+        "grammar": "Formal adjective, mostly before a noun: impoverished families. It comes from the verb \"impoverish\" (to make poor).",
+        "mistakes": "Do not use it in casual talk about yourself: say \"I'm short of money\", not \"I'm impoverished\". Here im- does not mean \"not\"; it means \"into\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "im-POVER-ished: \"pover\" as in poverty — pushed INTO poverty.",
+        "formation": "im- (into) + pover- (poor) + -ish → impoverish (verb, to make poor) + -ed → impoverished (adjective).",
+        "affixes": ["im-", "-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "discriminate",
+    "base": "discriminate",
+    "lists": ["awl", "ielts", "oxford5000"],
+    "topics": ["society", "employment", "government"],
+    "level": "C1",
+    "priority": 2,
+    "relation": "Discriminate is the action of treating a group unfairly. Discrimination is that unfair treatment. Discriminatory describes a law, rule or practice that treats people unfairly.",
+    "root": { "form": "discriminare", "origin": "Latin", "meaning": "to divide, to separate" },
+    "usage": {
+      "basic": "Some companies treat older job applicants unfairly because of their age.",
+      "improved": "Some companies discriminate against older job applicants.",
+      "target": "discriminate",
+      "why": "\"Discriminate against\" already includes the ideas \"unfairly\" and \"because of who they are\". It is the exact legal and academic term.",
+      "avoid": "\"Discriminate\" needs unfair treatment of people because of the group they belong to. If a teacher simply likes one student more, that is \"favoritism\", not discrimination. And never drop \"against\": \"They discriminate women\" is wrong."
+    },
+    "related": [
+      { "word": "prejudice", "note": "An unfair opinion or feeling about a group. Prejudice is in the mind; discrimination is the action." },
+      { "word": "bias", "note": "A tendency to support or oppose one side unfairly." },
+      { "word": "inequality", "note": "An unfair difference between groups in money, rights or chances." },
+      { "word": "distinguish", "note": "To see or show the difference between things. It is the neutral word for the second, formal meaning of \"discriminate\"." }
+    ],
+    "lookalikes": [
+      { "word": "criminal", "note": "A person who commits a crime. \"Discriminate\" contains the letters \"crim\", but it has nothing to do with crime." },
+      { "word": "incriminate", "note": "To make someone seem guilty of a crime." }
+    ],
+    "members": [
+      {
+        "word": "discriminate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To treat a person or group worse than others because of their race, sex, religion, age and so on; also (formal) to see the difference between things.",
+        "bn": "বৈষম্য করা; পার্থক্য করা",
+        "ipa": "/dɪˈskrɪmɪneɪt/",
+        "say": "dih-SKRIM-ih-nayt",
+        "ex": {
+          "everyday": "It is wrong to discriminate against people because of their accent.",
+          "professional": "Our hiring policy does not discriminate on the basis of age or gender.",
+          "speaking": "I've seen some landlords discriminate against single women who want to rent a flat.",
+          "writing": "Employers who discriminate against disabled applicants should face legal penalties."
+        },
+        "syn": ["treat unfairly", "be biased against"],
+        "ant": ["treat equally"],
+        "col": ["discriminate against women", "discriminate on the basis of", "discriminate on the grounds of", "discriminate between", "illegal to discriminate"],
+        "grammar": "No direct object. Patterns: discriminate AGAINST someone (treat unfairly); discriminate BETWEEN A and B (tell them apart). Passive: They are discriminated against.",
+        "mistakes": "Do not say \"discriminate women\" — say \"discriminate against women\". In the passive keep the preposition: \"They were discriminated against\", not \"They were discriminated\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Always glue the two words together: discriminate + AGAINST.",
+        "formation": "From Latin discriminare (to separate). The ending -ate marks the verb.",
+        "affixes": ["dis-", "-ate"],
+        "forms": ["discriminates", "discriminated", "discriminating"]
+      },
+      {
+        "word": "discrimination",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Unfair treatment of a person or group because of who they are.",
+        "bn": "বৈষম্য",
+        "ipa": "/dɪˌskrɪmɪˈneɪʃən/",
+        "say": "dih-skrim-ih-NAY-shun",
+        "ex": {
+          "everyday": "She left the job because of the discrimination she faced there.",
+          "professional": "The company has a strict policy against discrimination in the workplace.",
+          "speaking": "I think gender discrimination is slowly decreasing in my country, but it still exists.",
+          "writing": "Laws against racial discrimination are meaningless unless they are properly enforced."
+        },
+        "syn": ["prejudice", "bias", "unfairness"],
+        "ant": ["equality", "fairness"],
+        "col": ["racial discrimination", "gender discrimination", "age discrimination", "discrimination against", "face discrimination", "fight discrimination"],
+        "grammar": "Uncountable noun. Patterns: discrimination AGAINST a group; discrimination on the grounds OF age, sex or religion.",
+        "mistakes": "Do not say \"a discrimination\" or \"discriminations\". Do not say \"discrimination to women\" — say \"discrimination against women\".",
+        "cefr": "C1",
+        "freq": "high",
+        "memory": "The noun keeps the same partner as the verb: discrimination AGAINST.",
+        "formation": "discriminate (verb) − e + -ion → discrimination (noun).",
+        "affixes": ["dis-", "-ation"],
+        "forms": []
+      },
+      {
+        "word": "discriminatory",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Treating a person or group unfairly compared with others.",
+        "bn": "বৈষম্যমূলক",
+        "ipa": "/dɪˈskrɪmɪnətɔːri/",
+        "say": "dih-SKRIM-ih-nuh-tor-ee",
+        "ex": {
+          "everyday": "Many people felt the new dress rule was discriminatory.",
+          "professional": "The court found that the firm's promotion system was discriminatory.",
+          "speaking": "I think paying women less for the same work is clearly discriminatory.",
+          "writing": "Governments should remove discriminatory laws that prevent women from owning land."
+        },
+        "syn": ["unfair", "biased", "prejudiced"],
+        "ant": ["fair", "equal", "impartial"],
+        "col": ["discriminatory practices", "discriminatory laws", "discriminatory treatment", "discriminatory policies", "discriminatory attitudes"],
+        "grammar": "Formal adjective. Before a noun (discriminatory laws) or after be. It describes rules, actions and systems, not usually people.",
+        "mistakes": "Do not say \"discrimination laws\" when you mean unfair laws — say \"discriminatory laws\". (\"Anti-discrimination laws\" are laws against unfair treatment.)",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "-ory makes an adjective: satisfactory, compulsory, discriminatory.",
+        "formation": "discriminate (verb) − e + -ory → discriminatory (adjective).",
+        "affixes": ["dis-", "-ory"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "free",
+    "base": "free",
+    "lists": ["oxford3000", "ielts", "essential", "everyday"],
+    "topics": ["society", "government", "economy"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Free describes a person who is not controlled or a thing that costs nothing. Freedom is the state or right of being free. Freely describes doing something without being stopped or limited.",
+    "root": { "form": "frēo", "origin": "Old English", "meaning": "not a slave; acting by your own will" },
+    "usage": {
+      "basic": "In a democracy people can say what they think without being afraid.",
+      "improved": "In a democracy people enjoy freedom of speech.",
+      "target": "freedom",
+      "why": "\"Freedom of speech\" is the exact name of this right. Using the fixed phrase makes the sentence shorter and more academic.",
+      "avoid": "Do not use \"freely\" to mean \"at no cost\": \"I got the ticket freely\" is wrong — say \"I got the ticket for free\". And for a country that rules itself, use \"independence\", not \"freedom\": \"Bangladesh gained independence in 1971.\""
+    },
+    "related": [
+      { "word": "liberty", "note": "A formal word for freedom, especially freedom from government control." },
+      { "word": "independence", "note": "Freedom of a country from rule by another country, or of a person from help by others. In Bengali both this word and \"freedom\" are often translated the same way, so take care." },
+      { "word": "release", "note": "To let a person or animal go free: release a prisoner." },
+      { "word": "complimentary", "note": "A formal business word for \"given free\": complimentary breakfast." }
+    ],
+    "lookalikes": [
+      { "word": "freeze", "note": "To become ice or very cold. Past form \"froze\"." },
+      { "word": "flee", "note": "To run away from danger. Past form \"fled\"." },
+      { "word": "fee", "note": "Money you pay for a service. Almost the opposite of \"free\"!" }
+    ],
+    "members": [
+      {
+        "word": "free",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Able to do what you want without being controlled or stopped; also costing nothing, or not busy.",
+        "bn": "স্বাধীন, মুক্ত; বিনামূল্যের; অবসর",
+        "ipa": "/friː/",
+        "say": "FREE",
+        "ex": {
+          "everyday": "Are you free on Friday evening?",
+          "professional": "Delivery is free for orders over fifty dollars.",
+          "speaking": "In my free time, I usually read novels or go cycling.",
+          "writing": "A free press is essential for holding governments responsible for their actions."
+        },
+        "syn": ["independent", "unrestricted", "available"],
+        "ant": ["busy", "restricted", "captive"],
+        "col": ["free time", "free speech", "free of charge", "free trade", "feel free to", "a free country", "set free"],
+        "grammar": "Adjective. Patterns: free TO do something; free FROM or OF something bad (free from pollution). \"Free\" is also a verb (free the prisoners) and an adverb meaning \"at no cost\" (Children travel free).",
+        "mistakes": "Do not say \"free from cost\" — say \"free of charge\". Do not say \"Are you free at tomorrow?\" — say \"Are you free tomorrow?\"",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "A free bird has no cage; a free ticket has no price; a free evening has no work.",
+        "formation": "A short Old English base word. No prefix or suffix.",
+        "affixes": [],
+        "forms": ["freer", "freest"]
+      },
+      {
+        "word": "freedom",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The right or the state of being able to do, say or think what you want without being controlled.",
+        "bn": "স্বাধীনতা, মুক্তি",
+        "ipa": "/ˈfriːdəm/",
+        "say": "FREE-dum",
+        "ex": {
+          "everyday": "My parents gave me a lot of freedom when I was a teenager.",
+          "professional": "The new role gives her the freedom to choose her own projects.",
+          "speaking": "What I like most about living alone is the freedom to plan my own day.",
+          "writing": "Freedom of expression should be protected, but it should not be used to spread hatred."
+        },
+        "syn": ["liberty", "independence"],
+        "ant": ["captivity", "restriction", "slavery"],
+        "col": ["freedom of speech", "freedom of choice", "freedom of the press", "freedom of expression", "personal freedom", "fight for freedom"],
+        "grammar": "Uncountable or countable (basic freedoms). Patterns: freedom OF + noun (freedom of speech); freedom TO do something; freedom FROM something bad (freedom from fear).",
+        "mistakes": "Do not say \"freedom for speech\" — say \"freedom of speech\". For a country that rules itself, the usual word is \"independence\", not \"freedom\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "-dom is a state: kingdom, boredom, freedom = the state of being free.",
+        "formation": "free (adjective) + -dom → freedom (noun).",
+        "affixes": ["-dom"],
+        "forms": ["freedoms"]
+      },
+      {
+        "word": "freely",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "Without anyone stopping or limiting you; also in an open and honest way.",
+        "bn": "অবাধে, স্বাধীনভাবে; খোলাখুলি",
+        "ipa": "/ˈfriːli/",
+        "say": "FREE-lee",
+        "ex": {
+          "everyday": "The children can play freely in the garden because it has a fence.",
+          "professional": "The report is freely available on our website.",
+          "speaking": "I can speak freely with my best friend about any problem.",
+          "writing": "In a healthy democracy, citizens must be able to express their opinions freely."
+        },
+        "syn": ["openly", "without restriction"],
+        "ant": ["secretly", "under control"],
+        "col": ["speak freely", "move freely", "freely available", "travel freely", "freely admit", "express freely"],
+        "grammar": "Adverb of manner. After a verb (speak freely) or before an adjective (freely available).",
+        "mistakes": "\"Freely\" does not mean \"without paying\". Say \"Students can enter free\" or \"for free\", not \"enter freely\" (that means nobody stops them).",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Freely = without limits. For free = without money. Two different ideas.",
+        "formation": "free (adjective) + -ly → freely (adverb).",
+        "affixes": ["-ly"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "elect",
+    "base": "elect",
+    "lists": ["ielts", "oxford3000"],
+    "topics": ["government", "society"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Elect is the action of choosing someone by voting. An election is the event where people vote. Electoral describes things connected with elections. The electorate is all the people who have the right to vote.",
+    "root": { "form": "e + legere", "origin": "Latin", "meaning": "out + to choose — to pick out" },
+    "usage": {
+      "basic": "Every five years the people vote to choose a new government.",
+      "improved": "Every five years the people elect a new government.",
+      "target": "elect",
+      "why": "\"Elect\" means \"choose by voting\" in a single word, so \"vote to choose\" is no longer needed.",
+      "avoid": "\"Elect\" is only for choosing by voting. A manager who picks a new employee \"selects\" or \"appoints\" them. And do not say \"I elected the blue shirt\" — say \"I chose the blue shirt\"."
+    },
+    "related": [
+      { "word": "vote", "note": "To show your choice in an election. Each person votes; all the voters together elect the winner." },
+      { "word": "appoint", "note": "To choose someone for a job by decision of a boss or committee, without a public vote." },
+      { "word": "candidate", "note": "A person who is trying to be elected." },
+      { "word": "democracy", "note": "A system in which people elect their government." }
+    ],
+    "lookalikes": [
+      { "word": "select", "note": "To choose carefully from a group. No voting is needed: select a team, select a color." },
+      { "word": "electric", "note": "Using or producing electricity. It starts with elect- but is not related to voting." },
+      { "word": "erect", "note": "To build something or put it upright." }
+    ],
+    "members": [
+      {
+        "word": "elect",
+        "pos": "verb",
+        "role": "base",
+        "def": "To choose a person for an official position by voting.",
+        "bn": "ভোট দিয়ে নির্বাচিত করা",
+        "ipa": "/ɪˈlekt/",
+        "say": "ih-LEKT",
+        "ex": {
+          "everyday": "Our class elected Rina as its representative.",
+          "professional": "The board will elect a new chairperson at the annual meeting.",
+          "speaking": "In my country, we elect members of parliament every five years.",
+          "writing": "Leaders who are elected by the people are more likely to respect public opinion."
+        },
+        "syn": ["vote for", "choose", "vote in"],
+        "ant": ["vote out", "defeat"],
+        "col": ["elect a president", "elect a leader", "be elected to parliament", "elect a new government", "democratically elected", "newly elected"],
+        "grammar": "Transitive verb, often passive. Patterns: elect someone (as) president; be elected TO parliament. Formal: elect TO do something = choose to do it.",
+        "mistakes": "Do not say \"He elected as mayor\" — say \"He was elected mayor\". Do not use \"elect\" when there is no voting; use \"choose\" or \"select\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "sELECT = choose; ELECT = choose by voting. Drop the s and add ballots.",
+        "formation": "From Latin electus: e- (out) + legere (to choose).",
+        "affixes": [],
+        "forms": ["elects", "elected", "electing"]
+      },
+      {
+        "word": "election",
+        "pos": "noun",
+        "role": "derived",
+        "def": "An event in which people vote to choose a person or group for an official position.",
+        "bn": "নির্বাচন",
+        "ipa": "/ɪˈlekʃən/",
+        "say": "ih-LEK-shun",
+        "ex": {
+          "everyday": "Everyone at the tea stall is talking about the election.",
+          "professional": "Markets usually stay quiet in the week before a general election.",
+          "speaking": "I voted for the first time in the last election, and I felt quite proud.",
+          "writing": "Free and fair elections are the foundation of any democratic society."
+        },
+        "syn": ["vote", "poll", "ballot"],
+        "ant": [],
+        "col": ["general election", "hold an election", "win an election", "election campaign", "election results", "free and fair elections", "run for election"],
+        "grammar": "Countable noun. Verbs: hold / win / lose an election. Prepositions: IN an election; the election OF a new leader.",
+        "mistakes": "Do not say \"make an election\" or \"do an election\" — say \"hold an election\". Do not confuse it with \"selection\" (choosing without a vote).",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Verb + -ion = the event: elect → election, like collect → collection.",
+        "formation": "elect (verb) + -ion → election (noun).",
+        "affixes": ["-ion"],
+        "forms": ["elections"]
+      },
+      {
+        "word": "electoral",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with elections.",
+        "bn": "নির্বাচনী",
+        "ipa": "/ɪˈlektərəl/",
+        "say": "ih-LEK-tur-ul",
+        "ex": {
+          "everyday": "The news explained how the country's electoral system works.",
+          "professional": "Observers from several countries reported on the electoral process.",
+          "speaking": "I think our electoral system needs to be more open so that people trust the results.",
+          "writing": "Electoral reform is often necessary to make sure that every vote has equal weight."
+        },
+        "syn": ["voting", "election"],
+        "ant": [],
+        "col": ["electoral system", "electoral reform", "electoral process", "electoral fraud", "electoral commission", "electoral college"],
+        "grammar": "Adjective used only before a noun: electoral system. You cannot say \"The system is electoral\".",
+        "mistakes": "Do not confuse it with \"electrical\" (connected with electricity). The stress is on LEK: ih-LEK-tur-ul.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "ElectORAL has no \"ic\": it belongs to elections, not electricity.",
+        "formation": "elector (a person who votes) + -al → electoral (adjective).",
+        "affixes": ["-al"],
+        "forms": []
+      },
+      {
+        "word": "electorate",
+        "pos": "noun",
+        "role": "derived",
+        "def": "All the people in a country or area who have the right to vote.",
+        "bn": "ভোটারমণ্ডলী, নির্বাচকমণ্ডলী",
+        "ipa": "/ɪˈlektərət/",
+        "say": "ih-LEK-tur-ut",
+        "ex": {
+          "everyday": "Only half of the electorate bothered to vote this time.",
+          "professional": "Analysts say the party has lost touch with the younger part of the electorate.",
+          "speaking": "I think the electorate in my country is becoming younger and more educated.",
+          "writing": "Politicians should give the electorate honest information rather than empty promises."
+        },
+        "syn": ["voters", "the voting public"],
+        "ant": [],
+        "col": ["the electorate", "appeal to the electorate", "persuade the electorate", "a divided electorate", "members of the electorate"],
+        "grammar": "Group noun, normally with \"the\". In American English it takes a singular verb: The electorate is divided.",
+        "mistakes": "The electorate is the whole group, not one person. One person is \"a voter\", not \"an electorate\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "Elect + or + ate: all the electors (voters) counted together as one body.",
+        "formation": "elector (a voter) + -ate (a group or office) → electorate.",
+        "affixes": ["-ate"],
+        "forms": ["electorates"]
+      }
+    ]
+  },
+  {
+    "id": "authority",
+    "base": "authority",
+    "lists": ["awl", "ielts", "oxford3000", "business", "leadership"],
+    "topics": ["government", "society", "crime"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Authority is the power to give orders and make decisions, or the official body that has this power. Authorize is the action of giving official permission. Authorization is that permission. Unauthorized describes something done without permission. Authoritative describes a source you can trust, or a person who sounds confident and in control.",
+    "root": { "form": "auctoritas, from auctor", "origin": "Latin", "meaning": "influence, power to decide; auctor = the one who starts or creates something" },
+    "usage": {
+      "basic": "Only the manager can give official permission for payments over $5,000.",
+      "improved": "Only the manager can authorize payments over $5,000.",
+      "target": "authorize",
+      "why": "\"Authorize\" means \"give official permission\" in one word. It also shows that the permission comes from a person with the power to give it.",
+      "avoid": "\"Authorize\" is official language for organizations. At home, parents \"let\" or \"allow\" children to do things — \"My mother authorized me to go out\" sounds like a joke. And for the police or government officials say \"the authorities\" (plural), not \"the authority\"."
+    },
+    "related": [
+      { "word": "power", "note": "The ability to control people or events. Authority is power that is official and accepted." },
+      { "word": "permission", "note": "The act of allowing someone to do something. General and everyday; \"authorization\" is official." },
+      { "word": "approve", "note": "To agree officially to a plan or request." },
+      { "word": "expert", "note": "A person with special knowledge. \"An authority on\" a subject is a leading expert." }
+    ],
+    "lookalikes": [
+      { "word": "authoritarian", "note": "Demanding complete obedience and allowing little freedom: an authoritarian government. It is negative — do not confuse it with \"authoritative\", which is positive." },
+      { "word": "author", "note": "A person who writes books. It comes from the same Latin word, but in modern English it is a separate word about writing." },
+      { "word": "authentic", "note": "Real and genuine, not a copy." }
+    ],
+    "members": [
+      {
+        "word": "authority",
+        "pos": "noun",
+        "role": "base",
+        "def": "The power to give orders and make decisions; also an official organization that has this power, or a person with expert knowledge.",
+        "bn": "কর্তৃত্ব, ক্ষমতা; কর্তৃপক্ষ",
+        "ipa": "/əˈθɔːrəti/",
+        "say": "uh-THOR-uh-tee",
+        "ex": {
+          "everyday": "We reported the broken streetlight to the local authorities.",
+          "professional": "Only the finance director has the authority to sign contracts of this size.",
+          "speaking": "As a child, I was taught to respect people in authority, such as teachers.",
+          "writing": "Local authorities should invest more money in public transportation to reduce traffic."
+        },
+        "syn": ["power", "control", "command"],
+        "ant": [],
+        "col": ["the local authorities", "have the authority to", "people in authority", "health authorities", "challenge authority", "an authority on"],
+        "grammar": "Uncountable when it means power: have authority OVER someone; the authority TO do something. Plural \"the authorities\" = officials or the police. Countable: an authority ON a subject = an expert.",
+        "mistakes": "Do not say \"The authority arrested him\" — say \"The authorities arrested him\". Do not say \"authority of signing\" — say \"authority to sign\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "An AUTHOR has power over the story; a person with AUTHORity has power over decisions.",
+        "formation": "author (old meaning: the one who starts something) + -ity → authority (noun).",
+        "affixes": ["-ity"],
+        "forms": ["authorities"]
+      },
+      {
+        "word": "authorize",
+        "alt": ["authorise"],
+        "pos": "verb",
+        "role": "derived",
+        "def": "To give official permission for something, or to give someone the official power to do something.",
+        "bn": "অনুমোদন দেওয়া, ক্ষমতা দেওয়া",
+        "ipa": "/ˈɔːθəraɪz/",
+        "say": "AW-thuh-ryze",
+        "ex": {
+          "everyday": "I never authorized that payment from my card.",
+          "professional": "Only senior managers are authorized to approve overtime.",
+          "speaking": "At my workplace, my supervisor has to authorize any leave of more than three days.",
+          "writing": "Police should not be authorized to search a home without the permission of a court."
+        },
+        "syn": ["approve", "permit", "allow"],
+        "ant": ["forbid", "ban", "prohibit"],
+        "col": ["authorize a payment", "authorize the use of", "be authorized to", "authorize access", "authorize a transaction", "officially authorize"],
+        "grammar": "Transitive verb. Patterns: authorize something (authorize a payment); authorize someone TO do something. Very common in the passive: be authorized to.",
+        "mistakes": "Do not say \"authorize him doing it\" — say \"authorize him to do it\". The stress is on the first syllable: AW-thuh-ryze. British spelling is \"authorise\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "-ize = give: authorize = give someone the authority.",
+        "formation": "author- (as in authority) + -ize → authorize (verb).",
+        "affixes": ["-ize"],
+        "forms": ["authorizes", "authorized", "authorizing"]
+      },
+      {
+        "word": "authoritative",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Able to be trusted because it comes from an expert or official source; also showing the confidence of a person who expects to be obeyed.",
+        "bn": "প্রামাণিক, নির্ভরযোগ্য; কর্তৃত্বপূর্ণ",
+        "ipa": "/əˈθɔːrəteɪtɪv/",
+        "say": "uh-THOR-uh-tay-tiv",
+        "ex": {
+          "everyday": "The coach spoke in a calm, authoritative voice, and the players listened.",
+          "professional": "Please use authoritative sources, such as government statistics, in the report.",
+          "speaking": "When I research a topic, I look for authoritative websites instead of random blogs.",
+          "writing": "Students must learn to tell the difference between authoritative information and online rumors."
+        },
+        "syn": ["reliable", "trustworthy", "commanding"],
+        "ant": ["unreliable", "weak"],
+        "col": ["authoritative source", "authoritative voice", "authoritative guide", "authoritative report", "authoritative tone", "authoritative information"],
+        "grammar": "Adjective. Before a noun (an authoritative source) or after be / sound. Comparative: more authoritative.",
+        "mistakes": "Do not confuse it with \"authoritarian\". An authoritative teacher is respected and trusted; an authoritarian teacher is too strict and allows no questions.",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "AuthoritaTIVE is posiTIVE; authoritARIAN is harsh.",
+        "formation": "authority (noun) − y + -ative → authoritative (adjective).",
+        "affixes": ["-ative"],
+        "forms": []
+      },
+      {
+        "word": "unauthorized",
+        "alt": ["unauthorised"],
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Done without official permission.",
+        "bn": "অননুমোদিত",
+        "ipa": "/ʌnˈɔːθəraɪzd/",
+        "say": "un-AW-thuh-ryzd",
+        "ex": {
+          "everyday": "The sign on the gate says \"No unauthorized vehicles\".",
+          "professional": "The system blocks unauthorized access to customer accounts.",
+          "speaking": "I once found an unauthorized payment on my bank statement and reported it at once.",
+          "writing": "Companies must protect personal data from unauthorized use by third parties."
+        },
+        "syn": ["unofficial", "unapproved", "illegal"],
+        "ant": ["authorized", "official", "approved"],
+        "col": ["unauthorized access", "unauthorized use", "unauthorized person", "unauthorized copying", "unauthorized entry", "unauthorized absence"],
+        "grammar": "Adjective, mostly before a noun: unauthorized access. The positive form \"authorized\" is also used as an adjective: authorized personnel only.",
+        "mistakes": "Do not say \"non-authorized\" or \"inauthorized\". The usual form is \"unauthorized\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "You see it on doors and websites: \"Unauthorized access is prohibited\" = no permission, no entry.",
+        "formation": "un- (not) + authorize (verb) + -d → unauthorized (adjective).",
+        "affixes": ["un-", "-ize", "-ed"],
+        "forms": []
+      },
+      {
+        "word": "authorization",
+        "alt": ["authorisation"],
+        "pos": "noun",
+        "role": "derived",
+        "def": "Official permission to do something, or the document that gives this permission.",
+        "bn": "অনুমোদন, আনুষ্ঠানিক অনুমতি",
+        "ipa": "/ˌɔːθərəˈzeɪʃən/",
+        "say": "aw-thur-uh-ZAY-shun",
+        "ex": {
+          "everyday": "You need written authorization from a parent to join the school trip.",
+          "professional": "No equipment may leave the building without prior authorization.",
+          "speaking": "At my office, we need authorization from the manager before buying anything.",
+          "writing": "Collecting people's personal data without their authorization is a serious violation of privacy."
+        },
+        "syn": ["permission", "approval", "consent"],
+        "ant": ["ban", "refusal"],
+        "col": ["prior authorization", "written authorization", "without authorization", "require authorization", "obtain authorization", "authorization from"],
+        "grammar": "Uncountable or countable. Patterns: authorization FROM someone; authorization FOR something; authorization TO do something.",
+        "mistakes": "Do not say \"take authorization\" — say \"get\" or \"obtain authorization\". In everyday situations the simpler word \"permission\" is better.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Authorize → authorization: the action becomes the paper or the \"yes\" you receive.",
+        "formation": "authorize (verb) − e + -ation → authorization (noun).",
+        "affixes": ["-ize", "-ation"],
+        "forms": ["authorizations"]
+      }
+    ]
+  }
+]

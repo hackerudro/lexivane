@@ -1,0 +1,157 @@
+{
+  "batch": "05",
+  "reviewed": [
+    "record", "accuse", "defend", "law", "penalty", "prison", "prosecute", "rob",
+    "corrupt", "bribe", "fraud", "terror", "murder", "smuggle", "reform", "diplomat",
+    "parliament", "president", "minister", "represent", "rule", "protest", "ally",
+    "love", "hate", "fear", "worry", "shame"
+  ],
+  "patches": [
+    {
+      "family": "record",
+      "field": "lookalike:recode",
+      "old": "To code something again. One letter different, unrelated meaning.",
+      "new": "To code something again. Almost the same letters, unrelated meaning.",
+      "category": "other",
+      "reason": "Record and recode differ in their last two letters (-rd / -de), not in one letter."
+    },
+    {
+      "family": "accuse",
+      "field": "lookalike:abuse",
+      "old": "Cruel or wrong treatment. It rhymes with the verb accuse but is not related.",
+      "new": "Cruel or wrong treatment. The verb abuse (uh-BYOOZ) rhymes with accuse, but the noun ends in an s sound (uh-BYOOS). The words are not related.",
+      "category": "pronunciation",
+      "reason": "The note defines the noun abuse, which ends in /s/ and does not rhyme with accuse (/z/); only the verb rhymes."
+    },
+    {
+      "family": "ally",
+      "word": "alliance",
+      "pos": "noun",
+      "field": "mistakes",
+      "old": "Say \"form an alliance\" or \"enter into an alliance\", not \"do an alliance\" or \"make an alliance\". Spelling: double l and -ance, not \"aliance\" or \"allience\".",
+      "new": "Say \"form an alliance\" or \"enter into an alliance\", not \"do an alliance\". Spelling: double l and -ance, not \"aliance\" or \"allience\".",
+      "category": "collocation",
+      "reason": "\"Make an alliance\" is a standard, accepted collocation, so it must not be listed as a mistake."
+    },
+    {
+      "family": "ally",
+      "word": "allied",
+      "pos": "adjective",
+      "field": "ex.everyday",
+      "old": "The museum has photos of allied soldiers arriving in the city in 1945.",
+      "new": "The museum has photos of Allied soldiers arriving in the city in 1945.",
+      "category": "spelling",
+      "reason": "For the World War forces the word takes a capital A, as this entry's own grammar note says."
+    }
+  ],
+  "flags": [
+    {
+      "family": "reform",
+      "word": "reformer",
+      "pos": "noun",
+      "field": "ex.speaking",
+      "category": "example",
+      "issue": "The example names a real person (Begum Rokeya). The fact is accurate and culturally apt, but it conflicts with the 'no named real people in examples' rule. If the rule applies to existing data, replace with something like: \"I admire the social reformers who fought for girls' education in Bengal a century ago.\""
+    },
+    {
+      "family": "love",
+      "word": "beloved",
+      "pos": "adjective",
+      "field": "ex.speaking",
+      "category": "example",
+      "issue": "The example names a real person (Rabindranath Tagore). Accurate, but it conflicts with the 'no named real people in examples' rule. Possible replacement: \"Our national poet is beloved by people of every age, and almost everyone knows his songs.\""
+    },
+    {
+      "family": "prosecute",
+      "word": "prosecution",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "grammar",
+      "issue": "The note tells learners not to say \"a prosecution lawyer\", but \"prosecution lawyer\" is normal English (especially British). I would drop that last sentence or reword it to: 'One lawyer for the prosecution is \"a prosecutor\" or \"a prosecution lawyer\".'"
+    },
+    {
+      "family": "protest",
+      "word": "protest",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "collocation",
+      "issue": "\"Make a protest\" is listed as wrong, but it is an accepted collocation for a formal objection (make / lodge / register a protest). I would keep only \"do a protest\" as the mistake."
+    },
+    {
+      "family": "fraud",
+      "word": "fraudulent",
+      "pos": "adjective",
+      "field": "mistakes",
+      "category": "pronunciation",
+      "issue": "The note says a 'hard d' pronunciation is wrong, but British English accepts /ˈfrɔːdjʊlənt/ (d + y) beside /ˈfrɔːdʒələnt/. I would soften it to 'The d is usually pronounced like j' and keep only the spelling warning."
+    },
+    {
+      "family": "fear",
+      "word": "fearless",
+      "pos": "adjective",
+      "field": "mistakes",
+      "category": "other",
+      "issue": "The claim 'there is no word \"unfearful\"' is too strong: unfearful is rare but is recorded in large dictionaries. Safer wording: 'The opposite of fearful is fearless, not \"unfearful\".'"
+    },
+    {
+      "family": "shame",
+      "field": "lookalike:sham",
+      "category": "etymology",
+      "issue": "\"Not connected to shame\" is stated as a fact, but the origin of sham is uncertain and some dictionaries suggest it may be a dialect form of shame. Safer wording: 'A different word with a different meaning.'"
+    },
+    {
+      "family": "accuse",
+      "word": "accused",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "grammar",
+      "issue": "The note says never to say \"an accused\", but legal English does use \"an accused\" / \"an accused person\". Minor; I would soften to 'In everyday English say \"the accused\" or \"the defendant\"'."
+    },
+    {
+      "family": "record",
+      "word": "record",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "collocation",
+      "issue": "The note presents \"cut a record\" as wrong. It is wrong for beating a best result, but it is a real idiom meaning to make a music recording, so the bare prohibition may mislead. Consider 'not \"cross a record\"' or simply removing the contrast."
+    },
+    {
+      "family": "law",
+      "field": "usage.avoid",
+      "category": "other",
+      "issue": "The note says law is never used for games, but the official rules of cricket and football are called \"the Laws of Cricket\" / \"the Laws of the Game\". A learner who follows cricket may notice the contradiction; consider dropping 'a game' from the list."
+    },
+    {
+      "family": "hate",
+      "word": "hateful",
+      "pos": "adjective",
+      "field": "level",
+      "category": "other",
+      "issue": "The level value is missing (shown as \"-\"). It needs an editorial level (probably B2/C1); not patched because levels are out of scope."
+    },
+    {
+      "family": "fear",
+      "word": "fearful",
+      "pos": "adjective",
+      "field": "level",
+      "category": "other",
+      "issue": "The level value is missing (shown as \"-\"). It needs an editorial level (probably B2/C1)."
+    },
+    {
+      "family": "fear",
+      "word": "fearless",
+      "pos": "adjective",
+      "field": "level",
+      "category": "other",
+      "issue": "The level value is missing (shown as \"-\"). It needs an editorial level (probably B2/C1)."
+    },
+    {
+      "family": "shame",
+      "word": "shameless",
+      "pos": "adjective",
+      "field": "level",
+      "category": "other",
+      "issue": "The level value is missing (shown as \"-\"). It needs an editorial level (probably C1)."
+    }
+  ]
+}

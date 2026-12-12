@@ -1,0 +1,1232 @@
+[
+ {
+  "id": "rail",
+  "base": "rail",
+  "lists": [
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "transportation",
+   "urbanization"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A rail is one of the long steel bars that trains run on, and \"rail\" also means trains as a way of traveling or carrying goods. A railway is the track, or the whole system of tracks, trains and stations; it is the usual word in British English and in South Asia. Railroad is the American word for the same thing. To derail is to come off the rails, or to make a plan or process go off course and fail.",
+  "root": {
+   "form": "regula",
+   "origin": "Latin",
+   "meaning": "a straight stick or bar. It became \"reille\" (an iron bar) in Old French and then \"rail\" in English; the same Latin word also gave us \"rule\"."
+  },
+  "usage": {
+   "basic": "One careless comment could spoil the whole agreement and stop it from moving forward.",
+   "improved": "One careless comment could derail the whole agreement.",
+   "target": "derail",
+   "why": "Derail gives a clear picture: the agreement was moving along like a train, and something pushed it off the track. It is a common word in news and business English.",
+   "avoid": "\"By rail\" is fairly formal and suits writing about transport and trade. When you chat about your own trip, \"I came by train\" is more natural than \"I came by rail\". Also remember that \"railway\" is British and \"railroad\" is American."
+  },
+  "related": [
+   {
+    "word": "track",
+    "note": "The pair of rails that a train runs on, together with the ground under them. Also used in \"on track\", meaning going as planned."
+   },
+   {
+    "word": "train",
+    "note": "The vehicle that runs on the rails. You travel by train or by rail."
+   },
+   {
+    "word": "subway",
+    "note": "A railway that runs under a city. The British word is underground; many cities call it the metro."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "trail",
+    "note": "A path through the countryside, or a line of marks that something leaves behind. One extra letter, and nothing to do with trains."
+   }
+  ],
+  "members": [
+   {
+    "word": "rail",
+    "pos": "noun",
+    "role": "base",
+    "def": "One of the two long steel bars that a train runs on; also, trains as a way of traveling or moving goods.",
+    "bn": "রেল; রেললাইনের পাত; রেলপথ",
+    "ipa": "/reɪl/",
+    "say": "RAYL",
+    "ex": {
+     "everyday": "Weeds were growing between the rails of the old line behind our house.",
+     "professional": "The company sends most of its heavy goods by rail to save fuel costs.",
+     "speaking": "I prefer to travel by rail when I can, because I can read or sleep on the way.",
+     "writing": "Investment in rail can reduce both traffic on the roads and pollution in the air."
+    },
+    "senses": [
+     {
+      "id": "rail|noun#2",
+      "def": "A bar fixed to a wall or to posts, for holding on to or for hanging things on.",
+      "bn": "রেলিং; দণ্ড",
+      "ex": "Hold the rail when you go down the stairs."
+     }
+    ],
+    "syn": [
+     "track",
+     "railway"
+    ],
+    "ant": [],
+    "col": [
+     "by rail",
+     "rail travel",
+     "a rail network",
+     "rail services",
+     "a rail link",
+     "go off the rails"
+    ],
+    "grammar": "Countable for the bar (the rails). Uncountable, with no article, for the transport system: travel by rail. Before another noun it works like an adjective: rail network, rail strike, rail passengers. \"Go off the rails\" (informal) means to start behaving badly or to go wrong.",
+    "mistakes": "Not \"by the rail\" or \"by rails\" for the way of traveling: say \"by rail\", as in by bus, by air and by sea.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "Rail and trail differ by one letter: a train leaves its trail along the rails.",
+    "formation": "A base word, from Latin regula (a straight bar) through Old French. It is the first part of railway and railroad.",
+    "affixes": [],
+    "forms": [
+     "rails"
+    ]
+   },
+   {
+    "word": "railway",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The metal track that trains run on; also the whole system of tracks, trains and stations, or the organization that runs it.",
+    "bn": "রেলপথ; রেলওয়ে; রেল ব্যবস্থা",
+    "ipa": "/ˈreɪlweɪ/",
+    "say": "RAYL-way",
+    "ex": {
+     "everyday": "Our house is near the railway, so we hear trains all night.",
+     "professional": "He has worked for the railway for thirty years, first as a guard and then as a station manager.",
+     "speaking": "The railway station in my town is very old, and I love its high ceilings and wooden benches.",
+     "writing": "A modern railway allows workers to live in cheaper towns and still reach city jobs within an hour."
+    },
+    "syn": [
+     "railroad",
+     "rail",
+     "train line"
+    ],
+    "ant": [],
+    "col": [
+     "a railway station",
+     "a railway line",
+     "a railway track",
+     "a railway bridge",
+     "the railway network",
+     "work on the railways"
+    ],
+    "grammar": "Countable noun, often used before another noun: railway station, railway line. \"The railways\" (plural) can mean the whole industry. This is the British word, also normal in South Asia; American English uses railroad.",
+    "mistakes": "Write it as one word: railway, not \"rail way\". Do not expect to hear it much in American English: Americans say \"railroad\" for the system and \"train station\" for the building.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "rail + way: the way (road) made of rails.",
+    "formation": "rail (noun) + way (noun) → railway (noun): a compound word.",
+    "affixes": [],
+    "forms": [
+     "railways"
+    ]
+   },
+   {
+    "word": "railroad",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The American word for a railway: the track that trains run on, or the system or company that runs the trains.",
+    "bn": "রেলপথ; রেল ব্যবস্থা; রেল কোম্পানি",
+    "ipa": "/ˈreɪlroʊd/",
+    "say": "RAYL-rohd",
+    "ex": {
+     "everyday": "My grandfather's farm was beside the railroad, and he could tell the time by the trains.",
+     "professional": "The railroad carries grain from the farms in the west to the ports on the coast.",
+     "speaking": "I watched a film about the men who built a railroad across the mountains, and their courage amazed me.",
+     "writing": "The arrival of the railroad allowed small farming towns to sell their products in distant cities."
+    },
+    "syn": [
+     "railway",
+     "rail"
+    ],
+    "ant": [],
+    "col": [
+     "a railroad track",
+     "a railroad crossing",
+     "a railroad company",
+     "a railroad worker",
+     "build a railroad",
+     "a railroad bridge"
+    ],
+    "grammar": "Countable noun, used mainly in American English, often before another noun: railroad track, railroad crossing. Informally, \"to railroad someone into something\" means to push them to agree too quickly, but that verb is much less common.",
+    "mistakes": "Railroad and railway mean the same thing; choose one variety of English and keep to it. In British-style writing \"railway\" is expected, so avoid mixing \"railroad station\" and \"railway line\" in one essay.",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "rail + road: a road made of rails. Americans drive on roads and send trains along railroads.",
+    "formation": "rail (noun) + road (noun) → railroad (noun): a compound word, the American partner of railway.",
+    "affixes": [],
+    "forms": [
+     "railroads"
+    ]
+   },
+   {
+    "word": "derail",
+    "pos": "verb",
+    "role": "derived",
+    "def": "(Of a train) to come off the rails; also, to make a plan, process or discussion go off course and fail.",
+    "bn": "লাইনচ্যুত হওয়া; লাইনচ্যুত করা; ভেস্তে দেওয়া",
+    "ipa": "/diːˈreɪl/",
+    "say": "dee-RAYL",
+    "ex": {
+     "everyday": "A goods train derailed near the bridge, but luckily nobody was hurt.",
+     "professional": "A late change to the design could derail the whole project schedule.",
+     "speaking": "I try not to let one bad mark derail my study plan for the whole month.",
+     "writing": "A sudden rise in fuel prices can derail even a carefully planned economic recovery."
+    },
+    "syn": [
+     "disrupt",
+     "wreck",
+     "throw off course"
+    ],
+    "ant": [],
+    "col": [
+     "derail a plan",
+     "derail the talks",
+     "derail the process",
+     "a train derails",
+     "derail a career",
+     "derail the recovery"
+    ],
+    "grammar": "For trains, usually intransitive (the train derailed) or passive (the train was derailed). For plans and processes, transitive: something derails a plan. The noun is derailment.",
+    "mistakes": "In the figurative meaning, the plan is the object. Not \"The talks derailed by the strike\" but \"The talks were derailed by the strike\" or \"The strike derailed the talks\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "de- (off, away) + rail: off the rails. A derailed train stops moving forward, and so does a derailed plan.",
+    "formation": "de- (off, away from) + rail (noun) → derail (verb).",
+    "affixes": [
+     "de-"
+    ],
+    "forms": [
+     "derails",
+     "derailed",
+     "derailing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "red",
+  "base": "red",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday"
+  ],
+  "topics": [],
+  "level": "A2",
+  "priority": 2,
+  "relation": "Red is the color of blood and of ripe tomatoes. Reddish means slightly red. To redden is to become red or to make something red. Redness is the noun: the state of being red, especially of skin that is sore or hot.",
+  "usage": {
+   "basic": "The cream may make your skin a little red for a few hours.",
+   "improved": "The cream may cause slight redness for a few hours.",
+   "target": "redness",
+   "why": "Redness is the noun that doctors and medicine labels use. With a noun you can add exact words such as slight, mild or severe.",
+   "avoid": "\"Redden\" is mostly a written word. In conversation, \"I reddened when the teacher called my name\" sounds like a line from a novel; say \"I went red\". Also, \"reddish\" is for a weak or mixed red; do not use it for a clear, strong red such as a stop sign."
+  },
+  "related": [
+   {
+    "word": "scarlet",
+    "note": "A bright, strong red."
+   },
+   {
+    "word": "crimson",
+    "note": "A deep, dark red, like the color of blood."
+   },
+   {
+    "word": "blush",
+    "note": "To go red in the face because you are shy or embarrassed. More common in speech than redden."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "read",
+    "note": "The past form of the verb read is spelled like the present form but sounds exactly like red: Yesterday I read (RED) a book."
+   }
+  ],
+  "members": [
+   {
+    "word": "red",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Having the color of blood, fire or a ripe tomato.",
+    "bn": "লাল; রাঙা",
+    "ipa": "/rɛd/",
+    "say": "RED",
+    "ex": {
+     "everyday": "Stop the car; the light is red.",
+     "professional": "Late payments are marked in red ink so that the accounts team notices them.",
+     "speaking": "I usually wear dark colors, but I have one bright red scarf for special days.",
+     "writing": "A red warning label on unhealthy food may help shoppers to make better choices."
+    },
+    "syn": [
+     "scarlet",
+     "crimson"
+    ],
+    "ant": [],
+    "col": [
+     "bright red",
+     "dark red",
+     "a red light",
+     "go red",
+     "red hair",
+     "red meat"
+    ],
+    "grammar": "Adjective: before a noun (a red door) or after be/go/turn (her face went red). Comparative redder, superlative reddest, with double d. Red is also a noun for the color: She was dressed in red. \"In the red\" means owing money to the bank.",
+    "mistakes": "Word order: a color word comes after a size word. Not \"a red big bag\" but \"a big red bag\". Spelling: redder and reddest double the d.",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "Red sounds exactly like read in the past tense: \"I read the red book\" has the same sound twice.",
+    "formation": "A base word, one of the oldest color words in English.",
+    "affixes": [],
+    "forms": [
+     "redder",
+     "reddest"
+    ]
+   },
+   {
+    "word": "reddish",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Slightly red; a little like red.",
+    "bn": "লালচে; ঈষৎ লাল",
+    "ipa": "/ˈrɛdɪʃ/",
+    "say": "RED-ish",
+    "ex": {
+     "everyday": "The soil in that region is reddish, and it stains your shoes.",
+     "professional": "The witness described a tall man with reddish hair and a gray jacket.",
+     "speaking": "At sunset the river near my home turns a reddish gold, and I love walking there.",
+     "writing": "A reddish tint in river water may be an early sign of pollution from nearby factories."
+    },
+    "syn": [
+     "pinkish",
+     "rosy"
+    ],
+    "ant": [],
+    "col": [
+     "reddish brown",
+     "reddish hair",
+     "a reddish color",
+     "a reddish glow",
+     "reddish soil",
+     "a reddish tint"
+    ],
+    "grammar": "Adjective, before a noun or after be/look/turn. It often joins another color word: reddish brown, reddish orange (with a hyphen before a noun: reddish-brown hair).",
+    "mistakes": "Spelling: double the d (reddish, not \"redish\"). \"A little reddish\" repeats the idea, so \"reddish\" or \"slightly red\" is usually enough.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ish means \"a little, more or less\": greenish, yellowish, reddish. Reddish is red-ish, not fully red.",
+    "formation": "red (adjective) + -ish → reddish (adjective). The d is doubled.",
+    "affixes": [
+     "-ish"
+    ],
+    "forms": []
+   },
+   {
+    "word": "redden",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To become red, or to make something red.",
+    "bn": "লাল হয়ে ওঠা; লাল করা; রক্তিম হওয়া",
+    "ipa": "/ˈrɛdən/",
+    "say": "RED-un",
+    "ex": {
+     "everyday": "His ears redden whenever someone praises him in front of the class.",
+     "professional": "Tell the patient to stop using the cream if the skin starts to redden.",
+     "speaking": "My face reddens very easily in the sun, so I always carry a hat.",
+     "writing": "Skin that reddens and itches after contact with a cleaning product should be examined by a doctor."
+    },
+    "syn": [
+     "blush",
+     "flush",
+     "go red"
+    ],
+    "ant": [],
+    "col": [
+     "redden with anger",
+     "redden with embarrassment",
+     "the skin reddens",
+     "the sky reddens",
+     "redden slightly",
+     "eyes redden"
+    ],
+    "grammar": "Usually intransitive: his face reddened. Sometimes transitive: The cold wind reddened her cheeks. It belongs mostly to written English; in conversation people say \"go red\" or \"turn red\".",
+    "mistakes": "Red itself is not used as a verb. Not \"His face redded\" but \"His face reddened\" or \"His face went red\". Spelling: double d (redden, not \"reden\").",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-en makes a verb from an adjective: dark → darken, wide → widen, red → redden.",
+    "formation": "red (adjective) + -en → redden (verb). The d is doubled.",
+    "affixes": [
+     "-en"
+    ],
+    "forms": [
+     "reddens",
+     "reddened",
+     "reddening"
+    ]
+   },
+   {
+    "word": "redness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The state of being red, especially an area of skin or an eye that has turned red because it is sore, hot or irritated.",
+    "bn": "লালচে ভাব; লালভাব; লালিমা",
+    "ipa": "/ˈrɛdnəs/",
+    "say": "RED-nus",
+    "ex": {
+     "everyday": "The redness around the insect bite went away after two days.",
+     "professional": "The nurse checked the wound for redness and swelling every morning.",
+     "speaking": "I get some redness on my nose every summer, even when I use sun cream.",
+     "writing": "Product labels should state clearly that redness or itching is a reason to stop using a cosmetic."
+    },
+    "syn": [
+     "flush"
+    ],
+    "ant": [
+     "paleness"
+    ],
+    "col": [
+     "redness and swelling",
+     "redness of the skin",
+     "reduce redness",
+     "cause redness",
+     "slight redness",
+     "redness around the eyes"
+    ],
+    "grammar": "Uncountable noun: some redness, a little redness (not \"a redness\" or \"rednesses\"). Common in health and skin-care language: redness of / around / on a part of the body.",
+    "mistakes": "Redness is mainly for skin and eyes, not for the color of an object you admire. Not \"I love the redness of your dress\" but \"I love the red of your dress\" or \"I love that red dress\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "red + ness: -ness turns an adjective into a noun for a state, as in dark → darkness and ill → illness.",
+    "formation": "red (adjective) + -ness → redness (noun). No letter is doubled this time, because the suffix begins with a consonant.",
+    "affixes": [
+     "-ness"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "right",
+  "base": "right",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "government",
+   "philosophy"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "This family covers two meanings of right: \"correct or morally good\" and \"something you are allowed to have or do\". Right, the adjective, means correct, true or morally good. A right, the noun, is something that the law or fairness says a person may have or do. Rightly means correctly or for a good reason. Rightful describes a person who has a fair, legal claim to something, and rightfully is its adverb. Righteous means morally good, or (of anger) having a good moral reason. The direction (right, not left) is given only as an extra sense, and right meaning \"exactly\" (right here, right now) is not covered.",
+  "root": {
+   "form": "riht",
+   "origin": "Old English",
+   "meaning": "straight, fair, correct"
+  },
+  "usage": {
+   "basic": "The house was given back to the person who really and legally owned it.",
+   "improved": "The house was given back to its rightful owner.",
+   "target": "rightful",
+   "why": "\"Rightful owner\" is a fixed phrase for the person who has the true legal claim. One adjective replaces a whole clause.",
+   "avoid": "Do not use \"righteous\" when you only mean \"correct\". \"You are righteous\" does not mean \"you are right\"; it means \"you are a morally good person\", and it can sound religious or even proud. For a correct answer or opinion, simply say \"right\"."
+  },
+  "related": [
+   {
+    "word": "correct",
+    "note": "Without mistakes; matching the facts. Narrower and a little more formal than right: a correct answer, but the right thing to do."
+   },
+   {
+    "word": "privilege",
+    "note": "A special advantage that only some people have. A right belongs to everyone; a privilege does not."
+   },
+   {
+    "word": "duty",
+    "note": "Something you must do because it is your responsibility. Rights and duties are often discussed together."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "write",
+    "note": "To put words on paper or on a screen. It sounds exactly the same as right."
+   },
+   {
+    "word": "rite",
+    "note": "A ceremony, often a religious one. The same sound again, with a different spelling and meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "right",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Correct or true; also, morally good or acceptable.",
+    "bn": "সঠিক; ঠিক; ন্যায়সংগত",
+    "ipa": "/raɪt/",
+    "say": "RYT",
+    "ex": {
+     "everyday": "You were right about the weather; it rained all afternoon.",
+     "professional": "We need to find the right person for this job, not just the first one who applies.",
+     "speaking": "I think I made the right decision when I chose to study closer to home.",
+     "writing": "It cannot be right that children in the same city receive such different standards of education."
+    },
+    "senses": [
+     {
+      "id": "right|adjective#2",
+      "def": "On the side of the body where most people hold a pen; the opposite of left.",
+      "bn": "ডান",
+      "ex": "Most people write with their right hand."
+     }
+    ],
+    "syn": [
+     "correct",
+     "true",
+     "fair",
+     "suitable"
+    ],
+    "ant": [
+     "wrong",
+     "incorrect"
+    ],
+    "col": [
+     "the right answer",
+     "the right decision",
+     "the right thing to do",
+     "the right time",
+     "be right about something",
+     "quite right"
+    ],
+    "grammar": "Adjective: before a noun (the right answer) or after be (you are right). Patterns: be right about something; be right to do something; it is right that ...; the right person for a job. When it means correct, it is not normally used with \"very\"; say \"quite right\" or \"absolutely right\".",
+    "mistakes": "A common slip is to translate word for word and say \"You said right\" or \"He told right\". Say \"You are right\" or \"What he said is right\". (\"You have the right to ...\" is different: it uses the noun and means that you are allowed to do something.)",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "Right is spelled like light and night, with a silent gh. When you get the right answer, a light goes on.",
+    "formation": "A base word, from Old English riht (straight, fair, correct). A \"straight\" answer is a correct one, and a \"straight\" person is a fair one.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "right",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Something that the law, or a sense of fairness, says you are allowed to have or to do.",
+    "bn": "অধিকার; হক",
+    "ipa": "/raɪt/",
+    "say": "RYT",
+    "ex": {
+     "everyday": "You have a right to know what is in the food you buy.",
+     "professional": "Employees have the right to see any personal information that the company keeps about them.",
+     "speaking": "I believe everyone should have the right to a good education, wherever they are born.",
+     "writing": "The rights of the individual must be balanced against the safety of society as a whole."
+    },
+    "syn": [
+     "entitlement",
+     "freedom",
+     "claim"
+    ],
+    "ant": [],
+    "col": [
+     "human rights",
+     "the right to vote",
+     "have a right to something",
+     "equal rights",
+     "legal rights",
+     "stand up for your rights"
+    ],
+    "grammar": "Countable noun: a right, your rights. Patterns: the right to do something (the right to vote); the right to something (the right to privacy); the rights of someone (the rights of children). Uncountable in \"right and wrong\" (what is morally good and what is bad).",
+    "mistakes": "Before a verb, use \"to\" after right. Not \"the right for vote\" or \"the right of vote\" but \"the right to vote\". And the general idea is plural: \"human rights\", not \"human right\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Your rights are what it is right (fair) for you to have. The noun grew out of the adjective.",
+    "formation": "right (adjective) → right (noun) with no change in spelling or sound: what it is right for a person to have became \"a right\".",
+    "affixes": [],
+    "forms": [
+     "rights"
+    ]
+   },
+   {
+    "word": "rightly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Correctly, or for a good and fair reason.",
+    "bn": "সঠিকভাবেই; যথার্থই; সংগত কারণেই",
+    "ipa": "/ˈraɪtli/",
+    "say": "RYT-lee",
+    "ex": {
+     "everyday": "She was rightly angry when her brother read her private messages.",
+     "professional": "As you rightly pointed out in the meeting, the budget does not include transport costs.",
+     "speaking": "If I remember rightly, I started learning English when I was about seven.",
+     "writing": "Parents are rightly concerned about the amount of time children spend in front of screens."
+    },
+    "syn": [
+     "correctly",
+     "justly",
+     "with good reason"
+    ],
+    "ant": [
+     "wrongly"
+    ],
+    "col": [
+     "rightly point out",
+     "rightly concerned",
+     "quite rightly",
+     "rightly or wrongly",
+     "rightly proud",
+     "if I remember rightly"
+    ],
+    "grammar": "Adverb. It goes before the main verb, adjective or past participle (she rightly refused; rightly proud) and shows that the speaker agrees with the action or feeling. \"Rightly or wrongly\" means \"whether it is fair or not\". \"Quite rightly\" can stand alone as a comment.",
+    "mistakes": "Rightly is not used for doing a task in the correct way. Not \"Do the exercise rightly\" but \"Do the exercise correctly\" or \"Do it right\". Rightly gives your judgment that something is fair or true.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "right + ly. \"She was rightly angry\" = she was angry, and she was right to be angry.",
+    "formation": "right (adjective) + -ly → rightly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "rightful",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having a fair or legal claim to something; being the person who should have it.",
+    "bn": "ন্যায্য; বৈধ; ন্যায়সংগত",
+    "ipa": "/ˈraɪtfəl/",
+    "say": "RYT-ful",
+    "ex": {
+     "everyday": "The police returned the stolen bicycle to its rightful owner.",
+     "professional": "After the court's decision, the land went back to its rightful owners.",
+     "speaking": "I found a wallet on the bus once and spent a whole day looking for its rightful owner.",
+     "writing": "Museums are increasingly asked to return historical objects to their rightful home."
+    },
+    "syn": [
+     "lawful",
+     "legal",
+     "true"
+    ],
+    "ant": [
+     "unlawful"
+    ],
+    "col": [
+     "the rightful owner",
+     "a rightful place",
+     "the rightful heir",
+     "a rightful share",
+     "a rightful claim",
+     "their rightful home"
+    ],
+    "grammar": "Adjective, only before a noun, and almost always with \"the\" or a possessive: the rightful owner, its rightful place. Do not use it after \"be\".",
+    "mistakes": "Rightful does not mean \"correct\". Not \"a rightful answer\" but \"a right answer\" or \"a correct answer\". Rightful is about who should own or hold something. Spelling: one l at the end, as in careful.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "right + ful: full of right. The rightful owner is the one with the full right to the thing.",
+    "formation": "right (noun) + -ful → rightful (adjective). The suffix has one l.",
+    "affixes": [
+     "-ful"
+    ],
+    "forms": []
+   },
+   {
+    "word": "rightfully",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is fair or legal; according to what a person has a right to.",
+    "bn": "ন্যায্যভাবে; ন্যায়সংগতভাবে; বৈধভাবে",
+    "ipa": "/ˈraɪtfəli/",
+    "say": "RYT-fuh-lee",
+    "ex": {
+     "everyday": "The prize is rightfully yours, because you did most of the work.",
+     "professional": "The firm is trying to recover money that rightfully belongs to its clients.",
+     "speaking": "I think the credit rightfully goes to my teacher, who never stopped encouraging me.",
+     "writing": "Farmers should receive the share of the profit that is rightfully theirs."
+    },
+    "syn": [
+     "lawfully",
+     "justly",
+     "fairly"
+    ],
+    "ant": [
+     "wrongfully",
+     "unfairly"
+    ],
+    "col": [
+     "rightfully yours",
+     "rightfully belong to",
+     "rightfully theirs",
+     "rightfully claim",
+     "rightfully earned",
+     "rightfully proud"
+    ],
+    "grammar": "Adverb. Most often before a possessive word or \"belong\": rightfully theirs, rightfully belongs to her. Sometimes it is used like rightly (they are rightfully proud), especially in American English.",
+    "mistakes": "Spelling: rightful + -ly gives two l's: rightfully, not \"rightfuly\". And do not use it for \"correctly\": not \"He answered rightfully\" but \"He answered correctly\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "rightful + ly. What is rightfully yours belongs to you by right; nobody can fairly take it away.",
+    "formation": "rightful (adjective) + -ly → rightfully (adverb), with double l.",
+    "affixes": [
+     "-ful",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "righteous",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Morally good and right; (of anger) felt for a good moral reason.",
+    "bn": "ন্যায়পরায়ণ; ধার্মিক; ন্যায়নিষ্ঠ",
+    "ipa": "/ˈraɪtʃəs/",
+    "say": "RY-chus",
+    "ex": {
+     "everyday": "My grandmother was a righteous woman who never told a lie, even a small one.",
+     "professional": "The report was written in a tone of righteous anger, which made the managers defensive.",
+     "speaking": "I felt a kind of righteous anger when I saw the guard shouting at an old man.",
+     "writing": "A righteous cause does not excuse violent methods; the means matter as much as the aim."
+    },
+    "syn": [
+     "moral",
+     "good",
+     "just"
+    ],
+    "ant": [
+     "wicked",
+     "sinful",
+     "immoral"
+    ],
+    "col": [
+     "righteous anger",
+     "a righteous person",
+     "a righteous cause",
+     "righteous indignation",
+     "the righteous path",
+     "self-righteous"
+    ],
+    "grammar": "Adjective, before a noun (a righteous man, righteous anger) or after be. It is formal and often religious in tone. \"Self-righteous\" is negative: too sure that you are morally better than other people. The noun is righteousness.",
+    "mistakes": "Righteous does not mean \"correct\". Not \"Your answer is righteous\" but \"Your answer is right\". Pronunciation: two syllables, RY-chus, not \"right-ee-us\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Righteous is right in the heart, not right on the test: a righteous person does what is morally right.",
+    "formation": "right (adjective) + -eous → righteous (adjective). In older English the word was \"rightwise\" (in a right way); its ending was later reshaped to look like -eous words such as courteous.",
+    "affixes": [
+     "-eous"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "ripe",
+  "base": "ripe",
+  "lists": [
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "environment"
+  ],
+  "level": "B1",
+  "priority": 3,
+  "relation": "Ripe is the adjective: fruit or a crop that is ripe is fully grown and ready to be picked or eaten. Ripen is the verb: to become ripe, or to make something ripe. Unripe is the opposite adjective: not yet ready to eat. Ripeness is the noun for the state of being ripe.",
+  "root": {
+   "form": "rīpe",
+   "origin": "Old English",
+   "meaning": "ready to be harvested"
+  },
+  "usage": {
+   "basic": "The mangoes are not ready to eat yet, so wait a few days.",
+   "improved": "The mangoes are not ripe yet, so wait a few days.",
+   "target": "ripe",
+   "why": "\"Ripe\" is the exact word for fruit that is fully grown, soft enough and ready to eat. One short word replaces \"ready to eat\".",
+   "avoid": "Do not use \"ripe\" for food that has been cooked or for a person who has grown up. For rice on a plate, say \"The rice is cooked\", not \"The rice is ripe\". For a grown-up, sensible person, say \"mature\", not \"ripe\"."
+  },
+  "related": [
+   {
+    "word": "mature",
+    "note": "Fully grown or developed. It is used for people, animals, trees, cheese and wine. Fruit is usually called ripe, not mature."
+   },
+   {
+    "word": "raw",
+    "note": "Not cooked. Raw and unripe are different ideas: a raw carrot is ready to eat, but an unripe mango is not."
+   },
+   {
+    "word": "ready",
+    "note": "The general word. Ripe is the special word for fruit and crops that are ready to pick or eat."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "rip",
+    "note": "To tear something quickly. It has a short vowel and no final e: rip a shirt, but a ripe banana."
+   }
+  ],
+  "members": [
+   {
+    "word": "ripe",
+    "pos": "adjective",
+    "role": "base",
+    "def": "(Of fruit, vegetables or a crop) fully grown and ready to be picked or eaten.",
+    "bn": "পাকা; পরিপক্ব",
+    "ipa": "/raɪp/",
+    "say": "RYPE",
+    "ex": {
+     "everyday": "These bananas are still green; they will be ripe in two or three days.",
+     "professional": "The farm manager checks each morning whether the tomatoes are ripe enough to pick.",
+     "speaking": "My favorite fruit is mango, and I love the smell of a ripe one in early summer.",
+     "writing": "Fruit that is picked before it is ripe travels well but often has less flavor."
+    },
+    "syn": [
+     "ready",
+     "mature"
+    ],
+    "ant": [
+     "unripe",
+     "green"
+    ],
+    "col": [
+     "ripe fruit",
+     "a ripe mango",
+     "ripe tomatoes",
+     "fully ripe",
+     "ripe for change",
+     "the time is ripe"
+    ],
+    "grammar": "Adjective, before a noun (ripe fruit) or after be, look and feel (the pears are ripe). Comparative riper, superlative ripest. The pattern \"ripe for\" + noun means ready for something: a system that is ripe for change.",
+    "mistakes": "Do not use ripe for food that has been cooked. Say \"The rice is cooked\", not \"The rice is ripe\". Also, do not confuse ripe with rip (to tear).",
+    "cefr": "B1",
+    "freq": "medium",
+    "senses": [
+     {
+      "id": "ripe|adjective#2",
+      "def": "Ready or suitable for something to happen (ripe for something).",
+      "bn": "উপযুক্ত; প্রস্তুত",
+      "ex": "After years of complaints, the bus system is ripe for change."
+     }
+    ],
+    "memory": "Ripe = Ready: both words start with R. A ripe fruit is ready to eat.",
+    "formation": "A base word from Old English. It has no prefix or suffix.",
+    "affixes": [],
+    "forms": [
+     "riper",
+     "ripest"
+    ]
+   },
+   {
+    "word": "ripen",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To become ripe, or to make something ripe.",
+    "bn": "পাকা; পাকানো",
+    "ipa": "/ˈraɪpən/",
+    "say": "RYE-pun",
+    "ex": {
+     "everyday": "Put the avocados in a paper bag and they will ripen faster.",
+     "professional": "The fruit is shipped green and ripened in a warm storeroom near the market.",
+     "speaking": "In my village, the mangoes ripen in May, and everyone waits for that time.",
+     "writing": "If a crop ripens too early, farmers may not have enough workers ready to pick it."
+    },
+    "syn": [
+     "mature"
+    ],
+    "ant": [],
+    "col": [
+     "ripen quickly",
+     "ripen in the sun",
+     "ripen on the tree",
+     "ripen fruit",
+     "ripen early",
+     "slowly ripen"
+    ],
+    "grammar": "Regular verb. Without an object: the tomatoes ripened. With an object: the sun ripens the grapes. Often followed by on (ripen on the tree) or in (ripen in the sun).",
+    "mistakes": "Do not use ripe as a verb. Say \"The bananas will ripen soon\", not \"The bananas will ripe soon\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "The ending -en makes a verb that means \"become\": dark → darken, wide → widen, ripe → ripen.",
+    "formation": "ripe (adjective) + -en → ripen (verb). Only n is added, because ripe already ends in e.",
+    "affixes": [
+     "-en"
+    ],
+    "forms": [
+     "ripens",
+     "ripened",
+     "ripening"
+    ]
+   },
+   {
+    "word": "unripe",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "(Of fruit or a crop) not yet fully grown, so not ready to eat.",
+    "bn": "কাঁচা; অপক্ব",
+    "ipa": "/ʌnˈraɪp/",
+    "say": "un-RYPE",
+    "ex": {
+     "everyday": "That pear is unripe, so it will be hard and have very little taste.",
+     "professional": "The shop returned two boxes of unripe melons to the supplier.",
+     "speaking": "In my country, people cook unripe papaya as a vegetable, which surprises some visitors.",
+     "writing": "Unripe fruit is easier to transport because it is firm and is not damaged easily."
+    },
+    "syn": [
+     "green"
+    ],
+    "ant": [
+     "ripe"
+    ],
+    "col": [
+     "unripe fruit",
+     "unripe bananas",
+     "an unripe mango",
+     "still unripe",
+     "hard and unripe"
+    ],
+    "grammar": "Adjective, before a noun (unripe fruit) or after be (the peaches are still unripe). In conversation people often say \"not ripe\" or \"green\" instead.",
+    "mistakes": "Unripe and raw are different. Unripe means not ready to eat yet; raw means not cooked. Say \"raw fish\" and \"raw onion\", not \"unripe fish\" or \"unripe onion\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "un- means not: unripe = not ripe. Think of a hard green mango that makes your mouth feel sour.",
+    "formation": "un- (not) + ripe (adjective) → unripe (adjective).",
+    "affixes": [
+     "un-"
+    ],
+    "forms": []
+   },
+   {
+    "word": "ripeness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The state of being ripe and ready to pick or eat.",
+    "bn": "পক্বতা; পাকা অবস্থা",
+    "ipa": "/ˈraɪpnəs/",
+    "say": "RYPE-nus",
+    "ex": {
+     "everyday": "You can test the ripeness of a melon by smelling the end of it.",
+     "professional": "Pickers are trained to judge the ripeness of the fruit by its color.",
+     "speaking": "I usually check the ripeness of an avocado by pressing it gently with my thumb.",
+     "writing": "The taste of fruit depends largely on its ripeness at the time it is picked."
+    },
+    "syn": [
+     "maturity"
+    ],
+    "ant": [],
+    "col": [
+     "the ripeness of the fruit",
+     "test for ripeness",
+     "judge ripeness",
+     "peak ripeness",
+     "a sign of ripeness"
+    ],
+    "grammar": "Uncountable noun: no plural. The common pattern is \"the ripeness of\" + noun.",
+    "mistakes": "After \"the\" you need the noun, not the adjective: \"check the ripeness of the mango\", not \"check the ripe of the mango\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ness turns an adjective into a noun for a state: dark → darkness, ripe → ripeness.",
+    "formation": "ripe (adjective) + -ness → ripeness (noun).",
+    "affixes": [
+     "-ness"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "rise",
+  "base": "rise",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "economy",
+   "society",
+   "urbanization"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Rise is the action: to go up, or to become higher or greater. A rise is the noun: an increase, or a movement upward. Rising is the adjective for something that is going up now: rising prices. An uprising is a time when many people rise up and fight against those in power. High-rise describes a very tall building with many floors, one that rises high.",
+  "root": {
+   "form": "rīsan",
+   "origin": "Old English",
+   "meaning": "to get up; to go up"
+  },
+  "usage": {
+   "basic": "The price of rice went up a lot last month.",
+   "improved": "The price of rice rose sharply last month.",
+   "target": "rose",
+   "why": "\"Rise\" (past form \"rose\") is the standard verb for prices, numbers and levels that go up, and it joins easily with adverbs such as sharply, steadily and slightly. This makes a description of change more exact.",
+   "avoid": "Do not use rise with an object. \"The shop rose its prices\" is wrong; say \"The shop raised its prices\". Things rise by themselves; people raise things. Also, for getting out of bed, \"rise\" sounds formal or old; in conversation say \"get up\"."
+  },
+  "related": [
+   {
+    "word": "increase",
+    "note": "To become larger in number or amount. It can take an object (increase prices); rise cannot."
+   },
+   {
+    "word": "climb",
+    "note": "To go up, often slowly and with effort. For numbers it suggests a steady rise: prices climbed all year."
+   },
+   {
+    "word": "grow",
+    "note": "To become bigger over time. Use it for size, plants, children, businesses and economies."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "raise",
+    "note": "To lift something or make it higher. It always needs an object: raise your hand, raise taxes. Rise never takes an object."
+   },
+   {
+    "word": "arise",
+    "note": "(Of a problem, question or chance) to appear or begin: a problem arose. It is not used for prices or for the sun."
+   }
+  ],
+  "members": [
+   {
+    "word": "rise",
+    "pos": "verb",
+    "role": "base",
+    "def": "To move upward, or to become higher or greater in amount, number or level.",
+    "bn": "ওঠা; বাড়া; বৃদ্ধি পাওয়া",
+    "ipa": "/raɪz/",
+    "say": "RYZE",
+    "ex": {
+     "everyday": "The river rises quickly after heavy rain.",
+     "professional": "Sales rose by ten percent after the company opened its online store.",
+     "speaking": "House prices in my city have risen a lot, so many young people cannot afford to buy.",
+     "writing": "As incomes rise, people tend to spend more on travel and entertainment."
+    },
+    "syn": [
+     "go up",
+     "increase",
+     "climb"
+    ],
+    "ant": [
+     "fall",
+     "drop",
+     "decline"
+    ],
+    "col": [
+     "rise sharply",
+     "rise steadily",
+     "rise by 5 percent",
+     "rise to the top",
+     "prices rise",
+     "the sun rises"
+    ],
+    "grammar": "Irregular verb: rise, rose, risen. It never takes an object: prices rise, the sun rises. Common patterns: rise by (an amount), rise to (a level), rise from ... to ..., rise above.",
+    "mistakes": "Do not confuse rise and raise. Rise has no object: \"Prices rose.\" Raise needs an object: \"The company raised prices\", not \"The company rose prices\". The past forms are rose and risen, not \"rised\".",
+    "cefr": "B1",
+    "freq": "high",
+    "senses": [
+     {
+      "id": "rise|verb#2",
+      "def": "(Of the sun or moon) to come up into the sky.",
+      "bn": "উদিত হওয়া; ওঠা",
+      "ex": "We got up early to watch the sun rise over the sea."
+     },
+     {
+      "id": "rise|verb#3",
+      "def": "(Formal) to stand up, or to get out of bed.",
+      "bn": "উঠে দাঁড়ানো; শয্যা ত্যাগ করা",
+      "ex": "Everyone rose when the judge entered the room."
+     }
+    ],
+    "memory": "The sun RISES by itself; nobody lifts it. When nobody is lifting, use rise.",
+    "formation": "A base word from Old English rīsan. It has no prefix or suffix. The past forms change the vowel: rise, rose, risen.",
+    "affixes": [],
+    "forms": [
+     "rises",
+     "rose",
+     "risen",
+     "rising"
+    ]
+   },
+   {
+    "word": "rise",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An increase in an amount, number or level.",
+    "bn": "বৃদ্ধি; উত্থান",
+    "ipa": "/raɪz/",
+    "say": "RYZE",
+    "ex": {
+     "everyday": "There has been a small rise in bus fares this year.",
+     "professional": "The report shows a steady rise in online orders since January.",
+     "speaking": "I think the rise in rents is the biggest problem for students in my city.",
+     "writing": "A sharp rise in living costs can force low-income families to leave the city center."
+    },
+    "syn": [
+     "increase",
+     "growth",
+     "climb"
+    ],
+    "ant": [
+     "fall",
+     "drop",
+     "decline"
+    ],
+    "col": [
+     "a sharp rise",
+     "a steady rise",
+     "a rise in prices",
+     "a rise of 5 percent",
+     "the rise of",
+     "give rise to",
+     "on the rise"
+    ],
+    "grammar": "Countable noun. Use \"a rise in\" for the thing that goes up (a rise in prices) and \"a rise of\" for the amount (a rise of 5 percent). \"Give rise to\" means to cause. \"On the rise\" means increasing. In British English a pay rise is more money for the same job; American English says a raise.",
+    "mistakes": "Say \"a rise in prices\", not \"a rise of prices\". Use \"of\" only before the amount: \"a rise of 3 percent\".",
+    "cefr": "B1",
+    "freq": "high",
+    "senses": [
+     {
+      "id": "rise|noun#2",
+      "def": "The process of becoming more powerful, important or popular (the rise of something).",
+      "bn": "উত্থান",
+      "ex": "The book describes the rise of a small trading town into a great city."
+     }
+    ],
+    "memory": "IN for the thing, OF for the number: a rise IN prices OF ten percent.",
+    "formation": "rise (verb) → rise (noun). The same spelling is used, with no ending added.",
+    "affixes": [],
+    "forms": [
+     "rises"
+    ]
+   },
+   {
+    "word": "rising",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Going up or becoming greater at the present time.",
+    "bn": "ক্রমবর্ধমান; ঊর্ধ্বমুখী",
+    "ipa": "/ˈraɪzɪŋ/",
+    "say": "RYE-zing",
+    "ex": {
+     "everyday": "Rising food prices are making life hard for many families on our street.",
+     "professional": "The company moved its factory out of the city because of rising costs.",
+     "speaking": "I worry about rising temperatures, because summers in my hometown already feel too hot.",
+     "writing": "Governments must plan for rising sea levels before coastal towns are put at risk."
+    },
+    "syn": [
+     "increasing",
+     "growing",
+     "climbing"
+    ],
+    "ant": [
+     "falling",
+     "declining"
+    ],
+    "col": [
+     "rising prices",
+     "rising costs",
+     "rising sea levels",
+     "rising temperatures",
+     "rising unemployment",
+     "a rising star"
+    ],
+    "grammar": "Adjective, used only before a noun: rising prices, rising demand. In \"Prices are rising\", rising is part of the verb rise, not an adjective. \"A rising star\" is a person who is quickly becoming successful.",
+    "mistakes": "Do not write \"raising prices\" when you mean prices that are going up by themselves. \"Rising prices\" = prices are going up. \"Raising prices\" = somebody is making them higher.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "rising = rise + ing = going up right now. Picture a line on a chart that is still climbing.",
+    "formation": "rise (verb) + -ing → rising (adjective). The final e of rise is dropped.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "uprising",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A time when many people in a place join together and fight against the government or the people in power.",
+    "bn": "গণঅভ্যুত্থান; বিদ্রোহ",
+    "ipa": "/ˈʌpraɪzɪŋ/",
+    "say": "UP-rye-zing",
+    "ex": {
+     "everyday": "My grandfather still tells stories about the uprising that he saw as a boy.",
+     "professional": "The journalist spent a year collecting accounts from people who took part in the uprising.",
+     "speaking": "In history class, I was most interested in the popular uprisings that changed my country.",
+     "writing": "An uprising is more likely when people believe that peaceful protest has failed."
+    },
+    "syn": [
+     "revolt",
+     "rebellion"
+    ],
+    "ant": [],
+    "col": [
+     "a popular uprising",
+     "an armed uprising",
+     "a mass uprising",
+     "lead an uprising",
+     "crush an uprising",
+     "an uprising against the government"
+    ],
+    "grammar": "Countable noun. The common pattern is an uprising against + a ruler or government. Verbs: lead, join, crush, put down an uprising.",
+    "mistakes": "An uprising is not an increase. Do not write \"an uprising in prices\"; say \"a rise in prices\". Use uprising only for people who fight against those in power.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "People RISE UP against a ruler. Turn \"rise up\" around, add -ing, and you have an uprising.",
+    "formation": "up + rise (verb) + -ing → uprising (noun), from the phrase \"rise up\". The final e of rise is dropped.",
+    "affixes": [
+     "up-",
+     "-ing"
+    ],
+    "forms": [
+     "uprisings"
+    ]
+   },
+   {
+    "word": "high-rise",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "(Of a building) very tall, with many floors.",
+    "bn": "বহুতল",
+    "ipa": "/ˈhaɪraɪz/",
+    "say": "HYE-ryze",
+    "ex": {
+     "everyday": "My cousin lives on the twentieth floor of a high-rise apartment block.",
+     "professional": "The firm designs high-rise offices for city centers where land is expensive.",
+     "speaking": "I grew up in a small house, so living in a high-rise building felt strange at first.",
+     "writing": "High-rise housing allows a large number of people to live on a small area of land."
+    },
+    "syn": [
+     "tall",
+     "multistory"
+    ],
+    "ant": [
+     "low-rise"
+    ],
+    "col": [
+     "a high-rise building",
+     "a high-rise apartment",
+     "high-rise housing",
+     "a high-rise office block",
+     "high-rise living"
+    ],
+    "grammar": "Adjective, used before a noun: a high-rise building. It is written with a hyphen. It is also a countable noun, especially in American English: \"She lives in a high-rise\" (plural high-rises).",
+    "mistakes": "Do not use high-rise for prices or numbers. \"High-rise prices\" is wrong; say \"high prices\" or \"rising prices\". High-rise is only for tall buildings.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A high-rise building RISES HIGH into the sky. Just swap the two words.",
+    "formation": "high (adjective) + rise (noun) → high-rise (adjective), a compound written with a hyphen.",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ }
+]

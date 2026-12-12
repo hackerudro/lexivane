@@ -1,0 +1,895 @@
+[
+ {
+  "id": "wage",
+  "base": "wage",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "employment",
+   "economy",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Wage is the noun: the money a worker is paid, usually counted by the hour, the day or the week. The minimum wage is the lowest pay that the law allows an employer to give. Wage is also a verb, with a very different meaning today: to wage a war or a campaign is to begin it and keep it going. The noun and the verb both come from an old word for a promise: a wage was money promised for work, and to wage a battle was to promise to fight it.",
+  "root": {
+   "form": "wage",
+   "origin": "Old Northern French, from a Germanic word",
+   "meaning": "a pledge: something given as a sign that a promise will be kept"
+  },
+  "usage": {
+   "basic": "The factory workers want more money for each hour of work.",
+   "improved": "The factory workers are asking for higher wages.",
+   "target": "wages",
+   "why": "\"Wages\" is the exact word for money paid for work by the hour, the day or the week, and \"higher wages\" is the natural phrase in news reports and essays about work.",
+   "avoid": "Do not use \"wage\" for the fixed monthly or yearly pay of office and professional workers such as teachers, managers or engineers; that is a salary. Do not use it for a single payment for one piece of professional work either: a lawyer or a doctor charges a fee."
+  },
+  "related": [
+   {
+    "word": "salary",
+    "note": "Fixed pay for a job, stated by the month or the year and usually paid monthly. Wages are counted by the hour, day or week."
+   },
+   {
+    "word": "pay",
+    "note": "The general word for money received for work. It covers both wages and salaries."
+   },
+   {
+    "word": "income",
+    "note": "All the money a person receives, from work and from other places such as rent or a business. Wages are one kind of income."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "wager",
+    "note": "A bet: money risked on the result of a game or an event. It grew from the same old word for a promise, but it is a separate word and has nothing to do with pay for work."
+   }
+  ],
+  "members": [
+   {
+    "word": "wage",
+    "pos": "noun",
+    "role": "base",
+    "def": "The money a worker is paid for work, usually counted by the hour, the day or the week.",
+    "bn": "মজুরি",
+    "ipa": "/weɪdʒ/",
+    "say": "WAYJ",
+    "ex": {
+     "everyday": "He spends half of his weekly wages on rent.",
+     "professional": "The factory raised wages by a small amount after talks with the workers.",
+     "speaking": "My first job was in a café, and the wage was low, but I learned how to deal with customers.",
+     "writing": "Low wages force many workers to take a second job in order to support their families."
+    },
+    "syn": [
+     "pay",
+     "earnings"
+    ],
+    "ant": [],
+    "col": [
+     "low wages",
+     "a daily wage",
+     "an hourly wage",
+     "earn a wage",
+     "pay wages",
+     "a wage increase"
+    ],
+    "grammar": "Countable noun, very often plural with the same meaning: \"a wage of ten dollars an hour\" or \"his wages are low\". Before another noun the singular is used: a wage increase, wage levels.",
+    "mistakes": "Wages are low or high, not \"cheap\" or \"expensive\": say \"low wages\", not \"cheap wages\". For the monthly pay of a professional job, the usual word is salary: \"a teacher's salary\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "WAGE rhymes with PAGE: picture the page in the owner's notebook where each worker's hours and pay are written down.",
+    "formation": "A simple base word from Old Northern French wage (a pledge, a promise). A wage was at first money promised in return for work.",
+    "affixes": [],
+    "forms": [
+     "wages"
+    ]
+   },
+   {
+    "word": "wage",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To begin and continue a war, a fight or a strong campaign against something.",
+    "bn": "(যুদ্ধ বা অভিযান) চালানো; পরিচালনা করা",
+    "ipa": "/weɪdʒ/",
+    "say": "WAYJ",
+    "ex": {
+     "everyday": "My aunt wages a daily battle against the dust in her house.",
+     "professional": "The health department is waging a campaign against smoking in public places.",
+     "speaking": "In my city the council has waged a long fight against litter, and the streets really are cleaner now.",
+     "writing": "No government can wage a successful campaign against corruption without the support of ordinary citizens."
+    },
+    "syn": [
+     "conduct",
+     "carry on",
+     "fight"
+    ],
+    "ant": [],
+    "col": [
+     "wage war",
+     "wage a campaign",
+     "wage a battle",
+     "wage war on poverty",
+     "wage a struggle"
+    ],
+    "grammar": "Transitive, and used with only a few objects: war, a battle, a campaign, a struggle, a fight. Pattern: wage war on or against + the enemy. Regular verb: waged, waging. Rather formal; common in news reports.",
+    "mistakes": "This verb has nothing to do with paying. \"The company waged its workers\" is not English; say \"paid its workers\". With \"war\", the usual verb is wage: \"wage war on crime\" is far more natural than \"make war on crime\" or \"do a war\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Remember the pair \"wage war\": two short words that both begin with w. Long ago, to wage a fight was to promise it, just as a worker's wage was promised pay.",
+    "formation": "wage (noun, in its old meaning \"a pledge\") → wage (verb), with no change in form. To wage battle first meant to promise to fight; later it came to mean carrying on the fight itself. The modern noun and verb share a history but no longer share a meaning.",
+    "affixes": [],
+    "forms": [
+     "wages",
+     "waged",
+     "waging"
+    ]
+   },
+   {
+    "word": "minimum wage",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The lowest pay for an hour, a day or a month of work that the law allows an employer to give.",
+    "bn": "ন্যূনতম মজুরি",
+    "ipa": "/ˌmɪnɪməm ˈweɪdʒ/",
+    "say": "min-ih-mum WAYJ",
+    "ex": {
+     "everyday": "She works in a shop for the minimum wage and studies in the evening.",
+     "professional": "The owner said that a higher minimum wage would increase the restaurant's costs.",
+     "speaking": "When I was a student I worked for minimum wage in a call center, so I know how hard it is to save money.",
+     "writing": "Supporters of a higher minimum wage argue that it reduces poverty among working families."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "raise the minimum wage",
+     "earn the minimum wage",
+     "work for minimum wage",
+     "the national minimum wage",
+     "a minimum wage job",
+     "below the minimum wage"
+    ],
+    "grammar": "Usually singular with \"the\": the minimum wage. After \"work for\", \"earn\" and \"on\" it is often used with no article: work for minimum wage, be on minimum wage. Before a noun a hyphen is common: a minimum-wage job.",
+    "mistakes": "The usual term is \"the minimum wage\", not \"the minimal wage\". It is set by law; for the lowest pay that one company happens to offer, say \"the lowest pay\" or \"the starting pay\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "minimum = the least; wage = pay. The minimum wage is the floor: pay may rise above it, but may not fall below it.",
+    "formation": "minimum (adjective: the smallest that is allowed) + wage (noun) → minimum wage (noun), a compound written as two words. It does not mean any small wage: it is the lowest pay that the law permits.",
+    "affixes": [],
+    "forms": [
+     "minimum wages"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "money",
+  "base": "money",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "business",
+   "ielts"
+  ],
+  "topics": [
+   "economy",
+   "society"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Money is the noun: the coins, paper notes and bank balances that people use to buy things and to pay for work. Pocket money is a small amount of money that parents give a child regularly to spend. Monetary is the formal adjective: connected with money, especially the money of a whole country. Monetary was not made from the English word money; both come separately from the same Latin word, moneta, which is why the spelling changes from money to monet-.",
+  "root": {
+   "form": "moneta",
+   "origin": "Latin",
+   "meaning": "the place where coins were made; coins. It reached English through Old French moneie."
+  },
+  "usage": {
+   "basic": "When I was a child, my father gave me a little money every week to spend as I liked.",
+   "improved": "When I was a child, my father gave me pocket money every week.",
+   "target": "pocket money",
+   "why": "\"Pocket money\" names exactly this: a small regular amount that a child may spend freely. Two words replace a long explanation.",
+   "avoid": "\"Pocket money\" is mainly British; Americans usually say \"allowance\". And do not use \"monetary\" in everyday talk about your own money: \"I have monetary problems\" sounds strange; say \"I have money problems\" or, more formally, \"financial problems\"."
+  },
+  "related": [
+   {
+    "word": "cash",
+    "note": "Money in the form of coins and paper notes, not a card or a bank transfer."
+   },
+   {
+    "word": "currency",
+    "note": "The money of one country: the taka, the dollar, the euro."
+   },
+   {
+    "word": "financial",
+    "note": "The common adjective for the money matters of people and companies (financial problems, financial help). Monetary is narrower and more formal."
+   },
+   {
+    "word": "allowance",
+    "note": "The American word for a child's pocket money; also any regular sum given for a purpose, such as a travel allowance."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "momentary",
+    "note": "Lasting only a moment (a momentary silence). It differs from monetary by a few letters, but it is about time, not money."
+   }
+  ],
+  "members": [
+   {
+    "word": "money",
+    "pos": "noun",
+    "role": "base",
+    "def": "What people use to buy things and to pay for work: coins, paper notes, and the amounts kept in a bank.",
+    "bn": "টাকা; টাকাপয়সা; অর্থ",
+    "ipa": "/ˈmʌni/",
+    "say": "MUN-ee",
+    "ex": {
+     "everyday": "I don't have enough money for a taxi, so let's take the bus.",
+     "professional": "The new software will save the company a lot of money over the next two years.",
+     "speaking": "I try to save a little money every month, because I want to study abroad one day.",
+     "writing": "Money alone cannot solve the problems of a school that lacks trained teachers."
+    },
+    "syn": [
+     "cash",
+     "funds"
+    ],
+    "ant": [],
+    "col": [
+     "save money",
+     "spend money on",
+     "earn money",
+     "make money",
+     "waste money",
+     "raise money"
+    ],
+    "grammar": "Uncountable noun: no \"a\" and no plural in normal use. Say much money, a lot of money, a little money, some money. The verb is singular: \"The money is on the table.\" You spend money on something and pay money for something.",
+    "mistakes": "Do not say \"many money\", \"moneys\" or \"The money are\". Say \"a lot of money\" or \"much money\", and \"The money is\". In a question, ask \"How much money?\", not \"How many money?\"",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "MONey: from MONday to Friday you work for it, and on the weekend you spend it.",
+    "formation": "A simple base word. It came through Old French moneie from Latin moneta, the Roman name for the place where coins were made.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "pocket money",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A small amount of money that parents give a child regularly, to spend as the child likes.",
+    "bn": "হাতখরচ",
+    "ipa": "/ˈpɑːkɪt ˌmʌni/",
+    "say": "PAH-kit mun-ee",
+    "ex": {
+     "everyday": "My daughter saves her pocket money to buy storybooks.",
+     "professional": "The bank offers a special account that helps parents teach their children to manage pocket money.",
+     "speaking": "When I was about ten, I got a little pocket money every Friday, and I usually spent it on snacks.",
+     "writing": "Giving children pocket money can teach them to plan their spending from an early age."
+    },
+    "syn": [
+     "allowance"
+    ],
+    "ant": [],
+    "col": [
+     "get pocket money",
+     "give someone pocket money",
+     "weekly pocket money",
+     "save your pocket money",
+     "spend your pocket money on",
+     "earn some pocket money"
+    ],
+    "grammar": "Uncountable: no \"a\" and no plural. Mainly British English; in American English the usual word is \"allowance\", which is countable (an allowance). It can also mean a small amount of spending money for an adult: \"a weekend job to earn some pocket money\".",
+    "mistakes": "Do not say \"a pocket money\" or \"pocket moneys\". Say \"some pocket money\" or \"my pocket money\". It does not mean whatever money is in your pocket; for that, say \"the money in my pocket\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "Money small enough to live in a child's pocket: a little each week, to spend freely.",
+    "formation": "pocket (noun) + money (noun) → pocket money (noun), a compound written as two words. The meaning is narrower than the parts suggest: not any money in a pocket, but a small regular sum for personal spending, especially a child's.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "monetary",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with money, especially with the money of a whole country and the way it is controlled.",
+    "bn": "আর্থিক; মুদ্রাসংক্রান্ত",
+    "ipa": "/ˈmɑːnɪteri/",
+    "say": "MAH-nih-tair-ee",
+    "ex": {
+     "everyday": "The old ring has little monetary value, but it means a lot to my mother.",
+     "professional": "The court ordered the company to pay monetary compensation to the injured worker.",
+     "speaking": "For me the monetary reward isn't the main thing; I want a job that I actually enjoy.",
+     "writing": "A country's monetary policy can influence prices, savings and the level of employment."
+    },
+    "syn": [
+     "financial"
+    ],
+    "ant": [],
+    "col": [
+     "monetary policy",
+     "monetary value",
+     "monetary reward",
+     "monetary compensation",
+     "monetary system"
+    ],
+    "grammar": "Adjective, almost always before a noun: monetary policy, monetary value. It is formal and is not used with \"very\". The adverb monetarily exists but is rare.",
+    "mistakes": "Do not confuse monetary with momentary (lasting a very short time). And monetary is not a general replacement for financial: say \"financial problems\" and \"financial help\", but \"monetary policy\" and \"monetary value\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "MONETary keeps the old Latin spelling of money, moneta. When you see monet-, think \"money\" in the formal language of banks and governments.",
+    "formation": "Not formed from English money + an ending. Monetary was taken from Latin monetarius (connected with coins), which comes from moneta, the same Latin word that gave English \"money\" through French. So the two words are true relatives, but the stem is monet-, not money-, and the ending is -ary.",
+    "affixes": [
+     "-ary"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "litigate",
+  "base": "litigate",
+  "lists": [
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "crime",
+   "government",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Litigate is the action: to take a disagreement to a court of law. Litigation is the process of doing this. A litigant is a person or organization that takes part in a court case. Litigious describes a person or a society that goes to court too easily.",
+  "root": {
+   "form": "litigare",
+   "origin": "Latin",
+   "meaning": "to carry on a dispute: lis, lit- (a lawsuit, a quarrel) + agere (to drive, to carry on)"
+  },
+  "usage": {
+   "basic": "The two firms reached an agreement because fighting in court would take years and cost a lot of money.",
+   "improved": "The two firms reached an agreement to avoid years of costly litigation.",
+   "target": "litigation",
+   "why": "\"Litigation\" is the exact name for the whole process of fighting a case in court. One noun replaces \"fighting in court\", and the sentence sounds like real business or legal writing.",
+   "avoid": "Do not use these words for small personal arguments or for criminal trials. \"I will litigate with my brother about the television\" is a joke, not normal English. When the state takes a person to court for a crime, the verb is \"prosecute\". In everyday speech, say \"sue\" or \"take somebody to court\"."
+  },
+  "related": [
+   {
+    "word": "sue",
+    "note": "The everyday verb: to start a court case against a person or company, usually to get money. You sue a person; you litigate a case."
+   },
+   {
+    "word": "lawsuit",
+    "note": "One court case between people or organizations. It is countable (a lawsuit, two lawsuits), while litigation is the general process and is uncountable."
+   },
+   {
+    "word": "settle",
+    "note": "To end a legal disagreement by agreement, without waiting for a judge's decision. It is the usual alternative to litigating."
+   },
+   {
+    "word": "prosecute",
+    "note": "To take a person to court for a crime. This is done by the state; litigation is mainly about disputes between private people or organizations."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "mitigate",
+    "note": "To make something bad less serious (mitigate the damage). Only the first letter is different, but the meaning has nothing to do with courts."
+   }
+  ],
+  "members": [
+   {
+    "word": "litigate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To take a disagreement to a court of law so that a judge can decide it.",
+    "bn": "মামলা করা; আদালতে মামলা লড়া",
+    "ipa": "/ˈlɪtɪɡeɪt/",
+    "say": "LIT-ih-gayt",
+    "ex": {
+     "everyday": "My neighbor threatened to litigate over the broken fence, but in the end we simply shared the cost.",
+     "professional": "Our lawyers advised us not to litigate, because the case could take three years.",
+     "speaking": "I think most people would rather talk to each other than litigate, because court cases are slow and expensive.",
+     "writing": "When ordinary citizens cannot afford to litigate, their legal rights exist only on paper."
+    },
+    "syn": [
+     "sue",
+     "go to court",
+     "take legal action"
+    ],
+    "ant": [
+     "settle"
+    ],
+    "col": [
+     "litigate a case",
+     "litigate a claim",
+     "litigate a dispute",
+     "choose to litigate",
+     "afford to litigate"
+    ],
+    "grammar": "Verb, with or without an object: litigate a claim; the company chose to litigate. It is used mostly by lawyers and in news about the law. In everyday speech people say \"sue somebody\" or \"take somebody to court\".",
+    "mistakes": "The object of litigate is a case, a claim or a dispute, not a person. Say \"She sued her employer\", not \"She litigated her employer\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "Litigate ends like navigate. To litigate is to navigate a disagreement through the courts.",
+    "formation": "From Latin litigare (to carry on a dispute): lit- (a lawsuit) + a form of agere (to drive). The ending -ate marks the verb.",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "litigates",
+     "litigated",
+     "litigating"
+    ]
+   },
+   {
+    "word": "litigation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The process of taking a disagreement to a court of law and fighting it there.",
+    "bn": "মামলা-মোকদ্দমা; আইনি লড়াই",
+    "ipa": "/ˌlɪtɪˈɡeɪʃən/",
+    "say": "lit-ih-GAY-shun",
+    "ex": {
+     "everyday": "After two years of litigation, the two brothers finally agreed to divide the land.",
+     "professional": "The firm set aside money to cover the cost of possible litigation.",
+     "speaking": "In my opinion, litigation should be the last choice, after talking and mediation have both failed.",
+     "writing": "Lengthy litigation places a heavy burden on the courts and on the people involved."
+    },
+    "syn": [
+     "legal action",
+     "legal proceedings",
+     "court action"
+    ],
+    "ant": [],
+    "col": [
+     "costly litigation",
+     "lengthy litigation",
+     "civil litigation",
+     "avoid litigation",
+     "the threat of litigation",
+     "litigation costs"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Common patterns: litigation over or about something; litigation against somebody; years of litigation. For one case, use the countable noun \"lawsuit\".",
+    "mistakes": "Do not write \"a litigation\" or \"many litigations\" for single court cases. Say \"a lawsuit\", \"many lawsuits\" or \"a great deal of litigation\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "litigate → litigation, like negotiate → negotiation. Negotiation happens at a table; litigation happens in a courtroom.",
+    "formation": "litigate (verb) + -ion → litigation (noun). The final -e is dropped.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": []
+   },
+   {
+    "word": "litigant",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person or organization that is one of the two sides in a court case about a private disagreement.",
+    "bn": "মামলার পক্ষ; বাদী বা বিবাদী",
+    "ipa": "/ˈlɪtɪɡənt/",
+    "say": "LIT-ih-gunt",
+    "ex": {
+     "everyday": "The judge asked each litigant to explain the problem in simple words.",
+     "professional": "The court offers free guidance to litigants who do not have a lawyer.",
+     "speaking": "I once watched a court hearing where both litigants were from the same family, which was quite sad.",
+     "writing": "Long delays in the courts harm every litigant, whether that person wins or loses in the end."
+    },
+    "syn": [
+     "party",
+     "claimant"
+    ],
+    "ant": [],
+    "col": [
+     "a private litigant",
+     "the litigants in a case",
+     "a successful litigant",
+     "the losing litigant",
+     "litigants without lawyers"
+    ],
+    "grammar": "Countable noun for a person or an organization. A litigant is one side in the case, not the lawyer. A lawyer who argues cases in court is called a litigator, mainly in American English.",
+    "mistakes": "Do not use litigant for the lawyer, or for a person accused of a crime. The lawyer is an attorney or a litigator; the accused person in a criminal trial is the defendant.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "-ant often names the person who does something: applicant, participant, litigant. The litigant is the one who litigates.",
+    "formation": "litigate (verb), with -ate replaced by -ant (a person who does something) → litigant (noun).",
+    "affixes": [
+     "-ant"
+    ],
+    "forms": [
+     "litigants"
+    ]
+   },
+   {
+    "word": "litigious",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Too ready to take people to court over disagreements.",
+    "bn": "মামলাবাজ",
+    "ipa": "/lɪˈtɪdʒəs/",
+    "say": "lih-TIJ-us",
+    "ex": {
+     "everyday": "Our landlord is so litigious that nobody dares to complain about the building.",
+     "professional": "Because it works in a litigious industry, the company checks every contract twice.",
+     "speaking": "I wouldn't like to live in a very litigious society, where people sue each other over small accidents.",
+     "writing": "In a highly litigious culture, doctors may order unnecessary tests simply to protect themselves from lawsuits."
+    },
+    "syn": [
+     "quick to sue"
+    ],
+    "ant": [],
+    "col": [
+     "a litigious society",
+     "a litigious culture",
+     "highly litigious",
+     "increasingly litigious",
+     "a litigious client"
+    ],
+    "grammar": "Adjective, before a noun (a litigious society) or after be or become (people have become more litigious). It is a criticism: it suggests that someone sues too easily.",
+    "mistakes": "The g is soft, like j: lih-TIJ-us, unlike the hard g of litigate. Also, litigious does not mean \"connected with the law\" in general: say \"legal costs\", not \"litigious costs\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "-ious often means \"full of\": ambitious, suspicious. A litigious person is full of lawsuits.",
+    "formation": "litig- (the stem of litigate) + -ious (full of, tending to) → litigious (adjective). The g becomes soft before i.",
+    "affixes": [
+     "-ious"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "loathe",
+  "base": "loathe",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "psychology",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Loathe is the verb: to hate someone or something very strongly. Loathsome is the adjective for a thing or person that causes this feeling: very unpleasant, disgusting. Loath, without the final e, is the old adjective from which the verb grew; today it means unwilling, as in \"loath to admit it\". The feeling itself is called loathing.",
+  "root": {
+   "form": "lāth",
+   "origin": "Old English",
+   "meaning": "hateful, hostile, unpleasant"
+  },
+  "usage": {
+   "basic": "I really, really hate waiting in long lines.",
+   "improved": "I loathe waiting in long lines.",
+   "target": "loathe",
+   "why": "\"Loathe\" is one strong verb in place of \"really, really hate\". It shows a deep dislike, often mixed with disgust, without repeating \"really\".",
+   "avoid": "Do not use \"loathe\" for a mild dislike: \"I loathe this pen\" sounds comic unless you are joking. It is also too emotional for a formal complaint: write \"I am very dissatisfied with the service\", not \"I loathe your service\". And it is not normally used in the continuous: say \"I loathe it\", not \"I am loathing it\"."
+  },
+  "related": [
+   {
+    "word": "detest",
+    "note": "Very close in meaning to loathe and a little more formal. Both are stronger than hate."
+   },
+   {
+    "word": "despise",
+    "note": "To dislike someone and also feel that they deserve no respect. Loathe is about hatred and disgust; despise adds looking down on someone."
+   },
+   {
+    "word": "reluctant",
+    "note": "Not willing to do something. This is the common everyday word for the formal adjective loath."
+   }
+  ],
+  "members": [
+   {
+    "word": "loathe",
+    "pos": "verb",
+    "role": "base",
+    "def": "To hate someone or something very much, often with a feeling of disgust.",
+    "bn": "তীব্র ঘৃণা করা; চরম অপছন্দ করা",
+    "ipa": "/loʊð/",
+    "say": "LOHDH",
+    "ex": {
+     "everyday": "My little brother loathes broccoli and hides it under his rice.",
+     "professional": "Most employees loathe the new time-tracking software, so few of them use it properly.",
+     "speaking": "To be honest, I loathe getting up before sunrise, but my job starts at six.",
+     "writing": "People who loathe their work are unlikely to do it well, however high the salary may be."
+    },
+    "syn": [
+     "detest",
+     "despise",
+     "hate"
+    ],
+    "ant": [
+     "love",
+     "adore"
+    ],
+    "col": [
+     "loathe the idea of",
+     "loathe each other",
+     "absolutely loathe",
+     "loathe doing something",
+     "loathe the thought of",
+     "love it or loathe it"
+    ],
+    "grammar": "Transitive verb: loathe + noun (loathe violence) or loathe + -ing (loathe waiting). It is not normally used in the continuous. Make it stronger with \"absolutely\", not \"very much\". The th is the soft sound of \"this\" and \"breathe\". The noun for the feeling is loathing (\"She looked at him with loathing\"); self-loathing is hatred of yourself.",
+    "mistakes": "After loathe, the usual pattern is the -ing form: \"I loathe ironing\" is more natural than \"I loathe to iron\". Keep the final e: the verb is loathe, while loath, without e, is the adjective that means unwilling.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Loathe ends in -the like breathe, and both are verbs with the soft th of \"this\". You loathe something so much that you can hardly breathe near it.",
+    "formation": "From Old English lāthian, a verb made from the adjective lāth (hateful), which is the modern word loath. The final -e marks the verb and the soft th, as in breath → breathe.",
+    "affixes": [],
+    "forms": [
+     "loathes",
+     "loathed",
+     "loathing"
+    ]
+   },
+   {
+    "word": "loathsome",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very unpleasant; making you feel hatred or disgust.",
+    "bn": "ঘৃণ্য; জঘন্য",
+    "ipa": "/ˈloʊðsəm/",
+    "say": "LOHDH-sum",
+    "ex": {
+     "everyday": "There was a loathsome smell coming from the blocked drain.",
+     "professional": "The manager described the online abuse of her staff as loathsome and reported it to the police.",
+     "speaking": "I find cruelty to animals absolutely loathsome, and I can't watch videos of it.",
+     "writing": "Most societies regard crimes against children as especially loathsome and punish them severely."
+    },
+    "syn": [
+     "disgusting",
+     "repulsive",
+     "vile",
+     "hateful"
+    ],
+    "ant": [
+     "delightful",
+     "pleasant",
+     "lovable"
+    ],
+    "col": [
+     "a loathsome crime",
+     "a loathsome smell",
+     "a loathsome creature",
+     "utterly loathsome",
+     "find something loathsome"
+    ],
+    "grammar": "Adjective, before a noun (a loathsome crime) or after be or find (I find it loathsome). It is already very strong, so use \"utterly\" or \"absolutely\" with it, not \"very\". It is rather literary; in casual speech people say \"disgusting\" or \"horrible\".",
+    "mistakes": "Loathsome describes the thing that causes the feeling, not the person who feels it. \"I am loathsome of liars\" is wrong; say \"I loathe liars\" or \"I find liars loathsome\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "-some means \"causing\": troublesome causes trouble, tiresome makes you tired, loathsome makes you loathe it.",
+    "formation": "loath (in its old sense, hateful) + -some (causing) → loathsome (adjective). A learner can think of it as loathe without the final -e, plus -some.",
+    "affixes": [
+     "-some"
+    ],
+    "forms": []
+   },
+   {
+    "word": "loath",
+    "alt": [
+     "loth"
+    ],
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Not willing to do something; reluctant.",
+    "bn": "অনিচ্ছুক; নারাজ",
+    "ipa": "/loʊθ/",
+    "say": "LOHTH",
+    "ex": {
+     "everyday": "My father was loath to throw away his old radio, even though it no longer worked.",
+     "professional": "The board is loath to raise prices while so many customers are struggling.",
+     "speaking": "I'm always loath to give advice about relationships, because I never know the whole story.",
+     "writing": "Governments are often loath to introduce unpopular taxes shortly before an election."
+    },
+    "syn": [
+     "reluctant",
+     "unwilling"
+    ],
+    "ant": [
+     "willing",
+     "eager",
+     "keen"
+    ],
+    "col": [
+     "loath to admit",
+     "loath to leave",
+     "loath to give up",
+     "loath to criticize",
+     "be loath to do something"
+    ],
+    "grammar": "Adjective used only after a verb such as be, seem or feel, and almost always followed by to + verb: be loath to do something. It is never used before a noun. It is fairly formal; in everyday speech \"reluctant\" and \"unwilling\" are more common. The th is the hard sound of \"both\".",
+    "mistakes": "Do not add an e: \"I am loathe to complain\" is a very common spelling slip. Loathe, with e, is the verb \"to hate\"; loath, without e, is the adjective \"unwilling\". Also, loath does not mean that you hate something, only that you do not want to do it.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "Loath rhymes with both and has no e at the end. Think: \"I am loath to do both jobs\", meaning I do not want to.",
+    "formation": "loath (adjective) is the oldest word of the family: Old English lāth (hateful, hostile). The verb loathe was made from it. Over time loath weakened from \"hateful\" to \"unwilling\", while loathe kept the strong meaning.",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "lucid",
+  "base": "lucid",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "education",
+   "psychology"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Lucid is the adjective: clear and easy to understand, or able to think clearly. Lucidity is the noun for this quality. Lucidly is the adverb: in a clear way that is easy to follow.",
+  "root": {
+   "form": "lucidus",
+   "origin": "Latin",
+   "meaning": "bright, clear; from lux (light)"
+  },
+  "usage": {
+   "basic": "Her explanation of the new tax rules was very clear and easy to follow.",
+   "improved": "Her explanation of the new tax rules was lucid and well organized.",
+   "target": "lucid",
+   "why": "\"Lucid\" praises the thinking and the words together: the ideas are in good order and the language is clear. One exact word replaces \"very clear and easy to follow\".",
+   "avoid": "Do not use \"lucid\" for things that are clear to the eye, or to mean \"obvious\". In modern English we do not say \"lucid water\" or \"a lucid photo\", and \"It is lucid that he is lying\" is wrong; say \"clear\" in all three. Lucid is for explanations, writing, thinking and a person's state of mind."
+  },
+  "related": [
+   {
+    "word": "clear",
+    "note": "The simple everyday word. Lucid is more formal and is used only for language, thinking and the mind."
+   },
+   {
+    "word": "coherent",
+    "note": "With all the parts fitting together in a logical way. A lucid explanation is both coherent and easy to follow."
+   },
+   {
+    "word": "articulate",
+    "note": "Able to express ideas well in speech. It describes the speaker; lucid more often describes the explanation."
+   },
+   {
+    "word": "elucidate",
+    "note": "A formal verb: to make something clear by explaining it. It contains the same Latin idea of light."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "lurid",
+    "note": "Shocking, or too brightly colored (lurid details of a crime). It looks similar, but it is a negative word and has nothing to do with clear thinking."
+   }
+  ],
+  "members": [
+   {
+    "word": "lucid",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Clear and easy to understand.",
+    "bn": "প্রাঞ্জল; সুস্পষ্ট; সহজবোধ্য",
+    "ipa": "/ˈluːsɪd/",
+    "say": "LOO-sid",
+    "ex": {
+     "everyday": "The mechanic gave me a lucid explanation of what was wrong with the engine.",
+     "professional": "Her report is lucid and short, so the directors read all of it.",
+     "speaking": "My favorite teacher was so lucid that even the hardest topics in physics seemed simple.",
+     "writing": "A lucid argument, supported by relevant examples, persuades readers more effectively than complicated language."
+    },
+    "syn": [
+     "clear",
+     "coherent",
+     "easy to follow"
+    ],
+    "ant": [
+     "confused",
+     "unclear",
+     "muddled"
+    ],
+    "col": [
+     "a lucid explanation",
+     "a lucid account",
+     "lucid prose",
+     "a lucid moment",
+     "remain lucid",
+     "a lucid dream"
+    ],
+    "grammar": "Adjective, before a noun (a lucid account) or after be, remain or seem (she remained lucid). Comparative: more lucid. It is used for writing, speech and explanations, and for a person whose mind is clear. A lucid dream is a dream in which you know that you are dreaming.",
+    "mistakes": "Do not use lucid for \"obvious\" or for clear glass, water or sky. \"It is lucid that prices will rise\" should be \"It is clear that prices will rise\".",
+    "cefr": "C1",
+    "senses": [
+     {
+      "id": "lucid|adjective#2",
+      "def": "Able to think and speak clearly, especially for a short time during an illness or in old age.",
+      "bn": "প্রকৃতিস্থ; সজ্ঞান",
+      "ex": "My grandfather was lucid this morning and asked about every grandchild by name."
+     }
+    ],
+    "freq": "medium",
+    "memory": "Lucid comes from the Latin word for light. A lucid explanation switches the light on in your head.",
+    "formation": "From Latin lucidus (bright, clear), from lux (light). The ending -id also appears in vivid, rapid and solid.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "lucidity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being clear and easy to understand, or of being able to think clearly.",
+    "bn": "প্রাঞ্জলতা; স্পষ্টতা",
+    "ipa": "/luːˈsɪdəti/",
+    "say": "loo-SID-uh-tee",
+    "ex": {
+     "everyday": "I admire the lucidity of her instructions: nobody ever has to ask what she means.",
+     "professional": "The lucidity of the proposal impressed the client more than its length.",
+     "speaking": "What I like most about this author is the lucidity of his style, because I never have to read a sentence twice.",
+     "writing": "Lucidity of expression is essential in public health messages, which must be understood by everyone."
+    },
+    "syn": [
+     "clarity",
+     "clearness"
+    ],
+    "ant": [
+     "confusion",
+     "vagueness"
+    ],
+    "col": [
+     "lucidity of thought",
+     "lucidity of expression",
+     "a moment of lucidity",
+     "with great lucidity",
+     "remarkable lucidity"
+    ],
+    "grammar": "Uncountable noun: no plural. Common patterns: the lucidity of something; with lucidity; a moment or period of lucidity (a short time when a sick or confused person thinks clearly). It is formal; \"clarity\" is the more common word.",
+    "mistakes": "The noun is uncountable: \"She writes with great lucidity\", not \"with a great lucidity\". Notice that the stress moves: LOO-sid, but loo-SID-uh-tee.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "-ity makes a quality noun: clear → clarity, lucid → lucidity. The two nouns mean almost the same thing.",
+    "formation": "lucid (adjective) + -ity → lucidity (noun). The stress moves to the second syllable.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": []
+   },
+   {
+    "word": "lucidly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is clear and easy to understand.",
+    "bn": "প্রাঞ্জলভাবে; সুস্পষ্টভাবে",
+    "ipa": "/ˈluːsɪdli/",
+    "say": "LOO-sid-lee",
+    "ex": {
+     "everyday": "The guide explained the history of the fort so lucidly that even the children listened.",
+     "professional": "Please set out the risks lucidly in the first paragraph of the report.",
+     "speaking": "I try to speak lucidly in presentations, so I plan three main points and stick to them.",
+     "writing": "A good textbook presents difficult ideas lucidly without making them seem simpler than they are."
+    },
+    "syn": [
+     "clearly",
+     "plainly",
+     "coherently"
+    ],
+    "ant": [
+     "vaguely",
+     "confusingly"
+    ],
+    "col": [
+     "explain lucidly",
+     "write lucidly",
+     "argue lucidly",
+     "think lucidly",
+     "lucidly written",
+     "lucidly presented"
+    ],
+    "grammar": "Adverb of manner. It usually comes after the verb or its object (explain something lucidly) or before a past participle (a lucidly written guide).",
+    "mistakes": "Lucidly is about how well something is explained or thought out, not about how well you can see or hear it. \"I could hear her lucidly\" is wrong; say \"I could hear her clearly\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "lucid + ly. If the reader never has to ask \"What does this mean?\", you have written lucidly.",
+    "formation": "lucid (adjective) + -ly → lucidly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,1273 @@
+[
+ {
+  "id": "nutrition",
+  "base": "nutrition",
+  "lists": [
+   "healthcare",
+   "science",
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "healthcare",
+   "science",
+   "society",
+   "education"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Nutrition is the food your body needs and the process of using it; it is also the science of food and health. Nutritious describes food that is good for the body. Nutritional describes anything connected with nutrition. A nutrient is one useful substance in food, such as a vitamin. A nutritionist is an expert who advises people on food. Malnutrition is poor health caused by too little good food. Nourish is the older verb from the same root: to give a living thing the food it needs.",
+  "root": {
+   "form": "nutrire",
+   "origin": "Latin",
+   "meaning": "to feed, to nourish (the same root as \"nurse\" and \"nurture\")"
+  },
+  "usage": {
+   "basic": "Children need food that is good for their bodies to grow well.",
+   "improved": "Children need nutritious food to grow well.",
+   "target": "nutritious",
+   "why": "\"Nutritious\" says in one word that the food contains the vitamins, protein and other things the body needs. \"Good food\" could just mean tasty food.",
+   "avoid": "Do not use \"nutritious\" to mean tasty or filling. A cake can be delicious without being nutritious. And do not say \"nutritious value\" — the fixed phrase is \"nutritional value\"."
+  },
+  "related": [
+   {
+    "word": "diet",
+    "note": "The food a person usually eats, or a special eating plan. Nutrition is the science and the result; diet is what is on your plate."
+   },
+   {
+    "word": "vitamin",
+    "note": "One type of nutrient that the body needs in small amounts, such as vitamin C."
+   },
+   {
+    "word": "nurture",
+    "note": "To care for and help something grow, especially a child or a talent. It comes from the same Latin root but is used for care, not food."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "nutritive",
+    "note": "A rare technical adjective meaning \"connected with nutrition\". In normal English use \"nutritional\" or \"nutritious\" instead."
+   }
+  ],
+  "members": [
+   {
+    "word": "nutrition",
+    "pos": "noun",
+    "role": "base",
+    "def": "The food that your body needs to grow and stay healthy, and the process of getting it; also the study of food and health.",
+    "bn": "পুষ্টি",
+    "ipa": "/nuˈtrɪʃən/",
+    "say": "noo-TRISH-un",
+    "ex": {
+     "everyday": "Good nutrition is important for growing children.",
+     "professional": "The dietitian reviewed the patient's nutrition before the surgery.",
+     "speaking": "I started paying attention to nutrition after I gained weight during my first job.",
+     "writing": "Poor nutrition in early childhood can have lasting effects on a child's ability to learn."
+    },
+    "syn": [
+     "nourishment",
+     "diet",
+     "food"
+    ],
+    "ant": [
+     "malnutrition"
+    ],
+    "col": [
+     "good nutrition",
+     "poor nutrition",
+     "proper nutrition",
+     "child nutrition",
+     "nutrition education",
+     "nutrition label"
+    ],
+    "grammar": "Uncountable noun. No plural and no \"a\". Often used before another noun: nutrition advice, nutrition label.",
+    "mistakes": "Do not say \"a nutrition\" or \"nutritions\". Not \"This food has many nutritions\" but \"This food has many nutrients\".",
+    "cefr": "C1",
+    "freq": "high",
+    "memory": "NUTrition: NUTs are full of nutrition — an easy picture to keep in mind.",
+    "formation": "Latin nutrire (to feed) + -tion → nutrition (noun).",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": []
+   },
+   {
+    "word": "nutritious",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Full of the things your body needs to stay healthy and grow.",
+    "bn": "পুষ্টিকর",
+    "ipa": "/nuˈtrɪʃəs/",
+    "say": "noo-TRISH-us",
+    "ex": {
+     "everyday": "Lentils are cheap, tasty and very nutritious.",
+     "professional": "The hospital kitchen provides nutritious meals for patients with special needs.",
+     "speaking": "I try to eat a nutritious breakfast, usually eggs and fruit, before I start work.",
+     "writing": "Schools should provide free, nutritious lunches so that all children can concentrate in class."
+    },
+    "syn": [
+     "nourishing",
+     "healthy",
+     "wholesome"
+    ],
+    "ant": [
+     "unhealthy"
+    ],
+    "col": [
+     "nutritious food",
+     "nutritious meal",
+     "nutritious diet",
+     "highly nutritious",
+     "nutritious breakfast"
+    ],
+    "grammar": "Adjective. Before a noun (a nutritious meal) or after be (Fish is nutritious). Comparative: more nutritious.",
+    "mistakes": "Use it only for food and drink. Not \"a nutritious lifestyle\" but \"a healthy lifestyle\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ous = full of: dangerous is full of danger, nutritious is full of nutrition.",
+    "formation": "nutrition (noun) − n + -us → nutritious (adjective): -tion changes to -tious.",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "nutritional",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with the food the body needs and with its effect on health.",
+    "bn": "পুষ্টিগত, পুষ্টি-সংক্রান্ত",
+    "ipa": "/nuˈtrɪʃənəl/",
+    "say": "noo-TRISH-uh-nul",
+    "ex": {
+     "everyday": "I always check the nutritional information on the back of the packet.",
+     "professional": "The patient was referred for a nutritional assessment after losing weight quickly.",
+     "speaking": "I avoid instant noodles because they have very little nutritional value.",
+     "writing": "Fast food is popular among teenagers despite its low nutritional value."
+    },
+    "syn": [
+     "dietary"
+    ],
+    "ant": [],
+    "col": [
+     "nutritional value",
+     "nutritional information",
+     "nutritional needs",
+     "nutritional supplement",
+     "nutritional content"
+    ],
+    "grammar": "Adjective. Only before a noun: nutritional value. It describes facts about food, not the food itself.",
+    "mistakes": "Nutritious = good for you (a nutritious meal). Nutritional = about nutrition (nutritional value). Not \"a nutritional meal\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Food labels say \"NUTRITIONAL information\" — the facts about the food.",
+    "formation": "nutrition (noun) + -al → nutritional (adjective).",
+    "affixes": [
+     "-ion",
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "nutrient",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A substance in food that living things need to live and grow, such as a vitamin, a mineral or protein.",
+    "bn": "পুষ্টি উপাদান",
+    "ipa": "/ˈnuːtriənt/",
+    "say": "NOO-tree-unt",
+    "ex": {
+     "everyday": "Fresh vegetables contain many important nutrients.",
+     "professional": "The blood test showed that the patient was low in several essential nutrients.",
+     "speaking": "I take a vitamin tablet because I worry I don't get enough nutrients from my meals.",
+     "writing": "Processed food is often high in calories but lacks the nutrients required for healthy development."
+    },
+    "syn": [
+     "nourishment",
+     "vitamin",
+     "mineral"
+    ],
+    "ant": [],
+    "col": [
+     "essential nutrients",
+     "rich in nutrients",
+     "absorb nutrients",
+     "lack of nutrients",
+     "nutrient deficiency"
+    ],
+    "grammar": "Countable noun, usually plural: nutrients. Patterns: rich IN nutrients; a source OF nutrients.",
+    "mistakes": "This is the countable word. Say \"many nutrients\", not \"many nutritions\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A nutriENT is an ingrediENT your body needs.",
+    "formation": "Latin nutrire (to feed) + -ent → nutrient (noun).",
+    "affixes": [
+     "-ent"
+    ],
+    "forms": [
+     "nutrients"
+    ]
+   },
+   {
+    "word": "nutritionist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who is an expert on food and health and who advises people on what to eat.",
+    "bn": "পুষ্টিবিদ",
+    "ipa": "/nuˈtrɪʃənɪst/",
+    "say": "noo-TRISH-uh-nist",
+    "ex": {
+     "everyday": "My sister saw a nutritionist to help her plan healthier meals.",
+     "professional": "The clinic's nutritionist meets every newly diagnosed diabetic patient.",
+     "speaking": "If I had more money, I would see a nutritionist to improve my eating habits.",
+     "writing": "Nutritionists recommend that adults eat at least five portions of fruit and vegetables a day."
+    },
+    "syn": [
+     "dietitian"
+    ],
+    "ant": [],
+    "col": [
+     "see a nutritionist",
+     "qualified nutritionist",
+     "nutritionists recommend",
+     "sports nutritionist",
+     "consult a nutritionist"
+    ],
+    "grammar": "Countable noun for a person. Verbs: see / consult a nutritionist.",
+    "mistakes": "In hospitals the official job title is often \"dietitian\". Do not write \"nutritionalist\" or \"nutritioner\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ist is an expert: dentist, scientist, nutritionist.",
+    "formation": "nutrition (noun) + -ist (a person) → nutritionist (noun).",
+    "affixes": [
+     "-ion",
+     "-ist"
+    ],
+    "forms": [
+     "nutritionists"
+    ]
+   },
+   {
+    "word": "malnutrition",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Poor health caused by not eating enough food or not eating enough of the right food.",
+    "bn": "অপুষ্টি",
+    "ipa": "/ˌmælnuˈtrɪʃən/",
+    "say": "mal-noo-TRISH-un",
+    "ex": {
+     "everyday": "The charity gives food to children who are suffering from malnutrition.",
+     "professional": "Elderly patients who live alone should be screened for malnutrition.",
+     "speaking": "Sadly, malnutrition is still a problem in some poor areas of my country.",
+     "writing": "Malnutrition remains a leading cause of child deaths in many developing countries."
+    },
+    "syn": [
+     "undernourishment",
+     "hunger"
+    ],
+    "ant": [
+     "good nutrition"
+    ],
+    "col": [
+     "suffer from malnutrition",
+     "child malnutrition",
+     "severe malnutrition",
+     "chronic malnutrition",
+     "die of malnutrition"
+    ],
+    "grammar": "Uncountable noun. Patterns: suffer FROM malnutrition; die OF / FROM malnutrition.",
+    "mistakes": "Do not write \"bad nutrition disease\" or \"mal-nutrition\". It is one word: malnutrition. A person is \"malnourished\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "mal- = bad: malfunction (works badly), malnutrition (fed badly).",
+    "formation": "mal- (bad, badly) + nutrition → malnutrition (noun).",
+    "affixes": [
+     "mal-",
+     "-ion"
+    ],
+    "forms": []
+   },
+   {
+    "word": "nourish",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To give a person, animal or plant the food it needs to live, grow and stay healthy.",
+    "bn": "পুষ্টি জোগানো, পুষ্ট করা",
+    "ipa": "/ˈnɜːrɪʃ/",
+    "say": "NUR-ish",
+    "ex": {
+     "everyday": "A warm bowl of soup nourishes you on a cold day.",
+     "professional": "Patients who are well nourished recover from surgery more quickly.",
+     "speaking": "My mother always nourished us with home-cooked food instead of snacks from the shop.",
+     "writing": "A society that fails to nourish its children properly cannot expect a healthy, productive workforce."
+    },
+    "syn": [
+     "feed",
+     "sustain",
+     "nurture"
+    ],
+    "ant": [
+     "starve",
+     "deprive"
+    ],
+    "col": [
+     "nourish the body",
+     "well nourished",
+     "nourish the skin",
+     "nourish a child",
+     "nourish the mind"
+    ],
+    "grammar": "Transitive verb: nourish + noun. Often passive or as a participle: well nourished, poorly nourished. Rather formal.",
+    "mistakes": "For giving a meal, use \"feed\": \"I fed the baby\", not \"I nourished the baby\". \"Nourish\" is about keeping someone healthy over time.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "A NURse helps you get well; food that NOURishes keeps you well. Both come from the same root.",
+    "formation": "Latin nutrire → Old French norir / noriss- → nourish (verb). The same root as nutrition, with a different spelling.",
+    "affixes": [
+     "-ish"
+    ],
+    "forms": [
+     "nourishes",
+     "nourished",
+     "nourishing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "psychology",
+  "base": "psychology",
+  "lists": [
+   "awl",
+   "healthcare",
+   "science",
+   "ielts",
+   "oxford3000"
+  ],
+  "topics": [
+   "healthcare",
+   "science",
+   "education",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Psychology is the science of the mind and behavior. Psychological describes anything connected with the mind and feelings. Psychologically describes how something affects the mind. A psychologist is a trained expert who studies the mind or helps people with their thoughts and feelings.",
+  "root": {
+   "form": "psyche + -logy",
+   "origin": "Greek",
+   "meaning": "the mind or soul + the study of"
+  },
+  "usage": {
+   "basic": "Losing a job can cause problems in a person's mind and feelings.",
+   "improved": "Losing a job can cause psychological problems.",
+   "target": "psychological",
+   "why": "\"Psychological\" is the exact adjective for effects on the mind, feelings and behavior. It is shorter and far more academic than \"problems in a person's mind\".",
+   "avoid": "Do not use \"psychological\" for a simple mood. \"I have a psychological problem with Mondays\" sounds too serious — say \"I don't like Mondays\". Also do not call someone \"a psychological person\"; say \"a thoughtful person\"."
+  },
+  "related": [
+   {
+    "word": "mental",
+    "note": "Connected with the mind. A simpler everyday word: mental health, mental effort."
+   },
+   {
+    "word": "emotional",
+    "note": "Connected with feelings such as love, fear and sadness. Narrower than psychological."
+   },
+   {
+    "word": "behavior",
+    "note": "The way a person acts. Psychology studies both the mind and behavior."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "psychiatry",
+    "note": "The branch of medicine that treats mental illness. A psychiatrist is a medical doctor who can prescribe medication; a psychologist usually cannot."
+   },
+   {
+    "word": "physiology",
+    "note": "The science of how the body works. It looks similar but begins with \"phys-\" (body), not \"psych-\" (mind)."
+   },
+   {
+    "word": "psychic",
+    "note": "A person who claims to know the future or read minds. Not a science and not part of this family in normal use."
+   }
+  ],
+  "members": [
+   {
+    "word": "psychology",
+    "pos": "noun",
+    "role": "base",
+    "def": "The scientific study of the mind and of how people think, feel and behave.",
+    "bn": "মনোবিজ্ঞান",
+    "ipa": "/saɪˈkɑːlədʒi/",
+    "say": "sy-KAH-luh-jee",
+    "ex": {
+     "everyday": "My cousin is studying psychology at university.",
+     "professional": "Understanding the psychology of patients helps staff explain bills more calmly.",
+     "speaking": "I've always been interested in psychology because I want to understand why people behave the way they do.",
+     "writing": "Child psychology suggests that praise is more effective than punishment in shaping behavior."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "study psychology",
+     "child psychology",
+     "human psychology",
+     "psychology of learning",
+     "degree in psychology",
+     "clinical psychology"
+    ],
+    "grammar": "Uncountable noun. Pattern: the psychology OF something / someone. No \"the\" for the subject: She studies psychology.",
+    "mistakes": "The p is silent: say sy-KAH-luh-jee, not \"p-sy-kology\". Spelling: p-s-y-c-h.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Silent P, like in \"pneumonia\". PSYCH = mind, -OLOGY = study of.",
+    "formation": "Greek psyche (mind, soul) + -logy (study) → psychology (noun).",
+    "affixes": [
+     "psych-",
+     "-logy"
+    ],
+    "forms": []
+   },
+   {
+    "word": "psychological",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with the mind and feelings, not the body.",
+    "bn": "মানসিক, মনস্তাত্ত্বিক",
+    "ipa": "/ˌsaɪkəˈlɑːdʒɪkəl/",
+    "say": "sy-kuh-LAH-jih-kul",
+    "ex": {
+     "everyday": "Moving to a new city can have a big psychological effect on children.",
+     "professional": "The plan covers psychological counseling for up to twelve sessions a year.",
+     "speaking": "I think exams put a lot of psychological pressure on young students in my country.",
+     "writing": "Long-term unemployment causes not only financial hardship but also serious psychological harm."
+    },
+    "syn": [
+     "mental",
+     "emotional"
+    ],
+    "ant": [
+     "physical"
+    ],
+    "col": [
+     "psychological effect",
+     "psychological problems",
+     "psychological pressure",
+     "psychological support",
+     "psychological well-being",
+     "psychological impact"
+    ],
+    "grammar": "Adjective. Usually before a noun: psychological support. After be it means \"in the mind, not the body\": The pain is partly psychological.",
+    "mistakes": "Do not say \"psychology problems\" or \"psychologic effect\". Use the adjective \"psychological\": psychological problems.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "The stress jumps to LAH: sy-KAH-luh-jee → sy-kuh-LAH-jih-kul, like biology → biological.",
+    "formation": "psychology (noun) − y + -ical → psychological (adjective).",
+    "affixes": [
+     "psych-",
+     "-ical"
+    ],
+    "forms": []
+   },
+   {
+    "word": "psychologically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is connected with the mind and feelings.",
+    "bn": "মানসিকভাবে, মনস্তাত্ত্বিকভাবে",
+    "ipa": "/ˌsaɪkəˈlɑːdʒɪkli/",
+    "say": "sy-kuh-LAH-jik-lee",
+    "ex": {
+     "everyday": "The long illness was physically and psychologically hard for the whole family.",
+     "professional": "Nurses must be psychologically prepared for the stress of emergency work.",
+     "speaking": "Running helps me psychologically, because it clears my head after a long day.",
+     "writing": "Children who are bullied at school may be psychologically damaged for many years."
+    },
+    "syn": [
+     "mentally",
+     "emotionally"
+    ],
+    "ant": [
+     "physically"
+    ],
+    "col": [
+     "psychologically prepared",
+     "psychologically damaging",
+     "psychologically healthy",
+     "physically and psychologically",
+     "psychologically difficult"
+    ],
+    "grammar": "Adverb. Usually before an adjective or participle (psychologically prepared) or after a verb (It affected him psychologically).",
+    "mistakes": "Spelling: psychological + ly = psychologically. Not \"psychologicaly\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Pair it with its opposite: \"physically AND psychologically\" — body and mind.",
+    "formation": "psychological (adjective) + -ly → psychologically (adverb).",
+    "affixes": [
+     "psych-",
+     "-ical",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "psychologist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A trained expert who studies the mind or helps people with problems in their thoughts and feelings.",
+    "bn": "মনোবিজ্ঞানী",
+    "ipa": "/saɪˈkɑːlədʒɪst/",
+    "say": "sy-KAH-luh-jist",
+    "ex": {
+     "everyday": "After the accident, she talked to a psychologist once a week.",
+     "professional": "The claim was for a session with a licensed clinical psychologist.",
+     "speaking": "If I felt very stressed for a long time, I would definitely see a psychologist.",
+     "writing": "Psychologists argue that too much screen time may harm the social development of young children."
+    },
+    "syn": [
+     "therapist",
+     "counselor"
+    ],
+    "ant": [],
+    "col": [
+     "see a psychologist",
+     "child psychologist",
+     "clinical psychologist",
+     "psychologists believe",
+     "educational psychologist"
+    ],
+    "grammar": "Countable noun for a person. Verbs: see / consult a psychologist.",
+    "mistakes": "A psychologist is not a psychiatrist. A psychiatrist is a medical doctor who can prescribe medicine.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ist is the expert: biology → biologist, psychology → psychologist.",
+    "formation": "psychology (noun) − y + -ist (a person) → psychologist (noun).",
+    "affixes": [
+     "psych-",
+     "-ist"
+    ],
+    "forms": [
+     "psychologists"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "addict",
+  "base": "addict",
+  "lists": [
+   "healthcare",
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "healthcare",
+   "society",
+   "technology",
+   "crime"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "An addict is a person who cannot stop doing or taking something harmful. Addiction is the condition of not being able to stop. Addictive describes the thing that makes people unable to stop. Addicted describes the person who cannot stop.",
+  "root": {
+   "form": "addicere",
+   "origin": "Latin",
+   "meaning": "to give over, to hand someone over to something"
+  },
+  "usage": {
+   "basic": "Many teenagers use social media too much and cannot stop.",
+   "improved": "Many teenagers are addicted to social media.",
+   "target": "addicted",
+   "why": "\"Addicted to\" expresses in two words that someone uses something too much AND cannot control it. It is a strong, clear phrase for essays about technology and health.",
+   "avoid": "Do not use \"addicted\" for a healthy interest in formal writing. \"She is addicted to helping patients\" sounds negative — say \"She is dedicated to helping patients\". The word suggests harm and loss of control."
+  },
+  "related": [
+   {
+    "word": "habit",
+    "note": "Something you do regularly. A habit can be good or bad and can be changed; an addiction is very hard to stop."
+   },
+   {
+    "word": "dependence",
+    "note": "The state of needing something, especially a drug, to feel normal. A more medical word for addiction."
+   },
+   {
+    "word": "obsession",
+    "note": "Something you think about all the time. It is about thoughts; addiction is about a need to do or take something."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "addition",
+    "note": "The act of adding something. \"Addiction\" has a c; \"addition\" does not. \"In addition\" is a linking phrase — never write \"in addiction\"."
+   },
+   {
+    "word": "edict",
+    "note": "An official order from a ruler. It sounds a little like \"addict\" but is unrelated in meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "addict",
+    "pos": "noun",
+    "role": "base",
+    "def": "A person who cannot stop taking a harmful drug or doing a harmful activity.",
+    "bn": "আসক্ত ব্যক্তি, নেশাগ্রস্ত ব্যক্তি",
+    "ipa": "/ˈædɪkt/",
+    "say": "AD-ikt",
+    "ex": {
+     "everyday": "My brother is a real coffee addict; he drinks six cups a day.",
+     "professional": "The center offers counseling and medical care for recovering drug addicts.",
+     "speaking": "I admit I'm a bit of a phone addict, because I check my messages every few minutes.",
+     "writing": "Drug addicts should be offered medical treatment rather than simply being sent to prison."
+    },
+    "syn": [
+     "user",
+     "fanatic"
+    ],
+    "ant": [],
+    "col": [
+     "drug addict",
+     "recovering addict",
+     "heroin addict",
+     "TV addict",
+     "coffee addict"
+    ],
+    "grammar": "Countable noun for a person. Usually has a word before it that names the thing: a drug addict, a gambling addict.",
+    "mistakes": "\"Addict\" is the person (noun), not the adjective. Not \"I am addict to games\" but \"I am addicted to games\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "An ADDict keeps ADDing more — one more cigarette, one more game.",
+    "formation": "Latin addictus (given over) → addict (noun).",
+    "affixes": [],
+    "forms": [
+     "addicts"
+    ]
+   },
+   {
+    "word": "addiction",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A strong need to keep taking or doing something harmful, which is very hard to stop.",
+    "bn": "আসক্তি, নেশা",
+    "ipa": "/əˈdɪkʃən/",
+    "say": "uh-DIK-shun",
+    "ex": {
+     "everyday": "His addiction to online games is affecting his schoolwork.",
+     "professional": "The policy covers inpatient treatment for alcohol and drug addiction.",
+     "speaking": "I think smartphone addiction is a serious issue among people of my age.",
+     "writing": "Addiction to social media has been linked to anxiety and poor sleep among young people."
+    },
+    "syn": [
+     "dependence",
+     "dependency",
+     "habit"
+    ],
+    "ant": [],
+    "col": [
+     "drug addiction",
+     "addiction to gambling",
+     "overcome an addiction",
+     "internet addiction",
+     "fight addiction",
+     "addiction treatment"
+    ],
+    "grammar": "Countable or uncountable noun. Pattern: addiction TO something.",
+    "mistakes": "Do not say \"addiction of drugs\" or \"addiction with phones\". The preposition is \"to\": addiction to drugs.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "addiCtion has a C for \"Can't stop\"; addition (adding) has no c.",
+    "formation": "addict (noun / old verb) + -ion → addiction (noun).",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "addictions"
+    ]
+   },
+   {
+    "word": "addictive",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Making people want more and more, so that it becomes hard to stop.",
+    "bn": "আসক্তি সৃষ্টিকারী, নেশা ধরায় এমন",
+    "ipa": "/əˈdɪktɪv/",
+    "say": "uh-DIK-tiv",
+    "ex": {
+     "everyday": "Be careful, this game is really addictive.",
+     "professional": "Doctors prescribe this painkiller carefully because it is highly addictive.",
+     "speaking": "I find short videos very addictive, so I set a time limit on my phone.",
+     "writing": "Nicotine is a highly addictive substance, which explains why so many smokers fail to quit."
+    },
+    "syn": [
+     "habit-forming",
+     "compulsive"
+    ],
+    "ant": [
+     "non-addictive"
+    ],
+    "col": [
+     "highly addictive",
+     "addictive drug",
+     "addictive substance",
+     "addictive behavior",
+     "addictive game"
+    ],
+    "grammar": "Adjective. Describes the THING: an addictive drug, the game is addictive.",
+    "mistakes": "The thing is addictive; the person is addicted. Not \"I am addictive to coffee\" but \"I am addicted to coffee\" or \"Coffee is addictive\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ive = it does the action: an addictIVE game is the one that hooks you.",
+    "formation": "addict + -ive → addictive (adjective).",
+    "affixes": [
+     "-ive"
+    ],
+    "forms": []
+   },
+   {
+    "word": "addicted",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Unable to stop taking or doing something, especially something harmful.",
+    "bn": "আসক্ত",
+    "ipa": "/əˈdɪktɪd/",
+    "say": "uh-DIK-tid",
+    "ex": {
+     "everyday": "My kids are addicted to cartoons.",
+     "professional": "Patients who become addicted to painkillers need careful medical support.",
+     "speaking": "To be honest, I'm slightly addicted to tea; I can't start my day without it.",
+     "writing": "Children who become addicted to video games may neglect both their studies and their health."
+    },
+    "syn": [
+     "hooked",
+     "dependent"
+    ],
+    "ant": [],
+    "col": [
+     "addicted to drugs",
+     "become addicted",
+     "get addicted",
+     "addicted to social media",
+     "heavily addicted"
+    ],
+    "grammar": "Adjective. Describes the PERSON. Pattern: be / become / get addicted TO + noun or -ing (addicted to gambling).",
+    "mistakes": "Do not say \"addicted with\" or \"addicted in\". Say \"addicted TO\". After \"to\" use a noun or -ing: addicted to watching videos.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "The person is addictED TO it — remember \"ED TO\" together.",
+    "formation": "addict + -ed → addicted (adjective).",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "immune",
+  "base": "immune",
+  "lists": [
+   "healthcare",
+   "science",
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "healthcare",
+   "science",
+   "government"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Immune describes a body that is protected against a disease, or a person who is not affected by something. Immunity is that state of protection. Immunize is the action of protecting someone against a disease, usually with a vaccine. Immunization is the process or program of doing this.",
+  "root": {
+   "form": "in- + munus",
+   "origin": "Latin",
+   "meaning": "not + duty; free from a duty or burden"
+  },
+  "usage": {
+   "basic": "After the injection, the children cannot catch measles.",
+   "improved": "After the vaccine, the children are immune to measles.",
+   "target": "immune",
+   "why": "\"Immune to\" is the exact medical phrase for a body that is protected against a disease. It explains the reason — the body can now fight the disease — in one word.",
+   "avoid": "Do not use \"immune\" just to mean healthy or strong. \"He is very immune\" is wrong — say \"He has a strong immune system\" or \"He rarely gets sick\". You must be immune TO something."
+  },
+  "related": [
+   {
+    "word": "vaccine",
+    "note": "The substance put into the body to make it immune. The vaccine is the tool; immunity is the result."
+   },
+   {
+    "word": "resistant",
+    "note": "Not harmed or affected by something. Bacteria become resistant to antibiotics; people become immune to diseases."
+   },
+   {
+    "word": "infection",
+    "note": "An illness caused by bacteria or a virus entering the body — the thing that immunity protects you from."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "immense",
+    "note": "Extremely large. It starts with \"imm-\" but has no link to health."
+   },
+   {
+    "word": "imminent",
+    "note": "Going to happen very soon. Similar opening letters, completely different meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "immune",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Protected against a disease so that you cannot catch it; also, not affected by something.",
+    "bn": "রোগ প্রতিরোধক্ষম; (কোনো কিছুর প্রভাব থেকে) মুক্ত",
+    "ipa": "/ɪˈmjuːn/",
+    "say": "ih-MYOON",
+    "ex": {
+     "everyday": "I had chickenpox as a child, so I am immune to it now.",
+     "professional": "Patients with a weak immune system must avoid crowded waiting rooms.",
+     "speaking": "I believe eating fruit and sleeping well keeps my immune system strong.",
+     "writing": "No country is immune to the economic effects of a global health crisis."
+    },
+    "syn": [
+     "protected",
+     "resistant",
+     "unaffected"
+    ],
+    "ant": [
+     "vulnerable",
+     "susceptible"
+    ],
+    "col": [
+     "immune system",
+     "immune to a disease",
+     "immune response",
+     "immune from prosecution",
+     "immune to criticism"
+    ],
+    "grammar": "Adjective. Patterns: immune TO a disease or an influence; immune FROM a legal duty or punishment. In \"immune system\" it comes before the noun.",
+    "mistakes": "Do not say \"immune of\" or \"immune against\" a disease. Say \"immune TO measles\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Picture a shield: once you are immune, the disease cannot get in. Your \"immune system\" is the body's own army.",
+    "formation": "Latin immunis: in- (not) + munus (duty, burden) → immune (adjective).",
+    "affixes": [
+     "im-"
+    ],
+    "forms": []
+   },
+   {
+    "word": "immunity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The body's ability to fight a disease and not catch it; also, official protection from something.",
+    "bn": "রোগ প্রতিরোধ ক্ষমতা; দায়মুক্তি",
+    "ipa": "/ɪˈmjuːnəti/",
+    "say": "ih-MYOO-nuh-tee",
+    "ex": {
+     "everyday": "A healthy diet helps to build your immunity.",
+     "professional": "The vaccine provides immunity for at least ten years.",
+     "speaking": "My grandmother gives me ginger tea in winter because she says it boosts immunity.",
+     "writing": "Widespread vaccination creates immunity across the population and protects those who cannot be vaccinated."
+    },
+    "syn": [
+     "resistance",
+     "protection",
+     "exemption"
+    ],
+    "ant": [
+     "vulnerability",
+     "susceptibility"
+    ],
+    "col": [
+     "build immunity",
+     "boost immunity",
+     "immunity to a disease",
+     "natural immunity",
+     "herd immunity",
+     "diplomatic immunity"
+    ],
+    "grammar": "Uncountable noun. Patterns: immunity TO / AGAINST a disease; immunity FROM prosecution.",
+    "mistakes": "Do not say \"immune power\" in formal English. Say \"immunity\" or \"the immune system\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "immune + ity = the state of being immune, like secure → security.",
+    "formation": "immune (adjective) − e + -ity → immunity (noun).",
+    "affixes": [
+     "im-",
+     "-ity"
+    ],
+    "forms": []
+   },
+   {
+    "word": "immunize",
+    "alt": [
+     "immunise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To protect a person or animal against a disease, usually by giving a vaccine.",
+    "bn": "টিকা দিয়ে রোগ প্রতিরোধী করে তোলা",
+    "ipa": "/ˈɪmjunaɪz/",
+    "say": "IM-yoo-nyze",
+    "ex": {
+     "everyday": "We took the baby to the clinic to be immunized.",
+     "professional": "Health workers immunized more than ten thousand children during the campaign.",
+     "speaking": "In my country, almost every child is immunized against polio in the first year of life.",
+     "writing": "Governments have a duty to immunize all children against dangerous but preventable diseases."
+    },
+    "syn": [
+     "vaccinate",
+     "inoculate",
+     "protect"
+    ],
+    "ant": [],
+    "col": [
+     "immunize children",
+     "immunize against measles",
+     "be fully immunized",
+     "immunize the population",
+     "immunize a child"
+    ],
+    "grammar": "Transitive verb. Pattern: immunize someone AGAINST a disease. Often passive: Children are immunized at six weeks.",
+    "mistakes": "Do not say \"immunize from polio\" or \"immunize for polio\". Say \"immunize AGAINST polio\". British spelling is \"immunise\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ize = make: immunize = MAKE someone immune. Note the stress moves to the front: IM-yoo-nyze.",
+    "formation": "immune (adjective) − e + -ize → immunize (verb). British spelling: immunise.",
+    "affixes": [
+     "im-",
+     "-ize"
+    ],
+    "forms": [
+     "immunizes",
+     "immunized",
+     "immunizing"
+    ]
+   },
+   {
+    "word": "immunization",
+    "alt": [
+     "immunisation"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of protecting people against a disease by giving them a vaccine.",
+    "bn": "টিকাদান",
+    "ipa": "/ˌɪmjunəˈzeɪʃən/",
+    "say": "im-yoo-nuh-ZAY-shun",
+    "ex": {
+     "everyday": "The school asked for my daughter's immunization record.",
+     "professional": "Routine childhood immunizations are billed under preventive care.",
+     "speaking": "I remember going to the health center for immunization when I was very young.",
+     "writing": "Mass immunization programs have almost completely removed polio from the world."
+    },
+    "syn": [
+     "vaccination",
+     "inoculation"
+    ],
+    "ant": [],
+    "col": [
+     "immunization program",
+     "immunization record",
+     "childhood immunization",
+     "immunization against polio",
+     "mass immunization",
+     "immunization schedule"
+    ],
+    "grammar": "Countable or uncountable noun. Pattern: immunization AGAINST a disease.",
+    "mistakes": "Do not confuse \"immunity\" (the protection in your body) with \"immunization\" (the act of giving the vaccine).",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "immunize → immunization, the same pattern as organize → organization.",
+    "formation": "immunize (verb) − e + -ation → immunization (noun). British spelling: immunisation.",
+    "affixes": [
+     "im-",
+     "-ize",
+     "-ation"
+    ],
+    "forms": [
+     "immunizations"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "inform",
+  "base": "inform",
+  "lists": [
+   "ielts",
+   "business",
+   "technology",
+   "essential",
+   "oxford3000"
+  ],
+  "topics": [
+   "technology",
+   "education",
+   "society",
+   "government",
+   "healthcare"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Inform is the action of giving someone facts. Information is the facts themselves. Informative describes something that gives you a lot of useful facts. Informed describes a person who knows the facts, or a choice based on them. Misinformation is wrong information that spreads, whether or not people mean to mislead.",
+  "root": {
+   "form": "in- + formare",
+   "origin": "Latin",
+   "meaning": "to give shape to, to form an idea in the mind"
+  },
+  "usage": {
+   "basic": "Please tell patients about any change to their appointment.",
+   "improved": "Please inform patients of any change to their appointment.",
+   "target": "inform",
+   "why": "\"Inform\" is the formal, professional word for giving someone official facts. It fits emails, policies and essays better than \"tell\".",
+   "avoid": "Do not use \"inform\" in friendly conversation. \"I informed my friend that I was hungry\" sounds like a police report — say \"I told my friend I was hungry\"."
+  },
+  "related": [
+   {
+    "word": "notify",
+    "note": "To tell someone officially, often in writing (notify the insurer). Very close to inform, and even more formal."
+   },
+   {
+    "word": "tell",
+    "note": "The everyday word. Use tell in speech and inform in formal writing."
+   },
+   {
+    "word": "data",
+    "note": "Raw facts and numbers. Data becomes information when it is organized and given meaning."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "informal",
+    "note": "Relaxed and not official (informal clothes). Here \"in-\" means \"not\" + formal. It is not connected with giving facts."
+   },
+   {
+    "word": "reform",
+    "note": "To change a system to improve it. It shares \"form\" but belongs to a different family."
+   }
+  ],
+  "members": [
+   {
+    "word": "inform",
+    "pos": "verb",
+    "role": "base",
+    "def": "To give someone facts or news about something, especially in an official way.",
+    "bn": "জানানো, অবহিত করা",
+    "ipa": "/ɪnˈfɔːrm/",
+    "say": "in-FORM",
+    "ex": {
+     "everyday": "The school informed parents that classes would start late.",
+     "professional": "Please inform the patient of the remaining balance before the visit.",
+     "speaking": "My manager informed me last week that I would be leading a new project.",
+     "writing": "Governments should inform citizens about the health risks of air pollution."
+    },
+    "syn": [
+     "tell",
+     "notify",
+     "advise",
+     "let someone know"
+    ],
+    "ant": [
+     "conceal",
+     "withhold"
+    ],
+    "col": [
+     "inform someone of",
+     "inform someone about",
+     "inform the public",
+     "inform a decision",
+     "keep someone informed",
+     "regret to inform"
+    ],
+    "grammar": "Transitive verb — it needs a person as object. Patterns: inform someone OF / ABOUT something; inform someone THAT + clause.",
+    "mistakes": "Do not say \"inform to him\" or \"I informed that the meeting was canceled\". Say \"inform him\" and \"I informed him that the meeting was canceled\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "IN + FORM: you put a clear FORM (shape) of the facts INto someone's mind.",
+    "formation": "Latin in- (into) + formare (to shape) → inform (verb).",
+    "affixes": [
+     "in-"
+    ],
+    "forms": [
+     "informs",
+     "informed",
+     "informing"
+    ]
+   },
+   {
+    "word": "information",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Facts or details about a person, thing or event.",
+    "bn": "তথ্য",
+    "ipa": "/ˌɪnfərˈmeɪʃən/",
+    "say": "in-fer-MAY-shun",
+    "ex": {
+     "everyday": "I found some useful information about train times online.",
+     "professional": "We cannot submit the claim without the patient's insurance information.",
+     "speaking": "I get most of my information about world events from news apps on my phone.",
+     "writing": "The internet gives people instant access to information, but not all of it is reliable."
+    },
+    "syn": [
+     "facts",
+     "details",
+     "data",
+     "knowledge"
+    ],
+    "ant": [
+     "misinformation"
+    ],
+    "col": [
+     "a piece of information",
+     "further information",
+     "personal information",
+     "provide information",
+     "information technology",
+     "access to information"
+    ],
+    "grammar": "Uncountable noun: never plural, never \"an\". Use \"a piece of information\" or \"some information\". Pattern: information ABOUT / ON something.",
+    "mistakes": "Never say \"informations\" or \"an information\". Say \"some information\" or \"two pieces of information\". This is one of the most common learner mistakes.",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "Information is like water — you cannot count it: some information, a piece of information.",
+    "formation": "inform (verb) + -ation → information (noun).",
+    "affixes": [
+     "in-",
+     "-ation"
+    ],
+    "forms": []
+   },
+   {
+    "word": "informative",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Giving a lot of useful facts or ideas.",
+    "bn": "তথ্যবহুল, শিক্ষণীয়",
+    "ipa": "/ɪnˈfɔːrmətɪv/",
+    "say": "in-FOR-muh-tiv",
+    "ex": {
+     "everyday": "That documentary about the ocean was really informative.",
+     "professional": "Thank you for the informative presentation on the new coding rules.",
+     "speaking": "I enjoy podcasts that are both entertaining and informative.",
+     "writing": "Informative health campaigns can persuade people to give up harmful habits such as smoking."
+    },
+    "syn": [
+     "educational",
+     "instructive",
+     "enlightening"
+    ],
+    "ant": [
+     "uninformative"
+    ],
+    "col": [
+     "very informative",
+     "highly informative",
+     "informative article",
+     "informative talk",
+     "informative and useful"
+    ],
+    "grammar": "Adjective. Describes things such as talks, books and websites. Before a noun or after be / find: I found it informative.",
+    "mistakes": "Do not use it for a person who knows a lot. Not \"He is an informative man\" but \"He is a well-informed man\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ive = it gives: an informatIVE talk GIVES information.",
+    "formation": "inform (verb) + -ative → informative (adjective).",
+    "affixes": [
+     "in-",
+     "-ative"
+    ],
+    "forms": []
+   },
+   {
+    "word": "informed",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having the facts and knowledge you need; based on a good understanding of the facts.",
+    "bn": "অবগত, জেনে-বুঝে নেওয়া",
+    "ipa": "/ɪnˈfɔːrmd/",
+    "say": "in-FORMD",
+    "ex": {
+     "everyday": "Read the reviews so you can make an informed choice.",
+     "professional": "The patient must give informed consent before the procedure.",
+     "speaking": "I like to stay informed about health news, so I read a few articles every morning.",
+     "writing": "A well-informed public is essential for a democracy to function properly."
+    },
+    "syn": [
+     "knowledgeable",
+     "aware",
+     "educated"
+    ],
+    "ant": [
+     "uninformed",
+     "ignorant"
+    ],
+    "col": [
+     "informed decision",
+     "informed consent",
+     "well-informed",
+     "informed choice",
+     "stay informed",
+     "keep someone informed"
+    ],
+    "grammar": "Adjective. Before a noun (an informed decision) or after stay / keep / be (stay informed). Often \"well-informed\".",
+    "mistakes": "Do not say \"an information decision\". Say \"an informed decision\" — a decision made with all the facts.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "In healthcare, learn the fixed phrase \"informed consent\": the patient agrees after hearing all the facts.",
+    "formation": "inform (verb) + -ed → informed (adjective from the past participle).",
+    "affixes": [
+     "in-",
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "misinformation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Wrong or false information, especially when it spreads among many people.",
+    "bn": "ভুল তথ্য, বিভ্রান্তিকর তথ্য",
+    "ipa": "/ˌmɪsɪnfərˈmeɪʃən/",
+    "say": "mis-in-fer-MAY-shun",
+    "ex": {
+     "everyday": "There is a lot of misinformation about diets on the internet.",
+     "professional": "The clinic posted clear facts to correct misinformation about the new vaccine.",
+     "speaking": "I always check the source of a story because misinformation spreads so fast on social media.",
+     "writing": "Social media companies should take greater responsibility for stopping the spread of misinformation."
+    },
+    "syn": [
+     "false information",
+     "falsehood",
+     "rumor"
+    ],
+    "ant": [
+     "facts",
+     "truth"
+    ],
+    "col": [
+     "spread misinformation",
+     "medical misinformation",
+     "misinformation about vaccines",
+     "online misinformation",
+     "combat misinformation"
+    ],
+    "grammar": "Uncountable noun, like information. Pattern: misinformation ABOUT something. Verbs: spread / correct / combat misinformation.",
+    "mistakes": "Do not say \"misinformations\" or \"a misinformation\". Note: \"disinformation\" is false information spread on purpose; \"misinformation\" may be an honest mistake.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "mis- = wrong: mistake, misunderstand, misinformation.",
+    "formation": "mis- (wrong) + information → misinformation (noun).",
+    "affixes": [
+     "mis-",
+     "-ation"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

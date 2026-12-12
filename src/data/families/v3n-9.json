@@ -1,0 +1,224 @@
+[
+ {
+  "id": "steam",
+  "base": "steam",
+  "lists": [
+   "everyday",
+   "science",
+   "ielts"
+  ],
+  "topics": [
+   "science",
+   "technology"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Steam (noun) is the hot gas that water becomes when it boils. Steam (verb) means to cook food in steam, or to give off steam. Steamy describes a place that is full of steam, or weather that is hot and wet. A steamer is a pot for cooking with steam, and also a ship driven by steam.",
+  "usage": {
+   "basic": "She cooked the fish over boiling water, without putting it in the water or using oil.",
+   "improved": "She steamed the fish.",
+   "target": "steamed",
+   "why": "\"Steam\" names the exact cooking method: the food is cooked by the hot gas from boiling water, not in the water and not in oil. One verb replaces a long explanation.",
+   "avoid": "Do not call smoke or fog \"steam\". Steam comes only from hot water. What rises from a fire is smoke, and the white cloud near the ground on a cold morning is fog or mist."
+  },
+  "related": [
+   {
+    "word": "vapor",
+    "note": "A gas made from a liquid. Steam is hot water vapor. British spelling: vapour."
+   },
+   {
+    "word": "boil",
+    "note": "To heat a liquid until bubbles rise. Boiled food cooks in the water; steamed food cooks above it."
+   },
+   {
+    "word": "smoke",
+    "note": "The gray or black cloud that rises from something burning. Smoke comes from fire; steam comes from hot water."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "stream",
+    "note": "With an r: a small river, or a continuous flow of something. \"A stream of water\" flows along the ground; \"steam\" rises into the air."
+   }
+  ],
+  "members": [
+   {
+    "word": "steam",
+    "pos": "noun",
+    "role": "base",
+    "def": "The hot gas that water changes into when it boils.",
+    "bn": "বাষ্প; ভাপ",
+    "ipa": "/stim/",
+    "say": "STEEM",
+    "ex": {
+     "everyday": "Steam rose from the hot rice when she lifted the lid.",
+     "professional": "In this power station, steam turns the machines that produce electricity.",
+     "speaking": "I love the steam that rises from a cup of tea on a cold winter morning.",
+     "writing": "The use of steam to drive machines changed the way goods were produced and transported."
+    },
+    "syn": [
+     "vapor"
+    ],
+    "ant": [],
+    "col": [
+     "steam rises",
+     "a cloud of steam",
+     "steam engine",
+     "steam train",
+     "let off steam",
+     "run out of steam"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Before another noun it means driven by steam: a steam engine, a steam train. Two common informal phrases: let off steam (get rid of strong feelings or extra energy) and run out of steam (lose energy before the end).",
+    "mistakes": "Steam is uncountable. Say \"a lot of steam\" or \"clouds of steam\", not \"many steams\" or \"a steam\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "sTEAm has TEA in it: look at the steam above a hot cup of tea.",
+    "formation": "Base word, from Old English. The noun and the verb have the same form.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "steam",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To cook food in the steam from boiling water.",
+    "bn": "ভাপে রান্না করা; ভাপানো; ভাপে সেদ্ধ করা",
+    "ipa": "/stim/",
+    "say": "STEEM",
+    "ex": {
+     "everyday": "Steam the vegetables for five minutes so that they stay green and fresh.",
+     "professional": "The cook steams the dumplings in bamboo baskets just before serving.",
+     "speaking": "I usually steam fish with ginger, because it is quick and much lighter than frying.",
+     "writing": "Vegetables that are steamed keep more of their color and taste than those boiled for a long time."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "steam vegetables",
+     "steam fish",
+     "steam rice",
+     "lightly steam",
+     "steam for ten minutes",
+     "steam up"
+    ],
+    "grammar": "Transitive in the cooking sense: steam + food. Intransitive when something gives off steam: a steaming cup of coffee. Steam up = become covered with small drops of water: My glasses steamed up. The past participle is common before a noun: steamed rice, steamed fish.",
+    "mistakes": "Steaming and boiling are different. Boiled food sits in the water; steamed food sits above the water. On a menu, \"steamed rice\" is plain rice, not fried rice.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Boil = in the water. Steam = above the water. The food meets only the steam.",
+    "formation": "steam (noun) → steam (verb), with no change in form: to use steam on food.",
+    "affixes": [],
+    "forms": [
+     "steams",
+     "steamed",
+     "steaming"
+    ],
+    "senses": [
+     {
+      "id": "steam|verb#2",
+      "def": "To give off steam.",
+      "bn": "বাষ্প ছাড়া; ভাপ ওঠা",
+      "ex": "A bowl of soup was steaming on the table."
+     }
+    ]
+   },
+   {
+    "word": "steamy",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Full of steam, or covered with small drops of water from steam.",
+    "bn": "বাষ্পে ভরা; ভাপে ঝাপসা",
+    "ipa": "/ˈstimi/",
+    "say": "STEE-mee",
+    "ex": {
+     "everyday": "The bathroom was so steamy that I could not see myself in the mirror.",
+     "professional": "Kitchen workers spend long hours in a hot, steamy room.",
+     "speaking": "I wiped the steamy window of the bus with my sleeve so that I could see my stop.",
+     "writing": "Poor air flow leaves a kitchen steamy and damp, which in time damages the walls."
+    },
+    "syn": [
+     "misty",
+     "humid"
+    ],
+    "ant": [
+     "dry",
+     "clear"
+    ],
+    "col": [
+     "steamy bathroom",
+     "steamy kitchen",
+     "steamy windows",
+     "steamy mirror",
+     "hot and steamy",
+     "steamy heat"
+    ],
+    "grammar": "Adjective, before a noun (steamy windows) or after be / get (The room got steamy). Comparative steamier, superlative steamiest. In informal English a steamy film or story is one with a lot of romance, so take care with the word in formal writing.",
+    "mistakes": "For hot, wet weather the more exact word is humid. \"A steamy afternoon\" is informal; in a report write \"a hot, humid afternoon\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "steam + y = full of steam, as rainy = full of rain. After a hot shower, the mirror is steamy.",
+    "formation": "steam (noun) + -y → steamy (adjective).",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "steamier",
+     "steamiest"
+    ],
+    "senses": [
+     {
+      "id": "steamy|adjective#2",
+      "def": "(of weather or a place) Hot and wet in an uncomfortable way.",
+      "bn": "ভ্যাপসা গরম",
+      "ex": "It was a steamy night, and nobody could sleep without a fan."
+     }
+    ]
+   },
+   {
+    "word": "steamer",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A pot with small holes in its base, or an electric machine, in which food is cooked over boiling water.",
+    "bn": "ভাপে রান্নার পাত্র",
+    "ipa": "/ˈstimər/",
+    "say": "STEE-mur",
+    "ex": {
+     "everyday": "Put the dumplings in the steamer and leave them for ten minutes.",
+     "professional": "The restaurant bought a large electric steamer to cook rice for two hundred guests.",
+     "speaking": "My mother makes rice cakes in an old metal steamer that belonged to her mother.",
+     "writing": "A simple bamboo steamer allows several dishes to be cooked over one pan of water, which saves fuel."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "bamboo steamer",
+     "electric steamer",
+     "rice steamer",
+     "vegetable steamer",
+     "steamer basket",
+     "river steamer"
+    ],
+    "grammar": "Countable noun: a steamer, steamers. Food is cooked in a steamer, not \"on\" it. The same word names a ship driven by steam: travel by steamer.",
+    "mistakes": "A steamer is the pot or the ship, not the food and not the cook. Food cooked this way is steamed: \"steamed fish\", not \"steamer fish\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "steam + er. -er names a thing that does a job (heater, cooker). A steamer does its job with steam.",
+    "formation": "steam (verb) + -er (a thing that does the action) → steamer (noun).",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "steamers"
+    ],
+    "senses": [
+     {
+      "id": "steamer|noun#2",
+      "def": "A ship that is driven by steam.",
+      "bn": "স্টিমার; বাষ্পচালিত জাহাজ",
+      "ex": "In the past, passengers crossed the wide river by steamer."
+     }
+    ]
+   }
+  ]
+ }
+]

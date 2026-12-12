@@ -1,0 +1,784 @@
+[
+ {
+  "id": "durable",
+  "base": "durable",
+  "lists": [
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "environment",
+   "technology"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Durable is the adjective: strong and able to last a long time. Durability is the noun for that quality. Duration is the noun for the length of time that something lasts. Duration is not made from durable, but both come from the same Latin verb meaning \"to last\", so they share one idea: lasting.",
+  "root": {
+   "form": "durare",
+   "origin": "Latin",
+   "meaning": "to last, to make hard (from durus, hard)"
+  },
+  "usage": {
+   "basic": "These school bags are strong and last a long time, so parents do not need to buy a new one every year.",
+   "improved": "These school bags are durable, so parents do not need to buy a new one every year.",
+   "target": "durable",
+   "why": "\"Durable\" puts \"strong\" and \"lasts a long time\" into one exact word. It is the normal word for describing the quality of products and materials.",
+   "avoid": "Do not use \"durable\" for food or for people. \"Durable milk\" is wrong; say \"long-life milk\". \"A durable worker\" sounds strange; say \"a tough worker\" or \"a hard-working employee\". Durable is for objects and materials, and sometimes for agreements (a durable peace)."
+  },
+  "related": [
+   {
+    "word": "endure",
+    "note": "To last for a long time, or to suffer something difficult with patience. It comes from the same Latin root and has its own family in Lexivane."
+   },
+   {
+    "word": "sturdy",
+    "note": "Strong and solidly made, not easily broken: sturdy shoes, a sturdy table. Sturdy is about strength now; durable is about lasting for years."
+   },
+   {
+    "word": "long-lasting",
+    "note": "The simple everyday way to say that something continues for a long time: a long-lasting battery, a long-lasting friendship."
+   }
+  ],
+  "members": [
+   {
+    "word": "durable",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Strong and able to last a long time without breaking or wearing out.",
+    "bn": "টেকসই; মজবুত; দীর্ঘস্থায়ী",
+    "ipa": "/ˈdʊrəbəl/",
+    "say": "DUUR-uh-bul",
+    "ex": {
+     "everyday": "I bought a durable backpack that has already survived three years of daily use.",
+     "professional": "Our customers want durable furniture that will not need replacing after a few years.",
+     "speaking": "I prefer to pay a bit more for durable shoes, because cheap ones fall apart in the rainy season.",
+     "writing": "Governments should encourage manufacturers to make durable products that can be repaired and not simply thrown away."
+    },
+    "syn": [
+     "long-lasting",
+     "hard-wearing",
+     "sturdy",
+     "tough"
+    ],
+    "ant": [
+     "fragile",
+     "flimsy",
+     "disposable"
+    ],
+    "col": [
+     "durable materials",
+     "a durable product",
+     "durable goods",
+     "highly durable",
+     "durable enough",
+     "a durable peace"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\". In economics, \"durable goods\" are products that last for years, such as cars and washing machines. It is also used for things that are not objects: a durable peace, a durable solution.",
+    "mistakes": "Durable describes objects and materials, not food or people. Not \"durable vegetables\" but \"vegetables that keep well\". Do not confuse it with the noun duration (a length of time).",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "DURable things last for a long DURation. Both words begin with dur-, the idea of lasting.",
+    "formation": "From Latin durabilis (lasting), from durare (to last). The ending -able means \"able to\": able to last.",
+    "affixes": [
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "durability",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being strong and lasting a long time.",
+    "bn": "স্থায়িত্ব; টেকসই হওয়ার গুণ",
+    "ipa": "/ˌdʊrəˈbɪləti/",
+    "say": "duur-uh-BIL-uh-tee",
+    "ex": {
+     "everyday": "I chose this phone case for its durability, not for its looks.",
+     "professional": "Every new model is tested for durability before it goes on sale.",
+     "speaking": "When I buy a suitcase, durability matters more to me than the brand name.",
+     "writing": "The durability of a building depends on both the quality of the materials and regular maintenance."
+    },
+    "syn": [
+     "toughness",
+     "strength",
+     "sturdiness"
+    ],
+    "ant": [
+     "fragility"
+    ],
+    "col": [
+     "the durability of",
+     "test for durability",
+     "improve durability",
+     "strength and durability",
+     "long-term durability"
+    ],
+    "grammar": "Uncountable noun: no plural. The common pattern is \"the durability of + noun\".",
+    "mistakes": "Do not confuse durability and duration. Durability is how well a thing lasts without damage; duration is how long something continues in time. \"The duration of the course is six weeks\", not \"the durability of the course\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The ending -ability turns \"able to\" into a quality: reliable → reliability, durable → durability.",
+    "formation": "durable (adjective) + -ity → durability (noun). The ending -able changes to -abil- before -ity.",
+    "affixes": [
+     "-able",
+     "-ity"
+    ],
+    "forms": []
+   },
+   {
+    "word": "duration",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The length of time that something lasts or continues.",
+    "bn": "সময়কাল; স্থায়িত্বকাল; মেয়াদ",
+    "ipa": "/dʊˈreɪʃən/",
+    "say": "duu-RAY-shun",
+    "ex": {
+     "everyday": "Please keep your phone switched off for the duration of the film.",
+     "professional": "The contract has a duration of two years and can be renewed.",
+     "speaking": "The duration of my daily commute is about forty minutes, so I use that time to listen to podcasts.",
+     "writing": "The duration of compulsory education varies considerably from one country to another."
+    },
+    "syn": [
+     "length",
+     "period",
+     "span"
+    ],
+    "ant": [],
+    "col": [
+     "the duration of",
+     "for the duration of",
+     "of short duration",
+     "a duration of two hours",
+     "the average duration",
+     "long duration"
+    ],
+    "grammar": "Usually singular or uncountable. Patterns: the duration of + noun; for the duration of + noun (during the whole time of); of short or long duration. It is a formal word; in everyday speech people ask \"How long is it?\"",
+    "mistakes": "During is a preposition; duration is a noun. Say \"during the flight\" or \"for the duration of the flight\", not \"for the during of the flight\". In casual speech, \"How long is the film?\" is more natural than \"What is the duration of the film?\"",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Duration answers the question \"how long?\" in time. During the film = inside the duration of the film.",
+    "formation": "Not made from durable. Duration comes from Latin duratio, from durare (to last), the same verb that gives durable. It is placed in this family because of the shared root dur- and the shared idea of lasting.",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": [
+     "durations"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dynamic",
+  "base": "dynamic",
+  "lists": [
+   "awl",
+   "oxford5000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "employment",
+   "society",
+   "science"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Dynamic is the adjective: full of energy and new ideas, or always changing and developing. Dynamically is the adverb. Dynamics is the noun for the way people or forces in a situation act on each other, and for the science of movement. Dynamism is the noun for the quality of being full of energy and drive.",
+  "root": {
+   "form": "dynamis",
+   "origin": "Greek",
+   "meaning": "power, strength"
+  },
+  "usage": {
+   "basic": "The company needs a leader who has a lot of energy and new ideas and who makes things happen.",
+   "improved": "The company needs a dynamic leader.",
+   "target": "dynamic",
+   "why": "\"Dynamic\" joins energy, new ideas and the power to make change into one adjective. It is a standard word in professional and academic English.",
+   "avoid": "Do not use \"dynamic\" for someone who is only busy, noisy or unable to sit still. \"My little brother is very dynamic; he never stops running\" sounds odd; say \"energetic\" or \"active\". In a job application, \"I am a dynamic person\" says little unless you add an example of what you did."
+  },
+  "related": [
+   {
+    "word": "energetic",
+    "note": "Having a lot of physical or mental energy. A dynamic person is energetic and also brings change and new ideas."
+   },
+   {
+    "word": "static",
+    "note": "The opposite: not moving and not changing. A static market stays the same; a dynamic market keeps changing."
+   },
+   {
+    "word": "lively",
+    "note": "Full of life and activity: a lively child, a lively discussion. It is more everyday and less about power or change."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "dynamite",
+    "note": "A powerful explosive. Its name was made from the same Greek word for power, but it is not used as a member of this family."
+   },
+   {
+    "word": "dynasty",
+    "note": "A line of rulers from one family. The first four letters are the same, but the meaning is about kings and queens, not energy."
+   }
+  ],
+  "members": [
+   {
+    "word": "dynamic",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Full of energy and new ideas; or always changing and developing.",
+    "bn": "গতিশীল; প্রাণবন্ত; উদ্যমী",
+    "ipa": "/daɪˈnæmɪk/",
+    "say": "dy-NAM-ik",
+    "ex": {
+     "everyday": "Our new football coach is young and dynamic, and the whole team trains harder now.",
+     "professional": "We work in a dynamic market where customer needs change every few months.",
+     "speaking": "I'd love to live in a dynamic city where there is always something new to see or do.",
+     "writing": "A dynamic economy depends on a workforce that can learn new skills quickly."
+    },
+    "syn": [
+     "energetic",
+     "lively",
+     "active"
+    ],
+    "ant": [
+     "static",
+     "passive"
+    ],
+    "col": [
+     "a dynamic leader",
+     "a dynamic economy",
+     "a dynamic market",
+     "a dynamic process",
+     "a dynamic environment",
+     "young and dynamic"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\". The opposite is static. Dynamic is also a singular noun for the way two people or groups behave toward each other: \"the dynamic between the two brothers\".",
+    "mistakes": "The stress is on the second syllable: dy-NAM-ik, not DY-nam-ik. Spelling: y after d, and one n: dynamic, not \"dinamic\" or \"dynnamic\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Think of dynamite: both names come from the Greek word for power. A dynamic person has that power and energy inside.",
+    "formation": "From Greek dynamikos (powerful), from dynamis (power). The ending -ic makes the adjective.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "dynamically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is full of energy, or in a way that keeps changing as the situation changes.",
+    "bn": "গতিশীলভাবে; সক্রিয়ভাবে; পরিস্থিতি অনুযায়ী বদলে",
+    "ipa": "/daɪˈnæmɪkli/",
+    "say": "dy-NAM-ik-lee",
+    "ex": {
+     "everyday": "The map on my phone changes dynamically as the traffic gets better or worse.",
+     "professional": "Prices on the site are adjusted dynamically according to demand.",
+     "speaking": "I like teachers who teach dynamically, moving around the room and asking lots of questions.",
+     "writing": "Cities must plan dynamically, revising their transport systems as the population grows."
+    },
+    "syn": [
+     "energetically",
+     "actively"
+    ],
+    "ant": [
+     "statically"
+    ],
+    "col": [
+     "change dynamically",
+     "dynamically updated",
+     "dynamically generated",
+     "adjust dynamically",
+     "respond dynamically"
+    ],
+    "grammar": "Adverb. After a verb (change dynamically) or before a past participle (dynamically updated). It is very common in computing, where it means \"while the program is running\" or \"as the data changes\".",
+    "mistakes": "Spelling: adjectives that end in -ic add -ally. Write dynamically, not \"dynamicly\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A paper map is static. The map on your phone updates dynamically.",
+    "formation": "dynamic (adjective) + -ally → dynamically (adverb). Adjectives that end in -ic add -ally.",
+    "affixes": [
+     "-ic",
+     "-ally"
+    ],
+    "forms": []
+   },
+   {
+    "word": "dynamics",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The way people or things behave and affect each other in a group or a situation; also, the science of forces and movement.",
+    "bn": "পারস্পরিক সম্পর্কের ধরন; গতিপ্রকৃতি; গতিবিদ্যা",
+    "ipa": "/daɪˈnæmɪks/",
+    "say": "dy-NAM-iks",
+    "ex": {
+     "everyday": "The dynamics in our house changed completely when my grandmother moved in.",
+     "professional": "A good team leader pays attention to group dynamics as well as deadlines.",
+     "speaking": "I find family dynamics fascinating, especially how the eldest child often acts like a third parent.",
+     "writing": "Education policy cannot succeed without an understanding of the dynamics of the labor market."
+    },
+    "syn": [
+     "interaction",
+     "relationships"
+    ],
+    "ant": [],
+    "col": [
+     "group dynamics",
+     "family dynamics",
+     "team dynamics",
+     "power dynamics",
+     "market dynamics",
+     "the dynamics of"
+    ],
+    "grammar": "For the way people or forces affect each other, it takes a plural verb: \"The dynamics of the team are complicated.\" For the science of forces and movement, it takes a singular verb, like physics: \"Dynamics is part of mechanics.\"",
+    "mistakes": "Do not use dynamics to mean \"energy\". Not \"The team has a lot of dynamics\" but \"The team has a lot of energy\" or \"a lot of dynamism\". Keep the -s in group dynamics and team dynamics.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Like physics and economics, dynamics ends in -ics. Group dynamics is the \"physics\" of people: who pushes, who pulls and who follows.",
+    "formation": "dynamic (adjective) + -s → dynamics (noun), on the model of physics and economics. The ending -ics names a science or a system of forces.",
+    "affixes": [
+     "-ics"
+    ],
+    "forms": []
+   },
+   {
+    "word": "dynamism",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Great energy and enthusiasm that makes things happen and change.",
+    "bn": "গতিময়তা; প্রাণশক্তি; উদ্যম",
+    "ipa": "/ˈdaɪnəmɪzəm/",
+    "say": "DY-nuh-miz-um",
+    "ex": {
+     "everyday": "The young volunteers brought real dynamism to our neighborhood clean-up.",
+     "professional": "Investors were impressed by the dynamism of the region's small businesses.",
+     "speaking": "What I love about my city is its dynamism; new cafés and markets seem to open every month.",
+     "writing": "Economic dynamism depends partly on how easily people can start new businesses."
+    },
+    "syn": [
+     "energy",
+     "drive",
+     "vigor"
+    ],
+    "ant": [
+     "stagnation"
+    ],
+    "col": [
+     "economic dynamism",
+     "the dynamism of",
+     "energy and dynamism",
+     "youthful dynamism",
+     "lack dynamism",
+     "bring dynamism to"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". The common pattern is \"the dynamism of + noun\".",
+    "mistakes": "The stress moves to the first syllable: DY-nuh-miz-um, unlike dy-NAM-ik. The noun is dynamism, not \"dynamicism\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "The ending -ism here names a quality, as in optimism and heroism. Dynamism is the quality of a dynamic person or place.",
+    "formation": "dynam- (the stem of dynamic) + -ism → dynamism (noun).",
+    "affixes": [
+     "-ism"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "earnest",
+  "base": "earnest",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "psychology",
+   "literature"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Earnest is the adjective: very serious and sincere. Earnestly is the adverb: in a serious and sincere way. Earnestness is the noun for this quality.",
+  "root": {
+   "form": "eornost",
+   "origin": "Old English",
+   "meaning": "seriousness, serious purpose"
+  },
+  "usage": {
+   "basic": "She made a very serious and sincere attempt to repair the friendship.",
+   "improved": "She made an earnest attempt to repair the friendship.",
+   "target": "earnest",
+   "why": "\"Earnest\" joins \"serious\" and \"sincere\" in one word: the person truly means it and is not joking or pretending.",
+   "avoid": "Earnest can suggest that a person is too serious and has little sense of humor, so \"He is rather earnest\" is not always praise. It is also too heavy for small things: \"I am earnest about pizza\" sounds odd; say \"I really love pizza\"."
+  },
+  "related": [
+   {
+    "word": "sincere",
+    "note": "Really meaning what you say; not pretending. Earnest adds the idea of being very serious as well."
+   },
+   {
+    "word": "serious",
+    "note": "Not joking; needing careful thought. A serious person may or may not be warm; an earnest person is serious and sincere together."
+   },
+   {
+    "word": "heartfelt",
+    "note": "Felt strongly and sincerely: heartfelt thanks, a heartfelt apology. It describes feelings and words, not people."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "earn",
+    "note": "To get money for the work you do. It looks like the first part of earnest, but the two words are not connected in meaning."
+   },
+   {
+    "word": "honest",
+    "note": "Telling the truth and not cheating. The endings look alike, but an earnest person is serious and sincere, which is a different quality."
+   }
+  ],
+  "members": [
+   {
+    "word": "earnest",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Very serious and sincere; really meaning what you say or do.",
+    "bn": "আন্তরিক; ঐকান্তিক; একনিষ্ঠ",
+    "ipa": "/ˈɝːnɪst/",
+    "say": "UR-nist",
+    "ex": {
+     "everyday": "The earnest young volunteer explained the recycling rules to every family on the street.",
+     "professional": "The manager made an earnest attempt to listen to every complaint before deciding.",
+     "speaking": "As a teenager I was a rather earnest student who wrote down everything the teacher said.",
+     "writing": "An earnest effort to reduce poverty requires long-term investment, not short-term gestures."
+    },
+    "syn": [
+     "sincere",
+     "serious",
+     "heartfelt"
+    ],
+    "ant": [
+     "insincere",
+     "half-hearted"
+    ],
+    "col": [
+     "an earnest attempt",
+     "an earnest effort",
+     "an earnest young man",
+     "an earnest plea",
+     "an earnest conversation",
+     "in earnest"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\". The phrase \"in earnest\" has two uses: \"Work began in earnest\" (seriously and with full effort) and \"She was in earnest\" (she really meant it).",
+    "mistakes": "Earnest is not the same as honest. An honest person tells the truth; an earnest person is very serious and sincere. Pronunciation: the first syllable sounds like \"earn\", not like \"ear\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "An EARnest person speaks so seriously that you have to give them your EAR and listen.",
+    "formation": "From Old English eornost (seriousness). It is not connected with the verb earn. It is the base word of this family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "earnestly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a very serious and sincere way.",
+    "bn": "আন্তরিকভাবে; ঐকান্তিকভাবে",
+    "ipa": "/ˈɝːnɪstli/",
+    "say": "UR-nist-lee",
+    "ex": {
+     "everyday": "The little boy earnestly promised never to draw on the walls again.",
+     "professional": "We earnestly hope that both sides will return to the negotiating table.",
+     "speaking": "My grandfather speaks so earnestly about his village that I feel I know every street.",
+     "writing": "Unless governments earnestly pursue cleaner energy, their targets will remain words on paper."
+    },
+    "syn": [
+     "sincerely",
+     "seriously"
+    ],
+    "ant": [
+     "insincerely",
+     "half-heartedly"
+    ],
+    "col": [
+     "earnestly hope",
+     "earnestly believe",
+     "speak earnestly",
+     "earnestly ask",
+     "pray earnestly",
+     "earnestly desire"
+    ],
+    "grammar": "Adverb. Before the verb (earnestly hope, earnestly believe) or after it (speak earnestly). It is formal and goes with serious verbs such as hope, believe, ask and pray.",
+    "mistakes": "Do not use earnestly as a simple word for \"really\". \"I earnestly like this song\" sounds odd; say \"I really like this song\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "\"We earnestly hope\" is the formal way to say \"we really, truly hope\".",
+    "formation": "earnest (adjective) + -ly → earnestly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "earnestness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being very serious and sincere.",
+    "bn": "আন্তরিকতা; ঐকান্তিকতা",
+    "ipa": "/ˈɝːnɪstnəs/",
+    "say": "UR-nist-nus",
+    "ex": {
+     "everyday": "She thanked the bus driver with such earnestness that he looked surprised.",
+     "professional": "The interview panel was impressed by the candidate's earnestness and careful preparation.",
+     "speaking": "I admire the earnestness of young activists, even when I don't agree with all their ideas.",
+     "writing": "The earnestness with which many students approach voluntary work suggests that they value it highly."
+    },
+    "syn": [
+     "sincerity",
+     "seriousness"
+    ],
+    "ant": [
+     "insincerity"
+    ],
+    "col": [
+     "with great earnestness",
+     "the earnestness of",
+     "moral earnestness",
+     "youthful earnestness",
+     "a tone of earnestness"
+    ],
+    "grammar": "Uncountable noun: no plural. Common patterns: with (great) earnestness; the earnestness of + noun.",
+    "mistakes": "Spelling: earnest + -ness keeps the t, so the middle is -stn-: earnestness, not \"earnesness\". In everyday speech, \"seriousness\" or \"sincerity\" is more common.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "The ending -ness turns an adjective into its quality: kind → kindness, earnest → earnestness.",
+    "formation": "earnest (adjective) + -ness → earnestness (noun).",
+    "affixes": [
+     "-ness"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "eccentric",
+  "base": "eccentric",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "society",
+   "psychology"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Eccentric is the adjective: strange or unusual in a harmless way. An eccentric is a person who behaves like this. Eccentricity is the noun: unusual behavior, or one unusual habit. Eccentrically is the adverb: in a strange or unusual way.",
+  "root": {
+   "form": "ek + kentron",
+   "origin": "Greek",
+   "meaning": "out of + center: not in the center"
+  },
+  "usage": {
+   "basic": "My neighbor is a strange but harmless man who wears a winter coat all summer and talks to his plants.",
+   "improved": "My neighbor is an eccentric man who wears a winter coat all summer and talks to his plants.",
+   "target": "eccentric",
+   "why": "\"Eccentric\" means strange in a harmless and often likeable way. One word gives the exact kind of strangeness.",
+   "avoid": "Do not use \"eccentric\" for behavior that is dangerous, cruel or frightening, or as a word for mental illness; it is a mild and often friendly word. It is also for people and their habits, not for facts: \"an eccentric price\" sounds wrong; say \"a strange price\"."
+  },
+  "related": [
+   {
+    "word": "odd",
+    "note": "The simple word for strange or unusual. It can be unfriendly; eccentric is usually warmer."
+   },
+   {
+    "word": "quirky",
+    "note": "Unusual in an attractive, interesting way: a quirky café, a quirky sense of humor. More informal than eccentric."
+   },
+   {
+    "word": "unconventional",
+    "note": "Not following what most people do or think. It is neutral and formal, and it suggests a choice more than a strange habit."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "egocentric",
+    "note": "Thinking only about yourself. It also ends in -centric, but it is a criticism of selfishness, not a word for strange habits."
+   },
+   {
+    "word": "concentric",
+    "note": "Describes circles that share the same center, like the rings on a target. It has the same -centric ending, but it is a word from geometry, not a word for behavior."
+   }
+  ],
+  "members": [
+   {
+    "word": "eccentric",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Behaving in a way that is strange or unusual, often in a harmless or amusing way.",
+    "bn": "খামখেয়ালি; খেয়ালি; অদ্ভুত স্বভাবের",
+    "ipa": "/ɪkˈsɛntrɪk/",
+    "say": "ik-SEN-trik",
+    "ex": {
+     "everyday": "Our eccentric neighbor keeps a rowing boat in his front garden, far from any river.",
+     "professional": "The founder had some eccentric habits, such as holding every meeting while walking.",
+     "speaking": "My favorite teacher was a bit eccentric; he wore a different hat for every topic.",
+     "writing": "Ideas that seem eccentric to one generation are sometimes accepted as common sense by the next."
+    },
+    "syn": [
+     "odd",
+     "quirky",
+     "unconventional",
+     "peculiar"
+    ],
+    "ant": [
+     "conventional",
+     "ordinary"
+    ],
+    "col": [
+     "an eccentric professor",
+     "eccentric behavior",
+     "eccentric habits",
+     "slightly eccentric",
+     "an eccentric character",
+     "an eccentric millionaire"
+    ],
+    "grammar": "Adjective, before a noun or after be, seem and become. It is often made softer with \"slightly\", \"rather\" or \"a bit\".",
+    "mistakes": "Spelling: double c, then one n: eccentric, not \"ecentric\" or \"excentric\". The first c sounds like k and the second like s: ik-SEN-trik.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "ec- (out of) + centr (center): an eccentric person lives a little off center, away from the middle where most people stand.",
+    "formation": "From Greek ekkentros: ek (out of) + kentron (center), \"not in the center\". The ending -ic makes the adjective.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "eccentric",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who behaves in a strange or unusual way, usually without harming anyone.",
+    "bn": "খামখেয়ালি মানুষ; খেয়ালি লোক",
+    "ipa": "/ɪkˈsɛntrɪk/",
+    "say": "ik-SEN-trik",
+    "ex": {
+     "everyday": "Everyone in the village knew the old eccentric who fed the crows every morning.",
+     "professional": "The company was started by an eccentric who refused to use email.",
+     "speaking": "My uncle is a real eccentric, but family dinners would be boring without him.",
+     "writing": "A society that makes room for its eccentrics may gain ideas that more cautious people would never suggest."
+    },
+    "syn": [
+     "oddball",
+     "character"
+    ],
+    "ant": [
+     "conformist"
+    ],
+    "col": [
+     "a harmless eccentric",
+     "a lovable eccentric",
+     "a local eccentric",
+     "a wealthy eccentric",
+     "something of an eccentric"
+    ],
+    "grammar": "Countable noun for a person: an eccentric, two eccentrics. \"Something of an eccentric\" means \"rather eccentric\".",
+    "mistakes": "The noun needs an article: \"He is an eccentric.\" Without the article, the word is the adjective: \"He is eccentric.\" Both are correct, but not \"He is eccentric person\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "Every town has one: the eccentric with the strange hat whom everybody knows and nobody fears.",
+    "formation": "eccentric (adjective) → eccentric (noun): the same form used as a noun for a person, with no ending added.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": [
+     "eccentrics"
+    ]
+   },
+   {
+    "word": "eccentricity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Strange or unusual behavior; also, one strange habit or way of behaving.",
+    "bn": "খামখেয়ালিপনা; উদ্ভট আচরণ; বাতিক",
+    "ipa": "/ˌɛksɛnˈtrɪsəti/",
+    "say": "ek-sen-TRIS-uh-tee",
+    "ex": {
+     "everyday": "Wearing odd socks on purpose is my brother's favorite eccentricity.",
+     "professional": "Colleagues accepted the designer's eccentricities because her work was excellent.",
+     "speaking": "I think a little eccentricity makes a person more interesting to talk to.",
+     "writing": "Behavior once dismissed as eccentricity is sometimes later recognized as originality."
+    },
+    "syn": [
+     "oddity",
+     "quirk",
+     "peculiarity"
+    ],
+    "ant": [
+     "conventionality"
+    ],
+    "col": [
+     "a harmless eccentricity",
+     "his little eccentricities",
+     "the eccentricity of",
+     "a touch of eccentricity",
+     "tolerate someone's eccentricities"
+    ],
+    "grammar": "Uncountable for the quality (a touch of eccentricity); countable, often plural, for particular habits (her eccentricities).",
+    "mistakes": "The stress moves to the third syllable: ek-sen-TRIS-uh-tee. The c before -ity is said as s. Spelling: -city, not \"-sity\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "Compare electric → electricity. In the same way, eccentric → eccentricity: the last c changes from a k sound to an s sound.",
+    "formation": "eccentric (adjective) + -ity → eccentricity (noun). The final c is pronounced as s before -ity.",
+    "affixes": [
+     "-ic",
+     "-ity"
+    ],
+    "forms": [
+     "eccentricities"
+    ]
+   },
+   {
+    "word": "eccentrically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a strange or unusual way.",
+    "bn": "খামখেয়ালিভাবে; অদ্ভুতভাবে",
+    "ipa": "/ɪkˈsɛntrɪkli/",
+    "say": "ik-SEN-trik-lee",
+    "ex": {
+     "everyday": "The café is eccentrically decorated with old clocks and broken umbrellas.",
+     "professional": "The report was eccentrically organized, with the conclusion placed before the introduction.",
+     "speaking": "My art teacher dressed eccentrically, in bright scarves and boots of two different colors.",
+     "writing": "A person who behaves eccentrically but harms no one should not be treated as a threat."
+    },
+    "syn": [
+     "oddly",
+     "strangely",
+     "unconventionally"
+    ],
+    "ant": [
+     "conventionally",
+     "normally"
+    ],
+    "col": [
+     "dress eccentrically",
+     "behave eccentrically",
+     "eccentrically dressed",
+     "eccentrically decorated",
+     "live eccentrically"
+    ],
+    "grammar": "Adverb. After a verb (dress eccentrically) or before a past participle (eccentrically dressed).",
+    "mistakes": "Spelling: adjectives that end in -ic add -ally. Write eccentrically, not \"eccentricly\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "eccentric + ally. Picture someone eccentrically dressed: a raincoat, a tie and bright green slippers.",
+    "formation": "eccentric (adjective) + -ally → eccentrically (adverb). Adjectives that end in -ic add -ally.",
+    "affixes": [
+     "-ic",
+     "-ally"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

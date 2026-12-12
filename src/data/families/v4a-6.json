@@ -1,0 +1,893 @@
+[
+ {
+  "id": "share",
+  "base": "share",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "society",
+   "economy",
+   "technology"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Share is the action: to have or use something together with other people, to give part of what you have to someone else, or to tell people your ideas or news. A share (the noun) is one person's part of something that is divided among several people; it is also one of the equal parts into which the ownership of a company is divided. Shared describes something that two or more people have or use together. A shareholder is a person who owns shares in a company.",
+  "root": {
+   "form": "scearu",
+   "origin": "Old English",
+   "meaning": "a cutting, a division: the part that is cut off for each person"
+  },
+  "usage": {
+   "basic": "The three of us pay the rent together, and each of us pays an equal part.",
+   "improved": "The three of us share the rent equally.",
+   "target": "share",
+   "why": "\"Share\" already means that several people each take a part, so \"together\" and \"each of us pays a part\" are not needed.",
+   "avoid": "Do not use \"share\" when you give something away completely: if you give a friend your whole sandwich, you did not share it, you gave it. And in an academic essay, \"The writer shares that prices are rising\" sounds like social media; write \"The writer states that prices are rising\"."
+  },
+  "related": [
+   {
+    "word": "divide",
+    "note": "To cut or separate something into parts. Dividing makes the parts; sharing gives them to people."
+   },
+   {
+    "word": "split",
+    "note": "An informal word for dividing something, especially a cost, among people: Let's split the bill."
+   },
+   {
+    "word": "distribute",
+    "note": "A formal word for giving things out to many people: The charity distributed food to five villages."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "stakeholder",
+    "note": "Anyone who is affected by a company or a project, such as workers, customers and neighbors. A shareholder is narrower: only a person who owns shares in the company."
+   }
+  ],
+  "members": [
+   {
+    "word": "share",
+    "pos": "verb",
+    "role": "base",
+    "def": "To have, use or do something together with other people; to give part of what you have to others; also to tell people your ideas or news, or show them your pictures.",
+    "bn": "ভাগ করে নেওয়া; ভাগাভাগি করা; অন্যকে জানানো",
+    "ipa": "/ʃer/",
+    "say": "SHAIR",
+    "ex": {
+     "everyday": "My sister and I shared a bedroom until I was fifteen.",
+     "professional": "Please share the report with the whole team before Friday's meeting.",
+     "speaking": "I enjoy cooking for friends, because sharing a meal is the best way to catch up.",
+     "writing": "When neighbors share cars, tools and other resources, both costs and waste fall."
+    },
+    "syn": [
+     "split",
+     "divide"
+    ],
+    "ant": [
+     "keep"
+    ],
+    "col": [
+     "share a room",
+     "share the cost",
+     "share information",
+     "share an opinion",
+     "share a photo",
+     "share something with someone"
+    ],
+    "grammar": "Transitive verb: share something with someone (share a room with a friend); share something between or among people (share the money among the children). With no object: Small children must learn to share. Online, to share a photo, a link or a post is to send it or show it to other people. \"Share in\" something means to have a part of it: share in the profits.",
+    "mistakes": "Do not say \"She shared me the photos\" or \"Share me your notes\". The pattern is share + thing + with + person: \"She shared the photos with me.\"",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Think of a pizza cut into slices: when you share it, everyone gets a slice.",
+    "formation": "Base word of the family. The verb and the noun have the same spelling. Shared and shareholder are built on them.",
+    "affixes": [],
+    "forms": [
+     "shares",
+     "shared",
+     "sharing"
+    ]
+   },
+   {
+    "word": "share",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The part of something that belongs to, is given to or is done by one person when it is divided among several people.",
+    "bn": "ভাগ; অংশ; হিস্যা",
+    "ipa": "/ʃer/",
+    "say": "SHAIR",
+    "ex": {
+     "everyday": "I have done my share of the housework, so now it is your turn.",
+     "professional": "The company's share of the market has grown since it lowered its prices.",
+     "speaking": "In group projects I always try to do my fair share, because I hate it when one person does everything.",
+     "writing": "Wealthy citizens should pay a fair share of tax so that public services can be funded."
+    },
+    "syn": [
+     "part",
+     "portion"
+    ],
+    "ant": [],
+    "col": [
+     "a fair share",
+     "a share of the profits",
+     "a large share",
+     "do your share",
+     "market share",
+     "buy shares",
+     "share price"
+    ],
+    "grammar": "Countable noun: a share, shares. a share of or in something: a share of the cost, a share in the business. \"Your fair share\" is the amount that is right for you. \"Market share\" (no article) is the part of all sales that one company has. Shares in a company are usually plural: She owns shares in a bank.",
+    "mistakes": "A share is the part that belongs to or is given to one person: \"my share of the bill\". For a piece of an object or a story, say part: \"the first part of the film\", not \"the first share of the film\".",
+    "cefr": "B1",
+    "senses": [
+     {
+      "id": "share|noun#2",
+      "def": "One of the equal parts into which the ownership of a company is divided. People can buy and sell shares.",
+      "bn": "শেয়ার (কোম্পানির মালিকানার অংশ)",
+      "ex": "He bought a few shares in a small food company."
+     }
+    ],
+    "freq": "high",
+    "memory": "A share is your slice of the pizza. \"Fair shares\" means that the slices are the same size.",
+    "formation": "share (verb) and share (noun) have the same spelling, with no ending added. The noun is the older of the two: it first meant the part that was cut off for each person.",
+    "affixes": [],
+    "forms": [
+     "shares"
+    ]
+   },
+   {
+    "word": "shared",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Had, used, done or felt by two or more people together.",
+    "bn": "যৌথ; ভাগাভাগি করে ব্যবহৃত; অভিন্ন",
+    "ipa": "/ʃerd/",
+    "say": "SHAIRD",
+    "ex": {
+     "everyday": "The students cook in a shared kitchen at the end of the hall.",
+     "professional": "All the project files are in a shared folder that everyone on the team can open.",
+     "speaking": "My best friend and I have a shared love of old films, so we never run out of things to talk about.",
+     "writing": "A society works best when its members have shared values and a sense of responsibility for one another."
+    },
+    "syn": [
+     "joint",
+     "common"
+    ],
+    "ant": [
+     "private",
+     "separate",
+     "individual"
+    ],
+    "col": [
+     "a shared kitchen",
+     "a shared folder",
+     "a shared interest",
+     "a shared experience",
+     "shared values",
+     "shared responsibility"
+    ],
+    "grammar": "Adjective, almost always before a noun: a shared room, shared values. It is the -ed form of the verb share, used as an adjective. After be, it is usually followed by by: This view is shared by many parents.",
+    "mistakes": "Use the -ed form before the noun: \"a shared room\" and \"shared values\", not \"a share room\" or \"sharing values\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "A shared folder, a shared kitchen, a shared taxi: one thing, more than one user.",
+    "formation": "share (verb) + -d → shared (adjective). It is the past participle of the verb, used as an adjective.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "shareholder",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person or an organization that owns shares in a company, and so owns a small part of it.",
+    "bn": "শেয়ারহোল্ডার; কোম্পানির শেয়ারের মালিক",
+    "ipa": "/ˈʃerhoʊldər/",
+    "say": "SHAIR-hohl-der",
+    "ex": {
+     "everyday": "My uncle became a shareholder when he bought a few shares in a local bus company.",
+     "professional": "The board must explain the fall in profits to shareholders at the annual meeting.",
+     "speaking": "I'm not a shareholder in any company, but I'd like to learn how investing works one day.",
+     "writing": "Critics argue that large companies serve their shareholders first and their workers and customers second."
+    },
+    "syn": [
+     "stockholder",
+     "investor"
+    ],
+    "ant": [],
+    "col": [
+     "a major shareholder",
+     "a small shareholder",
+     "the largest shareholder",
+     "a majority shareholder",
+     "a shareholders' meeting",
+     "a shareholder in a company"
+    ],
+    "grammar": "Countable noun: a shareholder, two shareholders. a shareholder in or of a company. In American English \"stockholder\" is also common, with the same meaning.",
+    "mistakes": "A shareholder is not someone who shares things with friends. The word uses the business meaning of share: one of the equal parts of a company that people can buy. Do not confuse it with stakeholder, which means anyone who is affected by a company or a project.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "share + holder: a person who HOLDS SHARES. If you hold even one share, you own a tiny piece of the company.",
+    "formation": "share (noun, in its business meaning: one of the equal parts of a company) + holder (a person who holds or owns something) → shareholder (noun). A compound written as one word.",
+    "affixes": [],
+    "forms": [
+     "shareholders"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tool",
+  "base": "tool",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "technology",
+   "ielts"
+  ],
+  "topics": [
+   "technology",
+   "employment"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A tool is a thing that you hold in your hand to do a job, such as a hammer or a knife; it is also anything that helps you do a task, such as a computer program or a method. A toolkit is a set of tools kept together, or a set of skills, methods or programs for one kind of work. A toolbar is the row of small buttons at the top or side of a computer program.",
+  "usage": {
+   "basic": "A dictionary app is a useful thing for learning new words.",
+   "improved": "A dictionary app is a useful tool for learning new words.",
+   "target": "tool",
+   "why": "\"Thing\" tells the reader nothing. \"Tool\" says that the app is something you use to get a job done, and the pattern \"a tool for doing something\" is common in essays and at work.",
+   "avoid": "Do not use \"tool\" for a large machine in the home: a washing machine is an appliance, not a tool. Be careful with people, too: \"He is a tool of the company\" is an insult. It means that others use him and that he has no will of his own."
+  },
+  "related": [
+   {
+    "word": "instrument",
+    "note": "A tool for careful, exact work, such as a doctor's or a scientist's. It is also the word for things that make music."
+   },
+   {
+    "word": "device",
+    "note": "A machine or small electronic object made for one purpose, such as a phone or a smoke alarm."
+   },
+   {
+    "word": "equipment",
+    "note": "All the things needed for an activity, taken together. It is uncountable: a lot of equipment, but many tools."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "toll",
+    "note": "Money that you pay to use a road or a bridge. The spelling is close, but the vowel is different: tool sounds like \"cool\", toll sounds like \"roll\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "tool",
+    "pos": "noun",
+    "role": "base",
+    "def": "A thing that you hold in your hand and use to do a job, such as a hammer; also anything that helps you do a task, such as a computer program or a method.",
+    "bn": "হাতিয়ার; যন্ত্র; সরঞ্জাম",
+    "ipa": "/tuːl/",
+    "say": "TOOL",
+    "ex": {
+     "everyday": "Do you have the right tool to open this can of paint?",
+     "professional": "The spreadsheet is a simple tool for tracking what the team spends each month.",
+     "speaking": "For me, a paper notebook is still the best tool for planning my week, even though I have plenty of apps.",
+     "writing": "Education is a powerful tool for reducing poverty over the long term."
+    },
+    "syn": [
+     "instrument",
+     "device"
+    ],
+    "ant": [],
+    "col": [
+     "a useful tool",
+     "a powerful tool",
+     "a tool for learning",
+     "garden tools",
+     "a set of tools",
+     "the right tool for the job"
+    ],
+    "grammar": "Countable noun: a tool, two tools. a tool for something or for doing something: a tool for cutting glass, a tool for learning. A box for keeping and carrying tools is a toolbox. In software, \"Tools\" is a common menu name.",
+    "mistakes": "Say \"a tool for cutting\", not \"a tool to cutting\" or \"a tool of cutting\". And tool is countable, unlike equipment: \"many tools\", but \"a lot of equipment\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "TOOL rhymes with SCHOOL: school gives you the tools for life, such as reading, writing and counting.",
+    "formation": "Base word of the family, from Old English. Toolkit and toolbar are compounds built on it.",
+    "affixes": [],
+    "forms": [
+     "tools"
+    ]
+   },
+   {
+    "word": "toolkit",
+    "alt": [
+     "tool kit"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "A set of tools kept together for a particular job; also a set of skills, methods or computer programs that a person uses for one kind of work.",
+    "bn": "যন্ত্রপাতির সেট; প্রয়োজনীয় দক্ষতা ও কৌশলের সমষ্টি",
+    "ipa": "/ˈtuːlkɪt/",
+    "say": "TOOL-kit",
+    "ex": {
+     "everyday": "I keep a small toolkit in the car in case the bicycle rack comes loose.",
+     "professional": "The training gives new managers a toolkit for handling difficult conversations.",
+     "speaking": "Neat handwriting isn't very fashionable now, but I think it's still part of a good student's toolkit.",
+     "writing": "Critical thinking should be part of every graduate's toolkit, whatever subject they study."
+    },
+    "syn": [
+     "kit",
+     "set of tools"
+    ],
+    "ant": [],
+    "col": [
+     "a basic toolkit",
+     "a bicycle toolkit",
+     "a software toolkit",
+     "a toolkit for teachers",
+     "part of someone's toolkit",
+     "add something to your toolkit"
+    ],
+    "grammar": "Countable noun: a toolkit, two toolkits. It is sometimes written as two words, tool kit. a toolkit for a job or for a group of people: a toolkit for repairs, a toolkit for new teachers. The second meaning (a set of skills or methods) is common in business and education.",
+    "mistakes": "A toolkit is the whole set, not one tool: do not say \"I need a toolkit to tighten this\" when you mean one screwdriver. It is countable: \"a toolkit\", not \"some toolkit\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A first-aid KIT is a set of things for small injuries. A toolKIT is a set of things for small repairs, or a set of skills for a job.",
+    "formation": "tool (noun) + kit (noun, a set of things used for one purpose) → toolkit (noun). A compound, usually written as one word.",
+    "affixes": [],
+    "forms": [
+     "toolkits"
+    ]
+   },
+   {
+    "word": "toolbar",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A row of small pictures or buttons, usually at the top of a computer program or a web page, that you click to use the program's main functions.",
+    "bn": "টুলবার; পর্দার ওপরের বোতামের সারি",
+    "ipa": "/ˈtuːlbɑːr/",
+    "say": "TOOL-bar",
+    "ex": {
+     "everyday": "Click the printer picture on the toolbar to print the page.",
+     "professional": "You can add the functions you use most often to the toolbar to save time.",
+     "speaking": "When I started using the program, I didn't understand half the buttons on the toolbar.",
+     "writing": "A crowded toolbar can confuse new users, so good software shows only the most necessary functions."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a button on the toolbar",
+     "the browser toolbar",
+     "the toolbar at the top of the screen",
+     "customize the toolbar",
+     "hide the toolbar",
+     "show the toolbar"
+    ],
+    "grammar": "Countable noun: a toolbar, two toolbars. The toolbar is at the top (or the side) of the window, and the buttons are on it. You can show, hide or customize a toolbar.",
+    "mistakes": "Do not confuse the toolbar with a menu. A menu is a list of words that opens when you click it (File, Edit, View); the toolbar is the row of small pictures that you click directly. Toolbar is normally written as one word.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "A BAR is a long, narrow shape. The toolBAR is the long, narrow strip on the screen where the program keeps its tools.",
+    "formation": "tool (noun) + bar (noun, a long, narrow shape) → toolbar (noun). A compound written as one word.",
+    "affixes": [],
+    "forms": [
+     "toolbars"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hack",
+  "base": "hack",
+  "lists": [
+   "technology",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "technology",
+   "crime"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Hack is the action: to get into someone else's computer, phone or account without permission. A hacker is a person who does this. A hack (the noun) is an act of hacking; in informal English it is also a clever, simple trick that saves time or solves a small problem, as in \"a life hack\".",
+  "usage": {
+   "basic": "It is a crime to get into another person's computer secretly and without permission.",
+   "improved": "It is a crime to hack into another person's computer.",
+   "target": "hack",
+   "why": "\"Hack into\" is the exact phrase for entering a computer or an account secretly and without permission. Two words replace a long description.",
+   "avoid": "Hacking always means that another person got in without permission. If you only forgot your password, or if a friend used your phone because you let them, do not say \"I was hacked\". Also, the noun in \"a study hack\" or \"a life hack\" is informal; in an essay write \"a useful technique\"."
+  },
+  "related": [
+   {
+    "word": "break into",
+    "note": "To enter a building or a car by force in order to steal. Hack into is the same idea for computers and accounts."
+   },
+   {
+    "word": "virus",
+    "note": "A harmful program that copies itself from one computer to another and damages files. Hackers sometimes use one to get in."
+   },
+   {
+    "word": "cybercrime",
+    "note": "The general, more formal word for any crime that is done with computers or the internet. Hacking is one kind."
+   }
+  ],
+  "members": [
+   {
+    "word": "hack",
+    "pos": "verb",
+    "role": "base",
+    "def": "To get into someone else's computer, phone or online account secretly and without permission, in order to see, change or steal information.",
+    "bn": "হ্যাক করা; অনুমতি ছাড়া কম্পিউটার বা অ্যাকাউন্টে ঢোকা",
+    "ipa": "/hæk/",
+    "say": "HAK",
+    "ex": {
+     "everyday": "Someone hacked my social media account and changed my profile picture.",
+     "professional": "Staff must report at once if they think their work email has been hacked.",
+     "speaking": "I use a different password for every site, because I'm afraid of being hacked.",
+     "writing": "Criminals who hack into hospital systems put patients' lives at risk and should face severe penalties."
+    },
+    "syn": [
+     "break into"
+    ],
+    "ant": [],
+    "col": [
+     "hack into a system",
+     "hack an account",
+     "hack a phone",
+     "hack a website",
+     "hack a password",
+     "get hacked"
+    ],
+    "grammar": "With or without \"into\": hack a computer, or hack into a computer. Very often passive: My account was hacked; I got hacked (informal). The activity is called hacking, an uncountable noun: Hacking is a crime.",
+    "mistakes": "If you simply forget your password, your account has not been hacked: use hack only when another person gets in without permission. Say \"hack into the system\", not \"hack in the system\" or \"hack to the system\".",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "hack|verb#2",
+      "def": "To cut something with rough, heavy blows.",
+      "bn": "এলোপাতাড়ি কোপানো",
+      "ex": "We hacked a path through the thick bushes."
+     }
+    ],
+    "freq": "medium",
+    "memory": "Think of someone hacking a hole in a fence with an axe to get into a garden. A computer hacker cuts a hole in the digital fence.",
+    "formation": "Base word of the family. The older meaning of hack is to cut with rough, heavy blows; the computer meaning grew out of it in the twentieth century. Hacker and the noun hack are built on the verb.",
+    "affixes": [],
+    "forms": [
+     "hacks",
+     "hacked",
+     "hacking"
+    ]
+   },
+   {
+    "word": "hacker",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who gets into other people's computers or accounts without permission; among computer experts, also a very skilled programmer.",
+    "bn": "হ্যাকার; অনুমতি ছাড়া অন্যের কম্পিউটারে ঢোকে এমন ব্যক্তি",
+    "ipa": "/ˈhækər/",
+    "say": "HAK-er",
+    "ex": {
+     "everyday": "A hacker stole the passwords of thousands of online shoppers.",
+     "professional": "The bank hired a former hacker to test how safe its website was.",
+     "speaking": "I don't think most hackers are geniuses; many of them just try simple passwords until one works.",
+     "writing": "As more public services move online, protecting citizens' records from hackers becomes a duty of the state."
+    },
+    "syn": [
+     "cybercriminal"
+    ],
+    "ant": [],
+    "col": [
+     "a computer hacker",
+     "a teenage hacker",
+     "a group of hackers",
+     "hackers attack a system",
+     "hackers break into a network",
+     "protect against hackers"
+    ],
+    "grammar": "Countable noun: a hacker, two hackers. Hackers break into, attack or target a system; a system is protected from or against hackers.",
+    "mistakes": "Spelling: hacker has -ck-, not \"haker\". Be careful when you call a computer expert a hacker: in ordinary use the word means a person who breaks in without permission, so it can sound like an accusation.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A robber breaks a window; a hacker breaks a password. Both get in where they should not be.",
+    "formation": "hack (verb) + -er (a person who does the action) → hacker (noun).",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "hackers"
+    ]
+   },
+   {
+    "word": "hack",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An act of getting into a computer system without permission; also (informal) a clever, simple trick that saves time or solves a small everyday problem.",
+    "bn": "হ্যাকিংয়ের ঘটনা; সহজ চালাক কৌশল",
+    "ipa": "/hæk/",
+    "say": "HAK",
+    "ex": {
+     "everyday": "My favorite kitchen hack is freezing leftover herbs in oil.",
+     "professional": "After the hack, the company asked every customer to choose a new password.",
+     "speaking": "I learned a great study hack last year: I explain each topic aloud as if I were teaching it.",
+     "writing": "A single hack of a government database can expose the private details of millions of citizens."
+    },
+    "syn": [
+     "break-in",
+     "trick",
+     "tip"
+    ],
+    "ant": [],
+    "col": [
+     "a life hack",
+     "a kitchen hack",
+     "a study hack",
+     "a simple hack",
+     "a major hack",
+     "a hack of a system"
+    ],
+    "grammar": "Countable noun: a hack, two hacks. First meaning: a hack of or on a system. The second meaning is informal and usually has a word in front: a life hack, a travel hack, a cleaning hack.",
+    "mistakes": "Do not use the \"clever trick\" meaning in formal writing. In an essay, write \"a useful technique\" or \"a practical tip\", not \"a study hack\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A life hack cuts through a problem the quick way, just as the verb once meant to cut with one rough blow.",
+    "formation": "hack (verb) → hack (noun): the same spelling used as a noun, with no ending added.",
+    "affixes": [],
+    "forms": [
+     "hacks"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "drug",
+  "base": "drug",
+  "lists": [
+   "oxford3000",
+   "healthcare",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "healthcare",
+   "crime",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Drug (noun) is a substance: a medicine, or an illegal substance that changes how a person feels. Drug (verb) is the action of giving someone a drug, usually secretly, to make them sleepy or helpless. A drugstore is the American word for a shop that sells medicines and many other small things.",
+  "usage": {
+   "basic": "Doctors are testing a new medicine that may stop the illness from spreading.",
+   "improved": "Doctors are testing a new drug that may stop the illness from spreading.",
+   "target": "drug",
+   "why": "\"Medicine\" is correct, but in hospitals, science and the news \"drug\" is the usual word for a chemical substance that is tested and used as a treatment. It is short, exact and neutral.",
+   "avoid": "Be careful with the plural when you talk about yourself. \"I take drugs every morning\" sounds like illegal drugs; say \"I take my medicine every morning\" or \"I take tablets for my heart\"."
+  },
+  "related": [
+   {
+    "word": "medicine",
+    "note": "The everyday word for something you take to get better. A drug is the more scientific word, and it also covers illegal substances."
+   },
+   {
+    "word": "medication",
+    "note": "A more formal word for the medicine that a person takes regularly: \"She is on medication for her heart.\""
+   },
+   {
+    "word": "pharmacy",
+    "note": "A shop, or a part of a hospital, where medicines are prepared and sold. It is used in both British and American English."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "drag",
+    "note": "To pull something heavy along the ground. The vowel is different: drag has the vowel of \"cat\", and drug has the vowel of \"cup\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "drug",
+    "pos": "noun",
+    "role": "base",
+    "def": "A chemical substance that is used as a medicine to treat or prevent an illness.",
+    "bn": "ওষুধ; ঔষধ",
+    "ipa": "/drʌɡ/",
+    "say": "DRUG",
+    "ex": {
+     "everyday": "The doctor gave my father a new drug to lower his blood pressure.",
+     "professional": "The hospital pharmacy checks every drug before it goes to the ward.",
+     "speaking": "I think some drugs are too expensive, so poor families often cannot buy the medicine they need.",
+     "writing": "Governments should make sure that life-saving drugs are sold at a price ordinary people can pay."
+    },
+    "syn": [
+     "medicine",
+     "medication"
+    ],
+    "ant": [],
+    "col": [
+     "prescribe a drug",
+     "a new drug",
+     "take drugs",
+     "drug abuse",
+     "drug addiction",
+     "a drug dealer"
+    ],
+    "grammar": "Countable noun: a drug, two drugs. For medicine: a drug for an illness, a drug to treat something. For the illegal sense the plural is usual: take drugs, use drugs, be on drugs. Drug is also used before another noun: a drug company, a drug test.",
+    "mistakes": "\"I take drugs for my headache\" can sound like illegal drugs. For your own everyday treatment say \"I take medicine\" or \"I take tablets\". Also say \"take drugs\", not \"eat drugs\" or \"drink drugs\".",
+    "cefr": "A2",
+    "senses": [
+     {
+      "id": "drug|noun#2",
+      "def": "An illegal substance that some people take because it changes how they feel or think.",
+      "bn": "মাদক; মাদকদ্রব্য",
+      "ex": "The school teaches children about the dangers of drugs."
+     }
+    ],
+    "freq": "high",
+    "memory": "Think of a DRUGstore: the shop where you buy the drugs that a doctor has ordered. The same short word is also used for illegal drugs, so always look at the context.",
+    "formation": "A simple base word. It came into English from Old French drogue. The noun is also used as a verb: to drug someone.",
+    "affixes": [],
+    "forms": [
+     "drugs"
+    ]
+   },
+   {
+    "word": "drug",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To give a person or an animal a drug, often secretly, so that they fall asleep or cannot think clearly.",
+    "bn": "ওষুধ বা মাদক খাইয়ে অচেতন করা; নেশার দ্রব্য মেশানো",
+    "ipa": "/drʌɡ/",
+    "say": "DRUG",
+    "ex": {
+     "everyday": "The vet had to drug the frightened dog before she could clean its cut.",
+     "professional": "The police believe the thieves drugged the guard and then emptied the shop.",
+     "speaking": "I once read a story in which someone drugged the hero's tea, and I still remember how scared I felt.",
+     "writing": "People who drug others in order to rob them should receive long prison sentences."
+    },
+    "syn": [
+     "sedate"
+    ],
+    "ant": [],
+    "col": [
+     "drug someone's drink",
+     "drug a guard",
+     "heavily drugged",
+     "be drugged and robbed"
+    ],
+    "grammar": "Transitive verb: drug someone, drug someone's food or drink. Often passive: He was drugged. The g is doubled: drugged, drugging.",
+    "mistakes": "To drug someone does not mean to give normal treatment. A doctor \"treats\" a patient or \"gives\" a patient medicine. \"The doctor drugged me\" suggests something secret or much too strong.",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "In crime stories the bad person DRUGS the drink. The verb is the noun in action: put a drug in, and you have drugged it.",
+    "formation": "drug (noun) → drug (verb), with no change in form. The g doubles before -ed and -ing: drugged, drugging.",
+    "affixes": [],
+    "forms": [
+     "drugs",
+     "drugged",
+     "drugging"
+    ]
+   },
+   {
+    "word": "drugstore",
+    "pos": "noun",
+    "role": "derived",
+    "def": "In American English, a shop that sells medicines and also things like soap, makeup, snacks and cards.",
+    "bn": "ওষুধের দোকান; ফার্মেসি",
+    "ipa": "/ˈdrʌɡstɔːr/",
+    "say": "DRUG-stor",
+    "ex": {
+     "everyday": "Can you stop at the drugstore and get some cough medicine on your way home?",
+     "professional": "The company sells its vitamins through drugstores and large supermarkets.",
+     "speaking": "When I have a cold, I usually go to the drugstore near my house and ask what I should take.",
+     "writing": "In a small town, the local drugstore is often the first place people go for simple health advice."
+    },
+    "syn": [
+     "pharmacy"
+    ],
+    "ant": [],
+    "col": [
+     "go to the drugstore",
+     "the local drugstore",
+     "the corner drugstore",
+     "a drugstore chain",
+     "buy something at the drugstore"
+    ],
+    "grammar": "Countable noun, written as one word. It is mainly American English; British English uses \"chemist's\" or \"pharmacy\". Say at the drugstore, to the drugstore.",
+    "mistakes": "A drugstore does not sell illegal drugs; here \"drug\" means medicine. The word is rare in British English, so in Britain say \"chemist's\" or \"pharmacy\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "drug + store: the store for drugs in the sense of medicines. In American films people go there for medicine, shampoo and even ice cream.",
+    "formation": "drug (noun) + store (noun) → drugstore (noun). A compound written as one word. Its meaning is wider than its parts, because a drugstore sells much more than medicines.",
+    "affixes": [],
+    "forms": [
+     "drugstores"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "inject",
+  "base": "inject",
+  "lists": [
+   "healthcare",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "science"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Inject is the action: to put a liquid, usually a medicine, into the body through a needle. An injection is one act of doing this, or the dose that is given. Injectable describes a medicine that is made to be given by injection, not swallowed.",
+  "root": {
+   "form": "in- + jacere",
+   "origin": "Latin",
+   "meaning": "in + to throw: to throw or push something in"
+  },
+  "usage": {
+   "basic": "The nurse put the medicine into my arm with a needle.",
+   "improved": "The nurse injected the medicine into my arm.",
+   "target": "injected",
+   "why": "\"Inject\" says in one word that the medicine went in through a needle. It is the normal verb in hospitals and in writing about health.",
+   "avoid": "Do not use \"inject\" for medicine that you swallow or rub on the skin. In relaxed talk about your own visit to the clinic, \"I got a shot\" (American) or \"I had a jab\" (British) sounds more natural than \"I was injected\"."
+  },
+  "related": [
+   {
+    "word": "vaccinate",
+    "note": "To give someone a vaccine so that they do not catch a disease. Most vaccines are injected, but vaccinate names the purpose, not the method."
+   },
+   {
+    "word": "needle",
+    "note": "The thin, sharp metal tube through which a medicine is injected."
+   },
+   {
+    "word": "dose",
+    "note": "The amount of a medicine that is given at one time. One injection usually contains one dose."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "eject",
+    "note": "To push or throw something out. Inject is in; eject is out."
+   },
+   {
+    "word": "reject",
+    "note": "To refuse to accept something. It has the same ending, but it has nothing to do with needles."
+   }
+  ],
+  "members": [
+   {
+    "word": "inject",
+    "pos": "verb",
+    "role": "base",
+    "def": "To put a liquid, usually a medicine, into someone's body through a thin needle.",
+    "bn": "ইনজেকশন দেওয়া; সুচ দিয়ে শরীরে ওষুধ ঢোকানো",
+    "ipa": "/ɪnˈdʒekt/",
+    "say": "in-JEKT",
+    "ex": {
+     "everyday": "My aunt has to inject insulin twice a day because of her diabetes.",
+     "professional": "The nurse injected the vaccine into the patient's upper arm.",
+     "speaking": "I am not afraid of needles, so I do not mind when a nurse injects me.",
+     "writing": "Medicines that are injected usually act faster than those that are swallowed."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "inject a drug",
+     "inject insulin",
+     "inject a vaccine",
+     "inject someone with something",
+     "inject money into",
+     "inject new life into"
+    ],
+    "grammar": "Transitive verb with two patterns: inject a medicine into a person or a part of the body; inject a person with a medicine. Often passive: The drug is injected into the muscle.",
+    "mistakes": "Watch the preposition. Say \"inject the medicine into the arm\", not \"inject the medicine to the arm\". When the person is the object, use \"with\": \"inject the patient with the medicine\".",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "inject|verb#2",
+      "def": "To add something useful, such as money, energy or new ideas, to a situation.",
+      "bn": "(অর্থ, উদ্যম ইত্যাদি) জোগানো; সঞ্চার করা",
+      "ex": "The new coach injected fresh energy into the team."
+     }
+    ],
+    "freq": "medium",
+    "memory": "IN + ject: the medicine is pushed IN. The same -ject is in eject (push out) and reject (push back).",
+    "formation": "From Latin in- (in) + jacere (to throw), which became -ject in English. Inject is the base word of this family.",
+    "affixes": [
+     "in-"
+    ],
+    "forms": [
+     "injects",
+     "injected",
+     "injecting"
+    ]
+   },
+   {
+    "word": "injection",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of putting a medicine into the body through a needle, or the amount of medicine that is given this way.",
+    "bn": "ইনজেকশন; সুচ ফুটিয়ে ওষুধ দেওয়া",
+    "ipa": "/ɪnˈdʒekʃən/",
+    "say": "in-JEK-shun",
+    "ex": {
+     "everyday": "The baby cried for a minute after her injection, and then she fell asleep.",
+     "professional": "The doctor gave him an injection to reduce the pain in his knee.",
+     "speaking": "As a child I hated injections, and I used to hide behind my mother at the clinic.",
+     "writing": "Some treatments must be given by injection because the stomach would destroy the medicine."
+    },
+    "syn": [
+     "shot",
+     "jab"
+    ],
+    "ant": [],
+    "col": [
+     "give an injection",
+     "have an injection",
+     "by injection",
+     "an insulin injection",
+     "a painful injection",
+     "an injection of cash"
+    ],
+    "grammar": "Countable noun: an injection, two injections. The nurse gives someone an injection; the patient has or gets an injection. An injection of a medicine. \"By injection\" (no article) names the method.",
+    "mistakes": "In international English the usual verbs are \"have\" or \"get\" an injection for the patient and \"give\" an injection for the nurse. \"Take an injection\" and \"push an injection\" are heard in South Asian English, but they are not usual elsewhere, so prefer \"have\" and \"give\" in exams.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ion turns the action into a thing: inject → injection, like collect → collection.",
+    "formation": "inject (verb) + -ion → injection (noun).",
+    "affixes": [
+     "in-",
+     "-ion"
+    ],
+    "forms": [
+     "injections"
+    ]
+   },
+   {
+    "word": "injectable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "(Of a medicine) made to be put into the body through a needle, not swallowed.",
+    "bn": "ইনজেকশনের মাধ্যমে দেওয়া যায় এমন; ইনজেকশনযোগ্য",
+    "ipa": "/ɪnˈdʒektəbəl/",
+    "say": "in-JEK-tuh-bul",
+    "ex": {
+     "everyday": "The vet said the injectable medicine would work faster than the tablets for our cat.",
+     "professional": "The clinic keeps all injectable drugs in a locked refrigerator.",
+     "speaking": "My grandfather uses an injectable form of his medicine, and he has learned to give it to himself.",
+     "writing": "Injectable medicines need trained staff and clean needles, which makes them harder to provide in remote villages."
+    },
+    "syn": [],
+    "ant": [
+     "oral"
+    ],
+    "col": [
+     "injectable drugs",
+     "injectable medicine",
+     "an injectable form",
+     "injectable vaccines",
+     "injectable contraceptives"
+    ],
+    "grammar": "Adjective, usually before a noun: injectable drugs, an injectable vaccine. It is a technical word, used mostly by health workers and on medicine labels.",
+    "mistakes": "Injectable describes the medicine, not the person. Do not say \"The patient is injectable\". Say \"The medicine is injectable\" or \"The patient can have an injection\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "inject + able = able to be injected. Compare drinkable (can be drunk) and washable (can be washed).",
+    "formation": "inject (verb) + -able → injectable (adjective): able to be injected.",
+    "affixes": [
+     "in-",
+     "-able"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

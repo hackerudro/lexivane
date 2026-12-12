@@ -1,0 +1,57 @@
+name: Translation improvement
+description: Correct a Bengali meaning, or offer to help with another language.
+title: "Translation: "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bengali is the only vocabulary translation today, and it has not been verified by a qualified person. The interface is in English.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What this is about
+      options:
+        - A Bengali meaning is wrong or unnatural
+        - I can help verify Bengali meanings
+        - I can help start meanings in another language
+        - I can help translate the interface
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: "Bengali"
+    validations:
+      required: true
+  - type: input
+    id: word
+    attributes:
+      label: Word and part of speech
+      description: For a correction to one entry.
+      placeholder: "analysis (noun)"
+  - type: textarea
+    id: current
+    attributes:
+      label: The meaning shown now
+      description: Copy it exactly.
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: The meaning you suggest, and why
+      description: A natural meaning in the language's own script, for this sense and this part of speech. Not a transliteration of the English word.
+  - type: input
+    id: fluency
+    attributes:
+      label: How well you know the language
+      description: For example native speaker, teacher, translator, fluent second language.
+    validations:
+      required: true
+  - type: checkboxes
+    id: original
+    attributes:
+      label: Before you submit
+      options:
+        - label: The translation is my own. It is not machine translation that I cannot check, and it is not copied from a dictionary.
+          required: true

@@ -1,0 +1,173 @@
+{
+  "batch": "29",
+  "reviewed": [
+    "bankrupt",
+    "capital",
+    "cost",
+    "credit",
+    "debt",
+    "donate",
+    "earn",
+    "expense",
+    "export",
+    "import",
+    "fund",
+    "inflate",
+    "insure",
+    "own",
+    "pay",
+    "price",
+    "sell",
+    "subsidy",
+    "tax",
+    "trade",
+    "labor",
+    "merge",
+    "monopoly",
+    "partner",
+    "prosper",
+    "resign",
+    "retail",
+    "work"
+  ],
+  "patches": [
+    {
+      "family": "capital",
+      "word": "capitalism",
+      "pos": "noun",
+      "field": "memory",
+      "old": "-ism = a system of ideas: socialism, tourism, capitalism — the system built on CAPITAL.",
+      "new": "-ism = a system of ideas: socialism, communism, capitalism — the system built on CAPITAL.",
+      "category": "other",
+      "reason": "Tourism is an activity, not a system of ideas, so it is a wrong example of this meaning of -ism."
+    },
+    {
+      "family": "retail",
+      "field": "lookalike:retell",
+      "old": "To tell a story again. One letter different, and the stress is on the second syllable: ree-TEL.",
+      "new": "To tell a story again. Two letters different, and the stress is on the second syllable: ree-TEL.",
+      "category": "spelling",
+      "reason": "Retail and retell differ in two letters (a/e and i/l), not one."
+    },
+    {
+      "family": "price",
+      "word": "pricey",
+      "pos": "adjective",
+      "field": "formation",
+      "old": "price (noun) → pric- + -ey → pricey (adjective). The e of price is dropped before -ey.",
+      "new": "price (noun) + -y → pricey (adjective). The e of price is kept; \"pricy\" is a less common spelling.",
+      "category": "derivation",
+      "reason": "The suffix is -y (as the memory, affixes and base entry say) and the e of price is kept, not dropped."
+    },
+    {
+      "family": "resign",
+      "word": "resign",
+      "pos": "verb",
+      "field": "memory",
+      "old": "You SIGN a contract to start a job; you re-SIGN a letter to give the job back.",
+      "new": "You SIGN a contract to start a job; when you reSIGN, you sign a letter to give the job back.",
+      "category": "other",
+      "reason": "The hyphenated \"re-SIGN\" is the family's own lookalike with the opposite meaning (sign again and stay), so the mnemonic taught the wrong word."
+    },
+    {
+      "family": "labor",
+      "word": "labor",
+      "pos": "noun",
+      "field": "ex.speaking",
+      "old": "In my country, a lot of manual labor is still done by hand on farms.",
+      "new": "In my country, farming still depends on a lot of manual labor.",
+      "category": "example",
+      "reason": "\"Manual labor done by hand\" says the same thing twice, because manual already means by hand."
+    },
+    {
+      "family": "work",
+      "word": "workaholic",
+      "pos": "noun",
+      "field": "def",
+      "old": "A person who works very much and finds it hard to stop working.",
+      "new": "A person who works too much and finds it hard to stop working.",
+      "category": "definition",
+      "reason": "\"Works very much\" is not natural English; the word means working too much."
+    }
+  ],
+  "flags": [
+    {
+      "family": "tax",
+      "word": "taxpayer",
+      "pos": "noun",
+      "field": "syn",
+      "category": "other",
+      "issue": "\"citizen\" and \"contributor\" are not synonyms of taxpayer (a citizen need not pay tax; a taxpayer need not be a citizen). I would empty the list or keep only a true near-synonym."
+    },
+    {
+      "family": "credit",
+      "field": "lookalike:discredit",
+      "category": "derivation",
+      "issue": "Discredit is a real derivative of credit (dis- + credit), not just a lookalike. Consider moving it to the family as a member or to \"related\", or say in the note that it is built on credit."
+    },
+    {
+      "family": "work",
+      "word": "work",
+      "pos": "verb",
+      "field": "mistakes",
+      "category": "other",
+      "issue": "The note names a real company (Samsung) in its model sentences. If the no-real-organizations rule applies to notes too, replace it with a generic phrase such as \"a software company\"."
+    },
+    {
+      "family": "expense",
+      "word": "expenditure",
+      "pos": "noun",
+      "field": "formation",
+      "category": "derivation",
+      "issue": "Formation gives the suffix as -iture but affixes lists -ure. The historical suffix is -ure (as in departure); make the two fields agree."
+    },
+    {
+      "family": "earn",
+      "word": "earn",
+      "pos": "verb",
+      "field": "mistakes",
+      "category": "grammar",
+      "issue": "The note says \"without an article\" but the correction it gives uses a possessive (\"from my job\"), which is not an article. Reword to \"without a word such as my or a before the noun\"."
+    },
+    {
+      "family": "partner",
+      "word": "partner",
+      "pos": "verb",
+      "field": "member",
+      "category": "other",
+      "issue": "Level is missing (\"-\"). Needs an editorial level (probably B2)."
+    },
+    {
+      "family": "resign",
+      "word": "resigned",
+      "pos": "adjective",
+      "field": "member",
+      "category": "other",
+      "issue": "Level is missing (\"-\"). Needs an editorial level (probably C1)."
+    },
+    {
+      "family": "retail",
+      "word": "retail",
+      "pos": "verb",
+      "field": "member",
+      "category": "other",
+      "issue": "Level is missing (\"-\"). Needs an editorial level (probably C1)."
+    },
+    {
+      "family": "work",
+      "word": "overwork",
+      "pos": "verb",
+      "field": "member",
+      "category": "other",
+      "issue": "Level is missing (\"-\"). Needs an editorial level (probably B2). Also two of its collocations (\"ill from overwork\", \"stress and overwork\") show the noun, not the verb."
+    },
+    {
+      "family": "work",
+      "word": "workaholic",
+      "pos": "noun",
+      "field": "member",
+      "category": "other",
+      "issue": "Level is missing (\"-\"). Needs an editorial level (probably B2/C1)."
+    }
+  ]
+}

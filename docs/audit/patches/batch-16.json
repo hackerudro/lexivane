@@ -1,0 +1,120 @@
+{
+  "batch": "16",
+  "reviewed": [
+    "surgery", "therapy", "recover", "obese", "anxious", "depress", "stress",
+    "emotion", "physical", "mental", "fit", "toxic", "genetic", "biology",
+    "chemistry", "electric", "mechanic", "engine", "program", "robot",
+    "measure", "calculate", "detect", "examine", "explore", "react",
+    "evolve", "expose"
+  ],
+  "patches": [
+    {
+      "family": "recover",
+      "field": "lookalike:re-cover",
+      "old": "With a hyphen it means to put a new cover on something: \"We re-covered the old sofa.\" It is said REE-kuv-er.",
+      "new": "With a hyphen it means to put a new cover on something: \"We re-covered the old sofa.\" It is said ree-KUV-er, with a long \"ee\" at the start.",
+      "category": "pronunciation",
+      "reason": "The main stress of re-cover is on the second syllable (KUV), not on the first; only the vowel of re- is long."
+    },
+    {
+      "family": "recover",
+      "word": "recover",
+      "pos": "verb",
+      "field": "mistakes",
+      "old": "Do not say \"I recovered my illness\". Say \"I recovered FROM my illness\". Also not \"I am recovered\" in normal speech — say \"I have recovered\".",
+      "new": "Do not say \"I recovered my illness\". Say \"I recovered FROM my illness\". For the action, say \"I have recovered\"; \"I am fully recovered\" is also correct and describes your state now.",
+      "category": "grammar",
+      "reason": "\"I am (fully) recovered\" is normal, correct English, so the note wrongly teaches learners to avoid it."
+    },
+    {
+      "family": "surgery",
+      "word": "surgery",
+      "pos": "noun",
+      "field": "formation",
+      "old": "From Greek through French. The ending -ery marks a kind of work or practice, as in nursery or bakery.",
+      "new": "From Greek through French. The ending -ery marks a kind of work or practice, as in cookery or pottery.",
+      "category": "etymology",
+      "reason": "In nursery and bakery the ending -ery marks a place, not a kind of work, so the examples do not show the stated meaning."
+    },
+    {
+      "family": "genetic",
+      "word": "genetic",
+      "pos": "adjective",
+      "field": "formation",
+      "old": "From Greek genesis (origin). gene → genet- + -ic (adjective ending).",
+      "new": "From Greek genesis (origin): genet- + -ic (adjective ending). The word is older than \"gene\", which was created later.",
+      "category": "etymology",
+      "reason": "Genetic was formed from genesis in the 1800s; gene was coined only in the early 1900s, so genetic cannot be built from gene (and the gene entry itself says so)."
+    },
+    {
+      "family": "electric",
+      "field": "usage.why",
+      "old": "\"Electric\" is the exact adjective for a machine that is powered by electricity. It turns a nine-word description into two words that everyone recognizes.",
+      "new": "\"Electric\" is the exact adjective for a machine that is powered by electricity. It turns an eight-word description into two words that everyone recognizes.",
+      "category": "other",
+      "reason": "The replaced phrase \"Cars that run on power from a battery\" has eight words, not nine."
+    }
+  ],
+  "flags": [
+    {
+      "family": "surgery",
+      "field": "usage.avoid",
+      "category": "grammar",
+      "issue": "The note tells learners not to say \"a surgery\" for one treatment, but countable \"a surgery / surgeries\" is standard in American English (the entry itself lists the plural \"surgeries\" and uses American spelling). I would soften it to: British English prefers \"an operation\"; American English also says \"a surgery\"."
+    },
+    {
+      "family": "therapy",
+      "word": "therapy",
+      "pos": "noun",
+      "field": "memory",
+      "category": "pronunciation",
+      "issue": "The note says the th is the sound of \"think\" and then links THERapy to THERE, but \"there\" has the other th sound (as in \"this\"). The mnemonic can teach the wrong sound; I would replace THERE with a word that has the \"think\" sound or drop the sound claim from the mnemonic."
+    },
+    {
+      "family": "emotion",
+      "word": "unemotional",
+      "pos": "adjective",
+      "field": "mistakes",
+      "category": "other",
+      "issue": "\"Non-emotional\" is called wrong, but it is a real (if less common) English word. I would keep only \"inemotional\" as the wrong form and say that \"unemotional\" is the usual choice."
+    },
+    {
+      "family": "biology",
+      "word": "biological",
+      "pos": "adjective",
+      "field": "syn",
+      "category": "other",
+      "issue": "\"organic\" is listed as a synonym, but usage.avoid and this member's own mistakes note warn learners not to mix up biological and organic. Consider removing \"organic\" from the synonyms to stay consistent."
+    },
+    {
+      "family": "react",
+      "word": "reactive",
+      "pos": "adjective",
+      "field": "syn",
+      "category": "other",
+      "issue": "\"responsive\" is listed as a synonym, but the mistakes note for the same member says reactive does NOT mean responsive in a good way. Consider removing \"responsive\" from the synonyms."
+    },
+    {
+      "family": "detect",
+      "word": "detect",
+      "pos": "verb",
+      "field": "grammar",
+      "category": "grammar",
+      "issue": "\"Not normally used in continuous tenses\" is doubtful: detect is an action verb and sentences such as \"The sensors are detecting movement\" are normal. I would delete that sentence."
+    },
+    {
+      "family": "explore",
+      "word": "exploration",
+      "pos": "noun",
+      "field": "ipa",
+      "category": "pronunciation",
+      "issue": "Not an error, only notation: this entry (and evolution, evolutionary in the evolve family) writes the DRESS vowel as \"e\" (/ˌekspləˈreɪʃən/), while the rest of the sheet writes \"ɛ\" (/dɪˈtɛkt/, /ˈmɛʒər/). Normalize to one symbol across the database if consistency matters."
+    },
+    {
+      "family": "electric",
+      "field": "usage.target",
+      "category": "other",
+      "issue": "The target is written with a capital letter (\"Electric\") while every other family in the sheet gives the target in lower case (\"robots\", \"measures\"). Check whether the app matches the target case-sensitively; if not, use \"electric\"."
+    }
+  ]
+}

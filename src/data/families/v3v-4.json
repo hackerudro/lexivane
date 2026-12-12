@@ -1,0 +1,995 @@
+[
+ {
+  "id": "revenge",
+  "base": "revenge",
+  "lists": [
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "crime",
+   "literature",
+   "psychology"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "Revenge is harm that you do to someone because they harmed you first. To avenge a wrong is to punish the person who did it, often for the sake of someone else. Vengeance is a stronger, more formal word for revenge. Vengeful describes a person who wants revenge. These words are not made from \"revenge\" by adding endings: each grew separately from the same Old French verb venger (to take revenge), so they are relatives that share the root -veng-.",
+  "root": {
+   "form": "vindicare",
+   "origin": "Latin",
+   "meaning": "to claim, to punish a wrong; it became venger in Old French, which gave English revenge, avenge and vengeance"
+  },
+  "usage": {
+   "basic": "He wanted to hurt the man who had cheated his family.",
+   "improved": "He wanted revenge on the man who had cheated his family.",
+   "target": "revenge",
+   "why": "\"Revenge\" names the exact idea: harm done in return for harm. The reader understands the reason for his wish at once.",
+   "avoid": "Do not use \"revenge\" for a fair punishment given by a court or a school; call that justice, a penalty or a punishment. Revenge is personal and is usually seen as wrong."
+  },
+  "related": [
+   {
+    "word": "retaliate",
+    "note": "To hit back after an attack, often quickly. It is the usual formal verb in news about conflicts and trade."
+   },
+   {
+    "word": "justice",
+    "note": "Fair treatment under the law. Justice is given by a court; revenge is taken by the person who was hurt."
+   },
+   {
+    "word": "punishment",
+    "note": "Something unpleasant given to a person who broke a rule or a law."
+   },
+   {
+    "word": "grudge",
+    "note": "A feeling of anger that you keep for a long time because of something a person did to you."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "revenue",
+    "note": "The money that a business or a government receives. It looks similar but has no connection with revenge."
+   }
+  ],
+  "members": [
+   {
+    "word": "revenge",
+    "pos": "noun",
+    "role": "base",
+    "def": "Something harmful that you do to a person because they did something bad to you or to someone close to you.",
+    "bn": "প্রতিশোধ; বদলা",
+    "ipa": "/rɪˈvendʒ/",
+    "say": "rih-VENJ",
+    "ex": {
+     "everyday": "She hid her brother's shoes in revenge for the trick he played on her.",
+     "professional": "The manager warned that nobody may take revenge on a colleague who reports a problem.",
+     "speaking": "I do not believe in revenge, because it usually makes both people more unhappy.",
+     "writing": "A justice system exists partly so that victims do not seek revenge themselves."
+    },
+    "syn": [
+     "vengeance",
+     "retaliation",
+     "payback"
+    ],
+    "ant": [
+     "forgiveness",
+     "mercy"
+    ],
+    "col": [
+     "take revenge on someone",
+     "seek revenge",
+     "get your revenge",
+     "in revenge for",
+     "an act of revenge",
+     "a revenge attack"
+    ],
+    "grammar": "Uncountable noun: no \"a\" and no plural. Patterns: take / get revenge on someone (for something); in revenge for something; an act of revenge. A verb also exists (revenge yourself on someone), but it is formal and rare; people normally say \"take revenge\".",
+    "mistakes": "Say \"take revenge on someone\", not \"take revenge to someone\" or \"take a revenge\". Learners also write \"He revenged his father\"; the natural choices are \"He avenged his father\" or \"He took revenge for his father's death\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "REvenge REturns the harm: you did it to me, so I do it back to you.",
+    "formation": "From Old French revenger: re- (back) + venger (to take vengeance), from Latin vindicare. It is the base word of this family.",
+    "affixes": [
+     "re-"
+    ],
+    "forms": []
+   },
+   {
+    "word": "avenge",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To punish or hurt someone because of a wrong they did to you, your family or your friends.",
+    "bn": "প্রতিশোধ নেওয়া; বদলা নেওয়া",
+    "ipa": "/əˈvendʒ/",
+    "say": "uh-VENJ",
+    "ex": {
+     "everyday": "In the movie, the hero travels across the country to avenge his brother.",
+     "professional": "The team is determined to avenge last season's defeat in the final.",
+     "speaking": "As a child I loved stories in which a young prince avenges his father and wins back the kingdom.",
+     "writing": "Old stories in many cultures tell of a son who must avenge the death of his father."
+    },
+    "syn": [
+     "retaliate",
+     "pay back"
+    ],
+    "ant": [
+     "forgive",
+     "pardon"
+    ],
+    "col": [
+     "avenge a death",
+     "avenge a defeat",
+     "avenge a wrong",
+     "avenge an insult",
+     "avenge yourself on someone",
+     "swear to avenge"
+    ],
+    "grammar": "Transitive verb. The object is the wrong or the victim, not the enemy: avenge a death, avenge his father. It is formal or literary; in sport it means to win after losing earlier: avenge a defeat.",
+    "mistakes": "Do not make the enemy the object. \"He avenged the killer\" is wrong; say \"He avenged his brother\" or \"He took revenge on the killer\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Avenge and revenge share VENGE. You avenge a wrong; you take revenge on a person.",
+    "formation": "Not formed from revenge. The verb avenge comes from Old French avengier: a- (to) + vengier (to take vengeance), the same root as revenge.",
+    "affixes": [],
+    "forms": [
+     "avenges",
+     "avenged",
+     "avenging"
+    ]
+   },
+   {
+    "word": "vengeance",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of punishing or harming someone in return for the harm they did; a strong, formal word for revenge.",
+    "bn": "প্রতিহিংসা; প্রতিশোধ",
+    "ipa": "/ˈvendʒəns/",
+    "say": "VEN-juns",
+    "ex": {
+     "everyday": "The villagers in the story swore vengeance on the thieves who burned their fields.",
+     "professional": "The lawyer reminded the court that its task was justice, not vengeance.",
+     "speaking": "To be honest, I prefer stories about forgiveness to stories about vengeance.",
+     "writing": "A fair legal system replaces private vengeance with public justice."
+    },
+    "syn": [
+     "revenge",
+     "retribution",
+     "retaliation"
+    ],
+    "ant": [
+     "forgiveness",
+     "mercy"
+    ],
+    "col": [
+     "seek vengeance",
+     "swear vengeance",
+     "take vengeance on someone",
+     "a desire for vengeance",
+     "an act of vengeance",
+     "with a vengeance"
+    ],
+    "grammar": "Uncountable noun: take / seek / swear vengeance (on someone). The idiom \"with a vengeance\" has a different meaning: with great force, more than expected. \"The rain came back with a vengeance.\"",
+    "mistakes": "Spelling: vengeance keeps the e after the g (venge + ance), not \"vengance\". And \"with a vengeance\" does not mean \"angrily\"; it means \"very strongly\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "VENGEance is the heart of reVENGE: the same root in a heavier, more serious word.",
+    "formation": "Not formed from revenge. The noun vengeance comes from Old French, from venger (to take vengeance) + -ance; revenge has the same root with re- in front.",
+    "affixes": [
+     "-ance"
+    ],
+    "forms": []
+   },
+   {
+    "word": "vengeful",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Wanting to punish or hurt someone who has harmed you.",
+    "bn": "প্রতিহিংসাপরায়ণ; প্রতিশোধপরায়ণ",
+    "ipa": "/ˈvendʒfəl/",
+    "say": "VENJ-ful",
+    "ex": {
+     "everyday": "After the argument she felt vengeful for a day or two, and then she let it go.",
+     "professional": "The company feared that a vengeful former employee might leak private documents.",
+     "speaking": "I am not a vengeful person, so I tend to forget quarrels quite quickly.",
+     "writing": "Punishment that is merely vengeful is unlikely to reduce crime or to help victims recover."
+    },
+    "syn": [
+     "vindictive",
+     "unforgiving",
+     "spiteful"
+    ],
+    "ant": [
+     "forgiving",
+     "merciful"
+    ],
+    "col": [
+     "a vengeful person",
+     "a vengeful mood",
+     "a vengeful act",
+     "feel vengeful",
+     "a vengeful spirit"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\" and \"feel\": a vengeful rival; she felt vengeful. It is fairly formal and is most common in stories and news reports.",
+    "mistakes": "The usual adjective is vengeful. \"Revengeful\" exists but is rare. Keep the e: vengeful, not \"vengful\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "vengeFUL = FULL of vengeance.",
+    "formation": "venge (an old verb meaning \"to take revenge\", no longer used alone) + -ful → vengeful (adjective). The same root venge is inside revenge and vengeance.",
+    "affixes": [
+     "-ful"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "rhythm",
+  "base": "rhythm",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "culture",
+   "literature",
+   "healthcare"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Rhythm is a regular, repeated pattern of sounds or movements, as in music, poetry or a heartbeat. Rhythmic describes something that has such a pattern. Rhythmically is the adverb: in a regular, repeated pattern.",
+  "root": {
+   "form": "rhythmos",
+   "origin": "Greek",
+   "meaning": "measured movement, regular flow"
+  },
+  "usage": {
+   "basic": "The song has a strong beat that repeats, so it is easy to dance to.",
+   "improved": "The song has a strong rhythm, so it is easy to dance to.",
+   "target": "rhythm",
+   "why": "\"Rhythm\" names the repeated pattern itself, so the sentence is shorter and more exact.",
+   "avoid": "Do not use \"rhythm\" for the speed of music or for the tune: the speed is the tempo and the tune is the melody. And for the fixed list of things you do every day, \"routine\" is the usual word: \"my morning routine\"."
+  },
+  "related": [
+   {
+    "word": "beat",
+    "note": "The regular pulse that you tap your foot to. The rhythm is the whole pattern of long and short sounds built on the beat."
+   },
+   {
+    "word": "tempo",
+    "note": "The speed of a piece of music: fast or slow."
+   },
+   {
+    "word": "melody",
+    "note": "The tune: the line of notes that you can sing."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "rhyme",
+    "note": "Words that end with the same sound, like \"cat\" and \"hat\". Both words begin with rhy- and both belong to poetry, but rhyme is about matching sounds and rhythm is about the pattern of beats."
+   }
+  ],
+  "members": [
+   {
+    "word": "rhythm",
+    "pos": "noun",
+    "role": "base",
+    "def": "A regular, repeated pattern of sounds, beats or movements.",
+    "bn": "ছন্দ; তাল",
+    "ipa": "/ˈrɪðəm/",
+    "say": "RITH-um",
+    "ex": {
+     "everyday": "I could hear the rhythm of the rain on the tin roof all night.",
+     "professional": "After a month in the new job, she found a rhythm that let her finish her reports on time.",
+     "speaking": "I love folk songs from my region because the rhythm makes everyone want to clap.",
+     "writing": "Poetry differs from ordinary prose partly because of its rhythm and sound."
+    },
+    "syn": [
+     "beat",
+     "pulse",
+     "flow"
+    ],
+    "ant": [],
+    "col": [
+     "a steady rhythm",
+     "a sense of rhythm",
+     "the rhythm of the music",
+     "heart rhythm",
+     "the rhythm of daily life",
+     "find your rhythm"
+    ],
+    "grammar": "Countable and uncountable: a slow rhythm, different rhythms; she has no sense of rhythm. Patterns: the rhythm of + noun; clap or dance in rhythm (to the music).",
+    "mistakes": "Spelling is the main problem: r-h-y-t-h-m, with two h's and none of the letters a, e, i, o, u. Do not write \"rythm\" or \"rhythem\". The th is the soft sound of \"this\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "To spell it, take the first letters of: Rain Hits Your Tin House Musically.",
+    "formation": "From Greek rhythmos (measured movement), through Latin. It is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "rhythms"
+    ]
+   },
+   {
+    "word": "rhythmic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having a regular, repeated pattern of sounds or movements.",
+    "bn": "ছন্দময়; ছন্দোবদ্ধ",
+    "ipa": "/ˈrɪðmɪk/",
+    "say": "RITH-mik",
+    "ex": {
+     "everyday": "The rhythmic sound of the train soon sent the baby to sleep.",
+     "professional": "The nurse checked that the patient's breathing was slow and rhythmic.",
+     "speaking": "I find the rhythmic noise of waves very relaxing, so I often go to the beach to think.",
+     "writing": "Rhythmic activities such as clapping games may help young children notice the sounds of a language."
+    },
+    "syn": [
+     "regular",
+     "steady",
+     "measured"
+    ],
+    "ant": [
+     "irregular",
+     "uneven"
+    ],
+    "col": [
+     "rhythmic breathing",
+     "a rhythmic beat",
+     "rhythmic movement",
+     "a rhythmic sound",
+     "rhythmic clapping",
+     "rhythmic gymnastics"
+    ],
+    "grammar": "Adjective, before a noun (a rhythmic beat) or after \"be\" (her breathing was rhythmic). Rhythmical is a less common form with the same meaning.",
+    "mistakes": "Do not use the noun as an adjective: \"a rhythmic sound\", not \"a rhythm sound\". Spelling: rhythm + ic, so keep both h's.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "rhythm + ic: something you can tap your foot to, like the tick of a clock.",
+    "formation": "rhythm (noun) + -ic → rhythmic (adjective).",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "rhythmically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a regular, repeated pattern of sounds or movements.",
+    "bn": "ছন্দে ছন্দে; তালে তালে",
+    "ipa": "/ˈrɪðmɪkli/",
+    "say": "RITH-mik-lee",
+    "ex": {
+     "everyday": "The old fan clicked rhythmically above our heads all afternoon.",
+     "professional": "The machine presses the metal sheets rhythmically, one every four seconds.",
+     "speaking": "At weddings in my family, everyone claps rhythmically while the younger cousins dance.",
+     "writing": "Rowers must move rhythmically, since a single badly timed stroke slows the whole boat."
+    },
+    "syn": [
+     "regularly",
+     "steadily",
+     "in time"
+    ],
+    "ant": [
+     "irregularly"
+    ],
+    "col": [
+     "move rhythmically",
+     "clap rhythmically",
+     "sway rhythmically",
+     "breathe rhythmically",
+     "beat rhythmically"
+    ],
+    "grammar": "Adverb of manner, usually after the verb: sway rhythmically, tap rhythmically on the table.",
+    "mistakes": "Spelling: the adverb ends in -ically, not \"-icly\": rhythmically, not \"rhythmicly\". The a is written but hardly heard: RITH-mik-lee.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "rhythmic + ally. Like basic → basically, the ending is -ally even though you say only \"-lee\".",
+    "formation": "rhythmic (adjective) + -ally → rhythmically (adverb). Adjectives ending in -ic take -ally, not just -ly.",
+    "affixes": [
+     "-ic",
+     "-ally"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "ridicule",
+  "base": "ridicule",
+  "lists": [
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "society",
+   "psychology",
+   "education"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Ridicule is unkind laughter and comments that make a person or an idea look foolish. To ridicule someone is to laugh at them in this way. Ridiculous describes something so silly or unreasonable that it deserves to be laughed at. Ridiculously is the adverb, often used to mean \"to a silly or surprising degree\".",
+  "root": {
+   "form": "ridere",
+   "origin": "Latin",
+   "meaning": "to laugh; the Latin adjective ridiculus meant laughable"
+  },
+  "usage": {
+   "basic": "Other scientists laughed at his idea and said it was stupid.",
+   "improved": "Other scientists ridiculed his idea.",
+   "target": "ridiculed",
+   "why": "\"Ridicule\" means to laugh at something in an unkind way so that it looks foolish. One verb carries both the laughing and the unkindness.",
+   "avoid": "Do not use \"ridicule\" for friendly joking between friends; that is teasing. And \"ridiculous\" is a strong, rather rude word, so avoid it in formal writing about other people's views: write \"unreasonable\" or \"unconvincing\" instead."
+  },
+  "related": [
+   {
+    "word": "mock",
+    "note": "To laugh at someone, often by copying them in an unkind way. It is very close to ridicule and a little less formal."
+   },
+   {
+    "word": "tease",
+    "note": "To joke about someone in a playful way. Teasing can be friendly; ridicule is not."
+   },
+   {
+    "word": "absurd",
+    "note": "Completely unreasonable or silly. It is a slightly more formal partner of ridiculous."
+   }
+  ],
+  "members": [
+   {
+    "word": "ridicule",
+    "pos": "noun",
+    "role": "base",
+    "def": "Unkind laughter or remarks that are meant to make someone or something look foolish.",
+    "bn": "উপহাস; বিদ্রূপ; ঠাট্টা-তামাশা",
+    "ipa": "/ˈrɪdɪkjuːl/",
+    "say": "RID-ih-kyool",
+    "ex": {
+     "everyday": "He stopped singing in public because he was afraid of ridicule.",
+     "professional": "Her proposal was met with ridicule at first, but the board later accepted it.",
+     "speaking": "When I started learning English, I was worried about ridicule from my classmates if I made mistakes.",
+     "writing": "Children who face ridicule at school may lose the confidence to speak in class."
+    },
+    "syn": [
+     "mockery",
+     "scorn",
+     "derision"
+    ],
+    "ant": [
+     "respect",
+     "praise"
+    ],
+    "col": [
+     "an object of ridicule",
+     "face ridicule",
+     "be met with ridicule",
+     "fear of ridicule",
+     "hold someone up to ridicule",
+     "public ridicule"
+    ],
+    "grammar": "Uncountable noun: no \"a\" and no plural. Patterns: an object of ridicule; hold someone or something up to ridicule; be met with ridicule.",
+    "mistakes": "Ridicule is uncountable. Say \"He faced ridicule\" or \"He faced a lot of ridicule\", not \"He faced a ridicule\" or \"many ridicules\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Ridicule is what you get when people call you RIDICULous: the laughing itself.",
+    "formation": "From Latin ridiculum (a joke, something laughable), from ridere (to laugh), through French. It is the base word of this family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "ridicule",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To laugh at someone or something in an unkind way and make them seem foolish.",
+    "bn": "উপহাস করা; বিদ্রূপ করা",
+    "ipa": "/ˈrɪdɪkjuːl/",
+    "say": "RID-ih-kyool",
+    "ex": {
+     "everyday": "My classmates ridiculed my old phone until theirs started breaking.",
+     "professional": "A good manager never ridicules a team member's question in front of others.",
+     "speaking": "I really dislike people who ridicule others for their accent.",
+     "writing": "New scientific ideas have sometimes been ridiculed before the evidence for them became clear."
+    },
+    "syn": [
+     "mock",
+     "make fun of",
+     "laugh at",
+     "scorn"
+    ],
+    "ant": [
+     "praise",
+     "respect"
+    ],
+    "col": [
+     "ridicule an idea",
+     "ridicule someone for something",
+     "be widely ridiculed",
+     "ridicule a suggestion",
+     "openly ridicule"
+    ],
+    "grammar": "Transitive verb: ridicule someone or something (for something). Very often passive: He was ridiculed for his accent. It is more formal than \"make fun of\".",
+    "mistakes": "No preposition before the object: \"They ridiculed him\", not \"They ridiculed at him\" or \"ridiculed on him\". (You laugh AT someone, but you ridicule someone.)",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "To ridicule is to treat someone as ridiculous, out loud and in front of others.",
+    "formation": "ridicule (noun) → ridicule (verb), with no change in form.",
+    "affixes": [],
+    "forms": [
+     "ridicules",
+     "ridiculed",
+     "ridiculing"
+    ]
+   },
+   {
+    "word": "ridiculous",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very silly or unreasonable, so that people may laugh or feel annoyed.",
+    "bn": "হাস্যকর; উদ্ভট; অযৌক্তিক",
+    "ipa": "/rɪˈdɪkjələs/",
+    "say": "rih-DIK-yuh-lus",
+    "ex": {
+     "everyday": "It is ridiculous to pay that much for a cup of tea.",
+     "professional": "The deadline was ridiculous, so we asked the client for two more weeks.",
+     "speaking": "I look ridiculous in hats, so I never wear one, even in summer.",
+     "writing": "It may seem ridiculous to suggest that cities ban private cars, yet some planners take the idea seriously."
+    },
+    "syn": [
+     "absurd",
+     "silly",
+     "laughable",
+     "foolish"
+    ],
+    "ant": [
+     "sensible",
+     "reasonable"
+    ],
+    "col": [
+     "a ridiculous idea",
+     "look ridiculous",
+     "absolutely ridiculous",
+     "a ridiculous price",
+     "a ridiculous amount",
+     "don't be ridiculous"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\", \"look\" and \"sound\". Patterns: It is ridiculous to + verb; It is ridiculous that + clause. The word is already strong, so \"absolutely ridiculous\" is more natural than \"very ridiculous\".",
+    "mistakes": "Spelling: ridiculous begins with ri-, not re-; \"rediculous\" is a common misspelling. The stress is on the second syllable: rih-DIK-yuh-lus.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "A ridiculous idea invites ridicule: both words begin with RIDICUL-.",
+    "formation": "ridicule (noun) + -ous → ridiculous (adjective). The final e of ridicule is dropped.",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "ridiculously",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a very silly or unreasonable way; also used to mean \"extremely, more than seems sensible\".",
+    "bn": "হাস্যকরভাবে; অবিশ্বাস্য রকম",
+    "ipa": "/rɪˈdɪkjələsli/",
+    "say": "rih-DIK-yuh-lus-lee",
+    "ex": {
+     "everyday": "The tickets were ridiculously expensive, so we watched the game at home.",
+     "professional": "The form is ridiculously long for such a simple request.",
+     "speaking": "My sister is ridiculously good at chess, and she beats me in about ten minutes.",
+     "writing": "Some people argue that rents in large cities have become ridiculously high for young workers."
+    },
+    "syn": [
+     "absurdly",
+     "extremely",
+     "laughably"
+    ],
+    "ant": [
+     "reasonably",
+     "sensibly"
+    ],
+    "col": [
+     "ridiculously expensive",
+     "ridiculously easy",
+     "ridiculously cheap",
+     "ridiculously high",
+     "ridiculously small",
+     "behave ridiculously"
+    ],
+    "grammar": "Adverb. Most often before an adjective to make it stronger: ridiculously expensive, ridiculously easy. It can be positive (ridiculously talented). Less often after a verb: behave ridiculously. It is informal, so in academic writing \"extremely\" or \"unreasonably\" is usually a safer choice.",
+    "mistakes": "Keep -ous- in the middle: ridiculous + ly = ridiculously, not \"ridiculusly\" or \"ridiculy\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "ridiculous + ly. \"Ridiculously cheap\" = so cheap that you want to laugh.",
+    "formation": "ridiculous (adjective) + -ly → ridiculously (adverb).",
+    "affixes": [
+     "-ous",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "rigid",
+  "base": "rigid",
+  "lists": [
+   "awl",
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "education",
+   "employment",
+   "government"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Rigid describes something stiff that does not bend, or a rule, system or person that will not change. Rigidly is the adverb: in a strict way that allows no change. Rigidity is the noun: the quality of being stiff or of refusing to change.",
+  "root": {
+   "form": "rigidus",
+   "origin": "Latin",
+   "meaning": "stiff, hard; from rigere (to be stiff)"
+  },
+  "usage": {
+   "basic": "The company's rules are very strict and never change, so staff cannot work from home.",
+   "improved": "The company's rigid rules do not allow staff to work from home.",
+   "target": "rigid",
+   "why": "\"Rigid\" says that the rules do not bend for any situation. It also carries a mild criticism that \"strict\" alone does not.",
+   "avoid": "Do not use \"rigid\" as praise for careful, thorough work. \"A rigid study\" sounds like a criticism; say \"a rigorous study\". And for a sore part of the body the normal word is \"stiff\": \"a stiff neck\", not \"a rigid neck\"."
+  },
+  "related": [
+   {
+    "word": "stiff",
+    "note": "Hard to bend or move. It is the everyday word for bodies, cloth and paper: a stiff neck, stiff card."
+   },
+   {
+    "word": "strict",
+    "note": "Demanding that rules are obeyed. Strict can be praise; rigid usually suggests that more freedom would be better."
+   },
+   {
+    "word": "flexible",
+    "note": "Able to bend, or able to change easily. It is the usual opposite of rigid."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "rigorous",
+    "note": "Very careful, thorough and exact: rigorous testing. It is praise, while rigid is usually a criticism. The two words are distant relatives from the same Latin root, but they are not used in the same way."
+   },
+   {
+    "word": "frigid",
+    "note": "Very cold. Only the first letter is different."
+   }
+  ],
+  "members": [
+   {
+    "word": "rigid",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Stiff and hard to bend; or, for rules, systems and people, very strict and not willing to change.",
+    "bn": "অনমনীয়; শক্ত; কঠোর",
+    "ipa": "/ˈrɪdʒɪd/",
+    "say": "RIJ-id",
+    "ex": {
+     "everyday": "The tent has a rigid frame, so it stays up even in strong wind.",
+     "professional": "Our rigid approval process means that even small purchases take two weeks.",
+     "speaking": "My school had a rigid schedule, and we were never allowed to choose our own subjects.",
+     "writing": "A rigid curriculum leaves teachers little freedom to respond to the needs of individual students."
+    },
+    "syn": [
+     "stiff",
+     "inflexible",
+     "strict",
+     "fixed"
+    ],
+    "ant": [
+     "flexible",
+     "soft"
+    ],
+    "col": [
+     "rigid rules",
+     "a rigid structure",
+     "a rigid system",
+     "a rigid schedule",
+     "rigid plastic",
+     "rigid thinking"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\" and \"become\": rigid rules; the system is too rigid. Often used with \"too\" as a criticism. \"Rigid with fear\" means unable to move because of fear.",
+    "mistakes": "Do not confuse rigid with rigorous. A rigid method cannot change (a weakness); a rigorous method is careful and exact (a strength). The g is soft: RIJ-id, not RIG-id.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A rigid ruler does not bend, and rigid rules do not bend either.",
+    "formation": "From Latin rigidus (stiff), from rigere (to be stiff). It is the base word of this family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "rigidly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a strict way that allows no change; or in a stiff way, without moving.",
+    "bn": "কঠোরভাবে; অনমনীয়ভাবে",
+    "ipa": "/ˈrɪdʒɪdli/",
+    "say": "RIJ-id-lee",
+    "ex": {
+     "everyday": "He sat rigidly in the dentist's chair, holding the arms tightly.",
+     "professional": "The safety rules are rigidly enforced on every building site.",
+     "speaking": "I do not follow recipes rigidly, and I usually change something to suit my taste.",
+     "writing": "When rules are applied too rigidly, they can produce unfair results in unusual cases."
+    },
+    "syn": [
+     "strictly",
+     "stiffly",
+     "inflexibly"
+    ],
+    "ant": [
+     "flexibly",
+     "loosely"
+    ],
+    "col": [
+     "rigidly enforced",
+     "rigidly applied",
+     "rigidly controlled",
+     "stick rigidly to",
+     "follow rigidly",
+     "adhere rigidly to"
+    ],
+    "grammar": "Adverb. Before a past participle (rigidly enforced, rigidly controlled) or after a verb (stick rigidly to the plan; stand rigidly).",
+    "mistakes": "Do not use the adjective where an adverb is needed: \"The rule is rigidly applied\", not \"The rule is rigid applied\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "rigid + ly: doing something the rigid way, with no bending.",
+    "formation": "rigid (adjective) + -ly → rigidly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "rigidity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being stiff and hard to bend, or of being too strict and unwilling to change.",
+    "bn": "অনমনীয়তা; কাঠিন্য; কঠোরতা",
+    "ipa": "/rɪˈdʒɪdəti/",
+    "say": "rih-JID-uh-tee",
+    "ex": {
+     "everyday": "The rigidity of the new boots hurt my feet for the first week.",
+     "professional": "Staff complained about the rigidity of the shift system, which made child care very difficult.",
+     "speaking": "What I disliked about my first job was the rigidity of the rules about breaks.",
+     "writing": "The rigidity of traditional examinations may discourage creative thinking among students."
+    },
+    "syn": [
+     "stiffness",
+     "inflexibility",
+     "strictness"
+    ],
+    "ant": [
+     "flexibility"
+    ],
+    "col": [
+     "the rigidity of the rules",
+     "the rigidity of the system",
+     "muscle rigidity",
+     "structural rigidity",
+     "excessive rigidity"
+    ],
+    "grammar": "Uncountable noun, usually in the pattern the rigidity of + noun. In medicine, muscle rigidity means muscles that are stiff and hard to move.",
+    "mistakes": "The stress moves to the second syllable: rih-JID-uh-tee, not RIJ-id-ity. Do not confuse it with rigor, which means great care and exactness.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-ity makes a noun from an adjective (flexible → flexibility). Rigidity is the opposite of flexibility.",
+    "formation": "rigid (adjective) + -ity → rigidity (noun). The stress moves to the second syllable.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "riot",
+  "base": "riot",
+  "lists": [
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "crime",
+   "society",
+   "politics",
+   "urbanization"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "A riot is a violent disturbance by a crowd of people in a public place. To riot is to take part in one. A rioter is a person who takes part in a riot. Riotous describes wild, noisy and uncontrolled behavior, either violent or simply full of fun.",
+  "usage": {
+   "basic": "After the game, a big crowd started fighting and breaking things in the streets.",
+   "improved": "After the game, a riot broke out in the streets.",
+   "target": "riot",
+   "why": "\"Riot\" names the whole event: a crowd, violence and loss of control in a public place. \"Break out\" is its natural verb.",
+   "avoid": "Do not call a peaceful march or a strike a \"riot\". A riot is violent and out of control, so using the word for a peaceful protest is inaccurate and unfair to the people who took part."
+  },
+  "related": [
+   {
+    "word": "protest",
+    "note": "An organized public show of disagreement. A protest may be completely peaceful; a riot never is."
+   },
+   {
+    "word": "unrest",
+    "note": "A general state of anger and trouble in a society, which may include protests and riots."
+   },
+   {
+    "word": "uprising",
+    "note": "An attempt by many people to fight against those in power. It has a political aim; a riot may have none."
+   },
+   {
+    "word": "disturbance",
+    "note": "A milder, more official word for trouble in a public place."
+   }
+  ],
+  "members": [
+   {
+    "word": "riot",
+    "pos": "noun",
+    "role": "base",
+    "def": "A situation in which a crowd of people behaves violently in a public place, for example by fighting, burning or breaking things.",
+    "bn": "দাঙ্গা; হাঙ্গামা",
+    "ipa": "/ˈraɪət/",
+    "say": "RY-ut",
+    "ex": {
+     "everyday": "The shops closed early because people feared a riot after the game.",
+     "professional": "The insurance policy does not cover damage caused by a riot.",
+     "speaking": "I have never seen a riot in person, only on the news, and I hope I never do.",
+     "writing": "Riots may be more likely to break out where people feel that their peaceful complaints are ignored."
+    },
+    "syn": [
+     "disturbance",
+     "disorder",
+     "unrest"
+    ],
+    "ant": [
+     "peace",
+     "order"
+    ],
+    "col": [
+     "a riot breaks out",
+     "start a riot",
+     "riot police",
+     "a prison riot",
+     "put down a riot",
+     "run riot"
+    ],
+    "grammar": "Countable noun: a riot, riots. A riot breaks out; police control or put down a riot. As a first noun: riot police, riot damage. The idiom \"run riot\" means to behave without control. The activity itself is called rioting (uncountable): \"three nights of rioting\".",
+    "mistakes": "A riot \"breaks out\" or \"starts\"; people do not \"make a riot\" or \"do a riot\". Do not use riot for a peaceful protest.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "R-I-O-T: Rules Ignored, Order Torn apart.",
+    "formation": "From Old French riote (a quarrel, a noisy argument). It is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "riots"
+    ]
+   },
+   {
+    "word": "riot",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To take part in violent behavior with a crowd in a public place.",
+    "bn": "দাঙ্গা করা; দাঙ্গা-হাঙ্গামা করা",
+    "ipa": "/ˈraɪət/",
+    "say": "RY-ut",
+    "ex": {
+     "everyday": "Fans rioted in the streets after their team lost the final.",
+     "professional": "The report describes how prisoners rioted over crowded cells and poor food.",
+     "speaking": "I can understand why people get angry about prices, but I do not think anyone should riot.",
+     "writing": "When people riot, the damage often falls hardest on small local businesses."
+    },
+    "syn": [
+     "rampage",
+     "run wild"
+    ],
+    "ant": [],
+    "col": [
+     "riot in the streets",
+     "riot over food prices",
+     "riot against the government",
+     "begin to riot",
+     "crowds rioted"
+    ],
+    "grammar": "Intransitive verb: it takes no object. People riot (over or against something). The -ing form is used as a noun for the activity: \"Rioting continued for three nights.\"",
+    "mistakes": "Riot has no object: \"The crowd rioted in the city\", not \"The crowd rioted the city\". Spelling: one t in rioted and rioting.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The noun gives the verb: where there is a riot, people riot.",
+    "formation": "riot (noun) → riot (verb), with no change in form.",
+    "affixes": [],
+    "forms": [
+     "riots",
+     "rioted",
+     "rioting"
+    ]
+   },
+   {
+    "word": "rioter",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who takes part in a riot.",
+    "bn": "দাঙ্গাকারী",
+    "ipa": "/ˈraɪətər/",
+    "say": "RY-uh-ter",
+    "ex": {
+     "everyday": "Rioters broke the windows of several shops on our street.",
+     "professional": "Police arrested several rioters and released most of them the next day.",
+     "speaking": "On the news I saw a rioter throwing stones, and it made me feel quite sad for my city.",
+     "writing": "Treating every protester as a rioter may increase anger rather than restore calm."
+    },
+    "syn": [
+     "troublemaker"
+    ],
+    "ant": [],
+    "col": [
+     "arrest rioters",
+     "a group of rioters",
+     "rioters attacked",
+     "disperse the rioters",
+     "suspected rioters"
+    ],
+    "grammar": "Countable noun, usually plural: rioters. It is common as the subject of verbs of violence (rioters burned, rioters attacked) and as the object of police actions (arrest, disperse rioters).",
+    "mistakes": "Do not use rioter for someone who protests peacefully; that person is a protester or a demonstrator. Spelling: one t: rioter, not \"riotter\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-er names the person who does it: teach → teacher, riot → rioter.",
+    "formation": "riot (verb) + -er → rioter (noun, a person).",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "rioters"
+    ]
+   },
+   {
+    "word": "riotous",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Wild, noisy and out of control; either violent like a riot or full of loud fun.",
+    "bn": "উচ্ছৃঙ্খল; হট্টগোলপূর্ণ; হইহুল্লোড়ে ভরা",
+    "ipa": "/ˈraɪətəs/",
+    "say": "RY-uh-tus",
+    "ex": {
+     "everyday": "The children's party was riotous, with balloons and cake everywhere.",
+     "professional": "Two men were charged with riotous behavior outside the stadium.",
+     "speaking": "My cousin's wedding was a riotous evening of music, dancing and far too much food.",
+     "writing": "Riotous celebrations after major sporting events can place heavy pressure on local police."
+    },
+    "syn": [
+     "wild",
+     "rowdy",
+     "unruly",
+     "uproarious"
+    ],
+    "ant": [
+     "orderly",
+     "calm",
+     "quiet"
+    ],
+    "col": [
+     "riotous behavior",
+     "a riotous party",
+     "riotous laughter",
+     "a riotous crowd",
+     "riotous celebrations"
+    ],
+    "grammar": "Adjective, usually before a noun: riotous behavior, a riotous party. In legal and news language it is negative (violent, disorderly); in everyday use it is often positive (very lively and funny).",
+    "mistakes": "For things connected with a riot, English uses the noun, not this adjective: \"riot police\" and \"riot damage\", not \"riotous police\" or \"riotous damage\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "riot + ous = full of riot: full of noise and wild energy, like joyous = full of joy.",
+    "formation": "riot (noun) + -ous → riotous (adjective).",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

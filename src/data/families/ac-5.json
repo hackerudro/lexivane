@@ -1,0 +1,625 @@
+[
+  {
+    "id": "teach",
+    "base": "teach",
+    "lists": ["essential", "everyday", "ielts", "oxford3000"],
+    "topics": ["education"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Teach is the action of helping someone to learn. A teacher is the person who does it. Teaching is the job or the activity of a teacher.",
+    "root": { "form": "tæcan", "origin": "Old English", "meaning": "to show, to point out" },
+    "usage": {
+      "basic": "She gives English lessons to children at a primary school.",
+      "improved": "She teaches English at a primary school.",
+      "target": "teaches",
+      "why": "\"Teaches\" replaces \"gives lessons to children\" with one verb, and \"teach + subject\" is the most natural pattern for talking about a teacher's job.",
+      "avoid": "Do not use \"teach\" when you are the one who is learning. \"I am teaching English from YouTube\" is wrong if you are the learner — say \"I am learning English from YouTube\". Teach = শেখানো; learn = শেখা."
+    },
+    "related": [
+      { "word": "learn", "note": "The other side of the same event: the teacher teaches, the student learns." },
+      { "word": "train", "note": "To teach practical skills for a job or a sport." },
+      { "word": "instruct", "note": "A formal word: to teach or tell someone exactly how to do something." }
+    ],
+    "lookalikes": [
+      { "word": "thought", "note": "The past form of think. It sounds close to \"taught\", the past form of teach. \"She taught me\" (lesson) is different from \"She thought of me\" (mind)." }
+    ],
+    "members": [
+      {
+        "word": "teach",
+        "pos": "verb",
+        "role": "base",
+        "def": "To help someone learn something by giving lessons, explaining or showing.",
+        "bn": "শেখানো; পড়ানো; শিক্ষা দেওয়া",
+        "ipa": "/tiːtʃ/",
+        "say": "TEECH",
+        "ex": {
+          "everyday": "My mother taught me how to cook rice when I was ten.",
+          "professional": "She teaches accounting to new staff every month.",
+          "speaking": "My grandfather taught me to be honest, and I have never forgotten that.",
+          "writing": "Schools should teach children how to manage money as well as traditional subjects."
+        },
+        "syn": ["educate", "instruct", "train"],
+        "ant": ["learn"],
+        "col": ["teach English", "teach a class", "teach at a school", "teach children to read", "teach someone a lesson", "teach yourself"],
+        "grammar": "Irregular verb: teach – taught – taught. Patterns: teach + person + subject (teach me English); teach + subject + TO + person; teach someone (how) TO do something.",
+        "mistakes": "Do not say \"teached\". The past is \"taught\". Do not say \"He learned me English\" — say \"He taught me English\".",
+        "cefr": "A1",
+        "freq": "high",
+        "memory": "teach → taught, like catch → caught. Both change to -aught.",
+        "formation": "An old English verb with an irregular past form: teach → taught.",
+        "affixes": [],
+        "forms": ["teaches", "taught", "teaching"]
+      },
+      {
+        "word": "teacher",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person whose job is to teach, especially in a school.",
+        "bn": "শিক্ষক; শিক্ষিকা",
+        "ipa": "/ˈtiːtʃər/",
+        "say": "TEE-chur",
+        "ex": {
+          "everyday": "My son's teacher called me about his homework.",
+          "professional": "The school is hiring two experienced science teachers.",
+          "speaking": "My favorite teacher at school made every history lesson feel like a story.",
+          "writing": "Teachers play a more important role than technology in a child's education."
+        },
+        "syn": ["instructor", "educator", "tutor"],
+        "ant": ["student", "pupil"],
+        "col": ["an English teacher", "a primary school teacher", "a head teacher", "an experienced teacher", "teacher training", "a class teacher"],
+        "grammar": "Countable noun. \"An English teacher\" usually means a person who teaches English. People who teach at a university are usually called lecturers or professors.",
+        "mistakes": "Do not say \"She is teacher\". Jobs need an article: \"She is a teacher.\" Do not call your teacher \"Teacher\" in English; use \"Mr. / Ms. + family name\" or \"Sir / Miss\".",
+        "cefr": "A1",
+        "freq": "high",
+        "memory": "-er is the person who does the action: teach → teacher, drive → driver.",
+        "formation": "teach (verb) + -er (a person who does something) → teacher.",
+        "affixes": ["-er"],
+        "forms": ["teachers"]
+      },
+      {
+        "word": "teaching",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The work of a teacher; the activity of helping people learn.",
+        "bn": "শিক্ষকতা; শিক্ষাদান",
+        "ipa": "/ˈtiːtʃɪŋ/",
+        "say": "TEE-ching",
+        "ex": {
+          "everyday": "My aunt went into teaching after she finished university.",
+          "professional": "The university is known for the high quality of its teaching.",
+          "speaking": "I think teaching is one of the hardest jobs because you need so much patience.",
+          "writing": "Good teaching depends on small classes and well-trained staff rather than expensive equipment."
+        },
+        "syn": ["education", "instruction"],
+        "ant": [],
+        "col": ["teaching methods", "the teaching profession", "teaching experience", "the quality of teaching", "teaching materials", "go into teaching"],
+        "grammar": "Uncountable noun for the job or activity. The plural \"teachings\" means the ideas of a religious or political leader: the teachings of the Buddha.",
+        "mistakes": "Do not say \"Teacher is my profession\". Say \"Teaching is my profession\" or \"I am a teacher\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "TeachER = the person. TeachING = the job that person does.",
+        "formation": "teach (verb) + -ing → teaching (noun for the activity).",
+        "affixes": ["-ing"],
+        "forms": ["teachings"]
+      }
+    ]
+  },
+  {
+    "id": "learn",
+    "base": "learn",
+    "lists": ["essential", "everyday", "ielts", "oxford3000"],
+    "topics": ["education"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Learn is the action of getting knowledge or a skill. A learner is a person who is learning. Learning is the process. Learned, said with two syllables (LUR-nid), is a formal adjective for a person who has great knowledge from study.",
+    "usage": {
+      "basic": "Getting new knowledge and skills should not stop when you leave school.",
+      "improved": "Learning should not stop when you leave school.",
+      "target": "learning",
+      "why": "\"Learning\" names the whole process in one word and can be the subject of a sentence. It builds useful essay phrases such as lifelong learning and online learning.",
+      "avoid": "Do not use \"learn\" when another person gives you the knowledge. \"My teacher learned me grammar\" is wrong — say \"My teacher taught me grammar\". And for your school or college say \"I study at Dhaka College\", not \"I learn at Dhaka College\"."
+    },
+    "related": [
+      { "word": "study", "note": "To spend time and effort on a subject. Study is the effort; learn is the result." },
+      { "word": "teach", "note": "To help another person learn. The teacher teaches; the student learns." },
+      { "word": "memorize", "note": "To learn something so well that you can repeat it exactly. It is only one small part of learning." }
+    ],
+    "lookalikes": [
+      { "word": "earn", "note": "To get money by working. Only the first letter is missing, but the meaning is different: you learn skills and earn money." },
+      { "word": "lean", "note": "To bend your body toward something, or (as an adjective) thin. It has no r and no connection with learn." }
+    ],
+    "members": [
+      {
+        "word": "learn",
+        "pos": "verb",
+        "role": "base",
+        "def": "To get knowledge or a skill by studying, practicing or being taught; also to find out a piece of news.",
+        "bn": "শেখা; জানতে পারা",
+        "ipa": "/lɜːrn/",
+        "say": "LURN",
+        "ex": {
+          "everyday": "I'm learning to drive this year.",
+          "professional": "New employees learn the system in their first week.",
+          "speaking": "I learned English mostly by watching movies and talking to friends online.",
+          "writing": "Children learn best when lessons are connected to their everyday lives."
+        },
+        "syn": ["pick up", "master", "find out"],
+        "ant": ["teach", "forget"],
+        "col": ["learn a language", "learn to drive", "learn from your mistakes", "learn a lesson", "learn by heart", "learn about history"],
+        "grammar": "Patterns: learn + noun; learn (how) TO do something; learn ABOUT a subject; learn FROM a person or an experience; learn THAT + clause (= find out). Past form: learned (American) or learnt (British).",
+        "mistakes": "Do not say \"I learned many knowledge\". Say \"I learned a lot\" or \"I gained a lot of knowledge\". Do not say \"learn me\"; say \"teach me\".",
+        "cefr": "A1",
+        "freq": "high",
+        "memory": "You LEARN first, and then you can EARN: take away the L.",
+        "formation": "An old English verb. Regular in American English (learned); British English also uses learnt.",
+        "affixes": [],
+        "forms": ["learns", "learned", "learnt", "learning"]
+      },
+      {
+        "word": "learner",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who is learning something.",
+        "bn": "শিক্ষার্থী; যে শিখছে",
+        "ipa": "/ˈlɜːrnər/",
+        "say": "LUR-nur",
+        "ex": {
+          "everyday": "My father is a slow learner with new phones, but he never gives up.",
+          "professional": "The course is designed for adult learners with full-time jobs.",
+          "speaking": "I'd describe myself as a visual learner because I remember pictures better than words.",
+          "writing": "Online courses allow learners in remote areas to access high-quality education."
+        },
+        "syn": ["student", "beginner", "trainee"],
+        "ant": ["teacher", "expert"],
+        "col": ["a fast learner", "a slow learner", "an adult learner", "a language learner", "a visual learner", "a lifelong learner"],
+        "grammar": "Countable noun. Usually has an adjective or noun before it that shows the type: a quick learner, English learners.",
+        "mistakes": "A learner is anyone who is learning, at any age. A student is someone registered at a school or university. Your 60-year-old father learning to swim is a learner, not a student.",
+        "cefr": "B1",
+        "freq": "medium",
+        "memory": "Job interviews love this phrase: \"I'm a fast LEARNER.\"",
+        "formation": "learn (verb) + -er (a person who does something) → learner.",
+        "affixes": ["-er"],
+        "forms": ["learners"]
+      },
+      {
+        "word": "learning",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The process of getting knowledge or skills.",
+        "bn": "শেখা; শিক্ষণ; জ্ঞানার্জন",
+        "ipa": "/ˈlɜːrnɪŋ/",
+        "say": "LUR-ning",
+        "ex": {
+          "everyday": "Learning takes time, so be patient with yourself.",
+          "professional": "The company invests heavily in learning and development.",
+          "speaking": "For me, online learning is convenient, but I miss talking to classmates face to face.",
+          "writing": "Lifelong learning has become essential because technology changes the job market so quickly."
+        },
+        "syn": ["education", "study"],
+        "ant": [],
+        "col": ["online learning", "distance learning", "lifelong learning", "the learning process", "a learning experience", "learning difficulties"],
+        "grammar": "Uncountable noun. Very common before another noun: a learning environment, learning materials.",
+        "mistakes": "Do not say \"a learning\" or \"many learnings\". Say \"a lesson\" or \"many things I learned\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Three essay phrases to keep: online learning, distance learning, lifelong learning.",
+        "formation": "learn (verb) + -ing → learning (noun for the process).",
+        "affixes": ["-ing"],
+        "forms": []
+      },
+      {
+        "word": "learned",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Having a lot of knowledge because of many years of study.",
+        "bn": "বিদ্বান; পণ্ডিত; জ্ঞানী",
+        "ipa": "/ˈlɜːrnɪd/",
+        "say": "LUR-nid",
+        "ex": {
+          "everyday": "My grandfather was a learned man who had read thousands of books.",
+          "professional": "Her article was published in a respected learned journal.",
+          "speaking": "My village had a very learned teacher whom everyone visited for advice.",
+          "writing": "Even the most learned experts cannot say exactly how technology will change education."
+        },
+        "syn": ["knowledgeable", "scholarly", "well-educated"],
+        "ant": ["ignorant", "uneducated"],
+        "col": ["a learned man", "a learned scholar", "a learned professor", "a learned journal", "highly learned"],
+        "grammar": "Formal adjective, used mostly before a noun. It has TWO syllables: LUR-nid. The past form of the verb (\"I learned a lot\") has only one syllable: LURND.",
+        "mistakes": "Do not say \"a LURND man\"; the adjective is \"LUR-nid\". In conversation the word sounds old-fashioned — say \"well-educated\" or \"knowledgeable\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "One spelling, two sounds: I learned (LURND) it from a learned (LUR-nid) man.",
+        "formation": "learn (verb) + -ed → learned (adjective). The -ed is pronounced as a separate syllable.",
+        "affixes": ["-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "tutor",
+    "base": "tutor",
+    "lists": ["ielts"],
+    "topics": ["education"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "A tutor (noun) is a teacher who works with one student or a very small group. To tutor (verb) is to teach in that way. Tutoring is the activity. A tutorial is a small-group class at a university, or a lesson, often a video, that shows how to do something step by step.",
+    "root": { "form": "tutor", "origin": "Latin", "meaning": "a guardian, a person who watches over someone" },
+    "usage": {
+      "basic": "My parents paid a teacher to come to our house and teach only me.",
+      "improved": "My parents hired a private tutor for me.",
+      "target": "tutor",
+      "why": "\"Tutor\" already means a teacher for one student or a small group, so you do not need to explain it.",
+      "avoid": "Do not use \"tutor\" for a school teacher with a full class of forty students — that person is a \"teacher\". Also avoid \"house tutor\" and \"I do tuition\": say \"private tutor\" and \"I tutor students\" or \"I give private lessons\"."
+    },
+    "related": [
+      { "word": "tuition", "note": "In standard English this means teaching in general or the fees you pay for it (tuition fees). It is not a countable word for a private lesson." },
+      { "word": "coach", "note": "A person who trains someone in a sport or a skill. \"Coaching center\" is common in South Asia; elsewhere people say \"tutoring center\"." },
+      { "word": "mentor", "note": "An experienced person who gives advice over a long time, usually about a career." }
+    ],
+    "members": [
+      {
+        "word": "tutor",
+        "pos": "noun",
+        "role": "base",
+        "def": "A teacher who gives private lessons to one student or a small group.",
+        "bn": "গৃহশিক্ষক; প্রাইভেট শিক্ষক",
+        "ipa": "/ˈtuːtər/",
+        "say": "TOO-tur",
+        "ex": {
+          "everyday": "We found a math tutor for our daughter.",
+          "professional": "The college gives every new student a personal tutor.",
+          "speaking": "When I was at school, I had a private tutor who came to our house three evenings a week.",
+          "writing": "Families who can afford private tutors give their children an advantage over poorer classmates."
+        },
+        "syn": ["teacher", "instructor", "coach"],
+        "ant": ["student"],
+        "col": ["a private tutor", "a math tutor", "a personal tutor", "hire a tutor", "an English tutor", "a home tutor"],
+        "grammar": "Countable noun. A noun before it shows the subject: a physics tutor. In British universities a tutor is a teacher who guides a small group of students.",
+        "mistakes": "Do not say \"house tutor\". The natural phrases are \"private tutor\" and \"home tutor\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A TUTor gives you TUition: one teacher, one student.",
+        "formation": "From Latin tutor (guardian). A base noun; the same spelling is also a verb.",
+        "affixes": [],
+        "forms": ["tutors"]
+      },
+      {
+        "word": "tutor",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To teach one student or a small group privately.",
+        "bn": "একজন বা অল্প কয়েকজনকে আলাদাভাবে পড়ানো",
+        "ipa": "/ˈtuːtər/",
+        "say": "TOO-tur",
+        "ex": {
+          "everyday": "She tutors her neighbor's children in English.",
+          "professional": "Senior students tutor first-year students as part of the program.",
+          "speaking": "During university I tutored two school students to earn some pocket money.",
+          "writing": "Older pupils who tutor younger ones often improve their own understanding of the subject."
+        },
+        "syn": ["teach", "coach", "instruct"],
+        "ant": [],
+        "col": ["tutor a student", "tutor someone in math", "tutor privately", "tutor children", "tutor part-time"],
+        "grammar": "Transitive verb. Pattern: tutor + person + IN + subject (tutor him in physics).",
+        "mistakes": "Do not say \"I do tuition\" or \"I give tuitions\". Say \"I tutor students\" or \"I give private lessons\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "The noun becomes the verb: a tutor tutors.",
+        "formation": "The noun tutor used as a verb, with no change in spelling.",
+        "affixes": [],
+        "forms": ["tutors", "tutored", "tutoring"]
+      },
+      {
+        "word": "tutoring",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Private teaching for one student or a small group.",
+        "bn": "প্রাইভেট পড়ানো; আলাদাভাবে শিক্ষাদান",
+        "ipa": "/ˈtuːtərɪŋ/",
+        "say": "TOO-tur-ing",
+        "ex": {
+          "everyday": "He needs some extra tutoring before the exam.",
+          "professional": "The center offers online tutoring in twelve subjects.",
+          "speaking": "I earned a little money from tutoring when I was a university student.",
+          "writing": "The growth of private tutoring suggests that many parents have lost confidence in ordinary schools."
+        },
+        "syn": ["coaching", "private lessons"],
+        "ant": [],
+        "col": ["private tutoring", "online tutoring", "one-to-one tutoring", "extra tutoring", "a tutoring center", "tutoring sessions"],
+        "grammar": "Uncountable noun. Often used before another noun: a tutoring session, a tutoring service.",
+        "mistakes": "Do not say \"a tutoring\" or \"tutorings\". Say \"some tutoring\" or \"a tutoring session\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "What Bangladeshi students call \"private\" or \"coaching\" is called private TUTORING in international English.",
+        "formation": "tutor (verb) + -ing → tutoring (noun for the activity).",
+        "affixes": ["-ing"],
+        "forms": []
+      },
+      {
+        "word": "tutorial",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A lesson, often a video, that shows how to do something step by step; also a small-group class at a university.",
+        "bn": "টিউটোরিয়াল; ধাপে ধাপে শেখানোর পাঠ; ছোট দলের ক্লাস",
+        "ipa": "/tuːˈtɔːriəl/",
+        "say": "too-TOR-ee-ul",
+        "ex": {
+          "everyday": "I learned to edit photos by watching a tutorial online.",
+          "professional": "The software comes with a short tutorial for new users.",
+          "speaking": "Whenever I want to cook something new, I look for a video tutorial first.",
+          "writing": "Online tutorials allow people to learn practical skills without paying for formal courses."
+        },
+        "syn": ["lesson", "guide", "class"],
+        "ant": [],
+        "col": ["a video tutorial", "an online tutorial", "watch a tutorial", "a step-by-step tutorial", "follow a tutorial", "a weekly tutorial"],
+        "grammar": "Countable noun. Pattern: a tutorial ON something (a tutorial on photo editing).",
+        "mistakes": "The stress is on TOR: too-TOR-ee-ul, not TOO-tor-ial. Say \"a tutorial ON Excel\", not \"a tutorial of Excel\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "A YouTube TUTORial is like a private TUTOR on your screen.",
+        "formation": "tutor (noun) + -ial → tutorial.",
+        "affixes": ["-ial"],
+        "forms": ["tutorials"]
+      }
+    ]
+  },
+  {
+    "id": "lecture",
+    "base": "lecture",
+    "lists": ["awl", "ielts", "oxford3000"],
+    "topics": ["education"],
+    "level": "B1",
+    "priority": 2,
+    "relation": "A lecture (noun) is a long talk that teaches a group of people, especially at a university. To lecture (verb) is to give such a talk, or to speak to someone seriously and at length about their behavior. A lecturer is a person who gives lectures, especially a university teacher.",
+    "root": { "form": "lectura", "origin": "Latin", "meaning": "a reading (from legere = to read)" },
+    "usage": {
+      "basic": "The professor gave the students a long talk about climate change.",
+      "improved": "The professor gave a lecture on climate change.",
+      "target": "lecture",
+      "why": "\"Lecture\" is the exact word for a formal teaching talk at a university or a conference. \"A long talk\" is vague and can sound negative.",
+      "avoid": "Do not use \"lecture\" for a lesson with young schoolchildren or for a short speech at a party. \"The teacher gave a lecture to class two\" should be \"The teacher taught a lesson\". With a person as the object it is negative: \"He lectured me\" means he criticized me for a long time."
+    },
+    "related": [
+      { "word": "lesson", "note": "A period of teaching at school, with questions and activities. A lecture is mostly one person talking." },
+      { "word": "seminar", "note": "A small university class where students discuss a topic. Less formal and more active than a lecture." },
+      { "word": "speech", "note": "A formal talk to an audience, often at an event or in politics. Its purpose is not mainly to teach." }
+    ],
+    "members": [
+      {
+        "word": "lecture",
+        "pos": "noun",
+        "role": "base",
+        "def": "A long talk given to a group of people to teach them about a subject, especially at a university.",
+        "bn": "বক্তৃতা; বিশ্ববিদ্যালয়ের ক্লাস-বক্তৃতা",
+        "ipa": "/ˈlektʃər/",
+        "say": "LEK-chur",
+        "ex": {
+          "everyday": "I fell asleep during the lecture because the room was so warm.",
+          "professional": "She was invited to give a lecture on leadership at the annual conference.",
+          "speaking": "I usually take notes on my laptop during lectures and review them at night.",
+          "writing": "Recorded lectures allow students to study at their own speed and repeat difficult sections."
+        },
+        "syn": ["talk", "speech", "class"],
+        "ant": [],
+        "col": ["give a lecture", "attend a lecture", "a lecture on history", "a lecture hall", "a public lecture", "lecture notes"],
+        "grammar": "Countable noun. Pattern: a lecture ON / ABOUT a topic. Verbs: give or deliver a lecture (the speaker); attend or go to a lecture (the listener).",
+        "mistakes": "Do not say \"say a lecture\" or \"tell a lecture\". Say \"give a lecture\". The listener \"attends\" a lecture, not \"joins\" it.",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Latin \"lectura\" = a reading. Early professors simply read their books aloud to the students.",
+        "formation": "From Latin lectura (a reading). The ending -ure makes a noun, as in picture and mixture.",
+        "affixes": ["-ure"],
+        "forms": ["lectures"]
+      },
+      {
+        "word": "lecture",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To give a teaching talk, especially at a university; also to talk to someone for a long time about what they are doing wrong.",
+        "bn": "বক্তৃতা দেওয়া; লম্বা উপদেশ দেওয়া",
+        "ipa": "/ˈlektʃər/",
+        "say": "LEK-chur",
+        "ex": {
+          "everyday": "My father lectured me for an hour about saving money.",
+          "professional": "She lectures in marketing at a business school.",
+          "speaking": "My parents used to lecture me about my phone use, which annoyed me at the time.",
+          "writing": "Experts who lecture the public without listening to their concerns rarely change anyone's behavior."
+        },
+        "syn": ["teach", "speak", "scold"],
+        "ant": [],
+        "col": ["lecture in economics", "lecture on a subject", "lecture at a university", "lecture someone about something", "lecture students"],
+        "grammar": "As a job: lecture IN a subject, lecture AT a university. To criticize: lecture + person + ABOUT / ON something.",
+        "mistakes": "\"He lectured me\" is not a compliment. If you want to say he taught you, say \"He taught me\" or \"I attended his lectures\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A parent who lectures you is acting like a professor you never asked for.",
+        "formation": "The noun lecture used as a verb, with no change in spelling.",
+        "affixes": ["-ure"],
+        "forms": ["lectures", "lectured", "lecturing"]
+      },
+      {
+        "word": "lecturer",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who gives lectures, especially a teacher at a college or university.",
+        "bn": "প্রভাষক; বক্তা",
+        "ipa": "/ˈlektʃərər/",
+        "say": "LEK-chur-ur",
+        "ex": {
+          "everyday": "My cousin is a lecturer at a government college.",
+          "professional": "The department is hiring a lecturer in computer science.",
+          "speaking": "One of my lecturers encouraged me to apply for a scholarship abroad.",
+          "writing": "University lecturers should be judged on the quality of their teaching as well as their research."
+        },
+        "syn": ["professor", "teacher", "speaker"],
+        "ant": ["student"],
+        "col": ["a university lecturer", "a senior lecturer", "a lecturer in physics", "a guest lecturer", "a college lecturer"],
+        "grammar": "Countable noun. Patterns: a lecturer IN a subject; a lecturer AT a university.",
+        "mistakes": "Say \"a lecturer IN English\", not \"a lecturer of English\". The word has three syllables: LEK-chur-ur.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "lecture + r: the person who gives the lecture. The Bengali job title প্রভাষক is \"lecturer\".",
+        "formation": "lecture (verb) + -er (a person who does something) → lecturer. Only r is added because the word already ends in e.",
+        "affixes": ["-er"],
+        "forms": ["lecturers"]
+      }
+    ]
+  },
+  {
+    "id": "graduate",
+    "base": "graduate",
+    "lists": ["ielts", "business", "oxford3000"],
+    "topics": ["education", "employment"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "To graduate (verb) is to complete a degree or course successfully. A graduate (noun) is a person who has done that. Graduation is the act of finishing, or the ceremony. An undergraduate is a student who is studying for a first degree. Postgraduate describes study that comes after the first degree.",
+    "root": { "form": "gradus", "origin": "Latin", "meaning": "a step" },
+    "usage": {
+      "basic": "I finished my university degree in 2022.",
+      "improved": "I graduated from university in 2022.",
+      "target": "graduated",
+      "why": "\"Graduated\" means you completed the degree successfully. \"Finished\" does not make clear whether you passed.",
+      "avoid": "Do not use \"graduate\" for passing one school year or one exam. \"I graduated class eight\" is wrong — say \"I completed grade eight\". And never say \"I am graduated\"; say \"I graduated\" or \"I have graduated\"."
+    },
+    "related": [
+      { "word": "degree", "note": "The qualification you receive when you graduate: a bachelor's degree, a master's degree." },
+      { "word": "diploma", "note": "A certificate for completing a course, usually shorter or more practical than a degree." },
+      { "word": "alumni", "note": "The former students of a school or university, as a group." }
+    ],
+    "lookalikes": [
+      { "word": "gradual", "note": "Happening slowly, step by step: a gradual change. It shares the Latin root for \"step\" but is not about education." }
+    ],
+    "members": [
+      {
+        "word": "graduate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To complete a university degree or a course of study successfully.",
+        "bn": "স্নাতক হওয়া; ডিগ্রি সম্পন্ন করা",
+        "ipa": "/ˈɡrædʒueɪt/",
+        "say": "GRAJ-oo-ayt",
+        "ex": {
+          "everyday": "My sister graduates next month, and the whole family will be there.",
+          "professional": "He graduated from law school and joined a firm in Dhaka.",
+          "speaking": "I graduated from university two years ago with a degree in economics.",
+          "writing": "Many young people graduate with large debts, which delays important decisions such as buying a home."
+        },
+        "syn": ["complete a degree", "qualify"],
+        "ant": ["drop out"],
+        "col": ["graduate from university", "graduate with a degree", "graduate with honors", "graduate in engineering", "recently graduated"],
+        "grammar": "Used without an object. Patterns: graduate FROM a university, graduate IN a subject, graduate WITH a degree or with honors. In American English people also graduate from high school.",
+        "mistakes": "Do not say \"I am graduated from Dhaka University\". Say \"I graduated from Dhaka University\". Keep the word \"from\" in exams.",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "The verb ends in -AYT (I graduATE); the noun ends in -UT (a gradu-ut). Same spelling, two sounds.",
+        "formation": "Latin gradus (step) + -ate (verb ending) → graduate: to take the step of receiving a degree.",
+        "affixes": ["-ate"],
+        "forms": ["graduates", "graduated", "graduating"]
+      },
+      {
+        "word": "graduate",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who has completed a university degree.",
+        "bn": "স্নাতক; ডিগ্রিধারী ব্যক্তি",
+        "ipa": "/ˈɡrædʒuət/",
+        "say": "GRAJ-oo-ut",
+        "ex": {
+          "everyday": "My brother is a graduate of Rajshahi University.",
+          "professional": "The company recruits fifty new graduates every year.",
+          "speaking": "As a recent graduate, I'm still looking for my first full-time job.",
+          "writing": "High unemployment among graduates suggests that universities are not teaching the skills employers need."
+        },
+        "syn": ["degree holder"],
+        "ant": [],
+        "col": ["a university graduate", "a recent graduate", "a graduate of Oxford", "a graduate student", "graduate jobs", "a graduate program"],
+        "grammar": "Countable noun. Patterns: a graduate OF a university; a graduate IN a subject. In American English \"graduate\" before a noun means after the first degree: a graduate student, graduate school.",
+        "mistakes": "Pronunciation: the noun ends in a weak \"ut\" sound (GRAJ-oo-ut), not \"ayt\". Do not say \"He is graduate\"; say \"He is a graduate.\"",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "A graduate has climbed every step (Latin gradus) of the degree.",
+        "formation": "The same spelling as the verb, but the last syllable is weak: -ate sounds like \"ut\".",
+        "affixes": ["-ate"],
+        "forms": ["graduates"]
+      },
+      {
+        "word": "graduation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of successfully completing a degree; the ceremony where students receive their degrees.",
+        "bn": "স্নাতক ডিগ্রি অর্জন; সমাবর্তন",
+        "ipa": "/ˌɡrædʒuˈeɪʃən/",
+        "say": "graj-oo-AY-shun",
+        "ex": {
+          "everyday": "My parents flew in for my graduation.",
+          "professional": "After graduation, she joined the firm as a trainee.",
+          "speaking": "After graduation, I plan to work for a few years before doing a master's degree.",
+          "writing": "The first year after graduation is often difficult because few young people have work experience."
+        },
+        "syn": ["commencement", "completion"],
+        "ant": [],
+        "col": ["after graduation", "a graduation ceremony", "graduation day", "the graduation rate", "on graduation"],
+        "grammar": "Uncountable for the act of finishing (after graduation). Countable for the ceremony (I went to two graduations).",
+        "mistakes": "\"I completed my graduation\" is South Asian English. In international English say \"I completed my degree\" or \"I graduated\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Graduate → graduation, like educate → education.",
+        "formation": "graduate (verb) + -ion → graduation (noun). The final e is dropped.",
+        "affixes": ["-ation"],
+        "forms": ["graduations"]
+      },
+      {
+        "word": "undergraduate",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A university student who is studying for a first degree.",
+        "bn": "স্নাতক পর্যায়ের শিক্ষার্থী",
+        "ipa": "/ˌʌndərˈɡrædʒuət/",
+        "say": "un-dur-GRAJ-oo-ut",
+        "ex": {
+          "everyday": "My niece is an undergraduate at a university in Sylhet.",
+          "professional": "The internship is open to final-year undergraduates.",
+          "speaking": "When I was an undergraduate, I lived in a student hall with three roommates.",
+          "writing": "Undergraduates should be encouraged to take part-time jobs in order to gain practical experience."
+        },
+        "syn": ["university student"],
+        "ant": ["postgraduate"],
+        "col": ["an undergraduate student", "an undergraduate degree", "an undergraduate course", "a first-year undergraduate", "undergraduate studies"],
+        "grammar": "Countable noun. Also used like an adjective before another noun: an undergraduate degree, undergraduate courses.",
+        "mistakes": "It does not mean a person without any education. An undergraduate is already at university, studying for a bachelor's degree. Write it as one word.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "UNDER + graduate: still under the level of a graduate — not yet finished.",
+        "formation": "under- (below) + graduate (noun) → undergraduate.",
+        "affixes": ["under-"],
+        "forms": ["undergraduates"]
+      },
+      {
+        "word": "postgraduate",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with university study that is done after a first degree.",
+        "bn": "স্নাতকোত্তর",
+        "ipa": "/ˌpoʊstˈɡrædʒuət/",
+        "say": "pohst-GRAJ-oo-ut",
+        "ex": {
+          "everyday": "My cousin is doing a postgraduate course in public health.",
+          "professional": "Applicants with a postgraduate qualification will be given priority.",
+          "speaking": "I'm planning to do a postgraduate degree in the UK, which is why I'm taking IELTS.",
+          "writing": "Postgraduate education is expensive, so governments should offer more scholarships to talented students."
+        },
+        "syn": ["graduate"],
+        "ant": ["undergraduate"],
+        "col": ["a postgraduate degree", "a postgraduate student", "a postgraduate course", "postgraduate study", "a postgraduate qualification"],
+        "grammar": "Adjective, used before a noun. In British English it is also a noun for the student: \"She is a postgraduate.\" Americans usually say \"graduate\" instead: graduate student, graduate school.",
+        "mistakes": "Do not say \"I am doing post graduation\". Say \"I am doing a postgraduate degree\" or \"I am doing a master's degree\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "post- = after. POSTgraduate study comes after you graduate.",
+        "formation": "post- (after) + graduate → postgraduate.",
+        "affixes": ["post-"],
+        "forms": []
+      }
+    ]
+  }
+]

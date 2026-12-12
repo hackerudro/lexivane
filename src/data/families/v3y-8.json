@@ -1,0 +1,944 @@
+[
+ {
+  "id": "distress",
+  "base": "distress",
+  "lists": [
+   "ielts",
+   "oxford5000",
+   "healthcare"
+  ],
+  "topics": [
+   "psychology",
+   "healthcare",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Distress is the noun: great worry, sadness or pain, or a state of danger. Distress is also the verb: to make someone feel very upset. Distressing describes the thing that causes this feeling. Distressed describes the person who feels it.",
+  "root": {
+   "form": "distringere",
+   "origin": "Latin, through Old French destresse",
+   "meaning": "to pull tight, to pull apart"
+  },
+  "usage": {
+   "basic": "The news that the factory would close made the workers very sad and worried.",
+   "improved": "The news that the factory would close caused the workers great distress.",
+   "target": "distress",
+   "why": "\"Distress\" is one strong word for deep worry, sadness or suffering, and \"cause someone distress\" is a natural formal pattern.",
+   "avoid": "Do not use \"distress\" for a small annoyance. \"The slow internet caused me distress\" sounds exaggerated; say \"The slow internet annoyed me\". For the normal pressure of work or exams, the word is \"stress\"."
+  },
+  "related": [
+   {
+    "word": "stress",
+    "note": "The pressure and worry of ordinary life, such as work or exams. Distress is much stronger: real suffering."
+   },
+   {
+    "word": "suffering",
+    "note": "Pain of the body or the mind, often over a long time. A more general word than distress."
+   },
+   {
+    "word": "anxiety",
+    "note": "A feeling of worry about what may happen. Distress can include anxiety, sadness and pain together."
+   },
+   {
+    "word": "upset",
+    "note": "The everyday word for unhappy and worried. Distressed is stronger and more formal than upset."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "de-stress",
+    "note": "To relax and get rid of stress: \"I de-stress by walking.\" It sounds almost the same as distress but has nearly the opposite idea."
+   },
+   {
+    "word": "distrust",
+    "note": "A feeling that you cannot trust someone. It begins with the same letters but is about trust, not suffering."
+   }
+  ],
+  "members": [
+   {
+    "word": "distress",
+    "pos": "noun",
+    "role": "base",
+    "def": "A strong feeling of worry, sadness or pain; also, a situation in which someone is in danger or great difficulty and needs help.",
+    "bn": "গভীর মানসিক কষ্ট; দুর্দশা; বিপদ",
+    "ipa": "/dɪˈstrɛs/",
+    "say": "dih-STRESS",
+    "ex": {
+     "everyday": "The lost child was clearly in distress, so we took her to the information desk.",
+     "professional": "Nurses are trained to notice signs of distress in patients who cannot speak.",
+     "speaking": "When my grandfather was ill, the uncertainty caused my family a lot of distress.",
+     "writing": "Long-term unemployment can cause serious financial and emotional distress."
+    },
+    "syn": [
+     "suffering",
+     "anguish",
+     "misery"
+    ],
+    "ant": [
+     "comfort",
+     "relief"
+    ],
+    "col": [
+     "in distress",
+     "cause distress",
+     "emotional distress",
+     "financial distress",
+     "signs of distress",
+     "a distress signal"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Common patterns: in distress; cause distress to someone; distress at or over something. Before another noun: a distress call, a distress signal (a message that asks for help).",
+    "mistakes": "Do not mix up stress and distress. Say \"I have a lot of stress at work\" for normal pressure; use distress only for real suffering. Not \"a distress\": say \"great distress\" or \"a lot of distress\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "diSTRESS contains STRESS. Distress is stress that has become too much to carry.",
+    "formation": "From Old French destresse, which goes back to Latin distringere (to pull tight). It is the base word of this family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "distress",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make someone feel very worried or upset.",
+    "bn": "গভীরভাবে কষ্ট দেওয়া; ব্যথিত করা; মর্মাহত করা",
+    "ipa": "/dɪˈstrɛs/",
+    "say": "dih-STRESS",
+    "ex": {
+     "everyday": "It distresses me to see stray dogs with no food in winter.",
+     "professional": "The doctor explained the results gently so as not to distress the patient's family.",
+     "speaking": "I try not to watch violent news videos because they distress me for days.",
+     "writing": "Images of suffering may distress young viewers and should carry a clear warning."
+    },
+    "syn": [
+     "upset",
+     "trouble",
+     "pain"
+    ],
+    "ant": [
+     "comfort",
+     "calm"
+    ],
+    "col": [
+     "deeply distress",
+     "distress the family",
+     "it distresses me to see",
+     "distress someone greatly",
+     "not wish to distress"
+    ],
+    "grammar": "Transitive verb: the object is the person who suffers. Common pattern: \"It distresses me to + verb\" or \"It distresses me that\". The verb is rather formal; in everyday speech people say \"upset\".",
+    "mistakes": "The person who suffers is the object, not the subject. Not \"I distressed about the news\" but \"The news distressed me\" or, with the adjective, \"I was distressed about the news\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Bad news distresses people: it puts them in distress. Same word, now doing the action.",
+    "formation": "distress (noun) → distress (verb): the same form used as a verb, with no ending added.",
+    "affixes": [],
+    "forms": [
+     "distresses",
+     "distressed",
+     "distressing"
+    ]
+   },
+   {
+    "word": "distressing",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Making you feel very upset or worried.",
+    "bn": "মর্মান্তিক; পীড়াদায়ক; কষ্টদায়ক",
+    "ipa": "/dɪˈstrɛsɪŋ/",
+    "say": "dih-STRESS-ing",
+    "ex": {
+     "everyday": "It was distressing to see my old school closed and covered in weeds.",
+     "professional": "Some viewers may find parts of the following report distressing.",
+     "speaking": "The most distressing part of moving abroad was saying goodbye to my grandparents.",
+     "writing": "For many elderly people, losing the ability to live independently is deeply distressing."
+    },
+    "syn": [
+     "upsetting",
+     "painful",
+     "disturbing"
+    ],
+    "ant": [
+     "comforting",
+     "reassuring"
+    ],
+    "col": [
+     "distressing news",
+     "a distressing experience",
+     "deeply distressing",
+     "distressing scenes",
+     "find something distressing",
+     "distressing for the family"
+    ],
+    "grammar": "Adjective, before a noun (distressing news) or after \"be\" and \"find\" (I found it distressing). Patterns: distressing for someone; It is distressing to + verb.",
+    "mistakes": "The -ing adjective describes the thing that causes the feeling; the -ed adjective describes the person. Not \"I was very distressing after the call\" but \"I was very distressed after the call\". The call was distressing.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Like boring and bored: a distressing film makes the audience distressed.",
+    "formation": "distress (verb) + -ing → distressing (adjective).",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "distressed",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very upset, very worried or in pain.",
+    "bn": "ব্যথিত; মর্মাহত; বিপর্যস্ত",
+    "ipa": "/dɪˈstrɛst/",
+    "say": "dih-STREST",
+    "ex": {
+     "everyday": "She sounded so distressed on the phone that I went to her house at once.",
+     "professional": "Staff are trained to stay calm when a distressed customer calls the helpline.",
+     "speaking": "I was really distressed when I lost the bag with my passport and all my documents in it.",
+     "writing": "Support should be available to students who are distressed by events at home."
+    },
+    "syn": [
+     "upset",
+     "troubled",
+     "anguished"
+    ],
+    "ant": [
+     "calm",
+     "content"
+    ],
+    "col": [
+     "deeply distressed",
+     "visibly distressed",
+     "distressed relatives",
+     "distressed about",
+     "distressed by the news",
+     "distressed to hear"
+    ],
+    "grammar": "Adjective, after be, feel, look, seem and sound, or before a noun. Patterns: distressed about, at or by something; distressed to hear or to learn something.",
+    "mistakes": "Distressed is stronger than stressed. \"I am stressed about the deadline\" is normal pressure; \"I am distressed\" means you are suffering. Do not use it for small worries.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The -ed adjective is for the person who has received the feeling: distressed, worried, shocked.",
+    "formation": "distress (verb) + -ed → distressed (adjective).",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "diverge",
+  "base": "diverge",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "research",
+   "politics"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Diverge is the action: to go in different directions from the same point, or to become different. Divergence is the noun: the difference that grows, or the process of moving apart. Divergent is the adjective: different from each other, or moving in different directions.",
+  "root": {
+   "form": "dis- + vergere",
+   "origin": "Latin",
+   "meaning": "apart + to bend, to turn: to turn in different directions"
+  },
+  "usage": {
+   "basic": "The two brothers grew up with the same beliefs, but later their political views became more and more different.",
+   "improved": "The two brothers grew up with the same beliefs, but later their political views diverged.",
+   "target": "diverged",
+   "why": "\"Diverge\" shows that the two things began at the same point and then moved apart. \"Became different\" does not carry that picture.",
+   "avoid": "Do not use \"diverge\" for things that were never the same and are simply not alike; say \"differ\": \"Prices differ from shop to shop\", not \"Prices diverge from shop to shop\". In casual talk, \"we went different ways\" is more natural than \"our lives diverged\"."
+  },
+  "related": [
+   {
+    "word": "converge",
+    "note": "The opposite: to move toward the same point, or to become more alike. Roads converge on a city; opinions can converge too."
+   },
+   {
+    "word": "differ",
+    "note": "To be different. It says nothing about a shared starting point or about movement."
+   },
+   {
+    "word": "deviate",
+    "note": "To move away from a plan, a rule or what is normal: deviate from the route. One thing deviates from a standard; two things diverge from each other."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "divert",
+    "note": "To make something change direction: divert traffic, divert attention. It needs an object; diverge does not take one."
+   },
+   {
+    "word": "diverse",
+    "note": "Of many different kinds: a diverse population. Divergent means moving apart or disagreeing; diverse means varied."
+   }
+  ],
+  "members": [
+   {
+    "word": "diverge",
+    "pos": "verb",
+    "role": "base",
+    "def": "To go in different directions from the same point; to become different from each other or from something else.",
+    "bn": "ভিন্ন দিকে যাওয়া; আলাদা হয়ে যাওয়া; ভিন্ন হওয়া",
+    "ipa": "/daɪˈvɝːdʒ/",
+    "say": "dy-VURJ",
+    "ex": {
+     "everyday": "The path diverges just after the bridge, so take the left branch to reach the waterfall.",
+     "professional": "Our sales figures began to diverge from the forecast in the second quarter.",
+     "speaking": "My best friend and I had the same plans at school, but our lives diverged after we went to different universities.",
+     "writing": "Opinions diverge sharply on whether university education should be free."
+    },
+    "syn": [
+     "separate",
+     "split",
+     "differ"
+    ],
+    "ant": [
+     "converge",
+     "meet"
+    ],
+    "col": [
+     "diverge from",
+     "opinions diverge",
+     "paths diverge",
+     "diverge sharply",
+     "diverge widely",
+     "diverge from the norm"
+    ],
+    "grammar": "Intransitive verb: it takes no object. Patterns: A and B diverge; A diverges from B. The first syllable is also pronounced \"dih\".",
+    "mistakes": "The preposition is \"from\", not \"with\" or \"to\": \"Her results diverged from mine.\" Do not confuse diverge (to move apart) with divert (to send something in another direction): the police divert traffic.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Picture the letter Y: one road that becomes two. The road diverges. The opposite, two roads that become one, is converge.",
+    "formation": "From Latin divergere: dis- (apart) + vergere (to bend, to turn).",
+    "affixes": [
+     "di-"
+    ],
+    "forms": [
+     "diverges",
+     "diverged",
+     "diverging"
+    ]
+   },
+   {
+    "word": "divergence",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A difference between two things that should be or once were the same; the process of becoming more different.",
+    "bn": "ভিন্নমুখিতা; পার্থক্য; মতপার্থক্য",
+    "ipa": "/daɪˈvɝːdʒəns/",
+    "say": "dy-VUR-juns",
+    "ex": {
+     "everyday": "There is a clear divergence between what the advertisement promises and what the phone can do.",
+     "professional": "The auditor asked us to explain the divergence between the budget and actual spending.",
+     "speaking": "In my family there's a real divergence of opinion about whether I should study abroad.",
+     "writing": "The growing divergence in income between urban and rural areas is a serious concern."
+    },
+    "syn": [
+     "difference",
+     "gap",
+     "separation"
+    ],
+    "ant": [
+     "convergence",
+     "agreement"
+    ],
+    "col": [
+     "a divergence between",
+     "a divergence of opinion",
+     "a growing divergence",
+     "divergence from",
+     "a wide divergence",
+     "a divergence in"
+    ],
+    "grammar": "Countable or uncountable. Patterns: a divergence between A and B; divergence from a plan or a standard; a divergence of opinion; a divergence in income, views or results.",
+    "mistakes": "Spelling: the ending is -ence, not -ance. With two things, the preposition is \"between\": \"a divergence between theory and practice\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The ending -ence makes a noun from the verb: differ → difference, diverge → divergence. Both nouns are about not being the same.",
+    "formation": "diverge (verb) + -ence → divergence (noun). The final e of diverge is dropped.",
+    "affixes": [
+     "di-",
+     "-ence"
+    ],
+    "forms": [
+     "divergences"
+    ]
+   },
+   {
+    "word": "divergent",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very different from each other, or developing in different directions.",
+    "bn": "ভিন্নমুখী; পরস্পর ভিন্ন",
+    "ipa": "/daɪˈvɝːdʒənt/",
+    "say": "dy-VUR-junt",
+    "ex": {
+     "everyday": "My sister and I have very divergent tastes in music, so long car journeys are difficult.",
+     "professional": "The committee heard divergent views before it reached a decision.",
+     "speaking": "My parents and I have divergent ideas about what a good career is.",
+     "writing": "Societies with widely divergent values can still cooperate on shared problems such as pollution."
+    },
+    "syn": [
+     "differing",
+     "conflicting",
+     "contrasting"
+    ],
+    "ant": [
+     "similar",
+     "convergent"
+    ],
+    "col": [
+     "divergent views",
+     "divergent opinions",
+     "divergent interests",
+     "divergent paths",
+     "widely divergent",
+     "divergent thinking"
+    ],
+    "grammar": "Adjective, usually before a plural noun: divergent views, divergent interests. It can be followed by \"from\": \"a view divergent from the official one\". It is formal.",
+    "mistakes": "Divergent is for opinions, interests, paths and results, not for ordinary objects. Say \"different shoes\", not \"divergent shoes\". Do not confuse it with diverse (of many kinds): \"a diverse class\" has many kinds of students.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Divergent views are like the two arms of a Y: they started together and now point in different directions.",
+    "formation": "diverge (verb) + -ent → divergent (adjective). The final e of diverge is dropped.",
+    "affixes": [
+     "di-",
+     "-ent"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "divine",
+  "base": "divine",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "culture",
+   "philosophy",
+   "literature"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Divine is the adjective: coming from God or a god, or connected with one. Divinity is the noun: the quality of being a god, a god or goddess, or the study of religion. Divinely is the adverb: by God or a god, or (informally) in a wonderful way.",
+  "root": {
+   "form": "divinus",
+   "origin": "Latin",
+   "meaning": "of a god, from divus (a god)"
+  },
+  "usage": {
+   "basic": "In the old story, the villagers believe that the rain was help sent by God.",
+   "improved": "In the old story, the villagers believe that the rain was divine help.",
+   "target": "divine",
+   "why": "\"Divine\" is the exact adjective for something that comes from God or a god. It is shorter and fits a formal or literary style.",
+   "avoid": "In formal writing, do not use \"divine\" to mean \"very good\". \"The hotel service was divine\" is informal and a little old-fashioned; in an essay or a report, write \"The hotel service was excellent\"."
+  },
+  "related": [
+   {
+    "word": "sacred",
+    "note": "Connected with religion and treated with great respect: a sacred place, a sacred book. A thing is sacred to people; a power is divine because it belongs to a god."
+   },
+   {
+    "word": "holy",
+    "note": "The simpler, everyday word for things connected with God or religion: a holy city, a holy day."
+   },
+   {
+    "word": "spiritual",
+    "note": "Connected with the human spirit or with religion, not with the body or money. It describes people's inner life; divine describes a god."
+   }
+  ],
+  "members": [
+   {
+    "word": "divine",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Coming from God or a god, or connected with God or a god.",
+    "bn": "ঐশ্বরিক; দৈব; স্বর্গীয়",
+    "ipa": "/dɪˈvaɪn/",
+    "say": "dih-VYNE",
+    "ex": {
+     "everyday": "Many people pray for divine help when someone in the family is seriously ill.",
+     "professional": "The museum guide explained that the kings of that period claimed a divine right to rule.",
+     "speaking": "I'm not very religious, but I understand why people look for divine guidance in hard times.",
+     "writing": "In many ancient societies, floods and storms were explained as signs of divine anger."
+    },
+    "syn": [
+     "godly",
+     "heavenly",
+     "holy",
+     "sacred"
+    ],
+    "ant": [
+     "human",
+     "earthly"
+    ],
+    "col": [
+     "divine power",
+     "divine intervention",
+     "divine guidance",
+     "divine will",
+     "a divine being",
+     "divine inspiration"
+    ],
+    "grammar": "Adjective, usually before a noun: divine power, divine help. There is also a verb divine (to guess or sense something), but it is rare and literary.",
+    "mistakes": "The stress is on the second syllable, and the ending rhymes with \"fine\": dih-VYNE. The meaning \"wonderful\" is informal, so keep it out of essays: write \"an excellent meal\", not \"a divine meal\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Remember the old saying \"To err is human, to forgive divine\": people make mistakes, but forgiving is what a god does.",
+    "formation": "From Latin divinus (of a god), from divus (a god). It is the base word of this family.",
+    "affixes": [],
+    "forms": [],
+    "senses": [
+     {
+      "id": "divine|adjective#2",
+      "def": "Informal and rather old-fashioned: extremely good or pleasant.",
+      "bn": "অপূর্ব; চমৎকার",
+      "ex": "This mango ice cream is simply divine."
+     }
+    ]
+   },
+   {
+    "word": "divinity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being a god or like a god; a god or goddess; also, the study of religion as a subject.",
+    "bn": "দেবত্ব; ঐশ্বরিকতা; দেবতা",
+    "ipa": "/dɪˈvɪnəti/",
+    "say": "dih-VIN-uh-tee",
+    "ex": {
+     "everyday": "The old temple has statues of many local divinities.",
+     "professional": "He studied divinity for four years before he began work as a hospital chaplain.",
+     "speaking": "In my community, people rarely question the divinity of the holy books; it is simply accepted.",
+     "writing": "Rulers in several early civilizations claimed divinity in order to strengthen their authority."
+    },
+    "syn": [
+     "godliness",
+     "holiness",
+     "deity"
+    ],
+    "ant": [],
+    "col": [
+     "the divinity of",
+     "claim divinity",
+     "a degree in divinity",
+     "a school of divinity",
+     "ancient divinities"
+    ],
+    "grammar": "Uncountable for the quality (the divinity of the king) and for the subject of study (a degree in divinity). Countable for a god or goddess: the divinities of ancient Greece.",
+    "mistakes": "The vowel changes. Divine has the long sound of \"fine\" (dih-VYNE), but divinity has a short i: dih-VIN-uh-tee. The same change happens in define → definition.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "The ending -ity names a quality: real → reality, divine → divinity (the quality of being a god).",
+    "formation": "divine (adjective) + -ity → divinity (noun). The final e is dropped and the long i becomes short.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": [
+     "divinities"
+    ]
+   },
+   {
+    "word": "divinely",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "By God or a god; informally, in a wonderful way.",
+    "bn": "ঐশ্বরিকভাবে; দৈবভাবে; অপূর্বভাবে",
+    "ipa": "/dɪˈvaɪnli/",
+    "say": "dih-VYNE-lee",
+    "ex": {
+     "everyday": "The whole kitchen smelled divinely of fresh bread and cinnamon.",
+     "professional": "The guide explained that the emperor was believed to be divinely chosen.",
+     "speaking": "My grandmother believes her recovery was divinely guided, and I respect that.",
+     "writing": "Many religious traditions regard their central texts as divinely inspired."
+    },
+    "syn": [
+     "heavenly",
+     "wonderfully"
+    ],
+    "ant": [],
+    "col": [
+     "divinely inspired",
+     "divinely chosen",
+     "divinely guided",
+     "divinely appointed",
+     "divinely beautiful"
+    ],
+    "grammar": "Adverb. In its religious meaning it comes mostly before a past participle: divinely inspired, divinely guided. The meaning \"wonderfully\" (sing divinely) is informal and rather old-fashioned.",
+    "mistakes": "Spelling: keep the e. divine + -ly = divinely, not \"divinly\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "The most useful phrase is \"divinely inspired\": the idea came from God, not from a person.",
+    "formation": "divine (adjective) + -ly → divinely (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "doom",
+  "base": "doom",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "literature",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Doom is the noun: a terrible end, such as death, ruin or complete failure, that seems certain to come. Doomed is the adjective: certain to fail, die or be destroyed. Doomsday is the noun for the last day of the world, or for a time of great disaster.",
+  "root": {
+   "form": "dom",
+   "origin": "Old English",
+   "meaning": "judgment, law; later, a terrible fate"
+  },
+  "usage": {
+   "basic": "The plan was sure to fail from the start because nobody had enough money.",
+   "improved": "The plan was doomed from the start because nobody had enough money.",
+   "target": "doomed",
+   "why": "\"Doomed\" says in one word that failure was certain and could not be avoided. \"Doomed from the start\" is a common, natural phrase.",
+   "avoid": "These words are strong and dramatic, so do not use them for small problems in serious writing. \"I feel doom about my quiz\" is not natural; say \"I am worried about my quiz\". People do say \"We're doomed!\" about small things, but only as a joke."
+  },
+  "related": [
+   {
+    "word": "fate",
+    "note": "What will happen to someone, good or bad, and cannot be changed. Doom is only a bad fate."
+   },
+   {
+    "word": "ruin",
+    "note": "The loss of all your money, position or hopes, or the state of being destroyed. Ruin is what happens; doom is the certainty that it is coming."
+   },
+   {
+    "word": "disaster",
+    "note": "A very bad event that causes great harm. A disaster may come as a surprise; doom is felt before it arrives."
+   }
+  ],
+  "members": [
+   {
+    "word": "doom",
+    "pos": "noun",
+    "role": "base",
+    "def": "A very bad end, such as death, ruin or complete failure, that seems certain to come.",
+    "bn": "সর্বনাশ; ধ্বংস; করুণ পরিণতি",
+    "ipa": "/duːm/",
+    "say": "DOOM",
+    "ex": {
+     "everyday": "I had a feeling of doom when I saw the exam paper and did not recognize the first question.",
+     "professional": "Despite predictions of doom, the small shop survived the opening of a large supermarket nearby.",
+     "speaking": "Before a job interview I always get a strange sense of doom, even when I'm well prepared.",
+     "writing": "News reports that offer nothing but doom and gloom may leave the public feeling powerless."
+    },
+    "syn": [
+     "ruin",
+     "destruction",
+     "downfall"
+    ],
+    "ant": [],
+    "col": [
+     "a sense of doom",
+     "impending doom",
+     "doom and gloom",
+     "predictions of doom",
+     "meet one's doom",
+     "spell doom for"
+    ],
+    "grammar": "Uncountable noun: no plural. It is most common in fixed phrases: a sense of doom, doom and gloom. Doom is also a verb (to make failure or death certain), almost always passive: \"The plan was doomed to fail.\" The adjective doomed covers this use.",
+    "mistakes": "Do not say \"a doom\". Say \"a sense of doom\" or \"a feeling of doom\". Doom means a terrible end, not ordinary bad luck: not \"I had a doom today\" but \"I had bad luck today\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "DOOM rhymes with GLOOM, and the two go together: \"doom and gloom\" means only bad news and no hope.",
+    "formation": "From Old English dom (judgment, law). The meaning moved from \"judgment\" to \"a terrible fate\". It is the base word of this family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "doomed",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Certain to fail, die or be destroyed.",
+    "bn": "ব্যর্থ হতে বাধ্য; যার ধ্বংস অনিবার্য",
+    "ipa": "/duːmd/",
+    "say": "DOOMD",
+    "ex": {
+     "everyday": "Our picnic was doomed from the moment the black clouds arrived.",
+     "professional": "Without proper funding, the project was doomed to fail.",
+     "speaking": "I knew my diet was doomed when my mother started cooking biryani every weekend.",
+     "writing": "Policies that ignore local opinion are often doomed to failure."
+    },
+    "syn": [
+     "ill-fated",
+     "hopeless",
+     "condemned"
+    ],
+    "ant": [],
+    "col": [
+     "doomed to fail",
+     "doomed to failure",
+     "doomed from the start",
+     "a doomed attempt",
+     "a doomed relationship",
+     "doomed to repeat"
+    ],
+    "grammar": "Adjective, after \"be\" or before a noun. Patterns: doomed to + noun (doomed to failure); doomed to + verb (doomed to fail); doomed from the start.",
+    "mistakes": "The preposition is \"to\", not \"for\": \"doomed to failure\", not \"doomed for failure\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Learn it inside its favorite phrase: \"doomed to fail\". If something is doomed, the bad ending is already decided.",
+    "formation": "doom (verb) + -ed → doomed (adjective): the past participle of the verb doom, now used as an adjective.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "doomsday",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The last day of the world, when everything ends; also, a time of terrible disaster that people fear.",
+    "bn": "মহাপ্রলয়ের দিন; কেয়ামত; শেষ বিচারের দিন",
+    "ipa": "/ˈduːmzdeɪ/",
+    "say": "DOOMZ-day",
+    "ex": {
+     "everyday": "My uncle talks about rising prices as if doomsday were coming next week.",
+     "professional": "The finance team prepared a doomsday scenario in which sales fell by half.",
+     "speaking": "I don't believe the doomsday predictions I see online, but I do think we should take pollution seriously.",
+     "writing": "Doomsday warnings about new technology have often proved to be exaggerated."
+    },
+    "syn": [
+     "judgment day",
+     "the end of the world"
+    ],
+    "ant": [],
+    "col": [
+     "a doomsday scenario",
+     "doomsday predictions",
+     "a doomsday warning",
+     "until doomsday",
+     "a doomsday prophecy"
+    ],
+    "grammar": "Noun, usually with no article. It often comes before another noun: a doomsday scenario (the worst thing that could happen). \"Until doomsday\" is an informal way to say \"for a very long time\".",
+    "mistakes": "It is one word: not \"dooms day\" or \"doom's day\". It normally has no article: \"until doomsday\", not \"until the doomsday\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "doom + s + day: the day of doom. In the old meaning of doom, it is the day of judgment.",
+    "formation": "doom (noun, in its old meaning \"judgment\") + -s + day → doomsday (noun): \"the day of judgment\".",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "dread",
+  "base": "dread",
+  "lists": [
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "psychology"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Dread is the verb: to feel very afraid or worried about something that is coming. Dread is also the noun: that strong feeling of fear. Dreadful is the adjective: very bad or very unpleasant. Dreadfully is the adverb: very badly, or extremely.",
+  "root": {
+   "form": "ondrædan",
+   "origin": "Old English",
+   "meaning": "to fear, to be afraid of"
+  },
+  "usage": {
+   "basic": "I feel very worried and unhappy when I think about going back to work on Monday.",
+   "improved": "I am dreading going back to work on Monday.",
+   "target": "dreading",
+   "why": "\"Dread\" joins fear, worry and not wanting something into one verb, and it always looks forward to something that has not happened yet.",
+   "avoid": "Do not use \"dread\" for a sudden fright. \"I dreaded when the dog jumped at me\" is wrong; say \"I was scared when the dog jumped at me\". Dread is the slow, heavy fear you feel before something happens."
+  },
+  "related": [
+   {
+    "word": "fear",
+    "note": "The general word for being afraid, of things now or in the future. Dread is a strong fear of something that is coming."
+   },
+   {
+    "word": "anxiety",
+    "note": "A feeling of worry, often without one clear cause. Dread usually has a clear cause: the exam, the meeting, the dentist."
+   },
+   {
+    "word": "awful",
+    "note": "Very bad. It is the usual American choice where British speakers often say dreadful."
+   }
+  ],
+  "members": [
+   {
+    "word": "dread",
+    "pos": "verb",
+    "role": "base",
+    "def": "To feel very afraid or worried about something that is going to happen or may happen.",
+    "bn": "ভীষণ ভয় পাওয়া; আগাম আতঙ্কে থাকা; শঙ্কিত হওয়া",
+    "ipa": "/drɛd/",
+    "say": "DRED",
+    "ex": {
+     "everyday": "I dread Monday mornings because the traffic is terrible.",
+     "professional": "Many new managers dread giving negative feedback to their team.",
+     "speaking": "I used to dread speaking in front of the class, but now I quite enjoy it.",
+     "writing": "Some patients dread visiting the dentist so much that they delay necessary treatment."
+    },
+    "syn": [
+     "fear",
+     "be afraid of"
+    ],
+    "ant": [
+     "look forward to"
+    ],
+    "col": [
+     "dread the thought of",
+     "dread going back",
+     "dread the day",
+     "dread the moment",
+     "I dread to think",
+     "secretly dread"
+    ],
+    "grammar": "Transitive verb. Patterns: dread + noun (I dread exams); dread + -ing (I dread going); dread + that-clause. The continuous form is common: \"I'm dreading the interview.\" Fixed phrase: \"I dread to think what it will cost.\"",
+    "mistakes": "After dread, the usual pattern is the -ing form: \"I dread going to the dentist\", not \"I dread to go to the dentist\". The to-form is used mainly in the fixed phrase \"I dread to think\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "DREAD rhymes with AHEAD. You dread something that is still ahead of you.",
+    "formation": "From an Old English verb, ondrædan (to fear), which was later shortened. It is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "dreads",
+     "dreaded",
+     "dreading"
+    ]
+   },
+   {
+    "word": "dread",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A strong feeling of fear or worry about something that is going to happen or may happen.",
+    "bn": "আতঙ্ক; গভীর ভয়; শঙ্কা",
+    "ipa": "/drɛd/",
+    "say": "DRED",
+    "ex": {
+     "everyday": "I opened the electricity bill with a feeling of dread.",
+     "professional": "The thought of the annual audit fills some small business owners with dread.",
+     "speaking": "As the exam results day came closer, I felt a growing sense of dread.",
+     "writing": "Many people live in dread of losing their jobs during an economic downturn."
+    },
+    "syn": [
+     "fear",
+     "terror",
+     "apprehension"
+    ],
+    "ant": [
+     "hope",
+     "confidence"
+    ],
+    "col": [
+     "a sense of dread",
+     "a feeling of dread",
+     "fill someone with dread",
+     "live in dread of",
+     "with dread",
+     "a growing dread"
+    ],
+    "grammar": "Usually uncountable: fill someone with dread; in dread of something. Sometimes singular with \"a\": a dread of flying, a dread of being alone.",
+    "mistakes": "Dread is about something that is coming, not a sudden shock. For a sudden moment of fear, say fright: \"The noise gave me a fright\", not \"The noise gave me a dread\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Dread is the heavy feeling in your stomach on the night before the exam, not the jump you make when a door bangs.",
+    "formation": "dread (verb) → dread (noun): the same form used as a noun, with no ending added.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "dreadful",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very bad or very unpleasant.",
+    "bn": "ভয়ানক খারাপ; জঘন্য; বিশ্রী",
+    "ipa": "/ˈdrɛdfəl/",
+    "say": "DRED-ful",
+    "ex": {
+     "everyday": "The weather was dreadful all weekend, so we stayed at home.",
+     "professional": "The hotel received dreadful reviews after the change of management.",
+     "speaking": "I had a dreadful cold last week and could hardly speak.",
+     "writing": "Workers in some factories still face dreadful conditions and very low pay."
+    },
+    "syn": [
+     "awful",
+     "terrible",
+     "horrible"
+    ],
+    "ant": [
+     "wonderful",
+     "lovely"
+    ],
+    "col": [
+     "dreadful weather",
+     "a dreadful mistake",
+     "a dreadful accident",
+     "feel dreadful",
+     "look dreadful",
+     "absolutely dreadful"
+    ],
+    "grammar": "Adjective, before a noun or after be, feel, look and sound. It is already a strong word, so it goes with \"absolutely\", \"really\" or \"quite\" more often than with \"very\". It is more common in British English; American speakers usually prefer awful or terrible.",
+    "mistakes": "Dreadful does not mean \"afraid\". Not \"I am dreadful of exams\" but \"I dread exams\". \"I feel dreadful\" means \"I feel very ill\" or \"I feel very bad about what I did\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "dread + ful: once it meant \"so bad that it fills you with dread\". Today it mostly just means \"very bad\".",
+    "formation": "dread (noun) + -ful → dreadful (adjective).",
+    "affixes": [
+     "-ful"
+    ],
+    "forms": []
+   },
+   {
+    "word": "dreadfully",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Very badly; also, very or extremely.",
+    "bn": "ভীষণভাবে; ভয়ানকভাবে; অত্যন্ত",
+    "ipa": "/ˈdrɛdfəli/",
+    "say": "DRED-fuh-lee",
+    "ex": {
+     "everyday": "I'm dreadfully sorry, but I have broken one of your glasses.",
+     "professional": "The launch went dreadfully wrong when the website crashed in the first hour.",
+     "speaking": "I was dreadfully nervous before my first presentation in English.",
+     "writing": "Families who lose their homes in floods can suffer dreadfully for years afterward."
+    },
+    "syn": [
+     "terribly",
+     "awfully",
+     "extremely"
+    ],
+    "ant": [],
+    "col": [
+     "dreadfully sorry",
+     "dreadfully tired",
+     "dreadfully dull",
+     "go dreadfully wrong",
+     "suffer dreadfully",
+     "miss someone dreadfully"
+    ],
+    "grammar": "Adverb. Before an adjective it means \"extremely\" (dreadfully sorry); after a verb it means \"very badly\" (suffer dreadfully). It is mainly British and sounds a little old-fashioned; American speakers say terribly or awfully.",
+    "mistakes": "Spelling: dreadful + -ly = dreadfully, with double l. It goes mostly with negative ideas: \"dreadfully happy\" is unusual; say \"extremely happy\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "The polite British apology teaches it: \"I'm dreadfully sorry.\"",
+    "formation": "dreadful (adjective) + -ly → dreadfully (adverb).",
+    "affixes": [
+     "-ful",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

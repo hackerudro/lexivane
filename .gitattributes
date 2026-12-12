@@ -1,0 +1,35 @@
+# Text files are stored with LF line endings and checked out with LF on every system.
+# The generated files (docs/COVERAGE.md, the vocabulary JSON) are compared byte for byte,
+# so they must not change with the operating system.
+* text=auto eol=lf
+
+*.js    text eol=lf
+*.jsx   text eol=lf
+*.mjs   text eol=lf
+*.json  text eol=lf
+*.md    text eol=lf
+*.css   text eol=lf
+*.html  text eol=lf
+*.sql   text eol=lf
+*.svg   text eol=lf
+*.yml   text eol=lf
+*.webmanifest text eol=lf
+
+# Binary files: never converted, never diffed as text
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.webp  binary
+*.ico   binary
+*.woff  binary
+*.woff2 binary
+*.pdf   binary
+
+# Generated files: collapsed in diffs and left out of language statistics
+package-lock.json   linguist-generated=true
+docs/COVERAGE.md    linguist-generated=true
+docs/audit/REPORT.md linguist-generated=true
+
+# The vocabulary is data, not source code
+src/data/**/*.json  linguist-language=JSON linguist-detectable=false

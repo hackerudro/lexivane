@@ -1,0 +1,919 @@
+[
+ {
+  "id": "nausea",
+  "base": "nausea",
+  "lists": [
+   "healthcare",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Nausea is the feeling that you are going to vomit. Nauseous describes a person who has that feeling. Nauseate is the verb: to give somebody that feeling, or to disgust them. Nauseating describes the thing that causes the feeling.",
+  "root": {
+   "form": "nausia",
+   "origin": "Greek (through Latin nausea)",
+   "meaning": "seasickness, from naus (ship)"
+  },
+  "usage": {
+   "basic": "Some patients feel that they are going to vomit after taking this medicine.",
+   "improved": "Some patients experience nausea after taking this medicine.",
+   "target": "nausea",
+   "why": "\"Nausea\" is the exact medical name for the feeling, so the sentence is shorter and suits a report, a leaflet or a talk with a doctor.",
+   "avoid": "In relaxed talk with friends, \"I am experiencing nausea\" sounds like a medical form. Say \"I feel sick\" or \"I feel a bit queasy\"."
+  },
+  "related": [
+   {
+    "word": "vomit",
+    "note": "To bring food up from the stomach through the mouth. Nausea is the feeling that often comes before vomiting."
+   },
+   {
+    "word": "queasy",
+    "note": "An informal word for feeling slightly sick in the stomach: The boat ride made me queasy."
+   },
+   {
+    "word": "dizzy",
+    "note": "Feeling that everything is turning around you. Dizziness and nausea often come together, but they are different feelings."
+   },
+   {
+    "word": "disgust",
+    "note": "A strong feeling of dislike for something unpleasant. Nauseate and nauseating can also be used for this feeling."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "noxious",
+    "note": "Harmful or poisonous: noxious gases. A noxious gas may make you nauseous, but the two words are different."
+   }
+  ],
+  "members": [
+   {
+    "word": "nausea",
+    "pos": "noun",
+    "role": "base",
+    "def": "The unpleasant feeling in your stomach that you are going to vomit.",
+    "bn": "বমি বমি ভাব; গা গোলানো",
+    "ipa": "/ˈnɔːziə/",
+    "say": "NAW-zee-uh",
+    "ex": {
+     "everyday": "The smell of fried fish on the long bus ride gave me a wave of nausea.",
+     "professional": "Please tell the nurse if you notice nausea, dizziness or a headache after the injection.",
+     "speaking": "I suffer from nausea whenever I try to read in a moving car.",
+     "writing": "Doctors should explain possible side effects such as nausea in advance, so that patients are not alarmed by them."
+    },
+    "syn": [
+     "sickness",
+     "queasiness"
+    ],
+    "ant": [],
+    "col": [
+     "feel nausea",
+     "a wave of nausea",
+     "nausea and vomiting",
+     "cause nausea",
+     "suffer from nausea",
+     "severe nausea"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". For one occasion say \"a feeling of nausea\" or \"a wave of nausea\". It sounds medical; in everyday talk people usually say \"I feel sick\". Many Americans pronounce it with two syllables, NAW-zhuh.",
+    "mistakes": "Do not say \"I have a nausea\" or \"nauseas\". Say \"I feel nausea\", \"I have some nausea\" or, more naturally, \"I feel nauseous\". Spelling: n-a-u-s-e-a, with -sea at the end.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "NauSEA ends in SEA, and the word first meant seasickness: the sick feeling you get on a ship.",
+    "formation": "From Greek nausia (seasickness), from naus (ship), through Latin nausea. It is the base word of this family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "nauseous",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Feeling as if you are going to vomit.",
+    "bn": "বমি বমি লাগছে এমন; গা গুলিয়ে ওঠা",
+    "ipa": "/ˈnɔːʃəs/",
+    "say": "NAW-shus",
+    "ex": {
+     "everyday": "I always feel nauseous on boats, even when the water is calm.",
+     "professional": "If the medicine makes you nauseous, take it with food and let the pharmacist know.",
+     "speaking": "I felt so nauseous before my first job interview that I couldn't eat breakfast.",
+     "writing": "Passengers who become nauseous on winding mountain roads are often advised to look at the horizon."
+    },
+    "syn": [
+     "sick",
+     "queasy",
+     "nauseated"
+    ],
+    "ant": [],
+    "col": [
+     "feel nauseous",
+     "make somebody nauseous",
+     "slightly nauseous",
+     "nauseous and dizzy",
+     "become nauseous"
+    ],
+    "grammar": "Adjective, mostly after feel, be, become or make: I feel nauseous; the smell made me nauseous. An older meaning, \"causing nausea\" (a nauseous smell), is now rare; nauseating is the usual word for that.",
+    "mistakes": "Some traditional guides say that you should write \"I feel nauseated\" and keep nauseous for things that cause nausea. In modern English \"I feel nauseous\" is normal and accepted, so both are correct. Pronunciation: usually two syllables, NAW-shus; some speakers say NAW-zee-us.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "nause(a) + ous = full of nausea. If you are nauseous, nausea has filled you up.",
+    "formation": "nausea (noun) + -ous → nauseous (adjective). The final -a of nausea is dropped.",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "nauseate",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make somebody feel that they are going to vomit; also to make somebody feel strong disgust.",
+    "bn": "বমি বমি ভাব জাগানো; গা গুলিয়ে তোলা; ঘৃণা জাগানো",
+    "ipa": "/ˈnɔːzieɪt/",
+    "say": "NAW-zee-ayt",
+    "ex": {
+     "everyday": "The smell of rotten eggs nauseates me.",
+     "professional": "Several patients said that the new tablets nauseated them for the first few days.",
+     "speaking": "Honestly, I'm nauseated by people who are cruel to animals and then joke about it online.",
+     "writing": "Many readers were nauseated by the detailed descriptions of violence in the article."
+    },
+    "syn": [
+     "sicken",
+     "disgust",
+     "revolt"
+    ],
+    "ant": [],
+    "col": [
+     "nauseate somebody",
+     "be nauseated by something",
+     "feel nauseated",
+     "the smell nauseated her",
+     "nauseated at the thought"
+    ],
+    "grammar": "Transitive verb: something nauseates somebody. It is very often passive: I was nauseated by the smell. The -ed form is also used like an adjective for the person who feels sick: I feel nauseated.",
+    "mistakes": "The person who feels sick is the object, not the subject. Say \"The smell nauseated me\" or \"I was nauseated by the smell\", not \"I nauseated at the smell\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "nause(a) + ate, like active → activate. To nauseate somebody is to switch nausea on in them.",
+    "formation": "nausea (noun) + -ate → nauseate (verb). The final -a of nausea is dropped.",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "nauseates",
+     "nauseated",
+     "nauseating"
+    ]
+   },
+   {
+    "word": "nauseating",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Making you feel that you are going to vomit, or making you feel strong disgust.",
+    "bn": "বমি-উদ্রেককারী; গা-গোলানো; অত্যন্ত ঘৃণ্য",
+    "ipa": "/ˈnɔːzieɪtɪŋ/",
+    "say": "NAW-zee-ay-ting",
+    "ex": {
+     "everyday": "There was a nauseating smell of old fish in the fridge.",
+     "professional": "Workers complained about the nauseating fumes from the paint store.",
+     "speaking": "I find it nauseating when very rich people tell ordinary families how to save money.",
+     "writing": "The nauseating conditions in the overcrowded camp shocked the visiting inspectors."
+    },
+    "syn": [
+     "sickening",
+     "disgusting",
+     "revolting"
+    ],
+    "ant": [
+     "pleasant",
+     "appetizing"
+    ],
+    "col": [
+     "a nauseating smell",
+     "a nauseating sight",
+     "absolutely nauseating",
+     "nauseating fumes",
+     "find something nauseating"
+    ],
+    "grammar": "Adjective, before a noun (a nauseating smell) or after a verb (The heat was nauseating). It describes the thing that causes the feeling. It is a strong word and goes naturally with \"absolutely\" or \"truly\".",
+    "mistakes": "Nauseating describes the cause; nauseated or nauseous describes the person. Say \"The smell was nauseating, so I felt nauseous\", not \"I felt nauseating\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "Like boring and bored: the nauseating thing makes you nauseated.",
+    "formation": "nauseate (verb) + -ing → nauseating (adjective). The final -e of nauseate is dropped.",
+    "affixes": [
+     "-ate",
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "navy",
+  "base": "navy",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "government",
+   "politics"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "The navy is the part of a country's armed forces that works and fights at sea. Naval is the adjective for anything that belongs to a navy: a naval base, a naval officer. Navy blue is the very dark blue of navy uniforms, now an ordinary color word.",
+  "root": {
+   "form": "navis",
+   "origin": "Latin",
+   "meaning": "ship"
+  },
+  "usage": {
+   "basic": "The two countries held joint exercises with their warships at sea.",
+   "improved": "The two countries held joint naval exercises.",
+   "target": "naval",
+   "why": "\"Naval\" is the exact adjective for anything that belongs to a navy, so it replaces the long phrase \"with their warships at sea\".",
+   "avoid": "Do not use \"naval\" for ordinary ships and sea travel. A ferry or a cargo ship is not naval; say \"shipping\", \"sea transport\" or \"maritime trade\". Naval is only for a country's fighting force at sea."
+  },
+  "related": [
+   {
+    "word": "fleet",
+    "note": "A group of ships that sail or work together; also all the ships of a navy."
+   },
+   {
+    "word": "army",
+    "note": "The part of a country's armed forces that fights on land. The navy fights at sea and the air force in the air."
+   },
+   {
+    "word": "maritime",
+    "note": "Connected with the sea and ships in general: maritime trade, maritime law. It is wider than naval, which is only about a navy."
+   },
+   {
+    "word": "navigate",
+    "note": "To find the way, at sea or anywhere else. It comes from the same Latin word for a ship and has its own family."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "navel",
+    "note": "The small hollow in the middle of your stomach. It sounds exactly like naval but has nothing to do with ships."
+   }
+  ],
+  "members": [
+   {
+    "word": "navy",
+    "pos": "noun",
+    "role": "base",
+    "def": "The part of a country's armed forces that works and fights at sea, with its ships and its people.",
+    "bn": "নৌবাহিনী",
+    "ipa": "/ˈneɪvi/",
+    "say": "NAY-vee",
+    "ex": {
+     "everyday": "My uncle joined the navy at eighteen and saw half the world.",
+     "professional": "The shipyard has won a contract to repair two vessels for the navy.",
+     "speaking": "When I was a child, I wanted to join the navy because I loved the sea.",
+     "writing": "A country with a long coastline may feel that it needs a strong navy to protect its trade routes."
+    },
+    "syn": [
+     "naval forces"
+    ],
+    "ant": [],
+    "col": [
+     "join the navy",
+     "serve in the navy",
+     "a navy officer",
+     "a navy ship",
+     "a strong navy",
+     "leave the navy"
+    ],
+    "grammar": "Countable noun, usually with \"the\": He is in the navy. In American English it takes a singular verb (The navy is...); British English also allows a plural verb. Navy can stand before another noun (a navy pilot), but the formal adjective is naval. Navy is also a short name for the color navy blue.",
+    "mistakes": "Say \"in the navy\", not \"in navy\" or \"at the navy\": \"She served in the navy for ten years.\" Do not confuse the navy (sea) with the army (land) and the air force (air).",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "NAVy and NAVigate both begin with nav-, from the Latin word for a ship. The navy is the force with the ships.",
+    "formation": "From Old French navie (a fleet of ships), from Latin navis (ship). It is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "navies"
+    ]
+   },
+   {
+    "word": "naval",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with a navy or with ships of war.",
+    "bn": "নৌবাহিনী-সংক্রান্ত; নৌ",
+    "ipa": "/ˈneɪvl/",
+    "say": "NAY-vul",
+    "ex": {
+     "everyday": "We visited a naval museum and walked around inside an old submarine.",
+     "professional": "The port has a commercial side and a separate naval base.",
+     "speaking": "My grandfather was a naval officer, so I grew up hearing stories about life at sea.",
+     "writing": "For centuries, naval power helped to decide which nations controlled international trade."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a naval base",
+     "a naval officer",
+     "a naval battle",
+     "naval power",
+     "naval forces",
+     "naval history"
+    ],
+    "grammar": "Adjective, used only before a noun: a naval base, naval history. You cannot say \"The ship is naval\"; say \"It is a navy ship\" or \"It belongs to the navy\". It has no comparative form.",
+    "mistakes": "Do not confuse naval with navel. Naval is about the navy; your navel is the small hollow in the middle of your stomach. They sound exactly the same, so watch the spelling.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "navAL has an A, like Armed forces at sea; navEL has an E, like bElly.",
+    "formation": "Naval is the adjective that goes with navy. It comes from Latin navalis (of ships), from navis (ship), the same Latin word that gave English navy; it was not made by adding an ending to navy.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "navy blue",
+    "alt": [
+     "navy-blue"
+    ],
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very dark blue.",
+    "bn": "গাঢ় নীল; নেভি ব্লু",
+    "ipa": "/ˌneɪvi ˈbluː/",
+    "say": "nay-vee BLOO",
+    "ex": {
+     "everyday": "He wore a navy blue jacket and a white shirt to the wedding.",
+     "professional": "All front-desk staff wear a navy blue uniform with a name badge.",
+     "speaking": "Most of my work clothes are navy blue, because the color goes with everything.",
+     "writing": "Many schools choose navy blue for their uniforms because it looks formal and does not show dirt easily."
+    },
+    "syn": [
+     "dark blue"
+    ],
+    "ant": [],
+    "col": [
+     "a navy blue suit",
+     "a navy blue uniform",
+     "a navy blue jacket",
+     "a navy blue sweater",
+     "navy blue and white",
+     "dressed in navy blue"
+    ],
+    "grammar": "Adjective, before a noun (a navy blue suit) or after a verb (The curtains are navy blue). It is also a noun for the color itself (dressed in navy blue). People often shorten it to navy: a navy skirt. Before a noun it is sometimes written with a hyphen: a navy-blue coat.",
+    "mistakes": "The order is fixed: navy blue, not \"blue navy\". Do not add the word \"color\" after it: say \"a navy blue shirt\", not \"a navy blue color shirt\".",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "Navy blue is the blue of a navy uniform: dark, neat and serious.",
+    "formation": "navy (noun) + blue (adjective) → navy blue (adjective and noun): the dark blue long used for navy uniforms.",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "notorious",
+  "base": "notorious",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "crime",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Notorious is the adjective: famous for something bad. Notoriously is the adverb: in a way that everyone knows, usually about a problem. Notoriety is the noun: the state of being notorious.",
+  "root": {
+   "form": "notus",
+   "origin": "Latin",
+   "meaning": "known; notorius meant well known"
+  },
+  "usage": {
+   "basic": "The city is very well known for its bad traffic.",
+   "improved": "The city is notorious for its traffic.",
+   "target": "notorious",
+   "why": "\"Notorious\" already means \"well known for something bad\", so one word does the work of \"very well known\" and \"bad\" together.",
+   "avoid": "Do not use \"notorious\" for a good reputation. \"The school is notorious for its excellent teachers\" is wrong; say \"famous for\" or \"well known for\"."
+  },
+  "related": [
+   {
+    "word": "infamous",
+    "note": "Well known for being bad or evil. It is close to notorious but stronger; it is mostly used for people and events that are morally shocking."
+   },
+   {
+    "word": "famous",
+    "note": "Known by many people. It is neutral or positive; notorious is the negative partner."
+   },
+   {
+    "word": "reputation",
+    "note": "The opinion that people have of somebody or something. A notorious person has a bad reputation that everybody knows."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "notable",
+    "note": "Important and worth noticing, usually in a good way: a notable success. Do not mix it up with notorious."
+   }
+  ],
+  "members": [
+   {
+    "word": "notorious",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Famous for something bad.",
+    "bn": "কুখ্যাত",
+    "ipa": "/noʊˈtɔːriəs/",
+    "say": "noh-TOR-ee-us",
+    "ex": {
+     "everyday": "That corner is notorious for accidents, so please drive slowly.",
+     "professional": "The old software was notorious for crashing at the end of every month.",
+     "speaking": "My hometown is notorious for its traffic jams, especially in the rainy season.",
+     "writing": "Large public building projects are notorious for running over budget and behind schedule."
+    },
+    "syn": [
+     "infamous"
+    ],
+    "ant": [],
+    "col": [
+     "notorious for something",
+     "a notorious criminal",
+     "a notorious example",
+     "a notorious case",
+     "become notorious",
+     "a notorious gang"
+    ],
+    "grammar": "Adjective, before a noun (a notorious gang) or after a verb. Patterns: notorious for something or for doing something (notorious for arriving late); notorious as something (notorious as a place for pickpockets).",
+    "mistakes": "Notorious is not a stronger word for \"famous\". It is only for bad things. Say \"She is famous for her kindness\" or \"well known for her kindness\", not \"notorious for her kindness\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "NOTorious = NOT famous in a good way. People know the name, but for the wrong reasons.",
+    "formation": "From Latin notorius (well known), from notus (known). In English it took on the bad meaning. It is the base word of this family.",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "notoriously",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is well known, especially for something bad or difficult.",
+    "bn": "কুখ্যাতভাবে; সবার জানা মতে (খারাপ অর্থে)",
+    "ipa": "/noʊˈtɔːriəsli/",
+    "say": "noh-TOR-ee-us-lee",
+    "ex": {
+     "everyday": "Cats are notoriously hard to bathe.",
+     "professional": "Delivery dates in this industry are notoriously unreliable, so we always add two weeks.",
+     "speaking": "English spelling is notoriously difficult, and I still make mistakes with words like \"receive\".",
+     "writing": "Public opinion is notoriously difficult to measure, since people do not always say what they think."
+    },
+    "syn": [
+     "infamously"
+    ],
+    "ant": [],
+    "col": [
+     "notoriously difficult",
+     "notoriously unreliable",
+     "notoriously hard to do",
+     "notoriously slow",
+     "notoriously expensive",
+     "notoriously bad"
+    ],
+    "grammar": "Adverb, almost always before an adjective: notoriously difficult, notoriously slow. It means \"as everyone knows\", with the idea that the fact is a problem.",
+    "mistakes": "Do not use notoriously before a good quality. \"The hotel is notoriously comfortable\" is wrong; say \"famously comfortable\" or \"well known for its comfort\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "notorious + ly. \"Notoriously difficult\" means that everybody already knows how difficult it is.",
+    "formation": "notorious (adjective) + -ly → notoriously (adverb).",
+    "affixes": [
+     "-ous",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "notoriety",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The state of being famous for something bad.",
+    "bn": "কুখ্যাতি; দুর্নাম",
+    "ipa": "/ˌnoʊtəˈraɪəti/",
+    "say": "noh-tuh-RY-uh-tee",
+    "ex": {
+     "everyday": "The restaurant gained notoriety after a customer found a nail in his soup.",
+     "professional": "The firm achieved a certain notoriety for the way it treated its suppliers.",
+     "speaking": "I would hate to gain notoriety online for one silly comment.",
+     "writing": "Some offenders appear to seek notoriety, which is one reason why the media should report crime with care."
+    },
+    "syn": [
+     "infamy",
+     "bad reputation"
+    ],
+    "ant": [],
+    "col": [
+     "gain notoriety",
+     "achieve notoriety",
+     "bring somebody notoriety",
+     "public notoriety",
+     "notoriety for something",
+     "a certain notoriety"
+    ],
+    "grammar": "Uncountable noun. Patterns: gain or achieve notoriety; notoriety for something; notoriety as something (his notoriety as a gambler).",
+    "mistakes": "In careful English, notoriety is not a formal word for \"fame\" or \"popularity\". For good things say \"fame\" or \"a fine reputation\": \"She won fame for her charity work\", not \"She won notoriety for her charity work\". The stress moves: noTORious, but notoRIety.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "notoRIety rhymes with soCIety and vaRIety. Notoriety is the kind of fame that society does not approve of.",
+    "formation": "notorious (adjective) → notoriety (noun): the stem notori- + -ety (a state or quality).",
+    "affixes": [
+     "-ety"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "numb",
+  "base": "numb",
+  "lists": [
+   "ielts",
+   "healthcare"
+  ],
+  "topics": [
+   "healthcare",
+   "psychology"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Numb is the adjective: unable to feel, in the body or in the heart. Numb is also the verb: to take feeling away. Numbness is the noun: the state of having no feeling. Numbing is the adjective for something that takes feeling away, such as numbing cold or a numbing cream.",
+  "root": {
+   "form": "nome",
+   "origin": "Middle English, from the old verb nim (to take)",
+   "meaning": "taken, seized: a numb hand feels as if its feeling has been taken away"
+  },
+  "usage": {
+   "basic": "After the bad news she could not feel anything at all for several days.",
+   "improved": "After the bad news she felt numb for several days.",
+   "target": "numb",
+   "why": "\"Numb\" is the exact word for the empty state in which a person feels nothing, in the body or in the emotions. It is shorter and stronger than \"could not feel anything at all\".",
+   "avoid": "Do not use \"numb\" when a part of the body cannot move. Numb is about feeling, not movement: a leg that cannot move is paralyzed, not numb."
+  },
+  "related": [
+   {
+    "word": "paralyzed",
+    "note": "Unable to move. A numb arm cannot feel; a paralyzed arm cannot move."
+   },
+   {
+    "word": "tingling",
+    "note": "A feeling like many small pins in the skin. It often comes with numbness, or just after it."
+   },
+   {
+    "word": "anesthetic",
+    "note": "A drug that stops you feeling pain. A local anesthetic numbs one part of the body."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "number",
+    "note": "In number (1, 2, 3) the b is pronounced. In numb, numbness and numbing the b is silent."
+   }
+  ],
+  "members": [
+   {
+    "word": "numb",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Unable to feel anything in a part of your body, for example because of cold; also unable to feel any emotion after a shock.",
+    "bn": "অসাড়; অবশ; অনুভূতিহীন",
+    "ipa": "/nʌm/",
+    "say": "NUM",
+    "ex": {
+     "everyday": "My fingers were numb after ten minutes in the snow.",
+     "professional": "Your lip will stay numb for about two hours after the filling, so please avoid hot drinks.",
+     "speaking": "When I heard the news, I just felt numb, and I couldn't even cry.",
+     "writing": "People who see violent images every day may become numb to the suffering of others."
+    },
+    "syn": [
+     "unfeeling",
+     "frozen"
+    ],
+    "ant": [
+     "sensitive"
+    ],
+    "col": [
+     "go numb",
+     "feel numb",
+     "numb with cold",
+     "numb with shock",
+     "numb fingers",
+     "numb to something"
+    ],
+    "grammar": "Adjective, usually after a verb: My feet went numb; she felt numb. Patterns: numb with cold, shock or grief; numb to something (no longer affected by it). The b is silent.",
+    "mistakes": "Do not pronounce the b: numb is \"num\". Also, numb is about feeling, not movement: a numb leg cannot feel, but a paralyzed leg cannot move.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Numb, thumb, climb, lamb: in all of them the final b is silent. A thumb held in ice soon goes numb.",
+    "formation": "From Middle English nome (taken, seized), a form of the old verb nim (to take). The b was added to the spelling later and is not pronounced. It is the base word of this family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "numb",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make a part of the body, or a person's feelings, unable to feel.",
+    "bn": "অসাড় করা; অবশ করা; অনুভূতি ভোঁতা করে দেওয়া",
+    "ipa": "/nʌm/",
+    "say": "NUM",
+    "ex": {
+     "everyday": "The icy wind numbed my face within minutes.",
+     "professional": "The dentist numbs the gum with a gel before giving the injection.",
+     "speaking": "After the accident, I watched silly videos for hours just to numb my mind.",
+     "writing": "Some people turn to alcohol to numb emotional pain, which usually makes their problems worse."
+    },
+    "syn": [
+     "deaden",
+     "dull",
+     "freeze"
+    ],
+    "ant": [],
+    "col": [
+     "numb the pain",
+     "numb the area",
+     "numb the gum",
+     "numbed by cold",
+     "numb the senses",
+     "numb your feelings"
+    ],
+    "grammar": "Transitive verb: something numbs a part of the body or a feeling. Often passive: numbed by cold, numbed by grief. The b stays silent in every form: numbs, numbed, numbing.",
+    "mistakes": "The verb is simply numb; there is no verb \"numben\". Say \"The injection numbs the area\" or \"makes the area numb\", not \"makes the area numbness\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Ice numbs a toothache: it takes the feeling away for a while, just as the old meaning of the word (\"taken\") suggests.",
+    "formation": "numb (adjective) → numb (verb): the same word used as a verb, with no ending added.",
+    "affixes": [],
+    "forms": [
+     "numbs",
+     "numbed",
+     "numbing"
+    ]
+   },
+   {
+    "word": "numbness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The state of having no feeling in a part of the body, or no emotion after a shock.",
+    "bn": "অসাড়তা; অবশ ভাব; অনুভূতিহীনতা",
+    "ipa": "/ˈnʌmnəs/",
+    "say": "NUM-nus",
+    "ex": {
+     "everyday": "The numbness in my foot went away as soon as I stood up and walked around.",
+     "professional": "Patients should report any numbness or tingling in the hands to their doctor.",
+     "speaking": "After the exam results came out, I remember a strange numbness, as if it were all happening to someone else.",
+     "writing": "A sense of emotional numbness is often described by people in the first days after a serious loss."
+    },
+    "syn": [
+     "loss of feeling"
+    ],
+    "ant": [
+     "sensitivity"
+    ],
+    "col": [
+     "numbness in the fingers",
+     "numbness and tingling",
+     "a feeling of numbness",
+     "cause numbness",
+     "emotional numbness"
+    ],
+    "grammar": "Uncountable noun. Pattern: numbness in a part of the body (numbness in the left arm). For emotions: a sense of numbness, emotional numbness.",
+    "mistakes": "Use \"in\" for the part of the body: \"numbness in my toes\", not \"numbness on my toes\". The b is silent: NUM-nus.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "numb + ness = the state of being numb, like dark → darkness.",
+    "formation": "numb (adjective) + -ness → numbness (noun).",
+    "affixes": [
+     "-ness"
+    ],
+    "forms": []
+   },
+   {
+    "word": "numbing",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Making a part of the body unable to feel; also so cold, boring or shocking that you can hardly feel or think.",
+    "bn": "অসাড় করে দেয় এমন; অবশকারী",
+    "ipa": "/ˈnʌmɪŋ/",
+    "say": "NUM-ing",
+    "ex": {
+     "everyday": "We walked home through the numbing cold with our hands deep in our pockets.",
+     "professional": "The nurse put a numbing cream on the child's arm before the blood test.",
+     "speaking": "I left my last job because the numbing routine of copying figures all day was making me miserable.",
+     "writing": "The numbing effect of repeated bad news may explain why some audiences stop paying attention."
+    },
+    "syn": [
+     "deadening",
+     "freezing"
+    ],
+    "ant": [
+     "stimulating"
+    ],
+    "col": [
+     "numbing cold",
+     "a numbing cream",
+     "a numbing effect",
+     "a numbing routine",
+     "mind-numbing work",
+     "a numbing sense of loss"
+    ],
+    "grammar": "Adjective, almost always before a noun: numbing cold, a numbing cream. It is common in compounds: mind-numbing (extremely boring), bone-numbing cold. As a plain verb form it belongs to the verb numb: The cold was numbing my fingers.",
+    "mistakes": "Numbing describes the cause; numb describes the person or the body part. Say \"The cold was numbing and my hands were numb\", not \"My hands were numbing\" when you mean that they had no feeling.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "Like boring and bored: a numbing lecture leaves you numb. \"Mind-numbing\" is the usual word for something so dull that your brain seems to switch off.",
+    "formation": "numb (verb) + -ing → numbing (adjective).",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "obscure",
+  "base": "obscure",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "literature",
+   "culture",
+   "research"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Obscure as an adjective describes something that few people know about, or something that is not clear and is hard to understand. Obscure as a verb is the action: to hide something, or to make it hard to see or understand. Obscurity is the noun: the state of being unknown, or of being unclear.",
+  "root": {
+   "form": "obscurus",
+   "origin": "Latin",
+   "meaning": "dark, covered: not easy to see"
+  },
+  "usage": {
+   "basic": "My brother collects old films that almost nobody has heard of.",
+   "improved": "My brother collects obscure old films.",
+   "target": "obscure",
+   "why": "\"Obscure\" says in one word that very few people know about something. It is shorter and more exact than \"that almost nobody has heard of\".",
+   "avoid": "Do not use \"obscure\" for a place with little light. \"The room was obscure\" sounds wrong in modern English; say \"The room was dark\". Use \"obscure\" for things that are little known or hard to understand."
+  },
+  "related": [
+   {
+    "word": "vague",
+    "note": "Not clear because there are too few details. A vague answer gives little information; an obscure answer is hard to understand at all."
+   },
+   {
+    "word": "unknown",
+    "note": "Not known. An obscure writer is known to a few people; an unknown writer is known to nobody, or almost nobody."
+   },
+   {
+    "word": "conceal",
+    "note": "To hide something on purpose. Fog can obscure a road without any purpose, but a person conceals something deliberately."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "obscene",
+    "note": "Very rude or shocking, usually about sex. The first letters are the same, but the meaning is completely different."
+   }
+  ],
+  "members": [
+   {
+    "word": "obscure",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Not known by many people; or not clear and hard to understand.",
+    "bn": "অখ্যাত; অস্পষ্ট; দুর্বোধ্য",
+    "ipa": "/əbˈskjʊr/",
+    "say": "ub-SKYOOR",
+    "ex": {
+     "everyday": "We stayed in an obscure little village that was not even on the map.",
+     "professional": "The contract contains an obscure rule that almost no customer ever reads.",
+     "speaking": "I enjoy listening to obscure bands that my friends have never heard of.",
+     "writing": "Official forms are often written in obscure language that ordinary citizens struggle to understand."
+    },
+    "syn": [
+     "little-known",
+     "unknown",
+     "unclear"
+    ],
+    "ant": [
+     "famous",
+     "well-known",
+     "clear"
+    ],
+    "col": [
+     "an obscure village",
+     "an obscure reference",
+     "obscure language",
+     "for some obscure reason",
+     "relatively obscure",
+     "remain obscure"
+    ],
+    "grammar": "Adjective. Before a noun (an obscure poet) or after be, seem and remain (The reason remains obscure). The comparative is usually \"more obscure\".",
+    "mistakes": "Obscure does not mean \"unpopular\". An obscure singer is one that few people know; an unpopular singer is one that people know and do not like.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The Latin root means \"dark\". An obscure book sits in a dark corner of the library where almost nobody finds it.",
+    "formation": "From Latin obscurus (dark). In English the same form, obscure, is used as an adjective and as a verb.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "obscure",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To hide something, or to make it hard to see, hear or understand.",
+    "bn": "আড়াল করা; ঢেকে ফেলা; অস্পষ্ট করে তোলা",
+    "ipa": "/əbˈskjʊr/",
+    "say": "ub-SKYOOR",
+    "ex": {
+     "everyday": "Thick fog obscured the road, so we drove very slowly.",
+     "professional": "Too many charts can obscure the main message of a presentation.",
+     "speaking": "I think clever advertising often obscures the real cost of a product.",
+     "writing": "Average figures can obscure large differences between rich and poor areas."
+    },
+    "syn": [
+     "hide",
+     "conceal",
+     "cloud",
+     "blur"
+    ],
+    "ant": [
+     "reveal",
+     "clarify"
+    ],
+    "col": [
+     "obscure the view",
+     "obscure the fact that",
+     "obscure the truth",
+     "obscure the meaning",
+     "partly obscured",
+     "obscured by clouds"
+    ],
+    "grammar": "Transitive verb: obscure something. Often passive: \"The sign was obscured by trees.\" A common pattern in essays is \"obscure the fact that\" + clause.",
+    "mistakes": "The verb needs an object. Do not say \"The mountain obscured\"; say \"Clouds obscured the mountain\" or \"The mountain was obscured by clouds\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "When clouds obscure the moon, they cover it like a curtain. Anything that obscures the truth works like that curtain.",
+    "formation": "obscure (adjective) → obscure (verb), with no change in form. The verb means to make something obscure.",
+    "affixes": [],
+    "forms": [
+     "obscures",
+     "obscured",
+     "obscuring"
+    ]
+   },
+   {
+    "word": "obscurity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The state of being unknown to most people; or the quality of being unclear and hard to understand.",
+    "bn": "অপরিচিতি; লোকচক্ষুর আড়াল; অস্পষ্টতা",
+    "ipa": "/əbˈskjʊrəti/",
+    "say": "ub-SKYOOR-uh-tee",
+    "ex": {
+     "everyday": "The singer had one famous song and then disappeared into obscurity.",
+     "professional": "In ten years the small firm rose from obscurity to become a leader in its field.",
+     "speaking": "I would rather live in happy obscurity than be famous and have no private life.",
+     "writing": "Many writers who are admired today spent most of their lives in obscurity."
+    },
+    "syn": [
+     "anonymity",
+     "vagueness"
+    ],
+    "ant": [
+     "fame",
+     "clarity"
+    ],
+    "col": [
+     "fade into obscurity",
+     "rise from obscurity",
+     "live in obscurity",
+     "relative obscurity",
+     "sink into obscurity"
+    ],
+    "grammar": "Usually uncountable. Common with prepositions: in obscurity, into obscurity, from obscurity. The plural \"obscurities\" (unclear points in a text) is formal and rare.",
+    "mistakes": "Do not use obscurity for ordinary darkness. \"The obscurity of the night\" sounds old or poetic; say \"the darkness of the night\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "Fame is the bright stage; obscurity is the dark seats at the back, where nobody looks at you.",
+    "formation": "obscure (adjective) + -ity → obscurity (noun). The final -e is dropped.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": [
+     "obscurities"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,1354 @@
+[
+ {
+  "id": "part",
+  "base": "part",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "essential",
+   "everyday"
+  ],
+  "topics": [
+   "society",
+   "government",
+   "education"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A part is one piece of a whole. Partly means \"to some degree, not completely\", usually when giving reasons. Partial describes something that is not complete. Partially means \"not completely\", usually about a state or condition. Impartial has a meaning shift: it does not mean \"not partial = complete\" but \"not taking any side; fair\".",
+  "root": {
+   "form": "pars / partis",
+   "origin": "Latin",
+   "meaning": "a piece, a share, a side"
+  },
+  "usage": {
+   "basic": "A judge must not help one side more than the other.",
+   "improved": "A judge must remain impartial.",
+   "target": "impartial",
+   "why": "\"Impartial\" is the exact word for someone who treats both sides equally. It replaces a whole clause with one precise adjective.",
+   "avoid": "Do not use \"partial\" to mean \"a part of\" before a plural noun. \"Partial students came\" is wrong — say \"Some of the students came\". Partial describes one thing that is incomplete: a partial answer."
+  },
+  "related": [
+   {
+    "word": "section",
+    "note": "One of the parts that something is divided into, such as a section of a report."
+   },
+   {
+    "word": "portion",
+    "note": "A part or share of something larger, often of food or money."
+   },
+   {
+    "word": "neutral",
+    "note": "Not supporting any side. Close to impartial; neutral means staying out, impartial means judging fairly."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "participate",
+    "note": "To take part in an activity. It grew from the same root but is its own family (participation, participant)."
+   },
+   {
+    "word": "partner",
+    "note": "A person you do something with. A separate family (partnership)."
+   },
+   {
+    "word": "particular",
+    "note": "Specific, special. It starts with part- but belongs to another family (particularly)."
+   },
+   {
+    "word": "party",
+    "note": "A social event or a political group. Historically related, but learned as a separate word."
+   }
+  ],
+  "members": [
+   {
+    "word": "part",
+    "pos": "noun",
+    "role": "base",
+    "def": "One of the pieces or areas that together make a whole thing.",
+    "bn": "অংশ",
+    "ipa": "/pɑːrt/",
+    "say": "PART",
+    "ex": {
+     "everyday": "The best part of the movie was the ending.",
+     "professional": "Customer service is an important part of our business.",
+     "speaking": "I took part in a debate competition when I was at school.",
+     "writing": "Technology now plays a central part in almost every area of modern life."
+    },
+    "syn": [
+     "piece",
+     "section",
+     "portion"
+    ],
+    "ant": [
+     "whole"
+    ],
+    "col": [
+     "take part in",
+     "play a part in",
+     "part of",
+     "an important part",
+     "for the most part",
+     "in part"
+    ],
+    "grammar": "Countable or uncountable. Patterns: (a) part OF something; take part IN an activity; play a part IN something. Often no article: \"It is part of my job\". As a verb, part means to separate (formal).",
+    "mistakes": "Say \"take part in a competition\", not \"take part of\" or \"take a part in\". Say \"part of the problem\", not \"a part from the problem\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "A PART is a piece of the whole — like a slice of a cake.",
+    "formation": "From Latin pars, partis (a piece, a share).",
+    "affixes": [],
+    "forms": [
+     "parts"
+    ]
+   },
+   {
+    "word": "partly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "To some degree, but not completely; used especially for reasons.",
+    "bn": "আংশিকভাবে, কিছুটা",
+    "ipa": "/ˈpɑːrtli/",
+    "say": "PART-lee",
+    "ex": {
+     "everyday": "I was late partly because of the rain and partly because I overslept.",
+     "professional": "The delay was partly due to a shortage of staff.",
+     "speaking": "I chose this city partly because of its weather and partly for its food.",
+     "writing": "Rising obesity is partly the result of cheap, heavily advertised fast food."
+    },
+    "syn": [
+     "in part",
+     "to some extent",
+     "somewhat"
+    ],
+    "ant": [
+     "completely",
+     "entirely",
+     "wholly"
+    ],
+    "col": [
+     "partly because",
+     "partly due to",
+     "partly responsible",
+     "partly true",
+     "partly cloudy",
+     "partly to blame"
+    ],
+    "grammar": "Adverb. Most common before because, due to, as a result of, and before adjectives (partly responsible). Often repeated: partly ..., partly ...",
+    "mistakes": "Use partly (not partially) for reasons: \"partly because\", not \"partially because\". Do not confuse with \"apart\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "PARTLY loves \"because\": partly because of this, partly because of that.",
+    "formation": "part (noun) + -ly → partly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "partial",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Not complete; being only one part of something.",
+    "bn": "আংশিক",
+    "ipa": "/ˈpɑːrʃəl/",
+    "say": "PAR-shul",
+    "ex": {
+     "everyday": "The shop gave me a partial refund for the damaged chair.",
+     "professional": "We have made a partial payment and will send the rest next month.",
+     "speaking": "I only have a partial memory of my first day at school.",
+     "writing": "Higher taxes on sugar offer only a partial solution to the problem of obesity."
+    },
+    "syn": [
+     "incomplete",
+     "limited",
+     "part"
+    ],
+    "ant": [
+     "complete",
+     "full",
+     "total"
+    ],
+    "col": [
+     "partial solution",
+     "partial success",
+     "partial refund",
+     "partial payment",
+     "only partial",
+     "partial recovery"
+    ],
+    "grammar": "Adjective. Usually before a noun. Second, older meaning: be partial TO something = like it very much (I am partial to mangoes). A third meaning, \"unfair, favoring one side\", is now rare, but it explains impartial.",
+    "mistakes": "The t is pronounced \"sh\": PAR-shul, not \"par-tee-al\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A PARTIAL eclipse covers only part of the sun.",
+    "formation": "part (noun) + -ial (adjective ending) → partial.",
+    "affixes": [
+     "-ial"
+    ],
+    "forms": []
+   },
+   {
+    "word": "partially",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Not completely; to a limited degree.",
+    "bn": "আংশিকভাবে",
+    "ipa": "/ˈpɑːrʃəli/",
+    "say": "PAR-shuh-lee",
+    "ex": {
+     "everyday": "The road is partially blocked by a fallen tree.",
+     "professional": "The new system is only partially installed, so please keep using the old one.",
+     "speaking": "My grandfather is partially deaf, so I have to speak loudly to him.",
+     "writing": "The program was only partially successful because it failed to reach rural areas."
+    },
+    "syn": [
+     "partly",
+     "incompletely",
+     "to some degree"
+    ],
+    "ant": [
+     "fully",
+     "completely",
+     "totally"
+    ],
+    "col": [
+     "partially successful",
+     "partially blocked",
+     "partially sighted",
+     "only partially",
+     "partially complete",
+     "partially destroyed"
+    ],
+    "grammar": "Adverb. Used before adjectives and past participles that describe a state or condition: partially blind, partially finished.",
+    "mistakes": "Partly and partially often overlap, but use partially for physical states (partially sighted, partially destroyed) and partly for reasons (partly because).",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "PARTIALLY = \"not fully\" — a door that is partially open is half open.",
+    "formation": "partial (adjective) + -ly → partially (adverb).",
+    "affixes": [
+     "-ial",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "impartial",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not supporting one person or side more than another; fair.",
+    "bn": "নিরপেক্ষ, পক্ষপাতহীন",
+    "ipa": "/ɪmˈpɑːrʃəl/",
+    "say": "im-PAR-shul",
+    "ex": {
+     "everyday": "A referee has to be impartial, even when his own town is playing.",
+     "professional": "We asked an outside expert to give us impartial advice.",
+     "speaking": "When my two friends argue, I try to stay impartial and listen to both of them.",
+     "writing": "A free society depends on impartial judges and an independent press."
+    },
+    "syn": [
+     "fair",
+     "unbiased",
+     "neutral"
+    ],
+    "ant": [
+     "biased",
+     "partial",
+     "prejudiced"
+    ],
+    "col": [
+     "impartial advice",
+     "impartial judge",
+     "remain impartial",
+     "impartial observer",
+     "fair and impartial",
+     "impartial investigation"
+    ],
+    "grammar": "Adjective. Before a noun or after be / remain / stay. The adverb is impartially and the noun is impartiality.",
+    "mistakes": "Impartial does not mean \"not partial = whole\". It is the opposite of an older meaning of partial: \"taking one side\". So impartial = fair.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "IM-PART-ial: \"I'M not on any PART (side)\" — I am fair to both.",
+    "formation": "im- (not) + partial (in its old sense \"favoring one side\") → impartial. in- becomes im- before p.",
+    "affixes": [
+     "im-",
+     "-ial"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "period",
+  "base": "period",
+  "lists": [
+   "oxford3000",
+   "awl",
+   "ielts",
+   "essential",
+   "science"
+  ],
+  "topics": [
+   "education",
+   "economy",
+   "science",
+   "culture"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A period is a length of time. Periodic describes something that happens again and again at regular times. Periodically describes how it happens: from time to time, at regular intervals. A periodical is a magazine or journal that comes out at regular times.",
+  "root": {
+   "form": "peri- + hodos",
+   "origin": "Greek (periodos)",
+   "meaning": "a going around, a cycle"
+  },
+  "usage": {
+   "basic": "You should check your smoke alarm again and again after some time.",
+   "improved": "You should check your smoke alarm periodically.",
+   "target": "periodically",
+   "why": "\"Periodically\" means \"at regular intervals\" in one word. It sounds exact and professional, while \"again and again after some time\" is clumsy.",
+   "avoid": "Do not use \"period\" for a point in time. \"At that period I was in the kitchen\" is wrong — say \"At that moment\". A period always has length: \"during that period\"."
+  },
+  "related": [
+   {
+    "word": "era",
+    "note": "A long period of history with a special character: the digital era."
+   },
+   {
+    "word": "phase",
+    "note": "One stage in a process of change or development."
+   },
+   {
+    "word": "regular",
+    "note": "Happening at the same time each day, week or month. Periodic checks are regular but not very frequent."
+   },
+   {
+    "word": "duration",
+    "note": "The length of time that something lasts."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "perimeter",
+    "note": "The outside edge of an area. It shares the Greek prefix peri- (around) but is not about time."
+   },
+   {
+    "word": "pyramid",
+    "note": "A shape or building with triangle sides. Only the sound is a little similar."
+   }
+  ],
+  "members": [
+   {
+    "word": "period",
+    "pos": "noun",
+    "role": "base",
+    "def": "A length of time.",
+    "bn": "সময়কাল, পর্ব",
+    "ipa": "/ˈpɪriəd/",
+    "say": "PEER-ee-ud",
+    "ex": {
+     "everyday": "The shop is closed for a short period during lunch.",
+     "professional": "New employees have a trial period of three months.",
+     "speaking": "That was a difficult period in my life, but I learned a lot from it.",
+     "writing": "Over the period from 2000 to 2020, the number of internet users rose sharply."
+    },
+    "syn": [
+     "time",
+     "stage",
+     "phase"
+    ],
+    "ant": [],
+    "col": [
+     "a period of time",
+     "over a period of",
+     "trial period",
+     "for a short period",
+     "during this period",
+     "a long period"
+    ],
+    "grammar": "Countable noun. Patterns: a period OF + time / noun (a period of change); over / during / for a period. In American English, period is also the dot at the end of a sentence (British: full stop).",
+    "mistakes": "Say \"over a period of ten years\", not \"in a period of ten years time\". Use \"during\" or \"over\" with period, not \"at\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "A school day is cut into PERIODS — each one is a block of time.",
+    "formation": "From Greek periodos: peri- (around) + hodos (way) → a cycle of time.",
+    "affixes": [],
+    "forms": [
+     "periods"
+    ]
+   },
+   {
+    "word": "periodic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Happening again and again, usually at regular times.",
+    "bn": "পর্যায়ক্রমিক, নির্দিষ্ট সময় পরপর ঘটে এমন",
+    "ipa": "/ˌpɪriˈɑːdɪk/",
+    "say": "peer-ee-OD-ik",
+    "ex": {
+     "everyday": "The car needs periodic checks to stay safe on the road.",
+     "professional": "Managers hold periodic reviews of each employee's progress.",
+     "speaking": "I get periodic headaches when I spend too long at the computer.",
+     "writing": "Periodic droughts make farming extremely difficult in the region."
+    },
+    "syn": [
+     "regular",
+     "recurring",
+     "occasional"
+    ],
+    "ant": [
+     "constant",
+     "continuous"
+    ],
+    "col": [
+     "periodic review",
+     "periodic checks",
+     "periodic table",
+     "periodic updates",
+     "periodic inspection"
+    ],
+    "grammar": "Adjective, almost always before a noun. In science: the periodic table (the chart of chemical elements).",
+    "mistakes": "Periodic means \"repeated from time to time\". It does not mean \"of a period in history\" — for that, say \"historical\" or use \"period\" as in \"period drama\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The PERIODIC table: elements with similar behavior come back again at regular steps.",
+    "formation": "period (noun) + -ic (adjective ending) → periodic. Stress moves to -OD-.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "periodically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "From time to time; at regular intervals.",
+    "bn": "নির্দিষ্ট সময় পরপর, মাঝে মাঝে",
+    "ipa": "/ˌpɪriˈɑːdɪkli/",
+    "say": "peer-ee-OD-ik-lee",
+    "ex": {
+     "everyday": "I periodically clean out my wardrobe and give old clothes away.",
+     "professional": "Passwords should be changed periodically for security reasons.",
+     "speaking": "I periodically call my old school friends to keep in touch.",
+     "writing": "Safety standards must be reviewed periodically to reflect new research."
+    },
+    "syn": [
+     "regularly",
+     "from time to time",
+     "occasionally"
+    ],
+    "ant": [
+     "constantly",
+     "never"
+    ],
+    "col": [
+     "review periodically",
+     "check periodically",
+     "update periodically",
+     "periodically throughout"
+    ],
+    "grammar": "Adverb of frequency. Before the main verb or at the end of the clause: periodically check / check periodically.",
+    "mistakes": "Spelling: periodic + ally = periodically, not \"periodicly\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "PERIODICALLY = once every period. Check it, wait a period, check it again.",
+    "formation": "periodic (adjective) + -ally → periodically. Adjectives in -ic take -ally.",
+    "affixes": [
+     "-ic",
+     "-ally"
+    ],
+    "forms": []
+   },
+   {
+    "word": "periodical",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A magazine or journal that is published at regular times, for example every month.",
+    "bn": "সাময়িকী",
+    "ipa": "/ˌpɪriˈɑːdɪkəl/",
+    "say": "peer-ee-OD-ih-kul",
+    "ex": {
+     "everyday": "The library keeps periodicals on the second floor, next to the newspapers.",
+     "professional": "Her research was published in a respected medical periodical.",
+     "speaking": "At university I often read periodicals in the library to prepare my assignments.",
+     "writing": "Academic periodicals remain a key source of reliable information for researchers."
+    },
+    "syn": [
+     "journal",
+     "magazine",
+     "publication"
+    ],
+    "ant": [],
+    "col": [
+     "academic periodical",
+     "monthly periodical",
+     "periodicals section",
+     "scientific periodical",
+     "publish in a periodical"
+    ],
+    "grammar": "Countable noun. A formal word, used mostly in libraries and academic contexts.",
+    "mistakes": "In daily talk say \"magazine\" or \"journal\". \"I bought a periodical at the station\" sounds too formal.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "A PERIODICAL comes out once every period: weekly, monthly, yearly.",
+    "formation": "periodic + -al → periodical. First an adjective, now mainly a noun.",
+    "affixes": [
+     "-ic",
+     "-al"
+    ],
+    "forms": [
+     "periodicals"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "person",
+  "base": "person",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "essential",
+   "everyday"
+  ],
+  "topics": [
+   "society",
+   "culture",
+   "employment",
+   "technology"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A person is one human being. Personal describes what belongs to or concerns one person. Personally means \"myself\" or \"in my own opinion\". Personality is the character that makes one person different from another. To personalize is to change something so that it fits one person. Impersonal describes something cold, with no human warmth or individual attention.",
+  "root": {
+   "form": "persona",
+   "origin": "Latin",
+   "meaning": "a mask worn by an actor; a character"
+  },
+  "usage": {
+   "basic": "Big hospitals often feel cold, and nobody treats you like a real human being.",
+   "improved": "Big hospitals often feel impersonal.",
+   "target": "impersonal",
+   "why": "\"Impersonal\" names the exact problem: a lack of human warmth and individual attention. One adjective replaces a long, emotional clause.",
+   "avoid": "Do not write \"Personally, I think that in my opinion ...\". That says the same thing three times. Use only one: \"Personally, I think ...\" or \"In my opinion, ...\"."
+  },
+  "related": [
+   {
+    "word": "individual",
+    "note": "One person, seen as separate from a group. More formal than person."
+   },
+   {
+    "word": "private",
+    "note": "Only for one person or group, not for the public. Personal = about you; private = not to be shared."
+   },
+   {
+    "word": "character",
+    "note": "The moral qualities of a person (honest, brave). Personality is more about how you behave with others (shy, cheerful)."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "personnel",
+    "note": "All the people who work for an organization (per-suh-NEL). It is a noun about staff, not an adjective. \"Personal problems\" but \"military personnel\"."
+   },
+   {
+    "word": "parson",
+    "note": "An old word for a priest. It grew from the same Latin word (persona), but today it is a separate word with its own meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "person",
+    "pos": "noun",
+    "role": "base",
+    "def": "One human being.",
+    "bn": "ব্যক্তি, মানুষ",
+    "ipa": "/ˈpɜːrsən/",
+    "say": "PUR-sun",
+    "ex": {
+     "everyday": "She is the kindest person I know.",
+     "professional": "Please speak to the person in charge of orders.",
+     "speaking": "I am a morning person, so I do my best work before noon.",
+     "writing": "Every person has the right to basic education, regardless of income."
+    },
+    "syn": [
+     "individual",
+     "human being",
+     "someone"
+    ],
+    "ant": [],
+    "col": [
+     "in person",
+     "the right person",
+     "a morning person",
+     "per person",
+     "the person in charge",
+     "an elderly person"
+    ],
+    "grammar": "Countable noun. The normal plural is people. \"Persons\" is used only in legal or official language. Fixed phrase: in person = physically present, not by phone or online.",
+    "mistakes": "Say \"three people\", not \"three persons\" in normal English. Say \"I met him in person\", not \"by person\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "One PERSON, two PEOPLE — the plural is a completely different word.",
+    "formation": "From Latin persona (an actor's mask, then a character, then a human being).",
+    "affixes": [],
+    "forms": [
+     "people",
+     "persons"
+    ]
+   },
+   {
+    "word": "personal",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Belonging to or about one particular person; private.",
+    "bn": "ব্যক্তিগত",
+    "ipa": "/ˈpɜːrsənəl/",
+    "say": "PUR-suh-nul",
+    "ex": {
+     "everyday": "Please do not read my diary — it is personal.",
+     "professional": "Never share your personal information with unknown callers.",
+     "speaking": "From my personal experience, living alone teaches you to be responsible.",
+     "writing": "Companies should not collect personal data without the clear consent of users."
+    },
+    "syn": [
+     "private",
+     "individual",
+     "own"
+    ],
+    "ant": [
+     "public",
+     "impersonal",
+     "general"
+    ],
+    "col": [
+     "personal information",
+     "personal experience",
+     "personal life",
+     "personal data",
+     "personal opinion",
+     "personal development"
+    ],
+    "grammar": "Adjective. Usually before a noun. \"Get personal\" = start to criticize someone's private life or character.",
+    "mistakes": "Do not confuse personal (adjective: personal reasons) with personnel (noun: staff). They are spelled and stressed differently.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "PERSONAL = of one PERSON: your personal bag, your personal view.",
+    "formation": "person (noun) + -al (adjective ending) → personal.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "personally",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In your own opinion; or done by you yourself, not by someone else.",
+    "bn": "ব্যক্তিগতভাবে; নিজে",
+    "ipa": "/ˈpɜːrsənəli/",
+    "say": "PUR-suh-nuh-lee",
+    "ex": {
+     "everyday": "Personally, I prefer tea to coffee.",
+     "professional": "The director personally thanked every member of the team.",
+     "speaking": "Personally, I think people spend too much time on their phones.",
+     "writing": "Leaders should be held personally responsible for the decisions they make."
+    },
+    "syn": [
+     "in my opinion",
+     "myself",
+     "individually"
+    ],
+    "ant": [],
+    "col": [
+     "personally responsible",
+     "personally, I think",
+     "take it personally",
+     "know someone personally",
+     "personally involved"
+    ],
+    "grammar": "Adverb. At the start with a comma to give an opinion (Personally, I ...). Before a verb or adjective to mean \"by that person himself / herself\". \"Take something personally\" = feel hurt by it.",
+    "mistakes": "In IELTS Writing, do not overuse \"Personally,\". Use it once; then use \"I believe\" or \"in my view\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "\"Don't take it PERSONALLY\" = it is not about you as a person.",
+    "formation": "personal (adjective) + -ly → personally (adverb).",
+    "affixes": [
+     "-al",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "personality",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The qualities of a person's character that make them different from other people.",
+    "bn": "ব্যক্তিত্ব",
+    "ipa": "/ˌpɜːrsəˈnæləti/",
+    "say": "pur-suh-NAL-uh-tee",
+    "ex": {
+     "everyday": "My sister and I look alike, but our personalities are very different.",
+     "professional": "We are looking for someone with a friendly and confident personality.",
+     "speaking": "My best friend has a very outgoing personality and makes friends easily.",
+     "writing": "A child's personality is shaped by both family life and school experience."
+    },
+    "syn": [
+     "character",
+     "nature",
+     "temperament"
+    ],
+    "ant": [],
+    "col": [
+     "strong personality",
+     "outgoing personality",
+     "personality traits",
+     "a TV personality",
+     "personality type",
+     "shape someone's personality"
+    ],
+    "grammar": "Countable or uncountable. Use have + a + adjective + personality. A second meaning: a famous person (a sports personality).",
+    "mistakes": "Do not say \"He is a good personality\". Say \"He has a good personality\". Do not confuse with \"personnel\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "PERSONALity = everything that makes you personally YOU.",
+    "formation": "personal (adjective) + -ity (noun ending) → personality. Stress moves to -NAL-.",
+    "affixes": [
+     "-al",
+     "-ity"
+    ],
+    "forms": [
+     "personalities"
+    ]
+   },
+   {
+    "word": "personalize",
+    "alt": [
+     "personalise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To design or change something so that it suits one particular person.",
+    "bn": "নিজের মতো করে সাজানো, ব্যক্তির উপযোগী করা",
+    "ipa": "/ˈpɜːrsənəlaɪz/",
+    "say": "PUR-suh-nuh-lyze",
+    "ex": {
+     "everyday": "You can personalize the mug with your own name and photo.",
+     "professional": "Our app personalizes recommendations based on each customer's past orders.",
+     "speaking": "I like to personalize my phone with pictures of my family.",
+     "writing": "Digital tools allow teachers to personalize lessons for students of different abilities."
+    },
+    "syn": [
+     "customize",
+     "tailor",
+     "adapt"
+    ],
+    "ant": [
+     "standardize"
+    ],
+    "col": [
+     "personalize a gift",
+     "personalize learning",
+     "personalize your settings",
+     "personalized service",
+     "personalized medicine"
+    ],
+    "grammar": "Transitive verb: personalize something (FOR someone / WITH something). The adjective personalized is very common: personalized learning, a personalized gift.",
+    "mistakes": "Do not say \"personalize to me\". Say \"personalize it for me\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "PERSONALize = make it personal. Online shops do it when they show \"Recommended for you\".",
+    "formation": "personal (adjective) + -ize (make) → personalize. British spelling: personalise.",
+    "affixes": [
+     "-al",
+     "-ize"
+    ],
+    "forms": [
+     "personalizes",
+     "personalized",
+     "personalizing"
+    ]
+   },
+   {
+    "word": "impersonal",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Without friendly human feeling; not treating people as individuals.",
+    "bn": "নৈর্ব্যক্তিক, আন্তরিকতাহীন",
+    "ipa": "/ɪmˈpɜːrsənəl/",
+    "say": "im-PUR-suh-nul",
+    "ex": {
+     "everyday": "I do not like big chain hotels because they feel impersonal.",
+     "professional": "An automatic reply can seem impersonal, so add the customer's name.",
+     "speaking": "Shopping online is convenient, but I find it a bit impersonal.",
+     "writing": "Life in very large cities is often described as lonely and impersonal."
+    },
+    "syn": [
+     "cold",
+     "formal",
+     "detached"
+    ],
+    "ant": [
+     "personal",
+     "friendly",
+     "warm"
+    ],
+    "col": [
+     "cold and impersonal",
+     "feel impersonal",
+     "impersonal service",
+     "impersonal style",
+     "impersonal tone",
+     "large and impersonal"
+    ],
+    "grammar": "Adjective. In grammar, an impersonal structure has no real person as subject: \"It is believed that ...\" — very useful in academic writing.",
+    "mistakes": "Impersonal does not mean \"not private\". For that, say \"public\". Impersonal means lacking warmth or individual attention.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "IM-PERSONAL = no person in it — like a letter that begins \"Dear Customer\".",
+    "formation": "im- (not) + personal → impersonal. in- becomes im- before p.",
+    "affixes": [
+     "im-",
+     "-al"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "power",
+  "base": "power",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "essential",
+   "leadership",
+   "business"
+  ],
+  "topics": [
+   "government",
+   "society",
+   "environment",
+   "economy"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Power is the ability to control people and events, or energy such as electricity. Powerful describes someone or something with a lot of power. Powerfully describes how something is done: with great force or effect. Powerless describes someone who cannot change a situation. To empower is to give people the power or confidence to control their own lives. Empowerment is the process or result of doing that.",
+  "root": {
+   "form": "posse / potere",
+   "origin": "Latin, through Old French poeir",
+   "meaning": "to be able"
+  },
+  "usage": {
+   "basic": "Education gives women the strength and confidence to make their own decisions.",
+   "improved": "Education empowers women to make their own decisions.",
+   "target": "empowers",
+   "why": "\"Empowers\" combines \"gives strength and confidence\" into one verb. It is a high-value word for essays about education, gender and development.",
+   "avoid": "Do not use \"powerful\" for physical strength in people's bodies in everyday talk. \"My brother is very powerful\" sounds like he is a politician. Say \"My brother is very strong\"."
+  },
+  "related": [
+   {
+    "word": "strength",
+    "note": "Physical force, or a good quality. People have strength in their bodies; leaders and engines have power."
+   },
+   {
+    "word": "authority",
+    "note": "The official right to give orders and make decisions."
+   },
+   {
+    "word": "influence",
+    "note": "The ability to affect what people think or do, without forcing them."
+   },
+   {
+    "word": "energy",
+    "note": "The ability to do work; also what power stations produce."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "powder",
+    "note": "A dry substance of very small grains, like flour. It has one extra letter, d: powDer vs power."
+   },
+   {
+    "word": "tower",
+    "note": "A tall, narrow building. It only rhymes with power."
+   }
+  ],
+  "members": [
+   {
+    "word": "power",
+    "pos": "noun",
+    "role": "base",
+    "def": "The ability to control people or things; also energy, especially electricity.",
+    "bn": "ক্ষমতা; শক্তি",
+    "ipa": "/ˈpaʊər/",
+    "say": "POW-er",
+    "ex": {
+     "everyday": "The power went out during the storm, so we lit some candles.",
+     "professional": "The board has the power to reject the proposal.",
+     "speaking": "I believe teachers have the power to change a child's future.",
+     "writing": "Solar power offers a clean alternative to energy produced from coal."
+    },
+    "syn": [
+     "control",
+     "authority",
+     "energy"
+    ],
+    "ant": [
+     "weakness",
+     "powerlessness"
+    ],
+    "col": [
+     "come to power",
+     "in power",
+     "solar power",
+     "the power to do",
+     "purchasing power",
+     "power station",
+     "political power"
+    ],
+    "grammar": "Mostly uncountable. Patterns: the power TO + verb; power OVER someone; be IN power; come TO power. Countable for a strong country (a world power) or a legal right (police powers). As a verb: be powered BY something.",
+    "mistakes": "Say \"the power to change\", not \"the power of changing\". For electricity, say \"a power cut\" or \"the power went out\", not \"the current went\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Knowledge is POWER — a famous saying, and a good essay idea.",
+    "formation": "From Old French poeir (to be able), from Latin posse.",
+    "affixes": [],
+    "forms": [
+     "powers"
+    ]
+   },
+   {
+    "word": "powerful",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having a lot of power, strength or effect.",
+    "bn": "শক্তিশালী, ক্ষমতাশালী",
+    "ipa": "/ˈpaʊərfəl/",
+    "say": "POW-er-ful",
+    "ex": {
+     "everyday": "This vacuum cleaner is small, but it is very powerful.",
+     "professional": "Social media is a powerful tool for reaching new customers.",
+     "speaking": "The film had a powerful message about family that I still remember.",
+     "writing": "Advertising has a powerful influence on the choices that children make."
+    },
+    "syn": [
+     "strong",
+     "influential",
+     "mighty"
+    ],
+    "ant": [
+     "powerless",
+     "weak"
+    ],
+    "col": [
+     "powerful tool",
+     "powerful influence",
+     "powerful message",
+     "powerful country",
+     "extremely powerful",
+     "powerful engine"
+    ],
+    "grammar": "Adjective. Before a noun or after be. Comparative: more powerful. \"The powerful\" = powerful people as a group.",
+    "mistakes": "Spelling: powerful has one l. Only the adverb has two: powerfully.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "power + ful = full of power.",
+    "formation": "power (noun) + -ful (full of) → powerful.",
+    "affixes": [
+     "-ful"
+    ],
+    "forms": []
+   },
+   {
+    "word": "powerfully",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "With great force, strength or effect.",
+    "bn": "জোরালোভাবে, শক্তিশালীভাবে",
+    "ipa": "/ˈpaʊərfəli/",
+    "say": "POW-er-fuh-lee",
+    "ex": {
+     "everyday": "He is a powerfully built man who used to play rugby.",
+     "professional": "The data argues powerfully for a change in our pricing.",
+     "speaking": "The speaker talked so powerfully that the whole room went silent.",
+     "writing": "The documentary shows powerfully how poverty limits children's opportunities."
+    },
+    "syn": [
+     "strongly",
+     "forcefully",
+     "effectively"
+    ],
+    "ant": [
+     "weakly"
+    ],
+    "col": [
+     "powerfully built",
+     "speak powerfully",
+     "argue powerfully",
+     "powerfully influence",
+     "powerfully affect"
+    ],
+    "grammar": "Adverb of manner. After the verb (speak powerfully) or before a past participle / adjective (powerfully built).",
+    "mistakes": "Spelling: powerful + ly = powerfully, with double l.",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "powerful + ly — the two l's meet in the middle: powerfuLLy.",
+    "formation": "powerful (adjective) + -ly → powerfully (adverb).",
+    "affixes": [
+     "-ful",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "powerless",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Without the power or ability to control or change something.",
+    "bn": "ক্ষমতাহীন, অসহায়",
+    "ipa": "/ˈpaʊərləs/",
+    "say": "POW-er-lus",
+    "ex": {
+     "everyday": "I felt powerless as I watched the rain flood our street.",
+     "professional": "Without the client's approval, we are powerless to change the deadline.",
+     "speaking": "I felt completely powerless when my flight was canceled at midnight.",
+     "writing": "Ordinary citizens often feel powerless to influence government decisions."
+    },
+    "syn": [
+     "helpless",
+     "weak",
+     "unable"
+    ],
+    "ant": [
+     "powerful",
+     "strong"
+    ],
+    "col": [
+     "feel powerless",
+     "powerless to stop",
+     "powerless against",
+     "completely powerless",
+     "leave someone powerless"
+    ],
+    "grammar": "Adjective. Patterns: powerless TO + verb; powerless AGAINST something. Often after feel.",
+    "mistakes": "Say \"powerless to help\", not \"powerless for helping\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "power + less = without power — you can only watch.",
+    "formation": "power (noun) + -less (without) → powerless.",
+    "affixes": [
+     "-less"
+    ],
+    "forms": []
+   },
+   {
+    "word": "empower",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To give someone the power, right or confidence to do something.",
+    "bn": "ক্ষমতায়ন করা, ক্ষমতা দেওয়া",
+    "ipa": "/ɪmˈpaʊər/",
+    "say": "im-POW-er",
+    "ex": {
+     "everyday": "Learning to drive empowered my mother to go wherever she wanted.",
+     "professional": "Good managers empower their teams to solve problems on their own.",
+     "speaking": "I think the internet empowers ordinary people to share their ideas.",
+     "writing": "Education empowers girls to take control of their own futures."
+    },
+    "syn": [
+     "enable",
+     "authorize",
+     "strengthen"
+    ],
+    "ant": [
+     "disempower",
+     "restrict"
+    ],
+    "col": [
+     "empower women",
+     "empower people to",
+     "empower employees",
+     "empower communities",
+     "feel empowered"
+    ],
+    "grammar": "Transitive: empower someone; empower someone TO + verb. Passive adjective use is common: feel empowered.",
+    "mistakes": "Do not say \"empower to women\". Say \"empower women\". Do not confuse with \"overpower\" (defeat by greater strength).",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "em- means \"put into\": EMPOWER = put power into someone's hands.",
+    "formation": "em- (put into) + power → empower. en- becomes em- before p.",
+    "affixes": [
+     "em-"
+    ],
+    "forms": [
+     "empowers",
+     "empowered",
+     "empowering"
+    ]
+   },
+   {
+    "word": "empowerment",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The process of giving people more control over their own lives.",
+    "bn": "ক্ষমতায়ন",
+    "ipa": "/ɪmˈpaʊərmənt/",
+    "say": "im-POW-er-munt",
+    "ex": {
+     "everyday": "The club's main goal is the empowerment of young girls through sport.",
+     "professional": "Employee empowerment has improved both morale and productivity.",
+     "speaking": "Women's empowerment is a topic that people discuss a lot in my country.",
+     "writing": "Economic empowerment of women is essential for reducing poverty in developing nations."
+    },
+    "syn": [
+     "enabling",
+     "emancipation"
+    ],
+    "ant": [
+     "oppression"
+    ],
+    "col": [
+     "women's empowerment",
+     "economic empowerment",
+     "employee empowerment",
+     "the empowerment of",
+     "a sense of empowerment"
+    ],
+    "grammar": "Uncountable noun. Pattern: the empowerment OF a group. Often after a describing word: economic, political, female empowerment.",
+    "mistakes": "No plural: not \"empowerments\". Say \"women's empowerment\", not \"women empowering\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "WOMEN'S EMPOWERMENT — the phrase you will see most often with this word.",
+    "formation": "empower (verb) + -ment (noun ending) → empowerment.",
+    "affixes": [
+     "em-",
+     "-ment"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "purpose",
+  "base": "purpose",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "essential",
+   "business"
+  ],
+  "topics": [
+   "education",
+   "employment",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A purpose is the reason for doing something or the reason something exists. Purposeful describes a person or action with a clear aim and strong will. Purposefully describes acting in that determined way. Purposely means \"deliberately, not by accident\" — the same as \"on purpose\".",
+  "root": {
+   "form": "pro- + ponere",
+   "origin": "Latin (proponere), through Old French purpos",
+   "meaning": "to put forward, to intend"
+  },
+  "usage": {
+   "basic": "The reason we are having this meeting is to choose a new team leader.",
+   "improved": "The purpose of this meeting is to choose a new team leader.",
+   "target": "purpose",
+   "why": "\"Purpose\" means the intended result, which is exactly what you want to say. \"The purpose of ... is to ...\" is a clean, professional sentence frame.",
+   "avoid": "Do not mix up purposely and purposefully. \"He purposefully broke the glass\" suggests great determination; if you only mean \"not by accident\", say \"He purposely broke the glass\" or \"He broke it on purpose\"."
+  },
+  "related": [
+   {
+    "word": "aim",
+    "note": "What you hope to achieve. The purpose is the reason; the aim is the target."
+   },
+   {
+    "word": "intention",
+    "note": "A plan in your mind to do something."
+   },
+   {
+    "word": "deliberately",
+    "note": "On purpose, in a planned way. A more common synonym of purposely."
+   },
+   {
+    "word": "reason",
+    "note": "Why something happens. A purpose looks forward to a result; a reason can also look back at a cause."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "propose",
+    "note": "To suggest a plan, or to ask someone to marry you. Same Latin origin, but a different family (proposal)."
+   },
+   {
+    "word": "suppose",
+    "note": "To think that something is probably true. Only the ending is similar."
+   }
+  ],
+  "members": [
+   {
+    "word": "purpose",
+    "pos": "noun",
+    "role": "base",
+    "def": "The reason why something is done or why something exists.",
+    "bn": "উদ্দেশ্য",
+    "ipa": "/ˈpɜːrpəs/",
+    "say": "PUR-pus",
+    "ex": {
+     "everyday": "I did not break the cup on purpose — it slipped out of my hand.",
+     "professional": "The purpose of this email is to confirm our meeting on Monday.",
+     "speaking": "Volunteering gives me a real sense of purpose.",
+     "writing": "The main purpose of prison should be to reform offenders, not simply to punish them."
+    },
+    "syn": [
+     "aim",
+     "reason",
+     "intention"
+    ],
+    "ant": [],
+    "col": [
+     "the purpose of",
+     "on purpose",
+     "a sense of purpose",
+     "serve a purpose",
+     "for the purpose of",
+     "the main purpose"
+    ],
+    "grammar": "Countable or uncountable. Patterns: the purpose OF something is TO + verb; FOR the purpose of + -ing; on purpose = deliberately; a sense of purpose = a feeling that your life has meaning.",
+    "mistakes": "Say \"on purpose\", not \"in purpose\" or \"by purpose\". Say \"the purpose of the visit\", not \"the purpose for the visit\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Every tool has a PURPOSE: a knife is for cutting, a pen is for writing.",
+    "formation": "From Old French purpos, from Latin proponere (to put forward).",
+    "affixes": [],
+    "forms": [
+     "purposes"
+    ]
+   },
+   {
+    "word": "purposeful",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having a clear aim and showing that you are determined to reach it.",
+    "bn": "উদ্দেশ্যপূর্ণ, লক্ষ্যনিষ্ঠ",
+    "ipa": "/ˈpɜːrpəsfəl/",
+    "say": "PUR-pus-ful",
+    "ex": {
+     "everyday": "She walked into the room with a purposeful look on her face.",
+     "professional": "Every meeting should be short, purposeful and well prepared.",
+     "speaking": "Since I set clear goals, my days have felt much more purposeful.",
+     "writing": "Children learn best through purposeful activities rather than simple repetition."
+    },
+    "syn": [
+     "determined",
+     "focused",
+     "resolute"
+    ],
+    "ant": [
+     "aimless",
+     "purposeless"
+    ],
+    "col": [
+     "purposeful activity",
+     "purposeful life",
+     "purposeful manner",
+     "purposeful work",
+     "calm and purposeful"
+    ],
+    "grammar": "Adjective. Before a noun or after be / feel / seem.",
+    "mistakes": "Purposeful does not mean \"deliberate\". A purposeful walk is a determined walk, not a walk done on purpose.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "purpose + ful = full of purpose: you know where you are going.",
+    "formation": "purpose (noun) + -ful (full of) → purposeful. Keep the e.",
+    "affixes": [
+     "-ful"
+    ],
+    "forms": []
+   },
+   {
+    "word": "purposefully",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a determined way that shows a clear aim.",
+    "bn": "দৃঢ় সংকল্প নিয়ে, লক্ষ্য স্থির রেখে",
+    "ipa": "/ˈpɜːrpəsfəli/",
+    "say": "PUR-pus-fuh-lee",
+    "ex": {
+     "everyday": "He walked purposefully toward the manager's office.",
+     "professional": "The team worked purposefully to finish the project before the deadline.",
+     "speaking": "Now I try to use my free time more purposefully instead of just watching videos.",
+     "writing": "Public money must be spent purposefully, with clear and measurable targets."
+    },
+    "syn": [
+     "determinedly",
+     "resolutely",
+     "with determination"
+    ],
+    "ant": [
+     "aimlessly"
+    ],
+    "col": [
+     "walk purposefully",
+     "stride purposefully",
+     "work purposefully",
+     "move purposefully",
+     "act purposefully"
+    ],
+    "grammar": "Adverb of manner. Usually after a verb of movement or work.",
+    "mistakes": "Purposefully = with determination. Purposely = not by accident. \"She purposely left early\" (she planned it); \"She walked purposefully\" (with strong steps and a clear aim).",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "purposeFULly is FULL of determination; purposely is simply \"on purpose\".",
+    "formation": "purposeful (adjective) + -ly → purposefully (adverb).",
+    "affixes": [
+     "-ful",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "purposely",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Deliberately; not by accident.",
+    "bn": "ইচ্ছাকৃতভাবে, ইচ্ছা করে",
+    "ipa": "/ˈpɜːrpəsli/",
+    "say": "PUR-pus-lee",
+    "ex": {
+     "everyday": "I purposely left my phone at home so that I could relax.",
+     "professional": "The instructions were purposely kept short and simple.",
+     "speaking": "I purposely chose a flat near my office to avoid long journeys.",
+     "writing": "Some companies purposely design products that stop working after a few years."
+    },
+    "syn": [
+     "deliberately",
+     "intentionally",
+     "on purpose"
+    ],
+    "ant": [
+     "accidentally",
+     "by chance"
+    ],
+    "col": [
+     "purposely avoid",
+     "purposely ignore",
+     "purposely choose",
+     "purposely vague",
+     "purposely leave"
+    ],
+    "grammar": "Adverb. Usually before the main verb (purposely avoided) or before an adjective (purposely vague). Same meaning as the phrase \"on purpose\", which goes at the end.",
+    "mistakes": "Do not say \"I did it purposely on purpose\". Use one: \"I did it purposely\" or \"I did it on purpose\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "PURPOSELY = ON PURPOSE in one word.",
+    "formation": "purpose (noun) + -ly → purposely (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,998 @@
+[
+ {
+  "id": "camp",
+  "base": "camp",
+  "lists": [
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "environment",
+   "culture"
+  ],
+  "level": "A2",
+  "priority": 2,
+  "relation": "Camp is the noun: a place where people stay in tents or simple buildings for a short time. Camp is also the verb: to put up a tent and stay in it. A camper is a person who camps. A campsite is the place where you put up your tent. A campfire is the open fire that people make at a camp.",
+  "root": {
+   "form": "campus",
+   "origin": "Latin",
+   "meaning": "an open field"
+  },
+  "usage": {
+   "basic": "We found a good place to put up our tents near the river.",
+   "improved": "We found a good campsite near the river.",
+   "target": "campsite",
+   "why": "\"Campsite\" is the exact word for a place where people put up tents. It is shorter and sounds more natural than the long phrase.",
+   "avoid": "Do not use \"camp\" for a stay in a hotel or a guest house. \"We camped in a hotel\" is wrong unless you are joking. To camp is to sleep in a tent or another very simple shelter."
+  },
+  "related": [
+   {
+    "word": "tent",
+    "note": "A shelter made of cloth and poles that you can carry and put up. People who camp usually sleep in a tent."
+   },
+   {
+    "word": "shelter",
+    "note": "Any place that protects you from rain, wind or danger. A tent is one kind of shelter."
+   },
+   {
+    "word": "picnic",
+    "note": "A meal eaten outdoors. A picnic lasts a few hours; when you camp, you stay overnight."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "campus",
+    "note": "The land and buildings of a university or college. It comes from the same Latin word, but it has nothing to do with tents."
+   },
+   {
+    "word": "campaign",
+    "note": "A planned series of actions to reach a goal, such as an election campaign. It is a different word and is not about camping."
+   }
+  ],
+  "members": [
+   {
+    "word": "camp",
+    "pos": "noun",
+    "role": "base",
+    "def": "A place where people stay in tents or simple buildings for a short time.",
+    "bn": "শিবির; ক্যাম্প; তাঁবুর আস্তানা",
+    "ipa": "/kæmp/",
+    "say": "KAMP",
+    "ex": {
+     "everyday": "We set up camp beside the lake before it got dark.",
+     "professional": "The medical team ran a free eye camp in the village for three days.",
+     "speaking": "When I was twelve, I went to a summer camp in the hills and learned to swim there.",
+     "writing": "Families who lose their homes in a flood may have to live in a relief camp for months."
+    },
+    "syn": [
+     "encampment",
+     "base"
+    ],
+    "ant": [],
+    "col": [
+     "set up camp",
+     "a summer camp",
+     "a refugee camp",
+     "a training camp",
+     "a relief camp",
+     "break camp"
+    ],
+    "grammar": "Countable (a refugee camp, two camps), or uncountable in fixed phrases (set up camp, return to camp). The -ing form \"camping\" is the name of the activity: go camping, a camping trip.",
+    "mistakes": "Say \"go camping\", not \"go to camping\" or \"go for camp\". Camp is the place and camping is the activity: \"We love camping\", not \"We love camp\".",
+    "cefr": "A2",
+    "senses": [
+     {
+      "id": "camp|noun#2",
+      "def": "A group of people who share the same opinion, especially in politics.",
+      "bn": "পক্ষ; শিবির",
+      "ex": "The village is split into two camps over the new road."
+     }
+    ],
+    "freq": "high",
+    "memory": "Bengali already uses the word: a medical camp, a relief camp. In English it is first of all a place of tents.",
+    "formation": "A basic noun that came through French from Latin campus (an open field). It is the base of this family.",
+    "affixes": [],
+    "forms": [
+     "camps"
+    ]
+   },
+   {
+    "word": "camp",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To put up a tent and stay in it for a short time.",
+    "bn": "তাঁবু খাটিয়ে থাকা; শিবির করা",
+    "ipa": "/kæmp/",
+    "say": "KAMP",
+    "ex": {
+     "everyday": "We camped on the beach and woke up to the sound of the waves.",
+     "professional": "The survey team will camp near the river for two weeks while they collect water samples.",
+     "speaking": "I have never camped in winter, but I would love to try it with proper equipment.",
+     "writing": "Visitors who camp in national parks should carry all their rubbish out with them."
+    },
+    "syn": [
+     "pitch a tent",
+     "sleep outdoors"
+    ],
+    "ant": [],
+    "col": [
+     "go camping",
+     "camp overnight",
+     "camp in the forest",
+     "camp by the river",
+     "camp out"
+    ],
+    "grammar": "Intransitive verb, used with a place: camp in / on / near / by. \"Go camping\" is the usual way to speak about the activity. \"Camp out\" means to sleep outside, or to wait in one place for a long time.",
+    "mistakes": "It takes no object: not \"We camped the forest\" but \"We camped in the forest\". For the hobby, say \"We went camping\"; \"We went to camp\" means that you went to an organized camp.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "First you find a camp (noun), then you camp (verb) there. The word does not change.",
+    "formation": "camp (noun) → camp (verb), with no change in form.",
+    "affixes": [],
+    "forms": [
+     "camps",
+     "camped",
+     "camping"
+    ]
+   },
+   {
+    "word": "camper",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who is staying in a tent or at a camp.",
+    "bn": "তাঁবুতে থাকা ভ্রমণকারী; শিবিরবাসী",
+    "ipa": "/ˈkæmpər/",
+    "say": "KAM-pur",
+    "ex": {
+     "everyday": "A group of campers shared their tea with us on the hillside.",
+     "professional": "Park staff remind every camper to store food away from wild animals.",
+     "speaking": "I am not an experienced camper, so I always go with friends who know what to do.",
+     "writing": "A careless camper who leaves a fire burning can destroy a large area of forest."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "an experienced camper",
+     "a happy camper",
+     "young campers",
+     "fellow campers",
+     "a camper van"
+    ],
+    "grammar": "Countable noun. \"Not a happy camper\" is an informal phrase for a person who is not pleased about something.",
+    "mistakes": "A camper is a person (or a vehicle), not a place. Not \"We stayed at a camper near the lake\" but \"We stayed at a campsite near the lake\".",
+    "cefr": "B1",
+    "senses": [
+     {
+      "id": "camper|noun#2",
+      "def": "A vehicle with beds and a small kitchen that people use for vacations (British English: camper van).",
+      "bn": "ঘুমানোর ব্যবস্থাসহ ভ্রমণের গাড়ি",
+      "ex": "They drove along the coast in a rented camper."
+     }
+    ],
+    "freq": "medium",
+    "memory": "camp + er: the person who camps, like swim + er, the person who swims.",
+    "formation": "camp (verb) + -er → camper (noun, a person).",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "campers"
+    ]
+   },
+   {
+    "word": "campsite",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A place where people can put up tents, often with water and toilets for visitors.",
+    "bn": "তাঁবু খাটানোর জায়গা; শিবিরস্থল",
+    "ipa": "/ˈkæmpsaɪt/",
+    "say": "KAMP-syte",
+    "ex": {
+     "everyday": "The campsite had clean showers and a small shop.",
+     "professional": "The tour operator books a campsite for the group at each stop on the route.",
+     "speaking": "Last year we stayed at a quiet campsite by a river, and it was the best holiday I have had.",
+     "writing": "A well-managed campsite lets tourists enjoy nature without damaging it."
+    },
+    "syn": [
+     "campground",
+     "camping ground"
+    ],
+    "ant": [],
+    "col": [
+     "a quiet campsite",
+     "book a campsite",
+     "stay at a campsite",
+     "a campsite by the lake",
+     "a crowded campsite"
+    ],
+    "grammar": "Countable noun, written as one word. The usual preposition is \"at\": stay at a campsite. In American English the whole area is often called a campground, and a campsite is the space for one tent.",
+    "mistakes": "Write campsite as one word. Do not confuse it with camp: a summer camp is an organized program for children, while a campsite is simply the ground where you put up a tent.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "camp + site: a site is a place, so a campsite is a place to camp.",
+    "formation": "camp (noun) + site (noun, a place) → campsite (noun).",
+    "affixes": [],
+    "forms": [
+     "campsites"
+    ]
+   },
+   {
+    "word": "campfire",
+    "pos": "noun",
+    "role": "derived",
+    "def": "An open fire made outdoors by people who are camping.",
+    "bn": "শিবিরের আগুন; ক্যাম্পফায়ার",
+    "ipa": "/ˈkæmpfaɪər/",
+    "say": "KAMP-fyre",
+    "ex": {
+     "everyday": "We sat around the campfire and told stories until midnight.",
+     "professional": "Guides must put out every campfire completely before the group leaves.",
+     "speaking": "My favorite memory of the trip is singing old songs around the campfire.",
+     "writing": "A single campfire left burning can start a forest fire in dry weather."
+    },
+    "syn": [
+     "bonfire"
+    ],
+    "ant": [],
+    "col": [
+     "sit around the campfire",
+     "build a campfire",
+     "light a campfire",
+     "put out a campfire",
+     "cook over a campfire",
+     "campfire stories"
+    ],
+    "grammar": "Countable noun, written as one word. Prepositions: around the campfire, by the campfire, over a campfire (cook over a campfire).",
+    "mistakes": "Not \"We sat on the campfire\" but \"We sat around the campfire\" or \"by the campfire\". A bonfire is a large outdoor fire for a celebration or for burning rubbish; a campfire is the smaller fire at a camp.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "camp + fire: the fire at the camp. Picture friends in a circle, faces lit by the campfire.",
+    "formation": "camp (noun) + fire (noun) → campfire (noun).",
+    "affixes": [],
+    "forms": [
+     "campfires"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cash",
+  "base": "cash",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "business",
+   "ielts"
+  ],
+  "topics": [
+   "economy",
+   "technology"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Cash is the noun: money in coins and paper notes, not a card or a bank transfer. Cash is also the verb: to change a check into money, or (cash in on) to make money from a situation. A cashier is the person who takes payments in a store or a bank. Cashless describes paying without coins or notes. Cashback is money that you get back as a reward after you buy something.",
+  "root": {
+   "form": "caisse, cassa",
+   "origin": "French and Italian, from Latin capsa",
+   "meaning": "a box; here, a box for keeping money"
+  },
+  "usage": {
+   "basic": "More and more cafes in the city do not take coins or notes; you can only pay by card or phone.",
+   "improved": "More and more cafes in the city are cashless.",
+   "target": "cashless",
+   "why": "\"Cashless\" gives the whole idea in one word. It is the normal modern word for payment without coins and notes.",
+   "avoid": "Do not use \"cash\" in formal writing for money in general, such as a salary or a bank balance. \"He earns a lot of cash\" is very informal; write \"He earns a lot of money\". Cash is the notes and coins in your hand."
+  },
+  "related": [
+   {
+    "word": "money",
+    "note": "The general word. Cash is only one form of money: notes and coins."
+   },
+   {
+    "word": "change",
+    "note": "The coins or small notes that you get back when you pay more than the price."
+   },
+   {
+    "word": "currency",
+    "note": "The system of money that a country uses, such as the taka or the dollar."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "cache",
+    "note": "A hidden store of things, or a part of a computer's memory. It is pronounced exactly like cash but has nothing to do with money."
+   }
+  ],
+  "members": [
+   {
+    "word": "cash",
+    "pos": "noun",
+    "role": "base",
+    "def": "Money in the form of coins and paper notes, not a card or a bank transfer.",
+    "bn": "নগদ টাকা; নগদ অর্থ",
+    "ipa": "/kæʃ/",
+    "say": "KASH",
+    "ex": {
+     "everyday": "The rickshaw driver only takes cash, so keep some small notes with you.",
+     "professional": "The shop counts the cash in the till at the end of every day.",
+     "speaking": "I rarely carry cash now because I pay for almost everything with my phone.",
+     "writing": "Older people who depend on cash may struggle as more services move online."
+    },
+    "syn": [
+     "money",
+     "notes and coins",
+     "currency"
+    ],
+    "ant": [
+     "credit"
+    ],
+    "col": [
+     "pay in cash",
+     "pay cash",
+     "carry cash",
+     "a cash payment",
+     "short of cash",
+     "cash flow"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". The usual phrases are \"pay in cash\" and \"pay cash\"; with other methods use \"by\": pay by card. Informally, cash can also mean money in general (short of cash).",
+    "mistakes": "Cash has no plural: \"a lot of cash\", not \"many cashes\". The usual phrase is \"pay in cash\", while \"by\" goes with card or check: \"pay by card\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Cash is money you can touch and count. If you can fold it or drop it, it is cash.",
+    "formation": "A basic noun that came from French caisse or Italian cassa (a money box). It is the base of this family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "cash",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To change a check into coins and notes; in \"cash in on\", to make money from a situation.",
+    "bn": "চেক ভাঙানো; নগদ করা",
+    "ipa": "/kæʃ/",
+    "say": "KASH",
+    "ex": {
+     "everyday": "I need to cash this check before the bank closes.",
+     "professional": "Several stores cashed in on the festival by selling flags and shirts.",
+     "speaking": "My grandfather still cashes his pension check at the same small bank every month.",
+     "writing": "Some companies cash in on parents' fears by selling expensive products that children do not need."
+    },
+    "syn": [
+     "exchange",
+     "redeem"
+    ],
+    "ant": [],
+    "col": [
+     "cash a check",
+     "cash in on something",
+     "cash out",
+     "cash in your savings"
+    ],
+    "grammar": "Transitive: cash a check (British spelling: cheque). Phrasal verbs: cash in on something (make money or gain from a situation, often said with disapproval); cash out (take your money out of an investment or a game).",
+    "mistakes": "Do not use the verb cash to mean \"pay\": not \"I cashed the bill\" but \"I paid the bill in cash\". In South Asian English people often say \"encash a check\"; American and British speakers say \"cash a check\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "To cash a check is to turn paper into cash. To cash in on something is to turn a chance into cash.",
+    "formation": "cash (noun) → cash (verb), with no change in form.",
+    "affixes": [],
+    "forms": [
+     "cashes",
+     "cashed",
+     "cashing"
+    ]
+   },
+   {
+    "word": "cashier",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is to take payments from customers in a store, a restaurant or a bank.",
+    "bn": "ক্যাশিয়ার; টাকা গ্রহণকারী কর্মী",
+    "ipa": "/kæˈʃɪr/",
+    "say": "ka-SHEER",
+    "ex": {
+     "everyday": "The cashier gave me the wrong change, so I went back to the counter.",
+     "professional": "Each cashier must count the money in the till before the next shift starts.",
+     "speaking": "My first job was as a cashier in a supermarket, and it taught me to stay calm with difficult customers.",
+     "writing": "As self-service machines spread, the job of the cashier may slowly disappear."
+    },
+    "syn": [
+     "checkout assistant",
+     "teller",
+     "clerk"
+    ],
+    "ant": [],
+    "col": [
+     "a supermarket cashier",
+     "work as a cashier",
+     "pay the cashier",
+     "a bank cashier",
+     "the cashier's desk"
+    ],
+    "grammar": "Countable noun. Patterns: work as a cashier; pay at the cashier's desk. For a bank, American English usually says \"teller\".",
+    "mistakes": "The stress is on the second syllable: ka-SHEER, not KASH-ee-er. A cashier takes payments; the person who keeps a company's financial records is an accountant.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "The cashier sits at the cash desk: the person with the cash.",
+    "formation": "From French caissier, the person who looks after the money box (caisse), which is also the source of cash. In English it looks like cash + -ier → cashier (noun, a person).",
+    "affixes": [
+     "-ier"
+    ],
+    "forms": [
+     "cashiers"
+    ]
+   },
+   {
+    "word": "cashless",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Using cards, phones or bank transfers to pay, with no coins or notes.",
+    "bn": "নগদহীন; নগদ টাকা ছাড়া",
+    "ipa": "/ˈkæʃləs/",
+    "say": "KASH-lus",
+    "ex": {
+     "everyday": "The new cafe is cashless, so you can only pay by card or phone.",
+     "professional": "The bus company moved to cashless tickets to speed up boarding.",
+     "speaking": "I like cashless payment because I never have to look for small change.",
+     "writing": "A fully cashless society could leave behind people who have no bank account."
+    },
+    "syn": [
+     "card-only",
+     "digital"
+    ],
+    "ant": [
+     "cash-only",
+     "cash-based"
+    ],
+    "col": [
+     "a cashless society",
+     "cashless payment",
+     "go cashless",
+     "a cashless economy",
+     "cashless transactions"
+    ],
+    "grammar": "Adjective, before a noun (cashless payment) or after \"be\" and \"go\" (The market has gone cashless). It is not normally used in a comparative form.",
+    "mistakes": "Cashless describes a system or a place, not a person who has no money. \"I am cashless today\" is not natural; say \"I have no cash on me\" or \"I am short of money\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-less means \"without\": homeless is without a home, cashless is without cash.",
+    "formation": "cash (noun) + -less (without) → cashless (adjective).",
+    "affixes": [
+     "-less"
+    ],
+    "forms": []
+   },
+   {
+    "word": "cashback",
+    "alt": [
+     "cash back"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "Money that a store, a bank or an app gives back to you as a reward after you buy something.",
+    "bn": "ক্যাশব্যাক; কেনাকাটার পর ফেরত পাওয়া টাকা",
+    "ipa": "/ˈkæʃbæk/",
+    "say": "KASH-bak",
+    "ex": {
+     "everyday": "I got some cashback when I paid my phone bill through the app.",
+     "professional": "The bank offers cashback on fuel to attract new card customers.",
+     "speaking": "I always check for a cashback offer before I buy anything expensive online.",
+     "writing": "Offers of cashback can encourage shoppers to spend more than they had planned."
+    },
+    "syn": [
+     "rebate",
+     "reward"
+    ],
+    "ant": [],
+    "col": [
+     "a cashback offer",
+     "get cashback",
+     "earn cashback",
+     "cashback on purchases",
+     "a cashback card"
+    ],
+    "grammar": "Usually an uncountable noun: get cashback, earn cashback. Often used before another noun: a cashback offer. Pattern: cashback on something. In American English it is often written as two words: cash back.",
+    "mistakes": "Cashback is a reward for buying. A refund is your own money returned when you send a product back. Not \"I returned the shoes and got cashback\" but \"I returned the shoes and got a refund\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "cash + back: a little of your cash comes back to you.",
+    "formation": "cash (noun) + back (adverb) → cashback (noun): cash that comes back to you.",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "catch",
+  "base": "catch",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "culture"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Catch is the verb: to take hold of something that is moving, to get on a bus or train, or to find someone doing something wrong. Catch is also the noun: a hidden problem in an offer that looks good, or the act of catching a ball. Catchy describes a tune or a phrase that is pleasant and easy to remember. Eye-catching describes something that people notice at once because it is attractive or unusual.",
+  "root": {
+   "form": "captare",
+   "origin": "Latin, through Old French",
+   "meaning": "to try to seize, to chase"
+  },
+  "usage": {
+   "basic": "The shop put up a poster that people notice immediately because it looks so unusual.",
+   "improved": "The shop put up an eye-catching poster.",
+   "target": "eye-catching",
+   "why": "\"Eye-catching\" says in one word that something attracts attention through the way it looks. It is common in writing about design, advertising and fashion.",
+   "avoid": "\"Catchy\" is for tunes, titles and slogans, not for people or pictures: \"a catchy painting\" is wrong; say \"an eye-catching painting\". And \"I didn't catch that\" (I did not hear it) belongs to conversation; in formal writing use \"hear\" or \"understand\"."
+  },
+  "related": [
+   {
+    "word": "grab",
+    "note": "To take hold of something suddenly and roughly. You catch a ball that comes to you; you grab a bag and run."
+   },
+   {
+    "word": "capture",
+    "note": "To catch a person or an animal and keep them, or to record something in a picture or in words. It is more formal than catch."
+   },
+   {
+    "word": "memorable",
+    "note": "Easy to remember because it is special. A catchy tune is memorable, but memorable can describe any experience."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "cash",
+    "note": "Money in notes and coins. Catch ends with the sound \"ch\" and cash with \"sh\"; many learners say the two words the same way."
+   }
+  ],
+  "members": [
+   {
+    "word": "catch",
+    "pos": "verb",
+    "role": "base",
+    "def": "To take hold of something that is moving; to get on a bus, train or plane; or to find someone doing something wrong.",
+    "bn": "ধরা; ধরে ফেলা",
+    "ipa": "/kætʃ/",
+    "say": "KACH",
+    "ex": {
+     "everyday": "Throw me the keys and I will catch them.",
+     "professional": "The new software catches most spelling mistakes before a report is sent.",
+     "speaking": "I usually catch the seven o'clock bus, so I have to leave home early.",
+     "writing": "Hidden cameras help the police to catch drivers who ignore red lights."
+    },
+    "syn": [
+     "grab",
+     "seize",
+     "capture",
+     "trap"
+    ],
+    "ant": [
+     "drop",
+     "miss",
+     "release"
+    ],
+    "col": [
+     "catch a ball",
+     "catch a bus",
+     "catch a cold",
+     "catch a thief",
+     "catch someone's attention",
+     "catch up with someone"
+    ],
+    "grammar": "Irregular verb: catch, caught, caught. Transitive. Pattern: catch someone doing something (I caught him reading my messages). Phrasal verbs: catch up with (reach the same place or level as someone); catch on (become popular, or begin to understand).",
+    "mistakes": "The past form is caught, not \"catched\". Caught sounds like \"kawt\" and rhymes with bought. With the phrasal verb, say \"catch up with him\", not \"catch up him\".",
+    "cefr": "A2",
+    "senses": [
+     {
+      "id": "catch|verb#2",
+      "def": "To get an illness.",
+      "bn": "রোগে আক্রান্ত হওয়া",
+      "ex": "I caught a cold after walking home in the rain."
+     },
+     {
+      "id": "catch|verb#3",
+      "def": "To hear or understand what someone says.",
+      "bn": "শুনতে বা বুঝতে পারা",
+      "ex": "Sorry, I didn't catch your name."
+     }
+    ],
+    "freq": "high",
+    "memory": "In cricket, a fielder shouts \"Catch it!\" Whatever you catch, a ball, a bus or a thief, you stop it from getting away.",
+    "formation": "A basic English verb that came through Old French from Latin captare (to try to seize). It is the base of this family.",
+    "affixes": [],
+    "forms": [
+     "catches",
+     "caught",
+     "catching"
+    ]
+   },
+   {
+    "word": "catch",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A hidden problem or condition in something that seems very good; also the act of catching a ball.",
+    "bn": "লুকোনো শর্ত; গোপন অসুবিধা",
+    "ipa": "/kætʃ/",
+    "say": "KACH",
+    "ex": {
+     "everyday": "The phone is free, but there is a catch: you must sign a two-year contract.",
+     "professional": "Read the agreement carefully in case there is a catch in the small print.",
+     "speaking": "When an offer looks too good, I always ask myself what the catch is.",
+     "writing": "Free online services often come with a catch, because users pay with their personal data."
+    },
+    "syn": [
+     "snag",
+     "drawback",
+     "hidden condition"
+    ],
+    "ant": [],
+    "col": [
+     "there is a catch",
+     "what's the catch",
+     "no catch",
+     "a good catch",
+     "take a catch",
+     "the day's catch"
+    ],
+    "grammar": "Countable noun, usually singular in this meaning: a catch, the catch. Fixed phrases: There's a catch; What's the catch? In sport: take or make a catch. \"The catch\" can also be the amount of fish that someone has caught.",
+    "mistakes": "Do not use catch for any problem. A flat tire is \"a problem\", not \"a catch\". A catch is a hidden condition inside an offer or a plan that looks good.",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "catch|noun#2",
+      "def": "The act of catching something, especially a ball.",
+      "bn": "ক্যাচ; বল ধরা",
+      "ex": "The fielder took a brilliant catch near the boundary."
+     }
+    ],
+    "freq": "medium",
+    "memory": "A free offer with a catch is like a fishing hook with food on it: the hidden part is what catches you.",
+    "formation": "catch (verb) → catch (noun), with no change in form.",
+    "affixes": [],
+    "forms": [
+     "catches"
+    ]
+   },
+   {
+    "word": "catchy",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Pleasant and easy to remember (about a tune, a name or a phrase).",
+    "bn": "সহজে মনে গেঁথে যায় এমন; মনে ধরার মতো",
+    "ipa": "/ˈkætʃi/",
+    "say": "KACH-ee",
+    "ex": {
+     "everyday": "That song is so catchy that I have been singing it all day.",
+     "professional": "We need a catchy name for the new juice before the launch.",
+     "speaking": "I like songs with a catchy tune, even if I don't understand all the words.",
+     "writing": "A catchy slogan can make people remember a health message for years."
+    },
+    "syn": [
+     "memorable",
+     "appealing"
+    ],
+    "ant": [
+     "forgettable",
+     "dull"
+    ],
+    "col": [
+     "a catchy tune",
+     "a catchy song",
+     "a catchy title",
+     "a catchy slogan",
+     "a catchy name",
+     "a catchy phrase"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\". Comparative catchier, superlative catchiest. Slightly informal.",
+    "mistakes": "Catchy is for music, names, titles and phrases. For something you see, use eye-catching: \"an eye-catching dress\", not \"a catchy dress\". For an illness that spreads easily, the informal word is \"catching\", not \"catchy\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A catchy tune catches in your head and will not leave.",
+    "formation": "catch (verb) + -y → catchy (adjective): it \"catches\" in your memory.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "catchier",
+     "catchiest"
+    ]
+   },
+   {
+    "word": "eye-catching",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Attractive or unusual in a way that makes people notice it at once.",
+    "bn": "নজরকাড়া; চোখে পড়ার মতো",
+    "ipa": "/ˈaɪ ˌkætʃɪŋ/",
+    "say": "EYE-kach-ing",
+    "ex": {
+     "everyday": "She wore an eye-catching red scarf to the wedding.",
+     "professional": "An eye-catching cover helps a report stand out on a crowded desk.",
+     "speaking": "The first thing I noticed in the market was an eye-catching stall full of painted pots.",
+     "writing": "Eye-catching packaging often persuades shoppers to choose one product over another."
+    },
+    "syn": [
+     "striking",
+     "attractive",
+     "noticeable",
+     "attention-grabbing"
+    ],
+    "ant": [
+     "dull",
+     "plain",
+     "ordinary"
+    ],
+    "col": [
+     "an eye-catching design",
+     "eye-catching colors",
+     "an eye-catching headline",
+     "an eye-catching display",
+     "an eye-catching poster"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\". Written with a hyphen. Comparative and superlative with more and most: more eye-catching, the most eye-catching.",
+    "mistakes": "Write it with a hyphen and keep \"eye\" singular: \"eye-catching\", not \"eyes-catching\". The verb phrase needs \"the\": \"It catches the eye\", not \"It catches eye\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "It catches your eye, so it is eye-catching. The word explains itself.",
+    "formation": "eye (noun) + catching (the -ing form of catch) → eye-catching (adjective): it catches the eye.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "chat",
+  "base": "chat",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "technology",
+   "ielts"
+  ],
+  "topics": [
+   "technology",
+   "society"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Chat is the verb: to talk in a friendly, relaxed way, or to exchange messages online. Chat is also the noun: a friendly, informal conversation. Chatty is the adjective for a person who likes to talk a lot. Chatter is the verb for talking quickly and without stopping about unimportant things. A chatbot is a computer program that answers people's messages.",
+  "usage": {
+   "basic": "I talked in a friendly way with my neighbor for a few minutes at the gate.",
+   "improved": "I chatted with my neighbor for a few minutes at the gate.",
+   "target": "chatted",
+   "why": "\"Chat\" already means friendly, relaxed talk about nothing very serious, so the extra words are not needed.",
+   "avoid": "Do not use \"chat\" for serious or formal talk. \"The two leaders chatted about the border problem\" sounds wrong unless the talk really was light; say \"discussed\". In a formal email write \"I would like to discuss\", not \"I want to chat about\"."
+  },
+  "related": [
+   {
+    "word": "talk",
+    "note": "The general word for speaking with someone. A chat is one kind of talk: friendly, relaxed and not serious."
+   },
+   {
+    "word": "conversation",
+    "note": "A talk between two or more people. It can be serious or light; a chat is always light."
+   },
+   {
+    "word": "gossip",
+    "note": "Talk about other people's private lives, often unkind or untrue. A chat is friendly; gossip may hurt someone."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "cheat",
+    "note": "To act dishonestly to get an advantage. The spelling is close, but the vowel is long (\"cheet\") and the meaning is very different."
+   }
+  ],
+  "members": [
+   {
+    "word": "chat",
+    "pos": "verb",
+    "role": "base",
+    "def": "To talk with someone in a friendly, relaxed way; also to exchange messages with someone online.",
+    "bn": "গল্প করা; আলাপ করা; আড্ডা দেওয়া",
+    "ipa": "/tʃæt/",
+    "say": "CHAT",
+    "ex": {
+     "everyday": "We chatted over tea until the rain stopped.",
+     "professional": "Customers can chat with a support agent on the website at any hour.",
+     "speaking": "I chat with my cousins abroad almost every weekend on a video call.",
+     "writing": "Many teenagers prefer to chat online, and some parents fear that this weakens their face-to-face social skills."
+    },
+    "syn": [
+     "talk",
+     "converse",
+     "gossip"
+    ],
+    "ant": [],
+    "col": [
+     "chat with a friend",
+     "chat about something",
+     "chat online",
+     "chat over coffee",
+     "chat away"
+    ],
+    "grammar": "Intransitive verb: chat with / to someone, chat about something. The t doubles: chatted, chatting. American English prefers \"chat with\"; British English also uses \"chat to\".",
+    "mistakes": "Not \"I chatted my friend\" but \"I chatted with my friend\": chat needs \"with\" or \"to\" before the person. Spelling: chatted and chatting have a double t.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Think of adda with friends over tea: light, friendly talk with no fixed subject. That is chatting.",
+    "formation": "A short form of chatter, a word that copies the sound of quick, light talk. It is the base of this family.",
+    "affixes": [],
+    "forms": [
+     "chats",
+     "chatted",
+     "chatting"
+    ]
+   },
+   {
+    "word": "chat",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A friendly, informal conversation.",
+    "bn": "গল্পগুজব; আলাপ; আড্ডা",
+    "ipa": "/tʃæt/",
+    "say": "CHAT",
+    "ex": {
+     "everyday": "I had a long chat with my aunt on the phone last night.",
+     "professional": "Let's have a quick chat about the schedule before the client arrives.",
+     "speaking": "A chat with an old friend always puts me in a better mood.",
+     "writing": "A short daily chat between parents and children can do more for a family than expensive gifts."
+    },
+    "syn": [
+     "conversation",
+     "talk"
+    ],
+    "ant": [],
+    "col": [
+     "have a chat",
+     "a quick chat",
+     "a friendly chat",
+     "a long chat",
+     "a group chat",
+     "live chat"
+    ],
+    "grammar": "Countable noun (have a chat, a quick chat); uncountable for online messaging (live chat, online chat). Pattern: have a chat with someone about something.",
+    "mistakes": "Say \"have a chat\", not \"make a chat\" or \"do a chat\". A chat is informal: for a serious meeting at work, say \"a discussion\" or \"a meeting\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Your phone has a \"group chat\": a place for friendly, informal talk. A chat in real life is the same thing, face to face.",
+    "formation": "chat (verb) → chat (noun), with no change in form.",
+    "affixes": [],
+    "forms": [
+     "chats"
+    ]
+   },
+   {
+    "word": "chatty",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Liking to talk a lot in a friendly way; (of writing) informal and friendly in style.",
+    "bn": "আলাপী; গল্পপ্রিয়",
+    "ipa": "/ˈtʃæti/",
+    "say": "CHAT-ee",
+    "ex": {
+     "everyday": "Our new neighbor is very chatty; she stopped me for twenty minutes this morning.",
+     "professional": "Keep the email polite and clear, not too chatty.",
+     "speaking": "I'm quite chatty with people I know, but I go quiet in a room full of strangers.",
+     "writing": "A chatty style suits a personal blog, but it is out of place in an academic essay."
+    },
+    "syn": [
+     "talkative",
+     "sociable",
+     "gossipy"
+    ],
+    "ant": [
+     "quiet",
+     "reserved",
+     "silent"
+    ],
+    "col": [
+     "a chatty person",
+     "a chatty mood",
+     "a chatty letter",
+     "a chatty style",
+     "friendly and chatty"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\". Comparative chattier, superlative chattiest. Informal, and usually friendly, not rude.",
+    "mistakes": "Chatty is mostly positive or neutral. To complain about someone, \"He talks too much\" is clearer than \"He is chatty\". Spelling: double t in chatty, and y changes to i in chattier.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "chat + y: full of chat. A chatty person always has time for one more chat.",
+    "formation": "chat (verb) + -y → chatty (adjective). The t doubles.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "chattier",
+     "chattiest"
+    ]
+   },
+   {
+    "word": "chatter",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To talk quickly and for a long time about things that are not important.",
+    "bn": "বকবক করা; অনর্গল কথা বলা",
+    "ipa": "/ˈtʃætər/",
+    "say": "CHAT-ur",
+    "ex": {
+     "everyday": "The children chattered happily in the back of the car all the way home.",
+     "professional": "Two people chattered through the whole presentation, which annoyed the speaker.",
+     "speaking": "When I'm nervous I chatter about anything, just to fill the silence.",
+     "writing": "Students who chatter during lessons make it harder for others to concentrate."
+    },
+    "syn": [
+     "babble",
+     "prattle",
+     "jabber"
+    ],
+    "ant": [],
+    "col": [
+     "chatter away",
+     "chatter happily",
+     "chatter excitedly",
+     "chatter about nothing",
+     "teeth chatter"
+    ],
+    "grammar": "Intransitive verb: chatter (away) about something. It is also an uncountable noun: the chatter of the children. If your teeth chatter, they knock together because you are cold or afraid.",
+    "mistakes": "Chatter is not the same as chat. To chat is friendly and pleasant; to chatter is to talk fast without stopping, and it may annoy people. Not \"I chattered with my manager about the project\" but \"I chatted\" or \"I talked\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Say it fast: chatter-chatter-chatter. The word sounds like the quick, non-stop talk that it names.",
+    "formation": "Chatter is the older word, made to copy the sound of quick talk; chat began as a short form of it. So chat and chatter belong together, but chatter is not chat + -er.",
+    "affixes": [],
+    "forms": [
+     "chatters",
+     "chattered",
+     "chattering"
+    ]
+   },
+   {
+    "word": "chatbot",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A computer program that can answer people's written or spoken messages in a way that feels like a conversation.",
+    "bn": "চ্যাটবট; কথোপকথনের কম্পিউটার প্রোগ্রাম",
+    "ipa": "/ˈtʃætbɑt/",
+    "say": "CHAT-bot",
+    "ex": {
+     "everyday": "I asked the bank's chatbot how to reset my password.",
+     "professional": "The company uses a chatbot to answer simple customer questions at night.",
+     "speaking": "I sometimes practice English with a chatbot because it never gets tired of my questions.",
+     "writing": "A chatbot can deal with routine questions, but complex problems still need a human adviser."
+    },
+    "syn": [
+     "virtual assistant",
+     "bot"
+    ],
+    "ant": [],
+    "col": [
+     "an AI chatbot",
+     "a customer service chatbot",
+     "ask a chatbot",
+     "talk to a chatbot",
+     "build a chatbot"
+    ],
+    "grammar": "Countable noun, written as one word. Verbs: use, ask, talk to, build a chatbot.",
+    "mistakes": "Write chatbot as one word. A chatbot is a program, so in formal writing use \"it\", not \"he\" or \"she\". Do not call a human support agent a chatbot.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "chat + bot (from robot): a robot that chats.",
+    "formation": "chat (verb) + bot (a short form of robot) → chatbot (noun).",
+    "affixes": [],
+    "forms": [
+     "chatbots"
+    ]
+   }
+  ]
+ }
+]

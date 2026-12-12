@@ -1,0 +1,576 @@
+[
+  {
+    "id": "art",
+    "base": "art",
+    "lists": ["essential", "oxford3000", "ielts", "everyday"],
+    "topics": ["culture", "education", "society"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Art is the thing: paintings, music, films and other beautiful or meaningful work. An artist is the person who makes it. Artistic describes a person, a skill or a quality connected with art. Artistically describes how something is done.",
+    "root": { "form": "ars / art-", "origin": "Latin", "meaning": "skill, craft" },
+    "usage": {
+      "basic": "My daughter is good at drawing and making beautiful things.",
+      "improved": "My daughter is very artistic.",
+      "target": "artistic",
+      "why": "\"Artistic\" puts the whole idea (good at drawing, painting, design and making beautiful things) into one exact adjective. It sounds natural in both speaking and writing.",
+      "avoid": "Do not call every skilled person an \"artist\". A good accountant is \"skilled\" or \"talented\", not \"an artist\", unless you are joking. Also, \"arts\" (plural) usually means subjects like history and languages, not paintings."
+    },
+    "related": [
+      { "word": "craft", "note": "A skill of making things by hand, such as pottery or weaving. Craft is about skill and use; art is more about ideas and beauty." },
+      { "word": "creative", "note": "Good at thinking of new ideas. A creative person is not always artistic; an engineer can be creative too." }
+    ],
+    "lookalikes": [
+      { "word": "artificial", "note": "Made by people, not natural (artificial light, artificial intelligence). It shares the old root \"art\" but today it has nothing to do with painting or music." },
+      { "word": "article", "note": "A piece of writing in a newspaper, or a word like a / an / the. Not in this family." }
+    ],
+    "members": [
+      {
+        "word": "art", "pos": "noun", "role": "base",
+        "def": "Paintings, drawings, music, films and other things people make to show ideas, feelings or beauty; also the skill of making them.",
+        "bn": "শিল্প, শিল্পকলা",
+        "ipa": "/ɑːrt/", "say": "ART",
+        "ex": {
+          "everyday": "We bought a small piece of art for the living room wall.",
+          "professional": "The company supports local art by showing paintings in its office.",
+          "speaking": "I was never good at art at school, but I really enjoy visiting galleries.",
+          "writing": "Some people argue that governments should spend more money on art and culture."
+        },
+        "syn": ["artwork", "fine art"], "ant": [],
+        "col": ["modern art", "work of art", "art gallery", "art and culture", "the arts", "art form"],
+        "grammar": "Usually uncountable (I love art). Countable in \"the arts\" (music, theater, painting together) and \"an art\" (a skill: the art of conversation). \"Arts\" also means non-science subjects at university.",
+        "mistakes": "Do not say \"an art\" for one painting. Say \"a work of art\" or \"a piece of art\". Say \"modern art\", not \"modern arts\".",
+        "cefr": "A2", "freq": "high",
+        "memory": "ART is inside pARTy and heART: art comes from the heart.",
+        "formation": "Base noun, from Latin ars (skill). The other members are built on it.",
+        "affixes": [], "forms": ["arts"]
+      },
+      {
+        "word": "artist", "pos": "noun", "role": "derived",
+        "def": "A person who makes art, such as a painter, or a professional singer, dancer or actor.",
+        "bn": "শিল্পী",
+        "ipa": "/ˈɑːrtɪst/", "say": "AR-tist",
+        "ex": {
+          "everyday": "A street artist drew a picture of my son in ten minutes.",
+          "professional": "We hired a local artist to design the cover of the annual report.",
+          "speaking": "My favorite artist is a folk singer from my home district.",
+          "writing": "Many young artists cannot earn a living without financial support from the state."
+        },
+        "syn": ["painter", "performer", "creator"], "ant": [],
+        "col": ["local artist", "famous artist", "young artist", "graphic artist", "makeup artist", "recording artist"],
+        "grammar": "Countable noun for a person. Used for painters and also for singers and performers (a recording artist).",
+        "mistakes": "Do not write \"artiste\" in normal English; use \"artist\" for singers and painters alike. Do not confuse artist (a person) with artistic (an adjective).",
+        "cefr": "A2", "freq": "high",
+        "memory": "-ist is a person: scientist, tourist, artist.",
+        "formation": "art (noun) + -ist (a person who does something) → artist.",
+        "affixes": ["-ist"], "forms": ["artists"]
+      },
+      {
+        "word": "artistic", "pos": "adjective", "role": "derived",
+        "def": "Good at art, or connected with art and beauty.",
+        "bn": "শৈল্পিক",
+        "ipa": "/ɑːrˈtɪstɪk/", "say": "ar-TIS-tik",
+        "ex": {
+          "everyday": "She is very artistic and decorates the house herself.",
+          "professional": "The designer was given full artistic freedom on this project.",
+          "speaking": "I am not an artistic person, but I admire people who can draw well.",
+          "writing": "Schools should develop children's artistic abilities as well as their academic skills."
+        },
+        "syn": ["creative", "imaginative"], "ant": ["unartistic"],
+        "col": ["artistic talent", "artistic ability", "artistic freedom", "artistic expression", "artistic skills"],
+        "grammar": "Adjective. Before a noun (artistic talent) or after be (He is very artistic).",
+        "mistakes": "Do not say \"She is very artist\". Say \"She is very artistic\" (adjective) or \"She is an artist\" (noun).",
+        "cefr": "B2", "freq": "high",
+        "memory": "artist + ic: an ARTIST-ic person behaves like an artist.",
+        "formation": "artist (noun) + -ic (adjective ending) → artistic. The stress moves to -TIS-.",
+        "affixes": ["-ist", "-ic"], "forms": []
+      },
+      {
+        "word": "artistically", "pos": "adverb", "role": "derived",
+        "def": "In a way that shows skill in art or a feeling for beauty.",
+        "bn": "শৈল্পিকভাবে",
+        "ipa": "/ɑːrˈtɪstɪkli/", "say": "ar-TIS-tik-lee",
+        "ex": {
+          "everyday": "The fruit was artistically arranged on a large plate.",
+          "professional": "The new website is artistically impressive but slow to load.",
+          "speaking": "My brother is artistically gifted, so he designs all our family invitation cards.",
+          "writing": "Artistically talented children often receive less attention than those who excel in science."
+        },
+        "syn": ["creatively", "tastefully"], "ant": [],
+        "col": ["artistically talented", "artistically gifted", "artistically arranged", "artistically designed"],
+        "grammar": "Adverb. Often used before an adjective or past participle: artistically gifted, artistically arranged.",
+        "mistakes": "Spelling: artistic + ally = artistically, not \"artisticly\".",
+        "cefr": "C1", "freq": "low",
+        "memory": "Words ending in -ic add -ALLY: basic → basically, artistic → artistically.",
+        "formation": "artistic (adjective) + -ally → artistically (adverb).",
+        "affixes": ["-ist", "-ic", "-ally"], "forms": []
+      }
+    ]
+  },
+  {
+    "id": "charity",
+    "base": "charity",
+    "lists": ["oxford3000", "ielts", "everyday"],
+    "topics": ["society", "economy", "culture"],
+    "level": "B1",
+    "priority": 2,
+    "relation": "Charity is the help (money, food, time) given to people in need, and also an organization that gives this help. Charitable describes a person, an act or an organization that gives such help.",
+    "root": { "form": "caritas", "origin": "Latin", "meaning": "love for other people, dearness" },
+    "usage": {
+      "basic": "He gives a lot of money to groups that help poor people.",
+      "improved": "He gives a lot of money to charity.",
+      "target": "charity",
+      "why": "\"Charity\" is the exact word for organized help for people in need. It replaces the long phrase \"groups that help poor people\".",
+      "avoid": "Do not use \"charity\" for help between friends or family. \"I gave charity to my brother\" sounds strange and even insulting; say \"I helped my brother\" or \"I lent my brother some money\"."
+    },
+    "related": [
+      { "word": "donation", "note": "The money or thing that you give. You make a donation TO a charity." },
+      { "word": "volunteer", "note": "A person who works without pay. Volunteers give time; donors give money." },
+      { "word": "generous", "note": "Willing to give money, time or help freely. A generous person often gives to charity." }
+    ],
+    "members": [
+      {
+        "word": "charity", "pos": "noun", "role": "base",
+        "def": "Money, food or help given to people who need it; also an organization that collects money to help people.",
+        "bn": "দান; দাতব্য সংস্থা",
+        "ipa": "/ˈtʃærəti/", "say": "CHAIR-uh-tee",
+        "ex": {
+          "everyday": "We gave our old clothes to a local charity.",
+          "professional": "The company donates two percent of its profit to charity every year.",
+          "speaking": "During Ramadan, my family always gives money to charity to help poor families.",
+          "writing": "Some people believe that helping the poor is the duty of the state, not of private charities."
+        },
+        "syn": ["aid", "donation", "nonprofit organization"], "ant": [],
+        "col": ["give to charity", "donate to charity", "a local charity", "charity work", "raise money for charity", "charity event"],
+        "grammar": "Uncountable when it means help in general (give money to charity). Countable when it means an organization (several charities). Pattern: give / donate something TO charity.",
+        "mistakes": "Do not say \"give to the charity\" when you mean charity in general. Say \"give to charity\". Use \"a charity\" only for one specific organization.",
+        "cefr": "B1", "freq": "high",
+        "memory": "CHARity: imagine pulling up a CHAIR for a hungry person and sharing your food.",
+        "formation": "Base noun, from Latin caritas (love for others).",
+        "affixes": ["-ity"], "forms": ["charities"]
+      },
+      {
+        "word": "charitable", "pos": "adjective", "role": "derived",
+        "def": "Connected with giving help to people in need; kind and generous toward others.",
+        "bn": "দাতব্য; দানশীল",
+        "ipa": "/ˈtʃærətəbəl/", "say": "CHAIR-uh-tuh-bul",
+        "ex": {
+          "everyday": "My grandfather was a charitable man who paid for many children's education.",
+          "professional": "The hospital is run by a charitable organization, not by the government.",
+          "speaking": "I admire rich people who make charitable donations instead of buying more cars.",
+          "writing": "Charitable organizations play an important role where public services are weak."
+        },
+        "syn": ["generous", "giving", "kind"], "ant": ["selfish", "uncharitable"],
+        "col": ["charitable organization", "charitable donation", "charitable work", "charitable foundation", "charitable giving"],
+        "grammar": "Adjective. Mostly before a noun (charitable work). It can also mean kind in judging others: Let us be charitable and say he forgot.",
+        "mistakes": "Do not say \"a charity organization\" in formal writing; \"a charitable organization\" or simply \"a charity\" is better.",
+        "cefr": "C1", "freq": "medium",
+        "memory": "charit(y) + able: ABLE and willing to give charity.",
+        "formation": "charity (noun) + -able → charitable. The y is dropped before -able.",
+        "affixes": ["-able"], "forms": []
+      }
+    ]
+  },
+  {
+    "id": "civil",
+    "base": "civil",
+    "lists": ["awl", "oxford3000", "ielts"],
+    "topics": ["government", "society", "culture"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Civil describes things that belong to ordinary citizens, not to the army or religion; it also means polite. A civilian is a person who is not in the army or police. A civilization is a society with its own developed culture and way of life. To civilize is to bring that kind of development. Civilized describes a developed society or polite behavior; uncivilized is the opposite.",
+    "root": { "form": "civis / civilis", "origin": "Latin", "meaning": "citizen; relating to citizens" },
+    "usage": {
+      "basic": "Many ordinary people who were not soldiers were hurt in the fighting.",
+      "improved": "Many civilians were hurt in the fighting.",
+      "target": "civilians",
+      "why": "\"Civilian\" is the exact word for a person who is not a member of the armed forces. News reports and essays use it all the time.",
+      "avoid": "Do not use \"civil\" to mean \"civilized\" or \"educated\". \"He is a civil man\" only means he is polite (and it sounds a little cold). Also, do not call people \"uncivilized\" lightly; it is a strong insult, especially about a nation or culture."
+    },
+    "related": [
+      { "word": "civic", "note": "Connected with a city or with the duties of citizens (civic duty, civic center). Same root, but used only for city and citizen matters." },
+      { "word": "citizen", "note": "A person who legally belongs to a country. A citizen may be a civilian or a soldier." },
+      { "word": "polite", "note": "The everyday word for good manners. \"Civil\" is weaker: just polite enough, without warmth." }
+    ],
+    "lookalikes": [
+      { "word": "civil engineering", "note": "The building of roads, bridges and public works. Here \"civil\" only means \"not military\"; it is not about being polite." }
+    ],
+    "members": [
+      {
+        "word": "civil", "pos": "adjective", "role": "base",
+        "def": "Connected with the ordinary people of a country, not with the army or religion; also polite in a formal way.",
+        "bn": "বেসামরিক; নাগরিক; ভদ্র",
+        "ipa": "/ˈsɪvəl/", "say": "SIV-ul",
+        "ex": {
+          "everyday": "They do not like each other, but they are always civil at family events.",
+          "professional": "My father worked as a civil servant for thirty years.",
+          "speaking": "I think the civil service is still a very respected career in my country.",
+          "writing": "A long civil war can destroy the economy and the education system of a nation."
+        },
+        "syn": ["civilian", "polite", "courteous"], "ant": ["military", "rude"],
+        "col": ["civil war", "civil rights", "civil servant", "civil society", "civil law", "civil service"],
+        "grammar": "Adjective. In the meaning \"of citizens\" it comes only before a noun (civil rights). In the meaning \"polite\" it can follow be: She was civil to him.",
+        "mistakes": "\"Civil war\" is a war between groups inside one country, not a war between civilians. Do not confuse civil with civic (about cities and citizens' duties).",
+        "cefr": "B2", "freq": "high",
+        "memory": "CIVil comes from the same root as CITy and CITizen: things that belong to the people.",
+        "formation": "From Latin civilis (of citizens). The other members add endings to civil.",
+        "affixes": [], "forms": []
+      },
+      {
+        "word": "civilian", "pos": "noun", "role": "derived",
+        "def": "A person who is not a member of the army, navy, air force or police.",
+        "bn": "বেসামরিক নাগরিক",
+        "ipa": "/səˈvɪljən/", "say": "suh-VIL-yun",
+        "ex": {
+          "everyday": "After twenty years in the army, he found it hard to live as a civilian.",
+          "professional": "The report counts the number of civilians who lost their homes.",
+          "speaking": "I feel very sad when I see news about innocent civilians being killed in wars.",
+          "writing": "In modern conflicts, civilians often suffer more than soldiers."
+        },
+        "syn": ["non-combatant", "ordinary citizen"], "ant": ["soldier"],
+        "col": ["innocent civilians", "civilian casualties", "civilian population", "civilian life", "protect civilians"],
+        "grammar": "Countable noun. Also used as an adjective before a noun: civilian casualties, civilian clothes.",
+        "mistakes": "Do not use \"civilian\" to mean \"citizen\". A soldier is a citizen but not a civilian. Stress the second syllable: suh-VIL-yun.",
+        "cefr": "B2", "freq": "high",
+        "memory": "A civiliAN is AN ordinary person: no uniform, no gun.",
+        "formation": "civil (adjective) + -ian (a person) → civilian.",
+        "affixes": ["-ian"], "forms": ["civilians"]
+      },
+      {
+        "word": "civilization", "alt": ["civilisation"], "pos": "noun", "role": "derived",
+        "def": "A society with its own developed culture, cities, laws and way of life; also the state of being developed in this way.",
+        "bn": "সভ্যতা",
+        "ipa": "/ˌsɪvələˈzeɪʃən/", "say": "siv-uh-luh-ZAY-shun",
+        "ex": {
+          "everyday": "After a week of camping in the hills, it was nice to return to civilization.",
+          "professional": "The museum's new exhibition covers the civilization of the Indus Valley.",
+          "speaking": "I am very interested in ancient civilizations, especially Egypt and the Indus Valley.",
+          "writing": "Writing was one of the most important inventions in the history of human civilization."
+        },
+        "syn": ["society", "culture"], "ant": ["barbarism"],
+        "col": ["ancient civilization", "human civilization", "Western civilization", "modern civilization", "the rise of a civilization"],
+        "grammar": "Countable (ancient civilizations) or uncountable (the history of civilization). Often used with adjectives of place or time.",
+        "mistakes": "Do not use \"civilization\" for good manners. For a person say \"good manners\" or \"politeness\". British spelling: civilisation.",
+        "cefr": "B2", "freq": "high",
+        "memory": "Think of the game or history-book title: great CIVILIZATIONs build CITIES.",
+        "formation": "civilize (verb) + -ation (noun of process or result) → civilization.",
+        "affixes": ["-ize", "-ation"], "forms": ["civilizations"]
+      },
+      {
+        "word": "civilized", "alt": ["civilised"], "pos": "adjective", "role": "derived",
+        "def": "Having a well-organized society with fair laws; also polite, calm and reasonable.",
+        "bn": "সভ্য; ভদ্র",
+        "ipa": "/ˈsɪvəlaɪzd/", "say": "SIV-uh-lyzd",
+        "ex": {
+          "everyday": "Let's discuss this in a civilized way, without shouting.",
+          "professional": "Both sides had a civilized conversation and reached an agreement.",
+          "speaking": "I believe a civilized society is one that takes care of its weakest members.",
+          "writing": "No civilized society should accept violence against children."
+        },
+        "syn": ["cultured", "polite", "advanced"], "ant": ["uncivilized", "barbaric"],
+        "col": ["civilized society", "civilized world", "civilized behavior", "civilized manner", "civilized country"],
+        "grammar": "Adjective, before a noun or after be. It is also the past form of the verb civilize, but the adjective use is far more common.",
+        "mistakes": "Do not confuse civilized (developed, polite) with civil (non-military, or just polite enough). Say \"a civilized society\", not \"a civil society\", when you mean developed and fair.",
+        "cefr": "B2", "freq": "medium",
+        "memory": "CIVILIZED people solve problems with words, not fists.",
+        "formation": "civilize (verb) + -d → civilized (adjective from the past participle).",
+        "affixes": ["-ize", "-ed"], "forms": []
+      },
+      {
+        "word": "uncivilized", "alt": ["uncivilised"], "pos": "adjective", "role": "negative",
+        "def": "Not polite or reasonable; without a developed, organized society. A strong, negative word.",
+        "bn": "অসভ্য",
+        "ipa": "/ʌnˈsɪvəlaɪzd/", "say": "un-SIV-uh-lyzd",
+        "ex": {
+          "everyday": "Throwing rubbish from a car window is uncivilized behavior.",
+          "professional": "Shouting at junior staff in meetings is uncivilized and unprofessional.",
+          "speaking": "I find it uncivilized when people push others to get on a bus.",
+          "writing": "Colonial rulers wrongly described local people as uncivilized in order to justify their control."
+        },
+        "syn": ["barbaric", "rude", "savage"], "ant": ["civilized"],
+        "col": ["uncivilized behavior", "uncivilized manner", "completely uncivilized", "seem uncivilized"],
+        "grammar": "Adjective. Before a noun or after be / seem. Usually describes behavior today.",
+        "mistakes": "Avoid calling a nation or culture \"uncivilized\"; it is offensive. Use it for behavior: \"uncivilized behavior\".",
+        "cefr": "C1", "freq": "low",
+        "memory": "un- = not. UN + civilized = not civilized.",
+        "formation": "un- (not) + civilized → uncivilized.",
+        "affixes": ["un-", "-ize", "-ed"], "forms": []
+      },
+      {
+        "word": "civilize", "alt": ["civilise"], "pos": "verb", "role": "derived",
+        "def": "To make a person or society more developed, organized or polite.",
+        "bn": "সভ্য করা",
+        "ipa": "/ˈsɪvəlaɪz/", "say": "SIV-uh-lyze",
+        "ex": {
+          "everyday": "My mother jokes that she is still trying to civilize my teenage brothers.",
+          "professional": "Clear rules of debate helped to civilize the discussion in parliament.",
+          "speaking": "I think good education civilizes people more than strict laws do.",
+          "writing": "European powers claimed that they wanted to civilize other nations, but their real aim was profit."
+        },
+        "syn": ["educate", "refine"], "ant": [],
+        "col": ["civilize a society", "try to civilize", "claim to civilize", "a civilizing influence"],
+        "grammar": "Transitive verb: civilize + person / society. Today it is often used with humor or when talking about history.",
+        "mistakes": "This verb is much less common than \"civilized\" and \"civilization\". Do not say \"civilize about\"; it takes a direct object.",
+        "cefr": "C1", "freq": "low",
+        "memory": "civil + ize = MAKE civil. -ize often means \"to make\": modernize, civilize.",
+        "formation": "civil (adjective) + -ize (to make) → civilize. British spelling: civilise.",
+        "affixes": ["-ize"], "forms": ["civilizes", "civilized", "civilizing"]
+      }
+    ]
+  },
+  {
+    "id": "classify",
+    "base": "classify",
+    "lists": ["oxford5000", "ielts", "science", "business"],
+    "topics": ["science", "education", "society"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "A class is a group of things or people of the same type. To classify is to put things into such groups. Classification is the act of doing this, or the system of groups. Classified describes something put into groups, and very often official information that is kept secret.",
+    "root": { "form": "classis", "origin": "Latin", "meaning": "a group, a division of people" },
+    "usage": {
+      "basic": "The library puts its books into groups by subject.",
+      "improved": "The library classifies its books by subject.",
+      "target": "classifies",
+      "why": "\"Classify\" means to put things into groups by a clear rule. It is shorter and more exact than \"put into groups\", and it is very common in academic writing and IELTS Task 1.",
+      "avoid": "Do not use \"classify\" for simply tidying things. \"I classified my clothes\" sounds too scientific; say \"I sorted my clothes\". Also remember that \"classified documents\" are secret documents, not sorted ones."
+    },
+    "related": [
+      { "word": "categorize", "note": "Almost the same meaning: to put into categories. Classify is a little more scientific and official." },
+      { "word": "sort", "note": "The everyday word: sort the laundry, sort the mail." },
+      { "word": "category", "note": "One of the groups that things are classified into." }
+    ],
+    "lookalikes": [
+      { "word": "classic", "note": "Of very high quality and still admired after a long time (a classic novel, a classic film); also a typical example (a classic mistake). Not about groups." },
+      { "word": "classical", "note": "Connected with ancient Greece and Rome, or with serious traditional music (classical music). Say \"classical music\", not \"classic music\"." }
+    ],
+    "members": [
+      {
+        "word": "classify", "pos": "verb", "role": "base",
+        "def": "To put people or things into groups according to their type.",
+        "bn": "শ্রেণিবদ্ধ করা",
+        "ipa": "/ˈklæsɪfaɪ/", "say": "KLAS-ih-fy",
+        "ex": {
+          "everyday": "The app classifies my photos by date and place.",
+          "professional": "We classify customer complaints into three types: delivery, quality and payment.",
+          "speaking": "I would classify myself as a morning person because I work best before noon.",
+          "writing": "Countries are often classified as developed or developing according to their income."
+        },
+        "syn": ["categorize", "group", "sort"], "ant": [],
+        "col": ["classify as", "classify into groups", "classify according to", "classify by type", "be classified as"],
+        "grammar": "Transitive verb. Patterns: classify something AS something; classify things INTO groups; classify things BY / ACCORDING TO a feature. Often passive: is classified as.",
+        "mistakes": "Do not say \"classify in three groups\". Say \"classify into three groups\". Spelling: classify → classifies, classified (y changes to i).",
+        "cefr": "B2", "freq": "high",
+        "memory": "class + ify = to put things into CLASSes.",
+        "formation": "class (noun) + -ify (to make, to put into) → classify.",
+        "affixes": ["-ify"], "forms": ["classifies", "classified", "classifying"]
+      },
+      {
+        "word": "classification", "pos": "noun", "role": "derived",
+        "def": "The act of putting things into groups, or a system of such groups.",
+        "bn": "শ্রেণিবিভাগ, শ্রেণিবিন্যাস",
+        "ipa": "/ˌklæsɪfɪˈkeɪʃən/", "say": "klas-ih-fih-KAY-shun",
+        "ex": {
+          "everyday": "The film has an adult classification, so children cannot watch it.",
+          "professional": "We need a simple classification of our products for the new website.",
+          "speaking": "In biology class, I found the classification of animals quite interesting.",
+          "writing": "The classification of jobs as skilled or unskilled does not always reflect their real value to society."
+        },
+        "syn": ["categorization", "grouping", "category"], "ant": [],
+        "col": ["classification system", "classification of animals", "job classification", "broad classification", "classification scheme"],
+        "grammar": "Countable or uncountable noun. Pattern: the classification OF something (INTO groups).",
+        "mistakes": "Do not say \"classification about\". Say \"classification of\". Do not confuse it with \"class\", which is one group, not the system.",
+        "cefr": "C1", "freq": "medium",
+        "memory": "classify → classifiCATION: the y becomes i and -cation is added, like apply → application.",
+        "formation": "classify (verb) + -cation → classification (noun). The y changes to i.",
+        "affixes": ["-ify", "-ation"], "forms": ["classifications"]
+      },
+      {
+        "word": "classified", "pos": "adjective", "role": "derived",
+        "def": "Officially secret and only for certain people to see; also arranged in groups (classified ads).",
+        "bn": "গোপনীয়; শ্রেণিবদ্ধ",
+        "ipa": "/ˈklæsɪfaɪd/", "say": "KLAS-ih-fyd",
+        "ex": {
+          "everyday": "He found his first apartment through a classified ad in the newspaper.",
+          "professional": "Staff must not copy classified documents onto personal devices.",
+          "speaking": "My uncle works for the government, and he cannot talk about his job because it is classified.",
+          "writing": "Journalists sometimes publish classified information because they believe the public has a right to know."
+        },
+        "syn": ["secret", "confidential", "restricted"], "ant": ["public", "unclassified"],
+        "col": ["classified information", "classified documents", "classified ad", "highly classified", "classified material"],
+        "grammar": "Adjective, usually before a noun. It is also the past form of classify (\"The books were classified by subject\"). The meaning \"secret\" is the adjective.",
+        "mistakes": "\"Classified information\" does NOT mean information sorted into groups; it means secret government or company information.",
+        "cefr": "C1", "freq": "medium",
+        "memory": "In spy films, a red stamp on the file says CLASSIFIED = secret.",
+        "formation": "classify (verb) + -ed → classified (adjective). Secret papers were put into a special class.",
+        "affixes": ["-ify", "-ed"], "forms": []
+      },
+      {
+        "word": "class", "pos": "noun", "role": "derived",
+        "def": "A group of things or people of the same kind; a group of students who learn together; a level in society.",
+        "bn": "শ্রেণি",
+        "ipa": "/klæs/", "say": "KLAS",
+        "ex": {
+          "everyday": "There are forty students in my son's class.",
+          "professional": "This printer is the best in its class for small offices.",
+          "speaking": "I come from a middle-class family, and both my parents worked as teachers.",
+          "writing": "Access to good education should not depend on a child's social class."
+        },
+        "syn": ["group", "category", "type"], "ant": [],
+        "col": ["social class", "middle class", "working class", "first class", "in class", "a class of drugs"],
+        "grammar": "Countable noun. \"In class\" = during the lesson. \"The middle class\" can take a singular or plural verb. Before a noun, write it with a hyphen: a middle-class family.",
+        "mistakes": "Do not say \"I read in class nine\". In English you \"are in\" or \"study in\" a class: \"I am in class nine\" or, in American English, \"I am in ninth grade\".",
+        "cefr": "A1", "freq": "high",
+        "memory": "A school CLASS is a group of the same level; to CLASSify is to make such groups.",
+        "formation": "Base noun of the family, from Latin classis (a group). classify = class + -ify.",
+        "affixes": [], "forms": ["classes"]
+      }
+    ]
+  },
+  {
+    "id": "colony",
+    "base": "colony",
+    "lists": ["oxford5000", "ielts"],
+    "topics": ["government", "culture", "globalization", "society"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "A colony is a land controlled by a more powerful country far away. To colonize is to take control of a land in this way; colonization is that process. Colonial describes things connected with colonies. Colonialism is the system or policy of having colonies. A colonist is a person who goes to live in a colony.",
+    "root": { "form": "colonia", "origin": "Latin", "meaning": "a settlement, farm land settled by people from another place" },
+    "usage": {
+      "basic": "My country was ruled by Britain for almost two hundred years.",
+      "improved": "My country was a British colony for almost two hundred years.",
+      "target": "colony",
+      "why": "\"Colony\" names the exact political situation: a land controlled and used by a distant, more powerful country. It is the standard word in history and IELTS essays about culture and globalization.",
+      "avoid": "In Bangladesh and India \"colony\" is also used for a housing area (a staff colony). International readers may not understand this; say \"housing estate\", \"residential area\" or \"staff quarters\" instead."
+    },
+    "related": [
+      { "word": "empire", "note": "A group of countries ruled by one powerful country. An empire has many colonies." },
+      { "word": "settler", "note": "A person who goes to live in a new place. Close to \"colonist\" and more common today." },
+      { "word": "independence", "note": "Freedom from control by another country. A colony fights for or gains independence." }
+    ],
+    "lookalikes": [
+      { "word": "colonel", "note": "An army officer of high rank, pronounced KER-nul. Not related to colony." },
+      { "word": "column", "note": "A tall stone post, or a vertical section of text or numbers. Not in this family." }
+    ],
+    "members": [
+      {
+        "word": "colony", "pos": "noun", "role": "base",
+        "def": "A country or area that is ruled and used by another, more powerful country, often one far away.",
+        "bn": "উপনিবেশ",
+        "ipa": "/ˈkɑːləni/", "say": "KAH-luh-nee",
+        "ex": {
+          "everyday": "My grandfather was born when this region was still a British colony.",
+          "professional": "The trading company set up a colony on the coast to control the sea route.",
+          "speaking": "My country was a colony for a long time, and that history still affects our education system.",
+          "writing": "Many former colonies still use the language of the country that once ruled them."
+        },
+        "syn": ["territory", "settlement"], "ant": [],
+        "col": ["former colony", "British colony", "establish a colony", "a colony of ants", "rule a colony"],
+        "grammar": "Countable noun. Pattern: a colony OF a country (a colony of France). Also used for a group of animals living together: a colony of ants.",
+        "mistakes": "Do not use \"colony\" for a neighborhood in international English. Say \"residential area\". The plural is \"colonies\".",
+        "cefr": "B2", "freq": "high",
+        "memory": "A COLONY is a land that a far-away country CALLs its own.",
+        "formation": "Base noun, from Latin colonia (settlement).",
+        "affixes": [], "forms": ["colonies"]
+      },
+      {
+        "word": "colonial", "pos": "adjective", "role": "derived",
+        "def": "Connected with a colony, or with the time when a country was ruled as a colony.",
+        "bn": "ঔপনিবেশিক",
+        "ipa": "/kəˈloʊniəl/", "say": "kuh-LOH-nee-ul",
+        "ex": {
+          "everyday": "The old part of the city has many beautiful colonial buildings.",
+          "professional": "Several of our current laws date back to the colonial period.",
+          "speaking": "There is a colonial-era railway station in my hometown that tourists love to photograph.",
+          "writing": "The borders of many African states were drawn by colonial powers without regard for local communities."
+        },
+        "syn": ["imperial"], "ant": ["post-colonial"],
+        "col": ["colonial rule", "colonial period", "colonial power", "colonial history", "colonial era", "colonial buildings"],
+        "grammar": "Adjective, almost always before a noun: colonial rule, colonial history.",
+        "mistakes": "The stress moves: KAH-luh-nee (colony) but kuh-LOH-nee-ul (colonial). Do not say \"colony period\"; say \"colonial period\".",
+        "cefr": "B2", "freq": "high",
+        "memory": "colony → colonIAL: change y to i and add -al, like industry → industrial.",
+        "formation": "colony (noun) + -al → colonial (adjective). The y changes to i.",
+        "affixes": ["-al"], "forms": []
+      },
+      {
+        "word": "colonize", "alt": ["colonise"], "pos": "verb", "role": "derived",
+        "def": "To take control of a land and its people and send your own people to live there.",
+        "bn": "উপনিবেশ স্থাপন করা",
+        "ipa": "/ˈkɑːlənaɪz/", "say": "KAH-luh-nyze",
+        "ex": {
+          "everyday": "Weeds quickly colonized the empty garden next door.",
+          "professional": "The documentary explains how European traders colonized the region step by step.",
+          "speaking": "The British colonized my country, so English is still widely used in our courts and offices.",
+          "writing": "Nations that were colonized often lost control of their own natural resources."
+        },
+        "syn": ["occupy", "settle", "take over"], "ant": ["liberate"],
+        "col": ["colonize a country", "colonize a region", "be colonized by", "colonize new land", "colonize Mars"],
+        "grammar": "Transitive verb: colonize + place. Very often passive: was colonized BY Britain. Also used for plants and animals spreading into a new area.",
+        "mistakes": "Do not say \"colonize in India\". Say \"colonize India\". British spelling: colonise.",
+        "cefr": "C1", "freq": "medium",
+        "memory": "colony + ize = to MAKE a place into a colony.",
+        "formation": "colony (noun) + -ize (to make) → colonize. The y is dropped.",
+        "affixes": ["-ize"], "forms": ["colonizes", "colonized", "colonizing"]
+      },
+      {
+        "word": "colonization", "alt": ["colonisation"], "pos": "noun", "role": "derived",
+        "def": "The process of taking control of a land and settling people there.",
+        "bn": "উপনিবেশ স্থাপন, উপনিবেশায়ন",
+        "ipa": "/ˌkɑːlənəˈzeɪʃən/", "say": "kah-luh-nuh-ZAY-shun",
+        "ex": {
+          "everyday": "We watched a film about the colonization of South America.",
+          "professional": "The book studies the economic effects of colonization on local farmers.",
+          "speaking": "I think colonization changed our food, our clothes and even the way we speak.",
+          "writing": "The colonization of Asia and Africa brought wealth to Europe at a great human cost."
+        },
+        "syn": ["occupation", "settlement"], "ant": ["decolonization"],
+        "col": ["European colonization", "the colonization of Africa", "effects of colonization", "centuries of colonization", "space colonization"],
+        "grammar": "Uncountable noun. Pattern: the colonization OF a place (BY a country).",
+        "mistakes": "Colonization is the process of taking a land; colonialism is the system or idea behind it. Do not say \"the colonization on India\"; say \"the colonization of India\".",
+        "cefr": "C1", "freq": "medium",
+        "memory": "colonize + ation: the ACTION of colonizing.",
+        "formation": "colonize (verb) + -ation → colonization (noun). British spelling: colonisation.",
+        "affixes": ["-ize", "-ation"], "forms": []
+      },
+      {
+        "word": "colonialism", "pos": "noun", "role": "derived",
+        "def": "The system in which a powerful country controls other lands and uses their people and resources for its own benefit.",
+        "bn": "উপনিবেশবাদ",
+        "ipa": "/kəˈloʊniəlɪzəm/", "say": "kuh-LOH-nee-uh-liz-um",
+        "ex": {
+          "everyday": "My history teacher explained how colonialism changed the map of the world.",
+          "professional": "The conference will discuss the lasting effects of colonialism on trade.",
+          "speaking": "In my view, colonialism damaged the local industries of my region very badly.",
+          "writing": "Some historians argue that present-day inequality between nations is partly a legacy of colonialism."
+        },
+        "syn": ["imperialism"], "ant": [],
+        "col": ["European colonialism", "the legacy of colonialism", "the end of colonialism", "the effects of colonialism", "resist colonialism"],
+        "grammar": "Uncountable noun. No article in general statements: Colonialism ended in the twentieth century.",
+        "mistakes": "Do not say \"a colonialism\" or \"colonialisms\". It is an uncountable idea, like socialism or racism.",
+        "cefr": "C1", "freq": "medium",
+        "memory": "-ism = a system or belief: capitalism, socialism, colonialism.",
+        "formation": "colonial (adjective) + -ism (system, belief) → colonialism.",
+        "affixes": ["-al", "-ism"], "forms": []
+      },
+      {
+        "word": "colonist", "pos": "noun", "role": "derived",
+        "def": "A person who goes to live in a colony, especially one of the first people to settle there.",
+        "bn": "ঔপনিবেশিক বসতি স্থাপনকারী",
+        "ipa": "/ˈkɑːlənɪst/", "say": "KAH-luh-nist",
+        "ex": {
+          "everyday": "The first colonists built their houses near the river.",
+          "professional": "The museum displays letters written by early colonists to their families in Europe.",
+          "speaking": "I once read a novel about Dutch colonists, and it made me curious about that period.",
+          "writing": "The arrival of European colonists brought new diseases that killed large numbers of native people."
+        },
+        "syn": ["settler", "colonizer"], "ant": ["native"],
+        "col": ["early colonists", "European colonists", "the first colonists", "British colonists", "American colonists"],
+        "grammar": "Countable noun for a person. Usually plural and used about history.",
+        "mistakes": "A colonist is a person who settles in the colony. Do not use it for the ruling country; say \"colonial power\" or \"colonizer\".",
+        "cefr": "C1", "freq": "low",
+        "memory": "-ist is a person: tourist, artist, colonist.",
+        "formation": "colony (noun) + -ist (a person) → colonist. The y is dropped.",
+        "affixes": ["-ist"], "forms": ["colonists"]
+      }
+    ]
+  }
+]

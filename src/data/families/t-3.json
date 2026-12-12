@@ -1,0 +1,1006 @@
+[
+ {
+  "id": "grateful",
+  "base": "grateful",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "business",
+   "everyday"
+  ],
+  "topics": [
+   "society",
+   "culture"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Grateful describes a person who feels thankful. Gratitude is the feeling of being thankful. Gratefully describes doing something in a thankful way. Ungrateful describes someone who does not show thanks for the help they received.",
+  "root": {
+   "form": "gratus",
+   "origin": "Latin",
+   "meaning": "pleasing, thankful"
+  },
+  "usage": {
+   "basic": "Thank you very much for your help with my application.",
+   "improved": "I am very grateful for your help with my application.",
+   "target": "grateful",
+   "why": "\"I am grateful for...\" is warmer and more formal than a plain \"thank you\". It is the standard choice in formal emails, letters and speeches.",
+   "avoid": "Do not use grateful when there is nobody to thank and you are simply pleased: \"I'm glad it's sunny\" is more natural than \"I'm grateful it's sunny\". And never spell it \"greatful\"."
+  },
+  "related": [
+   {
+    "word": "thankful",
+    "note": "Very close in meaning. Thankful is often about relief (thankful that nobody was hurt); grateful is usually directed at a person."
+   },
+   {
+    "word": "appreciate",
+    "note": "There is no verb in this family, so use appreciate or thank: \"I appreciate your help.\""
+   },
+   {
+    "word": "appreciative",
+    "note": "Showing that you value what someone did. More formal than grateful."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "great",
+    "note": "Grateful does not come from great, although they sound the same at the start. This is why \"greatful\" is a very common spelling mistake."
+   },
+   {
+    "word": "gratuity",
+    "note": "Formal word for a tip (extra money for a waiter or driver). Same Latin root, different meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "grateful",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Feeling or showing thanks because someone has helped you or been kind to you.",
+    "bn": "কৃতজ্ঞ",
+    "ipa": "/ˈɡreɪtfəl/",
+    "say": "GRAYT-ful",
+    "ex": {
+     "everyday": "I am so grateful to you for looking after my cat.",
+     "professional": "We would be grateful if you could reply by Friday.",
+     "speaking": "I am grateful to my parents for the sacrifices they made for my education.",
+     "writing": "Citizens may be grateful for public services and still have the right to criticize them."
+    },
+    "syn": [
+     "thankful",
+     "appreciative"
+    ],
+    "ant": [
+     "ungrateful"
+    ],
+    "col": [
+     "grateful for",
+     "grateful to",
+     "deeply grateful",
+     "extremely grateful",
+     "eternally grateful",
+     "I would be grateful if"
+    ],
+    "grammar": "Adjective. Patterns: grateful TO a person FOR a thing; grateful that + clause; I would be grateful if you could... (a very polite written request).",
+    "mistakes": "Spelling: grateful, not \"greatful\". Prepositions: \"I am grateful to you for your help\" — TO the person, FOR the thing.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "GRATeful and GRATitude share GRAT (thanks), like the Spanish word \"gracias\". Nothing to do with GREAT.",
+    "formation": "From the old adjective grate (pleasing, thankful; Latin gratus) + -ful (full of) → grateful.",
+    "affixes": [
+     "-ful"
+    ],
+    "forms": []
+   },
+   {
+    "word": "gratitude",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The feeling of being thankful.",
+    "bn": "কৃতজ্ঞতা",
+    "ipa": "/ˈɡrætɪtuːd/",
+    "say": "GRAT-ih-tood",
+    "ex": {
+     "everyday": "She sent flowers to show her gratitude.",
+     "professional": "I would like to express my gratitude to everyone who worked on this project.",
+     "speaking": "I feel deep gratitude toward my English teacher, who always believed in me.",
+     "writing": "Teaching children gratitude may make them happier and less materialistic."
+    },
+    "syn": [
+     "thankfulness",
+     "appreciation",
+     "thanks"
+    ],
+    "ant": [
+     "ingratitude"
+    ],
+    "col": [
+     "express gratitude",
+     "show gratitude",
+     "deep gratitude",
+     "a debt of gratitude",
+     "gratitude for",
+     "gratitude to"
+    ],
+    "grammar": "Uncountable noun. Patterns: gratitude TO / TOWARD a person FOR a thing. Verbs: express / show / feel gratitude. Opposite noun: ingratitude.",
+    "mistakes": "Not \"give gratitude\" → \"express / show gratitude\". Not \"gratefulness\" in normal use → \"gratitude\". There is no plural.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Gratitude = a grateful attiTUDE.",
+    "formation": "From Latin gratus (thankful) + -itude (a state, as in attitude and solitude). Note the short a: GRAT, not GRAYT.",
+    "affixes": [
+     "-itude"
+    ],
+    "forms": []
+   },
+   {
+    "word": "gratefully",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that shows thanks.",
+    "bn": "কৃতজ্ঞচিত্তে, কৃতজ্ঞতার সঙ্গে",
+    "ipa": "/ˈɡreɪtfəli/",
+    "say": "GRAYT-fuh-lee",
+    "ex": {
+     "everyday": "He gratefully accepted a cup of hot tea after the long walk.",
+     "professional": "All donations will be gratefully received.",
+     "speaking": "When my neighbor offered me a lift in the rain, I gratefully said yes.",
+     "writing": "Communities often gratefully accept foreign aid, yet they may question the conditions attached to it."
+    },
+    "syn": [
+     "thankfully",
+     "appreciatively"
+    ],
+    "ant": [
+     "ungratefully"
+    ],
+    "col": [
+     "gratefully accept",
+     "gratefully received",
+     "gratefully acknowledge",
+     "smile gratefully",
+     "nod gratefully"
+    ],
+    "grammar": "Adverb of manner. Usually before the verb (gratefully accepted) or a past participle (gratefully received). \"Gratefully acknowledged\" is common in formal thanks.",
+    "mistakes": "Spelling: grateful + ly = gratefully, with double l. Not \"gratefuly\" or \"greatfully\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "Signs in charity shops: \"Donations GRATEFULLY received.\"",
+    "formation": "grateful (adjective) + -ly → gratefully (adverb).",
+    "affixes": [
+     "-ful",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "ungrateful",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not showing or feeling thanks when someone has helped you.",
+    "bn": "অকৃতজ্ঞ",
+    "ipa": "/ʌnˈɡreɪtfəl/",
+    "say": "un-GRAYT-ful",
+    "ex": {
+     "everyday": "Do not be ungrateful; your sister spent hours making that cake for you.",
+     "professional": "I do not want to sound ungrateful, but the bonus was smaller than we were promised.",
+     "speaking": "I think it is ungrateful to forget the teachers who helped you succeed.",
+     "writing": "Young people are sometimes called ungrateful, yet many of them care deeply for their elderly parents."
+    },
+    "syn": [
+     "thankless",
+     "unappreciative"
+    ],
+    "ant": [
+     "grateful",
+     "thankful",
+     "appreciative"
+    ],
+    "col": [
+     "an ungrateful child",
+     "sound ungrateful",
+     "seem ungrateful",
+     "ungrateful for",
+     "ungrateful to"
+    ],
+    "grammar": "Adjective. Often used in the phrase \"I don't want to sound / seem ungrateful, but...\" to introduce a polite complaint.",
+    "mistakes": "Not \"ingrateful\" or \"disgrateful\". The adjective takes un- (ungrateful), but the noun takes in- (ingratitude).",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "un + grateful: someone who takes the gift and forgets the giver.",
+    "formation": "un- (not) + grateful → ungrateful.",
+    "affixes": [
+     "un-",
+     "-ful"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "guilt",
+  "base": "guilt",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "crime",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Guilt is the bad feeling you have when you know you did something wrong; it is also the fact of having broken a law. Guilty describes the person who feels this, or who did the crime. Guiltily describes doing something while feeling guilt.",
+  "root": {
+   "form": "gylt",
+   "origin": "Old English",
+   "meaning": "crime, fault, debt"
+  },
+  "usage": {
+   "basic": "I felt bad because I had forgotten my mother's birthday.",
+   "improved": "I felt guilty because I had forgotten my mother's birthday.",
+   "target": "guilty",
+   "why": "\"Bad\" could mean sick, sad or sorry. \"Guilty\" names the exact feeling: you know that you did something wrong.",
+   "avoid": "Do not use guilty for a bad feeling about something that is not your fault. If you are uncomfortable because of your old clothes, you feel \"embarrassed\" or \"ashamed\", not guilty. In court, say \"guilty of murder\", never \"guilty for murder\"."
+  },
+  "related": [
+   {
+    "word": "ashamed",
+    "note": "Feeling bad about who you are or how others see you. Guilty is about what you DID; ashamed is about how you look to yourself or others."
+   },
+   {
+    "word": "regret",
+    "note": "To wish you had not done something. You can regret a choice that hurt only yourself; guilt is usually about a wrong done to others."
+   },
+   {
+    "word": "blame",
+    "note": "To say that someone is responsible for something bad. Others blame you; you feel guilt."
+   },
+   {
+    "word": "innocent",
+    "note": "The opposite of guilty in law: not having done the crime."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "gilt",
+    "note": "Covered with a thin layer of gold. It sounds exactly the same as guilt but has no connection."
+   }
+  ],
+  "members": [
+   {
+    "word": "guilt",
+    "pos": "noun",
+    "role": "base",
+    "def": "The unhappy feeling of knowing you did something wrong; also the fact of having broken a law.",
+    "bn": "অপরাধবোধ; দোষ",
+    "ipa": "/ɡɪlt/",
+    "say": "GILT",
+    "ex": {
+     "everyday": "She was full of guilt after shouting at her little brother.",
+     "professional": "The lawyer argued that there was not enough evidence to prove his client's guilt.",
+     "speaking": "I feel a sense of guilt when I waste food, because so many people go hungry.",
+     "writing": "Working parents often experience guilt about spending too little time with their children."
+    },
+    "syn": [
+     "remorse",
+     "shame",
+     "responsibility"
+    ],
+    "ant": [
+     "innocence"
+    ],
+    "col": [
+     "a sense of guilt",
+     "feelings of guilt",
+     "admit guilt",
+     "prove someone's guilt",
+     "guilt about",
+     "overcome with guilt"
+    ],
+    "grammar": "Uncountable noun. Patterns: guilt ABOUT / OVER something; a sense / feeling of guilt. In law: prove / admit / deny guilt.",
+    "mistakes": "No plural and no \"a\": not \"I have a guilt\" → \"I feel guilt\" or, more naturally, \"I feel guilty\". The u is silent: say GILT.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "The U in gUilt is silent — like a guilty person who keeps quiet.",
+    "formation": "From Old English gylt (crime, fault). The base of guilty.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "guilty",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Feeling bad because you did something wrong; or having broken a law.",
+    "bn": "দোষী; অপরাধবোধে ভোগা",
+    "ipa": "/ˈɡɪlti/",
+    "say": "GIL-tee",
+    "ex": {
+     "everyday": "I feel guilty about eating the last piece of cake.",
+     "professional": "The court found the director guilty of fraud.",
+     "speaking": "I sometimes feel guilty for not calling my grandparents more often.",
+     "writing": "People who are found guilty of minor crimes should do community service instead of going to prison."
+    },
+    "syn": [
+     "ashamed",
+     "remorseful",
+     "responsible"
+    ],
+    "ant": [
+     "innocent",
+     "blameless"
+    ],
+    "col": [
+     "feel guilty",
+     "guilty about",
+     "guilty of",
+     "find someone guilty",
+     "plead guilty",
+     "a guilty conscience"
+    ],
+    "grammar": "Adjective. Feeling: feel guilty ABOUT / FOR (doing) something. Law: guilty OF a crime; find someone guilty; plead guilty / not guilty.",
+    "mistakes": "Not \"guilty for theft\" → \"guilty of theft\". Not \"I am feeling guilt\" in everyday speech → \"I feel guilty\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Two prepositions, two meanings: guilty ABOUT a feeling, guilty OF a crime.",
+    "formation": "guilt (noun) + -y → guilty (adjective).",
+    "affixes": [
+     "-y"
+    ],
+    "forms": []
+   },
+   {
+    "word": "guiltily",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that shows you feel you have done something wrong.",
+    "bn": "অপরাধীর মতো, অপরাধবোধ নিয়ে",
+    "ipa": "/ˈɡɪltəli/",
+    "say": "GIL-tuh-lee",
+    "ex": {
+     "everyday": "The boy looked guiltily at the broken window.",
+     "professional": "He guiltily admitted that he had not read the report before the meeting.",
+     "speaking": "When my mother asked who had eaten the sweets, I smiled guiltily.",
+     "writing": "Consumers may guiltily continue to buy cheap clothing even when they know how it is produced."
+    },
+    "syn": [
+     "sheepishly"
+    ],
+    "ant": [
+     "innocently"
+    ],
+    "col": [
+     "smile guiltily",
+     "look guiltily at",
+     "glance guiltily",
+     "guiltily admit",
+     "laugh guiltily"
+    ],
+    "grammar": "Adverb of manner, found mostly in stories and descriptions of behavior: look / smile / glance guiltily. It is rare in formal essays.",
+    "mistakes": "Spelling: guilty → guiltily (y changes to i). Not \"guiltyly\". In speaking, \"with a guilty look\" is often more natural.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "guilty → guiltILY, like happy → happily: y becomes i.",
+    "formation": "guilty (adjective) + -ly → guiltily (adverb). The y changes to i.",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "humble",
+  "base": "humble",
+  "lists": [
+   "oxford5000",
+   "ielts",
+   "leadership"
+  ],
+  "topics": [
+   "society",
+   "culture"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Humble describes a person who does not think they are better than others, or a thing that is simple and not grand. Humbly describes speaking or acting without pride. Humility is the quality of being humble.",
+  "root": {
+   "form": "humilis",
+   "origin": "Latin",
+   "meaning": "low, close to the ground (from humus, ground)"
+  },
+  "usage": {
+   "basic": "Even after winning the prize, she did not act as if she was better than other people.",
+   "improved": "Even after winning the prize, she remained humble.",
+   "target": "humble",
+   "why": "\"Humble\" names the quality directly and positively. \"Remain humble\" is a natural phrase for someone whose success has not changed their character.",
+   "avoid": "Do not praise yourself with it: \"I am a very humble person\" in an interview sounds like the opposite. Show the quality through an example instead. And never confuse humble with humiliated, which means made to feel ashamed."
+  },
+  "related": [
+   {
+    "word": "modest",
+    "note": "Very close in meaning. Modest = not talking about your own success; humble is deeper = truly not feeling superior. Modest can also mean \"not large\"."
+   },
+   {
+    "word": "down-to-earth",
+    "note": "Informal: practical and friendly, without pretending to be important."
+   },
+   {
+    "word": "arrogant",
+    "note": "The opposite: behaving as if you are better and more important than other people."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "humiliate",
+    "note": "To make someone feel ashamed and stupid, especially in public. It comes from the same Latin root, but the meaning is painful, not positive. Humiliation is not humility."
+   }
+  ],
+  "members": [
+   {
+    "word": "humble",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Not thinking you are better or more important than other people; also: simple, not rich or grand.",
+    "bn": "বিনয়ী, নম্র; সাদাসিধে",
+    "ipa": "/ˈhʌmbəl/",
+    "say": "HUM-bul",
+    "ex": {
+     "everyday": "He is a humble man who never talks about his success.",
+     "professional": "Although she leads a huge company, she stays humble and listens to her junior staff.",
+     "speaking": "I admire my uncle because he came from a humble background and built his own business.",
+     "writing": "Great leaders are often humble enough to admit their mistakes."
+    },
+    "syn": [
+     "modest",
+     "down-to-earth",
+     "simple"
+    ],
+    "ant": [
+     "arrogant",
+     "proud",
+     "boastful"
+    ],
+    "col": [
+     "a humble person",
+     "humble beginnings",
+     "a humble background",
+     "stay humble",
+     "remain humble",
+     "in my humble opinion"
+    ],
+    "grammar": "Adjective. Before a noun or after be / stay / remain. Comparative: humbler or more humble. \"Humble beginnings / background\" = a poor or simple start in life. As a verb, humble means to make someone feel less proud: a humbling experience.",
+    "mistakes": "Do not confuse humble (a good quality) with humiliated (made to feel ashamed). \"I was humbled by their kindness\" is positive; \"I was humiliated\" is very negative.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "HUMble comes from HUMus (ground): a humble person keeps both feet on the ground.",
+    "formation": "From Latin humilis (low), from humus (ground). The base of humbly; the noun humility keeps the Latin shape.",
+    "affixes": [],
+    "forms": [
+     "humbler",
+     "humblest"
+    ]
+   },
+   {
+    "word": "humbly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that shows you do not think you are better than others.",
+    "bn": "বিনীতভাবে, সবিনয়ে",
+    "ipa": "/ˈhʌmbli/",
+    "say": "HUM-blee",
+    "ex": {
+     "everyday": "He humbly thanked everyone who had helped him.",
+     "professional": "She humbly accepted the award on behalf of the whole team.",
+     "speaking": "My grandfather was a respected doctor, but he lived humbly in a small house.",
+     "writing": "Experts should humbly accept that scientific knowledge is always incomplete."
+    },
+    "syn": [
+     "modestly",
+     "respectfully"
+    ],
+    "ant": [
+     "arrogantly",
+     "proudly"
+    ],
+    "col": [
+     "humbly accept",
+     "humbly ask",
+     "humbly thank",
+     "humbly apologize",
+     "live humbly"
+    ],
+    "grammar": "Adverb of manner. Usually before the verb: humbly accept, humbly request. Very formal in requests: \"I humbly ask...\"",
+    "mistakes": "Spelling: humble → humbly (the -le becomes -ly). Not \"humblely\". In modern business emails, \"I would be grateful if...\" sounds more natural than \"I humbly request...\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "humble → humbly, like gentle → gently and simple → simply: -le turns into -ly.",
+    "formation": "humble (adjective) + -ly → humbly (adverb). The final -le becomes -ly.",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "humility",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of not thinking you are better than other people.",
+    "bn": "বিনয়, নম্রতা",
+    "ipa": "/hjuːˈmɪləti/",
+    "say": "hyoo-MIL-uh-tee",
+    "ex": {
+     "everyday": "Losing the match taught the team some humility.",
+     "professional": "A good leader combines confidence with humility.",
+     "speaking": "I think humility is the quality I respect most in successful people.",
+     "writing": "Humility allows people to learn from others, which is essential in a multicultural society."
+    },
+    "syn": [
+     "modesty"
+    ],
+    "ant": [
+     "arrogance",
+     "pride",
+     "vanity"
+    ],
+    "col": [
+     "with humility",
+     "show humility",
+     "great humility",
+     "a lesson in humility",
+     "a sense of humility",
+     "humility and respect"
+    ],
+    "grammar": "Uncountable noun. Patterns: do something WITH humility; show humility; a lesson in humility.",
+    "mistakes": "Do not confuse humility (a good quality) with humiliation (a painful feeling of shame). Not \"He accepted the prize with humiliation\" → \"with humility\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "humILITY = the abILITY to stay humble.",
+    "formation": "From Latin humilitas (lowness). humble (adjective) ↔ humility (noun): the b disappears and the stress moves to -MIL-.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "ideal",
+  "base": "ideal",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "society",
+   "education"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Ideal describes something that is perfect, or the best possible for a purpose. Ideally says what would happen in a perfect situation. Idealism is the belief that a perfect world or very high principles are possible; idealistic describes a person who believes this, sometimes without being realistic.",
+  "root": {
+   "form": "idea",
+   "origin": "Greek",
+   "meaning": "form, pattern, perfect model"
+  },
+  "usage": {
+   "basic": "The best thing would be for every child to have a quiet place to study.",
+   "improved": "Ideally, every child would have a quiet place to study.",
+   "target": "Ideally",
+   "why": "\"Ideally\" tells the reader that you are describing a perfect situation, and quietly admits that reality is different. One word replaces \"the best thing would be\".",
+   "avoid": "Do not use ideal for something that is just good: \"The food was ideal\" sounds odd — ideal means perfect FOR a purpose (\"ideal for a picnic\"). And idealistic is not always praise: it can suggest that someone is not realistic."
+  },
+  "related": [
+   {
+    "word": "idea",
+    "note": "A thought or plan. Ideal was built from idea, but today idea is an ordinary thought, while an ideal is a perfect standard."
+   },
+   {
+    "word": "perfect",
+    "note": "Without any fault. Ideal = perfect for one particular purpose or person."
+   },
+   {
+    "word": "realistic",
+    "note": "Accepting things as they really are. The usual opposite of idealistic."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "idle",
+    "note": "Not working or not being used; lazy. Pronounced EYE-dl."
+   },
+   {
+    "word": "idol",
+    "note": "A person who is greatly loved and admired, such as a pop star; also a statue that people worship. It sounds the same as idle."
+   }
+  ],
+  "members": [
+   {
+    "word": "ideal",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Perfect, or the best possible for a particular purpose.",
+    "bn": "আদর্শ, সবচেয়ে উপযুক্ত",
+    "ipa": "/aɪˈdiːəl/",
+    "say": "eye-DEE-ul",
+    "ex": {
+     "everyday": "This park is ideal for a family picnic.",
+     "professional": "She is the ideal candidate for the position.",
+     "speaking": "My ideal weekend would be a quiet day at home with a good book.",
+     "writing": "In an ideal world, every citizen would have equal access to healthcare."
+    },
+    "syn": [
+     "perfect",
+     "best",
+     "optimal"
+    ],
+    "ant": [
+     "unsuitable",
+     "imperfect"
+    ],
+    "col": [
+     "ideal for",
+     "an ideal place",
+     "the ideal candidate",
+     "an ideal solution",
+     "ideal conditions",
+     "in an ideal world"
+    ],
+    "grammar": "Adjective. Pattern: ideal FOR someone / something. It already means \"perfect\", so it is not used with \"very\" or \"more\". It is also a noun: an ideal = a perfect standard or principle (the ideals of freedom and equality).",
+    "mistakes": "Not \"very ideal\" or \"more ideal\" → \"ideal\" or \"absolutely ideal\". Do not confuse it with idea: \"a good idea\" (a thought), \"an ideal place\" (a perfect place).",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "idea + L: an ideaL is your idea of something perfect.",
+    "formation": "idea (noun) + -al (adjective ending) → ideal.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "ideally",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a perfect situation; in the best possible way.",
+    "bn": "আদর্শভাবে; সবচেয়ে ভালো হয় যদি",
+    "ipa": "/aɪˈdiːəli/",
+    "say": "eye-DEE-uh-lee",
+    "ex": {
+     "everyday": "Ideally, we should leave before eight to avoid the traffic.",
+     "professional": "The new office is ideally located near the main train station.",
+     "speaking": "Ideally, I would like to work for an international company after I graduate.",
+     "writing": "Ideally, governments would fund both healthcare and education fully, but budgets are limited."
+    },
+    "syn": [
+     "preferably",
+     "perfectly"
+    ],
+    "ant": [],
+    "col": [
+     "ideally suited",
+     "ideally located",
+     "ideally placed",
+     "ideally situated",
+     "ideally, we would"
+    ],
+    "grammar": "Two uses. 1) Sentence adverb at the start, with a comma: Ideally, ... (often with would or should). 2) Before a past participle: ideally suited / located / placed.",
+    "mistakes": "After \"Ideally,\" use would or should, because you are describing a wish, not a fact: \"Ideally, everyone would recycle\", not \"Ideally, everyone recycles\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Ideally = \"in an ideal world\". If you can say one, you can say the other.",
+    "formation": "ideal (adjective) + -ly → ideally (adverb), with double l.",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "idealistic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Believing that a perfect life or world is possible, even when this is not realistic.",
+    "bn": "আদর্শবাদী",
+    "ipa": "/ˌaɪdiəˈlɪstɪk/",
+    "say": "eye-dee-uh-LIS-tik",
+    "ex": {
+     "everyday": "My younger brother is idealistic and thinks he can change the world alone.",
+     "professional": "The plan is idealistic; we do not have the budget to do all of this.",
+     "speaking": "When I was a teenager, I was quite idealistic about how fair life would be.",
+     "writing": "Some critics consider a world without borders an idealistic dream."
+    },
+    "syn": [
+     "optimistic",
+     "romantic",
+     "unrealistic"
+    ],
+    "ant": [
+     "realistic",
+     "practical",
+     "cynical"
+    ],
+    "col": [
+     "young and idealistic",
+     "idealistic views",
+     "an idealistic vision",
+     "too idealistic",
+     "idealistic about"
+    ],
+    "grammar": "Adjective. Before a noun or after be. It can be praise (having high principles) or light criticism (not practical) — the context decides. The person is an idealist.",
+    "mistakes": "Do not confuse it with ideal. \"An ideal teacher\" is a perfect teacher; \"an idealistic teacher\" is one who believes in high principles and may expect too much.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "IdealISTIC and realISTIC are a pair: one sees the world as it should be, the other as it is.",
+    "formation": "ideal + -ist (a person) + -ic (adjective ending) → idealistic.",
+    "affixes": [
+     "-ist",
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "idealism",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The belief that a perfect world or very high principles can be achieved.",
+    "bn": "আদর্শবাদ",
+    "ipa": "/aɪˈdiːəlɪzəm/",
+    "say": "eye-DEE-uh-liz-um",
+    "ex": {
+     "everyday": "He has lost the idealism he had as a student.",
+     "professional": "Her idealism inspired the team, but the investors wanted to see a realistic plan.",
+     "speaking": "I think young people bring energy and idealism to politics, which is a good thing.",
+     "writing": "Youthful idealism often drives social change, although it must be balanced with practical experience."
+    },
+    "syn": [
+     "optimism"
+    ],
+    "ant": [
+     "realism",
+     "cynicism"
+    ],
+    "col": [
+     "youthful idealism",
+     "political idealism",
+     "a sense of idealism",
+     "lose your idealism",
+     "idealism and realism"
+    ],
+    "grammar": "Uncountable noun, often contrasted with realism. The person is an idealist. The verb idealize means to see someone or something as better than it really is.",
+    "mistakes": "No plural and no \"an\": not \"an idealism\". Do not use it for a single principle: \"the ideal of equality\" (a principle), \"his idealism\" (his belief in such principles).",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ism = a belief or system: realism, optimism, idealism.",
+    "formation": "ideal + -ism (a belief) → idealism.",
+    "affixes": [
+     "-ism"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "important",
+  "base": "important",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "education",
+   "society"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Important describes something that matters a lot. Importance is the noun: how much something matters. Importantly is used to point at the main point (\"more importantly\"). Unimportant is the opposite.",
+  "root": {
+   "form": "importare",
+   "origin": "Latin",
+   "meaning": "to bring in; to matter"
+  },
+  "usage": {
+   "basic": "Many people do not understand how much sleep matters for health.",
+   "improved": "Many people do not understand the importance of sleep for health.",
+   "target": "importance",
+   "why": "\"The importance of + noun\" turns a whole clause into a noun phrase. This is typical of academic writing and lets you build longer, clearer sentences.",
+   "avoid": "Do not repeat \"very important\" in every paragraph of an essay. Change it: essential, vital, crucial, significant. And when you mean that you care about something personally, say \"important to me\", not \"important for me\"."
+  },
+  "related": [
+   {
+    "word": "significant",
+    "note": "Important and large enough to notice. Common in academic writing: a significant increase."
+   },
+   {
+    "word": "essential",
+    "note": "So important that you cannot do without it. Stronger than important."
+   },
+   {
+    "word": "crucial",
+    "note": "Extremely important because other things depend on it: a crucial decision."
+   },
+   {
+    "word": "trivial",
+    "note": "The opposite: small and not worth worrying about."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "import",
+    "note": "To bring goods into a country. It shares the Latin origin, but in modern English it is a separate family about trade."
+   },
+   {
+    "word": "impotent",
+    "note": "Having no power to change things. It looks like important without the r and with -ent instead of -ant — check your spelling."
+   }
+  ],
+  "members": [
+   {
+    "word": "important",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Having great value, meaning or effect; mattering a lot.",
+    "bn": "গুরুত্বপূর্ণ",
+    "ipa": "/ɪmˈpɔːrtnt/",
+    "say": "im-POR-tnt",
+    "ex": {
+     "everyday": "It is important to drink enough water in hot weather.",
+     "professional": "Customer feedback plays an important role in product development.",
+     "speaking": "Family is the most important thing in my life.",
+     "writing": "It is important that governments invest in renewable energy."
+    },
+    "syn": [
+     "significant",
+     "essential",
+     "vital",
+     "crucial"
+    ],
+    "ant": [
+     "unimportant",
+     "minor",
+     "trivial"
+    ],
+    "col": [
+     "an important role",
+     "an important factor",
+     "it is important to",
+     "important to",
+     "important for",
+     "vitally important"
+    ],
+    "grammar": "Adjective. Patterns: It is important to do something; It is important that + clause; important TO someone (they care about it); important FOR something (it is needed for a result). Comparative: more important.",
+    "mistakes": "Not \"It is important learning English\" → \"It is important to learn English\". Not \"importanter\" → \"more important\". \"Important to me\" = I care about it.",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "The stress is on PORT: im-POR-tant. An important ship must reach its PORT.",
+    "formation": "From Latin importare (to bring in; to matter). The ending -ant makes an adjective.",
+    "affixes": [
+     "-ant"
+    ],
+    "forms": []
+   },
+   {
+    "word": "importance",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being important; how much something matters.",
+    "bn": "গুরুত্ব",
+    "ipa": "/ɪmˈpɔːrtns/",
+    "say": "im-POR-tns",
+    "ex": {
+     "everyday": "My parents always stressed the importance of good manners.",
+     "professional": "This report highlights the importance of regular staff training.",
+     "speaking": "I only understood the importance of exercise after I became ill last year.",
+     "writing": "The importance of early childhood education cannot be overestimated."
+    },
+    "syn": [
+     "significance",
+     "value",
+     "weight"
+    ],
+    "ant": [
+     "insignificance"
+    ],
+    "col": [
+     "the importance of",
+     "of great importance",
+     "of vital importance",
+     "attach importance to",
+     "stress the importance of",
+     "growing importance"
+    ],
+    "grammar": "Uncountable noun. Patterns: the importance OF something; be OF great / vital / little importance (formal = be very / not very important); attach / give importance TO something.",
+    "mistakes": "Not \"importances\" and not \"give importance on\" → \"give / attach importance to\". Spelling: -ance, not \"importence\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "The essay phrase to keep ready: \"the importance of + noun\" — of education, of sleep, of family.",
+    "formation": "important (adjective): -ant changes to -ance → importance (noun).",
+    "affixes": [
+     "-ance"
+    ],
+    "forms": []
+   },
+   {
+    "word": "importantly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Used to show that a point matters a lot, often the main point.",
+    "bn": "গুরুত্বপূর্ণভাবে; গুরুত্বপূর্ণ বিষয় হলো",
+    "ipa": "/ɪmˈpɔːrtntli/",
+    "say": "im-POR-tnt-lee",
+    "ex": {
+     "everyday": "The flat is cheap and, more importantly, close to my office.",
+     "professional": "Most importantly, the new system must protect our customers' data.",
+     "speaking": "I chose this course because it is interesting and, more importantly, useful for my career.",
+     "writing": "More importantly, public transport reduces the pollution that damages people's health."
+    },
+    "syn": [
+     "significantly",
+     "crucially"
+    ],
+    "ant": [],
+    "col": [
+     "more importantly",
+     "most importantly",
+     "equally importantly",
+     "just as importantly",
+     "perhaps more importantly"
+    ],
+    "grammar": "Adverb, used mainly as a linking phrase: More importantly, ... / Most importantly, ... followed by a comma. It introduces a point that is stronger than the one before.",
+    "mistakes": "Do not use it alone to mean \"in an important way\": not \"He spoke importantly\". Use it in \"more / most importantly\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Save your strongest argument for last and open it with \"Most importantly,\".",
+    "formation": "important (adjective) + -ly → importantly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unimportant",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not important; not mattering much.",
+    "bn": "গুরুত্বহীন",
+    "ipa": "/ˌʌnɪmˈpɔːrtnt/",
+    "say": "un-im-POR-tnt",
+    "ex": {
+     "everyday": "Do not worry about such unimportant details.",
+     "professional": "We wasted an hour discussing relatively unimportant issues.",
+     "speaking": "To me, the brand of my phone is unimportant as long as it works well.",
+     "writing": "No citizen should feel that their vote is unimportant."
+    },
+    "syn": [
+     "minor",
+     "trivial",
+     "insignificant"
+    ],
+    "ant": [
+     "important",
+     "significant",
+     "vital"
+    ],
+    "col": [
+     "relatively unimportant",
+     "seem unimportant",
+     "unimportant details",
+     "an unimportant matter",
+     "small and unimportant"
+    ],
+    "grammar": "Adjective. Before a noun or after be / seem / feel. Often with relatively, quite or completely.",
+    "mistakes": "Not \"inimportant\" or \"not importance\". The prefix is un-: unimportant. In formal writing, \"insignificant\" or \"minor\" is often a stronger choice.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "un + important. If it will not matter next week, it is unimportant.",
+    "formation": "un- (not) + important → unimportant.",
+    "affixes": [
+     "un-"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,687 @@
+[
+  {
+    "id": "breathe",
+    "base": "breathe",
+    "lists": ["oxford3000", "essential", "healthcare", "everyday", "ielts"],
+    "topics": ["healthcare", "environment"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "To breathe is the action of taking air in and out. A breath is one amount of air that you take in. Breathing is the continuous process. Breathless describes someone who cannot breathe easily, for example after running. Breathtaking describes something so beautiful or surprising that it seems to stop your breath.",
+    "usage": {
+      "basic": "The view from the top of the mountain was extremely beautiful.",
+      "improved": "The view from the top of the mountain was breathtaking.",
+      "target": "breathtaking",
+      "why": "\"Breathtaking\" is a strong, vivid adjective: the view is so beautiful that you forget to breathe for a moment. It lifts a speaking answer far above \"very beautiful\".",
+      "avoid": "Do not use \"breathtaking\" for ordinary nice things: \"a breathtaking cup of tea\" sounds silly. Also never write \"breath\" when you need the verb: \"I cannot breath\" is a spelling mistake for \"I cannot breathe\"."
+    },
+    "related": [
+      { "word": "inhale", "note": "To breathe in. More formal; the opposite is exhale (to breathe out)." },
+      { "word": "respiratory", "note": "The medical adjective for breathing: respiratory disease, the respiratory system." },
+      { "word": "gasp", "note": "To take a quick, loud breath because of surprise, pain or lack of air." }
+    ],
+    "lookalikes": [
+      { "word": "breadth", "note": "The distance from side to side; width. It has a d in the middle and no connection with breathing." },
+      { "word": "bread", "note": "The food. Breath (BRETH) and bread (BRED) are different in the last sound only." }
+    ],
+    "members": [
+      {
+        "word": "breathe",
+        "pos": "verb",
+        "role": "base",
+        "def": "To take air into your body and let it out again.",
+        "bn": "শ্বাস নেওয়া, নিঃশ্বাস নেওয়া",
+        "ipa": "/briːð/",
+        "say": "BREEDH",
+        "ex": {
+          "everyday": "Open the window; I need to breathe some fresh air.",
+          "professional": "The patient was breathing normally when the ambulance arrived.",
+          "speaking": "When I feel stressed, I close my eyes and breathe slowly for a minute or two.",
+          "writing": "Residents of large industrial cities breathe polluted air every day of their lives."
+        },
+        "syn": ["inhale", "respire"],
+        "ant": ["suffocate"],
+        "col": ["breathe deeply", "breathe in", "breathe out", "breathe fresh air", "breathe normally", "hard to breathe"],
+        "grammar": "Verb, with or without an object: \"He is breathing\" / \"We breathe air\". Phrasal verbs: breathe IN, breathe OUT. Pattern: breathe through your nose / mouth.",
+        "mistakes": "Spelling and sound: the verb has a final e, a long vowel and a soft th as in \"the\" (breathe = BREEDH). The noun has no e and a short vowel (breath = BRETH). Do not write \"I can't breath\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "The verb is longer: breathE has an extra E and a long EE sound, because the action takes time.",
+        "formation": "breath (noun) + -e → breathe (verb). The vowel becomes long and the th becomes soft, as in \"the\".",
+        "affixes": [],
+        "forms": ["breathes", "breathed", "breathing"]
+      },
+      {
+        "word": "breath",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The air that goes into and out of your body; one act of taking air in.",
+        "bn": "শ্বাস, নিঃশ্বাস, দম",
+        "ipa": "/breθ/",
+        "say": "BRETH",
+        "ex": {
+          "everyday": "Take a deep breath and tell me what happened.",
+          "professional": "Shortness of breath is one of the main symptoms that doctors look for.",
+          "speaking": "I was out of breath after climbing the stairs to the fifth floor, so I decided to start exercising.",
+          "writing": "A short walk in a park offers city residents a welcome breath of fresh air."
+        },
+        "syn": ["air", "inhalation"],
+        "ant": [],
+        "col": ["take a deep breath", "out of breath", "hold your breath", "catch your breath", "shortness of breath", "a breath of fresh air"],
+        "grammar": "Countable (take a deep breath; two quick breaths) or uncountable (out of breath, short of breath). Fixed phrases: hold your breath, catch your breath, bad breath, a breath of fresh air (= a pleasant change).",
+        "mistakes": "Do not say \"take a deep breathe\" or \"out of breathe\": the noun is \"breath\". Say \"take a breath\", not \"make a breath\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "breath = short word, short sound (BRETH), one small amount of air.",
+        "formation": "The base noun of the family, from Old English. The verb adds -e: breath → breathe.",
+        "affixes": [],
+        "forms": ["breaths"]
+      },
+      {
+        "word": "breathing",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The process of taking air into your body and letting it out again.",
+        "bn": "শ্বাস-প্রশ্বাস",
+        "ipa": "/ˈbriːðɪŋ/",
+        "say": "BREE-dhing",
+        "ex": {
+          "everyday": "His breathing became slow and regular as he fell asleep.",
+          "professional": "Nurses check each patient's breathing and heart rate every four hours.",
+          "speaking": "I do breathing exercises every morning, and they really help me to stay calm.",
+          "writing": "Air pollution is a major cause of breathing problems among children in urban areas."
+        },
+        "syn": ["respiration"],
+        "ant": [],
+        "col": ["breathing problems", "breathing exercises", "heavy breathing", "breathing difficulties", "deep breathing", "breathing space"],
+        "grammar": "Uncountable noun. Often used before another noun: breathing problems, breathing exercises. \"Breathing space\" = a short time to rest or think.",
+        "mistakes": "Do not say \"breath problems\" or \"breath exercises\". The usual phrases are \"breathing problems\" and \"breathing exercises\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "One BREATH is a single moment; BREATHING goes on all day and all night.",
+        "formation": "breathe (verb) + -ing → breathing (noun, the process). The final e is dropped.",
+        "affixes": ["-ing"],
+        "forms": []
+      },
+      {
+        "word": "breathless",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Breathing very fast or with difficulty, usually after hard exercise or because of strong feeling.",
+        "bn": "হাঁপিয়ে ওঠা, দম ফুরিয়ে যাওয়া",
+        "ipa": "/ˈbreθləs/",
+        "say": "BRETH-lus",
+        "ex": {
+          "everyday": "I was breathless after running for the bus.",
+          "professional": "Patients who become breathless after light activity should be examined by a doctor.",
+          "speaking": "The climb left me completely breathless, but the view at the top was worth it.",
+          "writing": "People with heart disease may feel breathless even after walking a short distance."
+        },
+        "syn": ["out of breath", "panting", "gasping"],
+        "ant": [],
+        "col": ["feel breathless", "leave someone breathless", "become breathless", "breathless with excitement", "slightly breathless"],
+        "grammar": "Adjective, mostly after a verb: be / feel / become breathless; something leaves you breathless. Pattern: breathless WITH excitement / fear.",
+        "mistakes": "It does not mean \"dead\" or \"not breathing\". A breathless person is breathing very fast. In everyday speech \"out of breath\" is more common.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "After a race you have LESS BREATH than you need: you are BREATHLESS.",
+        "formation": "breath (noun) + -less (without) → breathless.",
+        "affixes": ["-less"],
+        "forms": []
+      },
+      {
+        "word": "breathtaking",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Extremely beautiful, exciting or surprising.",
+        "bn": "শ্বাসরুদ্ধকর, অপূর্ব সুন্দর",
+        "ipa": "/ˈbreθteɪkɪŋ/",
+        "say": "BRETH-tay-king",
+        "ex": {
+          "everyday": "The sunset over the sea was breathtaking.",
+          "professional": "The hotel offers breathtaking views of the mountains from every room.",
+          "speaking": "I visited Sajek Valley last year, and the scenery there was absolutely breathtaking.",
+          "writing": "Tourism can threaten the very landscapes whose breathtaking beauty attracts visitors."
+        },
+        "syn": ["stunning", "spectacular", "magnificent", "awe-inspiring"],
+        "ant": ["ordinary", "unimpressive", "dull"],
+        "col": ["breathtaking view", "breathtaking scenery", "breathtaking beauty", "absolutely breathtaking", "breathtaking speed"],
+        "grammar": "Adjective. Before a noun (a breathtaking view) or after be. It is already very strong, so say \"absolutely breathtaking\", not \"very breathtaking\".",
+        "mistakes": "Write it as one word with no e after breath: breathtaking, not \"breathetaking\" or \"breath taking\". Do not say \"very breathtaking\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A view so beautiful that it TAKES your BREATH away = BREATHTAKING.",
+        "formation": "Compound: breath + taking (from \"take your breath away\") → breathtaking.",
+        "affixes": ["-ing"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "sleep",
+    "base": "sleep",
+    "lists": ["oxford3000", "essential", "healthcare", "everyday", "ielts"],
+    "topics": ["healthcare"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Sleep is both the action (verb) and the state of rest (noun). Asleep describes a person who is sleeping now. Sleepy describes a person who wants to sleep. Sleepless describes a night without sleep. To oversleep is to sleep longer than you planned.",
+    "usage": {
+      "basic": "I could not sleep at all last night because I was worried about the interview.",
+      "improved": "I had a sleepless night because I was worried about the interview.",
+      "target": "sleepless",
+      "why": "\"A sleepless night\" is a natural fixed phrase. It turns a long clause into an adjective and a noun, which sounds more fluent.",
+      "avoid": "\"Sleep\" means to BE in the state of rest, not to start it. For the time you start, say \"go to bed\" or \"fall asleep\": \"I went to bed at eleven\", not \"I slept at eleven\"."
+    },
+    "related": [
+      { "word": "nap", "note": "A short sleep during the day: \"take a nap\"." },
+      { "word": "insomnia", "note": "The medical word for the problem of not being able to sleep night after night." },
+      { "word": "rest", "note": "To relax and stop working. You can rest without sleeping." },
+      { "word": "doze", "note": "To sleep lightly for a short time, often without planning to: \"doze off in front of the TV\"." }
+    ],
+    "lookalikes": [
+      { "word": "slip", "note": "To slide and almost fall. Sleep has a long ee (SLEEP); slip has a short i (SLIP). Practice the two sounds." },
+      { "word": "sleeve", "note": "The part of a shirt that covers your arm." }
+    ],
+    "members": [
+      {
+        "word": "sleep",
+        "pos": "verb",
+        "role": "base",
+        "def": "To rest with your eyes closed and your mind and body not active, as people do at night.",
+        "bn": "ঘুমানো",
+        "ipa": "/sliːp/",
+        "say": "SLEEP",
+        "ex": {
+          "everyday": "The baby sleeps for about twelve hours a day.",
+          "professional": "Drivers who have slept for less than five hours should not be on the road.",
+          "speaking": "I usually sleep for about seven hours, but on weekends I sleep a little longer.",
+          "writing": "Teenagers who sleep fewer than eight hours a night tend to perform worse at school."
+        },
+        "syn": ["rest", "doze", "nap"],
+        "ant": ["wake"],
+        "col": ["sleep well", "sleep badly", "sleep late", "sleep for eight hours", "sleep soundly", "sleep through the night"],
+        "grammar": "Intransitive verb (no object). Irregular: sleep, slept, slept. Use FOR with a length of time (sleep for six hours). \"Sleep in\" = stay in bed late on purpose. \"Sleep late\" = wake up late in the morning.",
+        "mistakes": "Do not say \"I slept at 11 p.m.\" for the starting time; say \"I went to bed at 11\" or \"I fell asleep at 11\". The past form is \"slept\", not \"sleeped\".",
+        "cefr": "A1",
+        "freq": "high",
+        "memory": "sLEEP has a long EE, like the long hours you spend doing it. Past: slEPT, short and finished.",
+        "formation": "A base verb from Old English. The noun has the same form.",
+        "affixes": [],
+        "forms": ["sleeps", "slept", "sleeping"]
+      },
+      {
+        "word": "sleep",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The natural state of rest in which your eyes are closed and your mind is not active.",
+        "bn": "ঘুম, নিদ্রা",
+        "ipa": "/sliːp/",
+        "say": "SLEEP",
+        "ex": {
+          "everyday": "I need to get some sleep before the long drive tomorrow.",
+          "professional": "Lack of sleep reduces concentration and increases the number of accidents at work.",
+          "speaking": "I do not get enough sleep on weekdays, so I try to catch up on Fridays.",
+          "writing": "Sufficient sleep is as important to good health as a balanced diet and regular exercise."
+        },
+        "syn": ["rest", "slumber"],
+        "ant": ["wakefulness"],
+        "col": ["get enough sleep", "lack of sleep", "go to sleep", "a good night's sleep", "deep sleep", "eight hours of sleep"],
+        "grammar": "Usually uncountable (get some sleep, lack of sleep). Singular with \"a\" when there is an adjective: a deep sleep, a good night's sleep. Patterns: go TO sleep, get TO sleep, talk IN your sleep.",
+        "mistakes": "Do not say \"I take sleep\" or \"I did a sleep\". Say \"I get enough sleep\" or \"I had a good sleep\". Do not say \"sleeps\" for quantity: \"eight hours of sleep\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "Verbs that go with the noun: GET sleep, GO TO sleep, LOSE sleep.",
+        "formation": "Same form as the verb sleep. No ending is added.",
+        "affixes": [],
+        "forms": []
+      },
+      {
+        "word": "asleep",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Sleeping; not awake.",
+        "bn": "ঘুমন্ত, ঘুমিয়ে থাকা",
+        "ipa": "/əˈsliːp/",
+        "say": "uh-SLEEP",
+        "ex": {
+          "everyday": "Be quiet; the children are asleep.",
+          "professional": "The security guard was found asleep at his desk during the night shift.",
+          "speaking": "I often fall asleep while reading, so I keep a book beside my bed.",
+          "writing": "Drivers who fall asleep at the wheel cause thousands of serious accidents every year."
+        },
+        "syn": ["sleeping", "dozing"],
+        "ant": ["awake"],
+        "col": ["fall asleep", "be fast asleep", "sound asleep", "half asleep", "asleep at the wheel", "stay asleep"],
+        "grammar": "Adjective used only AFTER a verb: be asleep, fall asleep, stay asleep. It is never used before a noun. To make it stronger, say \"fast asleep\" or \"sound asleep\".",
+        "mistakes": "Do not say \"an asleep baby\"; say \"a sleeping baby\". Do not say \"I fell sleep\" or \"very asleep\"; say \"I fell asleep\" and \"fast asleep\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "The a- words describe a state and come after the verb: asleep, awake, alive, alone.",
+        "formation": "a- (in the state of) + sleep → asleep.",
+        "affixes": ["a-"],
+        "forms": []
+      },
+      {
+        "word": "sleepy",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Feeling that you need to sleep; also, describing a quiet place where little happens.",
+        "bn": "ঘুম-ঘুম ভাব হওয়া, তন্দ্রাচ্ছন্ন; নিরিবিলি (জায়গা)",
+        "ipa": "/ˈsliːpi/",
+        "say": "SLEE-pee",
+        "ex": {
+          "everyday": "I always feel sleepy after a big lunch.",
+          "professional": "This medicine may make you sleepy, so do not operate machinery after taking it.",
+          "speaking": "I grew up in a sleepy little town where everybody knew each other.",
+          "writing": "Students who use their phones late at night are often too sleepy to concentrate in morning classes."
+        },
+        "syn": ["drowsy", "tired", "quiet"],
+        "ant": ["alert", "wide awake", "lively"],
+        "col": ["feel sleepy", "get sleepy", "a sleepy town", "sleepy eyes", "make someone sleepy"],
+        "grammar": "Adjective. After feel / be / get / look, or before a noun (a sleepy child, a sleepy village). Comparative: sleepier, sleepiest.",
+        "mistakes": "Sleepy = you WANT to sleep; asleep = you ARE sleeping. \"I was sleepy in class\" (still awake) is different from \"I was asleep in class\". Do not say \"I am feeling sleep\".",
+        "cefr": "B1",
+        "freq": "medium",
+        "memory": "sleepY = readY for sleep, but not there yet.",
+        "formation": "sleep (noun) + -y (having the quality of) → sleepy.",
+        "affixes": ["-y"],
+        "forms": ["sleepier", "sleepiest"]
+      },
+      {
+        "word": "sleepless",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Without sleep; not able to sleep.",
+        "bn": "নিদ্রাহীন, ঘুমহীন",
+        "ipa": "/ˈsliːpləs/",
+        "say": "SLEEP-lus",
+        "ex": {
+          "everyday": "We had a sleepless night because the neighbors were having a party.",
+          "professional": "After several sleepless nights, the team finally delivered the project on time.",
+          "speaking": "I spent a sleepless night before my IELTS test because I was so anxious.",
+          "writing": "New parents often endure months of sleepless nights, which can affect their performance at work."
+        },
+        "syn": ["wakeful", "restless"],
+        "ant": ["restful"],
+        "col": ["a sleepless night", "sleepless nights", "spend a sleepless night", "lie sleepless", "sleepless hours"],
+        "grammar": "Adjective, nearly always before the noun \"night\" or \"nights\". After a verb it is literary: She lay sleepless.",
+        "mistakes": "Do not say \"I was sleepless yesterday\" in normal speech; say \"I could not sleep\" or \"I had a sleepless night\". Do not confuse it with \"sleepy\" (wanting to sleep).",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "-less = without. A SLEEPLESS night is a night without sleep.",
+        "formation": "sleep (noun) + -less (without) → sleepless.",
+        "affixes": ["-less"],
+        "forms": []
+      },
+      {
+        "word": "oversleep",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To sleep longer than you planned, so that you wake up late.",
+        "bn": "বেশি ঘুমিয়ে ফেলে দেরিতে ওঠা",
+        "ipa": "/ˌoʊvərˈsliːp/",
+        "say": "oh-ver-SLEEP",
+        "ex": {
+          "everyday": "Sorry I am late; I overslept this morning.",
+          "professional": "He missed the client meeting because he overslept after a late flight.",
+          "speaking": "I set two alarms on exam days because I am afraid that I will oversleep.",
+          "writing": "Students who regularly oversleep and miss morning lectures are likely to fall behind in their studies."
+        },
+        "syn": ["sleep late"],
+        "ant": [],
+        "col": ["oversleep and miss the bus", "oversleep by an hour", "oversleep this morning", "afraid to oversleep", "oversleep again"],
+        "grammar": "Intransitive verb (no object). Irregular like sleep: oversleep, overslept, overslept. It is an accident. \"Sleep in\" means staying in bed late on purpose.",
+        "mistakes": "Do not say \"I slept over\": \"sleep over\" means to stay the night at a friend's house. Do not say \"I got up late because of oversleep\"; say \"because I overslept\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "over- = too much. OVERsleep = sleep too much, like overeat and overwork.",
+        "formation": "over- (too much) + sleep → oversleep.",
+        "affixes": ["over-"],
+        "forms": ["oversleeps", "overslept", "oversleeping"]
+      }
+    ]
+  },
+  {
+    "id": "tire",
+    "base": "tire",
+    "lists": ["oxford3000", "essential", "healthcare", "everyday"],
+    "topics": ["healthcare", "employment"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "To tire is to lose energy or to make someone lose energy. Tired describes the person who feels this. Tiring describes the activity that causes it. Tiredness is the name of the feeling. Tireless describes a person who works hard and never seems to get tired.",
+    "usage": {
+      "basic": "The journey made me feel very weak and without energy.",
+      "improved": "The journey was very tiring.",
+      "target": "tiring",
+      "why": "\"Tiring\" describes the cause directly. The sentence becomes shorter and it shows that you control the -ing / -ed pair: the journey is tiring, so the traveler is tired.",
+      "avoid": "Do not mix the pair. \"I am tiring\" does not mean \"I feel tired\"; it would mean that you make other people tired. And \"tired\" is not the same as \"sleepy\": you can be tired after sport without wanting to sleep."
+    },
+    "related": [
+      { "word": "exhausted", "note": "Extremely tired, with no energy left. Stronger than tired; do not use \"very\" with it." },
+      { "word": "fatigue", "note": "A formal and medical noun for great tiredness: driver fatigue, chronic fatigue." },
+      { "word": "weary", "note": "Tired after a long effort. More literary than tired." },
+      { "word": "tiresome", "note": "Annoying or boring, not physically hard: a tiresome habit. It is formed from tire but is much less common than tiring." }
+    ],
+    "lookalikes": [
+      { "word": "tyre", "note": "The rubber ring around a car or bicycle wheel. This is the British spelling; in American English it is spelled \"tire\", exactly like the verb, but it is a completely different word." },
+      { "word": "tried", "note": "The past form of try. Tired and tried have the same letters; check the order of i and r." },
+      { "word": "retire", "note": "To stop working because of age. It contains the letters of tire but has a different origin." }
+    ],
+    "members": [
+      {
+        "word": "tire",
+        "pos": "verb",
+        "role": "base",
+        "def": "To become weak and need rest, or to make someone feel this way.",
+        "bn": "ক্লান্ত হওয়া বা ক্লান্ত করা",
+        "ipa": "/ˈtaɪər/",
+        "say": "TY-er",
+        "ex": {
+          "everyday": "My grandfather tires easily now, so we walk slowly.",
+          "professional": "Long video meetings tire people more quickly than face-to-face discussions.",
+          "speaking": "I never tire of watching cricket; I could watch it every day.",
+          "writing": "Young children tire quickly, so lessons for them should be short and varied."
+        },
+        "syn": ["exhaust", "wear out", "weaken"],
+        "ant": ["refresh", "energize"],
+        "col": ["tire easily", "tire quickly", "never tire of", "tire someone out", "begin to tire"],
+        "grammar": "Verb with or without an object: \"He tires easily\" / \"The walk tired the children\". \"Tire someone OUT\" = make very tired. \"Tire OF + noun / -ing\" = become bored with (often negative: never tire of).",
+        "mistakes": "The verb is quite formal. In everyday speech say \"I get tired easily\" instead of \"I tire easily\", and \"It makes me tired\" instead of \"It tires me\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A car TIRE loses air; a person who TIRES loses energy. Same spelling, and the same picture helps.",
+        "formation": "A base verb from Old English. It gives the adjectives tired and tiring.",
+        "affixes": [],
+        "forms": ["tires", "tired", "tiring"]
+      },
+      {
+        "word": "tired",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Feeling that you need to rest or sleep; also, bored or annoyed with something.",
+        "bn": "ক্লান্ত, অবসন্ন; বিরক্ত",
+        "ipa": "/ˈtaɪərd/",
+        "say": "TY-erd",
+        "ex": {
+          "everyday": "I am too tired to cook tonight; let's order some food.",
+          "professional": "Tired employees make more mistakes, so regular breaks are important.",
+          "speaking": "I am tired of sitting in traffic for two hours every day, so I am thinking of moving closer to my office.",
+          "writing": "Children who go to bed late arrive at school tired and unable to concentrate."
+        },
+        "syn": ["weary", "exhausted", "worn out", "fed up"],
+        "ant": ["energetic", "fresh", "rested"],
+        "col": ["feel tired", "get tired", "tired of waiting", "too tired to work", "look tired", "dead tired"],
+        "grammar": "Adjective for the person who has the feeling. Two patterns: tired FROM / AFTER an activity (tired from the journey) = physically tired; tired OF + noun / -ing = bored and annoyed (tired of waiting).",
+        "mistakes": "Do not say \"I am tiring\" for your own feeling; say \"I am tired\". Do not confuse \"tired of\" (annoyed) with \"tired from\" (physically tired). Spelling: tired, not \"tried\".",
+        "cefr": "A1",
+        "freq": "high",
+        "memory": "-ED is for the person who rEcEivEs the feeling: I am tirED, borED, excitED.",
+        "formation": "tire (verb) + -d → tired (past participle used as an adjective).",
+        "affixes": ["-ed"],
+        "forms": []
+      },
+      {
+        "word": "tiring",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Making you feel that you need to rest.",
+        "bn": "ক্লান্তিকর",
+        "ipa": "/ˈtaɪərɪŋ/",
+        "say": "TY-er-ing",
+        "ex": {
+          "everyday": "Shopping with three small children is really tiring.",
+          "professional": "Night shifts are tiring, so staff rotate every two weeks.",
+          "speaking": "My commute is quite tiring because I have to change buses twice.",
+          "writing": "Caring for an elderly relative can be physically and emotionally tiring."
+        },
+        "syn": ["exhausting", "demanding", "draining"],
+        "ant": ["relaxing", "refreshing", "restful"],
+        "col": ["a tiring day", "a tiring journey", "physically tiring", "very tiring", "long and tiring"],
+        "grammar": "Adjective for the thing that causes the feeling: a tiring day, a tiring job. Pattern: It is tiring TO + verb / tiring FOR someone.",
+        "mistakes": "Do not say \"I feel tiring\" or \"The trip was tired\". The trip is tiring; the person is tired. Do not confuse it with \"tiresome\", which means annoying.",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "-ING is for the thING that causes the feeling: the trip was tirING, borING, excitING.",
+        "formation": "tire (verb) + -ing → tiring (adjective). The final e is dropped.",
+        "affixes": ["-ing"],
+        "forms": []
+      },
+      {
+        "word": "tiredness",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The feeling of needing rest or sleep.",
+        "bn": "ক্লান্তি, অবসাদ",
+        "ipa": "/ˈtaɪərdnəs/",
+        "say": "TY-erd-nus",
+        "ex": {
+          "everyday": "I could see the tiredness in her eyes after the long night shift.",
+          "professional": "Driver tiredness is a factor in about one in five road accidents.",
+          "speaking": "A cup of tea in the afternoon helps me to fight tiredness at work.",
+          "writing": "Constant tiredness among students is frequently the result of too little sleep and too much screen time."
+        },
+        "syn": ["fatigue", "exhaustion", "weariness"],
+        "ant": ["energy", "freshness"],
+        "col": ["constant tiredness", "extreme tiredness", "fight tiredness", "a feeling of tiredness", "cause tiredness", "driver tiredness"],
+        "grammar": "Uncountable noun: no \"a\" and no plural. In medical and formal texts \"fatigue\" is often used instead.",
+        "mistakes": "Do not say \"I have a tiredness\" in conversation; simply say \"I feel tired\". Use the noun as a subject or after a preposition: \"Tiredness causes accidents.\"",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "tired + ness = the NAME of the feeling, like sadness and illness.",
+        "formation": "tired (adjective) + -ness (state) → tiredness (noun).",
+        "affixes": ["-ed", "-ness"],
+        "forms": []
+      },
+      {
+        "word": "tireless",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Working very hard for a long time without stopping or losing energy.",
+        "bn": "অক্লান্ত",
+        "ipa": "/ˈtaɪərləs/",
+        "say": "TY-er-lus",
+        "ex": {
+          "everyday": "My mother is tireless; she works all day and still helps us with our homework.",
+          "professional": "We thank the volunteers for their tireless efforts during the flood relief operation.",
+          "speaking": "I really admire my former teacher, who was a tireless supporter of girls' education in our village.",
+          "writing": "Lasting social change is usually the result of tireless work by ordinary citizens over many years."
+        },
+        "syn": ["untiring", "hard-working", "energetic", "dedicated"],
+        "ant": ["lazy", "half-hearted"],
+        "col": ["tireless efforts", "tireless work", "tireless campaigner", "tireless worker", "tireless support"],
+        "grammar": "Adjective of praise, usually before a noun: tireless efforts, a tireless campaigner. The adverb is \"tirelessly\": She worked tirelessly for the poor.",
+        "mistakes": "\"Tireless\" is positive and is about effort; it does not mean \"not tired today\". Do not say \"I am tireless this morning\"; say \"I feel fresh\" or \"I am not tired\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "-less = without. TIRELESS = without ever tiring. A perfect word for praising someone in a speech.",
+        "formation": "tire (verb) + -less (without) → tireless.",
+        "affixes": ["-less"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "hunger",
+    "base": "hunger",
+    "lists": ["oxford3000", "essential", "everyday", "healthcare", "ielts"],
+    "topics": ["healthcare", "society", "globalization"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Hunger is the noun: the feeling of needing food, or the serious problem of not having enough food. Hungry is the adjective for a person who feels this. Hungrily is the adverb: it describes how a hungry person eats or looks at food.",
+    "usage": {
+      "basic": "Millions of children in the world do not have enough food to eat.",
+      "improved": "Millions of children in the world suffer from hunger.",
+      "target": "hunger",
+      "why": "\"Suffer from hunger\" is the standard phrase for the serious social problem. It is shorter and more formal than \"do not have enough food to eat\".",
+      "avoid": "For your own everyday feeling, do not use the noun: \"I have hunger\" is wrong. Say \"I am hungry\". Keep \"hunger\" for the general feeling or for the world problem."
+    },
+    "related": [
+      { "word": "starvation", "note": "Suffering or death caused by having no food for a long time. Much stronger than hunger." },
+      { "word": "famine", "note": "A time when a whole region has very little food and many people die." },
+      { "word": "appetite", "note": "The wish to eat. You can have a good appetite without being very hungry." },
+      { "word": "malnutrition", "note": "Poor health caused by not eating enough food or enough of the right food." }
+    ],
+    "lookalikes": [
+      { "word": "angry", "note": "Feeling strong annoyance. Hungry (HUNG-gree) and angry (ANG-gree) sound similar; listen to the first vowel." },
+      { "word": "Hungary", "note": "A country in Europe. It is spelled with -ary and a capital H." }
+    ],
+    "members": [
+      {
+        "word": "hunger",
+        "pos": "noun",
+        "role": "base",
+        "def": "The feeling that you need to eat; also the state of not having enough food for a long time.",
+        "bn": "ক্ষুধা; অনাহার",
+        "ipa": "/ˈhʌŋɡər/",
+        "say": "HUNG-ger",
+        "ex": {
+          "everyday": "A banana is enough to stop my hunger until dinner.",
+          "professional": "The charity runs programs to reduce hunger in remote farming communities.",
+          "speaking": "I admire people who have a real hunger for knowledge and keep learning all their lives.",
+          "writing": "Despite record food production, hunger still affects hundreds of millions of people worldwide."
+        },
+        "syn": ["starvation", "appetite", "desire"],
+        "ant": ["fullness"],
+        "col": ["suffer from hunger", "world hunger", "die of hunger", "fight hunger", "satisfy your hunger", "a hunger for knowledge"],
+        "grammar": "Uncountable noun. Patterns: die OF hunger; suffer FROM hunger. Figurative use takes \"a\": a hunger FOR success / knowledge (= a strong wish).",
+        "mistakes": "Do not say \"I have hunger\" or \"I feel hunger\" in daily speech; say \"I am hungry\". Do not say \"die from hungry\"; say \"die of hunger\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "HUNGER is the problem; HUNGRY is the person. The noun ends in -er, the adjective in -ry.",
+        "formation": "A base noun from Old English. The adjective drops the e: hunger → hungry.",
+        "affixes": [],
+        "forms": []
+      },
+      {
+        "word": "hungry",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Feeling that you need or want to eat.",
+        "bn": "ক্ষুধার্ত",
+        "ipa": "/ˈhʌŋɡri/",
+        "say": "HUNG-gree",
+        "ex": {
+          "everyday": "I am really hungry; what is for dinner?",
+          "professional": "We are looking for young graduates who are hungry for success.",
+          "speaking": "I always get hungry around eleven in the morning, so I keep some nuts in my bag.",
+          "writing": "Hungry children cannot concentrate in class, which is why free school meals are so valuable."
+        },
+        "syn": ["starving", "famished", "eager"],
+        "ant": ["full", "satisfied"],
+        "col": ["feel hungry", "get hungry", "go hungry", "hungry for success", "hungry children", "really hungry"],
+        "grammar": "Adjective. After be / feel / get, or before a noun (hungry children). \"Go hungry\" = not have enough food. \"Hungry FOR + noun\" = wanting something very much. Comparative: hungrier, hungriest.",
+        "mistakes": "Do not say \"I have hungry\" or \"I am hunger\". Say \"I am hungry\". Do not confuse the sound with \"angry\".",
+        "cefr": "A1",
+        "freq": "high",
+        "memory": "Empty stomach, loud sound: HUNG-gree. I'm hunGRY: Give me Rice, Yes!",
+        "formation": "hunger (noun) → hungr- + -y (adjective ending) → hungry. The e is dropped.",
+        "affixes": ["-y"],
+        "forms": ["hungrier", "hungriest"]
+      },
+      {
+        "word": "hungrily",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that shows you are very hungry or want something very much.",
+        "bn": "ক্ষুধার্তভাবে, গোগ্রাসে",
+        "ipa": "/ˈhʌŋɡrəli/",
+        "say": "HUNG-gruh-lee",
+        "ex": {
+          "everyday": "The children ate hungrily after playing outside all afternoon.",
+          "professional": "Smaller competitors looked hungrily at the customers the bankrupt company had left behind.",
+          "speaking": "After fasting all day, we sat down at sunset and ate hungrily without saying a word.",
+          "writing": "Refugees who had walked for days waited hungrily for the first food trucks to arrive."
+        },
+        "syn": ["eagerly", "greedily"],
+        "ant": [],
+        "col": ["eat hungrily", "look hungrily at", "stare hungrily", "wait hungrily"],
+        "grammar": "Adverb of manner. It usually follows the verb: eat hungrily, look hungrily AT something. Mostly found in stories and descriptions.",
+        "mistakes": "Spelling: hungry → hungrily (y changes to i before -ly), not \"hungryly\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "y → i + ly: hungry → hungrily, happy → happily, angry → angrily.",
+        "formation": "hungry (adjective) + -ly → hungrily (adverb). The y changes to i.",
+        "affixes": ["-ly"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "thirst",
+    "base": "thirst",
+    "lists": ["oxford3000", "everyday", "healthcare"],
+    "topics": ["healthcare"],
+    "level": "B1",
+    "priority": 2,
+    "relation": "Thirst is the noun: the feeling of needing a drink, or a strong wish for something. Thirsty is the adjective for a person who has this feeling.",
+    "usage": {
+      "basic": "Students who really want to learn new things usually do well at university.",
+      "improved": "Students with a thirst for knowledge usually do well at university.",
+      "target": "thirst",
+      "why": "\"A thirst for knowledge\" is a well-known phrase. It compares the wish to learn with the body's need for water, so it sounds stronger and more elegant than \"really want to learn\".",
+      "avoid": "For your own everyday feeling, do not use the noun: \"I have thirst\" is wrong. Say \"I am thirsty\". And use the figurative \"thirst for\" only with big ideas such as knowledge, adventure, power or revenge, not with small wishes."
+    },
+    "related": [
+      { "word": "dehydrated", "note": "Having lost too much water from the body. A medical state, more serious than being thirsty." },
+      { "word": "hunger", "note": "The need for food. Hunger and thirst behave the same way in grammar: hungry / thirsty, a hunger for / a thirst for." },
+      { "word": "drought", "note": "A long period with no rain. A drought makes land dry and people and animals thirsty." }
+    ],
+    "lookalikes": [
+      { "word": "thirty", "note": "The number 30. Thirsty has an s in the middle: thir-S-ty. Read and listen carefully." },
+      { "word": "first", "note": "Number one in order. First begins with f; thirst begins with th (put your tongue between your teeth)." }
+    ],
+    "members": [
+      {
+        "word": "thirst",
+        "pos": "noun",
+        "role": "base",
+        "def": "The feeling that you need to drink something; also a strong wish for something.",
+        "bn": "তৃষ্ণা, পিপাসা; প্রবল আকাঙ্ক্ষা",
+        "ipa": "/θɜːrst/",
+        "say": "THURST",
+        "ex": {
+          "everyday": "Cold water is the best thing for your thirst on a hot day.",
+          "professional": "We want to hire people with a thirst for learning and a positive attitude.",
+          "speaking": "My thirst for adventure has taken me to some very remote places in my country.",
+          "writing": "In regions affected by drought, thousands of animals die of thirst every year."
+        },
+        "syn": ["dryness", "craving", "desire"],
+        "ant": [],
+        "col": ["a thirst for knowledge", "die of thirst", "quench your thirst", "satisfy your thirst", "a thirst for adventure"],
+        "grammar": "Uncountable for the physical feeling (die OF thirst). Singular with \"a\" for a strong wish: a thirst FOR knowledge. \"Quench your thirst\" = drink until you are no longer thirsty.",
+        "mistakes": "Do not say \"I have thirst\" or \"I feel thirst\" in daily speech; say \"I am thirsty\". Pronounce the th with your tongue between your teeth, not as t or s.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "THIRST and HUNGER are twins: die of thirst / die of hunger; a thirst for / a hunger for.",
+        "formation": "A base noun from Old English. The adjective adds -y: thirst → thirsty.",
+        "affixes": [],
+        "forms": []
+      },
+      {
+        "word": "thirsty",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Feeling that you need or want to drink something.",
+        "bn": "তৃষ্ণার্ত, পিপাসার্ত",
+        "ipa": "/ˈθɜːrsti/",
+        "say": "THUR-stee",
+        "ex": {
+          "everyday": "I am so thirsty; can I have a glass of water?",
+          "professional": "Carrying heavy boxes in this heat is thirsty work, so drinking water is provided on every floor.",
+          "speaking": "I get very thirsty when I play football, so I always take a big bottle of water with me.",
+          "writing": "Cotton is a thirsty crop that requires enormous quantities of water to grow."
+        },
+        "syn": ["parched", "dry"],
+        "ant": [],
+        "col": ["feel thirsty", "get thirsty", "really thirsty", "thirsty work", "a thirsty crop", "thirsty for knowledge"],
+        "grammar": "Adjective. After be / feel / get, or before a noun. \"Thirsty work\" = work that makes you thirsty. A \"thirsty\" plant or crop needs a lot of water. Comparative: thirstier, thirstiest.",
+        "mistakes": "Do not say \"I am thirst\" or \"I have thirsty\". Say \"I am thirsty\". Do not write \"thirty\" by mistake: thirsty has an s.",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "thirSty has an S for Sip: when you are thirsty you need a Sip of water. Thirty is only a number.",
+        "formation": "thirst (noun) + -y (having the quality of) → thirsty.",
+        "affixes": ["-y"],
+        "forms": ["thirstier", "thirstiest"]
+      }
+    ]
+  }
+]

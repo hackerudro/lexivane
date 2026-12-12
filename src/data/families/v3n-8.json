@@ -1,0 +1,964 @@
+[
+ {
+  "id": "stain",
+  "base": "stain",
+  "lists": [
+   "everyday",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "B2",
+  "priority": 3,
+  "relation": "Stain (verb) is the action: to leave a mark that is hard to remove. Stain (noun) is the mark itself. Stained describes something that has such a mark on it; it is also used in \"stained glass\" (colored glass). Stainless describes metal that does not rust or mark easily, as in stainless steel.",
+  "usage": {
+   "basic": "The tea left a brown mark on the tablecloth, and it did not come out when we washed it.",
+   "improved": "The tea left a brown stain on the tablecloth.",
+   "target": "stain",
+   "why": "A stain is a mark that has gone into the material and is hard to remove. The one word carries the whole second half of the basic sentence.",
+   "avoid": "Do not use \"stain\" for dirt that you can simply brush or wipe off. Dust on a shelf and dry mud on a shoe are dirt, not stains."
+  },
+  "related": [
+   {
+    "word": "mark",
+    "note": "Any small area that looks different from what is around it. A stain is a mark that stays after cleaning."
+   },
+   {
+    "word": "dye",
+    "note": "To change the color of cloth or hair on purpose. A stain is usually an accident."
+   },
+   {
+    "word": "dirt",
+    "note": "Dust, mud or anything that makes a thing unclean. Dirt can be washed off; a stain often cannot."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "strain",
+    "note": "With an r: pressure or worry, or to hurt a muscle by using it too hard. \"A strain on the family\" is a difficulty; \"a stain on the carpet\" is a mark."
+   }
+  ],
+  "members": [
+   {
+    "word": "stain",
+    "pos": "verb",
+    "role": "base",
+    "def": "To leave a mark on something that is difficult to remove.",
+    "bn": "দাগ ফেলা; দাগ লাগানো",
+    "ipa": "/steɪn/",
+    "say": "STAYN",
+    "ex": {
+     "everyday": "Be careful with that juice; it will stain the sofa.",
+     "professional": "The workers covered the floor so that the paint would not stain the tiles.",
+     "speaking": "I never wear white when I eat mangoes, because the juice stains everything.",
+     "writing": "Smoke from cooking fires can stain the walls and ceiling of a room that has no chimney."
+    },
+    "syn": [
+     "mark",
+     "dirty"
+    ],
+    "ant": [
+     "clean"
+    ],
+    "col": [
+     "stain your clothes",
+     "stain the carpet",
+     "stain your teeth",
+     "stain easily",
+     "stained with ink"
+    ],
+    "grammar": "Transitive (Tea stains cups) or intransitive (White cloth stains easily). Passive with with: His hands were stained with ink. To stain wood is to color it with a special liquid.",
+    "mistakes": "After be and get, use the -ed form. Say \"My shirt got stained\" or \"I stained my shirt\", not \"My shirt got stain\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Tea stains, turmeric stains, ink stains. If washing does not help, the cloth has been stained.",
+    "formation": "Base word. The noun stain has the same form.",
+    "affixes": [],
+    "forms": [
+     "stains",
+     "stained",
+     "staining"
+    ]
+   },
+   {
+    "word": "stain",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A dirty mark on something that is difficult to remove.",
+    "bn": "দাগ; ছোপ",
+    "ipa": "/steɪn/",
+    "say": "STAYN",
+    "ex": {
+     "everyday": "There is a coffee stain on my white shirt, and I have a meeting in ten minutes.",
+     "professional": "The cleaning company promises to remove most stains from carpets within an hour.",
+     "speaking": "I spilled curry on my favorite dress, and the stain never came out completely.",
+     "writing": "Water that leaks through a roof leaves brown stains on the ceiling long before the damage becomes serious."
+    },
+    "syn": [
+     "mark",
+     "spot"
+    ],
+    "ant": [],
+    "col": [
+     "coffee stain",
+     "oil stain",
+     "blood stain",
+     "remove a stain",
+     "a stubborn stain",
+     "leave a stain"
+    ],
+    "grammar": "Countable noun: a stain, stains. A stain on + thing (a stain on the carpet); substance + stain (an ink stain). Figurative: a stain on someone's reputation is something that harms a good name.",
+    "mistakes": "Use on for the thing that is marked: \"a stain on my shirt\", not \"a stain in my shirt\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "A STAin STAys. The mark that is still there after washing is a stain.",
+    "formation": "stain (verb) → stain (noun), with no change in form: the mark that is left.",
+    "affixes": [],
+    "forms": [
+     "stains"
+    ]
+   },
+   {
+    "word": "stained",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having a dirty mark or marks that are hard to remove.",
+    "bn": "দাগ লাগা; দাগ ধরা; ছোপ পড়া",
+    "ipa": "/steɪnd/",
+    "say": "STAYND",
+    "ex": {
+     "everyday": "He came home from the picnic with a stained shirt and a big smile.",
+     "professional": "The hotel replaces any stained sheets or towels at once.",
+     "speaking": "My old cookbook is stained with oil and spices, but I would never throw it away.",
+     "writing": "The stained walls and broken windows showed how long the building had been empty."
+    },
+    "syn": [
+     "marked",
+     "dirty"
+    ],
+    "ant": [
+     "clean",
+     "spotless"
+    ],
+    "col": [
+     "stained shirt",
+     "stained teeth",
+     "stained carpet",
+     "stained with blood",
+     "tea-stained",
+     "stained glass"
+    ],
+    "grammar": "Adjective, before a noun (a stained cloth) or after be (The cloth was stained). Stained with + substance. It also joins to a noun with a hyphen: tea-stained cups, tear-stained cheeks.",
+    "mistakes": "Stained glass is not dirty glass. It is glass that was colored on purpose to make pictures in a window. For a window that needs cleaning, say \"a dirty window\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Stained = it has a stain, and the stain has stayed. A stained cup shows how much tea it has seen.",
+    "formation": "stain (verb) + -ed → stained (adjective).",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "stainless",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "(of metal, especially steel) Made so that it does not rust or mark easily.",
+    "bn": "মরিচারোধী; সহজে দাগ বা মরিচা পড়ে না এমন",
+    "ipa": "/ˈsteɪnləs/",
+    "say": "STAYN-lus",
+    "ex": {
+     "everyday": "We bought a set of stainless steel spoons that should last for years.",
+     "professional": "The kitchen must have stainless steel work surfaces, which are easy to keep clean.",
+     "speaking": "I prefer a stainless steel water bottle, because it keeps water cold and doesn't smell.",
+     "writing": "Stainless steel is widely used in hospitals and kitchens because it does not rust and is easy to clean."
+    },
+    "syn": [
+     "rustproof"
+    ],
+    "ant": [],
+    "col": [
+     "stainless steel",
+     "stainless steel sink",
+     "stainless steel knife",
+     "stainless steel pan",
+     "made of stainless steel"
+    ],
+    "grammar": "Adjective, almost always in the fixed phrase stainless steel, which is used like a noun (made of stainless steel) or before another noun (a stainless steel sink). Other uses, such as \"a stainless character\" (a completely good one), are rare and literary.",
+    "mistakes": "Stainless is not the everyday word for clean. For a shirt or a floor with no marks, say spotless or perfectly clean, not \"stainless\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "stain + less = without stains. Stainless steel is steel that stays bright: no rust, no marks.",
+    "formation": "stain (noun) + -less (without) → stainless (adjective).",
+    "affixes": [
+     "-less"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "stair",
+  "base": "stair",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday"
+  ],
+  "topics": [],
+  "level": "A2",
+  "priority": 1,
+  "relation": "A stair is one of the steps that lead from one floor of a building to another; the plural, stairs, is the usual form and means the whole set of steps. A staircase is a complete set of stairs with its side rails and frame. Upstairs means on or to a higher floor. Downstairs means on or to a lower floor.",
+  "root": {
+   "form": "stǣger",
+   "origin": "Old English",
+   "meaning": "a step or a set of steps; from an old verb that meant to climb"
+  },
+  "usage": {
+   "basic": "The elevator was broken, so I walked up the steps inside the building to the fifth floor.",
+   "improved": "The elevator was broken, so I took the stairs to the fifth floor.",
+   "target": "stairs",
+   "why": "\"Take the stairs\" is the fixed everyday phrase for going up or down on foot inside a building. Stairs join the floors of a building; steps can be anywhere.",
+   "avoid": "Do not use \"stairs\" for a ladder, and it is not the usual word for a few steps outside a door. Outside a building people usually say \"steps\": \"She sat on the front steps\"."
+  },
+  "related": [
+   {
+    "word": "step",
+    "note": "One flat place where you put your foot when you go up or down. Also the steps outside a building."
+   },
+   {
+    "word": "ladder",
+    "note": "Two long sides joined by short bars, which you carry and lean against a wall to climb. It is not part of the building."
+   },
+   {
+    "word": "escalator",
+    "note": "Moving stairs that carry people up or down in a shopping center or a station."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "stare",
+    "note": "To look at someone or something for a long time. It has the same sound as stair but a different spelling and meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "stair",
+    "pos": "noun",
+    "role": "base",
+    "def": "One of the steps in a set that leads from one floor of a building to another. The plural, stairs, means the whole set.",
+    "bn": "সিঁড়ি; সিঁড়ির ধাপ",
+    "ipa": "/stɛr/",
+    "say": "STAIR",
+    "ex": {
+     "everyday": "Hold my hand while we go down the stairs.",
+     "professional": "In case of fire, use the stairs and not the elevator.",
+     "speaking": "I live on the fourth floor and always take the stairs, so I get some exercise every day.",
+     "writing": "Public buildings need ramps as well as stairs so that everyone can enter them."
+    },
+    "syn": [
+     "step"
+    ],
+    "ant": [],
+    "col": [
+     "climb the stairs",
+     "go up the stairs",
+     "go down the stairs",
+     "take the stairs",
+     "a flight of stairs",
+     "the top of the stairs"
+    ],
+    "grammar": "Nearly always plural: the stairs, with a plural verb (The stairs are steep). One set is a flight of stairs. The singular stair means one step (the bottom stair) and is also used before another noun (a stair rail). Up the stairs and down the stairs describe movement.",
+    "mistakes": "Do not say \"I went by stairs\". Say \"I took the stairs\" or \"I used the stairs\". And one set is \"a flight of stairs\", not \"a stairs\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "STAIR has AIR in it: each stair lifts you a little higher into the air.",
+    "formation": "Base word, from Old English. The plural stairs is the usual form.",
+    "affixes": [],
+    "forms": [
+     "stairs"
+    ]
+   },
+   {
+    "word": "staircase",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A set of stairs inside a building, together with its side rails and the frame around it.",
+    "bn": "ভবনের ভেতরের সিঁড়ি; রেলিংসহ পুরো সিঁড়ি",
+    "ipa": "/ˈstɛrkeɪs/",
+    "say": "STAIR-kayss",
+    "ex": {
+     "everyday": "The children slid down the rail of the wide staircase.",
+     "professional": "The architect placed the main staircase in the center of the building to save space.",
+     "speaking": "My grandparents' house has a narrow wooden staircase that creaks at every step.",
+     "writing": "Every tall building should have at least one staircase that remains safe to use during a fire."
+    },
+    "syn": [
+     "stairs",
+     "stairway"
+    ],
+    "ant": [],
+    "col": [
+     "spiral staircase",
+     "wooden staircase",
+     "narrow staircase",
+     "main staircase",
+     "a grand staircase",
+     "climb the staircase"
+    ],
+    "grammar": "Countable noun: a staircase, staircases. Stairs names the steps you walk on; staircase names the whole structure as a part of the building. American English also uses stairway.",
+    "mistakes": "Write it as one word: staircase, not \"stair case\". For the simple act of going up, stairs is more natural: \"I ran up the stairs\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "stair + case. A case is a frame or box that holds something (a bookcase holds books). A staircase is the frame that holds the stairs.",
+    "formation": "stair (noun) + case (a frame or container) → staircase (noun).",
+    "affixes": [],
+    "forms": [
+     "staircases"
+    ]
+   },
+   {
+    "word": "upstairs",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "On or to a higher floor of a building.",
+    "bn": "ওপরতলায়; ওপরের তলায়",
+    "ipa": "/ˌʌpˈstɛrz/",
+    "say": "up-STAIRZ",
+    "ex": {
+     "everyday": "The children are upstairs doing their homework.",
+     "professional": "Please go upstairs to the meeting room, where the manager is waiting for you.",
+     "speaking": "I usually study upstairs, because it is quieter than the living room.",
+     "writing": "In many old town houses, the family lived upstairs and ran a shop on the ground floor."
+    },
+    "syn": [],
+    "ant": [
+     "downstairs"
+    ],
+    "col": [
+     "go upstairs",
+     "run upstairs",
+     "live upstairs",
+     "upstairs room",
+     "upstairs window",
+     "the upstairs neighbors"
+    ],
+    "grammar": "Adverb of place, with no preposition: go upstairs, be upstairs. It is also an adjective before a noun (an upstairs bedroom) and a noun with the (The upstairs needs painting).",
+    "mistakes": "No to, at or in before upstairs. Say \"She went upstairs\" and \"He is upstairs\", not \"She went to upstairs\" or \"He is in upstairs\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "up + stairs: go up the stairs and you are upstairs.",
+    "formation": "up (adverb) + stairs (the plural of stair) → upstairs (adverb).",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "downstairs",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "On or to a lower floor of a building, especially the ground floor.",
+    "bn": "নিচতলায়; নিচের তলায়",
+    "ipa": "/ˌdaʊnˈstɛrz/",
+    "say": "down-STAIRZ",
+    "ex": {
+     "everyday": "I left my keys downstairs on the kitchen table.",
+     "professional": "Visitors must sign in downstairs at the front desk before coming up to the offices.",
+     "speaking": "When I smell breakfast, I run downstairs faster than at any other time of day.",
+     "writing": "Older residents are often given rooms downstairs so that they do not have to climb."
+    },
+    "syn": [
+     "below"
+    ],
+    "ant": [
+     "upstairs"
+    ],
+    "col": [
+     "go downstairs",
+     "come downstairs",
+     "run downstairs",
+     "wait downstairs",
+     "downstairs bathroom",
+     "the downstairs neighbors"
+    ],
+    "grammar": "Adverb of place, with no preposition: come downstairs, wait downstairs. It is also an adjective before a noun (the downstairs bathroom) and a noun with the (The downstairs is cooler in summer).",
+    "mistakes": "Downstairs and down the stairs are different. \"He fell down the stairs\" describes the fall along the steps; \"He is downstairs\" only says which floor he is on. And say \"Come downstairs\", not \"Come to downstairs\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "down + stairs: go down the stairs and you are downstairs. Breakfast is usually downstairs; bed is usually upstairs.",
+    "formation": "down (adverb) + stairs (the plural of stair) → downstairs (adverb).",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "starve",
+  "base": "starve",
+  "lists": [
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "society",
+   "healthcare",
+   "environment"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Starve is the action: to suffer or die because there is not enough food. Starvation is the noun for this suffering or death. Starving is the adjective: suffering from a serious lack of food and, in informal talk, simply very hungry.",
+  "root": {
+   "form": "steorfan",
+   "origin": "Old English",
+   "meaning": "to die. Later the meaning became narrower: to die from lack of food"
+  },
+  "usage": {
+   "basic": "After the floods, many people in the villages were in danger of dying because they had no food.",
+   "improved": "After the floods, many people in the villages were in danger of starvation.",
+   "target": "starvation",
+   "why": "\"Starvation\" names death or great suffering from lack of food in one exact noun. It is the word used in news reports and formal writing.",
+   "avoid": "\"I'm starving\" for \"I'm very hungry\" is friendly, informal speech. Avoid it in formal writing, and avoid it when the talk is about people who really have no food, because the joke can sound unkind."
+  },
+  "related": [
+   {
+    "word": "hunger",
+    "note": "The feeling of needing food, and also the general problem of people not having enough to eat. Starvation is the extreme end of hunger."
+   },
+   {
+    "word": "famine",
+    "note": "A time when a whole region has very little food and many people starve."
+   },
+   {
+    "word": "malnutrition",
+    "note": "Poor health caused by too little food or by the wrong kinds of food. A person can suffer from malnutrition without starving."
+   }
+  ],
+  "members": [
+   {
+    "word": "starve",
+    "pos": "verb",
+    "role": "base",
+    "def": "To suffer or die because you do not have enough food to eat.",
+    "bn": "অনাহারে থাকা; না খেয়ে কষ্ট পাওয়া বা মারা যাওয়া",
+    "ipa": "/stɑrv/",
+    "say": "STARV",
+    "ex": {
+     "everyday": "Feed the cat before we leave, or the poor thing will starve.",
+     "professional": "The aid group warned that thousands could starve if the roads stayed closed.",
+     "speaking": "I believe no one should starve in a world that throws away so much food.",
+     "writing": "When harvests fail, the poorest families are the first to starve."
+    },
+    "syn": [
+     "go hungry"
+    ],
+    "ant": [],
+    "col": [
+     "starve to death",
+     "starve yourself",
+     "starved of oxygen",
+     "starved of funds",
+     "let someone starve"
+    ],
+    "grammar": "Intransitive (Many animals starved that winter) or transitive (starve yourself; starve a plant of water). Starve to death = die from hunger. Be starved of + noun (British) or be starved for + noun (American) = not get something you badly need: starved of money, starved for attention.",
+    "mistakes": "Starve is much stronger than \"be hungry\". If you missed lunch, say \"I am hungry\"; \"I starved today\" suggests real suffering. Also say \"starve to death\", not \"starve to die\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A person who is starving can only stare at food: stare and starve begin with the same four letters.",
+    "formation": "Base word, from Old English steorfan (to die). The meaning slowly narrowed to dying from lack of food.",
+    "affixes": [],
+    "forms": [
+     "starves",
+     "starved",
+     "starving"
+    ]
+   },
+   {
+    "word": "starvation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Great suffering or death caused by not having enough food.",
+    "bn": "অনাহার; অনাহারে মৃত্যু",
+    "ipa": "/stɑrˈveɪʃən/",
+    "say": "star-VAY-shun",
+    "ex": {
+     "everyday": "The stray dog we found was close to starvation, but it is healthy now.",
+     "professional": "The agency delivers rice and clean water to families facing starvation.",
+     "speaking": "It makes me sad that starvation still exists while restaurants throw food away every night.",
+     "writing": "War and drought are among the causes of starvation that governments find hardest to prevent."
+    },
+    "syn": [
+     "hunger"
+    ],
+    "ant": [
+     "plenty"
+    ],
+    "col": [
+     "die of starvation",
+     "face starvation",
+     "mass starvation",
+     "close to starvation",
+     "starvation wages",
+     "a starvation diet"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Die of / from starvation; face starvation; be close to starvation. Before another noun it means too little to live on: starvation wages.",
+    "mistakes": "Starvation is the result of having no food for a long time; hunger is the feeling. Do not say \"I felt starvation before dinner\"; say \"I felt hungry\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "starve + ation. -ation turns an action into a noun, as in examine → examination. Starve → starvation: the e drops out first.",
+    "formation": "starve (verb) + -ation → starvation (noun). The final e is dropped.",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": []
+   },
+   {
+    "word": "starving",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Suffering or dying because there is not enough food.",
+    "bn": "অনাহারক্লিষ্ট; অনাহারে থাকা",
+    "ipa": "/ˈstɑrvɪŋ/",
+    "say": "STAR-ving",
+    "ex": {
+     "everyday": "The rescued puppies were starving, so we fed them a little at a time.",
+     "professional": "The charity sends food parcels to starving families in the flooded area.",
+     "speaking": "When I see pictures of starving children, I feel that rich countries should do more.",
+     "writing": "Food aid can keep starving people alive, but it cannot remove the causes of hunger."
+    },
+    "syn": [
+     "hungry",
+     "famished"
+    ],
+    "ant": [
+     "well-fed",
+     "full"
+    ],
+    "col": [
+     "starving children",
+     "starving people",
+     "starving families",
+     "starving animals",
+     "feed the starving",
+     "absolutely starving"
+    ],
+    "grammar": "Adjective, before a noun (starving families) or after be (The animals were starving). The starving = people who are starving. In informal speech, \"I'm starving\" means only \"I'm very hungry\".",
+    "mistakes": "Do not say \"very starving\". Starving is already extreme, so use absolutely: \"I'm absolutely starving\". In formal writing, keep starving for people or animals that really lack food.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "hungry → very hungry → starving. Starving is at the far end of the line.",
+    "formation": "starve (verb) + -ing → starving (adjective). The final e is dropped.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": [],
+    "senses": [
+     {
+      "id": "starving|adjective#2",
+      "def": "(informal) Very hungry.",
+      "bn": "ভীষণ ক্ষুধার্ত; খিদেয় কাতর",
+      "ex": "What's for dinner? I'm starving."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "steady",
+  "base": "steady",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "employment"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Steady is the adjective: firm and not shaking, or continuing at the same speed or level without sudden changes. Steadily is the adverb: in an even, regular way. Unsteady is the opposite: shaking, or likely to fall. Steadiness is the noun for the quality of being steady.",
+  "root": {
+   "form": "stead",
+   "origin": "Old English stede",
+   "meaning": "a place. Something steady stays in its place; the same old word is inside \"instead\" (in place of)"
+  },
+  "usage": {
+   "basic": "Prices have gone up a little every month this year, without any sudden jumps.",
+   "improved": "Prices have risen steadily this year.",
+   "target": "steadily",
+   "why": "\"Steadily\" says that the change was regular and continuous, with no sudden jumps or falls. It is one of the most useful adverbs for describing a graph or a trend.",
+   "avoid": "Do not use \"steady\" to mean fast or large. \"A steady increase\" may be small; the word only says that the increase was regular. For a big, quick change say \"sharp\" or \"rapid\"."
+  },
+  "related": [
+   {
+    "word": "stable",
+    "note": "Not likely to change or fall. A stable price stays at one level; a steady rise keeps moving, but evenly."
+   },
+   {
+    "word": "gradual",
+    "note": "Happening slowly, over a long time. A gradual change is slow; a steady change is regular. A change can be both."
+   },
+   {
+    "word": "constant",
+    "note": "Staying the same all the time, or happening all the time without a break."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "study",
+    "note": "To learn about a subject. The spelling is close, but the sound and the meaning are different: STUD-ee, not STED-ee."
+   }
+  ],
+  "members": [
+   {
+    "word": "steady",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Not shaking or moving; or continuing at the same speed or level, without sudden changes.",
+    "bn": "স্থির; অবিচল; একটানা ও নিয়মিত",
+    "ipa": "/ˈstɛdi/",
+    "say": "STED-ee",
+    "ex": {
+     "everyday": "Hold the ladder steady while I change the light bulb.",
+     "professional": "The company has seen steady growth in sales over the last three years.",
+     "speaking": "After years of short contracts, I finally have a steady job, and it has changed my life.",
+     "writing": "A steady rise in the number of cars has made the air in many cities harder to breathe."
+    },
+    "syn": [
+     "stable",
+     "regular",
+     "firm"
+    ],
+    "ant": [
+     "unsteady",
+     "shaky"
+    ],
+    "col": [
+     "steady growth",
+     "steady increase",
+     "steady job",
+     "steady income",
+     "steady hand",
+     "steady progress",
+     "remain steady"
+    ],
+    "grammar": "Adjective, before a noun (a steady income) or after be / hold / keep / remain (Prices remained steady). Comparative steadier, superlative steadiest. Steady is also a verb: She steadied herself against the wall = she stopped herself from falling.",
+    "mistakes": "In careful English the adverb is steadily: \"The numbers rose steadily\", not \"rose steady\". But after hold and keep, use the adjective: \"Hold it steady.\"",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "STEADy has STEAD in it, the old word for a place (as in instead). A steady hand stays in its place.",
+    "formation": "Base word: stead (an old word for a place) + -y → steady. The y changes to i before endings: steadily, steadiness.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "steadier",
+     "steadiest"
+    ]
+   },
+   {
+    "word": "steadily",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a regular, even way, without sudden changes or stops.",
+    "bn": "একটানা; নিয়মিত গতিতে; ক্রমশ",
+    "ipa": "/ˈstɛdəli/",
+    "say": "STED-uh-lee",
+    "ex": {
+     "everyday": "It rained steadily all afternoon, so we stayed indoors.",
+     "professional": "Customer numbers have grown steadily since the new website was launched.",
+     "speaking": "My English has improved steadily since I started reading a little every day.",
+     "writing": "The line graph shows that bus use fell steadily over the ten-year period."
+    },
+    "syn": [
+     "evenly",
+     "gradually",
+     "continuously"
+    ],
+    "ant": [
+     "suddenly",
+     "sharply"
+    ],
+    "col": [
+     "rise steadily",
+     "increase steadily",
+     "grow steadily",
+     "fall steadily",
+     "decline steadily",
+     "improve steadily"
+    ],
+    "grammar": "Adverb. Usually after the verb (rise steadily) or between the helping verb and the main verb (has steadily improved). Very common with verbs of change in descriptions of graphs and trends.",
+    "mistakes": "Spelling: steady → steadily. The y changes to i before -ly. Do not write \"steadyly\" or \"steadly\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Slow and steady wins the race: the one who moves steadily, without stopping, arrives first.",
+    "formation": "steady (adjective) + -ly → steadily (adverb). The y changes to i.",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unsteady",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Shaking or moving in a way that is not controlled; likely to fall.",
+    "bn": "টলমলে; নড়বড়ে; অস্থির",
+    "ipa": "/ʌnˈstɛdi/",
+    "say": "un-STED-ee",
+    "ex": {
+     "everyday": "The baby took a few unsteady steps and then sat down with a bump.",
+     "professional": "Do not use the ladder if it feels unsteady on the floor.",
+     "speaking": "After a week in bed with a fever, I was still a bit unsteady on my feet.",
+     "writing": "Elderly people who feel unsteady on the stairs benefit greatly from a simple handrail."
+    },
+    "syn": [
+     "shaky",
+     "wobbly",
+     "unstable"
+    ],
+    "ant": [
+     "steady",
+     "firm"
+    ],
+    "col": [
+     "unsteady on your feet",
+     "unsteady steps",
+     "unsteady hand",
+     "unsteady voice",
+     "feel unsteady",
+     "a little unsteady"
+    ],
+    "grammar": "Adjective, before a noun (unsteady steps) or after be / feel / look (He felt unsteady). Unsteady on your feet = not able to stand or walk firmly. The adverb is unsteadily.",
+    "mistakes": "Unsteady is mostly for bodies, hands, voices and objects. For prices, governments and situations that may change, the more usual word is unstable: \"an unstable economy\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "un + steady = not steady. Picture a baby's first steps, or your legs after a long boat ride.",
+    "formation": "un- (not) + steady (adjective) → unsteady (adjective).",
+    "affixes": [
+     "un-"
+    ],
+    "forms": []
+   },
+   {
+    "word": "steadiness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being firm, calm and regular, without shaking or sudden changes.",
+    "bn": "স্থিরতা; অবিচলতা",
+    "ipa": "/ˈstɛdinəs/",
+    "say": "STED-ee-nus",
+    "ex": {
+     "everyday": "Threading a needle takes good eyes and steadiness of hand.",
+     "professional": "Investors were pleased by the steadiness of the company's income during a difficult year.",
+     "speaking": "What I admire most in my father is his steadiness; he never panics, whatever happens.",
+     "writing": "A good leader combines new ideas with steadiness of purpose over many years."
+    },
+    "syn": [
+     "stability",
+     "firmness"
+    ],
+    "ant": [
+     "instability"
+    ],
+    "col": [
+     "steadiness of hand",
+     "steadiness of purpose",
+     "steadiness under pressure",
+     "calm steadiness",
+     "show steadiness"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Often steadiness of + noun (steadiness of hand, steadiness of purpose). For prices, markets and governments, stability is the more usual noun.",
+    "mistakes": "Spelling: steady → steadiness. The y changes to i before -ness. Do not write \"steadyness\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "steady + ness. -ness turns an adjective into the name of a quality: kind → kindness, steady → steadiness.",
+    "formation": "steady (adjective) + -ness → steadiness (noun). The y changes to i.",
+    "affixes": [
+     "-ness"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "steal",
+  "base": "steal",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "crime"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Steal is the action: to take something that belongs to another person without permission. Stealth is the quality of doing something quietly and secretly so that nobody notices. It grew long ago from the same old root as steal and at first meant the act of stealing, but today it has no meaning of theft. Stealthy is the adjective: quiet and secret.",
+  "root": {
+   "form": "stelan",
+   "origin": "Old English",
+   "meaning": "to steal. Stealth was made from the same root with the noun ending -th"
+  },
+  "usage": {
+   "basic": "Someone took my bicycle from outside the shop without asking, and I never saw it again.",
+   "improved": "Someone stole my bicycle from outside the shop.",
+   "target": "stole",
+   "why": "\"Steal\" means to take another person's property without permission and with no plan to return it. \"Take\" does not say that it was a crime.",
+   "avoid": "The object of \"steal\" is the thing, not the person or the place. \"They stole me\" and \"They stole the bank\" are wrong; say \"They robbed me\" and \"They robbed the bank\", or \"They stole my money\"."
+  },
+  "related": [
+   {
+    "word": "rob",
+    "note": "To take money or things from a person or a place, often by force. You rob a bank or a person; you steal the money."
+   },
+   {
+    "word": "theft",
+    "note": "The crime of stealing. It is the noun that goes with steal: car theft, the theft of a painting."
+   },
+   {
+    "word": "thief",
+    "note": "A person who steals. The plural is thieves."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "steel",
+    "note": "A strong metal. It has the same sound as steal but a different spelling and meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "steal",
+    "pos": "verb",
+    "role": "base",
+    "def": "To take something that belongs to another person, without permission and without planning to give it back.",
+    "bn": "চুরি করা",
+    "ipa": "/stil/",
+    "say": "STEEL",
+    "ex": {
+     "everyday": "Someone stole my umbrella while I was paying at the counter.",
+     "professional": "The company uses strong passwords so that nobody can steal its customers' details.",
+     "speaking": "When I was a student, my phone was stolen on a crowded bus, and I still remember the shock.",
+     "writing": "People who steal because they are hungry should not be treated in the same way as professional criminals."
+    },
+    "syn": [
+     "take"
+    ],
+    "ant": [
+     "return",
+     "give back"
+    ],
+    "col": [
+     "steal money",
+     "steal a car",
+     "steal from a shop",
+     "steal an idea",
+     "steal the show",
+     "stolen goods"
+    ],
+    "grammar": "Irregular: steal, stole, stolen. Steal + thing (steal a wallet); steal + thing + from + person or place (steal money from a shop). Intransitive: It is wrong to steal. The past participle stolen is common before a noun: a stolen car. The -ing form names the act: Stealing is a crime.",
+    "mistakes": "The past form is stole and the past participle is stolen: \"He stole it\", \"It was stolen\". Do not say \"stealed\" or \"It was stole\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "A thief may STEAL STEEL. Same sound, different spelling: steAl is the Action, stEEl is the mEtal.",
+    "formation": "Base word, from Old English stelan (to steal).",
+    "affixes": [],
+    "forms": [
+     "steals",
+     "stole",
+     "stolen",
+     "stealing"
+    ],
+    "senses": [
+     {
+      "id": "steal|verb#2",
+      "def": "To move somewhere quietly and secretly.",
+      "bn": "চুপিচুপি সরে যাওয়া বা ঢুকে পড়া",
+      "ex": "He stole out of the room while the baby was sleeping."
+     }
+    ]
+   },
+   {
+    "word": "stealth",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of doing something quietly and secretly, so that other people do not notice.",
+    "bn": "চুপিসারে কাজ করা; গোপন ও নিঃশব্দ চলন",
+    "ipa": "/stɛlθ/",
+    "say": "STELTH",
+    "ex": {
+     "everyday": "The cat crossed the garden with great stealth and surprised the birds.",
+     "professional": "The company raised its prices by stealth, a little at a time, hoping that customers would not notice.",
+     "speaking": "I once planned a surprise party for my mother, and it took a lot of stealth to keep it secret.",
+     "writing": "Taxes that are increased by stealth damage the trust between a government and its citizens."
+    },
+    "syn": [
+     "secrecy"
+    ],
+    "ant": [
+     "openness"
+    ],
+    "col": [
+     "by stealth",
+     "with great stealth",
+     "rely on stealth",
+     "stealth tax",
+     "stealth aircraft"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Common in by stealth (secretly, without being noticed) and with stealth. Before another noun it means hard to notice or hard to detect: a stealth tax, stealth aircraft.",
+    "mistakes": "Stealth is not the noun for the crime of stealing. The crime is theft: \"He was arrested for theft\", not \"for stealth\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "A thief who wants to steal must move with stealth: quietly and unseen. The first five letters are the same.",
+    "formation": "From the same old root as steal, with the noun ending -th: steal + -th → stealth (noun). At first it meant \"theft\"; the modern meaning is only \"secret, quiet action\".",
+    "affixes": [
+     "-th"
+    ],
+    "forms": []
+   },
+   {
+    "word": "stealthy",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Done quietly and secretly, so that nobody notices.",
+    "bn": "চুপিসারে করা; নিঃশব্দ ও গোপন",
+    "ipa": "/ˈstɛlθi/",
+    "say": "STEL-thee",
+    "ex": {
+     "everyday": "I heard stealthy footsteps in the kitchen: my brother was looking for the cake again.",
+     "professional": "The wildlife photographer made a slow, stealthy approach so that the deer would not run.",
+     "speaking": "I tried to make a stealthy exit from the party, but my aunt saw me at the door.",
+     "writing": "The stealthy removal of trees at the edge of the forest went unnoticed for several years."
+    },
+    "syn": [
+     "secret",
+     "quiet",
+     "sneaky"
+    ],
+    "ant": [
+     "open"
+    ],
+    "col": [
+     "stealthy footsteps",
+     "stealthy approach",
+     "stealthy movement",
+     "a stealthy glance",
+     "slow and stealthy"
+    ],
+    "grammar": "Adjective, usually before a noun: stealthy footsteps, a stealthy look. Comparative stealthier, superlative stealthiest. The adverb is stealthily: She crept stealthily down the hall. More common in stories than in conversation.",
+    "mistakes": "Stealthy does not mean \"likely to steal\". A stealthy person moves quietly and secretly; a person who steals is a thief, or is dishonest.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "stealth + y. Think of a cat hunting: slow, silent, stealthy.",
+    "formation": "stealth (noun) + -y → stealthy (adjective).",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "stealthier",
+     "stealthiest"
+    ]
+   }
+  ]
+ }
+]

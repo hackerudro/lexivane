@@ -1,0 +1,108 @@
+[
+  {
+    "id": "distort",
+    "base": "distort",
+    "lists": ["awl", "ielts", "oxford5000"],
+    "topics": ["society", "science", "technology"],
+    "level": "C1",
+    "priority": 2,
+    "relation": "Distort is the action: to change the shape, sound or meaning of something so that it is no longer true or clear. A distortion is the change itself, or the false result. Distorted describes something that has been changed in this way.",
+    "root": { "form": "dis- + torquere", "origin": "Latin", "meaning": "to twist apart" },
+    "usage": {
+      "basic": "Some newspapers change the facts so that the story is not true anymore.",
+      "improved": "Some newspapers distort the facts.",
+      "target": "distort",
+      "why": "\"Distort\" means to twist something so that it gives a false picture. It is more exact than \"change\", because it shows that the truth has been damaged.",
+      "avoid": "Do not use \"distort\" for a neutral change or an honest correction. \"I distorted my essay after the teacher's comments\" is wrong — say \"I revised my essay\"."
+    },
+    "related": [
+      { "word": "twist", "note": "To turn or bend something; to twist someone's words is to change their meaning unfairly. The everyday word." },
+      { "word": "misrepresent", "note": "To give a false description of someone or something on purpose." },
+      { "word": "exaggerate", "note": "To make something seem bigger, better or worse than it really is. One common way of distorting the truth." }
+    ],
+    "lookalikes": [
+      { "word": "distract", "note": "To take someone's attention away from what they are doing. It starts the same way but is a different word." },
+      { "word": "extort", "note": "To get money from someone by threats. It has the same Latin root (to twist) but a very different meaning." }
+    ],
+    "members": [
+      {
+        "word": "distort",
+        "pos": "verb",
+        "role": "base",
+        "def": "To change the shape or sound of something so that it looks or sounds strange; also to change facts or ideas so that they are no longer true.",
+        "bn": "বিকৃত করা",
+        "ipa": "/dɪˈstɔːrt/",
+        "say": "dih-STORT",
+        "ex": {
+          "everyday": "These cheap speakers distort the music when the volume is high.",
+          "professional": "Using only last month's figures would distort the results of the review.",
+          "speaking": "I think social media can distort our idea of what a normal life looks like.",
+          "writing": "Sensational headlines often distort the facts in order to attract more readers."
+        },
+        "syn": ["twist", "misrepresent", "warp", "bend"],
+        "ant": ["clarify", "straighten", "represent accurately"],
+        "col": ["distort the facts", "distort the truth", "distort the results", "distort reality", "distort the market", "badly distort"],
+        "grammar": "Transitive verb: distort + noun (the facts, the truth, a picture, a sound). Often passive: The image was distorted BY the lens.",
+        "mistakes": "Do not confuse it with \"destroy\". To distort something is to twist it, not to end it: \"The report distorts the facts\", not \"destroys the facts\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "TORT means twist (as in torture and torque). To disTORT is to twist something out of its true shape.",
+        "formation": "From Latin dis- (apart) + torquere (to twist) → distort.",
+        "affixes": ["dis-"],
+        "forms": ["distorts", "distorted", "distorting"]
+      },
+      {
+        "word": "distortion",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A change that makes something look, sound or seem different from the truth.",
+        "bn": "বিকৃতি",
+        "ipa": "/dɪˈstɔːrʃən/",
+        "say": "dih-STOR-shun",
+        "ex": {
+          "everyday": "There is some distortion in the sound when I turn the volume up.",
+          "professional": "The article contains a serious distortion of what the minister actually said.",
+          "speaking": "When I video-call my family, there is often some distortion in the picture because of the slow internet.",
+          "writing": "The distortion of historical facts in school textbooks can mislead an entire generation."
+        },
+        "syn": ["misrepresentation", "twisting", "falsification", "bias"],
+        "ant": ["accuracy", "clarity"],
+        "col": ["a distortion of the truth", "a distortion of the facts", "sound distortion", "market distortion", "gross distortion", "cause distortion"],
+        "grammar": "Countable or uncountable noun. Pattern: a distortion OF something (the truth, the facts, history).",
+        "mistakes": "Do not say \"distortion to the truth\". Use OF: \"a distortion of the truth\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "An electric guitar with a \"distortion\" pedal makes a rough, twisted sound: the same idea for facts.",
+        "formation": "distort (verb) + -ion (noun ending) → distortion.",
+        "affixes": ["dis-", "-ion"],
+        "forms": ["distortions"]
+      },
+      {
+        "word": "distorted",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Changed so that the shape, sound or meaning is strange, unclear or false.",
+        "bn": "বিকৃত",
+        "ipa": "/dɪˈstɔːrtɪd/",
+        "say": "dih-STOR-tid",
+        "ex": {
+          "everyday": "My face looked distorted in the curved mirror.",
+          "professional": "The survey gave a distorted picture because only young customers replied.",
+          "speaking": "In my opinion, advertising gives teenagers a distorted view of beauty.",
+          "writing": "Children who spend too much time online may develop a distorted view of the real world."
+        },
+        "syn": ["twisted", "warped", "misleading", "false"],
+        "ant": ["accurate", "clear", "true"],
+        "col": ["distorted view", "distorted picture", "distorted image", "distorted sound", "distorted version", "badly distorted"],
+        "grammar": "Adjective. Used before a noun (a distorted view) or after be / look / sound (The voice sounded distorted). Very common with view, picture and image.",
+        "mistakes": "Do not say \"a distort picture\". The adjective needs -ed: \"a distorted picture\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Funhouse mirrors at a fair show you a distorted body: very tall, very short or very wide.",
+        "formation": "distort (verb) + -ed → distorted (past participle used as an adjective).",
+        "affixes": ["dis-", "-ed"],
+        "forms": []
+      }
+    ]
+  }
+]

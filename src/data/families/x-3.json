@@ -1,0 +1,1046 @@
+[
+ {
+  "id": "journal",
+  "base": "journal",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "society",
+   "education"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A journal is a serious magazine about one subject, or a private daily record. A journalist is a person who collects and writes news. Journalism is the work that journalists do. Journalistic describes anything connected with that work.",
+  "root": {
+   "form": "diurnalis → journal",
+   "origin": "Latin, through French jour (day)",
+   "meaning": "daily, of each day"
+  },
+  "usage": {
+   "basic": "She collects news and writes about it for a newspaper.",
+   "improved": "She works as a journalist for a newspaper.",
+   "target": "journalist",
+   "why": "\"Journalist\" names the profession in one word, so you do not have to describe the job. It is the standard word in any discussion about the media.",
+   "avoid": "A \"journal\" is not a popular magazine: do not say \"a fashion journal\" — say \"a fashion magazine\". And not everyone on television is a journalist: the person who only reads the news aloud is a \"newsreader\" or \"anchor\"."
+  },
+  "related": [
+   {
+    "word": "reporter",
+    "note": "A journalist who goes out, collects news and reports it. Every reporter is a journalist, but editors and columnists are journalists too."
+   },
+   {
+    "word": "diary",
+    "note": "A private book where you write about your day. A personal journal is almost the same, but it often sounds more serious and thoughtful."
+   },
+   {
+    "word": "the press",
+    "note": "Newspapers and journalists as a group (freedom of the press)."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "journey",
+    "note": "A trip from one place to another. It comes from the same old French word for \"day\" (a day's travel), but it has nothing to do with news or writing."
+   }
+  ],
+  "members": [
+   {
+    "word": "journal",
+    "pos": "noun",
+    "role": "base",
+    "def": "A serious magazine about one subject or profession; also, a written record of what you do or think each day.",
+    "bn": "সাময়িকী; গবেষণা-পত্রিকা; দিনলিপি",
+    "ipa": "/ˈdʒɜːrnəl/",
+    "say": "JUR-nul",
+    "ex": {
+     "everyday": "I write in my journal for ten minutes every night.",
+     "professional": "Her research was published in a leading medical journal.",
+     "speaking": "I keep a journal in English because it helps me practice writing every day.",
+     "writing": "Studies published in scientific journals suggest that regular exercise improves memory."
+    },
+    "syn": [
+     "periodical",
+     "diary",
+     "publication"
+    ],
+    "ant": [],
+    "col": [
+     "academic journal",
+     "scientific journal",
+     "medical journal",
+     "keep a journal",
+     "publish in a journal",
+     "journal article"
+    ],
+    "grammar": "Countable noun. Research is published IN a journal. For the personal meaning the verb is keep: keep a journal.",
+    "mistakes": "Do not say \"write a journal\" for the daily habit. Say \"keep a journal\" or \"write in my journal\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "French \"jour\" means day (as in \"bonjour\" = good day). A journal was first a daily record.",
+    "formation": "Base noun, from French journal (daily). Add -ist for the person and -ism for the profession.",
+    "affixes": [],
+    "forms": [
+     "journals"
+    ]
+   },
+   {
+    "word": "journalist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is to find news and write or talk about it for newspapers, websites, radio or television.",
+    "bn": "সাংবাদিক",
+    "ipa": "/ˈdʒɜːrnəlɪst/",
+    "say": "JUR-nuh-list",
+    "ex": {
+     "everyday": "My cousin is a journalist for a local newspaper.",
+     "professional": "The minister refused to answer the journalists' questions.",
+     "speaking": "I admire journalists who risk their lives to report the truth.",
+     "writing": "Journalists have a responsibility to check their facts before publishing a story."
+    },
+    "syn": [
+     "reporter",
+     "correspondent"
+    ],
+    "ant": [],
+    "col": [
+     "freelance journalist",
+     "investigative journalist",
+     "sports journalist",
+     "experienced journalist",
+     "work as a journalist"
+    ],
+    "grammar": "Countable noun for a person. Patterns: work AS a journalist; a journalist FOR / WITH a newspaper.",
+    "mistakes": "Do not say \"He studies journalist\". The subject is \"journalism\"; the person is a \"journalist\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "-ist is a person: artist, scientist, journalist.",
+    "formation": "journal (noun) + -ist (a person who does something) → journalist.",
+    "affixes": [
+     "-ist"
+    ],
+    "forms": [
+     "journalists"
+    ]
+   },
+   {
+    "word": "journalism",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The work of collecting, writing and publishing news.",
+    "bn": "সাংবাদিকতা",
+    "ipa": "/ˈdʒɜːrnəlɪzəm/",
+    "say": "JUR-nuh-liz-um",
+    "ex": {
+     "everyday": "My sister wants to study journalism at university.",
+     "professional": "The website is known for its high-quality journalism.",
+     "speaking": "If I could change my career, I would choose journalism because I love telling stories.",
+     "writing": "Independent journalism is essential if citizens are to know what their government is doing."
+    },
+    "syn": [
+     "reporting",
+     "news media"
+    ],
+    "ant": [],
+    "col": [
+     "investigative journalism",
+     "a career in journalism",
+     "study journalism",
+     "quality journalism",
+     "independent journalism",
+     "online journalism"
+    ],
+    "grammar": "Uncountable noun: no \"a\" and no plural. Pattern: a career IN journalism.",
+    "mistakes": "Do not say \"a journalism\" or \"journalisms\". Say \"a piece of journalism\" or simply \"an article\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "-ism names a field or practice: tourism, journalism. -ist names the person in it: tourist, journalist.",
+    "formation": "journal (noun) + -ism → journalism (noun for the activity or profession).",
+    "affixes": [
+     "-ism"
+    ],
+    "forms": []
+   },
+   {
+    "word": "journalistic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with the work of journalists or with their way of writing.",
+    "bn": "সাংবাদিকতা-সংক্রান্ত; সাংবাদিকসুলভ",
+    "ipa": "/ˌdʒɜːrnəˈlɪstɪk/",
+    "say": "jur-nuh-LIS-tik",
+    "ex": {
+     "everyday": "His blog is written in a clear, journalistic style.",
+     "professional": "The article did not meet our journalistic standards, so we did not publish it.",
+     "speaking": "I admire her journalistic courage, because she reports from very dangerous places.",
+     "writing": "Journalistic freedom must be protected if the public is to make informed decisions."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "journalistic standards",
+     "journalistic ethics",
+     "journalistic style",
+     "journalistic freedom",
+     "journalistic integrity"
+    ],
+    "grammar": "Adjective, used only before a noun (journalistic ethics). It is not used after \"be\" in normal English.",
+    "mistakes": "Do not say \"journalist ethics\" or \"journalism style\". Use the adjective: \"journalistic ethics\", \"journalistic style\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "The stress jumps forward: JUR-nuh-list → jur-nuh-LIS-tik, like ART-ist → ar-TIS-tic.",
+    "formation": "journalist (noun) + -ic → journalistic (adjective).",
+    "affixes": [
+     "-ist",
+     "-ic"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "drama",
+  "base": "drama",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "education"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A drama is a play for the theater, television or radio — or exciting events in real life. Dramatic describes something sudden, exciting or very noticeable. Dramatically says how, and very often how much something changed. A dramatist writes plays. To dramatize is to turn a story into a play, or to make something seem more exciting than it is.",
+  "root": {
+   "form": "dran → drama",
+   "origin": "Greek",
+   "meaning": "to do, to act; an action"
+  },
+  "usage": {
+   "basic": "House prices have gone up very much and very quickly in the last five years.",
+   "improved": "House prices have risen dramatically in the last five years.",
+   "target": "dramatically",
+   "why": "\"Dramatically\" says \"suddenly and by a large amount\" in one word. It is one of the most useful adverbs for describing graphs and trends in IELTS Writing Task 1.",
+   "avoid": "Do not use \"dramatic\" or \"dramatically\" for small or slow changes: a rise from 20% to 22% is \"slight\", not \"dramatic\". About a person, \"dramatic\" is a criticism — it means they overreact (Don't be so dramatic!)."
+  },
+  "related": [
+   {
+    "word": "play",
+    "note": "A story written to be acted on a stage. This is the everyday word: \"We saw a play\", not usually \"We saw a drama\"."
+   },
+   {
+    "word": "sharply",
+    "note": "Suddenly and by a large amount (Prices rose sharply). A good partner for dramatically in graph descriptions."
+   },
+   {
+    "word": "comedy",
+    "note": "A funny play, film or show. Drama usually means a serious one."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "drastic",
+    "note": "Extreme and sudden, used mostly for actions and decisions (drastic measures, drastic cuts). It looks and sounds like dramatic but is a different word."
+   },
+   {
+    "word": "trauma",
+    "note": "A very bad shock or injury. It sounds and looks a lot like drama (tr-au-ma / dr-a-ma), but the meaning is unrelated."
+   }
+  ],
+  "members": [
+   {
+    "word": "drama",
+    "pos": "noun",
+    "role": "base",
+    "def": "A play for the theater, television or radio; also, exciting or emotional events in real life.",
+    "bn": "নাটক; নাটকীয় ঘটনা",
+    "ipa": "/ˈdrɑːmə/",
+    "say": "DRAH-muh",
+    "ex": {
+     "everyday": "We watch a Korean drama together every evening.",
+     "professional": "The company produces dramas for several streaming services.",
+     "speaking": "I studied drama at school, and it made me much more confident.",
+     "writing": "Teaching drama in schools can improve students' confidence and communication skills."
+    },
+    "syn": [
+     "play",
+     "show",
+     "theater"
+    ],
+    "ant": [],
+    "col": [
+     "television drama",
+     "drama series",
+     "historical drama",
+     "drama school",
+     "study drama",
+     "high drama"
+    ],
+    "grammar": "Countable for one play or series (a TV drama). Uncountable for the art or school subject (She teaches drama) and for excitement in real life (a day full of drama).",
+    "mistakes": "For a live show on a stage, English speakers usually say \"a play\": \"We went to see a play\", not \"We went to see a drama\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "The Greek root means \"to do\": a drama is a story that people DO on a stage instead of just telling it.",
+    "formation": "Base noun, from Greek drama (an action). The other family members add -t-: dramatic, dramatist, dramatize.",
+    "affixes": [],
+    "forms": [
+     "dramas"
+    ]
+   },
+   {
+    "word": "dramatic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Sudden, very great and easy to notice; or exciting and full of action; or connected with plays.",
+    "bn": "নাটকীয়; আকস্মিক ও বড় রকমের",
+    "ipa": "/drəˈmætɪk/",
+    "say": "druh-MAT-ik",
+    "ex": {
+     "everyday": "There was a dramatic change in the weather this afternoon.",
+     "professional": "The company reported a dramatic increase in online sales.",
+     "speaking": "Moving to the capital brought a dramatic change to my daily routine.",
+     "writing": "The last decade has seen a dramatic rise in the number of people working from home."
+    },
+    "syn": [
+     "striking",
+     "sharp",
+     "significant",
+     "sudden"
+    ],
+    "ant": [
+     "slight",
+     "gradual",
+     "modest"
+    ],
+    "col": [
+     "dramatic increase",
+     "dramatic change",
+     "dramatic rise",
+     "dramatic fall",
+     "dramatic improvement",
+     "dramatic effect"
+    ],
+    "grammar": "Adjective, before a noun (a dramatic rise) or after be (The results were dramatic). Extremely common before nouns of change: increase, rise, fall, drop, improvement.",
+    "mistakes": "There is no word \"dramatical\". The adjective is \"dramatic\"; only the adverb has -al-: dramatically.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "The stress moves: DRAH-muh (noun) → druh-MAT-ik (adjective).",
+    "formation": "drama (noun) + -tic → dramatic (adjective). A -t- is added.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "dramatically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Suddenly and by a very large amount; or in an exciting, theater-like way.",
+    "bn": "নাটকীয়ভাবে; হঠাৎ ও ব্যাপকভাবে",
+    "ipa": "/drəˈmætɪkli/",
+    "say": "druh-MAT-ik-lee",
+    "ex": {
+     "everyday": "Prices at the market have risen dramatically this month.",
+     "professional": "Our costs fell dramatically after we moved to online meetings.",
+     "speaking": "My English has improved dramatically since I started speaking it every day.",
+     "writing": "Life expectancy has increased dramatically over the past century."
+    },
+    "syn": [
+     "sharply",
+     "significantly",
+     "considerably"
+    ],
+    "ant": [
+     "slightly",
+     "gradually"
+    ],
+    "col": [
+     "increase dramatically",
+     "rise dramatically",
+     "fall dramatically",
+     "change dramatically",
+     "improve dramatically",
+     "differ dramatically"
+    ],
+    "grammar": "Adverb, usually after the verb (rise dramatically) or between the helping verb and the main verb (has dramatically increased).",
+    "mistakes": "Spelling: dramatic + ally = dramatically. Not \"dramaticly\". The -al- is written but hardly pronounced.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "For graphs, learn the pair: a dramatic rise (adjective + noun) = rise dramatically (verb + adverb).",
+    "formation": "dramatic (adjective) + -ally → dramatically (adverb).",
+    "affixes": [
+     "-ic",
+     "-ally"
+    ],
+    "forms": []
+   },
+   {
+    "word": "dramatist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who writes plays.",
+    "bn": "নাট্যকার",
+    "ipa": "/ˈdræmətɪst/",
+    "say": "DRAM-uh-tist",
+    "ex": {
+     "everyday": "Shakespeare is the most famous dramatist in the English language.",
+     "professional": "The festival invited three young dramatists to present their new plays.",
+     "speaking": "I think Rabindranath Tagore was a great dramatist as well as a great poet.",
+     "writing": "Great dramatists have often used the stage to criticize the injustices of their society."
+    },
+    "syn": [
+     "playwright"
+    ],
+    "ant": [],
+    "col": [
+     "famous dramatist",
+     "leading dramatist",
+     "Greek dramatists",
+     "poet and dramatist"
+    ],
+    "grammar": "Countable noun for a person. Rather formal; \"playwright\" means the same and is more common.",
+    "mistakes": "A dramatist writes plays; the person who performs in them is an \"actor\". Do not write \"dramaist\" — the -t- is needed.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-ist is a person: novelist writes novels, dramatist writes dramas.",
+    "formation": "drama (noun) + -t- + -ist → dramatist (noun, a person).",
+    "affixes": [
+     "-ist"
+    ],
+    "forms": [
+     "dramatists"
+    ]
+   },
+   {
+    "word": "dramatize",
+    "alt": [
+     "dramatise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To turn a book or a real event into a play or film; or to make something seem more exciting or serious than it really is.",
+    "bn": "নাট্যরূপ দেওয়া; বাড়িয়ে নাটকীয় করে তোলা",
+    "ipa": "/ˈdræmətaɪz/",
+    "say": "DRAM-uh-tyze",
+    "ex": {
+     "everyday": "My aunt dramatizes every little problem, so nobody takes her seriously.",
+     "professional": "The studio plans to dramatize the best-selling novel for television.",
+     "speaking": "I try not to dramatize my problems, because most of them are quite small.",
+     "writing": "News programs sometimes dramatize events in order to attract more viewers."
+    },
+    "syn": [
+     "adapt",
+     "stage",
+     "exaggerate"
+    ],
+    "ant": [
+     "play down",
+     "understate"
+    ],
+    "col": [
+     "dramatize a novel",
+     "dramatize events",
+     "dramatize the situation",
+     "dramatize a story for television",
+     "tend to dramatize"
+    ],
+    "grammar": "Transitive verb with two meanings: dramatize a book (make it into a play or film) and dramatize a problem (make it seem bigger). It can also be used with no object: Stop dramatizing!",
+    "mistakes": "Do not say \"make drama of the story\". Say \"dramatize the story\", or, for overreacting, \"make a drama out of it\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "drama + -ize = \"make into drama\" — on a real stage, or just in the way you tell the story.",
+    "formation": "drama (noun) + -t- + -ize → dramatize (verb). British spelling: dramatise.",
+    "affixes": [
+     "-ize"
+    ],
+    "forms": [
+     "dramatizes",
+     "dramatized",
+     "dramatizing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "photograph",
+  "base": "photograph",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "culture",
+   "technology"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A photograph is a picture made with a camera; photo is its short, everyday form. A photographer is the person who takes photographs. Photography is the art or job of taking them. Photographic describes things connected with photographs. The stress moves: PHO-to-graph, pho-TOG-ra-pher, pho-TOG-ra-phy, pho-to-GRAPH-ic.",
+  "root": {
+   "form": "phos (phot-) + graphein",
+   "origin": "Greek",
+   "meaning": "light + to write or draw: \"drawing with light\""
+  },
+  "usage": {
+   "basic": "My hobby is taking pictures with my camera.",
+   "improved": "My hobby is photography.",
+   "target": "photography",
+   "why": "\"Photography\" names the whole activity in one word, and it sounds like a real hobby or skill, not just pressing a button.",
+   "avoid": "\"Photograph\" is slightly formal; in conversation people say \"photo\" or \"picture\". Do not mix up the family: the person is a \"photographer\", one picture is a \"photograph\", and the activity is \"photography\". A painting or drawing is never a photograph."
+  },
+  "related": [
+   {
+    "word": "picture",
+    "note": "The general word. A picture can be a drawing, a painting or a photo."
+   },
+   {
+    "word": "image",
+    "note": "A more formal or technical word for a picture, common in computing and science (digital image)."
+   },
+   {
+    "word": "portrait",
+    "note": "A photograph or painting of a person, especially of the face."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "photocopy",
+    "note": "A paper copy of a document made by a machine. It shares photo- (light), but it is not a picture taken with a camera."
+   },
+   {
+    "word": "paragraph",
+    "note": "A section of a piece of writing. It shares -graph (to write) with photograph, but belongs to a different family."
+   }
+  ],
+  "members": [
+   {
+    "word": "photograph",
+    "pos": "noun",
+    "role": "base",
+    "def": "A picture made with a camera.",
+    "bn": "আলোকচিত্র; ছবি",
+    "ipa": "/ˈfoʊtəɡræf/",
+    "say": "FOH-tuh-graf",
+    "ex": {
+     "everyday": "There is an old photograph of my grandparents on the wall.",
+     "professional": "Please attach a recent passport-size photograph to your application.",
+     "speaking": "I treasure a photograph of my whole family taken at my sister's wedding.",
+     "writing": "Photographs published in newspapers can strongly influence public opinion."
+    },
+    "syn": [
+     "photo",
+     "picture",
+     "image",
+     "shot"
+    ],
+    "ant": [],
+    "col": [
+     "take a photograph",
+     "a photograph of someone",
+     "family photograph",
+     "black-and-white photograph",
+     "pose for a photograph",
+     "aerial photograph"
+    ],
+    "grammar": "Countable noun. Pattern: take a photograph OF someone or something. It is also a rather formal verb: She photographs wildlife for a magazine.",
+    "mistakes": "The verb is \"take\": \"take a photograph\". Do not say \"click a photograph\", \"draw a photograph\" or \"capture a photograph\" in normal English.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "photo = light, graph = draw. A camera draws a picture with light. Stress the FIRST syllable: PHO-to-graph.",
+    "formation": "Greek photo- (light) + -graph (something written or drawn) → photograph.",
+    "affixes": [
+     "photo-",
+     "-graph"
+    ],
+    "forms": [
+     "photographs"
+    ]
+   },
+   {
+    "word": "photo",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A short, everyday word for a photograph.",
+    "bn": "ছবি; ফটো",
+    "ipa": "/ˈfoʊtoʊ/",
+    "say": "FOH-toh",
+    "ex": {
+     "everyday": "Can you take a photo of us in front of the fountain?",
+     "professional": "Please upload a clear photo of your ID card.",
+     "speaking": "I take a lot of photos of food and share them with my friends online.",
+     "writing": "Many teenagers feel pressure to post perfect photos of themselves on social media."
+    },
+    "syn": [
+     "picture",
+     "photograph",
+     "snapshot",
+     "pic"
+    ],
+    "ant": [],
+    "col": [
+     "take a photo",
+     "photo album",
+     "post a photo",
+     "profile photo",
+     "passport photo",
+     "family photo"
+    ],
+    "grammar": "Countable noun. The plural is photos (only -s). Pattern: take a photo OF something. Fine in speech and most writing; \"photograph\" is better in very formal documents.",
+    "mistakes": "The plural is \"photos\", not \"photoes\". And you \"take\" a photo; \"click a photo\" is not standard English.",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "Photo is photograph with the long tail cut off — a short word for a quick picture.",
+    "formation": "Shortened form of photograph: only the first part, photo-, is kept.",
+    "affixes": [],
+    "forms": [
+     "photos"
+    ]
+   },
+   {
+    "word": "photographer",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who takes photographs, especially as a job.",
+    "bn": "আলোকচিত্রী; ফটোগ্রাফার",
+    "ipa": "/fəˈtɑːɡrəfər/",
+    "say": "fuh-TOG-ruh-fer",
+    "ex": {
+     "everyday": "We hired a photographer for my brother's wedding.",
+     "professional": "The magazine is looking for a freelance photographer.",
+     "speaking": "My uncle is a keen amateur photographer, and he taught me how to use a camera.",
+     "writing": "Wildlife photographers play an important role in raising awareness of endangered species."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "professional photographer",
+     "wedding photographer",
+     "amateur photographer",
+     "wildlife photographer",
+     "press photographer",
+     "freelance photographer"
+    ],
+    "grammar": "Countable noun for a person. A describing word in front shows the type: a wedding photographer, a press photographer.",
+    "mistakes": "Pronunciation: the stress is on the SECOND syllable — fuh-TOG-ruh-fer, not \"FOH-toh-graf-er\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Add -er and the stress jumps: PHO-to-graph → pho-TOG-ra-pher.",
+    "formation": "photograph (noun / verb) + -er (a person who does something) → photographer.",
+    "affixes": [
+     "photo-",
+     "-er"
+    ],
+    "forms": [
+     "photographers"
+    ]
+   },
+   {
+    "word": "photography",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The art, hobby or job of taking photographs.",
+    "bn": "আলোকচিত্রবিদ্যা; ছবি তোলার শিল্প",
+    "ipa": "/fəˈtɑːɡrəfi/",
+    "say": "fuh-TOG-ruh-fee",
+    "ex": {
+     "everyday": "Photography is an expensive hobby if you buy a good camera.",
+     "professional": "She runs a small business that specializes in product photography.",
+     "speaking": "I became interested in photography when I got my first smartphone.",
+     "writing": "Digital photography has made it possible for almost anyone to record the important moments of their lives."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "digital photography",
+     "wildlife photography",
+     "wedding photography",
+     "portrait photography",
+     "take up photography",
+     "a photography course"
+    ],
+    "grammar": "Uncountable noun: no \"a\" and no plural. It names the activity, never one picture.",
+    "mistakes": "Do not say \"a beautiful photography\" for one picture. Say \"a beautiful photograph\" or \"a beautiful photo\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Same stress as photographer: pho-TOG-ra-phy. Like geography and biography, -graphy is the name of a subject.",
+    "formation": "photograph + -y → photography (noun for the art or activity).",
+    "affixes": [
+     "photo-",
+     "-graphy"
+    ],
+    "forms": []
+   },
+   {
+    "word": "photographic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with photographs or photography.",
+    "bn": "আলোকচিত্র-সংক্রান্ত; আলোকচিত্রের",
+    "ipa": "/ˌfoʊtəˈɡræfɪk/",
+    "say": "foh-tuh-GRAF-ik",
+    "ex": {
+     "everyday": "My friend has a photographic memory and remembers every phone number.",
+     "professional": "The police have photographic evidence of the car leaving the building.",
+     "speaking": "I wish I had a photographic memory, because I forget new English words so quickly.",
+     "writing": "Photographic records help historians understand how cities have changed over time."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "photographic memory",
+     "photographic evidence",
+     "photographic equipment",
+     "photographic image",
+     "photographic record"
+    ],
+    "grammar": "Adjective, almost always before a noun. \"A photographic memory\" means the ability to remember things exactly as you saw them.",
+    "mistakes": "Do not say \"photograph evidence\" or \"photography memory\". Use the adjective: \"photographic evidence\", \"photographic memory\".",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "Third stress pattern in the family: pho-to-GRAPH-ic. The stress falls just before -ic, as in economic and scientific.",
+    "formation": "photograph (noun) + -ic → photographic (adjective).",
+    "affixes": [
+     "photo-",
+     "-ic"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "poem",
+  "base": "poem",
+  "lists": [
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "education"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A poem is one piece of writing in short lines, often with rhythm or rhyme. A poet is the person who writes poems. Poetry is poems in general, as a form of art. Poetic describes something that is like poetry — beautiful and full of feeling.",
+  "root": {
+   "form": "poiein → poema",
+   "origin": "Greek",
+   "meaning": "to make, to create; a thing that has been made"
+  },
+  "usage": {
+   "basic": "Tagore wrote many beautiful poems, and millions of people love all of his poems.",
+   "improved": "Tagore's poetry is loved by millions of people.",
+   "target": "poetry",
+   "why": "\"Poetry\" means all the poems of a writer, or poems as an art, so you do not have to repeat \"poems\". It sounds more natural and more educated.",
+   "avoid": "Do not say \"a poetry\" or \"two poetries\" — poetry is uncountable, and one piece is \"a poem\". Also do not use \"poetic\" as a general word for \"nice\": \"a poetic lunch\" sounds strange."
+  },
+  "related": [
+   {
+    "word": "verse",
+    "note": "Poetry in general, or one group of lines in a poem or song (the second verse)."
+   },
+   {
+    "word": "rhyme",
+    "note": "When words end with the same sound (cat / hat). Many poems use rhyme, but not all."
+   },
+   {
+    "word": "prose",
+    "note": "Ordinary writing in sentences and paragraphs — the opposite of poetry."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "poultry",
+    "note": "Chickens, ducks and other birds kept for meat or eggs. It looks and sounds a little like poetry — a mistake that can be very funny."
+   }
+  ],
+  "members": [
+   {
+    "word": "poem",
+    "pos": "noun",
+    "role": "base",
+    "def": "A piece of writing in short lines, often with rhythm or rhyme, that expresses feelings or ideas in a beautiful way.",
+    "bn": "কবিতা",
+    "ipa": "/ˈpoʊəm/",
+    "say": "POH-um",
+    "ex": {
+     "everyday": "My daughter wrote a short poem for her grandmother's birthday.",
+     "professional": "The magazine pays a small fee for every poem it publishes.",
+     "speaking": "At school, I had to learn a famous poem by Kazi Nazrul Islam by heart.",
+     "writing": "Learning poems by heart can strengthen children's memory and their feeling for language."
+    },
+    "syn": [
+     "verse",
+     "rhyme"
+    ],
+    "ant": [],
+    "col": [
+     "write a poem",
+     "read a poem",
+     "recite a poem",
+     "love poem",
+     "a poem about nature",
+     "learn a poem by heart"
+    ],
+    "grammar": "Countable noun. Patterns: a poem BY a writer; a poem ABOUT a subject.",
+    "mistakes": "One piece is \"a poem\", not \"a poetry\". Say it with two syllables: POH-um, not \"poym\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "A poeM is one iteM. Poetry is the whole art.",
+    "formation": "Base noun, from Greek poema (a thing made). Poet and poetry grow from the same root, poe-.",
+    "affixes": [],
+    "forms": [
+     "poems"
+    ]
+   },
+   {
+    "word": "poet",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who writes poems.",
+    "bn": "কবি",
+    "ipa": "/ˈpoʊət/",
+    "say": "POH-ut",
+    "ex": {
+     "everyday": "My uncle is a poet, but he earns his living as a teacher.",
+     "professional": "The publisher invited a well-known poet to open the book fair.",
+     "speaking": "Kazi Nazrul Islam is the national poet of Bangladesh, and I really admire his courage.",
+     "writing": "Poets have often expressed the hopes of ordinary people more powerfully than politicians."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "famous poet",
+     "national poet",
+     "great poet",
+     "poet and novelist",
+     "a young poet"
+    ],
+    "grammar": "Countable noun for a person, used for both men and women. The old word \"poetess\" is no longer used.",
+    "mistakes": "There is no word \"poemer\" or \"poetist\". The person is simply a \"poet\". Say two syllables: POH-ut.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "poeM = the work, poeT = the person. Just one letter changes.",
+    "formation": "From Greek poietes (a maker). Not poem + an ending: the root poe- takes -t for the person.",
+    "affixes": [],
+    "forms": [
+     "poets"
+    ]
+   },
+   {
+    "word": "poetry",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Poems in general; the art of writing poems.",
+    "bn": "কাব্য; কবিতা (সামগ্রিকভাবে)",
+    "ipa": "/ˈpoʊətri/",
+    "say": "POH-uh-tree",
+    "ex": {
+     "everyday": "I enjoy reading poetry on quiet, rainy afternoons.",
+     "professional": "The publisher has decided to print more poetry by local writers.",
+     "speaking": "I am not a big reader, but I do love Bengali poetry, especially the work of Jibanananda Das.",
+     "writing": "Some educators argue that poetry should remain a compulsory part of the school curriculum."
+    },
+    "syn": [
+     "verse",
+     "poems"
+    ],
+    "ant": [
+     "prose"
+    ],
+    "col": [
+     "write poetry",
+     "read poetry",
+     "a book of poetry",
+     "modern poetry",
+     "love poetry",
+     "poetry reading"
+    ],
+    "grammar": "Uncountable noun: no \"a\" and no plural. For one piece say \"a poem\" or \"a piece of poetry\".",
+    "mistakes": "Do not say \"I wrote two poetries\". Say \"I wrote two poems\". Bengali কবিতা covers both words; English separates poem (one) and poetry (all).",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "poet + ry = the art of the poet. Compare: jewel → jewelry, machine → machinery (the whole collection).",
+    "formation": "poet (noun) + -ry → poetry (uncountable noun for the art and the whole collection).",
+    "affixes": [
+     "-ry"
+    ],
+    "forms": []
+   },
+   {
+    "word": "poetic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with poetry; or beautiful and full of feeling, like a poem.",
+    "bn": "কাব্যিক",
+    "ipa": "/poʊˈetɪk/",
+    "say": "poh-ET-ik",
+    "ex": {
+     "everyday": "She described the sunset in such a poetic way that I could almost see it.",
+     "professional": "The slogan is poetic, but customers may not understand what the product does.",
+     "speaking": "Bengali is a very poetic language, and even ordinary conversations can sound musical.",
+     "writing": "Advertisements sometimes use poetic language to make ordinary products seem special."
+    },
+    "syn": [
+     "lyrical",
+     "expressive"
+    ],
+    "ant": [
+     "plain",
+     "ordinary"
+    ],
+    "col": [
+     "poetic language",
+     "poetic style",
+     "poetic description",
+     "poetic justice",
+     "poetic license"
+    ],
+    "grammar": "Adjective, before a noun or after be. Two fixed phrases: poetic justice (a bad person gets a fitting punishment by chance) and poetic license (a writer's freedom to change facts for effect).",
+    "mistakes": "The adjective is \"poetic\", not \"poemic\" or \"poetrical\". The stress moves to the second syllable: poh-ET-ik.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Stress shift again: POH-ut → poh-ET-ik, like HE-ro → he-RO-ic.",
+    "formation": "poet (noun) + -ic → poetic (adjective).",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "theater",
+  "base": "theater",
+  "lists": [
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "culture"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A theater is a building where plays are performed, and theater is also the art of performing plays. Theatrical describes things connected with the theater — or behavior that is too dramatic to be natural.",
+  "root": {
+   "form": "theasthai → theatron",
+   "origin": "Greek",
+   "meaning": "to watch; a place for watching"
+  },
+  "usage": {
+   "basic": "On Saturday we went to a building in the city where actors performed a play on a stage.",
+   "improved": "On Saturday we went to the theater to see a play.",
+   "target": "theater",
+   "why": "\"The theater\" names both the building and the experience of watching live actors, so the long description is not needed.",
+   "avoid": "In American English a \"movie theater\" shows films, but in British English that place is a \"cinema\" and \"theatre\" means live plays only. Also, \"theatrical\" about someone's behavior is a criticism, not praise: it means they are acting in an unnatural way to get attention."
+  },
+  "related": [
+   {
+    "word": "cinema",
+    "note": "The British word for the place where you watch films. Americans say \"movie theater\"."
+   },
+   {
+    "word": "stage",
+    "note": "The raised area in a theater where the actors perform."
+   },
+   {
+    "word": "play",
+    "note": "The story that is performed in a theater. You go to the theater to see a play."
+   },
+   {
+    "word": "audience",
+    "note": "The people who watch a play, film or show."
+   }
+  ],
+  "members": [
+   {
+    "word": "theater",
+    "alt": [
+     "theatre"
+    ],
+    "pos": "noun",
+    "role": "base",
+    "def": "A building with a stage where people watch plays and shows; also, the art or work of performing plays.",
+    "bn": "নাট্যশালা; থিয়েটার; মঞ্চনাটক",
+    "ipa": "/ˈθiːətər/",
+    "say": "THEE-uh-ter",
+    "ex": {
+     "everyday": "We are going to the theater on Saturday to see a comedy.",
+     "professional": "The city spent millions on restoring its historic theater.",
+     "speaking": "I rarely go to the theater, but I really enjoyed a play I saw in Dhaka last year.",
+     "writing": "Governments should support local theaters because they keep traditional culture alive."
+    },
+    "syn": [
+     "playhouse",
+     "stage",
+     "drama"
+    ],
+    "ant": [],
+    "col": [
+     "go to the theater",
+     "movie theater",
+     "theater company",
+     "open-air theater",
+     "theater tickets",
+     "live theater"
+    ],
+    "grammar": "Countable for the building (two theaters). Uncountable for the art (She studied theater in college). With \"go\", use \"the\": go to the theater.",
+    "mistakes": "Do not say \"go to theater\". Say \"go to the theater\". American spelling ends in -er (theater); British spelling ends in -re (theatre).",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "The Greek root means \"to watch\": a theater is a watching-place. Say three syllables: THEE-uh-ter.",
+    "formation": "Base noun, from Greek theatron (a place for watching). British spelling: theatre.",
+    "affixes": [],
+    "forms": [
+     "theaters"
+    ]
+   },
+   {
+    "word": "theatrical",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with the theater; or (of behavior) too dramatic and not natural, done to get attention.",
+    "bn": "নাট্য-সংক্রান্ত; নাটুকে",
+    "ipa": "/θiˈætrɪkəl/",
+    "say": "thee-AT-rih-kul",
+    "ex": {
+     "everyday": "He gave a theatrical sigh when I asked him to wash the dishes.",
+     "professional": "The firm designs lighting for theatrical productions.",
+     "speaking": "My little brother is very theatrical, so every small problem becomes a big scene.",
+     "writing": "Theatrical performances can teach history in a more memorable way than textbooks."
+    },
+    "syn": [
+     "dramatic",
+     "stage",
+     "exaggerated",
+     "showy"
+    ],
+    "ant": [
+     "natural",
+     "restrained"
+    ],
+    "col": [
+     "theatrical production",
+     "theatrical performance",
+     "theatrical company",
+     "theatrical gesture",
+     "theatrical career"
+    ],
+    "grammar": "Adjective. Before nouns about the stage it is neutral (a theatrical company). About a person's behavior or voice it is negative (a theatrical sigh).",
+    "mistakes": "There is no word \"theatral\". The adjective is \"theatrical\", and the stress moves: THEE-uh-ter → thee-AT-rih-kul.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Even in American English the adjective keeps the British letter order t-r: theaTRical.",
+    "formation": "theater → theatr- + -ical → theatrical (adjective). The e before r disappears.",
+    "affixes": [
+     "-ical"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

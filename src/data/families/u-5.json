@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "suit",
+  "base": "suit",
+  "lists": [
+   "oxford3000",
+   "essential",
+   "ielts",
+   "everyday",
+   "business"
+  ],
+  "topics": [
+   "employment",
+   "education",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "To suit is to be right, convenient or good-looking for a person or situation. A suit is a set of formal clothes made from the same cloth. Suitable describes something that is right for a purpose. Suitably means in a right or fitting way. Unsuitable is the opposite of suitable. Suitability is the quality of being right for a job or purpose.",
+  "root": {
+   "form": "sequi → suite",
+   "origin": "Latin through Old French",
+   "meaning": "to follow; things that follow or go together as a set"
+  },
+  "usage": {
+   "basic": "This film is not good for small children to watch.",
+   "improved": "This film is unsuitable for small children.",
+   "target": "unsuitable",
+   "why": "\"Unsuitable for\" says exactly that something does not match the needs of a certain group. It is the wording used in official notices, reviews and reports.",
+   "avoid": "Do not use \"suit\" for size. If clothes are the right size, they \"fit\" you; if they look good on you, they \"suit\" you. \"These shoes do not suit me, they are too small\" is wrong."
+  },
+  "related": [
+   {
+    "word": "fit",
+    "note": "To be the right size and shape. Clothes fit your body; a color or style suits you."
+   },
+   {
+    "word": "match",
+    "note": "To look good together: the shoes match the bag. Suit is about a person; match is about two things."
+   },
+   {
+    "word": "appropriate",
+    "note": "Right for a particular situation. More formal than suitable and often about behavior."
+   },
+   {
+    "word": "convenient",
+    "note": "Easy and causing no problems. \"Does Monday suit you?\" = \"Is Monday convenient for you?\""
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "suite",
+    "note": "A set of rooms in a hotel, or a set of furniture or software. Pronounced SWEET, not SOOT."
+   },
+   {
+    "word": "soot",
+    "note": "The black powder made by smoke. It is spelled differently and has a shorter vowel sound."
+   },
+   {
+    "word": "sue",
+    "note": "To start a court case against someone. A lawsuit is connected to this meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "suit",
+    "pos": "verb",
+    "role": "base",
+    "def": "To be right or convenient for someone; to look good on someone.",
+    "bn": "মানানো, উপযোগী হওয়া",
+    "ipa": "/suːt/",
+    "say": "SOOT",
+    "ex": {
+     "everyday": "That blue shirt really suits you.",
+     "professional": "Would ten o'clock on Tuesday suit you for the meeting?",
+     "speaking": "Working from home suits me because I can plan my own day.",
+     "writing": "Education should be flexible enough to suit the needs of students with different abilities."
+    },
+    "syn": [
+     "fit",
+     "match",
+     "be convenient for",
+     "become"
+    ],
+    "ant": [
+     "clash with"
+    ],
+    "col": [
+     "suit someone",
+     "suit your needs",
+     "suit your taste",
+     "suit the purpose",
+     "suit someone perfectly",
+     "be well suited to"
+    ],
+    "grammar": "Transitive verb with no preposition: suit + person / need. Not used in continuous forms or the passive in this meaning. The adjective pattern is: be suited TO / FOR something.",
+    "mistakes": "Do not say \"This job suits to me\" or \"suits for me\". Say \"This job suits me\". For size, say \"fits me\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "FIT = the right size. SUIT = the right style. A shirt can fit you but not suit you.",
+    "formation": "Base verb, from Old French suite (things that follow or go together).",
+    "affixes": [],
+    "forms": [
+     "suits",
+     "suited",
+     "suiting"
+    ]
+   },
+   {
+    "word": "suit",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A jacket and trousers or skirt made from the same cloth, worn on formal occasions.",
+    "bn": "স্যুট (একই কাপড়ের কোট ও প্যান্ট)",
+    "ipa": "/suːt/",
+    "say": "SOOT",
+    "ex": {
+     "everyday": "He bought a new suit for his brother's wedding.",
+     "professional": "Most managers in our bank wear a suit and tie to work.",
+     "speaking": "I rarely wear a suit, but I put one on for my job interview last month.",
+     "writing": "In many modern companies, formal suits have been replaced by more relaxed clothing."
+    },
+    "syn": [
+     "outfit",
+     "formal wear"
+    ],
+    "ant": [],
+    "col": [
+     "wear a suit",
+     "suit and tie",
+     "business suit",
+     "dark suit",
+     "a three-piece suit",
+     "follow suit"
+    ],
+    "grammar": "Countable noun. \"Follow suit\" is a fixed phrase meaning to do the same as someone else. Suit can also mean a court case (short for lawsuit).",
+    "mistakes": "Pronounce it SOOT, one syllable. Do not say \"sweet\"; that is \"suite\" (a set of hotel rooms).",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "A suit is a set that goes together: the jacket and trousers suit each other.",
+    "formation": "From Old French suite (a set of things that go together). Same origin as the verb.",
+    "affixes": [],
+    "forms": [
+     "suits"
+    ]
+   },
+   {
+    "word": "suitable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Right or good for a particular person, purpose or situation.",
+    "bn": "উপযুক্ত, মানানসই",
+    "ipa": "/ˈsuːtəbl/",
+    "say": "SOO-tuh-bul",
+    "ex": {
+     "everyday": "These shoes are not suitable for walking in the mountains.",
+     "professional": "We are still looking for a suitable candidate for the position.",
+     "speaking": "I am looking for a suitable place to study because my home is too noisy.",
+     "writing": "Not every job is suitable for remote working, particularly in healthcare and manufacturing."
+    },
+    "syn": [
+     "appropriate",
+     "right",
+     "fitting",
+     "proper"
+    ],
+    "ant": [
+     "unsuitable",
+     "inappropriate"
+    ],
+    "col": [
+     "suitable for",
+     "suitable candidate",
+     "suitable place",
+     "suitable time",
+     "highly suitable",
+     "find something suitable",
+     "suitable accommodation"
+    ],
+    "grammar": "Adjective. Patterns: suitable FOR someone / something; suitable TO do something is rare, so prefer \"suitable for + -ing\" (suitable for cooking).",
+    "mistakes": "Do not say \"suitable to children\" or \"suitable with me\". Say \"suitable for children\" and \"suitable for me\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "suit + able: able to suit the purpose. Suitable FOR, always.",
+    "formation": "suit (verb) + -able → suitable (adjective).",
+    "affixes": [
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "suitably",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is right for a particular purpose or occasion.",
+    "bn": "উপযুক্তভাবে, যথাযথভাবে",
+    "ipa": "/ˈsuːtəbli/",
+    "say": "SOO-tuh-blee",
+    "ex": {
+     "everyday": "Make sure the children are suitably dressed for the cold.",
+     "professional": "The post is open to any suitably qualified engineer.",
+     "speaking": "I was not suitably dressed for the interview, and I still regret it.",
+     "writing": "Hospitals cannot function without enough suitably trained nurses."
+    },
+    "syn": [
+     "appropriately",
+     "properly",
+     "fittingly"
+    ],
+    "ant": [
+     "unsuitably",
+     "inappropriately"
+    ],
+    "col": [
+     "suitably qualified",
+     "suitably dressed",
+     "suitably trained",
+     "suitably impressed",
+     "suitably equipped"
+    ],
+    "grammar": "Adverb. Nearly always before a past participle or adjective: suitably qualified, suitably dressed.",
+    "mistakes": "Spelling: suitable → suitably (-le changes to -ly). Not \"suitablely\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Job adverts ask for \"suitably qualified candidates\": people with the right qualifications.",
+    "formation": "suitable (adjective) → suitably (adverb): -le changes to -ly.",
+    "affixes": [
+     "-able",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unsuitable",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not right or good for a particular person, purpose or situation.",
+    "bn": "অনুপযুক্ত",
+    "ipa": "/ʌnˈsuːtəbl/",
+    "say": "un-SOO-tuh-bul",
+    "ex": {
+     "everyday": "This game is unsuitable for children under twelve.",
+     "professional": "The site was rejected as unsuitable for a warehouse.",
+     "speaking": "I found the first flat unsuitable because it was too far from my office.",
+     "writing": "Much of the content available online is unsuitable for young children."
+    },
+    "syn": [
+     "inappropriate",
+     "unfit",
+     "improper"
+    ],
+    "ant": [
+     "suitable",
+     "appropriate"
+    ],
+    "col": [
+     "unsuitable for",
+     "totally unsuitable",
+     "unsuitable candidate",
+     "unsuitable content",
+     "prove unsuitable",
+     "considered unsuitable"
+    ],
+    "grammar": "Adjective. Pattern: unsuitable FOR someone / something. Common adverbs before it: totally, completely, quite.",
+    "mistakes": "The negative is \"unsuitable\", not \"insuitable\" or \"dissuitable\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Film warnings say: \"unsuitable for younger viewers\".",
+    "formation": "un- (not) + suitable (adjective) → unsuitable.",
+    "affixes": [
+     "un-",
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "suitability",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being right for a particular job, person or purpose.",
+    "bn": "উপযুক্ততা",
+    "ipa": "/ˌsuːtəˈbɪləti/",
+    "say": "soo-tuh-BIL-uh-tee",
+    "ex": {
+     "everyday": "We are not sure about the suitability of this toy for a baby.",
+     "professional": "The interview is designed to assess your suitability for the role.",
+     "speaking": "Before I applied, I asked my teacher about my suitability for the course.",
+     "writing": "Engineers must examine the suitability of the land before any large building project begins."
+    },
+    "syn": [
+     "fitness",
+     "appropriateness"
+    ],
+    "ant": [
+     "unsuitability"
+    ],
+    "col": [
+     "suitability for",
+     "assess suitability",
+     "the suitability of",
+     "determine suitability",
+     "suitability for the role"
+    ],
+    "grammar": "Uncountable noun. Patterns: the suitability OF something FOR a purpose; someone's suitability FOR a job.",
+    "mistakes": "Do not say \"suitableness\". The noun is \"suitability\": -able changes to -ability.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-able → -ability: able → ability, suitable → suitability.",
+    "formation": "suitable (adjective) + -ity → suitability (noun): -able becomes -abil-.",
+    "affixes": [
+     "-able",
+     "-ity"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "superior",
+  "base": "superior",
+  "lists": [
+   "oxford5000",
+   "ielts",
+   "business",
+   "leadership"
+  ],
+  "topics": [
+   "employment",
+   "society",
+   "technology"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Superior (adjective) describes something better in quality or higher in rank than another. A superior (noun) is a person with a higher position than you at work. Superiority is the state of being better, stronger or higher than others.",
+  "root": {
+   "form": "superior, from super",
+   "origin": "Latin",
+   "meaning": "higher, upper; above"
+  },
+  "usage": {
+   "basic": "The new model is better in quality than the old one.",
+   "improved": "The new model is superior to the old one.",
+   "target": "superior",
+   "why": "\"Superior to\" is a formal and exact way to say that one thing is of higher quality than another. It is useful for comparing products, methods and results in essays and reports.",
+   "avoid": "Do not use \"superior\" in friendly conversation about small things; \"This tea is superior to that one\" sounds stiff. Say \"better than\". And never say \"superior than\" or \"more superior\"."
+  },
+  "related": [
+   {
+    "word": "better",
+    "note": "The everyday word. Superior is more formal and suggests a clear difference in quality or rank."
+   },
+   {
+    "word": "inferior",
+    "note": "The opposite: lower in quality or rank. It also takes TO: inferior to."
+   },
+   {
+    "word": "senior",
+    "note": "Higher in rank or older. A senior manager is high in the company; your superior is anyone above you."
+   },
+   {
+    "word": "boss",
+    "note": "The informal word for the person you work for. Superior is formal and can mean anyone of higher rank."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "supervisor",
+    "note": "A person whose job is to watch and direct other workers. Your supervisor is one particular superior."
+   },
+   {
+    "word": "superb",
+    "note": "Excellent, of very high quality. It does not compare two things."
+   },
+   {
+    "word": "supreme",
+    "note": "The highest of all: the Supreme Court. Superior means higher than one other thing."
+   }
+  ],
+  "members": [
+   {
+    "word": "superior",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Better in quality than something else; higher in rank; showing that you think you are better than others.",
+    "bn": "উন্নততর, শ্রেষ্ঠ; ঊর্ধ্বতন",
+    "ipa": "/suːˈpɪriər/",
+    "say": "soo-PEER-ee-er",
+    "ex": {
+     "everyday": "This cloth is superior to the cheaper one, so it will last longer.",
+     "professional": "Our customers stay with us because of our superior service.",
+     "speaking": "In my opinion, home-cooked food is far superior to anything from a restaurant.",
+     "writing": "Some people believe that private schools provide an education superior to that of state schools."
+    },
+    "syn": [
+     "better",
+     "higher",
+     "finer",
+     "excellent"
+    ],
+    "ant": [
+     "inferior",
+     "worse",
+     "lower"
+    ],
+    "col": [
+     "superior to",
+     "superior quality",
+     "superior service",
+     "far superior",
+     "vastly superior",
+     "superior officer",
+     "superior performance"
+    ],
+    "grammar": "Adjective. It is already a comparison, so it takes TO, not THAN, and never \"more\". Strengthen it with far, vastly, clearly. A \"superior smile\" or \"superior tone\" is negative: acting as if you are better.",
+    "mistakes": "Do not say \"superior than\" or \"more superior\". Say \"superior to\": \"This phone is superior to that one.\"",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "SUPER means above. Superior TO, inferior TO, senior TO, junior TO: the Latin -ior words all take TO.",
+    "formation": "From Latin superior (higher), the comparative form of superus (above).",
+    "affixes": [
+     "super-"
+    ],
+    "forms": []
+   },
+   {
+    "word": "superior",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who has a higher position than you at work or in an organization.",
+    "bn": "ঊর্ধ্বতন কর্মকর্তা",
+    "ipa": "/suːˈpɪriər/",
+    "say": "soo-PEER-ee-er",
+    "ex": {
+     "everyday": "He always tries to please his superiors.",
+     "professional": "Please report any safety problem to your immediate superior.",
+     "speaking": "In my first job, I was nervous about speaking to my superiors.",
+     "writing": "Employees work more effectively when they feel able to disagree openly with their superiors."
+    },
+    "syn": [
+     "boss",
+     "manager",
+     "senior",
+     "supervisor"
+    ],
+    "ant": [
+     "subordinate",
+     "junior"
+    ],
+    "col": [
+     "immediate superior",
+     "report to a superior",
+     "your superiors",
+     "a direct superior",
+     "orders from a superior"
+    ],
+    "grammar": "Countable noun, usually with a possessive: my superior, her superiors. Formal; in everyday speech people say \"my boss\" or \"my manager\".",
+    "mistakes": "Do not say \"my senior\" for your boss in international English; say \"my superior\", \"my manager\" or \"a senior colleague\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Your superior sits above you on the company chart; your subordinates sit below.",
+    "formation": "superior (adjective) used as a noun for a person of higher rank.",
+    "affixes": [
+     "super-"
+    ],
+    "forms": [
+     "superiors"
+    ]
+   },
+   {
+    "word": "superiority",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The state of being better, stronger or higher than others; behavior that shows you think you are better.",
+    "bn": "শ্রেষ্ঠত্ব",
+    "ipa": "/suːˌpɪriˈɔːrəti/",
+    "say": "soo-peer-ee-OR-uh-tee",
+    "ex": {
+     "everyday": "I do not like his air of superiority.",
+     "professional": "The company's technical superiority gives it a clear lead in the market.",
+     "speaking": "I dislike people who talk with a sense of superiority just because they earn more.",
+     "writing": "No culture has a natural superiority over another, and schools should teach this clearly."
+    },
+    "syn": [
+     "advantage",
+     "dominance",
+     "supremacy"
+    ],
+    "ant": [
+     "inferiority"
+    ],
+    "col": [
+     "superiority over",
+     "sense of superiority",
+     "air of superiority",
+     "technical superiority",
+     "moral superiority",
+     "superiority complex"
+    ],
+    "grammar": "Uncountable noun. Patterns: superiority OVER someone / something; superiority IN an area (superiority in numbers).",
+    "mistakes": "Do not say \"superiority than\". The usual pattern for the noun is \"superiority over\": \"their superiority over their rivals\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Adjective: superior TO. Noun: superiority OVER.",
+    "formation": "superior (adjective) + -ity → superiority (noun). The stress moves to -OR-.",
+    "affixes": [
+     "super-",
+     "-ity"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "tense",
+  "base": "tense",
+  "lists": [
+   "awl",
+   "oxford5000",
+   "ielts",
+   "healthcare"
+  ],
+  "topics": [
+   "society",
+   "government",
+   "healthcare",
+   "globalization"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Tense (adjective) describes a person who is nervous and cannot relax, a situation full of worry, or a muscle that is tight. Tension is the noun: a feeling of worry, a lack of trust between people or countries, or tightness. To tense is to become tight and stiff, usually because of fear.",
+  "root": {
+   "form": "tendere / tensus",
+   "origin": "Latin",
+   "meaning": "to stretch; stretched tight"
+  },
+  "usage": {
+   "basic": "The two countries do not trust each other, and the bad feeling between them is growing.",
+   "improved": "Tension between the two countries is growing.",
+   "target": "Tension",
+   "why": "\"Tension\" packs \"do not trust each other\" and \"bad feeling\" into one noun. It is the standard word in news and essays for a strained relationship that could turn into conflict.",
+   "avoid": "Do not use \"tension\" as a verb or as a general word for worry, as is common in South Asian English. \"Don't take tension\" and \"I am in tension\" are not standard; say \"Don't worry\" or \"I am stressed\"."
+  },
+  "related": [
+   {
+    "word": "stress",
+    "note": "Pressure and worry caused by problems in your life. Stress is inside one person; tension is often between people or groups."
+   },
+   {
+    "word": "nervous",
+    "note": "Worried or afraid about something that will happen. A nervous person often feels tense."
+   },
+   {
+    "word": "anxious",
+    "note": "Very worried. Stronger and longer-lasting than tense."
+   },
+   {
+    "word": "relaxed",
+    "note": "The opposite of tense: calm and not worried."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "intense",
+    "note": "Very strong or extreme: intense heat. It contains \"tense\" but belongs to a separate family (intense, intensity, intensify)."
+   },
+   {
+    "word": "tense (grammar)",
+    "note": "A verb form that shows time, such as the past tense. It comes from a different Latin word (tempus, time) and is not part of this family."
+   },
+   {
+    "word": "tents",
+    "note": "The plural of tent. It sounds almost the same as tense."
+   }
+  ],
+  "members": [
+   {
+    "word": "tense",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Nervous and not able to relax; full of worry or bad feeling; (of a muscle) tight and stiff.",
+    "bn": "উদ্বিগ্ন, টানটান; উত্তেজনাপূর্ণ",
+    "ipa": "/tens/",
+    "say": "TENS",
+    "ex": {
+     "everyday": "Everyone was tense while we waited for the exam results.",
+     "professional": "The atmosphere in the meeting became tense when the budget was discussed.",
+     "speaking": "I always feel tense before a presentation, so I take a few deep breaths.",
+     "writing": "Relations between neighboring countries often become tense when they compete for the same water supply."
+    },
+    "syn": [
+     "nervous",
+     "anxious",
+     "strained",
+     "tight"
+    ],
+    "ant": [
+     "relaxed",
+     "calm",
+     "loose"
+    ],
+    "col": [
+     "tense atmosphere",
+     "tense situation",
+     "tense moment",
+     "feel tense",
+     "tense muscles",
+     "tense silence",
+     "tense relations"
+    ],
+    "grammar": "Adjective, before a noun or after be / feel / become. Used for people, muscles, situations and relationships. Comparative: tenser (or more tense); superlative: tensest (or most tense).",
+    "mistakes": "Do not say \"I am tensed\" or \"I am in tension\". Say \"I am tense\" or \"I feel tense\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Think of a rope pulled tight: that is tense. A loose rope is relaxed.",
+    "formation": "Base adjective, from Latin tensus (stretched).",
+    "affixes": [],
+    "forms": [
+     "tenser",
+     "tensest"
+    ]
+   },
+   {
+    "word": "tension",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A feeling of worry that makes it hard to relax; bad feeling and lack of trust between people or groups; tightness.",
+    "bn": "উত্তেজনা, টানাপোড়েন; মানসিক চাপ",
+    "ipa": "/ˈtenʃn/",
+    "say": "TEN-shun",
+    "ex": {
+     "everyday": "You could feel the tension in the room after their argument.",
+     "professional": "The pay dispute has created tension between managers and staff.",
+     "speaking": "Listening to soft music helps me release tension after a long day.",
+     "writing": "Rapid migration to cities can cause social tensions when housing and jobs are limited."
+    },
+    "syn": [
+     "strain",
+     "stress",
+     "pressure",
+     "tightness"
+    ],
+    "ant": [
+     "relaxation",
+     "calm",
+     "harmony"
+    ],
+    "col": [
+     "tension between",
+     "ease tension",
+     "reduce tension",
+     "rising tension",
+     "social tensions",
+     "racial tension",
+     "release tension",
+     "political tension"
+    ],
+    "grammar": "Uncountable for the feeling; often plural for problems between groups (ethnic tensions). Patterns: tension BETWEEN two sides; tension OVER an issue; tension IN a place or body part.",
+    "mistakes": "Do not say \"take tension\", \"give tension\" or \"I have a lot of tension about my exam\". Say \"worry\", \"feel stressed\" or \"be under pressure\". Tension is not a verb.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "A TENSE rope has TENSION. Two tense countries have tension between them.",
+    "formation": "tense (adjective) + -ion → tension (noun). The final e is dropped.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "tensions"
+    ]
+   },
+   {
+    "word": "tense",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To become tight and stiff, or to make a muscle tight, usually because of fear or effort.",
+    "bn": "শক্ত বা আড়ষ্ট হয়ে যাওয়া (পেশি বা শরীর)",
+    "ipa": "/tens/",
+    "say": "TENS",
+    "ex": {
+     "everyday": "She tensed when she heard footsteps behind her.",
+     "professional": "Many drivers tense their shoulders without noticing, which causes pain later.",
+     "speaking": "I tense up whenever I have to speak in front of a large group.",
+     "writing": "People who tense up under pressure may benefit from simple breathing exercises."
+    },
+    "syn": [
+     "tighten",
+     "stiffen",
+     "brace"
+    ],
+    "ant": [
+     "relax",
+     "loosen"
+    ],
+    "col": [
+     "tense up",
+     "tense your muscles",
+     "tense your shoulders",
+     "tense with fear",
+     "body tensed"
+    ],
+    "grammar": "Intransitive, often with UP (I tensed up), or transitive with a body part (tense your muscles).",
+    "mistakes": "Use it only for the body. For the mind, do not say \"The exam tensed me\"; say \"The exam made me tense\" or \"made me nervous\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Tense up ↔ loosen up. When you are afraid, your shoulders go UP and tight.",
+    "formation": "tense (adjective) used as a verb, with no change in spelling.",
+    "affixes": [],
+    "forms": [
+     "tenses",
+     "tensed",
+     "tensing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "true",
+  "base": "true",
+  "lists": [
+   "oxford3000",
+   "essential",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "society",
+   "crime",
+   "science"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "True describes something that is correct and based on facts, or something real. Truth is the noun: the real facts about something. Truthful describes a person who says what is true. Truly means really or sincerely. Untrue is the opposite of true: not based on facts.",
+  "root": {
+   "form": "treowe",
+   "origin": "Old English",
+   "meaning": "faithful, loyal, able to be trusted"
+  },
+  "usage": {
+   "basic": "The witness did not lie and said only what really happened.",
+   "improved": "The witness gave a truthful account of what happened.",
+   "target": "truthful",
+   "why": "\"Truthful\" describes the person or the statement as honest in one word. \"True\" describes facts; \"truthful\" describes the speaker, which is the point here.",
+   "avoid": "Do not use \"true\" for people when you mean honest. \"He is a true man\" does not mean he tells the truth; say \"He is truthful\" or \"He is honest\". Also do not say \"say the truth\"; the verb is \"tell\"."
+  },
+  "related": [
+   {
+    "word": "real",
+    "note": "Existing, not imagined or fake. A true story really happened; real gold is not fake."
+   },
+   {
+    "word": "correct",
+    "note": "With no mistakes. An answer is correct; a statement about the world is true."
+   },
+   {
+    "word": "honest",
+    "note": "Not lying or cheating. Truthful is only about words; honest is about your whole character."
+   },
+   {
+    "word": "fact",
+    "note": "Something known to be true. Facts are true; opinions may or may not be."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "through",
+    "note": "From one side to the other. It sounds a little like true but has the th sound and a different meaning."
+   },
+   {
+    "word": "trust",
+    "note": "To believe that someone is good and honest. Related in old origin, but a separate word family."
+   },
+   {
+    "word": "truce",
+    "note": "An agreement to stop fighting for a time."
+   }
+  ],
+  "members": [
+   {
+    "word": "true",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Correct and based on facts; real, not false or pretended.",
+    "bn": "সত্য, সত্যি",
+    "ipa": "/truː/",
+    "say": "TROO",
+    "ex": {
+     "everyday": "Is it true that you are moving to Canada?",
+     "professional": "The same is true of our competitors, who face higher costs as well.",
+     "speaking": "It is true that I spend a lot of time online, but most of it is for learning.",
+     "writing": "It is true that cars offer freedom; however, their cost to the environment is too high."
+    },
+    "syn": [
+     "correct",
+     "accurate",
+     "real",
+     "genuine"
+    ],
+    "ant": [
+     "false",
+     "untrue",
+     "fake"
+    ],
+    "col": [
+     "a true story",
+     "it is true that",
+     "come true",
+     "true of",
+     "true friend",
+     "hold true",
+     "true to life",
+     "the true cost"
+    ],
+    "grammar": "Adjective. Patterns: it is true THAT + clause; true OF / FOR someone or something (This is true of most cities). Fixed phrase: a dream COMES true. \"It is true that ..., but / however ...\" is a useful way to accept one point before arguing against it.",
+    "mistakes": "Do not say \"become true\" for dreams and wishes. Say \"come true\". Do not say \"It is truth\"; say \"It is true\" or \"It is the truth\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "Dreams COME true: they come to you, they do not \"become\".",
+    "formation": "Base adjective from Old English treowe (faithful).",
+    "affixes": [],
+    "forms": [
+     "truer",
+     "truest"
+    ]
+   },
+   {
+    "word": "truth",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The real facts about something; the quality of being true.",
+    "bn": "সত্য, সত্যতা",
+    "ipa": "/truːθ/",
+    "say": "TROOTH",
+    "ex": {
+     "everyday": "Please tell me the truth about what happened.",
+     "professional": "The truth is that we cannot afford to hire anyone this year.",
+     "speaking": "To tell the truth, I was not very interested in science when I was at school.",
+     "writing": "There is some truth in the claim that social media makes people feel more alone."
+    },
+    "syn": [
+     "fact",
+     "reality",
+     "honesty",
+     "accuracy"
+    ],
+    "ant": [
+     "lie",
+     "falsehood",
+     "untruth"
+    ],
+    "col": [
+     "tell the truth",
+     "the truth about",
+     "the truth is that",
+     "to tell the truth",
+     "there is some truth in",
+     "find out the truth",
+     "the whole truth"
+    ],
+    "grammar": "Usually \"the truth\" (uncountable). Verb: TELL the truth. Patterns: the truth ABOUT something; there is some / no truth IN a statement. Countable only for general ideas accepted as true: scientific truths.",
+    "mistakes": "Do not say \"say the truth\" or \"speak truth\". Say \"tell the truth\". Spelling: truth has no e (not \"trueth\").",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "You TELL the truth and TELL a lie. Both take \"tell\", never \"say\".",
+    "formation": "true (adjective) + -th → truth (noun). The final e is dropped.",
+    "affixes": [
+     "-th"
+    ],
+    "forms": [
+     "truths"
+    ]
+   },
+   {
+    "word": "truthful",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Saying only what is true; honest in what you say.",
+    "bn": "সত্যবাদী",
+    "ipa": "/ˈtruːθfl/",
+    "say": "TROOTH-ful",
+    "ex": {
+     "everyday": "Be truthful with me. Did you break the window?",
+     "professional": "We expect staff to give truthful answers during the audit.",
+     "speaking": "To be truthful, I did not enjoy my first job at all.",
+     "writing": "A healthy democracy depends on news reports that are truthful and balanced."
+    },
+    "syn": [
+     "honest",
+     "sincere",
+     "frank",
+     "accurate"
+    ],
+    "ant": [
+     "untruthful",
+     "dishonest",
+     "lying"
+    ],
+    "col": [
+     "truthful answer",
+     "truthful account",
+     "truthful with someone",
+     "truthful about",
+     "completely truthful",
+     "to be truthful"
+    ],
+    "grammar": "Adjective for people and what they say. Patterns: truthful WITH someone; truthful ABOUT something. Adverb: truthfully (answer truthfully).",
+    "mistakes": "Use true for facts and truthful for people: \"a true story\" but \"a truthful witness\". Spelling: one l at the end (truthful, not \"truthfull\").",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "truth + ful = full of truth. A truthful person is full of truth.",
+    "formation": "truth (noun) + -ful → truthful (adjective).",
+    "affixes": [
+     "-th",
+     "-ful"
+    ],
+    "forms": []
+   },
+   {
+    "word": "truly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Really; in a real or sincere way.",
+    "bn": "সত্যিই, প্রকৃতপক্ষে",
+    "ipa": "/ˈtruːli/",
+    "say": "TROO-lee",
+    "ex": {
+     "everyday": "I am truly sorry for forgetting your birthday.",
+     "professional": "This is a truly international team, with members from nine countries.",
+     "speaking": "I truly believe that travel changes the way people think.",
+     "writing": "A truly effective education system prepares students for life as well as for examinations."
+    },
+    "syn": [
+     "really",
+     "genuinely",
+     "sincerely",
+     "honestly"
+    ],
+    "ant": [
+     "falsely"
+    ],
+    "col": [
+     "truly sorry",
+     "truly believe",
+     "truly great",
+     "truly remarkable",
+     "truly understand",
+     "Yours truly"
+    ],
+    "grammar": "Adverb. Before an adjective (truly remarkable) or before a verb (truly believe). More formal and stronger than \"really\". \"Yours truly\" is a letter ending in American English.",
+    "mistakes": "Spelling trap: true + ly = truly. Drop the e. Never \"truely\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "truly has no e, just like duly (due + ly). Unlike sincerely and purely, which keep it.",
+    "formation": "true (adjective) + -ly → truly (adverb). The final e is dropped.",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "untrue",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not true; not based on facts.",
+    "bn": "অসত্য, মিথ্যা",
+    "ipa": "/ʌnˈtruː/",
+    "say": "un-TROO",
+    "ex": {
+     "everyday": "The story about him leaving the country is completely untrue.",
+     "professional": "The company said the newspaper report was untrue.",
+     "speaking": "People say my city is unfriendly, but in my experience that is simply untrue.",
+     "writing": "Untrue claims about vaccines spread quickly online and can put public health at risk."
+    },
+    "syn": [
+     "false",
+     "incorrect",
+     "inaccurate"
+    ],
+    "ant": [
+     "true",
+     "accurate",
+     "correct"
+    ],
+    "col": [
+     "completely untrue",
+     "simply untrue",
+     "totally untrue",
+     "untrue claims",
+     "prove untrue",
+     "it is untrue that"
+    ],
+    "grammar": "Adjective, mostly after be (That is untrue). More formal and more polite than saying \"That is a lie\". Pattern: it is untrue THAT + clause.",
+    "mistakes": "The negative is \"untrue\", not \"intrue\" or \"non-true\". For tests and forms, the opposite of true is usually \"false\" (true or false questions).",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "\"That is untrue\" is the polite way to say \"That is a lie\".",
+    "formation": "un- (not) + true (adjective) → untrue.",
+    "affixes": [
+     "un-"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "typical",
+  "base": "typical",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "essential",
+   "science"
+  ],
+  "topics": [
+   "culture",
+   "society",
+   "science"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Typical describes something that is a normal example of its group, with the usual qualities. Typically means \"in most cases\" or \"in the usual way\". Atypical is the opposite: not like the usual example.",
+  "root": {
+   "form": "typos → typicus",
+   "origin": "Greek through Latin",
+   "meaning": "a mark, a model, a kind"
+  },
+  "usage": {
+   "basic": "Most of the time, a normal working day for me starts at nine o'clock.",
+   "improved": "My working day typically starts at nine o'clock.",
+   "target": "typically",
+   "why": "\"Typically\" replaces \"most of the time\" and \"normal\" with one adverb. It shows that you are describing the usual pattern, not every single case, which makes a claim more careful.",
+   "avoid": "Do not use \"typical\" to mean strange or special, as some learners do. \"He is a typical person\" means he is ordinary, like most people, not unusual. Also, \"That is typical!\" on its own is a complaint."
+  },
+  "related": [
+   {
+    "word": "type",
+    "note": "A kind or group of things. Typical comes from type, and means \"like a normal example of its type\"."
+   },
+   {
+    "word": "usual",
+    "note": "Happening most often. Usual is about what happens; typical is about what something is like."
+   },
+   {
+    "word": "average",
+    "note": "Ordinary, in the middle. The average family and the typical family are close in meaning."
+   },
+   {
+    "word": "characteristic",
+    "note": "A quality that is typical of someone or something. More formal."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "topical",
+    "note": "Connected with something happening now: a topical issue. Only one vowel is different."
+   },
+   {
+    "word": "tropical",
+    "note": "From the hot parts of the world: tropical fruit."
+   },
+   {
+    "word": "typify",
+    "note": "A formal verb meaning \"to be a typical example of\". It is real but not common, so learn \"be typical of\" first."
+   }
+  ],
+  "members": [
+   {
+    "word": "typical",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Having the usual qualities of a certain group or thing; happening in the usual way.",
+    "bn": "সাধারণ ধরনের, চিরাচরিত; যেমনটা হয়ে থাকে",
+    "ipa": "/ˈtɪpɪkl/",
+    "say": "TIP-ih-kul",
+    "ex": {
+     "everyday": "It was a typical Friday evening, with traffic everywhere.",
+     "professional": "A typical customer spends about ten minutes in our shop.",
+     "speaking": "On a typical day, I wake up at six and go for a short walk before work.",
+     "writing": "Long working hours are typical of large cities, where competition for jobs is intense."
+    },
+    "syn": [
+     "usual",
+     "normal",
+     "characteristic",
+     "representative"
+    ],
+    "ant": [
+     "atypical",
+     "unusual",
+     "exceptional"
+    ],
+    "col": [
+     "a typical day",
+     "typical of",
+     "typical example",
+     "a typical family",
+     "fairly typical",
+     "typical behavior",
+     "typical features"
+    ],
+    "grammar": "Adjective. Pattern: typical OF someone / something (This weather is typical of July). \"It is typical of him to be late\" is a mild complaint.",
+    "mistakes": "Do not say \"typical for Bangladesh\" in careful writing or \"typical to\". Say \"typical of Bangladesh\". The y sounds like short i: TIP-ih-kul, not \"type-ical\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Typical = a normal example of its TYPE. Typical OF, like \"an example OF\".",
+    "formation": "type (noun) → typ- + -ical → typical (adjective). The vowel sound changes from \"eye\" to short \"i\".",
+    "affixes": [
+     "-ical"
+    ],
+    "forms": []
+   },
+   {
+    "word": "typically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In most cases; in the usual way; in a way that shows the usual qualities.",
+    "bn": "সাধারণত",
+    "ipa": "/ˈtɪpɪkli/",
+    "say": "TIP-ik-lee",
+    "ex": {
+     "everyday": "Shops here typically close at nine in the evening.",
+     "professional": "Delivery typically takes three to five working days.",
+     "speaking": "I typically spend my weekends with my family, and we often cook together.",
+     "writing": "Graduates typically earn more over their lifetime than people without a degree."
+    },
+    "syn": [
+     "usually",
+     "generally",
+     "normally",
+     "as a rule"
+    ],
+    "ant": [
+     "rarely",
+     "unusually",
+     "atypically"
+    ],
+    "col": [
+     "typically takes",
+     "typically used",
+     "typically found",
+     "typically associated with",
+     "typically British",
+     "typically last"
+    ],
+    "grammar": "Adverb. Before the main verb (typically takes), at the start of a sentence with a comma (Typically, ...), or before an adjective (a typically quiet village).",
+    "mistakes": "Spelling: typical + ly = typically (keep -al-). Not \"typicly\" or \"tipically\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "In essays, \"typically\" is a safe replacement for \"always\" when you cannot be 100% sure.",
+    "formation": "typical (adjective) + -ly → typically (adverb).",
+    "affixes": [
+     "-ical",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "atypical",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not typical; different from the usual example of its kind.",
+    "bn": "ব্যতিক্রমী, সচরাচর যেমন হয় তেমন নয়",
+    "ipa": "/ˌeɪˈtɪpɪkl/",
+    "say": "ay-TIP-ih-kul",
+    "ex": {
+     "everyday": "This cold weather is atypical for April.",
+     "professional": "The sales figures for March were atypical because of the holiday.",
+     "speaking": "My career path was quite atypical, since I studied physics and then became a chef.",
+     "writing": "Researchers excluded these atypical cases so that the results would reflect the general population."
+    },
+    "syn": [
+     "unusual",
+     "uncharacteristic",
+     "abnormal",
+     "exceptional"
+    ],
+    "ant": [
+     "typical",
+     "usual",
+     "normal"
+    ],
+    "col": [
+     "atypical case",
+     "atypical behavior",
+     "atypical example",
+     "atypical symptoms",
+     "atypical of",
+     "atypical for"
+    ],
+    "grammar": "Formal adjective, common in academic and medical writing. Patterns: atypical OF / FOR something.",
+    "mistakes": "The a- is a separate syllable: ay-TIP-ih-kul. Do not write \"untypical\" in academic work (it exists but is less common) and never \"a typical\" with a space, which means the opposite.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "a- means \"not\" (Greek): atypical = not typical. Mind the space: \"a typical day\" is normal; \"an atypical day\" is not.",
+    "formation": "a- (not) + typical (adjective) → atypical.",
+    "affixes": [
+     "a-",
+     "-ical"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

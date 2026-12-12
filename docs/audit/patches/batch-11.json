@@ -1,0 +1,149 @@
+{
+  "batch": "11",
+  "reviewed": [
+    "treat",
+    "diagnose",
+    "prevent",
+    "nutrition",
+    "psychology",
+    "addict",
+    "immune",
+    "inform",
+    "connect",
+    "rely",
+    "depend",
+    "create",
+    "transform",
+    "function",
+    "reduce",
+    "minimize",
+    "mitigate",
+    "improve",
+    "enhance",
+    "fluctuate",
+    "stable",
+    "accelerate",
+    "simplify",
+    "facilitate",
+    "complicate",
+    "possible",
+    "able",
+    "responsible"
+  ],
+  "patches": [
+    {
+      "family": "diagnose",
+      "word": "diagnostic",
+      "pos": "adjective",
+      "field": "memory",
+      "old": "The s of diagnoSis changes to t: diagnoStic — the same pattern as analysis → analytic.",
+      "new": "Drop -is and add -tic, but keep the s: diagnoS-is → diagnoS-tic. (Compare analysis → analytic, where the s is lost.)",
+      "category": "derivation",
+      "reason": "The s does not change to t in diagnostic; the s stays and -tic is added, so the pattern is not the same as analysis → analytic."
+    },
+    {
+      "family": "addict",
+      "word": "addicted",
+      "pos": "adjective",
+      "field": "memory",
+      "old": "The persON is addictED TO it — remember \"ED TO\" together.",
+      "new": "The person is addictED TO it — remember \"ED TO\" together.",
+      "category": "other",
+      "reason": "The capital ON has no function and can push learners toward the wrong preposition (\"addicted on\")."
+    },
+    {
+      "family": "depend",
+      "word": "depend",
+      "pos": "verb",
+      "field": "grammar",
+      "old": "Intransitive verb — always with ON or UPON. depend on + noun; depend on + wh- clause (It depends on how much it costs). Not used in continuous tenses for this meaning.",
+      "new": "Intransitive verb — almost always with ON or UPON (only the short answer \"It depends\" stands alone). depend on + noun; depend on + wh- clause (It depends on how much it costs). Not used in continuous tenses for this meaning.",
+      "category": "grammar",
+      "reason": "\"Always with ON or UPON\" contradicts the entry's own collocation \"it depends\", which is used without a preposition."
+    },
+    {
+      "family": "minimize",
+      "word": "minimum",
+      "pos": "noun",
+      "field": "ex.professional",
+      "old": "Please keep the meeting notes to a minimum of detail and a maximum of clarity.",
+      "new": "Please keep the detail in the meeting notes to a minimum.",
+      "category": "example",
+      "reason": "\"Keep something to a minimum of detail and a maximum of clarity\" is not idiomatic; the natural pattern is \"keep something to a minimum\"."
+    },
+    {
+      "family": "stable",
+      "field": "lookalike:stable (noun)",
+      "old": "A building where horses are kept. Same spelling, different word and origin.",
+      "new": "A building where horses are kept. Same spelling, but a different word (from Latin stabulum, a place where animals stand).",
+      "category": "etymology",
+      "reason": "The noun is a separate word but not of different origin: Latin stabulum and stabilis both come from stare (to stand), the root given for this family."
+    },
+    {
+      "family": "complicate",
+      "word": "complication",
+      "pos": "noun",
+      "field": "bn",
+      "old": "জটিলতা; (রোগের) নতুন উপসর্গ বা জটিলতা",
+      "new": "জটিলতা; (রোগ বা অস্ত্রোপচারের) পরবর্তী জটিলতা",
+      "category": "translation",
+      "reason": "উপসর্গ means symptom; a medical complication is an additional problem that develops, not a new symptom."
+    }
+  ],
+  "flags": [
+    {
+      "family": "treat",
+      "word": "treatment",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "grammar",
+      "issue": "The note tells learners not to say \"treatment of fever\". \"The treatment of + illness\" is standard English (compare the sheet's own \"diagnosis of cancer\" and \"treatment for cancer\"). I would narrow the note to: after receive/get, use FOR (\"receive treatment for a fever\"); \"the treatment of fever\" is fine when talking about the method in general."
+    },
+    {
+      "family": "nutrition",
+      "word": "nourish",
+      "pos": "verb",
+      "field": "member",
+      "category": "derivation",
+      "issue": "Nourish is a cognate (Latin nutrire through Old French), not a word formed from \"nutrition\" by prefix, suffix or conversion. The relation and formation notes say this honestly, so I would keep it, but its role \"derived\" and affix \"-ish\" are loose; consider moving it to the related list if the family must be strictly morphological."
+    },
+    {
+      "family": "psychology",
+      "field": "lookalike:physiology",
+      "category": "etymology",
+      "issue": "The note glosses \"phys-\" as \"body\". Greek physis means \"nature\"; the body sense is only the modern English association (physical, physiotherapy). Acceptable as a memory aid, but I would write \"phys-\" (nature, the body) to stay accurate."
+    },
+    {
+      "family": "transform",
+      "word": "transform",
+      "pos": "verb",
+      "field": "ex.professional",
+      "category": "example",
+      "issue": "\"The new software transformed our billing process from days to hours\" is slightly illogical (a process is not \"days\"). A more natural version: \"The new software transformed our billing process, cutting it from days to hours.\" Left unpatched because the meaning is clear."
+    },
+    {
+      "family": "nutrition",
+      "word": "malnutrition",
+      "pos": "noun",
+      "field": "syn",
+      "category": "other",
+      "issue": "\"hunger\" is not a true synonym of malnutrition (a person can be malnourished without being hungry). Also in nutrient: \"vitamin; mineral\" are types of nutrient, not synonyms. Consider trimming these lists."
+    },
+    {
+      "family": "depend",
+      "word": "dependent",
+      "pos": "adjective",
+      "field": "syn",
+      "category": "other",
+      "issue": "\"needy\" means poor, or wanting too much attention; it is not a safe synonym for \"dependent\". I would drop it and keep \"reliant\"."
+    },
+    {
+      "family": "complicate",
+      "word": "complicate",
+      "pos": "verb",
+      "field": "say",
+      "category": "pronunciation",
+      "issue": "Respelling style is inconsistent across this sheet for the same vowel /ɑː/: \"KOM-pluh-kayt\", \"POS-uh-bul\", \"rih-SPON-suh-bul\" use O, while \"sy-KAH-luh-jee\", \"dy-ug-NAHS-tik\", \"kah-nek-TIV-uh-tee\" use AH. Neither is wrong, but one convention should be chosen for the whole database (affects the complicate, possible and responsible families here)."
+    }
+  ]
+}

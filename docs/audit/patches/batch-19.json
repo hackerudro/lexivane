@@ -1,0 +1,113 @@
+{
+  "batch": "19",
+  "reviewed": [
+    "monitor", "neutral", "obtain", "obvious", "oppose", "persist", "precise", "presume", "pursue",
+    "quote", "rational", "reinforce", "reject", "restrict", "retain", "reveal", "reverse", "resolve",
+    "revise", "shift", "submit", "substitute", "suspend", "symbol", "transfer", "transmit", "trigger",
+    "unite"
+  ],
+  "patches": [
+    {
+      "family": "neutral",
+      "field": "lookalike:natural",
+      "old": "Coming from nature; not made by people. Only two letters are different, so check your spelling: nEUtral, not nAtUral.",
+      "new": "Coming from nature; not made by people. The letters are almost the same but in a different order, so check your spelling: nEUtral, not nAtUral.",
+      "category": "spelling",
+      "reason": "neutral and natural do not differ by two letters: three positions differ and only one letter (e / a) is really different."
+    },
+    {
+      "family": "presume",
+      "field": "lookalike:resume",
+      "old": "To start again after a pause. Only the first letter is different.",
+      "new": "To start again after a pause. Presume is the same spelling with one extra letter, p, at the front.",
+      "category": "spelling",
+      "reason": "presume is resume plus an added p; no letter is replaced."
+    },
+    {
+      "family": "reveal",
+      "word": "reveal",
+      "pos": "verb",
+      "field": "memory",
+      "old": "re + VEAL sounds like VEIL: to reveal is to pull back the veil so that everyone can see.",
+      "new": "reVEAL and VEIL come from the same Latin word: to reveal is to pull back the veil so that everyone can see. They do not sound the same: rih-VEEL, but VAYL.",
+      "category": "pronunciation",
+      "reason": "The -veal of reveal is /viːl/ and veil is /veɪl/, so they do not sound alike; the real link is the shared Latin root."
+    },
+    {
+      "family": "reveal",
+      "word": "revelation",
+      "pos": "noun",
+      "field": "mistakes",
+      "old": "Spelling and sound change: reveal → revelation (no \"a\" after the first e, and the stress moves): rev-uh-LAY-shun. Do not write \"revealation\".",
+      "new": "Spelling and sound change: reveal → revelation (no \"a\" before the l, and the stress moves): rev-uh-LAY-shun. Do not write \"revealation\".",
+      "category": "spelling",
+      "reason": "In reveal the a comes after the second e, not the first, so the spelling tip pointed to the wrong place."
+    },
+    {
+      "family": "transfer",
+      "word": "transfer",
+      "pos": "verb",
+      "field": "memory",
+      "old": "TRANS = across (like transport) + FER = carry (like ferry): a ferry carries you across the river.",
+      "new": "TRANS = across (like transport) + FER = carry. Picture a ferry, which carries you across the river.",
+      "category": "etymology",
+      "reason": "Ferry is an old Germanic word and does not contain Latin ferre, so it should be a picture to remember, not an example of the root."
+    },
+    {
+      "family": "unite",
+      "word": "union",
+      "pos": "noun",
+      "field": "mistakes",
+      "old": "Union and unity are different. \"We need more union in the team\" is wrong — say \"more unity\". Pronounce it with a /y/ sound at the start, so say \"a union\", not \"an union\".",
+      "new": "Union and unity are different. \"We need more union in the team\" is wrong — say \"more unity\". Pronounce it with a \"y\" sound at the start (YOON-yun), so say \"a union\", not \"an union\".",
+      "category": "pronunciation",
+      "reason": "Between slashes the symbol must be IPA /j/; /y/ is a different (vowel) sound, so a plain \"y\" in quotation marks is safer."
+    }
+  ],
+  "flags": [
+    {
+      "family": "quote",
+      "field": "usage.basic",
+      "category": "example",
+      "issue": "usage.basic and usage.improved name a real person (Nelson Mandela); quote (noun) mistakes names Gandhi and quotation mistakes names Einstein. If the no-real-people rule applies to existing text, replace them with a neutral phrase such as \"a famous poet\"."
+    },
+    {
+      "family": "revise",
+      "field": "root.form",
+      "category": "etymology",
+      "issue": "\"re- + vis\" is given as Latin, but vis is only a stem, not a Latin word. More accurate: \"re- + visere\" (to look at, from videre, to see). The verb's formation note repeats \"vis (see)\" and would need the same change."
+    },
+    {
+      "family": "substitute",
+      "word": "substitute",
+      "pos": "verb",
+      "field": "col",
+      "category": "collocation",
+      "issue": "\"be substituted by\" reverses the order the whole entry teaches (substitute NEW for OLD) and is criticized in careful usage outside sport; consider replacing it with \"be substituted for\". \"easily substitute\" is also a weak collocation."
+    },
+    {
+      "family": "obvious",
+      "word": "obviously",
+      "pos": "adverb",
+      "field": "bn",
+      "category": "translation",
+      "issue": "The second gloss নিঃসন্দেহে means \"undoubtedly\", which is stronger than \"obviously\". Consider স্পষ্টতই, স্বভাবতই."
+    },
+    {
+      "family": "retain",
+      "word": "retain",
+      "pos": "verb",
+      "field": "mistakes",
+      "category": "collocation",
+      "issue": "The model phrase \"He retained his calm\" is unusual; the natural collocation is \"He retained his composure\". Consider changing the example."
+    },
+    {
+      "family": "trigger",
+      "word": "trigger",
+      "pos": "noun",
+      "field": "member",
+      "category": "derivation",
+      "issue": "The noun is marked \"derived\" and the verb \"base\", but both formation notes correctly say the verb comes from the noun. The same is true of monitor (noun first, verb later). Consider whether the role labels should follow the history or stay as they are."
+    }
+  ]
+}

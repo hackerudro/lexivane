@@ -1,0 +1,688 @@
+[
+  {
+    "id": "prepare",
+    "base": "prepare",
+    "lists": ["essential", "oxford3000", "ielts", "business", "everyday"],
+    "topics": ["education", "employment"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Prepare is the action: to make something or someone ready. Preparation is the act of getting ready. Prepared describes a person who is ready, or a thing made earlier. Unprepared is the opposite: not ready. Preparatory describes something done first to get ready for the main thing.",
+    "root": { "form": "praeparare (prae- + parare)", "origin": "Latin", "meaning": "to make ready beforehand (prae = before, parare = to make ready)" },
+    "usage": {
+      "basic": "She did a lot of things to get ready for the interview.",
+      "improved": "She prepared thoroughly for the interview.",
+      "target": "prepared",
+      "why": "One verb with a strong adverb (\"prepared thoroughly\") replaces a vague phrase and sounds confident and professional.",
+      "avoid": "Do not use \"prepare\" for quick, simple things in casual talk. \"I prepared a tea\" sounds stiff — say \"I made tea\". \"Prepare a meal\" is correct but a little formal."
+    },
+    "related": [
+      { "word": "get ready", "note": "The informal everyday phrase: I'm getting ready for work. Prepare is more formal and more serious." },
+      { "word": "plan", "note": "To decide in advance what you will do. Planning is thinking; preparing is doing the work to be ready." },
+      { "word": "organize", "note": "To arrange the parts of an event or activity so that it runs well." }
+    ],
+    "lookalikes": [
+      { "word": "repair", "note": "To fix something that is broken. The letters are similar (-pare / -pair), but the meaning is different." }
+    ],
+    "members": [
+      {
+        "word": "prepare",
+        "pos": "verb",
+        "role": "base",
+        "def": "To make something or someone ready for use or for a future event; to get yourself ready.",
+        "bn": "প্রস্তুত করা; প্রস্তুতি নেওয়া; তৈরি করা",
+        "ipa": "/prɪˈper/",
+        "say": "prih-PAIR",
+        "ex": {
+          "everyday": "I'm preparing dinner, so I'll call you back later.",
+          "professional": "Please prepare a short summary of the meeting for the director.",
+          "speaking": "I am preparing for the IELTS exam, so I practice speaking every evening.",
+          "writing": "Schools should prepare students for real life, not only for examinations."
+        },
+        "syn": ["get ready", "make ready", "arrange", "plan"],
+        "ant": [],
+        "col": ["prepare for an exam", "prepare a report", "prepare a meal", "prepare someone for something", "prepare thoroughly", "prepare to leave"],
+        "grammar": "Transitive (prepare a report) or intransitive + for (prepare for an exam). prepare + to + verb (prepare to leave). prepare + person + for + thing (prepare students for work).",
+        "mistakes": "\"Prepare the exam\" and \"prepare for the exam\" are different. A teacher prepares the exam (writes it); a student prepares FOR the exam (studies). Do not say \"I am preparing my exam\" if you are the student.",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "pre (before) + pare: you make things ready BEFORE you need them.",
+        "formation": "From Latin praeparare: prae- (before) + parare (to make ready).",
+        "affixes": ["pre-"],
+        "forms": ["prepares", "prepared", "preparing"]
+      },
+      {
+        "word": "preparation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act or process of getting ready for something; in the plural, the things you do to get ready.",
+        "bn": "প্রস্তুতি",
+        "ipa": "/ˌprepəˈreɪʃən/",
+        "say": "prep-uh-RAY-shun",
+        "ex": {
+          "everyday": "The wedding preparations took almost three months.",
+          "professional": "Good preparation is the key to a successful presentation.",
+          "speaking": "My exam preparation includes two hours of reading practice every day.",
+          "writing": "Careful preparation for natural disasters can save thousands of lives."
+        },
+        "syn": ["planning", "groundwork", "readiness", "arrangements"],
+        "ant": [],
+        "col": ["exam preparation", "in preparation for", "make preparations", "careful preparation", "food preparation", "lack of preparation"],
+        "grammar": "Uncountable = the process (Preparation is important). Plural preparations = the practical arrangements (make preparations for a wedding). Patterns: preparation FOR something; in preparation for.",
+        "mistakes": "Do not say \"take preparation\" (common in Bangladeshi English). Say \"prepare for the exam\" or \"make preparations\". Spelling: prepAration, not \"preperation\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "The verb prepARE keeps its A in the noun: prepARation.",
+        "formation": "prepare – e + -ation → preparation (noun).",
+        "affixes": ["pre-", "-ation"],
+        "forms": ["preparations"]
+      },
+      {
+        "word": "prepared",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Ready and able to deal with something; willing to do something; or made earlier.",
+        "bn": "প্রস্তুত; তৈরি",
+        "ipa": "/prɪˈperd/",
+        "say": "prih-PAIRD",
+        "ex": {
+          "everyday": "I wasn't prepared for such cold weather.",
+          "professional": "We are prepared to offer a 10% discount on large orders.",
+          "speaking": "I felt well prepared for the interview because I had practiced the common questions.",
+          "writing": "Many graduates are not prepared for the demands of the modern workplace."
+        },
+        "syn": ["ready", "willing", "equipped"],
+        "ant": ["unprepared"],
+        "col": ["well prepared", "be prepared for something", "be prepared to do something", "fully prepared", "a prepared statement", "poorly prepared"],
+        "grammar": "Adjective. be prepared FOR + noun = ready for it. be prepared TO + verb = willing to do it (I'm prepared to wait). Before a noun = made earlier: a prepared speech.",
+        "mistakes": "\"I am prepared to help\" means \"I am willing to help\", not \"I have finished preparing\". Also say \"well prepared\", not \"good prepared\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "The Scout motto is \"Be prepared\" — সদা প্রস্তুত.",
+        "formation": "prepare (verb) + -d → prepared (past participle used as an adjective).",
+        "affixes": ["pre-", "-ed"],
+        "forms": []
+      },
+      {
+        "word": "unprepared",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not ready for something; not expecting it.",
+        "bn": "অপ্রস্তুত",
+        "ipa": "/ˌʌnprɪˈperd/",
+        "say": "un-prih-PAIRD",
+        "ex": {
+          "everyday": "The sudden storm caught us completely unprepared.",
+          "professional": "He came to the meeting unprepared and could not answer basic questions.",
+          "speaking": "I once went into an exam totally unprepared, and I never want to feel that way again.",
+          "writing": "Many coastal communities remain unprepared for the effects of rising sea levels."
+        },
+        "syn": ["unready", "ill-equipped"],
+        "ant": ["prepared", "ready"],
+        "col": ["completely unprepared", "totally unprepared", "unprepared for something", "catch someone unprepared", "come unprepared"],
+        "grammar": "Adjective, usually after be / come / feel, or in \"catch someone unprepared\". Pattern: unprepared FOR something.",
+        "mistakes": "The negative prefix is un-: unprepared. Do not say \"disprepared\" or \"inprepared\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "un + prepared = অ + প্রস্তুত: Bengali builds অপ্রস্তুত in the same way.",
+        "formation": "un- (not) + prepared → unprepared.",
+        "affixes": ["un-", "pre-", "-ed"],
+        "forms": []
+      },
+      {
+        "word": "preparatory",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Done first in order to get ready for something that comes later. Formal.",
+        "bn": "প্রস্তুতিমূলক",
+        "ipa": "/prɪˈpærətɔːri/",
+        "say": "prih-PAIR-uh-tor-ee",
+        "ex": {
+          "everyday": "My nephew goes to a preparatory class before he starts primary school.",
+          "professional": "The team completed the preparatory work before the builders arrived.",
+          "speaking": "I took a preparatory course for three months before my IELTS test.",
+          "writing": "Preparatory courses help international students adapt to university study in a new language."
+        },
+        "syn": ["preliminary", "introductory", "initial"],
+        "ant": ["final"],
+        "col": ["preparatory work", "preparatory course", "preparatory stage", "preparatory school", "preparatory meeting"],
+        "grammar": "Formal adjective, used only before a noun: preparatory work. The short informal form is prep: a prep course.",
+        "mistakes": "Do not use it after be in everyday English. Not \"This work is preparatory\" — say \"This is preparatory work\".",
+        "cefr": null,
+        "freq": "low",
+        "memory": "The ending -ory means \"serving for\": introductory, preparatory.",
+        "formation": "prepare → prepar- + -atory → preparatory (adjective).",
+        "affixes": ["pre-", "-ory"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "pretend",
+    "base": "pretend",
+    "lists": ["oxford3000", "ielts", "everyday"],
+    "topics": ["society"],
+    "level": "B1",
+    "priority": 2,
+    "relation": "Pretend is the action: to behave as if something is true when it is not. Pretense is the noun: the act of pretending, or a false show. Pretentious describes a person who tries to seem more important, clever or cultured than they really are.",
+    "root": { "form": "praetendere (prae- + tendere)", "origin": "Latin", "meaning": "to stretch something in front as a cover (prae = in front, tendere = to stretch)" },
+    "usage": {
+      "basic": "He acted as if he was sleeping when his mother came in, but he was not.",
+      "improved": "He pretended to be asleep when his mother came in.",
+      "target": "pretended",
+      "why": "\"Pretend to + verb\" packs the false behavior, and the fact that it is false, into one neat pattern.",
+      "avoid": "Do not use \"pretend\" for an actor's work. \"He pretended a doctor in the film\" is wrong — say \"He played a doctor\". For serious dishonesty, \"pretend\" is too soft; use \"lie\" or \"deceive\"."
+    },
+    "related": [
+      { "word": "fake", "note": "Informal: to fake an illness or a smile. Also an adjective and noun for things that are not real." },
+      { "word": "deceive", "note": "To make someone believe something false, usually to gain something. Much more serious than pretend." },
+      { "word": "imitate", "note": "To copy how someone speaks or behaves. Imitating is copying; pretending is hiding the truth." }
+    ],
+    "lookalikes": [
+      { "word": "intend", "note": "To plan or mean to do something. Same -tend ending, but nothing false about it: I intend to study abroad." }
+    ],
+    "members": [
+      {
+        "word": "pretend",
+        "pos": "verb",
+        "role": "base",
+        "def": "To behave as if something is true when you know it is not, either to trick someone or as a game.",
+        "bn": "ভান করা",
+        "ipa": "/prɪˈtend/",
+        "say": "prih-TEND",
+        "ex": {
+          "everyday": "The children pretended to be pirates in the garden.",
+          "professional": "We cannot pretend that the delay has not affected our customers.",
+          "speaking": "When I was little, I used to pretend I was a teacher and my dolls were my students.",
+          "writing": "It is pointless to pretend that economic growth has no cost for the environment."
+        },
+        "syn": ["fake", "make believe", "act", "feign"],
+        "ant": [],
+        "col": ["pretend to be asleep", "pretend that nothing happened", "pretend not to notice", "stop pretending", "let's pretend", "cannot pretend"],
+        "grammar": "pretend + to + verb (pretend to listen); pretend + (that) + clause (pretend that you are happy); pretend + not + to + verb. It does not normally take a noun object.",
+        "mistakes": "Do not say \"pretend sleeping\" or \"pretend as sleeping\". Say \"pretend to sleep\" or \"pretend to be asleep\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "preTEND: you put up a TENT in front of the truth to hide it.",
+        "formation": "From Latin praetendere: prae- (in front) + tendere (to stretch).",
+        "affixes": ["pre-"],
+        "forms": ["pretends", "pretended", "pretending"]
+      },
+      {
+        "word": "pretense",
+        "alt": ["pretence"],
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of behaving as if something is true when it is not; a false show.",
+        "bn": "ভান; ছল",
+        "ipa": "/ˈpriːtens/",
+        "say": "PREE-tens",
+        "ex": {
+          "everyday": "She made a pretense of reading, but she was really listening to us.",
+          "professional": "The agent obtained the documents under false pretenses.",
+          "speaking": "In the end I dropped the pretense and told my friend honestly that I didn't like the plan.",
+          "writing": "Some companies make a pretense of protecting the environment while continuing to pollute."
+        },
+        "syn": ["act", "show", "sham"],
+        "ant": ["honesty", "sincerity"],
+        "col": ["under false pretenses", "make a pretense of", "keep up the pretense", "drop the pretense", "a pretense of interest"],
+        "grammar": "Usually singular or uncountable; plural in the fixed phrase \"under false pretenses\" (= by lying about who you are or what you want). Pattern: a pretense OF + noun / -ing.",
+        "mistakes": "Do not use pretend as a noun. Not \"It was only a pretend\" — say \"It was only a pretense\". Spelling: American pretense, British pretence.",
+        "cefr": null,
+        "freq": "low",
+        "memory": "pretenD → pretenSe, exactly like defenD → defenSe.",
+        "formation": "pretend → pretens- + -e → pretense (noun). The d changes to s.",
+        "affixes": ["pre-"],
+        "forms": ["pretenses"]
+      },
+      {
+        "word": "pretentious",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Trying to seem more important, clever or cultured than you really are, in order to impress people.",
+        "bn": "লোকদেখানো; নিজেকে জাহির করতে চায় এমন",
+        "ipa": "/prɪˈtenʃəs/",
+        "say": "prih-TEN-shus",
+        "ex": {
+          "everyday": "The menu was so pretentious that we couldn't understand what the dishes were.",
+          "professional": "Avoid pretentious language in reports; simple words are clearer.",
+          "speaking": "I don't like pretentious people who only talk about how much money they have.",
+          "writing": "Using long words where short ones will do makes an essay sound pretentious rather than intelligent."
+        },
+        "syn": ["showy", "pompous", "affected"],
+        "ant": ["unpretentious", "modest", "down-to-earth"],
+        "col": ["pretentious language", "pretentious people", "sound pretentious", "a pretentious restaurant", "without being pretentious"],
+        "grammar": "Adjective with a negative meaning. Before a noun (a pretentious film) or after be / sound / seem. The opposite, unpretentious, is a compliment: a simple, unpretentious café.",
+        "mistakes": "Pretentious does not mean \"pretending\" in general. A child who pretends to be a lion is not pretentious. It only describes showing off false importance or culture.",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "A pretentious person PRETENDs to be grand.",
+        "formation": "From pretension (a false claim to importance): pretend → pretent- + -ious → pretentious.",
+        "affixes": ["pre-", "-ious"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "propose",
+    "base": "propose",
+    "lists": ["oxford3000", "ielts", "business", "leadership"],
+    "topics": ["government", "employment", "economy"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Propose is the action: to suggest a plan formally, or to ask someone to marry you. A proposal is the plan or offer that is suggested. A proposition is a statement to consider, or a business offer. Proposed describes a plan that has been suggested but has not happened yet.",
+    "root": { "form": "proponere (pro- + ponere)", "origin": "Latin (through Old French proposer)", "meaning": "to put forward (pro = forward, ponere = to put)" },
+    "usage": {
+      "basic": "The manager said that maybe we should have a new training program.",
+      "improved": "The manager proposed a new training program.",
+      "target": "proposed",
+      "why": "\"Propose\" shows that the idea was put forward formally for others to consider and decide on. It is stronger and more official than \"say\" or \"suggest\".",
+      "avoid": "Do not use \"propose\" for small casual ideas. \"I propose we get pizza\" sounds like a board meeting — with friends say \"How about pizza?\". Also, \"He proposed her\" is wrong; say \"He proposed to her\"."
+    },
+    "related": [
+      { "word": "suggest", "note": "Less formal than propose. You suggest a café to a friend; you propose a new policy to a committee." },
+      { "word": "recommend", "note": "To say that something is good or suitable, usually from experience or expert knowledge." },
+      { "word": "put forward", "note": "A phrasal verb with the same meaning: put forward a plan." }
+    ],
+    "lookalikes": [
+      { "word": "purpose", "note": "A noun meaning the reason for something or an aim. The letters are almost the same, but the stress is at the front: PUR-pus." },
+      { "word": "oppose", "note": "To be against a plan or idea. Nearly the opposite: one group proposes a law, another opposes it." }
+    ],
+    "members": [
+      {
+        "word": "propose",
+        "pos": "verb",
+        "role": "base",
+        "def": "To suggest a plan or idea formally for people to consider; also to ask someone to marry you.",
+        "bn": "প্রস্তাব করা; প্রস্তাব দেওয়া",
+        "ipa": "/prəˈpoʊz/",
+        "say": "pruh-POHZ",
+        "ex": {
+          "everyday": "My brother proposed to his girlfriend during a trip to Sylhet.",
+          "professional": "I propose that we delay the launch until the testing is complete.",
+          "speaking": "At work, I once proposed a new filing system, and my manager accepted it.",
+          "writing": "Some experts propose raising taxes on sugary drinks to reduce obesity."
+        },
+        "syn": ["suggest", "put forward", "recommend", "offer"],
+        "ant": ["withdraw", "oppose"],
+        "col": ["propose a plan", "propose a solution", "propose changes", "propose that", "propose to someone", "propose a toast"],
+        "grammar": "propose + noun (propose a change); propose + -ing (propose raising prices); propose + that + subject + base verb (propose that he attend / should attend). Marriage: propose TO someone.",
+        "mistakes": "Do not say \"propose me to go\" or \"He proposed her\". Say \"propose that I go\" and \"He proposed to her\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "pro (forward) + pose (put): you PUT an idea FORWARD on the table.",
+        "formation": "From Latin pro- (forward) + ponere (to put), through Old French proposer.",
+        "affixes": ["pro-"],
+        "forms": ["proposes", "proposed", "proposing"]
+      },
+      {
+        "word": "proposal",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A formal plan or suggestion offered for others to consider; also an offer of marriage.",
+        "bn": "প্রস্তাব; প্রস্তাবনা",
+        "ipa": "/prəˈpoʊzəl/",
+        "say": "pruh-POH-zul",
+        "ex": {
+          "everyday": "She accepted his marriage proposal straight away.",
+          "professional": "Please submit your project proposal by Thursday.",
+          "speaking": "I wrote a research proposal in my final year, and it was hard work.",
+          "writing": "The proposal to ban private cars from city centers has both supporters and critics."
+        },
+        "syn": ["plan", "suggestion", "offer", "bid"],
+        "ant": [],
+        "col": ["submit a proposal", "accept a proposal", "reject a proposal", "a research proposal", "a business proposal", "a proposal to do something"],
+        "grammar": "Countable noun. Patterns: a proposal FOR something; a proposal to + verb; a proposal that + clause. Verbs: make, submit, put forward, approve, reject a proposal.",
+        "mistakes": "Do not say \"a proposal of building a bridge\". Say \"a proposal to build a bridge\". In formal contexts say \"submit a proposal\", not \"give a proposal\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "propose + al, like arrive → arrival and refuse → refusal.",
+        "formation": "propose – e + -al → proposal (noun).",
+        "affixes": ["pro-", "-al"],
+        "forms": ["proposals"]
+      },
+      {
+        "word": "proposition",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A statement or idea for people to consider; a business offer; or a task or situation to deal with.",
+        "bn": "প্রস্তাব; বিবেচ্য বক্তব্য",
+        "ipa": "/ˌprɑːpəˈzɪʃən/",
+        "say": "prop-uh-ZISH-un",
+        "ex": {
+          "everyday": "Cycling to work in the rain is not an attractive proposition.",
+          "professional": "Our value proposition is fast delivery at a fair price.",
+          "speaking": "Running my own business sounds like an exciting but risky proposition to me.",
+          "writing": "The proposition that money brings happiness is not supported by most research."
+        },
+        "syn": ["statement", "offer", "idea"],
+        "ant": [],
+        "col": ["a business proposition", "value proposition", "an attractive proposition", "a risky proposition", "the proposition that"],
+        "grammar": "Countable noun, more formal than proposal. the proposition THAT + clause = an idea to argue about. \"A + adjective + proposition\" = a thing to deal with: a difficult proposition.",
+        "mistakes": "Do not confuse it with preposition (in, on, at — a grammar word). Also, a proposal is a concrete plan to accept or reject; a proposition is more often an idea or offer to think about.",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "PROposition = something put forward (pro-). PREposition = a small word put before a noun (pre-).",
+        "formation": "propose → proposit- + -ion → proposition (noun).",
+        "affixes": ["pro-", "-ion"],
+        "forms": ["propositions"]
+      },
+      {
+        "word": "proposed",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Suggested as a plan but not yet decided or done.",
+        "bn": "প্রস্তাবিত",
+        "ipa": "/prəˈpoʊzd/",
+        "say": "pruh-POHZD",
+        "ex": {
+          "everyday": "People in our area are worried about the proposed bus route.",
+          "professional": "The proposed budget will be discussed at Monday's meeting.",
+          "speaking": "I support the proposed metro line because it would cut my travel time in half.",
+          "writing": "The proposed law would require all companies to report their carbon emissions."
+        },
+        "syn": ["planned", "suggested", "intended"],
+        "ant": [],
+        "col": ["the proposed changes", "the proposed law", "the proposed budget", "the proposed site", "the proposed merger"],
+        "grammar": "Adjective used only before a noun, nearly always with \"the\": the proposed changes. It tells the reader that the thing is still only a plan.",
+        "mistakes": "Do not say \"the proposing plan\". The plan does not propose anything; someone proposed it — \"the proposed plan\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "Bengali প্রস্তাবিত = proposed: প্রস্তাবিত বাজেট = the proposed budget.",
+        "formation": "propose (verb) + -d → proposed (past participle used as an adjective).",
+        "affixes": ["pro-", "-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "receive",
+    "base": "receive",
+    "lists": ["essential", "oxford3000", "ielts", "business", "everyday"],
+    "topics": ["employment", "economy", "technology"],
+    "level": "A2",
+    "priority": 1,
+    "relation": "Receive is the action: to get something that is given or sent to you. A receipt is the paper that proves you paid; it is also the formal act of receiving. A reception is a welcome desk, a formal party, or the way people react. A receptionist works at the reception desk. A receiver is a device that receives. A recipient is a person who receives something. Receptive describes someone who is open to new ideas.",
+    "root": { "form": "recipere (re- + capere)", "origin": "Latin", "meaning": "to take back, to take in (re = back, capere = to take)" },
+    "usage": {
+      "basic": "The person who gets the email should not see the other addresses.",
+      "improved": "The recipient of the email should not see the other addresses.",
+      "target": "recipient",
+      "why": "\"Recipient\" is the exact formal noun for \"the person who gets something\" — an email, an award, a payment or a donated organ.",
+      "avoid": "Do not use \"receive\" where \"get\" or \"catch\" is natural. \"I received a cold\" is wrong — say \"I caught a cold\". And \"I received your text\" sounds stiff to a friend; say \"I got your text\"."
+    },
+    "related": [
+      { "word": "get", "note": "The everyday word. Receive is more formal and is preferred in business emails and essays." },
+      { "word": "accept", "note": "To agree to take something. You can receive an offer and still not accept it." },
+      { "word": "obtain", "note": "To get something by effort or by asking: obtain a visa, obtain permission." }
+    ],
+    "lookalikes": [
+      { "word": "recipe", "note": "A set of instructions for cooking a dish (RESS-uh-pee). It looks like recipient and receipt but belongs in the kitchen." },
+      { "word": "deceive", "note": "To make someone believe something false. Same -ceive spelling, different meaning." }
+    ],
+    "members": [
+      {
+        "word": "receive",
+        "pos": "verb",
+        "role": "base",
+        "def": "To get something that someone gives or sends to you.",
+        "bn": "পাওয়া; গ্রহণ করা",
+        "ipa": "/rɪˈsiːv/",
+        "say": "rih-SEEV",
+        "ex": {
+          "everyday": "I received a parcel from my aunt this morning.",
+          "professional": "We received your application and will reply within five working days.",
+          "speaking": "I received a scholarship in my second year, which helped my family a lot.",
+          "writing": "Children who receive a good early education tend to earn more as adults."
+        },
+        "syn": ["get", "obtain", "be given"],
+        "ant": ["give", "send"],
+        "col": ["receive a letter", "receive payment", "receive an email", "receive training", "receive treatment", "receive attention"],
+        "grammar": "Transitive verb: receive + thing + FROM + person. More formal than get. Passive: be well / badly received = people reacted well / badly to it.",
+        "mistakes": "Spelling: i before e except after c — reCEIve, not \"recieve\". Word order: \"I received a gift from him\", not \"I received from him a gift\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "\"I before E except after C\": reCEIve, reCEIpt, deCEIve.",
+        "formation": "From Latin recipere: re- (back) + capere (to take).",
+        "affixes": ["re-"],
+        "forms": ["receives", "received", "receiving"]
+      },
+      {
+        "word": "receipt",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A piece of paper or a message that shows you have paid for something; also (formal) the act of receiving something.",
+        "bn": "রসিদ; প্রাপ্তি",
+        "ipa": "/rɪˈsiːt/",
+        "say": "rih-SEET",
+        "ex": {
+          "everyday": "Keep the receipt in case you need to return the shoes.",
+          "professional": "Payment is due within 30 days of receipt of the invoice.",
+          "speaking": "I always ask for a receipt when I pay in cash, just to be safe.",
+          "writing": "Requiring shops to give receipts for every sale would make tax evasion more difficult."
+        },
+        "syn": ["proof of purchase", "slip"],
+        "ant": [],
+        "col": ["keep the receipt", "ask for a receipt", "a receipt for something", "on receipt of", "acknowledge receipt", "the original receipt"],
+        "grammar": "Countable = the paper (a receipt FOR the laptop). Uncountable and formal = the act of receiving (on receipt of your letter). Verbs: give, get, keep, issue a receipt.",
+        "mistakes": "The p is silent: say rih-SEET, never \"ree-sept\". Do not confuse receipt (proof of payment) with recipe (cooking instructions).",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "The P in receipt is silent — like a quiet shopkeeper who simply hands you the paper.",
+        "formation": "From Latin recepta (received). The p was added to the spelling later, but it is not pronounced.",
+        "affixes": ["re-"],
+        "forms": ["receipts"]
+      },
+      {
+        "word": "reception",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The desk or area in a hotel or office where visitors are welcomed; a formal party; or the way people react to something.",
+        "bn": "অভ্যর্থনা; অভ্যর্থনা কক্ষ; সংবর্ধনা",
+        "ipa": "/rɪˈsepʃən/",
+        "say": "rih-SEP-shun",
+        "ex": {
+          "everyday": "Please leave your key at reception when you go out.",
+          "professional": "Visitors must sign in at reception before entering the building.",
+          "speaking": "My cousin's wedding reception was held in a big hall with about five hundred guests.",
+          "writing": "The new education policy received a mixed reception from teachers and parents."
+        },
+        "syn": ["front desk", "welcome", "party", "response"],
+        "ant": [],
+        "col": ["at reception", "the reception desk", "a wedding reception", "a warm reception", "a mixed reception", "poor phone reception"],
+        "grammar": "Uncountable, without \"the\", for the desk area (ask at reception). Countable for a party (a wedding reception) and for a reaction (a warm reception). Also = the quality of a phone or TV signal.",
+        "mistakes": "Do not say \"in the reception\" for the desk; say \"at reception\" or \"at the reception desk\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "The RECEPTION desk RECEIVES guests.",
+        "formation": "receive → recep- + -tion → reception. The -ceive becomes -cep-, as in deceive → deception.",
+        "affixes": ["re-", "-tion"],
+        "forms": ["receptions"]
+      },
+      {
+        "word": "receptionist",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person whose job is to welcome visitors and answer the phone in a hotel, office or clinic.",
+        "bn": "অভ্যর্থনাকর্মী; রিসেপশনিস্ট",
+        "ipa": "/rɪˈsepʃənɪst/",
+        "say": "rih-SEP-shuh-nist",
+        "ex": {
+          "everyday": "The receptionist at the clinic gave me a form to fill in.",
+          "professional": "Our receptionist will show you to the meeting room.",
+          "speaking": "My sister works as a receptionist at a hotel, so she meets people from many countries.",
+          "writing": "Many routine tasks once done by receptionists are now handled by automated systems."
+        },
+        "syn": ["desk clerk"],
+        "ant": [],
+        "col": ["hotel receptionist", "work as a receptionist", "medical receptionist", "ask the receptionist", "a friendly receptionist"],
+        "grammar": "Countable noun for a person. With jobs use a / an: She is a receptionist.",
+        "mistakes": "Do not say \"She is receptionist\". Jobs need an article: \"She is a receptionist\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "-ist is a person: artist, dentist, receptionist.",
+        "formation": "reception (noun) + -ist (a person) → receptionist.",
+        "affixes": ["re-", "-tion", "-ist"],
+        "forms": ["receptionists"]
+      },
+      {
+        "word": "receiver",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The part of a phone that you hold to your ear; a device that receives signals; or, formally, a person who receives something.",
+        "bn": "রিসিভার; গ্রাহকযন্ত্র; গ্রহীতা",
+        "ipa": "/rɪˈsiːvər/",
+        "say": "rih-SEE-ver",
+        "ex": {
+          "everyday": "She picked up the receiver and said hello.",
+          "professional": "The GPS receiver in each truck sends its location to our office.",
+          "speaking": "My grandfather still has an old radio receiver that he listens to every morning.",
+          "writing": "In any act of communication, the receiver must understand the message as the sender intended."
+        },
+        "syn": ["handset", "recipient"],
+        "ant": ["sender", "transmitter"],
+        "col": ["pick up the receiver", "put down the receiver", "a radio receiver", "a GPS receiver", "sender and receiver"],
+        "grammar": "Countable noun, mostly for devices. For a person who gets a letter, prize or email, \"recipient\" is the usual word.",
+        "mistakes": "Do not say \"the receiver of the award\". Say \"the recipient of the award\". Keep receiver for equipment and for the pair \"sender and receiver\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "receive + r = the thing that receives. In Bengali we already say রিসিভার for the phone.",
+        "formation": "receive (verb) + -r → receiver (a device or person that receives).",
+        "affixes": ["re-", "-er"],
+        "forms": ["receivers"]
+      },
+      {
+        "word": "recipient",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who receives something. Formal.",
+        "bn": "প্রাপক; গ্রহীতা",
+        "ipa": "/rɪˈsɪpiənt/",
+        "say": "rih-SIP-ee-unt",
+        "ex": {
+          "everyday": "Write the recipient's name clearly on the envelope.",
+          "professional": "Please check the list of recipients before you send the email.",
+          "speaking": "My teacher was the recipient of a national award, and we were all very proud of her.",
+          "writing": "Recipients of government aid should be given training so that they can find work."
+        },
+        "syn": ["receiver", "beneficiary"],
+        "ant": ["sender", "donor", "giver"],
+        "col": ["the recipient of an award", "email recipients", "aid recipients", "the intended recipient", "an organ recipient"],
+        "grammar": "Countable noun, formal. Pattern: the recipient OF something (the recipient of a prize).",
+        "mistakes": "Do not confuse recipient (a person) with recipe (cooking instructions). Say it in four syllables with a short i: rih-SIP-ee-unt.",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "Every email has a sender and one or more recipients — the people in the \"To\" box.",
+        "formation": "From Latin recipient- (receiving), from recipere. Same root as receive, with the ending -ent (a person who).",
+        "affixes": ["re-", "-ent"],
+        "forms": ["recipients"]
+      },
+      {
+        "word": "receptive",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Willing to listen to new ideas and consider them.",
+        "bn": "গ্রহণশীল; নতুন কিছু মেনে নিতে আগ্রহী",
+        "ipa": "/rɪˈseptɪv/",
+        "say": "rih-SEP-tiv",
+        "ex": {
+          "everyday": "My parents were surprisingly receptive when I said I wanted to change my subject.",
+          "professional": "The client was receptive to our suggestions for the new design.",
+          "speaking": "I try to stay receptive to feedback, even when it is hard to hear.",
+          "writing": "Younger generations tend to be more receptive to new technology than their parents."
+        },
+        "syn": ["open", "open-minded", "responsive", "willing"],
+        "ant": ["unreceptive", "resistant", "closed"],
+        "col": ["receptive to ideas", "receptive to feedback", "receptive to change", "a receptive audience", "highly receptive"],
+        "grammar": "Adjective. Pattern: receptive TO something. In language learning, \"receptive skills\" means listening and reading.",
+        "mistakes": "Do not say \"receptive of\" or \"receptive for\". Say \"receptive to new ideas\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "A receptive person is ready to RECEIVE ideas — like an open hand.",
+        "formation": "receive → recep- + -tive → receptive (adjective).",
+        "affixes": ["re-", "-ive"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "refuse",
+    "base": "refuse",
+    "lists": ["essential", "oxford3000", "ielts", "everyday"],
+    "topics": ["society", "government"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Refuse is the action: to say no to something. Refusal is the noun: the act of saying no.",
+    "root": { "form": "refuser", "origin": "Old French (from Latin refundere, to pour back)", "meaning": "to give back, to reject" },
+    "usage": {
+      "basic": "He said no when they asked him to sign the contract.",
+      "improved": "He refused to sign the contract.",
+      "target": "refused to",
+      "why": "\"Refuse to + verb\" is a firm, clear way to report that someone said no. It replaces a much longer sentence.",
+      "avoid": "\"Refuse\" is strong and can sound rude. For a polite no to an invitation or offer, use \"decline\": say \"I'm afraid I have to decline\", not \"I refuse your invitation\"."
+    },
+    "related": [
+      { "word": "deny", "note": "To say that something is not true. Refuse = say no to doing something (He refused to pay). Deny = say it did not happen (He denied taking the money)." },
+      { "word": "decline", "note": "A polite, formal way to refuse an invitation or offer." },
+      { "word": "reject", "note": "To not accept a plan, idea or application, often firmly: The bank rejected his application." }
+    ],
+    "lookalikes": [
+      { "word": "refuse (noun)", "note": "A formal word for rubbish or waste, as in \"refuse collection\". It has the same spelling but a different sound — REF-yooss — and is not part of this family's meaning." },
+      { "word": "refuge", "note": "A safe place that protects you from danger. A refugee is a person who has to look for refuge." },
+      { "word": "refute", "note": "To prove that a statement is wrong. Formal and academic." }
+    ],
+    "members": [
+      {
+        "word": "refuse",
+        "pos": "verb",
+        "role": "base",
+        "def": "To say that you will not do, give or accept something.",
+        "bn": "প্রত্যাখ্যান করা; রাজি না হওয়া; অস্বীকৃতি জানানো",
+        "ipa": "/rɪˈfjuːz/",
+        "say": "rih-FYOOZ",
+        "ex": {
+          "everyday": "My little brother refuses to eat vegetables.",
+          "professional": "The bank refused our request for a larger loan.",
+          "speaking": "I once refused a job offer because the office was too far from my home.",
+          "writing": "Some parents refuse to vaccinate their children, which puts the whole community at risk."
+        },
+        "syn": ["decline", "reject", "turn down", "say no"],
+        "ant": ["accept", "agree"],
+        "col": ["refuse to do something", "refuse an offer", "refuse permission", "flatly refuse", "refuse to accept", "refuse to comment"],
+        "grammar": "refuse + to + verb (refuse to pay); refuse + noun (refuse an offer); refuse + person + thing (They refused him a visa). Never refuse + -ing and never refuse + that.",
+        "mistakes": "Do not confuse refuse and deny. Not \"He refused that he took the money\" — say \"He denied taking the money\". And not \"He refused paying\" — say \"He refused to pay\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "re (back) + fuse: you push the offer BACK to the person.",
+        "formation": "Base verb, from Old French refuser.",
+        "affixes": ["re-"],
+        "forms": ["refuses", "refused", "refusing"]
+      },
+      {
+        "word": "refusal",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of saying that you will not do, give or accept something.",
+        "bn": "প্রত্যাখ্যান; অসম্মতি",
+        "ipa": "/rɪˈfjuːzəl/",
+        "say": "rih-FYOO-zul",
+        "ex": {
+          "everyday": "Her refusal to apologize made everyone angry.",
+          "professional": "We were surprised by the client's refusal to renew the contract.",
+          "speaking": "My refusal to lend him money again caused some tension between us.",
+          "writing": "The refusal of some nations to cut emissions weakens international efforts on climate change."
+        },
+        "syn": ["rejection", "denial"],
+        "ant": ["acceptance", "agreement", "consent"],
+        "col": ["refusal to do something", "a flat refusal", "a polite refusal", "a visa refusal", "meet with a refusal", "first refusal"],
+        "grammar": "Countable or uncountable. Patterns: refusal to + verb (her refusal to pay); refusal OF + noun (refusal of the offer). \"First refusal\" = the right to buy something before other people.",
+        "mistakes": "Do not say \"his refuse\" or \"refusal of paying\". Say \"his refusal to pay\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "refuse + al, like propose → proposal and arrive → arrival.",
+        "formation": "refuse – e + -al → refusal (noun).",
+        "affixes": ["re-", "-al"],
+        "forms": ["refusals"]
+      }
+    ]
+  }
+]

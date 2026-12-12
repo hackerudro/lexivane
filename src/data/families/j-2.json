@@ -1,0 +1,637 @@
+[
+  {
+    "id": "threat",
+    "base": "threat",
+    "lists": ["ielts", "oxford3000", "business"],
+    "topics": ["environment", "crime", "society"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "A threat is the possible harm, or the words that promise harm. Threaten is the action: to say you will cause harm, or to be likely to cause it. Threatening describes behavior, words or weather that make you expect harm.",
+    "root": { "form": "þrēat", "origin": "Old English", "meaning": "pressure, trouble, a crowd pushing on you" },
+    "usage": {
+      "basic": "Rising sea levels could badly harm millions of people who live near the coast.",
+      "improved": "Rising sea levels threaten millions of people who live near the coast.",
+      "target": "threaten",
+      "why": "\"Threaten\" shows that the harm has not happened yet but is likely and serious. It is shorter and stronger than \"could badly harm\".",
+      "avoid": "Do not use \"threat\" for a small, ordinary problem: \"Rain is a threat to my picnic\" sounds too dramatic — say \"Rain might spoil my picnic\". And a teacher who tells students about a danger \"warns\" them; \"threatens\" would mean she wants to frighten them."
+    },
+    "related": [
+      { "word": "danger", "note": "The general possibility of harm. A threat usually has a clear source: pollution is a threat TO the river." },
+      { "word": "risk", "note": "The chance that something bad will happen, often something you choose to accept: take a risk." },
+      { "word": "warn", "note": "To tell someone about a danger in order to help them. To threaten is to frighten them." }
+    ],
+    "lookalikes": [
+      { "word": "thread", "note": "A long thin string used for sewing. It ends in -d and has nothing to do with harm." },
+      { "word": "treat", "note": "To behave toward someone in a certain way, or to give medical care. No h, and a long \"ee\" sound." }
+    ],
+    "members": [
+      {
+        "word": "threat",
+        "pos": "noun",
+        "role": "base",
+        "def": "Something or someone that could cause harm or damage; also a statement that you will hurt someone if they do not do what you want.",
+        "bn": "হুমকি; আশঙ্কা",
+        "ipa": "/θret/",
+        "say": "THRET",
+        "ex": {
+          "everyday": "The dog looks big, but it is no threat to anyone.",
+          "professional": "Cheaper imports are a serious threat to local manufacturers.",
+          "speaking": "In my opinion, plastic pollution is the biggest threat to our rivers.",
+          "writing": "Climate change poses a serious threat to coastal communities around the world."
+        },
+        "syn": ["danger", "risk", "menace"],
+        "ant": [],
+        "col": ["pose a threat", "a serious threat", "a threat to", "under threat", "face a threat", "make a threat"],
+        "grammar": "Countable or uncountable. Patterns: a threat TO someone or something; the threat OF something bad (the threat of flooding); be under threat.",
+        "mistakes": "Do not say \"a threat for the environment\" — say \"a threat to the environment\". Do not say \"give a threat\" — say \"make a threat\" or \"pose a threat\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "The \"ea\" is short, like in \"bread\": threat rhymes with \"bet\", not with \"eat\".",
+        "formation": "An old English noun with no prefix or suffix. The verb threaten is built from it.",
+        "affixes": [],
+        "forms": ["threats"]
+      },
+      {
+        "word": "threaten",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To say that you will harm someone if they do not obey you; also to be likely to harm or destroy something.",
+        "bn": "হুমকি দেওয়া; বিপন্ন করা",
+        "ipa": "/ˈθretn/",
+        "say": "THRET-un",
+        "ex": {
+          "everyday": "The landlord threatened to raise the rent if we complained again.",
+          "professional": "The strike threatens to delay the delivery of all our orders.",
+          "speaking": "I think heavy traffic threatens the health of people living in my city.",
+          "writing": "Deforestation threatens the survival of thousands of plant and animal species."
+        },
+        "syn": ["endanger", "menace", "intimidate"],
+        "ant": ["protect", "defend"],
+        "col": ["threaten to do something", "threaten someone with", "threaten the survival of", "threaten jobs", "be threatened with extinction"],
+        "grammar": "Transitive verb: threaten + person or thing. Patterns: threaten TO do something; threaten someone WITH something (threatened him with a knife).",
+        "mistakes": "Do not say \"threaten to someone\" — say \"threaten someone\". Do not say \"He threatened me that he will leave\" — say \"He threatened to leave\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "-en makes a verb: wide → widen, short → shorten, threat → threaten.",
+        "formation": "threat (noun) + -en (verb ending) → threaten.",
+        "affixes": ["-en"],
+        "forms": ["threatens", "threatened", "threatening"]
+      },
+      {
+        "word": "threatening",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Showing that someone wants to harm you, or that something bad is likely to happen.",
+        "bn": "হুমকিমূলক, ভীতিকর",
+        "ipa": "/ˈθretnɪŋ/",
+        "say": "THRET-ning",
+        "ex": {
+          "everyday": "We hurried home because the sky looked dark and threatening.",
+          "professional": "Any employee who receives a threatening message should report it to security immediately.",
+          "speaking": "Once a stranger spoke to me in a threatening voice, and I felt really scared.",
+          "writing": "Online platforms should remove threatening comments quickly to protect their users."
+        },
+        "syn": ["menacing", "frightening", "aggressive"],
+        "ant": ["friendly", "harmless"],
+        "col": ["threatening behavior", "threatening letter", "threatening message", "threatening tone", "life-threatening"],
+        "grammar": "Adjective. Before a noun (a threatening letter) or after be / look / sound. \"Life-threatening\" (with a hyphen) describes an illness or injury that could kill.",
+        "mistakes": "Do not confuse \"threatening\" (causing fear) with \"threatened\" (in danger): a threatening animal may attack you, but a threatened animal may disappear.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Threatening clouds \"promise\" a storm — nothing has happened yet, but you expect something bad.",
+        "formation": "threaten (verb) + -ing → threatening (adjective).",
+        "affixes": ["-en", "-ing"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "danger",
+    "base": "danger",
+    "lists": ["oxford3000", "ielts", "essential", "everyday"],
+    "topics": ["environment", "crime", "healthcare"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Danger is the possibility of harm. Dangerous describes a person or thing that can cause harm. Dangerously describes how something is done. Endanger is the action of putting someone or something in danger. Endangered describes animals or plants that may soon disappear.",
+    "root": { "form": "dangier", "origin": "Old French", "meaning": "power over someone, and so the power to harm" },
+    "usage": {
+      "basic": "Cutting down the forest puts the tigers that live there in a very risky situation.",
+      "improved": "Cutting down the forest endangers the tigers that live there.",
+      "target": "endangers",
+      "why": "\"Endanger\" is one exact verb for \"put in danger\". It is the standard word in essays about wildlife, health and public safety.",
+      "avoid": "\"Endanger\" is formal and serious. For small daily risks say \"It's not safe\" or \"Be careful\" — \"You will endanger your phone\" sounds strange. Also do not mix up \"dangerous\" (can hurt others) and \"endangered\" (may disappear)."
+    },
+    "related": [
+      { "word": "risk", "note": "The chance that something bad will happen. You can \"take a risk\", but you cannot \"take a danger\"." },
+      { "word": "hazard", "note": "A thing that can cause an accident or harm, used in safety language: a fire hazard." },
+      { "word": "safe", "note": "The opposite idea: not likely to be harmed or to cause harm." }
+    ],
+    "lookalikes": [
+      { "word": "damage", "note": "Harm that has already been done to a thing. Danger is harm that MAY happen. Learners often mix the two." }
+    ],
+    "members": [
+      {
+        "word": "danger",
+        "pos": "noun",
+        "role": "base",
+        "def": "The possibility that someone will be hurt or killed, or that something bad will happen.",
+        "bn": "বিপদ, ঝুঁকি",
+        "ipa": "/ˈdeɪndʒər/",
+        "say": "DAYN-jur",
+        "ex": {
+          "everyday": "The doctor says my uncle is now out of danger.",
+          "professional": "All visitors are warned about the dangers of the factory floor.",
+          "speaking": "I don't think young people fully understand the dangers of sharing personal information online.",
+          "writing": "Many low-lying islands are in danger of disappearing as sea levels rise."
+        },
+        "syn": ["risk", "threat", "hazard"],
+        "ant": ["safety", "security"],
+        "col": ["in danger", "out of danger", "the dangers of", "a danger to", "face danger", "in danger of extinction"],
+        "grammar": "Uncountable for the general idea (in danger); countable for specific risks (the dangers of smoking). Patterns: in danger OF + -ing; a danger TO someone.",
+        "mistakes": "Do not say \"He is in dangerous\" — say \"He is in danger\". Do not say \"the dangers to smoke\" — say \"the dangers of smoking\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "Red road signs say DANGER: one word that means \"harm may be near\".",
+        "formation": "A simple noun from Old French. The adjective dangerous and the verb endanger are built from it.",
+        "affixes": [],
+        "forms": ["dangers"]
+      },
+      {
+        "word": "dangerous",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Likely to hurt or harm someone or something.",
+        "bn": "বিপজ্জনক",
+        "ipa": "/ˈdeɪndʒərəs/",
+        "say": "DAYN-jur-us",
+        "ex": {
+          "everyday": "It is dangerous to cross this road at night.",
+          "professional": "Workers who handle dangerous chemicals must wear gloves and masks.",
+          "speaking": "I used to ride a motorbike without a helmet, which was really dangerous.",
+          "writing": "Air pollution in large cities has reached dangerous levels in recent years."
+        },
+        "syn": ["unsafe", "risky", "hazardous"],
+        "ant": ["safe", "harmless"],
+        "col": ["dangerous driving", "dangerous situation", "highly dangerous", "dangerous chemicals", "dangerous for children", "dangerous levels"],
+        "grammar": "Adjective. Patterns: It is dangerous TO do something; dangerous FOR someone. Comparative: more dangerous.",
+        "mistakes": "\"The tiger is dangerous\" = it can hurt you. \"The tiger is in danger\" = something may hurt it. Do not mix the two.",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "-ous means \"full of\": dangerous = full of danger, like famous = full of fame.",
+        "formation": "danger (noun) + -ous → dangerous (adjective).",
+        "affixes": ["-ous"],
+        "forms": []
+      },
+      {
+        "word": "dangerously",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that could cause harm or death.",
+        "bn": "বিপজ্জনকভাবে",
+        "ipa": "/ˈdeɪndʒərəsli/",
+        "say": "DAYN-jur-us-lee",
+        "ex": {
+          "everyday": "The bus driver was going dangerously fast on the wet road.",
+          "professional": "Our cash reserves are dangerously low, so we must cut costs this month.",
+          "speaking": "Some people in my city drive dangerously, especially late at night.",
+          "writing": "In several regions, groundwater has fallen to dangerously low levels."
+        },
+        "syn": ["unsafely", "riskily"],
+        "ant": ["safely"],
+        "col": ["drive dangerously", "dangerously close", "dangerously high", "dangerously low", "dangerously ill"],
+        "grammar": "Adverb. After a verb (drive dangerously) or before an adjective (dangerously high).",
+        "mistakes": "Do not say \"He drives dangerous\". Use the adverb: \"He drives dangerously\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Simply dangerous + ly. Remember the pair: \"dangerously high / dangerously low\".",
+        "formation": "dangerous (adjective) + -ly → dangerously (adverb).",
+        "affixes": ["-ous", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "endanger",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To put someone or something in a situation where they could be harmed or destroyed.",
+        "bn": "বিপন্ন করা, বিপদে ফেলা",
+        "ipa": "/ɪnˈdeɪndʒər/",
+        "say": "in-DAYN-jur",
+        "ex": {
+          "everyday": "Drivers who use their phones endanger everyone on the road.",
+          "professional": "The company was fined for endangering the health of its workers.",
+          "speaking": "I believe that smoking in public places endangers other people's health.",
+          "writing": "Overfishing endangers not only fish stocks but also the jobs of coastal communities."
+        },
+        "syn": ["threaten", "put at risk", "jeopardize"],
+        "ant": ["protect", "safeguard"],
+        "col": ["endanger lives", "endanger the health of", "endanger the public", "endanger wildlife", "seriously endanger"],
+        "grammar": "Transitive verb: endanger + person or thing. No preposition after it.",
+        "mistakes": "Do not say \"endanger to people\" — say \"endanger people\". Do not say \"make danger\" — say \"endanger\" or \"put in danger\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "en- means \"put into\": endanger = put into danger.",
+        "formation": "en- (put into) + danger (noun) → endanger (verb).",
+        "affixes": ["en-"],
+        "forms": ["endangers", "endangered", "endangering"]
+      },
+      {
+        "word": "endangered",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "(Of a kind of animal or plant) so few in number that it may soon disappear forever.",
+        "bn": "বিপন্ন, বিলুপ্তির ঝুঁকিতে থাকা",
+        "ipa": "/ɪnˈdeɪndʒərd/",
+        "say": "in-DAYN-jurd",
+        "ex": {
+          "everyday": "The zoo has a special program for breeding endangered animals.",
+          "professional": "The new road was moved to avoid the home of an endangered bird.",
+          "speaking": "The Bengal tiger is an endangered animal, and I think we should do more to protect it.",
+          "writing": "Governments should spend more money on protecting endangered species and their habitats."
+        },
+        "syn": ["threatened", "at risk"],
+        "ant": ["common", "safe"],
+        "col": ["endangered species", "endangered animals", "critically endangered", "endangered languages", "protect endangered wildlife"],
+        "grammar": "Adjective, usually before a noun: endangered species. \"Species\" is the same in singular and plural: one endangered species, many endangered species.",
+        "mistakes": "Do not say \"dangerous species\" when you mean they may disappear. \"Dangerous species\" can hurt you; \"endangered species\" need protection.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Learn the fixed pair \"endangered species\" — it appears in almost every IELTS environment topic.",
+        "formation": "endanger (verb) + -ed → endangered (adjective).",
+        "affixes": ["en-", "-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "survive",
+    "base": "survive",
+    "lists": ["awl", "ielts", "oxford3000", "healthcare"],
+    "topics": ["environment", "healthcare", "science"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Survive is the action: to stay alive or keep existing through danger or difficulty. Survival is the state of staying alive. A survivor is a person who stayed alive.",
+    "root": { "form": "super + vivere", "origin": "Latin", "meaning": "over, beyond + to live — to live beyond something" },
+    "usage": {
+      "basic": "Small shops find it very hard to stay open when a big supermarket arrives.",
+      "improved": "Small shops struggle to survive when a big supermarket arrives.",
+      "target": "survive",
+      "why": "\"Survive\" shows that there is real danger of closing and that the shops are fighting against it. \"Stay open\" does not carry that feeling.",
+      "avoid": "\"Survive\" needs real danger or difficulty. Do not use it for normal living: \"I survive in Dhaka\" sounds as if life there is a fight — say \"I live in Dhaka\". Jokes like \"I survived the meeting\" are fine with friends but not in IELTS Writing."
+    },
+    "related": [
+      { "word": "live", "note": "To be alive or to have your home somewhere. Neutral — no danger is suggested." },
+      { "word": "endure", "note": "To suffer something painful for a long time with patience." },
+      { "word": "last", "note": "To continue for a period of time: The battery lasts ten hours." }
+    ],
+    "lookalikes": [
+      { "word": "revive", "note": "To bring someone or something back to life or strength. It shares the Latin root for \"live\" but means something different." },
+      { "word": "survey", "note": "A set of questions asked to many people. Same first letters, different word." }
+    ],
+    "members": [
+      {
+        "word": "survive",
+        "pos": "verb",
+        "role": "base",
+        "def": "To continue to live or exist, especially after a dangerous or difficult situation.",
+        "bn": "বেঁচে থাকা, টিকে থাকা",
+        "ipa": "/sərˈvaɪv/",
+        "say": "sur-VYVE",
+        "ex": {
+          "everyday": "Luckily, everyone on the bus survived the accident.",
+          "professional": "Only companies that adapt quickly will survive in this market.",
+          "speaking": "When I was a student, I survived on very little money each month.",
+          "writing": "Many animals cannot survive when their natural habitat is destroyed."
+        },
+        "syn": ["live through", "outlast", "pull through"],
+        "ant": ["die", "perish"],
+        "col": ["survive an accident", "survive on", "struggle to survive", "barely survive", "survive the winter", "survive without"],
+        "grammar": "With an object (survive the crash) or without (Only two people survived). Pattern: survive ON a small amount of money or food.",
+        "mistakes": "Do not say \"survive from the accident\" — say \"survive the accident\", with no preposition.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "sur = over, viv = life (as in \"vivid\"): to survive is to live over a danger and come out the other side.",
+        "formation": "From Latin super (over) + vivere (to live), through French survivre.",
+        "affixes": ["sur-"],
+        "forms": ["survives", "survived", "surviving"]
+      },
+      {
+        "word": "survival",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The state of continuing to live or exist, often in a difficult situation.",
+        "bn": "বেঁচে থাকা, টিকে থাকা; অস্তিত্ব রক্ষা",
+        "ipa": "/sərˈvaɪvəl/",
+        "say": "sur-VY-vul",
+        "ex": {
+          "everyday": "Clean water is necessary for survival.",
+          "professional": "The survival of the business depends on finding new customers this year.",
+          "speaking": "I think knowing how to cook is a basic survival skill for anyone living alone.",
+          "writing": "The survival of many species depends on urgent action to protect forests."
+        },
+        "syn": ["continued existence", "staying alive"],
+        "ant": ["extinction", "death"],
+        "col": ["chance of survival", "fight for survival", "survival rate", "survival skills", "struggle for survival", "the survival of the species"],
+        "grammar": "Uncountable noun. Pattern: the survival OF something. Often used before another noun: survival rate, survival skills.",
+        "mistakes": "Do not say \"a survival\" or \"survivals\". Do not confuse survival (staying alive) with survivor (the person).",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "-al makes a noun from a verb: arrive → arrival, survive → survival.",
+        "formation": "survive (verb) − e + -al → survival (noun).",
+        "affixes": ["sur-", "-al"],
+        "forms": []
+      },
+      {
+        "word": "survivor",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who continues to live after an accident, illness, war or other danger.",
+        "bn": "বেঁচে যাওয়া ব্যক্তি",
+        "ipa": "/sərˈvaɪvər/",
+        "say": "sur-VY-vur",
+        "ex": {
+          "everyday": "My aunt is a cancer survivor and now helps other patients.",
+          "professional": "Rescue teams worked through the night to search for survivors.",
+          "speaking": "I read a book written by a survivor of the 1970 cyclone, and it moved me deeply.",
+          "writing": "Survivors of natural disasters often need long-term support, not just emergency food."
+        },
+        "syn": [],
+        "ant": ["victim", "casualty"],
+        "col": ["cancer survivor", "sole survivor", "search for survivors", "survivors of the earthquake", "rescue survivors"],
+        "grammar": "Countable noun for a person. Pattern: a survivor OF something (a survivor of the fire).",
+        "mistakes": "Spelling: survivor ends in -or, not -er. Do not say \"survivor from the flood\" — say \"survivor of the flood\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "-or is a person: actor, visitor, survivor.",
+        "formation": "survive (verb) − e + -or (a person) → survivor.",
+        "affixes": ["sur-", "-or"],
+        "forms": ["survivors"]
+      }
+    ]
+  },
+  {
+    "id": "renew",
+    "base": "renew",
+    "lists": ["ielts", "oxford5000", "business", "science"],
+    "topics": ["environment", "technology", "economy"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Renew is the action of making something valid or strong again. Renewal is the act or process of renewing. Renewable describes energy or materials that nature replaces, or a contract that can be continued. Non-renewable describes energy or materials that will run out.",
+    "root": { "form": "re- + new", "origin": "Latin prefix + Old English word", "meaning": "again + new — to make new again" },
+    "usage": {
+      "basic": "The country should use more power from the sun and wind, which never runs out.",
+      "improved": "The country should use more renewable energy.",
+      "target": "renewable",
+      "why": "\"Renewable energy\" is the exact term for power from sources that nature replaces. Examiners expect it in any essay about energy or climate.",
+      "avoid": "Use \"renew\" for documents, contracts, promises and efforts — not for buildings or objects. \"We renewed our kitchen\" is wrong; say \"We renovated our kitchen\". You renew a passport, but you recharge a phone and refill a bottle."
+    },
+    "related": [
+      { "word": "sustainable", "note": "Able to continue for a long time without harming the environment. Renewable energy is one part of a sustainable lifestyle." },
+      { "word": "extend", "note": "To make something last longer: extend a visa. Renew = start a new period; extend = make the same period longer." },
+      { "word": "restore", "note": "To bring something back to its earlier good condition." }
+    ],
+    "lookalikes": [
+      { "word": "renovate", "note": "To repair and improve an old building. Use this, not \"renew\", for houses and rooms." },
+      { "word": "review", "note": "To look at something again in order to check it. Same re-, different meaning." }
+    ],
+    "members": [
+      {
+        "word": "renew",
+        "pos": "verb",
+        "role": "base",
+        "def": "To make something such as a document or agreement valid for a longer time; also to begin something again with new strength.",
+        "bn": "নবায়ন করা; নতুন করে শুরু করা",
+        "ipa": "/rɪˈnuː/",
+        "say": "rih-NOO",
+        "ex": {
+          "everyday": "I need to renew my passport before I travel next month.",
+          "professional": "The client has agreed to renew the contract for another two years.",
+          "speaking": "I renew my gym membership every January, although I don't always go.",
+          "writing": "World leaders must renew their efforts to reduce carbon emissions."
+        },
+        "syn": ["extend", "restart", "refresh"],
+        "ant": ["cancel", "end"],
+        "col": ["renew a passport", "renew a contract", "renew a license", "renew a subscription", "renew efforts"],
+        "grammar": "Transitive verb: renew + noun (renew a visa). Often passive: The license must be renewed every year.",
+        "mistakes": "Do not say \"renew a house\" — say \"renovate a house\". Do not say \"renew again\"; \"re-\" already means \"again\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "re + new = make it new again. Your old passport gets a new life.",
+        "formation": "re- (again) + new (adjective) → renew (verb).",
+        "affixes": ["re-"],
+        "forms": ["renews", "renewed", "renewing"]
+      },
+      {
+        "word": "renewable",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "(Of energy or natural materials) replaced by nature, so it does not run out; also (of a contract or ticket) able to be continued for more time.",
+        "bn": "নবায়নযোগ্য",
+        "ipa": "/rɪˈnuːəbəl/",
+        "say": "rih-NOO-uh-bul",
+        "ex": {
+          "everyday": "Our neighbors put solar panels on the roof to use renewable energy.",
+          "professional": "The lease is for one year and is renewable at the same rent.",
+          "speaking": "I think my country should invest much more in renewable energy, especially solar power.",
+          "writing": "Switching to renewable sources of energy is essential if we want to slow global warming."
+        },
+        "syn": ["sustainable", "green", "clean"],
+        "ant": ["non-renewable", "finite"],
+        "col": ["renewable energy", "renewable resources", "renewable sources", "renewable power", "renewable contract"],
+        "grammar": "Adjective, mostly before a noun: renewable energy. The plural noun \"renewables\" means renewable types of energy: invest in renewables.",
+        "mistakes": "Do not say \"renewing energy\" or \"renew energy\" for solar and wind power. The fixed phrase is \"renewable energy\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "-able = can be: renewable = can be made new again. The sun rises again every day.",
+        "formation": "renew (verb) + -able → renewable (adjective).",
+        "affixes": ["re-", "-able"],
+        "forms": []
+      },
+      {
+        "word": "renewal",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of making something valid for more time; also the process of making something fresh, new or strong again.",
+        "bn": "নবায়ন; পুনরুজ্জীবন",
+        "ipa": "/rɪˈnuːəl/",
+        "say": "rih-NOO-ul",
+        "ex": {
+          "everyday": "The renewal of my driving license took only ten minutes online.",
+          "professional": "Please send the renewal form back to us before the end of the month.",
+          "speaking": "My visa is due for renewal next year, so I need to prepare the documents.",
+          "writing": "Urban renewal projects can bring new life to old and neglected parts of a city."
+        },
+        "syn": ["extension", "revival", "regeneration"],
+        "ant": ["cancellation", "expiry"],
+        "col": ["urban renewal", "contract renewal", "passport renewal", "renewal fee", "due for renewal", "renewal of a license"],
+        "grammar": "Countable or uncountable. Pattern: the renewal OF something. \"Due for renewal\" = it must be renewed soon.",
+        "mistakes": "Do not say \"the renew of my visa\" — \"renew\" is only a verb. The noun is \"renewal\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "-al makes the noun: arrive → arrival, renew → renewal.",
+        "formation": "renew (verb) + -al → renewal (noun).",
+        "affixes": ["re-", "-al"],
+        "forms": ["renewals"]
+      },
+      {
+        "word": "non-renewable",
+        "alt": ["nonrenewable"],
+        "pos": "adjective",
+        "role": "negative",
+        "def": "(Of energy or natural materials) existing in a limited amount and not replaced after being used.",
+        "bn": "অনবায়নযোগ্য",
+        "ipa": "/ˌnɑːn rɪˈnuːəbəl/",
+        "say": "non-rih-NOO-uh-bul",
+        "ex": {
+          "everyday": "Coal and oil are non-renewable, so one day they will run out.",
+          "professional": "The firm plans to stop using non-renewable fuels in its factories by 2035.",
+          "speaking": "My country still depends heavily on non-renewable energy such as natural gas.",
+          "writing": "Because fossil fuels are non-renewable resources, governments need long-term plans to replace them."
+        },
+        "syn": ["finite", "limited"],
+        "ant": ["renewable", "sustainable"],
+        "col": ["non-renewable resources", "non-renewable energy", "non-renewable fuels", "non-renewable sources"],
+        "grammar": "Adjective, usually before a noun: non-renewable resources. It has no comparative form.",
+        "mistakes": "Do not say \"unrenewable\" — the normal word is \"non-renewable\". American texts often write it as one word: \"nonrenewable\".",
+        "cefr": null,
+        "freq": "medium",
+        "memory": "non = not. Non-renewable = cannot be made new again: when the oil is gone, it is gone.",
+        "formation": "non- (not) + renewable (adjective) → non-renewable.",
+        "affixes": ["non-", "re-", "-able"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "waste",
+    "base": "waste",
+    "lists": ["oxford3000", "ielts", "business", "everyday"],
+    "topics": ["environment", "urbanization", "economy"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Waste (noun) is material that is thrown away, or a bad use of something valuable. Waste (verb) is the action of using too much or using badly. Wasteful describes a person, habit or system that wastes things. Wastage is the amount that is lost or wasted.",
+    "root": { "form": "vastus", "origin": "Latin", "meaning": "empty, not used" },
+    "usage": {
+      "basic": "The city needs a better system for collecting and dealing with the things people throw away.",
+      "improved": "The city needs a better system for managing household waste.",
+      "target": "waste",
+      "why": "\"Waste\" is the general, formal word for everything that is thrown away. It works for plastic, food, chemicals and more, so it is perfect for essays.",
+      "avoid": "In daily American speech, people say \"trash\" or \"garbage\" for what goes in the bin: \"Take out the trash\", not \"Take out the waste\". And do not use \"wastage\" in conversation — \"a waste of food\" is more natural than \"food wastage\"."
+    },
+    "related": [
+      { "word": "garbage", "note": "The everyday American word for household waste. Also \"trash\"; British English says \"rubbish\"." },
+      { "word": "litter", "note": "Small pieces of waste that people drop in streets and parks." },
+      { "word": "recycle", "note": "To treat waste so that it can be used again." },
+      { "word": "squander", "note": "A stronger, formal verb: to waste money or a chance in a foolish way." }
+    ],
+    "lookalikes": [
+      { "word": "waist", "note": "The middle part of your body, above the hips. It sounds exactly the same as \"waste\"." },
+      { "word": "vast", "note": "Extremely large. It looks a little similar but has a different meaning." }
+    ],
+    "members": [
+      {
+        "word": "waste",
+        "pos": "noun",
+        "role": "base",
+        "def": "Materials that are no longer needed and are thrown away; also a bad use of something valuable such as time or money.",
+        "bn": "বর্জ্য, আবর্জনা; অপচয়",
+        "ipa": "/weɪst/",
+        "say": "WAYST",
+        "ex": {
+          "everyday": "That movie was a complete waste of time.",
+          "professional": "The factory has reduced its waste by 40 percent in two years.",
+          "speaking": "In my neighborhood, plastic waste is a big problem because there are not enough bins.",
+          "writing": "Cities produce enormous amounts of waste, and much of it ends up in rivers and oceans."
+        },
+        "syn": ["garbage", "trash", "rubbish"],
+        "ant": [],
+        "col": ["household waste", "plastic waste", "food waste", "waste disposal", "a waste of time", "a waste of money", "go to waste"],
+        "grammar": "Uncountable when it means thrown-away material: a lot of waste. \"A waste of + noun\" is singular: a waste of money. The plural \"wastes\" appears only in technical writing.",
+        "mistakes": "Do not say \"a waste time\" — say \"a waste of time\". Do not say \"many wastes\" — say \"a lot of waste\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "A waste bin is the place for waste. If you put time or money \"in the bin\", it is a waste too.",
+        "formation": "A simple word from Old French, originally from Latin vastus (empty). The noun and the verb have the same form.",
+        "affixes": [],
+        "forms": ["wastes"]
+      },
+      {
+        "word": "waste",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To use more of something than is needed, or to use it in a way that brings no result.",
+        "bn": "অপচয় করা, নষ্ট করা",
+        "ipa": "/weɪst/",
+        "say": "WAYST",
+        "ex": {
+          "everyday": "Turn off the tap — you are wasting water.",
+          "professional": "We wasted two weeks waiting for approval from the head office.",
+          "speaking": "I used to waste hours scrolling through social media, but now I limit my screen time.",
+          "writing": "Rich countries waste almost a third of the food they produce."
+        },
+        "syn": ["squander", "throw away", "misuse"],
+        "ant": ["save", "conserve"],
+        "col": ["waste time", "waste money", "waste energy", "waste water", "waste an opportunity", "waste no time"],
+        "grammar": "Transitive verb. Patterns: waste something ON something (waste money on clothes); waste time + -ing (waste time waiting).",
+        "mistakes": "Do not say \"waste time to wait\" — say \"waste time waiting\". Do not say \"waste money for games\" — say \"waste money on games\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Money ON, time -ING: \"waste money on snacks\", \"waste time watching videos\".",
+        "formation": "Same form as the noun waste. No ending is added.",
+        "affixes": [],
+        "forms": ["wastes", "wasted", "wasting"]
+      },
+      {
+        "word": "wasteful",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Using more of something than is needed, so that part of it is lost or thrown away.",
+        "bn": "অপচয়ী, অপচয়মূলক",
+        "ipa": "/ˈweɪstfəl/",
+        "say": "WAYST-ful",
+        "ex": {
+          "everyday": "It is wasteful to leave the lights on when nobody is in the room.",
+          "professional": "The audit found several wasteful steps in our ordering process.",
+          "speaking": "I think buying a new phone every year is quite wasteful.",
+          "writing": "Wasteful use of water in farming is one reason why many rivers are drying up."
+        },
+        "syn": ["extravagant", "uneconomical", "inefficient"],
+        "ant": ["economical", "efficient", "thrifty"],
+        "col": ["wasteful spending", "wasteful use of", "wasteful habits", "wasteful packaging", "extremely wasteful"],
+        "grammar": "Adjective. Before a noun (wasteful habits) or after be. Patterns: It is wasteful TO do something; wasteful OF something (wasteful of energy).",
+        "mistakes": "Spelling: wasteful has one l, not \"wastefull\". Do not confuse it with \"wasted\" (already lost): a wasted day, but a wasteful person.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "-ful = full of: a wasteful person is full of waste.",
+        "formation": "waste (noun) + -ful → wasteful (adjective).",
+        "affixes": ["-ful"],
+        "forms": []
+      },
+      {
+        "word": "wastage",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The amount of something that is lost or wasted (a formal word used in reports).",
+        "bn": "অপচয়, অপচয়ের পরিমাণ",
+        "ipa": "/ˈweɪstɪdʒ/",
+        "say": "WAYS-tij",
+        "ex": {
+          "everyday": "The restaurant now cooks smaller portions to cut food wastage.",
+          "professional": "Better storage reduced wastage in the warehouse by 15 percent.",
+          "speaking": "At weddings in my country there is often a lot of food wastage, which I find sad.",
+          "writing": "Repairing old pipes would greatly reduce the wastage of clean drinking water."
+        },
+        "syn": ["loss", "waste"],
+        "ant": ["saving"],
+        "col": ["food wastage", "water wastage", "reduce wastage", "wastage of resources", "wastage rate"],
+        "grammar": "Uncountable noun, formal. Pattern: wastage OF something. Used for amounts lost in a process, not for rubbish in a bin.",
+        "mistakes": "Do not say \"throw the wastage in the bin\". Material you throw away is \"waste\"; \"wastage\" is the loss itself.",
+        "cefr": null,
+        "freq": "low",
+        "memory": "-age often means an amount: percentage, shortage, wastage = the amount wasted.",
+        "formation": "waste (verb) − e + -age → wastage (noun).",
+        "affixes": ["-age"],
+        "forms": []
+      }
+    ]
+  }
+]

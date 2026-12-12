@@ -1,0 +1,1226 @@
+[
+ {
+  "id": "fatal",
+  "base": "fatal",
+  "lists": [
+   "ielts",
+   "oxford5000",
+   "healthcare"
+  ],
+  "topics": [
+   "healthcare",
+   "transportation",
+   "crime"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Fatal describes something that causes death, or that causes complete failure. Fatally is the adverb: in a way that causes death or ruin. A fatality is one death in an accident, a disaster or a war. All three come from the idea of fate: something fatal was once \"decided by fate\".",
+  "root": {
+   "form": "fatalis (from fatum)",
+   "origin": "Latin",
+   "meaning": "decided by fate; fatum is a person's fate, what has been decided for them"
+  },
+  "usage": {
+   "basic": "Two people were hurt so badly in the crash that they died.",
+   "improved": "Two people suffered fatal injuries in the crash.",
+   "target": "fatal",
+   "why": "\"Fatal\" tells the reader in one word that the injuries caused death. News reports and formal writing use \"fatal injuries\", \"a fatal accident\" and \"a fatal disease\".",
+   "avoid": "Do not use \"fatal\" for something that is only serious or painful. \"I had a fatal headache\" is wrong; say \"a terrible headache\". If the person survived, the injury was \"serious\" or \"life-threatening\", not fatal."
+  },
+  "related": [
+   {
+    "word": "fate",
+    "note": "The origin of this family: the power that some people believe decides what will happen. It has its own family in this library."
+   },
+   {
+    "word": "deadly",
+    "note": "Able or likely to kill: a deadly snake, a deadly weapon. Fatal is used after the result is known: the bite was fatal."
+   },
+   {
+    "word": "lethal",
+    "note": "Strong enough to kill; used for doses, weapons and chemicals: a lethal dose. More technical than deadly."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "fatalism",
+    "note": "The belief that events are decided in advance and that people cannot change them. A fatality is a death; fatalism is an attitude to life."
+   }
+  ],
+  "members": [
+   {
+    "word": "fatal",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Causing death, or ending in death.",
+    "bn": "প্রাণঘাতী; মারাত্মক",
+    "ipa": "/ˈfeɪtəl/",
+    "say": "FAY-tul",
+    "ex": {
+     "everyday": "The snake's bite can be fatal if the person does not get to a hospital quickly.",
+     "professional": "The safety officer reported that there had been no fatal accidents on the site for ten years.",
+     "speaking": "I always wear a helmet, because even a small fall from a motorbike can be fatal.",
+     "writing": "Many diseases that were once fatal can now be treated at low cost."
+    },
+    "syn": [
+     "deadly",
+     "lethal"
+    ],
+    "ant": [
+     "harmless",
+     "non-fatal"
+    ],
+    "col": [
+     "a fatal accident",
+     "a fatal disease",
+     "fatal injuries",
+     "a fatal mistake",
+     "a fatal flaw",
+     "prove fatal"
+    ],
+    "grammar": "Adjective, before a noun (a fatal accident) or after a verb (the disease is fatal; the delay proved fatal). Pattern: fatal to / for someone or something (fatal to the project). It is not normally used with \"very\"; say \"almost always fatal\" or \"potentially fatal\".",
+    "mistakes": "Fatal describes the cause, not the person. Do not say \"He was fatal in the accident\"; say \"He was killed in the accident\" or \"He suffered fatal injuries\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "FATal comes from FATe. In a fatal accident a person meets their fate: the accident ends in death.",
+    "formation": "The base word of the family. From Latin fatalis (decided by fate): fatum (fate) + the adjective ending -al.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": [],
+    "senses": [
+     {
+      "id": "fatal|adjective#2",
+      "def": "Causing something to fail completely.",
+      "bn": "সর্বনাশা; চরম ক্ষতিকর",
+      "ex": "Ignoring the customer's complaint was a fatal mistake for the small business."
+     }
+    ]
+   },
+   {
+    "word": "fatally",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that causes death, or that causes something to fail completely.",
+    "bn": "প্রাণঘাতীভাবে; মারাত্মকভাবে",
+    "ipa": "/ˈfeɪtəli/",
+    "say": "FAY-tuh-lee",
+    "ex": {
+     "everyday": "The driver was fatally injured when the truck left the road.",
+     "professional": "The review concluded that the bridge design was fatally flawed from the start.",
+     "speaking": "I think the plan was fatally weak, because nobody had asked the local people what they wanted.",
+     "writing": "A peace process is fatally damaged when either side stops trusting the other."
+    },
+    "syn": [
+     "mortally"
+    ],
+    "ant": [],
+    "col": [
+     "fatally injured",
+     "fatally wounded",
+     "fatally flawed",
+     "fatally shot",
+     "fatally damaged",
+     "fatally weakened"
+    ],
+    "grammar": "Adverb, almost always before a past participle or an adjective: fatally injured, fatally wounded, fatally flawed. \"Fatally flawed\" means having a fault so serious that the thing cannot succeed.",
+    "mistakes": "Do not use fatally as a strong word for \"very\". \"I was fatally tired\" is wrong; say \"extremely tired\" or \"exhausted\". \"Fatally injured\" always means that the person died.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "fatal + ly. \"Fatally injured\" = the injuries were fatal. \"Fatally flawed\" = the flaw kills the plan.",
+    "formation": "fatal (adjective) + -ly → fatally (adverb). Keep both l's: fatal + ly.",
+    "affixes": [
+     "-al",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "fatality",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A death caused by an accident, a disaster, a war or a disease.",
+    "bn": "(দুর্ঘটনা বা দুর্যোগে) প্রাণহানি; মৃত্যু",
+    "ipa": "/fəˈtæləti/",
+    "say": "fuh-TAL-uh-tee",
+    "ex": {
+     "everyday": "The fire destroyed two shops, but luckily there were no fatalities.",
+     "professional": "The company's target is zero fatalities on all of its building sites.",
+     "speaking": "I believe stricter speed limits near schools would reduce road fatalities in my city.",
+     "writing": "Lower speed limits in residential areas are often proposed as a way to reduce traffic fatalities."
+    },
+    "syn": [
+     "death"
+    ],
+    "ant": [],
+    "col": [
+     "road fatalities",
+     "traffic fatalities",
+     "reduce fatalities",
+     "the number of fatalities",
+     "no fatalities",
+     "the fatality rate"
+    ],
+    "grammar": "Countable noun, usually plural: three fatalities, road fatalities. It is formal and is used in news reports, safety reports and statistics. In everyday speech people say \"deaths\" or \"people were killed\". Some speakers begin the word with \"fay-\".",
+    "mistakes": "Do not use fatality for a death in a personal context. \"My grandfather's fatality\" is wrong; say \"my grandfather's death\". Fatality is a counting word for deaths in accidents, disasters and wars.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A fatality is a fatal result that is counted. News reports count the injuries and the fatalities.",
+    "formation": "fatal (adjective) + -ity → fatality (noun). The stress moves: FAY-tul → fuh-TAL-uh-tee.",
+    "affixes": [
+     "-al",
+     "-ity"
+    ],
+    "forms": [
+     "fatalities"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "favor",
+  "base": "favor",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "society",
+   "politics",
+   "economy"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Favor as a noun is a kind act that you do to help someone, and also approval or support (in favor of a plan). Favor as a verb means to prefer or support one person, plan or choice, sometimes unfairly. Favorite describes the one you like best. Favorable describes something that shows approval or that helps you to succeed. Favorably is the adverb. Unfavorable is the opposite: showing disapproval, or making success harder.",
+  "root": {
+   "form": "favor (from favere)",
+   "origin": "Latin",
+   "meaning": "goodwill, support; favere means to show kindness to someone"
+  },
+  "usage": {
+   "basic": "Most of the people who live here think the new park is a good idea and support it.",
+   "improved": "Most residents are in favor of the new park.",
+   "target": "favor",
+   "why": "\"In favor of\" is the standard phrase for supporting an idea or a plan. It is shorter and sounds more natural in discussions and essays than \"think it is a good idea and support it\".",
+   "avoid": "\"Do me a favor\" is friendly and informal, so do not use it in a formal request to someone you do not know. Write \"I would be grateful if you could send the form\", not \"Please do me a favor and send the form\"."
+  },
+  "related": [
+   {
+    "word": "prefer",
+    "note": "To like one thing more than another. The everyday verb; the verb favor is more formal and is often about plans and policies."
+   },
+   {
+    "word": "support",
+    "note": "To agree with an idea or a person and want them to succeed. \"I support the plan\" = \"I am in favor of the plan\"."
+   },
+   {
+    "word": "bias",
+    "note": "An unfair preference for one side. When a judge favors one side without good reason, that is bias."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "flavor",
+    "note": "The taste of food or drink. Only one letter is different, so check your spelling: \"a favor\" is a kind act; \"a flavor\" is a taste."
+   }
+  ],
+  "members": [
+   {
+    "word": "favor",
+    "alt": [
+     "favour"
+    ],
+    "pos": "noun",
+    "role": "base",
+    "def": "Something kind that you do to help another person.",
+    "bn": "উপকার; অনুগ্রহ",
+    "ipa": "/ˈfeɪvər/",
+    "say": "FAY-vur",
+    "ex": {
+     "everyday": "Could you do me a favor and water my plants while I'm away?",
+     "professional": "As a favor to a long-term client, we delivered the order a day early at no extra cost.",
+     "speaking": "I owe my neighbor a favor, because she looked after my cat for a whole week.",
+     "writing": "Those in favor of longer school days argue that children would have more time for sport and the arts."
+    },
+    "syn": [
+     "kindness",
+     "good turn",
+     "approval"
+    ],
+    "ant": [],
+    "col": [
+     "do someone a favor",
+     "ask a favor",
+     "return a favor",
+     "owe someone a favor",
+     "in favor of",
+     "find favor with"
+    ],
+    "grammar": "Countable for a kind act: do someone a favor, ask someone a favor (or ask a favor of someone). Uncountable for approval or support: in favor of something, win favor, find favor with someone. \"In someone's favor\" means to their advantage: the court decided in her favor.",
+    "mistakes": "The verb that goes with a favor is \"do\", not \"make\" or \"give\": \"Can you do me a favor?\", not \"Can you make me a favor?\"",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "A FAVor is what you do for your FAVorite people: you help them and ask for no money.",
+    "formation": "The base word of the family. From Latin favor (goodwill, support), through French. British spelling: favour.",
+    "affixes": [],
+    "forms": [
+     "favors",
+     "favours"
+    ],
+    "senses": [
+     {
+      "id": "favor|noun#2",
+      "def": "Approval or support for a person, an idea or a plan.",
+      "bn": "সমর্থন; সুনজর",
+      "ex": "The idea of a four-day week is gaining favor with younger workers."
+     }
+    ]
+   },
+   {
+    "word": "favor",
+    "alt": [
+     "favour"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To prefer or support one person, plan or choice over others; sometimes, to treat one person better than others in an unfair way.",
+    "bn": "বেশি পছন্দ করা; সমর্থন করা; পক্ষপাত করা",
+    "ipa": "/ˈfeɪvər/",
+    "say": "FAY-vur",
+    "ex": {
+     "everyday": "My parents never favored one child over the others.",
+     "professional": "The board favors the second proposal because it costs less.",
+     "speaking": "Personally, I favor small classes, because the teacher has time for every student.",
+     "writing": "A tax system that favors the rich is likely to widen the gap between social groups."
+    },
+    "syn": [
+     "prefer",
+     "support",
+     "back"
+    ],
+    "ant": [
+     "oppose"
+    ],
+    "col": [
+     "favor a plan",
+     "favor one side",
+     "favor one child over another",
+     "strongly favor",
+     "tend to favor",
+     "conditions favor something"
+    ],
+    "grammar": "Transitive verb: favor something or someone. Pattern for unfair treatment: favor A over B. With a thing as the subject it means \"give an advantage to\": the weather favored the home team. It is more formal than \"prefer\" or \"like better\".",
+    "mistakes": "Do not add a preposition after the verb. Say \"I favor the first option\", not \"I favor for the first option\". The preposition belongs to the noun phrase: \"I am in favor of the first option\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A referee who favors one team gives it all the favors: every decision goes its way.",
+    "formation": "favor (noun) → favor (verb). The form does not change. British spelling: favour.",
+    "affixes": [],
+    "forms": [
+     "favors",
+     "favored",
+     "favoring",
+     "favours",
+     "favoured",
+     "favouring"
+    ]
+   },
+   {
+    "word": "favorite",
+    "alt": [
+     "favourite"
+    ],
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Liked more than all others of the same kind.",
+    "bn": "প্রিয়; সবচেয়ে পছন্দের",
+    "ipa": "/ˈfeɪvərɪt/",
+    "say": "FAY-vur-it",
+    "ex": {
+     "everyday": "Blue is my favorite color, so most of my shirts are blue.",
+     "professional": "The survey asked customers to name their favorite product in the range.",
+     "speaking": "My favorite season is winter, because the weather in my country is cool and dry then.",
+     "writing": "Allowing children to choose their favorite books may encourage them to read more willingly."
+    },
+    "syn": [
+     "preferred",
+     "best-loved"
+    ],
+    "ant": [
+     "least favorite"
+    ],
+    "col": [
+     "favorite food",
+     "favorite color",
+     "favorite subject",
+     "favorite place",
+     "all-time favorite",
+     "least favorite"
+    ],
+    "grammar": "Adjective, only before a noun: my favorite film. It already means \"liked best\", so it has no comparative or superlative. It is also a countable noun: \"This song is my favorite\"; \"the favorite\" is the person or team expected to win. Many speakers say it in two syllables: FAYV-rit. Treating one person better than the rest is called favoritism.",
+    "mistakes": "In careful English, avoid \"my most favorite\", because favorite already means \"liked most\". Say \"my favorite film\" or, for emphasis, \"my all-time favorite film\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "Your favorite is the one that wins your favor every time: the food you always choose, the song you always play again.",
+    "formation": "favor (noun) + -ite → favorite (adjective). The word reached English through French and Italian, but the favor inside it is easy to see. British spelling: favourite.",
+    "affixes": [
+     "-ite"
+    ],
+    "forms": [
+     "favorites",
+     "favourites"
+    ]
+   },
+   {
+    "word": "favorable",
+    "alt": [
+     "favourable"
+    ],
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Showing approval; or giving good conditions that help something to succeed.",
+    "bn": "অনুকূল; ইতিবাচক",
+    "ipa": "/ˈfeɪvərəbəl/",
+    "say": "FAY-vur-uh-bul",
+    "ex": {
+     "everyday": "The weather was favorable, so the picnic went ahead as planned.",
+     "professional": "The new product received favorable reviews from most of its early users.",
+     "speaking": "I think I made a favorable impression at the interview, because I had prepared real examples.",
+     "writing": "Low interest rates create favorable conditions for small businesses to grow."
+    },
+    "syn": [
+     "positive",
+     "advantageous",
+     "helpful"
+    ],
+    "ant": [
+     "unfavorable",
+     "negative"
+    ],
+    "col": [
+     "favorable conditions",
+     "a favorable impression",
+     "favorable reviews",
+     "a favorable response",
+     "favorable terms",
+     "favorable weather"
+    ],
+    "grammar": "Adjective, before a noun (favorable conditions) or after \"be\" (conditions are favorable). Patterns: favorable to / for something (a climate favorable to farming); favorable to an idea (willing to approve it).",
+    "mistakes": "Do not confuse favorable with favorite. \"A favorable review\" is a review that praises something; \"my favorite review\" is the review I like best. Say \"The film got favorable reviews\", not \"favorite reviews\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "favor + able: conditions that are ABLE to do you a FAVOR. A favorable wind pushes the boat where you want to go.",
+    "formation": "favor (noun) + -able → favorable (adjective). British spelling: favourable.",
+    "affixes": [
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "favorably",
+    "alt": [
+     "favourably"
+    ],
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that shows approval, or in a way that helps or gives an advantage.",
+    "bn": "অনুকূলভাবে; ইতিবাচকভাবে",
+    "ipa": "/ˈfeɪvərəbli/",
+    "say": "FAY-vur-uh-blee",
+    "ex": {
+     "everyday": "The teacher spoke favorably about my brother's progress this term.",
+     "professional": "Our prices compare favorably with those of other suppliers in the region.",
+     "speaking": "People in my town reacted favorably to the new cycle lanes, which surprised me a little.",
+     "writing": "Applicants with some work experience are generally viewed more favorably by employers."
+    },
+    "syn": [
+     "positively",
+     "approvingly",
+     "well"
+    ],
+    "ant": [
+     "unfavorably",
+     "negatively"
+    ],
+    "col": [
+     "compare favorably with",
+     "react favorably",
+     "respond favorably",
+     "view something favorably",
+     "look favorably on",
+     "speak favorably of"
+    ],
+    "grammar": "Adverb. Common patterns: compare favorably with something (be as good as it, or better); look favorably on a request (be willing to say yes); respond or react favorably to something.",
+    "mistakes": "Spelling: favorable → favorably. Change the final -le to -ly; do not write \"favorablely\" or \"favorabley\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "If your boss looks favorably on your request, a favor is probably coming: the answer is likely to be yes.",
+    "formation": "favorable (adjective) + -ly → favorably (adverb). The ending -le changes to -ly. British spelling: favourably.",
+    "affixes": [
+     "-able",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unfavorable",
+    "alt": [
+     "unfavourable"
+    ],
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Showing disapproval; or making success less likely.",
+    "bn": "প্রতিকূল; নেতিবাচক",
+    "ipa": "/ʌnˈfeɪvərəbəl/",
+    "say": "un-FAY-vur-uh-bul",
+    "ex": {
+     "everyday": "The match was moved to Sunday because of unfavorable weather.",
+     "professional": "The contract was signed on unfavorable terms, and the firm lost money on it.",
+     "speaking": "I had an unfavorable first impression of the city, but it improved once I met some local people.",
+     "writing": "Farmers in dry regions work under unfavorable conditions and therefore need more public support."
+    },
+    "syn": [
+     "negative",
+     "adverse",
+     "bad"
+    ],
+    "ant": [
+     "favorable",
+     "positive"
+    ],
+    "col": [
+     "unfavorable conditions",
+     "unfavorable weather",
+     "an unfavorable impression",
+     "unfavorable terms",
+     "an unfavorable review",
+     "an unfavorable comparison"
+    ],
+    "grammar": "Adjective, before a noun (unfavorable conditions) or after \"be\" (the response was unfavorable). Pattern: unfavorable to / for something. It is formal; in conversation people usually say \"bad\" or \"negative\".",
+    "mistakes": "The negative is unfavorable, with un-. Do not write \"infavorable\" or \"disfavorable\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "un- (not) + favorable. Unfavorable weather does you no favors: rain on the day of an outdoor wedding.",
+    "formation": "un- + favorable (adjective) → unfavorable (adjective). British spelling: unfavourable.",
+    "affixes": [
+     "un-",
+     "-able"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "female",
+  "base": "female",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "culture",
+   "politics",
+   "employment"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Female describes the sex that can give birth to young or lay eggs: women, girls, and animals such as cows and hens. Feminine describes qualities, looks or styles that a society connects with women. Femininity is the noun for those qualities. Feminism is the belief that women should have the same rights and opportunities as men. A feminist is a person who supports that belief. These words are root relatives, not base word plus ending: female came from Latin femella (a young woman), a small form of femina (woman), while feminine, femininity, feminism and feminist were built on femina itself.",
+  "root": {
+   "form": "femina",
+   "origin": "Latin",
+   "meaning": "woman"
+  },
+  "usage": {
+   "basic": "The hospital wants to employ more doctors who are women.",
+   "improved": "The hospital wants to employ more female doctors.",
+   "target": "female",
+   "why": "\"Female\" before a job or group noun is the neutral, exact way to describe sex in reports and essays. It is shorter than \"who are women\".",
+   "avoid": "Do not call women \"females\" in ordinary conversation or writing. \"Three females came to the meeting\" sounds cold, like a science report, and many people find it rude; say \"three women\". Also, do not use \"feminine\" for biological sex: say \"female students\", not \"feminine students\"."
+  },
+  "related": [
+   {
+    "word": "woman",
+    "note": "The ordinary noun for an adult female person. Use it, not the noun \"female\", when you talk about people."
+   },
+   {
+    "word": "gender",
+    "note": "The social side of being a man or a woman, and the roles a society expects. Female and male are the words for biological sex."
+   },
+   {
+    "word": "masculine",
+    "note": "The opposite of feminine: having qualities or a style that a society connects with men."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "male",
+    "note": "The opposite of female. Female looks like \"fe + male\", but the two words have different origins: male comes from Latin masculus. English changed the spelling of the older word femelle to look like male."
+   }
+  ],
+  "members": [
+   {
+    "word": "female",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Belonging to the sex that can give birth to babies or lay eggs; being a woman or a girl.",
+    "bn": "নারী; মহিলা; স্ত্রী (প্রাণী)",
+    "ipa": "/ˈfiːmeɪl/",
+    "say": "FEE-mayl",
+    "ex": {
+     "everyday": "Our female cat had four kittens last spring.",
+     "professional": "The company wants to increase the number of female engineers in its technical teams.",
+     "speaking": "Most of my teachers at primary school were female, and they were very patient with us.",
+     "writing": "Governments should remove the barriers that keep female students out of science and engineering courses."
+    },
+    "syn": [],
+    "ant": [
+     "male"
+    ],
+    "col": [
+     "female students",
+     "female employees",
+     "a female doctor",
+     "female athletes",
+     "the female population",
+     "a female voice"
+    ],
+    "grammar": "Adjective, usually before a noun: female students, a female lion. It is also a countable noun, used mainly for animals and in science or statistics: \"The female lays about ten eggs\"; \"females aged 20 to 30\". For people in ordinary contexts, use \"woman\" or \"girl\" as the noun.",
+    "mistakes": "Do not use female as a noun for women in everyday speech. \"I met two females at the party\" sounds cold and strange; say \"two women\". As an adjective it is completely normal: \"two female colleagues\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "FEmale and FEminine both begin with FE-, from Latin FEmina, woman. The \"male\" inside female is only an accident of spelling.",
+    "formation": "The base word of the family. From Old French femelle, from Latin femella (a young woman), a small form of femina (woman). The spelling changed in English to match \"male\", which is an unrelated word.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "feminine",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having qualities, looks or styles that a society traditionally connects with women.",
+    "bn": "নারীসুলভ; মেয়েলি",
+    "ipa": "/ˈfɛmənɪn/",
+    "say": "FEM-uh-nin",
+    "ex": {
+     "everyday": "She chose a soft, feminine dress with small flowers for the wedding.",
+     "professional": "The brand changed its packaging because buyers thought the old design looked too feminine for a product aimed at everyone.",
+     "speaking": "I don't think cooking is a feminine skill or a masculine one; everybody needs to eat.",
+     "writing": "Ideas about what counts as feminine behavior differ widely from one culture to another."
+    },
+    "syn": [
+     "womanly"
+    ],
+    "ant": [
+     "masculine"
+    ],
+    "col": [
+     "feminine qualities",
+     "a feminine style",
+     "a feminine voice",
+     "traditionally feminine",
+     "feminine and masculine",
+     "the feminine form"
+    ],
+    "grammar": "Adjective, before a noun (a feminine style) or after \"be\" or \"look\" (the room looks feminine). It is about style and social ideas, not biology. In grammar, feminine is also the name of a noun class in languages such as French, Spanish and Hindi (a feminine noun).",
+    "mistakes": "Do not use feminine for biological sex. Say \"female students\", \"a female doctor\", \"a female elephant\", not \"feminine students\" or \"a feminine elephant\". Feminine describes qualities and style: \"feminine handwriting\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Female is a fact of biology; feminine is a matter of style. A female lion is a fact. A feminine dress is an opinion.",
+    "formation": "Latin femina (woman) + the adjective ending -ine → feminine (adjective). It shares its root with female; it is not \"female + -ine\".",
+    "affixes": [
+     "-ine"
+    ],
+    "forms": [],
+    "senses": [
+     {
+      "id": "feminine|adjective#2",
+      "def": "In grammar: belonging to the class of nouns, pronouns or adjectives that is called feminine in some languages.",
+      "bn": "(ব্যাকরণে) স্ত্রীলিঙ্গ",
+      "ex": "In French, the word for \"table\" is feminine."
+     }
+    ]
+   },
+   {
+    "word": "femininity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The qualities that a society traditionally connects with being a woman.",
+    "bn": "নারীত্ব; নারীসুলভ গুণ",
+    "ipa": "/ˌfɛməˈnɪnəti/",
+    "say": "fem-uh-NIN-uh-tee",
+    "ex": {
+     "everyday": "My sister says that short hair takes nothing away from her femininity.",
+     "professional": "The advertising team avoided old ideas of femininity and showed women in many different roles.",
+     "speaking": "In my culture, ideas of femininity are changing fast, and I think that is a good thing.",
+     "writing": "Traditional views of femininity have sometimes discouraged girls from choosing careers in engineering."
+    },
+    "syn": [
+     "womanliness"
+    ],
+    "ant": [
+     "masculinity"
+    ],
+    "col": [
+     "traditional femininity",
+     "ideas of femininity",
+     "an image of femininity",
+     "a symbol of femininity",
+     "femininity and masculinity"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Often used with \"of\": ideas of femininity, an image of femininity. Its partner word is masculinity.",
+    "mistakes": "Do not confuse femininity with feminism. Femininity is a set of qualities connected with women; feminism is a belief in equal rights. \"She supports femininity\" is wrong if you mean \"She supports feminism\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "feminine + ity: the quality of being feminine. Say the middle slowly to spell it: fe-mi-ni-ni-ty.",
+    "formation": "feminine (adjective) + -ity → femininity (noun). The final e is dropped and the stress moves to NIN.",
+    "affixes": [
+     "-ine",
+     "-ity"
+    ],
+    "forms": []
+   },
+   {
+    "word": "feminism",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The belief that women should have the same rights, power and opportunities as men, and the movement that works for this.",
+    "bn": "নারীবাদ",
+    "ipa": "/ˈfɛmənɪzəm/",
+    "say": "FEM-uh-niz-um",
+    "ex": {
+     "everyday": "We had a long talk about feminism after watching a film about women factory workers.",
+     "professional": "The course looks at the influence of feminism on employment law.",
+     "speaking": "For me, feminism simply means that my sister should have the same chances in life as I do.",
+     "writing": "Feminism has changed public attitudes to women's education and paid work in many countries."
+    },
+    "syn": [
+     "the women's movement"
+    ],
+    "ant": [],
+    "col": [
+     "modern feminism",
+     "the rise of feminism",
+     "the history of feminism",
+     "the influence of feminism",
+     "support feminism",
+     "feminism and equality"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". It is the name of a belief and a movement, like other -ism words. A supporter is a feminist.",
+    "mistakes": "Do not use feminism to mean \"being a woman\" or \"womanly qualities\"; those are womanhood and femininity. Feminism is the name of a belief in equal rights.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ism is the ending for a belief or a movement (optimism, realism). Feminism is the movement for equal rights for women.",
+    "formation": "femin- (from Latin femina, woman) + -ism (a belief or movement) → feminism (noun). It shares its root with female.",
+    "affixes": [
+     "-ism"
+    ],
+    "forms": []
+   },
+   {
+    "word": "feminist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who believes that women should have the same rights and opportunities as men.",
+    "bn": "নারীবাদী",
+    "ipa": "/ˈfɛmənɪst/",
+    "say": "FEM-uh-nist",
+    "ex": {
+     "everyday": "My uncle calls himself a feminist because he wants his daughters to have every opportunity.",
+     "professional": "The panel included a lawyer, an economist and a well-known feminist.",
+     "speaking": "I'd describe myself as a feminist, since I believe in equal pay for equal work.",
+     "writing": "Early feminists campaigned for women's right to vote and to own property."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a committed feminist",
+     "a leading feminist",
+     "describe oneself as a feminist",
+     "the feminist movement",
+     "feminist ideas",
+     "feminist writers"
+    ],
+    "grammar": "Countable noun: a feminist, feminists. Men as well as women can be feminists. It is also used as an adjective before a noun: the feminist movement, feminist writers, feminist ideas.",
+    "mistakes": "Do not confuse feminist with feminine. A dress in a soft, womanly style is \"a feminine dress\", not \"a feminist dress\". Feminist is about equal rights; feminine is about style.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ist is the ending for a person (artist, scientist, tourist). A feminist is a person who supports feminism.",
+    "formation": "femin- (from Latin femina, woman) + -ist (a person) → feminist (noun). It shares its root with female.",
+    "affixes": [
+     "-ist"
+    ],
+    "forms": [
+     "feminists"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fertile",
+  "base": "fertile",
+  "lists": [
+   "ielts",
+   "science",
+   "healthcare"
+  ],
+  "topics": [
+   "environment",
+   "science",
+   "healthcare"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Fertile describes land where plants grow well, and people or animals that are able to have babies. Fertility is the noun: the ability of land to grow crops, or the ability to have children. To fertilize is to add a substance to soil so that plants grow better; in biology it means to join a male cell with an egg so that new life begins. Fertilizer is the substance that is added to soil. Infertile is the opposite of fertile: not able to grow crops or to have babies.",
+  "root": {
+   "form": "fertilis (from ferre)",
+   "origin": "Latin",
+   "meaning": "bearing a lot of fruit; ferre means to carry or to bear"
+  },
+  "usage": {
+   "basic": "The land near the river is very good for growing crops.",
+   "improved": "The land near the river is very fertile.",
+   "target": "fertile",
+   "why": "\"Fertile\" is the exact adjective for soil that produces good crops. It is the word used in geography, farming and environmental writing.",
+   "avoid": "Be careful when you talk about people. \"Is she fertile?\" is a medical question and sounds very rude in conversation. Also, do not use \"fertile\" for a successful business or a hard-working person; say \"productive\" or \"successful\". The fixed phrases \"a fertile imagination\" and \"fertile ground for something\" are fine."
+  },
+  "related": [
+   {
+    "word": "productive",
+    "note": "Producing a lot. Used for land, workers, meetings and factories. Fertile is only for soil, living things and, in a few phrases, the imagination."
+   },
+   {
+    "word": "barren",
+    "note": "Land where almost nothing grows. A stronger and more literary word than infertile: a barren desert."
+   },
+   {
+    "word": "manure",
+    "note": "Animal waste that farmers spread on fields. It is a natural fertilizer."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "futile",
+    "note": "Having no chance of success: a futile attempt. It looks and sounds a little like fertile, but the meaning is nearly the opposite of \"producing good results\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "fertile",
+    "pos": "adjective",
+    "role": "base",
+    "def": "(Of land or soil) able to produce good crops and plants.",
+    "bn": "উর্বর",
+    "ipa": "/ˈfɜːrtəl/",
+    "say": "FUR-tul",
+    "ex": {
+     "everyday": "My grandfather's village has fertile soil, so almost everyone there grows vegetables.",
+     "professional": "The company bought fertile land near the river for its new fruit farm.",
+     "speaking": "I come from a very fertile region, where farmers can grow rice two or three times a year.",
+     "writing": "When fertile farmland is used for housing, a country becomes more dependent on imported food."
+    },
+    "syn": [
+     "rich",
+     "productive",
+     "fruitful"
+    ],
+    "ant": [
+     "infertile",
+     "barren"
+    ],
+    "col": [
+     "fertile soil",
+     "fertile land",
+     "a fertile region",
+     "highly fertile",
+     "a fertile imagination",
+     "fertile ground for"
+    ],
+    "grammar": "Adjective, before a noun (fertile soil) or after \"be\" (the valley is fertile). For people and animals it means able to have young. Figurative phrases: a fertile imagination (one that produces many ideas); fertile ground for something (a situation where it can easily grow). British speakers say FUR-tyle.",
+    "mistakes": "Do not use fertile for the substance that you put on soil. That is fertilizer: \"Farmers add fertilizer to the soil\", not \"Farmers add fertile to the soil\". Fertile is only an adjective.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "FeRTile land gives FRuiT: both words have F, R and T. Fertile soil is soil that gives plenty of fruit, rice and vegetables.",
+    "formation": "The base word of the family. From Latin fertilis (bearing a lot of fruit).",
+    "affixes": [
+     "-ile"
+    ],
+    "forms": [],
+    "senses": [
+     {
+      "id": "fertile|adjective#2",
+      "def": "(Of people or animals) able to have babies or young.",
+      "bn": "সন্তান জন্মদানে সক্ষম",
+      "ex": "The vet said that the cow was healthy and fertile."
+     }
+    ]
+   },
+   {
+    "word": "fertility",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The ability of land to produce good crops, or the ability of people and animals to have babies.",
+    "bn": "উর্বরতা; প্রজনন ক্ষমতা",
+    "ipa": "/fərˈtɪləti/",
+    "say": "fur-TIL-uh-tee",
+    "ex": {
+     "everyday": "Farmers here plant beans every few years to keep up the fertility of the soil.",
+     "professional": "The clinic offers advice and treatment to couples with fertility problems.",
+     "speaking": "In my region, people worry that too many chemicals are reducing the fertility of the land.",
+     "writing": "A falling fertility rate means that fewer young workers will support a growing number of retired people."
+    },
+    "syn": [
+     "productivity",
+     "richness"
+    ],
+    "ant": [
+     "infertility"
+    ],
+    "col": [
+     "soil fertility",
+     "the fertility rate",
+     "fertility treatment",
+     "fertility problems",
+     "improve fertility",
+     "a fertility clinic"
+    ],
+    "grammar": "Uncountable noun. Often used before another noun: fertility rate (the average number of children born to each woman), fertility treatment, fertility clinic. With \"of\": the fertility of the soil. The opposite is infertility.",
+    "mistakes": "Do not confuse fertility with fertilizer. Fertility is the quality (the soil's fertility); fertilizer is the product that you buy and spread on the soil.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "fertile + ity = the quality of being fertile. The stress moves to TIL: fur-TIL-uh-tee.",
+    "formation": "fertile (adjective) + -ity → fertility (noun). The final e is dropped.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": []
+   },
+   {
+    "word": "fertilize",
+    "alt": [
+     "fertilise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To add a natural or chemical substance to soil so that plants grow better.",
+    "bn": "সার দেওয়া; উর্বর করা",
+    "ipa": "/ˈfɜːrtəlaɪz/",
+    "say": "FUR-tuh-lyze",
+    "ex": {
+     "everyday": "I fertilize my tomato plants once a month during the summer.",
+     "professional": "The farm fertilizes its fields with compost instead of chemical products.",
+     "speaking": "My father fertilized his rice fields with cow manure, the way his own father had done.",
+     "writing": "Land that is fertilized too heavily can pollute nearby rivers when rain washes the chemicals away."
+    },
+    "syn": [
+     "feed",
+     "enrich"
+    ],
+    "ant": [],
+    "col": [
+     "fertilize the soil",
+     "fertilize crops",
+     "fertilize a field",
+     "fertilize plants",
+     "heavily fertilized",
+     "fertilize an egg"
+    ],
+    "grammar": "Transitive verb: fertilize something (the soil, a field, plants). Pattern: fertilize something with something (with compost). Often passive. In biology: a male cell fertilizes an egg. The noun for the action is fertilization.",
+    "mistakes": "Do not say \"give fertilize to the plants\". Fertilize is the verb and fertilizer is the noun: \"fertilize the plants\" or \"give the plants fertilizer\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "-ize means \"make\": modernize = make modern, fertilize = make fertile.",
+    "formation": "fertile (adjective) + -ize → fertilize (verb). The final e is dropped. British spelling: fertilise.",
+    "affixes": [
+     "-ize"
+    ],
+    "forms": [
+     "fertilizes",
+     "fertilized",
+     "fertilizing",
+     "fertilises",
+     "fertilised",
+     "fertilising"
+    ],
+    "senses": [
+     {
+      "id": "fertilize|verb#2",
+      "def": "In biology: to join a male cell with an egg, or with a female plant cell, so that a baby, a young animal or a seed starts to grow.",
+      "bn": "নিষিক্ত করা",
+      "ex": "A hen's egg cannot become a chick unless it has been fertilized."
+     }
+    ]
+   },
+   {
+    "word": "fertilizer",
+    "alt": [
+     "fertiliser"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "A natural or chemical substance that is added to soil to make plants grow better.",
+    "bn": "সার",
+    "ipa": "/ˈfɜːrtəlaɪzər/",
+    "say": "FUR-tuh-ly-zur",
+    "ex": {
+     "everyday": "We bought a bag of fertilizer for the roses in the front garden.",
+     "professional": "The cost of fertilizer is one of the largest items in the farm's yearly budget.",
+     "speaking": "My uncle uses very little chemical fertilizer, because he says it spoils the taste of the vegetables.",
+     "writing": "The heavy use of chemical fertilizers can damage rivers and lakes, so farmers should be trained to apply them carefully."
+    },
+    "syn": [
+     "plant food",
+     "manure",
+     "compost"
+    ],
+    "ant": [],
+    "col": [
+     "chemical fertilizer",
+     "organic fertilizer",
+     "apply fertilizer",
+     "use fertilizer",
+     "a bag of fertilizer",
+     "nitrogen fertilizer"
+    ],
+    "grammar": "Usually uncountable (some fertilizer, a bag of fertilizer); countable for types (chemical fertilizers). Verbs: use, apply, spread fertilizer.",
+    "mistakes": "Fertilizer feeds plants; it does not kill insects or weeds. A chemical that kills insects is a pesticide. Do not use \"fertilizer\" for both.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-er names the thing that does the job: a cleaner cleans, and a fertilizer fertilizes. It makes the soil fertile.",
+    "formation": "fertilize (verb) + -er → fertilizer (noun). British spelling: fertiliser.",
+    "affixes": [
+     "-ize",
+     "-er"
+    ],
+    "forms": [
+     "fertilizers",
+     "fertilisers"
+    ]
+   },
+   {
+    "word": "infertile",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "(Of land) not able to produce good crops; (of people or animals) not able to have babies.",
+    "bn": "অনুর্বর; বন্ধ্যা",
+    "ipa": "/ɪnˈfɜːrtəl/",
+    "say": "in-FUR-tul",
+    "ex": {
+     "everyday": "Nothing but thorn bushes grew on the dry, infertile hillside.",
+     "professional": "The doctor explained the treatment choices that are available to infertile couples.",
+     "speaking": "Parts of my district are infertile because salt water has entered the fields.",
+     "writing": "Years of overuse can leave farmland infertile and force rural families to move to cities."
+    },
+    "syn": [
+     "barren",
+     "unproductive",
+     "sterile"
+    ],
+    "ant": [
+     "fertile",
+     "productive"
+    ],
+    "col": [
+     "infertile land",
+     "infertile soil",
+     "infertile couples",
+     "become infertile",
+     "leave the land infertile"
+    ],
+    "grammar": "Adjective, before a noun (infertile soil) or after a verb (the land became infertile). For people it is a medical word and should be used with care. The noun is infertility.",
+    "mistakes": "The usual opposite of fertile is infertile, with in-. \"Unfertile\" is rare, so avoid it in an exam. For people, the kinder everyday phrase is \"unable to have children\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "in- (not) + fertile, like incorrect and inactive. Infertile land is land that is not fertile.",
+    "formation": "in- + fertile (adjective) → infertile (adjective).",
+    "affixes": [
+     "in-"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "fever",
+  "base": "fever",
+  "lists": [
+   "essential",
+   "everyday",
+   "healthcare"
+  ],
+  "topics": [
+   "healthcare"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A fever is a body temperature that is higher than normal, usually because you are ill. Feverish describes a person who has a fever, or activity that is very fast and excited. Feverishly is the adverb: in a fast, excited or nervous way.",
+  "root": {
+   "form": "febris",
+   "origin": "Latin",
+   "meaning": "fever"
+  },
+  "usage": {
+   "basic": "The team worked very fast and nervously all night to finish before the deadline.",
+   "improved": "The team worked feverishly all night to finish before the deadline.",
+   "target": "feverishly",
+   "why": "\"Feverishly\" gives a picture: people working as fast and as restlessly as someone with a high fever. One adverb replaces \"very fast and nervously\".",
+   "avoid": "Do not use \"feverish\" or \"feverishly\" for calm, steady hard work. \"She studied feverishly for three years\" is odd, because the word suggests a short burst of rushed activity; say \"She studied hard for three years\". For illness, \"I have a fever\" is more common in conversation than \"I am feverish\"."
+  },
+  "related": [
+   {
+    "word": "temperature",
+    "note": "In British English, \"have a temperature\" means the same as \"have a fever\": the body is hotter than normal."
+   },
+   {
+    "word": "frantic",
+    "note": "Very hurried and worried: a frantic search. Close to feverish activity, but with more fear in it."
+   },
+   {
+    "word": "hectic",
+    "note": "Very busy and full of activity: a hectic week. It describes a period of time; feverish describes the activity itself."
+   }
+  ],
+  "members": [
+   {
+    "word": "fever",
+    "pos": "noun",
+    "role": "base",
+    "def": "A body temperature that is higher than normal, usually because of an illness.",
+    "bn": "জ্বর",
+    "ipa": "/ˈfiːvər/",
+    "say": "FEE-vur",
+    "ex": {
+     "everyday": "My son has a fever, so I'm keeping him home from school today.",
+     "professional": "The nurse recorded that the patient's fever had gone down during the night.",
+     "speaking": "Last winter I had a high fever for three days and could not get out of bed.",
+     "writing": "During an outbreak of disease, people with a fever are usually advised to stay at home and avoid crowded places."
+    },
+    "syn": [
+     "high temperature",
+     "temperature"
+    ],
+    "ant": [],
+    "col": [
+     "have a fever",
+     "a high fever",
+     "run a fever",
+     "a mild fever",
+     "the fever goes down",
+     "election fever"
+    ],
+    "grammar": "Countable or uncountable: \"have a fever\", \"a high fever\", \"suffering from fever\". American English: have or run a fever; British English often says \"have a temperature\". It is part of the names of some diseases: hay fever, dengue fever, typhoid fever. Figurative: football fever, election fever (great excitement).",
+    "mistakes": "Say \"I have a fever\", not \"I am fever\" or \"Fever has come to me\". English uses \"have\" (or \"run\" in American English) with fever.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "FEVer makes you FEel VERy hot. Fever = a hot body.",
+    "formation": "The base word of the family. A very old English word that came from Latin febris (fever).",
+    "affixes": [],
+    "forms": [
+     "fevers"
+    ],
+    "senses": [
+     {
+      "id": "fever|noun#2",
+      "def": "A state of great excitement about something that many people share.",
+      "bn": "উন্মাদনা; তীব্র উত্তেজনা",
+      "ex": "World Cup fever filled the streets with flags."
+     }
+    ]
+   },
+   {
+    "word": "feverish",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having a fever; feeling hot and ill.",
+    "bn": "জ্বরজ্বর; জ্বরে আক্রান্ত",
+    "ipa": "/ˈfiːvərɪʃ/",
+    "say": "FEE-vur-ish",
+    "ex": {
+     "everyday": "I felt feverish this morning, so I took my temperature before going out.",
+     "professional": "In the last week before the launch, the office was full of feverish activity.",
+     "speaking": "I remember feeling tired and feverish during my final exam, but I still managed to finish.",
+     "writing": "The feverish pace of modern city life leaves many workers with little time to rest."
+    },
+    "syn": [
+     "hot",
+     "frantic",
+     "restless"
+    ],
+    "ant": [
+     "calm"
+    ],
+    "col": [
+     "feel feverish",
+     "a feverish child",
+     "feverish activity",
+     "a feverish pace",
+     "feverish excitement",
+     "feverish preparations"
+    ],
+    "grammar": "Adjective. For illness, usually after \"feel\", \"be\" or \"look\": I feel feverish. For hurried, excited activity, before a noun: feverish activity, a feverish pace.",
+    "mistakes": "Do not say \"I have feverish\". Feverish is an adjective: \"I feel feverish\" or \"I am feverish\". The noun goes with have: \"I have a fever\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ish means \"a little like\" or \"having some\": childish, greenish. Feverish = with some fever, or acting as if in a fever.",
+    "formation": "fever (noun) + -ish → feverish (adjective).",
+    "affixes": [
+     "-ish"
+    ],
+    "forms": [],
+    "senses": [
+     {
+      "id": "feverish|adjective#2",
+      "def": "Very fast, excited or nervous, as if in a fever.",
+      "bn": "অস্থির ও তাড়াহুড়োপূর্ণ; উত্তেজনাপূর্ণ",
+      "ex": "There was feverish activity in the kitchen before the guests arrived."
+     }
+    ]
+   },
+   {
+    "word": "feverishly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a very fast, excited or nervous way.",
+    "bn": "অস্থির ব্যস্ততায়; প্রবল তাড়াহুড়োয়",
+    "ipa": "/ˈfiːvərɪʃli/",
+    "say": "FEE-vur-ish-lee",
+    "ex": {
+     "everyday": "We cleaned the flat feverishly before my parents arrived.",
+     "professional": "The engineers worked feverishly to restore the power before morning.",
+     "speaking": "The night before my exam I was feverishly reading my notes, which I don't recommend.",
+     "writing": "After an earthquake, rescue teams work feverishly in the first hours, when the chance of saving lives is greatest."
+    },
+    "syn": [
+     "frantically",
+     "hurriedly",
+     "excitedly"
+    ],
+    "ant": [
+     "calmly",
+     "slowly"
+    ],
+    "col": [
+     "work feverishly",
+     "search feverishly",
+     "write feverishly",
+     "prepare feverishly",
+     "feverishly try to"
+    ],
+    "grammar": "Adverb, used with action verbs: work feverishly, search feverishly, write feverishly. It can come before or after the verb. It describes hurried activity, not illness: it does not mean \"with a fever\".",
+    "mistakes": "Do not use feverishly for being ill. \"He lay feverishly in bed\" is unusual; say \"He lay in bed with a fever\". Feverishly is about speed and excitement.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "feverish + ly. Picture someone packing a suitcase ten minutes before the taxi comes: hot face, fast hands. That is packing feverishly.",
+    "formation": "feverish (adjective) + -ly → feverishly (adverb).",
+    "affixes": [
+     "-ish",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

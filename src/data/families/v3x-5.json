@@ -1,0 +1,930 @@
+[
+ {
+  "id": "aristocrat",
+  "base": "aristocrat",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "politics",
+   "government"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "An aristocrat is a person who belongs by birth to the highest social class, often with a title such as duke or count. The aristocracy is that whole class of people, or a system in which that class holds power. Aristocratic describes a person, a family or a manner that belongs to this class or looks as if it does.",
+  "root": {
+   "form": "aristos + kratos",
+   "origin": "Greek",
+   "meaning": "best + rule, power: rule by \"the best\""
+  },
+  "usage": {
+   "basic": "In the past, a small group of rich families with titles owned most of the land.",
+   "improved": "In the past, the aristocracy owned most of the land.",
+   "target": "aristocracy",
+   "why": "\"The aristocracy\" is the exact name for the class of families with titles and land that pass from parent to child.",
+   "avoid": "Do not call any rich or famous person an aristocrat. A successful business owner or a film star is not an aristocrat: money can be earned, but an aristocrat is born into the class. For rich people today, say \"the wealthy\" or \"the elite\"."
+  },
+  "related": [
+   {
+    "word": "nobility",
+    "note": "Another name for the class of people with high titles. It is very close in meaning to the aristocracy."
+   },
+   {
+    "word": "elite",
+    "note": "A small group with the most power, money or skill in a society. Its members do not need titles or old families."
+   },
+   {
+    "word": "upper class",
+    "note": "The social group with the highest position and the most money. It is a wider and more modern term."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "bureaucrat",
+    "note": "An official who works in a government office and follows its rules. It shares the ending -crat (power) but is not part of this family."
+   },
+   {
+    "word": "autocrat",
+    "note": "A ruler who holds all the power alone. Again the ending is the same, but the word is separate."
+   }
+  ],
+  "members": [
+   {
+    "word": "aristocrat",
+    "pos": "noun",
+    "role": "base",
+    "def": "A person born into the highest social class, whose family often has a title and owns land.",
+    "bn": "অভিজাত ব্যক্তি; অভিজাত বংশের লোক",
+    "ipa": "/əˈrɪstəkræt/",
+    "say": "uh-RIS-tuh-krat",
+    "ex": {
+     "everyday": "The big house on the hill once belonged to an aristocrat who owned all the farms around it.",
+     "professional": "The museum's new exhibition shows the daily life of an aristocrat and of the servants who worked for him.",
+     "speaking": "I enjoy historical dramas about aristocrats, although I would not have liked to be one of their servants.",
+     "writing": "For centuries, aristocrats controlled both land and political power, while ordinary people had little say in how they were governed."
+    },
+    "syn": [
+     "noble",
+     "nobleman",
+     "noblewoman"
+    ],
+    "ant": [
+     "commoner",
+     "peasant"
+    ],
+    "col": [
+     "a wealthy aristocrat",
+     "a young aristocrat",
+     "born an aristocrat",
+     "the life of an aristocrat",
+     "a family of aristocrats"
+    ],
+    "grammar": "Countable noun, used for a man or a woman: an aristocrat, the aristocrats.",
+    "mistakes": "Do not use aristocrat for a person who is simply rich. In American English the stress is on the second syllable (uh-RIS-tuh-krat); in aristocracy it moves (air-ih-STOK-ruh-see).",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-crat is a person with power (democrat, bureaucrat), and aristo- means \"the best\". Aristocrats were thought to be \"the best people\" by birth.",
+    "formation": "From Greek aristos (best) + kratos (rule, power), through French. It is the base word of the family here, although in the history of English the word aristocracy is older.",
+    "affixes": [
+     "-crat"
+    ],
+    "forms": [
+     "aristocrats"
+    ]
+   },
+   {
+    "word": "aristocracy",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The people of the highest social class, who are born with titles, land or power; also, a system in which this class rules.",
+    "bn": "অভিজাত শ্রেণি; অভিজাততন্ত্র",
+    "ipa": "/ˌerɪˈstɑːkrəsi/",
+    "say": "air-ih-STOK-ruh-see",
+    "ex": {
+     "everyday": "In the story, a poor girl marries into the aristocracy and has to learn a whole new way of life.",
+     "professional": "The guide explained how the local aristocracy had paid for the town's first hospital and school.",
+     "speaking": "I find it strange that the aristocracy still has so much influence in some countries today.",
+     "writing": "As trade and industry grew, the power of the aristocracy slowly passed to a new class of merchants and factory owners."
+    },
+    "syn": [
+     "nobility",
+     "upper class"
+    ],
+    "ant": [
+     "the common people",
+     "working class"
+    ],
+    "col": [
+     "the landed aristocracy",
+     "a member of the aristocracy",
+     "the old aristocracy",
+     "marry into the aristocracy",
+     "the power of the aristocracy"
+    ],
+    "grammar": "Usually \"the aristocracy\", for the whole class. It is a group noun: American English uses a singular verb (the aristocracy was), and British English also allows a plural verb. Countable when it means a system of government.",
+    "mistakes": "The class normally takes \"the\": \"The aristocracy owned the land\", not \"Aristocracy owned the land\". One person is an aristocrat, not \"an aristocracy\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-cracy means \"rule by\" (democracy = rule by the people). Aristocracy = rule by \"the best\", which in practice meant the old, rich families.",
+    "formation": "aristocrat (noun) → aristocracy (noun): -crat (a person) changes to -cracy (the class or the system), as in democrat → democracy. The stress moves to STOK.",
+    "affixes": [
+     "-cracy"
+    ],
+    "forms": [
+     "aristocracies"
+    ]
+   },
+   {
+    "word": "aristocratic",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Belonging to the highest social class, or looking and behaving like people of that class.",
+    "bn": "অভিজাত; আভিজাত্যপূর্ণ; অভিজাত শ্রেণির",
+    "ipa": "/əˌrɪstəˈkrætɪk/",
+    "say": "uh-ris-tuh-KRAT-ik",
+    "ex": {
+     "everyday": "She has an aristocratic way of speaking that makes some people think she is unfriendly.",
+     "professional": "The hotel was once the home of an aristocratic family and still has its original paintings.",
+     "speaking": "My friend comes from an old aristocratic family, but he is the most relaxed person I know.",
+     "writing": "Higher education was once limited to the sons of aristocratic and wealthy families."
+    },
+    "syn": [
+     "noble",
+     "upper-class",
+     "high-born"
+    ],
+    "ant": [
+     "common",
+     "working-class",
+     "humble"
+    ],
+    "col": [
+     "an aristocratic family",
+     "an aristocratic background",
+     "an aristocratic manner",
+     "aristocratic origins",
+     "of aristocratic birth"
+    ],
+    "grammar": "Adjective, before a noun (an aristocratic family) or after be (His manner was aristocratic).",
+    "mistakes": "Aristocratic is not a simple synonym for \"rich\" or \"expensive\". Not \"an aristocratic car\" but \"a luxury car\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "aristocrat + ic. An aristocratic voice or an aristocratic house makes you think of old families and old titles.",
+    "formation": "aristocrat (noun) + -ic → aristocratic (adjective). The stress moves to KRAT.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "articulate",
+  "base": "articulate",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "education",
+   "employment",
+   "politics"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Articulate is first an adjective: an articulate person can express ideas clearly and easily in words. The same spelling is also a verb, with a different last syllable in speech (-layt, not -lut): to articulate an idea is to put it into clear words, and to articulate a word is to pronounce it clearly. Articulation is the noun: the act of expressing an idea clearly, or the clear making of speech sounds. Inarticulate is the opposite of the adjective: unable to express yourself clearly.",
+  "root": {
+   "form": "articulus",
+   "origin": "Latin",
+   "meaning": "a small joint; a separate, distinct part"
+  },
+  "usage": {
+   "basic": "She could not find the right words to explain clearly why she felt unhappy at work.",
+   "improved": "She could not articulate why she felt unhappy at work.",
+   "target": "articulate",
+   "why": "One verb means \"put a thought or a feeling into clear words\". It shows that the difficulty was in finding the words, not in having the feeling.",
+   "avoid": "Do not use \"articulate\" for simply saying or telling a fact. \"She articulated that dinner was ready\" sounds wrong; say \"She said that dinner was ready\". Keep it for ideas, feelings and plans that are hard to put into words. As an adjective, it does not mean \"talkative\": a person who talks a lot may not be articulate."
+  },
+  "related": [
+   {
+    "word": "eloquent",
+    "note": "Able to speak or write in a beautiful and powerful way. It is stronger praise than articulate."
+   },
+   {
+    "word": "fluent",
+    "note": "Able to speak a language smoothly, without stopping. A person can be fluent and still not be articulate, if the ideas are not clear."
+   },
+   {
+    "word": "express",
+    "note": "The simple, common verb: to show a thought or a feeling in words or in some other way."
+   }
+  ],
+  "members": [
+   {
+    "word": "articulate",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Able to express thoughts and ideas clearly and easily in words.",
+    "bn": "স্পষ্টভাষী; গুছিয়ে কথা বলতে পারদর্শী",
+    "ipa": "/ɑːrˈtɪkjələt/",
+    "say": "ar-TIK-yuh-lut",
+    "ex": {
+     "everyday": "My niece is only six, but she is very articulate and can explain exactly what she wants.",
+     "professional": "We are looking for an articulate person who can present our products to customers.",
+     "speaking": "I am fairly articulate in my own language, but in English I still search for words when I am nervous.",
+     "writing": "An education system should aim to produce articulate young people who can defend their opinions with reasons."
+    },
+    "syn": [
+     "eloquent",
+     "well-spoken",
+     "fluent",
+     "clear"
+    ],
+    "ant": [
+     "inarticulate",
+     "hesitant"
+    ],
+    "col": [
+     "an articulate speaker",
+     "highly articulate",
+     "articulate and confident",
+     "an articulate answer",
+     "an articulate spokesperson"
+    ],
+    "grammar": "Adjective, before a noun (an articulate speaker) or after be (She is very articulate). The last syllable is weak: -lut.",
+    "mistakes": "Pronunciation: the adjective ends in -lut, and only the verb ends in -layt. Also, articulate does not mean \"talkative\"; it means \"clear and well expressed\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "An articulate speaker joins ideas the way joints connect the parts of the body: each part is clear, and all of them are well connected.",
+    "formation": "From Latin articulatus (divided into clear parts), from articulus (a small joint). The base word of the family.",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": []
+   },
+   {
+    "word": "articulate",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To express an idea or a feeling clearly in words; also, to pronounce words clearly.",
+    "bn": "স্পষ্টভাবে প্রকাশ করা; গুছিয়ে বলা; স্পষ্ট উচ্চারণ করা",
+    "ipa": "/ɑːrˈtɪkjəleɪt/",
+    "say": "ar-TIK-yuh-layt",
+    "ex": {
+     "everyday": "He was so angry that he could hardly articulate a single sentence.",
+     "professional": "A good leader articulates a clear vision so that every employee knows where the company is going.",
+     "speaking": "I sometimes find it hard to articulate my feelings, so I write them down first.",
+     "writing": "Students should be taught to articulate their opinions clearly and to support them with evidence."
+    },
+    "syn": [
+     "express",
+     "voice",
+     "put into words",
+     "pronounce"
+    ],
+    "ant": [
+     "mumble"
+    ],
+    "col": [
+     "articulate a vision",
+     "articulate your feelings",
+     "articulate an idea",
+     "articulate concerns",
+     "clearly articulate",
+     "struggle to articulate"
+    ],
+    "grammar": "Transitive verb: articulate something, or articulate what, why or how + clause. It does not take a person as an indirect object: not \"articulate me your idea\".",
+    "mistakes": "No preposition: not \"She articulated about her plan\" but \"She articulated her plan\". Remember that the verb ends in -layt.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The verb ends in -LAYT: you LAY your thoughts out clearly in words.",
+    "formation": "articulate (adjective) → articulate (verb): the same spelling, but the last syllable changes from -lut to -layt, as in separate (adjective) and separate (verb).",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "articulates",
+     "articulated",
+     "articulating"
+    ]
+   },
+   {
+    "word": "articulation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of expressing an idea or a feeling in clear words; also, the clear and careful making of speech sounds.",
+    "bn": "স্পষ্ট প্রকাশ; স্পষ্ট উচ্চারণ",
+    "ipa": "/ɑːrˌtɪkjəˈleɪʃən/",
+    "say": "ar-tik-yuh-LAY-shun",
+    "ex": {
+     "everyday": "The actor's articulation is so clear that you can hear every word from the back row.",
+     "professional": "The report begins with a clear articulation of the company's goals for the next five years.",
+     "speaking": "I record myself reading aloud to improve my articulation, especially of the sounds at the ends of words.",
+     "writing": "The clear articulation of a policy's aims makes it easier for the public to judge whether it has succeeded."
+    },
+    "syn": [
+     "expression",
+     "pronunciation",
+     "statement"
+    ],
+    "ant": [],
+    "col": [
+     "clear articulation",
+     "the articulation of ideas",
+     "the articulation of a vision",
+     "improve your articulation",
+     "careful articulation"
+    ],
+    "grammar": "Usually uncountable. Pattern: the articulation of + noun. With an adjective it can take \"a\": a clear articulation of the problem.",
+    "mistakes": "Articulation is not the same as accent. Articulation is how clearly you form each sound; accent is the way of speaking that shows where a person comes from.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "articulate + ion. With good articulation, no sound is swallowed and no idea is left foggy.",
+    "formation": "articulate (verb) + -ion → articulation (noun). The final e is dropped.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": []
+   },
+   {
+    "word": "inarticulate",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Unable to express your thoughts or feelings clearly in words; also, (of speech) not clear enough to understand.",
+    "bn": "গুছিয়ে বলতে অক্ষম; অস্পষ্টভাষী; অস্পষ্ট",
+    "ipa": "/ˌɪnɑːrˈtɪkjələt/",
+    "say": "in-ar-TIK-yuh-lut",
+    "ex": {
+     "everyday": "He is clever, but he becomes inarticulate whenever he has to speak to strangers.",
+     "professional": "The witness was so nervous and inarticulate that the lawyer had to repeat every question.",
+     "speaking": "I felt completely inarticulate in my first English interview, because my mind went blank.",
+     "writing": "Children who are rarely encouraged to speak may remain inarticulate, however intelligent they are."
+    },
+    "syn": [
+     "tongue-tied",
+     "hesitant",
+     "unclear"
+    ],
+    "ant": [
+     "articulate",
+     "eloquent",
+     "fluent"
+    ],
+    "col": [
+     "shy and inarticulate",
+     "become inarticulate",
+     "inarticulate with rage",
+     "an inarticulate cry",
+     "inarticulate sounds"
+    ],
+    "grammar": "Adjective, before a noun or after be, feel and become. Pattern: inarticulate with + a strong feeling (inarticulate with rage). The last syllable is weak: -lut.",
+    "mistakes": "The negative prefix is in-, not un-: inarticulate, not \"unarticulate\". It does not mean \"silent\" or \"stupid\": an inarticulate person may be very intelligent.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "in- (not) + articulate. Strong feelings can make anyone inarticulate: the words just will not come.",
+    "formation": "in- (not) + articulate (adjective) → inarticulate (adjective).",
+    "affixes": [
+     "in-",
+     "-ate"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "ascend",
+  "base": "ascend",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "government"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Ascend is the action: to go up, or to rise to a higher position. Ascent is the noun: a climb, or a rise to success or power. Ascending is the adjective for things that go up or are arranged from the smallest to the largest, as in \"ascending order\".",
+  "root": {
+   "form": "ad- + scandere",
+   "origin": "Latin",
+   "meaning": "to, toward + to climb: to climb up"
+  },
+  "usage": {
+   "basic": "The climbers started going up the mountain before sunrise.",
+   "improved": "The climbers began their ascent of the mountain before sunrise.",
+   "target": "ascent",
+   "why": "\"Ascent\" is the exact noun for a climb to a high place. \"Began their ascent\" sounds more precise than \"started going up\", and it suits written description.",
+   "avoid": "Ascend and ascent are formal. For stairs, hills and prices in everyday talk, say \"go up\", \"climb\" or \"rise\". \"I ascended the stairs to my flat\" sounds like a line from an old novel."
+  },
+  "related": [
+   {
+    "word": "climb",
+    "note": "The everyday word for going up with effort. You climb a ladder or a hill; ascend is the formal choice."
+   },
+   {
+    "word": "rise",
+    "note": "To go up, used for prices, numbers, the sun and smoke. Rise never takes an object; ascend can (ascend the stairs)."
+   },
+   {
+    "word": "descend",
+    "note": "The opposite: to go down. Descent and descending order are the partners of ascent and ascending order."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "assent",
+    "note": "Formal agreement (\"The director gave her assent\"). It sounds exactly like ascent, but it has nothing to do with climbing."
+   }
+  ],
+  "members": [
+   {
+    "word": "ascend",
+    "pos": "verb",
+    "role": "base",
+    "def": "To go up something, or to rise to a higher place or position.",
+    "bn": "আরোহণ করা; উপরে ওঠা",
+    "ipa": "/əˈsend/",
+    "say": "uh-SEND",
+    "ex": {
+     "everyday": "We ascended the narrow stairs to the roof to watch the sunset.",
+     "professional": "The elevator ascends to the top floor in less than a minute.",
+     "speaking": "When I visited the hills last year, we ascended a steep path for two hours to reach a small temple.",
+     "writing": "Those who ascend to positions of power should be held to a high standard of honesty."
+    },
+    "syn": [
+     "climb",
+     "go up",
+     "rise"
+    ],
+    "ant": [
+     "descend",
+     "go down"
+    ],
+    "col": [
+     "ascend the stairs",
+     "ascend a mountain",
+     "ascend to power",
+     "ascend the throne",
+     "ascend steeply"
+    ],
+    "grammar": "Formal verb. With an object (ascend the stairs, ascend a hill) or without one (the road ascends steeply). For rank and power, use ascend to: ascend to power, ascend to the throne (\"ascend the throne\" is also used).",
+    "mistakes": "Ascend already means \"go up\", so \"ascend up\" repeats the idea; careful writers leave out \"up\". Say \"The plane ascended slowly\", not \"ascended up slowly\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Ascend and descend are a pair with the same ending. A is at the top of the alphabet, so Ascend goes up; D comes lower, so Descend goes Down.",
+    "formation": "From Latin ascendere: ad- (to, toward) + scandere (to climb). Descend has the same second part with de- (down).",
+    "affixes": [],
+    "forms": [
+     "ascends",
+     "ascended",
+     "ascending"
+    ]
+   },
+   {
+    "word": "ascent",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of climbing or moving up; also a rise to success or power.",
+    "bn": "আরোহণ; উত্থান; চড়াই",
+    "ipa": "/əˈsent/",
+    "say": "uh-SENT",
+    "ex": {
+     "everyday": "The last part of the ascent was so steep that we had to stop and rest twice.",
+     "professional": "The pilot kept the ascent slow and steady because of the strong wind.",
+     "speaking": "I once climbed a hill near my hometown, and the ascent took much longer than I had expected.",
+     "writing": "A leader's rapid ascent to power tells us little about how well that person will govern."
+    },
+    "syn": [
+     "climb",
+     "rise"
+    ],
+    "ant": [
+     "descent",
+     "fall"
+    ],
+    "col": [
+     "a steep ascent",
+     "begin the ascent",
+     "make the ascent",
+     "the ascent of the mountain",
+     "a rapid ascent",
+     "ascent to power"
+    ],
+    "grammar": "Countable or uncountable noun. the ascent of + a mountain; ascent to + power, the top, fame. Verbs: begin, make, complete an ascent.",
+    "mistakes": "The verb ends in d (ascend); the noun ends in t (ascent). Do not write \"the ascend of the mountain\". Also do not confuse ascent with assent (agreement), which sounds the same.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "AscenT ends in T, like Top: an ascent takes you to the top. Its partner descent takes you back down.",
+    "formation": "ascend (verb) → ascent (noun). The final d changes to t, exactly as in descend → descent.",
+    "affixes": [],
+    "forms": [
+     "ascents"
+    ]
+   },
+   {
+    "word": "ascending",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Going up, or arranged from the lowest or smallest to the highest or largest.",
+    "bn": "ঊর্ধ্বমুখী; ছোট থেকে বড় ক্রমে সাজানো",
+    "ipa": "/əˈsendɪŋ/",
+    "say": "uh-SEND-ing",
+    "ex": {
+     "everyday": "Write these five numbers in ascending order, starting with the smallest.",
+     "professional": "Sort the column in ascending order of date so that the oldest invoices appear first.",
+     "speaking": "My music teacher made me sing ascending scales every morning, and I found it quite boring at first.",
+     "writing": "The table presents the five regions in ascending order of average income."
+    },
+    "syn": [
+     "rising",
+     "upward"
+    ],
+    "ant": [
+     "descending"
+    ],
+    "col": [
+     "in ascending order",
+     "ascending order of size",
+     "ascending order of importance",
+     "sort in ascending order",
+     "an ascending scale"
+    ],
+    "grammar": "Adjective, only before a noun. Most common in the fixed phrase \"in ascending order (of size, price, age, date)\". The opposite is \"in descending order\".",
+    "mistakes": "Say \"in ascending order\", not \"in ascend order\" or \"in ascended order\". Remember the direction too: ascending order starts with the smallest and ends with the largest.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Think of stairs: each step in ascending order is a little higher than the one before, 1, 2, 3, 4.",
+    "formation": "ascend (verb) + -ing → ascending (adjective).",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "aspire",
+  "base": "aspire",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "education",
+   "employment",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Aspire is the action: to want very much to achieve something important in the future. An aspiration is that strong hope or goal. Aspiring describes a person who is trying to become something (an aspiring writer). Aspirational describes people who want a better life, or things that people want because they stand for success.",
+  "root": {
+   "form": "ad- + spirare",
+   "origin": "Latin",
+   "meaning": "to, toward + to breathe: to breathe toward something, to reach for it"
+  },
+  "usage": {
+   "basic": "Many young people in my town want to become doctors one day.",
+   "improved": "Many young people in my town aspire to become doctors.",
+   "target": "aspire",
+   "why": "\"Aspire\" shows a serious, long-term ambition, not a passing wish. It also brings its own grammar (aspire to), which makes the sentence sound educated.",
+   "avoid": "Do not use aspire for small or immediate wishes. \"I aspire to have a cup of tea\" sounds like a joke; say \"I'd like a cup of tea\". Keep it for important goals in life, study or work."
+  },
+  "related": [
+   {
+    "word": "ambition",
+    "note": "A strong wish to succeed. Very close to aspiration, but ambition can also suggest a hunger for power or money."
+   },
+   {
+    "word": "strive",
+    "note": "To try very hard to achieve something. Aspire is about the wish; strive is about the effort."
+   },
+   {
+    "word": "goal",
+    "note": "The plain, everyday word for something you want to achieve. An aspiration is a bigger and more personal goal."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "inspire",
+    "note": "To fill someone with the wish or the energy to do something. A good teacher inspires you; you aspire to be like her."
+   }
+  ],
+  "members": [
+   {
+    "word": "aspire",
+    "pos": "verb",
+    "role": "base",
+    "def": "To want very much to achieve something important, and to hope or work for it over a long time.",
+    "bn": "আকাঙ্ক্ষা করা; উচ্চাশা পোষণ করা",
+    "ipa": "/əˈspaɪər/",
+    "say": "uh-SPY-ur",
+    "ex": {
+     "everyday": "My younger sister aspires to be a pilot, so she reads everything she can find about planes.",
+     "professional": "The firm aspires to become the most trusted employer in the region.",
+     "speaking": "I aspire to study abroad one day, which is why I am working so hard on my English.",
+     "writing": "Schools should encourage children from poor families to aspire to professional careers."
+    },
+    "syn": [
+     "aim",
+     "hope",
+     "strive",
+     "dream of"
+    ],
+    "ant": [],
+    "col": [
+     "aspire to become",
+     "aspire to be",
+     "aspire to a career in",
+     "aspire to leadership",
+     "aspire to greatness"
+    ],
+    "grammar": "Verb without a direct object. aspire to + noun (aspire to a better life) or aspire to + verb (aspire to become a judge).",
+    "mistakes": "Aspire needs \"to\". Say \"I aspire to a good career\" or \"I aspire to work in medicine\", not \"I aspire a good career\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "aSPIRE: a spire is the tall, pointed top of a building that reaches into the sky. When you aspire, you aim just as high.",
+    "formation": "From Latin aspirare: ad- (to, toward) + spirare (to breathe).",
+    "affixes": [],
+    "forms": [
+     "aspires",
+     "aspired",
+     "aspiring"
+    ]
+   },
+   {
+    "word": "aspiration",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A strong hope or wish to achieve something important in your life or work.",
+    "bn": "আকাঙ্ক্ষা; উচ্চাশা; অভিলাষ",
+    "ipa": "/ˌæspəˈreɪʃən/",
+    "say": "as-puh-RAY-shun",
+    "ex": {
+     "everyday": "His great aspiration is to open a small bookshop in his village.",
+     "professional": "During the interview, she spoke clearly about her career aspirations.",
+     "speaking": "My main aspiration is to become a teacher, because good teachers changed my own life.",
+     "writing": "Governments should create conditions in which young people can fulfill their aspirations."
+    },
+    "syn": [
+     "ambition",
+     "goal",
+     "dream",
+     "hope"
+    ],
+    "ant": [],
+    "col": [
+     "career aspirations",
+     "have aspirations",
+     "fulfill an aspiration",
+     "political aspirations",
+     "high aspirations",
+     "aspirations for the future"
+    ],
+    "grammar": "Countable noun, very often plural: career aspirations. Patterns: an aspiration to + verb; aspirations for + noun (their aspirations for their children).",
+    "mistakes": "Do not confuse aspiration with inspiration. An aspiration is what you hope to achieve; inspiration is what gives you the idea or the energy. Say \"My mother is my inspiration\", not \"my aspiration\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "An aspiration is the thing you aspire to. Ask a child \"What do you want to be?\" and the answer is an aspiration.",
+    "formation": "aspire (verb) + -ation → aspiration (noun). The final e is dropped.",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": [
+     "aspirations"
+    ]
+   },
+   {
+    "word": "aspiring",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Wanting to become a particular kind of person, and trying hard to become one.",
+    "bn": "হতে ইচ্ছুক; উচ্চাকাঙ্ক্ষী",
+    "ipa": "/əˈspaɪərɪŋ/",
+    "say": "uh-SPY-ur-ing",
+    "ex": {
+     "everyday": "My cousin is an aspiring singer who performs at weddings almost every weekend.",
+     "professional": "The workshop gives aspiring managers a chance to practice leading a small team.",
+     "speaking": "As an aspiring engineer, I spend a lot of my free time building small machines at home.",
+     "writing": "Scholarships allow aspiring doctors from low-income families to complete their training."
+    },
+    "syn": [
+     "would-be",
+     "hopeful",
+     "budding"
+    ],
+    "ant": [],
+    "col": [
+     "an aspiring writer",
+     "an aspiring actor",
+     "aspiring musicians",
+     "aspiring entrepreneurs",
+     "an aspiring politician"
+    ],
+    "grammar": "Adjective, only before a noun, and almost always before the name of a job or role: an aspiring chef, aspiring teachers.",
+    "mistakes": "Aspiring does not mean successful or talented: an aspiring author is still trying to become one. And for a person who gives other people energy and ideas, the word is inspiring, not aspiring.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "An aspiring actor is not yet a famous actor: the -ing shows that the trying is still going on.",
+    "formation": "aspire (verb) + -ing → aspiring (adjective). The final e is dropped.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "aspirational",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Wanting very much to be successful and to have a better life; or, of a product or way of living, wanted by people because it stands for success.",
+    "bn": "উচ্চাকাঙ্ক্ষী; উন্নত জীবনের আকাঙ্ক্ষা জাগায় এমন",
+    "ipa": "/ˌæspəˈreɪʃənəl/",
+    "say": "as-puh-RAY-shun-ul",
+    "ex": {
+     "everyday": "The magazine is full of aspirational photos of large kitchens and perfect gardens.",
+     "professional": "The brand sells aspirational products at prices that young office workers can just afford.",
+     "speaking": "I would describe my parents as aspirational, because they always wanted a better life for us.",
+     "writing": "Advertising often presents an aspirational lifestyle that few viewers can actually afford."
+    },
+    "syn": [
+     "ambitious"
+    ],
+    "ant": [],
+    "col": [
+     "an aspirational lifestyle",
+     "an aspirational brand",
+     "aspirational products",
+     "aspirational goals",
+     "aspirational families"
+    ],
+    "grammar": "Adjective, before a noun or after be. Used about people and families, and very often in business about brands, products and goals.",
+    "mistakes": "Do not use aspirational for a person who is trying to enter a profession. Say \"an aspiring actor\", not \"an aspirational actor\". Aspirational is about a general wish for success, or about the things that represent it.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "An aspirational advertisement does not show the life you have; it shows the life you aspire to.",
+    "formation": "aspiration (noun) + -al → aspirational (adjective).",
+    "affixes": [
+     "-ation",
+     "-al"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "assassin",
+  "base": "assassin",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "crime",
+   "politics",
+   "government"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "An assassin is a person who murders an important or famous person, usually for political reasons or for money. To assassinate is the action. An assassination is the act or the event.",
+  "usage": {
+   "basic": "The president was killed by a gunman during a public speech.",
+   "improved": "The president was assassinated during a public speech.",
+   "target": "assassinated",
+   "why": "\"Assassinated\" tells the reader that the victim was an important public figure and that the killing was planned, usually for political reasons. \"Killed\" says none of this.",
+   "avoid": "Do not use these words for the murder of an ordinary person, or for deaths in accidents or battles. \"A shopkeeper was assassinated during a robbery\" is the wrong word; say \"murdered\" or \"killed\"."
+  },
+  "related": [
+   {
+    "word": "murder",
+    "note": "The general word for killing a person on purpose and against the law. Every assassination is a murder, but most murders are not assassinations."
+   },
+   {
+    "word": "killer",
+    "note": "Any person or thing that kills. An assassin is one special kind of killer, with an important target."
+   },
+   {
+    "word": "execute",
+    "note": "To kill someone as an official punishment. An execution is ordered by a court or a state; an assassination is a secret attack."
+   }
+  ],
+  "members": [
+   {
+    "word": "assassin",
+    "pos": "noun",
+    "role": "base",
+    "def": "A person who kills an important or famous person, usually for political reasons or for money.",
+    "bn": "গুপ্তঘাতক; আততায়ী",
+    "ipa": "/əˈsæsɪn/",
+    "say": "uh-SAS-in",
+    "ex": {
+     "everyday": "In the film, a hired assassin follows the minister across three countries.",
+     "professional": "The guards are trained to notice the small signs that an assassin may be in the crowd.",
+     "speaking": "I recently read a historical novel about an assassin who begins to doubt his orders.",
+     "writing": "History shows that a single assassin can change the political direction of an entire country."
+    },
+    "syn": [
+     "killer",
+     "hitman",
+     "murderer"
+    ],
+    "ant": [],
+    "col": [
+     "a hired assassin",
+     "a professional assassin",
+     "a would-be assassin",
+     "a lone assassin",
+     "an assassin's bullet"
+    ],
+    "grammar": "Countable noun for a person. Common adjectives: hired, professional, lone. A would-be assassin is a person who tried to kill someone and failed.",
+    "mistakes": "Do not use assassin for any killer. A person who kills a neighbor in a fight is a murderer, not an assassin. Spelling: double s twice, as-sas-sin.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "For the spelling, cut the word into three pieces: ass + ass + in. Two donkeys go in, and you will never miss a double s again.",
+    "formation": "A noun that English borrowed through French, originally from Arabic. It is the base of assassinate and assassination.",
+    "affixes": [],
+    "forms": [
+     "assassins"
+    ]
+   },
+   {
+    "word": "assassinate",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To murder an important or famous person, usually for political reasons.",
+    "bn": "গুপ্তহত্যা করা; (বিশিষ্ট ব্যক্তিকে) পরিকল্পিতভাবে হত্যা করা",
+    "ipa": "/əˈsæsəneɪt/",
+    "say": "uh-SAS-uh-nayt",
+    "ex": {
+     "everyday": "The documentary explains how a small group planned to assassinate the king.",
+     "professional": "The police arrested two men who had plotted to assassinate a senior judge.",
+     "speaking": "In my history class, we learned about a prime minister who was assassinated on his way to parliament.",
+     "writing": "When a political leader is assassinated, the country often enters a long period of fear and instability."
+    },
+    "syn": [
+     "murder",
+     "kill"
+    ],
+    "ant": [],
+    "col": [
+     "plot to assassinate",
+     "attempt to assassinate",
+     "a plan to assassinate",
+     "be assassinated by",
+     "assassinate a leader"
+    ],
+    "grammar": "Verb with an object: assassinate someone. Very often passive: The leader was assassinated by a gunman.",
+    "mistakes": "Only people are assassinated, and only important or public ones. Do not say \"The thieves assassinated a taxi driver\"; say \"murdered\" or \"killed\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "An assassin assassinates. The ending -ate turns the person into the action, and the target is always somebody at the top.",
+    "formation": "assassin (noun) + -ate → assassinate (verb).",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "assassinates",
+     "assassinated",
+     "assassinating"
+    ]
+   },
+   {
+    "word": "assassination",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The murder of an important or famous person, usually for political reasons.",
+    "bn": "গুপ্তহত্যা; (বিশিষ্ট ব্যক্তির) পরিকল্পিত হত্যাকাণ্ড",
+    "ipa": "/əˌsæsəˈneɪʃən/",
+    "say": "uh-sas-uh-NAY-shun",
+    "ex": {
+     "everyday": "The whole town stopped work when news of the assassination came on the radio.",
+     "professional": "The minister survived an assassination attempt and returned to work a month later.",
+     "speaking": "I enjoy political thrillers, especially ones in which a detective has to stop an assassination.",
+     "writing": "Political assassination rarely ends a conflict; more often it leads to further violence."
+    },
+    "syn": [
+     "murder",
+     "killing"
+    ],
+    "ant": [],
+    "col": [
+     "an assassination attempt",
+     "an assassination plot",
+     "political assassination",
+     "the assassination of a leader",
+     "survive an assassination attempt",
+     "character assassination"
+    ],
+    "grammar": "Countable or uncountable noun. the assassination of + person. Very common before another noun: an assassination attempt, an assassination plot. \"Character assassination\" is a fixed phrase for a cruel attack on someone's good name; nobody is killed.",
+    "mistakes": "Use the noun before \"attempt\" and \"plot\": \"an assassination attempt\", not \"an assassinate attempt\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "assassinate + ion. The stress moves to NAY: uh-sas-uh-NAY-shun, like every long noun ending in -ation.",
+    "formation": "assassinate (verb) + -ion → assassination (noun). The final e is dropped.",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": [
+     "assassinations"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,68 @@
+{
+  "batch": "30",
+  "reviewed": [
+    "save",
+    "spend",
+    "experience",
+    "interview",
+    "occupy",
+    "progress",
+    "effort",
+    "skill",
+    "talent",
+    "expert",
+    "master",
+    "train",
+    "absent",
+    "present",
+    "punctual",
+    "diligent",
+    "discipline",
+    "busy",
+    "hire",
+    "manufacture",
+    "purchase"
+  ],
+  "patches": [
+    {
+      "family": "absent",
+      "word": "absentee",
+      "pos": "noun",
+      "field": "formation",
+      "old": "absent (adjective) + -ee (a person) → absentee.",
+      "new": "absent (used as a verb: to stay away) + -ee (a person) → absentee.",
+      "category": "etymology",
+      "reason": "Absentee was formed from the verb absent plus -ee (the suffix attaches to verbs, as in trainee and interviewee), not from the adjective."
+    }
+  ],
+  "flags": [
+    {
+      "family": "purchase",
+      "field": "lookalike:pursue",
+      "category": "etymology",
+      "issue": "The note says pursue \"comes from the same old idea of chasing\", which a learner can read as a shared root with purchase. Pursue comes from Latin prosequi (to follow), while the -chase in purchase comes from Old French chacier; only the prefix pur- is shared. I would reword to something like: \"It also means going after something, but it does not mean buy.\""
+    },
+    {
+      "family": "manufacture",
+      "word": "manufacture",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "other",
+      "issue": "The note names a real company (\"Toyota is a car manufacture\" / \"Toyota is a car manufacturer\"). If the no-real-organizations policy applies to notes as well as examples, replace it with a generic subject such as \"The company is a car manufacturer\"."
+    },
+    {
+      "family": "progress",
+      "word": "progress",
+      "pos": "verb",
+      "field": "grammar",
+      "category": "grammar",
+      "issue": "Grammar and mistakes notes say the verb never takes an object. That is good advice for learners (\"I progressed my English\" is wrong), but a formal transitive use does exist in business English (\"progress a project\"). Consider softening \"Intransitive verb (no object)\" to \"Almost always intransitive\"; left unpatched because the learner-facing advice is sound."
+    },
+    {
+      "family": "save",
+      "field": "usage.avoid",
+      "category": "other",
+      "issue": "usage.avoid says \"savings\" is not a price cut in a shop, but the saving entry correctly notes that American English says \"a savings of $10\" and lists \"cost savings; significant savings\" as collocations. The two notes pull in slightly different directions; consider limiting the warning to \"my savings\" (money kept) versus \"a saving\" (amount not spent)."
+    }
+  ]
+}

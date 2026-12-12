@@ -1,0 +1,714 @@
+[
+ {
+  "id": "cardiac",
+  "base": "cardiac",
+  "lists": [
+   "healthcare",
+   "science",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "science"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "All four words are built on cardi-, from the Greek word for heart. Cardiac is the adjective: connected with the heart (cardiac arrest). Cardiology is the part of medicine that deals with the heart. A cardiologist is a heart doctor. Cardiovascular is the adjective for the heart and the blood vessels together (cardiovascular disease).",
+  "root": {
+   "form": "kardia",
+   "origin": "Greek",
+   "meaning": "heart"
+  },
+  "usage": {
+   "basic": "Walking fast every day is good for the health of your heart and the tubes that carry your blood.",
+   "improved": "Walking fast every day is good for your cardiovascular health.",
+   "target": "cardiovascular",
+   "why": "\"Cardiovascular\" names the heart and the blood vessels as one system. It is the usual word in health advice and in essays about exercise and diet.",
+   "avoid": "Do not use these medical words for feelings. The heart of love and sadness is always \"heart\": say \"a broken heart\", never \"cardiac pain\", for sadness. In casual talk, \"heart doctor\" and \"heart problems\" are often more natural than \"cardiologist\" and \"cardiac problems\"."
+  },
+  "related": [
+   {
+    "word": "heart",
+    "note": "The everyday noun. Before another noun it often does the same job as cardiac: heart surgery, heart disease."
+   },
+   {
+    "word": "circulation",
+    "note": "The movement of blood around the body. The cardiovascular system is the system that produces it."
+   },
+   {
+    "word": "pulse",
+    "note": "The regular beat that you can feel at your wrist or neck each time the heart pushes blood out."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "cardinal",
+    "note": "An adjective meaning most important (a cardinal rule), and a noun for a senior priest. It is not connected with the heart."
+   }
+  ],
+  "members": [
+   {
+    "word": "cardiac",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Connected with the heart or with heart disease.",
+    "bn": "হৃৎপিণ্ড সংক্রান্ত; হৃদরোগ বিষয়ক",
+    "ipa": "/ˈkɑrdiˌæk/",
+    "say": "KAR-dee-ak",
+    "ex": {
+     "everyday": "My uncle was taken to the cardiac unit after he felt a strong pain in his chest.",
+     "professional": "All gym staff are trained to help a person in cardiac arrest.",
+     "speaking": "My father had cardiac surgery two years ago, and since then our whole family has eaten less oily food.",
+     "writing": "Regular exercise and a balanced diet lower the risk of cardiac disease in later life."
+    },
+    "syn": [
+     "heart"
+    ],
+    "ant": [],
+    "col": [
+     "cardiac arrest",
+     "cardiac surgery",
+     "cardiac disease",
+     "a cardiac patient",
+     "the cardiac unit",
+     "cardiac muscle"
+    ],
+    "grammar": "Adjective, only before a noun: cardiac surgery, a cardiac patient. It is a medical word; in everyday English people use the noun heart in the same place: heart surgery, heart disease.",
+    "mistakes": "Cardiac arrest and heart attack are not the same thing. In a cardiac arrest the heart suddenly stops beating; in a heart attack the blood supply to part of the heart is blocked. Also, cardiac is not a noun: \"He had a cardiac arrest\", not \"He had a cardiac\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "CARDiac: in a pack of playing CARDs, one of the four suits is hearts. Words that begin with cardi- are heart words.",
+    "formation": "From Greek kardia (heart) + -ac (connected with) → cardiac (adjective).",
+    "affixes": [
+     "cardi-",
+     "-ac"
+    ],
+    "forms": []
+   },
+   {
+    "word": "cardiology",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The part of medicine that deals with the heart and its diseases.",
+    "bn": "হৃদরোগবিদ্যা; হৃদরোগ চিকিৎসাশাস্ত্র",
+    "ipa": "/ˌkɑrdiˈɑlədʒi/",
+    "say": "kar-dee-AH-luh-jee",
+    "ex": {
+     "everyday": "Follow the blue signs to cardiology on the second floor.",
+     "professional": "She trained in general medicine before she moved into cardiology.",
+     "speaking": "If I were a doctor, I think I would choose cardiology, because heart disease runs in my family.",
+     "writing": "Progress in cardiology has made many heart operations safer than they were a generation ago."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "the cardiology department",
+     "a cardiology ward",
+     "a cardiology appointment",
+     "specialize in cardiology",
+     "a professor of cardiology"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". It is often used before another noun: the cardiology department, a cardiology clinic.",
+    "mistakes": "Cardiology is the subject, not the doctor. Say \"I have an appointment with the cardiologist\" or \"an appointment in cardiology\", not \"I am going to see the cardiology\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-ology means \"the study of\" (biology, psychology). cardi + ology = the study of the heart.",
+    "formation": "cardi- (heart, the stem of cardiac) + -ology (the study of) → cardiology (noun).",
+    "affixes": [
+     "cardi-",
+     "-ology"
+    ],
+    "forms": []
+   },
+   {
+    "word": "cardiologist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A doctor who is specially trained to treat diseases of the heart.",
+    "bn": "হৃদরোগ বিশেষজ্ঞ",
+    "ipa": "/ˌkɑrdiˈɑlədʒɪst/",
+    "say": "kar-dee-AH-luh-jist",
+    "ex": {
+     "everyday": "The family doctor sent my mother to a cardiologist for more tests.",
+     "professional": "A cardiologist reviews every patient before heart surgery.",
+     "speaking": "My grandfather sees his cardiologist twice a year, and I usually go with him to help with the paperwork.",
+     "writing": "Small towns often lack cardiologists, which means that heart patients there are diagnosed later than those in cities."
+    },
+    "syn": [
+     "heart specialist",
+     "heart doctor"
+    ],
+    "ant": [],
+    "col": [
+     "see a cardiologist",
+     "a consultant cardiologist",
+     "be referred to a cardiologist",
+     "a leading cardiologist",
+     "a pediatric cardiologist"
+    ],
+    "grammar": "Countable noun for a person: a cardiologist, several cardiologists. Common patterns: see a cardiologist, be referred to a cardiologist.",
+    "mistakes": "Do not add \"doctor\": the word already means a doctor, so say \"a cardiologist\", not \"a cardiologist doctor\". A cardiologist is also different from a heart surgeon, who performs operations.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "An -ologist is a person who works in an -ology: biology → biologist, cardiology → cardiologist.",
+    "formation": "cardiology (noun) + -ist → cardiologist (noun, a person). The final y is dropped.",
+    "affixes": [
+     "cardi-",
+     "-ist"
+    ],
+    "forms": [
+     "cardiologists"
+    ]
+   },
+   {
+    "word": "cardiovascular",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with the heart and the tubes that carry blood around the body.",
+    "bn": "হৃৎপিণ্ড ও রক্তনালি সংক্রান্ত",
+    "ipa": "/ˌkɑrdioʊˈvæskjələr/",
+    "say": "kar-dee-oh-VAS-kyuh-lur",
+    "ex": {
+     "everyday": "Swimming is a gentle kind of cardiovascular exercise for people with weak knees.",
+     "professional": "The health program at our office includes a free check for cardiovascular risk.",
+     "speaking": "I started cycling to work mainly for my cardiovascular health, but it has also saved me a lot of money.",
+     "writing": "Smoking, a poor diet and a lack of exercise are widely recognized causes of cardiovascular disease."
+    },
+    "syn": [
+     "circulatory"
+    ],
+    "ant": [],
+    "col": [
+     "cardiovascular disease",
+     "cardiovascular health",
+     "cardiovascular exercise",
+     "the cardiovascular system",
+     "cardiovascular fitness",
+     "cardiovascular risk"
+    ],
+    "grammar": "Adjective, only before a noun: cardiovascular disease, the cardiovascular system. In gyms, cardiovascular exercise is shortened to \"cardio\", an informal noun: \"I do thirty minutes of cardio.\"",
+    "mistakes": "Write it as one word, with no space and no hyphen: cardiovascular, not \"cardio vascular\". In formal writing use the full word; \"cardio\" is only for casual talk about exercise.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "cardio (heart) + vascular (vessels): the heart is the pump and the vessels are the pipes. Cardiovascular = the pump and the pipes together.",
+    "formation": "cardio- (heart, as in cardiac) + vascular (of the blood vessels) → cardiovascular (adjective).",
+    "affixes": [
+     "cardio-",
+     "-ar"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "fiscal",
+  "base": "fiscal",
+  "lists": [
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "government",
+   "politics"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Fiscal is the adjective: connected with public money, that is, the taxes a government collects and the money it spends. Fiscally is the adverb: in a way that concerns taxes, spending and budgets. A fiscal year is the twelve-month period used for accounts and budgets. Fiscal policy is the name for a government's decisions about taxing and spending.",
+  "root": {
+   "form": "fiscus",
+   "origin": "Latin",
+   "meaning": "a basket for money; later, the public treasury"
+  },
+  "usage": {
+   "basic": "The government has a serious problem with the money it collects and spends.",
+   "improved": "The government has a serious fiscal problem.",
+   "target": "fiscal",
+   "why": "\"Fiscal\" says in one word that the problem is about taxes, public spending and the budget. It is the normal word in news reports and essays about the economy.",
+   "avoid": "Do not use \"fiscal\" for one person's or one family's money. \"I have fiscal problems this month\" sounds odd or like a joke; say \"I have money problems\" or \"financial problems\"."
+  },
+  "related": [
+   {
+    "word": "financial",
+    "note": "Connected with money in general: a person, a family, a company or a country can have financial problems. Fiscal is narrower: taxes, public spending and budgets."
+   },
+   {
+    "word": "monetary",
+    "note": "Connected with the supply of money and interest rates, which a central bank controls. Monetary policy and fiscal policy are the two main tools for guiding an economy."
+   },
+   {
+    "word": "budgetary",
+    "note": "Connected with a budget, the plan for income and spending. \"Budgetary limits\" and \"fiscal limits\" are close in meaning."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "physical",
+    "note": "Connected with the body or with things you can touch. It has three syllables (FIZ-ih-kul) and a z sound; fiscal has two syllables (FIS-kul) and an s sound."
+   }
+  ],
+  "members": [
+   {
+    "word": "fiscal",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Connected with the money a government collects in taxes and the money it spends; in business, connected with a company's accounts and budget.",
+    "bn": "রাজস্ব-সংক্রান্ত; সরকারি আয়-ব্যয় সংক্রান্ত",
+    "ipa": "/ˈfɪskəl/",
+    "say": "FIS-kul",
+    "ex": {
+     "everyday": "The news said the country is facing a fiscal crisis, so taxes may go up next year.",
+     "professional": "The finance team must finish the report before the end of the fiscal quarter.",
+     "speaking": "I don't follow economics closely, but I know that a country's fiscal problems affect ordinary families too.",
+     "writing": "Governments need fiscal discipline if they wish to keep public debt under control."
+    },
+    "syn": [
+     "budgetary",
+     "financial"
+    ],
+    "ant": [],
+    "col": [
+     "fiscal crisis",
+     "fiscal deficit",
+     "fiscal discipline",
+     "fiscal responsibility",
+     "fiscal quarter",
+     "fiscal measures"
+    ],
+    "grammar": "Adjective, used only before a noun: a fiscal crisis, fiscal discipline. It is not used after \"be\" and has no comparative: you cannot say \"very fiscal\" or \"more fiscal\".",
+    "mistakes": "Do not use fiscal for personal money: say \"my financial situation\", not \"my fiscal situation\". Take care with the sound too: fiscal (FIS-kul, two syllables) is a different word from physical (FIZ-ih-kul).",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The Romans kept public money in a basket called a fiscus. Fiscal matters are about the government's money basket: what goes in (taxes) and what comes out (spending).",
+    "formation": "From Latin fiscus (the public treasury) + -al, an ending that makes adjectives.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "fiscally",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is connected with taxes, public spending and budgets, or with managing public money carefully.",
+    "bn": "রাজস্বের দিক থেকে; আর্থিক ব্যবস্থাপনার দিক থেকে",
+    "ipa": "/ˈfɪskəli/",
+    "say": "FIS-kuh-lee",
+    "ex": {
+     "everyday": "The mayor promised to be fiscally responsible and not to waste the town's money.",
+     "professional": "The board rejected the plan because it was not fiscally sound.",
+     "speaking": "I would vote for a leader who is fiscally careful but still spends enough on schools and hospitals.",
+     "writing": "A fiscally responsible government does not borrow heavily to pay for everyday spending."
+    },
+    "syn": [
+     "financially"
+    ],
+    "ant": [],
+    "col": [
+     "fiscally responsible",
+     "fiscally conservative",
+     "fiscally sound",
+     "fiscally prudent",
+     "fiscally sustainable"
+    ],
+    "grammar": "Adverb. It almost always comes directly before an adjective: fiscally responsible, fiscally sound. It rarely describes a verb.",
+    "mistakes": "Spelling: fiscal + -ly = fiscally, with double l. Do not write \"fiscaly\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "fiscal + ly. You will nearly always see it in a pair: fiscally responsible, fiscally conservative. Learn the pairs, not the single word.",
+    "formation": "fiscal (adjective) + -ly → fiscally (adverb).",
+    "affixes": [
+     "-al",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "fiscal year",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A period of twelve months that a government or a company uses for its accounts and its budget. It does not have to begin in January.",
+    "bn": "অর্থবছর",
+    "ipa": "/ˌfɪskəl ˈjɪr/",
+    "say": "FIS-kul YEER",
+    "ex": {
+     "everyday": "My brother's company pays bonuses at the end of the fiscal year, so he is waiting for June.",
+     "professional": "Sales grew steadily in the first half of the fiscal year.",
+     "speaking": "In my country the fiscal year starts in July, so the national budget is always big news in June.",
+     "writing": "Public bodies should publish clear accounts at the end of each fiscal year."
+    },
+    "syn": [
+     "financial year",
+     "budget year"
+    ],
+    "ant": [],
+    "col": [
+     "the current fiscal year",
+     "the next fiscal year",
+     "the last fiscal year",
+     "the end of the fiscal year",
+     "the fiscal year begins",
+     "the budget for the fiscal year"
+    ],
+    "grammar": "Countable compound noun: this fiscal year, two fiscal years. Use \"in\": in the current fiscal year. \"Fiscal year\" is the usual American term; British English more often says \"financial year\".",
+    "mistakes": "South Asian newspapers often shorten it to \"this fiscal\" or \"the last fiscal\". In international English keep the noun: \"this fiscal year\". Also remember that a fiscal year is not always the calendar year (January to December).",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "A calendar year belongs to the calendar; a fiscal year belongs to the accounts. Each organization chooses the month in which its own \"money year\" begins.",
+    "formation": "fiscal (adjective) + year (noun) → fiscal year (compound noun).",
+    "affixes": [],
+    "forms": [
+     "fiscal years"
+    ]
+   },
+   {
+    "word": "fiscal policy",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The decisions a government makes about how much to tax and how much to spend, in order to guide the economy.",
+    "bn": "রাজস্বনীতি",
+    "ipa": "/ˌfɪskəl ˈpɑːləsi/",
+    "say": "FIS-kul PAH-luh-see",
+    "ex": {
+     "everyday": "The newspaper explained fiscal policy in simple words: it is about taxes and government spending.",
+     "professional": "Our economists expect a tighter fiscal policy after the election.",
+     "speaking": "I think fiscal policy matters to everyone, because it decides how much tax we pay and what services we get.",
+     "writing": "Many economists argue that fiscal policy should support jobs and spending during a downturn."
+    },
+    "syn": [
+     "tax and spending policy"
+    ],
+    "ant": [],
+    "col": [
+     "tight fiscal policy",
+     "loose fiscal policy",
+     "expansionary fiscal policy",
+     "fiscal policy measures",
+     "fiscal and monetary policy",
+     "a change in fiscal policy"
+    ],
+    "grammar": "Usually uncountable, with no article, when you mean the subject in general: \"Fiscal policy affects everyone.\" Countable when you mean particular plans: \"the government's fiscal policies\".",
+    "mistakes": "Do not mix up fiscal policy and monetary policy. Fiscal policy is the government's taxes and spending; monetary policy is the central bank's control of interest rates and the supply of money.",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "Fiscal policy has two handles: tax and spend. The government pulls one or both to speed the economy up or slow it down.",
+    "formation": "fiscal (adjective) + policy (noun) → fiscal policy (compound noun).",
+    "affixes": [],
+    "forms": [
+     "fiscal policies"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "veto",
+  "base": "veto",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "politics",
+   "government"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Veto is a noun: the official power to stop a law or decision, or one use of that power. Veto is also a verb: to use that power, or, more loosely, to refuse to allow a plan.",
+  "root": {
+   "form": "veto",
+   "origin": "Latin",
+   "meaning": "I forbid"
+  },
+  "usage": {
+   "basic": "The president refused to sign the new law, so it was stopped.",
+   "improved": "The president vetoed the new law.",
+   "target": "vetoed",
+   "why": "\"Vetoed\" says exactly what happened: a person with official power used it to stop a decision that others had already agreed on.",
+   "avoid": "Do not use \"veto\" when someone simply says no to an offer and has no power over the decision. \"I vetoed his invitation to dinner\" sounds wrong; say \"I turned down his invitation\"."
+  },
+  "related": [
+   {
+    "word": "reject",
+    "note": "To say no to an idea, offer or request. Anyone can reject something; only a person with special power can veto it."
+   },
+   {
+    "word": "block",
+    "note": "To stop something from moving forward. It is a more general and less formal word: a party can block a law in many ways, and a veto is one of them."
+   },
+   {
+    "word": "override",
+    "note": "To use greater power to cancel someone's decision. A parliament can sometimes override a veto with a large majority."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "vote",
+    "note": "To choose by marking a paper or raising your hand. The letters are almost the same, but a vote is how a group decides; a veto is how one side stops the decision."
+   }
+  ],
+  "members": [
+   {
+    "word": "veto",
+    "pos": "noun",
+    "role": "base",
+    "def": "The official power to stop a law or decision that other people have agreed on, or one use of this power.",
+    "bn": "ভেটো; নাকচ করার ক্ষমতা",
+    "ipa": "/ˈviːtoʊ/",
+    "say": "VEE-toh",
+    "ex": {
+     "everyday": "In our house my mother has a veto over any holiday plan that costs too much.",
+     "professional": "The chairman used his veto to stop the sale of the factory.",
+     "speaking": "I think it is fair for parents to have a veto over what young children watch online.",
+     "writing": "A veto held by a single member can prevent a council from acting quickly in a crisis."
+    },
+    "syn": [
+     "block",
+     "rejection"
+    ],
+    "ant": [
+     "approval"
+    ],
+    "col": [
+     "use a veto",
+     "have a veto over",
+     "the right of veto",
+     "override a veto",
+     "a presidential veto",
+     "threaten a veto"
+    ],
+    "grammar": "Countable: a veto, two vetoes (the plural takes -es). Pattern: a veto over or on something. It is uncountable in the fixed phrases \"the right of veto\" and \"the power of veto\".",
+    "mistakes": "The plural is vetoes, not \"vetos\". Do not confuse veto with vote: \"The president used his veto\" means he stopped the law, not that he voted.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "In Latin, veto means \"I forbid\". Picture one person standing up and saying \"I forbid it\", and the whole plan stops.",
+    "formation": "Taken directly from Latin veto (\"I forbid\"). No ending is added.",
+    "affixes": [],
+    "forms": [
+     "vetoes"
+    ]
+   },
+   {
+    "word": "veto",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To use your official power to stop a law or decision; more loosely, to refuse to allow a plan or an idea.",
+    "bn": "ভেটো দেওয়া; নাকচ করে দেওয়া",
+    "ipa": "/ˈviːtoʊ/",
+    "say": "VEE-toh",
+    "ex": {
+     "everyday": "We wanted pizza again, but Dad vetoed the idea and cooked rice instead.",
+     "professional": "The finance director vetoed the plan to open a second office.",
+     "speaking": "If I were the manager, I would veto any meeting that lasts longer than an hour.",
+     "writing": "A leader who vetoes every reform risks losing the support of the public."
+    },
+    "syn": [
+     "block",
+     "reject",
+     "overrule"
+    ],
+    "ant": [
+     "approve",
+     "pass"
+    ],
+    "col": [
+     "veto a bill",
+     "veto a proposal",
+     "veto a plan",
+     "veto a resolution",
+     "veto a decision",
+     "veto legislation"
+    ],
+    "grammar": "Transitive verb: veto something, with no preposition. The passive is common: \"The bill was vetoed.\" In everyday speech it is also used lightly for refusing a family or office plan.",
+    "mistakes": "Do not add a preposition: say \"She vetoed the plan\", not \"She vetoed against the plan\". Spelling: vetoes, vetoed, vetoing.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "To veto is to press the stop button that only you have. Everyone else said yes; your one no ends it.",
+    "formation": "veto (noun) → veto (verb): the same word is used for the action, with no ending added.",
+    "affixes": [],
+    "forms": [
+     "vetoes",
+     "vetoed",
+     "vetoing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "coalition",
+  "base": "coalition",
+  "lists": [
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "politics",
+   "government",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "A coalition is a group of parties, countries or organizations that agree to work together for a shared purpose, often for a limited time. A coalition government is a government formed by two or more parties together. Coalesce is the related verb from the same Latin root: separate groups or ideas coalesce when they come together and become one.",
+  "root": {
+   "form": "coalescere",
+   "origin": "Latin",
+   "meaning": "to grow together (co- together + alescere to grow up)"
+  },
+  "usage": {
+   "basic": "Three parties agreed to work together so that they could run the country.",
+   "improved": "Three parties formed a coalition so that they could run the country.",
+   "target": "coalition",
+   "why": "\"Coalition\" is the exact word for separate groups that keep their own names but join forces for one purpose. It is the normal word in news and essays about politics.",
+   "avoid": "Do not use \"coalition\" for a small, informal group of people. \"A coalition of my classmates did the project\" sounds far too grand; say \"a group of my classmates\"."
+  },
+  "related": [
+   {
+    "word": "alliance",
+    "note": "An agreement between countries, parties or people to support each other. An alliance is often long-term; a coalition is often formed for one purpose or one period of government."
+   },
+   {
+    "word": "partnership",
+    "note": "A relationship in which two or more people or organizations work together, especially in business. It is less political than coalition."
+   },
+   {
+    "word": "bloc",
+    "note": "A group of countries or politicians with the same interests who act together, for example a trading bloc."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "collision",
+    "note": "A crash in which two things hit each other. The spelling is close, but the meaning is almost the opposite of coming together peacefully. Coalition has four syllables: koh-uh-LISH-un."
+   }
+  ],
+  "members": [
+   {
+    "word": "coalition",
+    "pos": "noun",
+    "role": "base",
+    "def": "A group of political parties, countries or organizations that agree to work together for a shared purpose, often for a limited time.",
+    "bn": "জোট; মোর্চা",
+    "ipa": "/ˌkoʊəˈlɪʃən/",
+    "say": "koh-uh-LISH-un",
+    "ex": {
+     "everyday": "A coalition of parents and teachers asked the council for a safer road outside the school.",
+     "professional": "Several charities formed a coalition to share the cost of the campaign.",
+     "speaking": "Where I come from, small parties often join a coalition because they cannot win enough seats alone.",
+     "writing": "A broad coalition of governments, businesses and citizens is needed to tackle climate change."
+    },
+    "syn": [
+     "alliance",
+     "bloc",
+     "union"
+    ],
+    "ant": [],
+    "col": [
+     "form a coalition",
+     "join a coalition",
+     "a broad coalition",
+     "a coalition of parties",
+     "a coalition partner",
+     "the ruling coalition"
+    ],
+    "grammar": "Countable noun. Patterns: a coalition of + plural noun (a coalition of charities); in coalition with someone (no article) means working together with them. Often used before another noun: coalition partner, coalition talks.",
+    "mistakes": "The usual verb is \"form\": \"form a coalition\" is more natural than \"make a coalition\". Take care with the spelling: coalition (a group working together) is not collision (a crash).",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "CO- means together, as in co-worker and cooperate. A COalition is groups that stand together for one purpose.",
+    "formation": "From Latin coalitio, from the verb coalescere (to grow together). The ending -ion marks a noun.",
+    "affixes": [
+     "co-",
+     "-ion"
+    ],
+    "forms": [
+     "coalitions"
+    ]
+   },
+   {
+    "word": "coalition government",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A government made up of two or more political parties that share power, usually because no single party won enough seats to rule alone.",
+    "bn": "জোট সরকার",
+    "ipa": "/ˌkoʊəˈlɪʃən ˈɡʌvərnmənt/",
+    "say": "koh-uh-LISH-un GUV-ern-munt",
+    "ex": {
+     "everyday": "My father says a coalition government argues too much to get anything done.",
+     "professional": "Investors are waiting to see what tax plans the new coalition government announces.",
+     "speaking": "I think a coalition government can be a good thing, because different parties have to listen to each other.",
+     "writing": "A coalition government may be less stable, but it often represents a wider range of voters."
+    },
+    "syn": [
+     "power-sharing government"
+    ],
+    "ant": [
+     "single-party government"
+    ],
+    "col": [
+     "form a coalition government",
+     "lead a coalition government",
+     "join a coalition government",
+     "a new coalition government",
+     "the coalition government collapsed",
+     "a coalition government of three parties"
+    ],
+    "grammar": "Countable compound noun: a coalition government, two coalition governments. The first noun does not change: never \"coalitions government\".",
+    "mistakes": "Do not write \"coalition's government\" or \"coalitional government\"; the term is \"coalition government\". Compare \"the governing coalition\", which means the group of parties, not the government itself.",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "One government, several parties: a coalition government is a shared kitchen where every cook has a say in the menu.",
+    "formation": "coalition (noun) + government (noun) → coalition government (compound noun).",
+    "affixes": [],
+    "forms": [
+     "coalition governments"
+    ]
+   },
+   {
+    "word": "coalesce",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To come together and become one group, one thing or one clear idea.",
+    "bn": "একীভূত হওয়া; মিলে এক হয়ে যাওয়া",
+    "ipa": "/ˌkoʊəˈles/",
+    "say": "koh-uh-LES",
+    "ex": {
+     "everyday": "After the rain, the small puddles in the yard slowly coalesced into one large pool.",
+     "professional": "After months of talks, the separate teams coalesced into a single department.",
+     "speaking": "My ideas for the essay only coalesced after I talked them through with a friend.",
+     "writing": "Local protest groups can coalesce into a national movement when they share a clear goal."
+    },
+    "syn": [
+     "merge",
+     "unite",
+     "come together",
+     "combine"
+    ],
+    "ant": [
+     "separate",
+     "split",
+     "break up"
+    ],
+    "col": [
+     "coalesce into",
+     "coalesce around",
+     "coalesce to form",
+     "slowly coalesce",
+     "ideas coalesce",
+     "groups coalesce"
+    ],
+    "grammar": "Formal verb, normally with no object: things coalesce. Patterns: coalesce into something (the result); coalesce around a person, idea or goal. The noun is coalescence, which is rare outside science writing.",
+    "mistakes": "Coalesce normally has no object. Instead of \"The manager coalesced the two teams\", say \"The manager merged the two teams\" or \"The two teams coalesced\". In everyday talk, \"come together\" is more natural.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "CO- (together) + a Latin verb for \"grow\": things that coalesce grow together until you cannot see the joins.",
+    "formation": "From Latin coalescere (co- together + alescere to grow). Coalesce comes from the same Latin verb as coalition; it is not made by adding an ending to coalition.",
+    "affixes": [
+     "co-"
+    ],
+    "forms": [
+     "coalesces",
+     "coalesced",
+     "coalescing"
+    ]
+   }
+  ]
+ }
+]

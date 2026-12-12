@@ -1,0 +1,867 @@
+[
+ {
+  "id": "city",
+  "base": "city",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "urbanization",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "City is the noun: a large and important town where many people live and work. Citywide describes something that covers or happens in every part of a city. Inner-city describes the crowded, often poorer areas near the center of a big city.",
+  "root": {
+   "form": "civitas",
+   "origin": "Latin, through Old French cité",
+   "meaning": "the community of citizens; later, the place where they lived"
+  },
+  "usage": {
+   "basic": "Many schools in the crowded, poorer areas near the middle of big cities need more money.",
+   "improved": "Many inner-city schools need more money.",
+   "target": "inner-city",
+   "why": "One short adjective replaces a long phrase. \"Inner-city\" is the normal word in writing about city life for the crowded and often poorer areas around the center.",
+   "avoid": "Do not use \"inner-city\" simply to mean \"in the middle of the city\". An expensive shopping street in the center is in \"the city center\" or \"downtown\"; calling it inner-city gives the wrong picture."
+  },
+  "related": [
+   {
+    "word": "town",
+    "note": "A place smaller than a city and bigger than a village. In everyday speech people sometimes call their city \"town\": \"I'm going into town.\""
+   },
+   {
+    "word": "urban",
+    "note": "The adjective for things connected with cities and towns: urban life, urban areas. It is more formal than using \"city\" before a noun."
+   },
+   {
+    "word": "citizen",
+    "note": "A person who belongs to a country and has rights there. It grew from the same Latin origin as city, but its meaning today is about a country, not a city, and it has its own family."
+   },
+   {
+    "word": "capital",
+    "note": "The city where the government of a country works. A capital is not always the biggest city."
+   }
+  ],
+  "members": [
+   {
+    "word": "city",
+    "pos": "noun",
+    "role": "base",
+    "def": "A large and important town where many people live and work.",
+    "bn": "শহর; নগর",
+    "ipa": "/ˈsɪti/",
+    "say": "SIT-ee",
+    "ex": {
+     "everyday": "We moved to the city when I was ten years old.",
+     "professional": "The company has offices in three cities.",
+     "speaking": "I grew up in a small city by a river, and I still love going back there.",
+     "writing": "Many young people leave the countryside for the city in search of better jobs."
+    },
+    "syn": [
+     "metropolis"
+    ],
+    "ant": [
+     "village",
+     "countryside"
+    ],
+    "col": [
+     "a big city",
+     "the city center",
+     "city life",
+     "a capital city",
+     "live in a city",
+     "city streets"
+    ],
+    "grammar": "Countable noun: a city, two cities. Use \"in\": live in a city. \"The city\" can also mean city life in general: \"She prefers the city to the countryside.\" It is often used before another noun: city life, city streets, the city council.",
+    "mistakes": "The plural is cities (y changes to ies), not \"citys\". Say \"I live in a big city\", not \"I live at a big city\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "CITY and CITIZEN begin with the same four letters. Long ago a city was simply the place where the citizens lived together.",
+    "formation": "Base word. It came into English from Old French cité, which goes back to Latin civitas (the community of citizens).",
+    "affixes": [],
+    "forms": [
+     "cities"
+    ]
+   },
+   {
+    "word": "citywide",
+    "alt": [
+     "city-wide"
+    ],
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Covering or happening in every part of a city.",
+    "bn": "শহরব্যাপী; শহরজুড়ে",
+    "ipa": "/ˈsɪtiwaɪd/",
+    "say": "SIT-ee-wyde",
+    "ex": {
+     "everyday": "There is a citywide power cut tonight, so we are eating by candlelight.",
+     "professional": "The council has started a citywide program to repair broken street lights.",
+     "speaking": "Last year there was a citywide cleaning day, and I joined in with my neighbors.",
+     "writing": "A citywide ban on old diesel buses could improve air quality within a few years."
+    },
+    "syn": [],
+    "ant": [
+     "local"
+    ],
+    "col": [
+     "a citywide ban",
+     "a citywide program",
+     "a citywide campaign",
+     "a citywide strike",
+     "citywide elections"
+    ],
+    "grammar": "Adjective, usually before a noun: a citywide campaign. It is also used as an adverb after a verb: \"The new rule applies citywide.\" The ending -wide works the same way in nationwide and worldwide.",
+    "mistakes": "Do not add \"whole\" or \"all\": \"the whole citywide plan\" says the same thing twice. Say \"a citywide plan\" or \"a plan for the whole city\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-wide means \"in the whole of\": worldwide is the whole world, nationwide is the whole nation, citywide is the whole city.",
+    "formation": "city (noun) + -wide (across the whole of) → citywide (adjective). The y does not change.",
+    "affixes": [
+     "-wide"
+    ],
+    "forms": []
+   },
+   {
+    "word": "inner-city",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with the crowded areas near the center of a big city, where many people often have low incomes.",
+    "bn": "শহরের কেন্দ্র-সংলগ্ন ঘনবসতি এলাকার",
+    "ipa": "/ˌɪnər ˈsɪti/",
+    "say": "in-er-SIT-ee",
+    "ex": {
+     "everyday": "She teaches at an inner-city school and loves her job.",
+     "professional": "The charity runs free sports clubs for inner-city children.",
+     "speaking": "I grew up in an inner-city neighborhood, so I am used to noise and busy streets.",
+     "writing": "Governments should invest more in inner-city housing, since many of these buildings are old and overcrowded."
+    },
+    "syn": [],
+    "ant": [
+     "suburban",
+     "rural"
+    ],
+    "col": [
+     "inner-city schools",
+     "inner-city areas",
+     "inner-city neighborhoods",
+     "inner-city children",
+     "inner-city housing",
+     "inner-city poverty"
+    ],
+    "grammar": "Adjective, only before a noun, written with a hyphen: an inner-city school. The noun is two words with no hyphen: \"He grew up in the inner city.\"",
+    "mistakes": "Do not put it after \"be\": \"The school is inner-city\" is not natural. Say \"It is an inner-city school\" or \"The school is in the inner city\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Inner means inside. The inner city is the old inside part of a big city, around the center, where the houses stand close together.",
+    "formation": "inner (adjective: inside, near the middle) + city (noun) → inner-city (adjective, with a hyphen before a noun). The meaning is narrower than the two parts suggest: it points to crowded and often poor areas, not to the rich business center.",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "town",
+  "base": "town",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "urbanization",
+   "society"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Town is the noun: a place with many houses, shops and streets, bigger than a village and smaller than a city. Downtown is the American word for the central business part of a town or city: as an adverb it means in or to that part (go downtown), and as an adjective it describes things that are there (a downtown hotel). A townhouse is a tall, narrow house joined to the houses beside it.",
+  "root": {
+   "form": "tūn",
+   "origin": "Old English",
+   "meaning": "a fenced place; a farm or a village"
+  },
+  "usage": {
+   "basic": "Let's go to the middle of the city, where the shops and restaurants are, tonight.",
+   "improved": "Let's go downtown tonight.",
+   "target": "downtown",
+   "why": "In American English one word names the central part of a town or city, with its shops, offices and restaurants, and it needs no preposition.",
+   "avoid": "\"Downtown\" sounds American. In British English people say \"the city centre\" or \"the town centre\", so choose the word that fits your reader. In both kinds of English, do not say \"go to downtown\"."
+  },
+  "related": [
+   {
+    "word": "city",
+    "note": "A place larger and more important than a town."
+   },
+   {
+    "word": "village",
+    "note": "A small group of houses in the countryside, smaller than a town."
+   },
+   {
+    "word": "suburb",
+    "note": "An area of houses at the edge of a town or city, away from the center."
+   },
+   {
+    "word": "hometown",
+    "note": "The town or city where you were born or grew up. It is built from home + town and has its own entry in the library."
+   }
+  ],
+  "members": [
+   {
+    "word": "town",
+    "pos": "noun",
+    "role": "base",
+    "def": "A place with many houses, shops and streets, bigger than a village but smaller than a city.",
+    "bn": "ছোট শহর; শহর",
+    "ipa": "/taʊn/",
+    "say": "TOWN",
+    "ex": {
+     "everyday": "There is only one cinema in our town.",
+     "professional": "The firm plans to open small branches in towns across the region.",
+     "speaking": "I come from a quiet town in the north, where almost everybody knows each other.",
+     "writing": "Small towns often lose their young people to large cities, which offer more jobs."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a small town",
+     "a market town",
+     "the town center",
+     "go into town",
+     "out of town",
+     "the whole town"
+    ],
+    "grammar": "Countable noun: a town, two towns. In fixed phrases about the place where you live, or its center, it has no article: go into town, be in town, be out of town, leave town.",
+    "mistakes": "When \"town\" means the local center or the place where you live, do not add \"the\": \"I am going into town\" and \"She is out of town this week\", not \"into the town\" or \"out of the town\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "A town stands in the middle of the line: village, town, city, from small to big.",
+    "formation": "Base word, from Old English tūn (a fenced place, a farm or a village). The same old word is hidden in many English place names that end in -ton.",
+    "affixes": [],
+    "forms": [
+     "towns"
+    ]
+   },
+   {
+    "word": "downtown",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In or to the central part of a town or city, where the main shops and offices are (American English).",
+    "bn": "শহরের কেন্দ্রে; শহরের প্রাণকেন্দ্রে",
+    "ipa": "/ˌdaʊnˈtaʊn/",
+    "say": "down-TOWN",
+    "ex": {
+     "everyday": "We went downtown to buy a birthday present.",
+     "professional": "Our head office is moving downtown next spring.",
+     "speaking": "On weekends I usually go downtown with my friends to eat and watch a film.",
+     "writing": "When more people both live and work downtown, fewer of them need to travel long distances by car."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "go downtown",
+     "live downtown",
+     "work downtown",
+     "head downtown",
+     "move downtown"
+    ],
+    "grammar": "Adverb of place, used straight after the verb with no preposition: go downtown, work downtown. In American English it is also a noun: \"Downtown is very busy at night.\"",
+    "mistakes": "Do not say \"go to downtown\". Say \"go downtown\", in the same way as \"go home\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "You go HOME and you go DOWNTOWN: neither one takes \"to\".",
+    "formation": "down (adverb) + town (noun) → downtown (adverb). The word began in American English. It does not mean \"down\" in height: it names the central business part of a town or city.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "downtown",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "In or belonging to the central business part of a town or city (American English).",
+    "bn": "শহরের কেন্দ্রস্থলের",
+    "ipa": "/ˈdaʊntaʊn/",
+    "say": "DOWN-town",
+    "ex": {
+     "everyday": "We had dinner at a small downtown restaurant.",
+     "professional": "The firm rents two floors in a downtown office building.",
+     "speaking": "I would love to live in a downtown apartment, because everything would be within walking distance.",
+     "writing": "Many cities are trying to bring life back to their downtown areas by building homes above the shops."
+    },
+    "syn": [
+     "central"
+    ],
+    "ant": [
+     "suburban"
+    ],
+    "col": [
+     "a downtown hotel",
+     "the downtown area",
+     "a downtown office",
+     "a downtown apartment",
+     "downtown traffic",
+     "downtown streets"
+    ],
+    "grammar": "Adjective, only before a noun: a downtown hotel. It can also stand directly before the name of a city: \"the streets of downtown Dhaka\". After \"be\" the word is the adverb: \"The hotel is downtown.\"",
+    "mistakes": "Write it as one word before the noun: \"a downtown hotel\", not \"a down town hotel\" or \"a hotel of downtown\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "A downtown hotel is the hotel you find when you go downtown.",
+    "formation": "downtown (adverb) → downtown (adjective), with no change of spelling. Before a noun the stress usually moves to the first part: DOWN-town.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "townhouse",
+    "alt": [
+     "town house"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "A tall, narrow house in a town or city that is joined to similar houses beside it.",
+    "bn": "গায়ে গায়ে লাগানো সারির বাড়ি; টাউনহাউস",
+    "ipa": "/ˈtaʊnhaʊs/",
+    "say": "TOWN-howss",
+    "ex": {
+     "everyday": "My cousin bought a three-story townhouse near the park.",
+     "professional": "The builder plans forty townhouses on the site of the old factory.",
+     "speaking": "If I could choose, I would live in a townhouse, because it has more space than an apartment but costs less than a separate house.",
+     "writing": "Building townhouses instead of separate houses allows more families to live on the same amount of land."
+    },
+    "syn": [
+     "row house",
+     "terraced house"
+    ],
+    "ant": [],
+    "col": [
+     "a three-story townhouse",
+     "a modern townhouse",
+     "a row of townhouses",
+     "buy a townhouse",
+     "a townhouse development"
+    ],
+    "grammar": "Countable noun: a townhouse, two townhouses. In British English a house joined to its neighbors in a row is usually called a terraced house, and \"town house\" can also mean a rich family's house in the city, as opposed to their house in the country.",
+    "mistakes": "A townhouse is not just any house in a town. A house that stands alone, with space on every side, is \"a detached house\" or simply \"a house\", even in the middle of town.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Land in town is expensive, so a townhouse is narrow and tall and shares its side walls with the neighbors.",
+    "formation": "town (noun) + house (noun) → townhouse (noun). A compound word: at first it meant a house in town as opposed to a house in the country; today it usually means a narrow house joined to its neighbors.",
+    "affixes": [],
+    "forms": [
+     "townhouses"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "shelter",
+  "base": "shelter",
+  "lists": [
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "environment"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Shelter is the noun: protection from bad weather or danger, or a place that gives this protection. Shelter is also the verb: to protect someone or something, or to go somewhere for protection. Sheltered is the adjective: protected from wind and rain, or kept away from the hard side of life.",
+  "usage": {
+   "basic": "After the flood, hundreds of families needed a safe place to stay.",
+   "improved": "After the flood, hundreds of families needed shelter.",
+   "target": "shelter",
+   "why": "\"Shelter\" is the exact word for basic protection from weather and danger. With \"food\" and \"water\" it names the first things people need in an emergency.",
+   "avoid": "Do not use \"shelter\" for an ordinary home. \"I bought a new shelter in the city\" is wrong; say \"house\" or \"apartment\". A shelter is basic or temporary protection."
+  },
+  "related": [
+   {
+    "word": "refuge",
+    "note": "A safe place away from danger or trouble. It is more formal than shelter and is used more for danger from people than for bad weather."
+   },
+   {
+    "word": "protection",
+    "note": "The general word for keeping someone or something safe. Shelter is one kind of protection: a roof, a wall or a safe place."
+   },
+   {
+    "word": "accommodation",
+    "note": "A place to live or stay, such as a room, a flat or a hotel. It is a neutral word; shelter suggests need or an emergency."
+   }
+  ],
+  "members": [
+   {
+    "word": "shelter",
+    "pos": "noun",
+    "role": "base",
+    "def": "Protection from rain, wind, sun or danger; also a place that gives this protection.",
+    "bn": "আশ্রয়; আশ্রয়কেন্দ্র",
+    "ipa": "/ˈʃɛltər/",
+    "say": "SHEL-ter",
+    "ex": {
+     "everyday": "We stood under a tree for shelter until the rain stopped.",
+     "professional": "The aid team's first task was to provide food and shelter for the families.",
+     "speaking": "There is a bus shelter near my house, but it is far too small when it rains heavily.",
+     "writing": "Access to food, clean water and shelter should be treated as a basic right in every society."
+    },
+    "syn": [
+     "protection",
+     "refuge",
+     "cover"
+    ],
+    "ant": [
+     "exposure"
+    ],
+    "col": [
+     "take shelter",
+     "find shelter",
+     "food and shelter",
+     "a bus shelter",
+     "an emergency shelter",
+     "a homeless shelter"
+    ],
+    "grammar": "Uncountable when it means protection: take shelter, give shelter to somebody, shelter from the rain. Countable when it means a building or structure: a bus shelter, two shelters.",
+    "mistakes": "When you mean \"protect yourself\", say \"take shelter\", not \"take a shelter\": \"We took shelter in a shop.\" Use \"from\" for the danger: shelter from the storm.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "SHELter begins like SHELL. A snail's shell is its shelter: a small roof it carries everywhere.",
+    "formation": "Base word. Its early history is not certain, so it is best learned as a whole word.",
+    "affixes": [],
+    "forms": [
+     "shelters"
+    ]
+   },
+   {
+    "word": "shelter",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To protect someone or something from bad weather or danger, or to stay in a place that gives protection.",
+    "bn": "আশ্রয় দেওয়া; আশ্রয় নেওয়া",
+    "ipa": "/ˈʃɛltər/",
+    "say": "SHEL-ter",
+    "ex": {
+     "everyday": "We sheltered in a doorway until the storm passed.",
+     "professional": "The school hall sheltered more than fifty families during the flood.",
+     "speaking": "When it suddenly starts to rain, I usually shelter in the nearest shop and wait.",
+     "writing": "Rows of trees shelter crops from strong winds and help to keep the soil in place."
+    },
+    "syn": [
+     "protect",
+     "shield"
+    ],
+    "ant": [
+     "expose"
+    ],
+    "col": [
+     "shelter from the rain",
+     "shelter under a tree",
+     "shelter in a doorway",
+     "shelter somebody from something",
+     "shelter refugees"
+    ],
+    "grammar": "With an object: shelter somebody or something (from something). Without an object: shelter in, under or behind a place (from something).",
+    "mistakes": "The danger takes \"from\", not \"against\": \"The wall sheltered us from the wind.\" For health or rules use \"protect\": \"This cream protects your skin\", not \"shelters your skin\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "You take shelter (noun) under a tree; the tree shelters (verb) you. Same word, two jobs.",
+    "formation": "shelter (noun) → shelter (verb), with no change of form.",
+    "affixes": [],
+    "forms": [
+     "shelters",
+     "sheltered",
+     "sheltering"
+    ]
+   },
+   {
+    "word": "sheltered",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Protected from wind, rain and bad weather; also, kept away from the difficult or unpleasant parts of life.",
+    "bn": "ঝড়-বাতাস থেকে আড়াল করা; সুরক্ষিত; আগলে রাখা",
+    "ipa": "/ˈʃɛltərd/",
+    "say": "SHEL-terd",
+    "ex": {
+     "everyday": "We ate our lunch in a sheltered corner of the garden.",
+     "professional": "The fishing boats are kept in a sheltered harbor during the winter months.",
+     "speaking": "I had quite a sheltered childhood, so moving to a big city alone was a shock for me.",
+     "writing": "Children who lead a very sheltered life may find it harder to deal with problems when they become adults."
+    },
+    "syn": [
+     "protected",
+     "shielded"
+    ],
+    "ant": [
+     "exposed"
+    ],
+    "col": [
+     "a sheltered spot",
+     "a sheltered corner",
+     "a sheltered harbor",
+     "a sheltered life",
+     "a sheltered childhood",
+     "sheltered from the wind"
+    ],
+    "grammar": "Adjective, before a noun or after \"be\": a sheltered beach; the beach is sheltered. \"Sheltered from\" names the danger: sheltered from the wind. About a person's life it is often a little negative: too protected.",
+    "mistakes": "\"A sheltered life\" is usually not praise. It suggests that the person has little experience of real difficulties. For a place where there is little crime, say \"a safe neighborhood\", not \"a sheltered neighborhood\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A sheltered beach is hidden from the wind; a sheltered child is hidden from the hard side of life.",
+    "formation": "shelter (verb) + -ed → sheltered (adjective). It is also the past form of the verb, but here it works as a describing word: a sheltered garden.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "fry",
+  "base": "fry",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday"
+  ],
+  "topics": [
+   "culture",
+   "healthcare"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Fry is the action: to cook food in hot oil or fat. Fried is the adjective for food cooked this way. A fryer is a pan or machine for frying. Deep-fry is a more exact verb: to cook food in enough very hot oil to cover it completely.",
+  "root": {
+   "form": "frigere",
+   "origin": "Latin, through Old French frire",
+   "meaning": "to roast or fry"
+  },
+  "usage": {
+   "basic": "You can cook the fish in a pot full of very hot oil until it is golden.",
+   "improved": "You can deep-fry the fish until it is golden.",
+   "target": "deep-fry",
+   "why": "One verb gives the exact cooking method: the food goes completely under the hot oil. Recipes and menus use this word.",
+   "avoid": "Do not use \"fry\" for cooking in water or in an oven. Eggs cooked in water are boiled, and bread and cakes are baked. Frying always needs oil or fat."
+  },
+  "related": [
+   {
+    "word": "boil",
+    "note": "To cook food in very hot water. A boiled egg is cooked in water; a fried egg is cooked in oil."
+   },
+   {
+    "word": "bake",
+    "note": "To cook bread, cakes or other food with dry heat in an oven, without oil in a pan."
+   },
+   {
+    "word": "grill",
+    "note": "To cook food on metal bars over a fire or close to strong heat, with little or no oil."
+   }
+  ],
+  "members": [
+   {
+    "word": "fry",
+    "pos": "verb",
+    "role": "base",
+    "def": "To cook food in hot oil or fat, usually in a shallow pan.",
+    "bn": "ভাজা; তেলে ভেজে রান্না করা",
+    "ipa": "/fraɪ/",
+    "say": "FRY",
+    "ex": {
+     "everyday": "Fry the onions slowly until they turn soft and golden.",
+     "professional": "The cooks fry hundreds of eggs every morning before the hotel breakfast begins.",
+     "speaking": "When I am tired, I just fry an egg and eat it with rice.",
+     "writing": "Food that is fried in a great deal of oil is generally less healthy than food that is boiled or steamed."
+    },
+    "syn": [
+     "sauté",
+     "pan-fry"
+    ],
+    "ant": [],
+    "col": [
+     "fry an egg",
+     "fry onions",
+     "fry in oil",
+     "fry until golden",
+     "fry gently",
+     "a frying pan"
+    ],
+    "grammar": "Usually with an object: fry something (in oil or butter). Also without an object: \"The fish is frying.\" Spelling: fry, fries, fried, frying. The plural noun \"fries\" means long thin pieces of fried potato.",
+    "mistakes": "The past form is fried, not \"fryed\". And frying is done in oil, not in water: for water the verb is \"boil\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "FRY rhymes with DRY: frying uses hot oil and no water.",
+    "formation": "Base word. It came into English from Old French frire, which goes back to Latin frigere (to roast or fry).",
+    "affixes": [],
+    "forms": [
+     "fries",
+     "fried",
+     "frying"
+    ]
+   },
+   {
+    "word": "fried",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Cooked in hot oil or fat.",
+    "bn": "ভাজা; তেলে ভাজা",
+    "ipa": "/fraɪd/",
+    "say": "FRYD",
+    "ex": {
+     "everyday": "I had fried rice and vegetables for lunch.",
+     "professional": "The café sells fried snacks, tea and fresh juice.",
+     "speaking": "I love fried fish, but I try not to eat it more than once a week.",
+     "writing": "A diet that is high in fried food may lead to weight gain and other health problems."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "fried rice",
+     "a fried egg",
+     "fried chicken",
+     "fried fish",
+     "fried food",
+     "fried onions"
+    ],
+    "grammar": "Adjective, almost always before a noun: fried rice, a fried egg. The same spelling is the past form of the verb fry: \"She fried the fish.\"",
+    "mistakes": "Before a noun, English needs the -ed form. Say \"fried rice\" and \"a fried egg\", not \"fry rice\" or \"egg fry\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "fry → fried: the y changes to i before -ed, just as in try → tried and cry → cried.",
+    "formation": "fry (verb) + -ed → fried (adjective). The y changes to i: fried, not \"fryed\".",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "fryer",
+    "alt": [
+     "frier"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "A deep pan or an electric machine used for frying food.",
+    "bn": "ভাজার পাত্র বা যন্ত্র",
+    "ipa": "/ˈfraɪər/",
+    "say": "FRY-er",
+    "ex": {
+     "everyday": "We bought an air fryer, and now we use far less oil.",
+     "professional": "Staff must switch off the fryer and let the oil cool before cleaning it.",
+     "speaking": "My mother cooks chicken in a small electric fryer, and it always comes out crisp.",
+     "writing": "Kitchen tools such as the air fryer allow families to prepare familiar meals with much less oil."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "an air fryer",
+     "a deep fryer",
+     "an electric fryer",
+     "a fryer basket",
+     "heat the fryer"
+    ],
+    "grammar": "Countable noun: a fryer, two fryers. It usually has a word before it that tells the kind: an air fryer (it cooks with moving hot air and very little oil), a deep fryer (it holds a lot of hot oil).",
+    "mistakes": "A fryer is a machine or a deep pan, not a person who fries. The ordinary flat pan with a long handle is a \"frying pan\", not a \"fryer pan\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "-er often names the tool that does the job: a toaster toasts, a cooker cooks, a fryer fries.",
+    "formation": "fry (verb) + -er (a thing that does the action) → fryer (noun). Here the y stays: fryer.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "fryers"
+    ]
+   },
+   {
+    "word": "deep-fry",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To cook food in enough very hot oil to cover it completely.",
+    "bn": "ডুবো তেলে ভাজা",
+    "ipa": "/ˌdiːp ˈfraɪ/",
+    "say": "deep-FRY",
+    "ex": {
+     "everyday": "We deep-fry the potato slices until they are crisp.",
+     "professional": "The restaurant deep-fries its fish in fresh oil every day.",
+     "speaking": "At home we deep-fry snacks only on special days, because it uses so much oil.",
+     "writing": "Food that has been deep-fried takes in a large amount of oil, so it should not be eaten every day."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "deep-fry the fish",
+     "deep-fry in hot oil",
+     "deep-fry until golden",
+     "deep-fried chicken",
+     "deep-fried snacks"
+    ],
+    "grammar": "Verb with an object, written with a hyphen: deep-fry something. Forms: deep-fries, deep-fried, deep-frying. The -ed form is very common before a noun: deep-fried chicken.",
+    "mistakes": "Do not say \"deeply fry\". The verb is \"deep-fry\": \"Deep-fry the onion rings for two minutes.\"",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "DEEP oil: the food goes right under the oil, like a swimmer in deep water.",
+    "formation": "deep (adjective) + fry (verb) → deep-fry (verb), written with a hyphen. \"Deep\" tells you that the oil is deep enough to cover the food.",
+    "affixes": [],
+    "forms": [
+     "deep-fries",
+     "deep-fried",
+     "deep-frying"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "roast",
+  "base": "roast",
+  "lists": [
+   "everyday"
+  ],
+  "topics": [
+   "culture"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Roast is the action: to cook meat or vegetables with dry heat in an oven or over a fire. Roast is also a noun: a large piece of meat cooked this way. Roast as an adjective describes food cooked this way: roast chicken, roast potatoes.",
+  "root": {
+   "form": "rostir",
+   "origin": "Old French, from an older Germanic word",
+   "meaning": "to cook over a fire"
+  },
+  "usage": {
+   "basic": "We cooked a whole chicken in the oven for the family dinner.",
+   "improved": "We roasted a whole chicken for the family dinner.",
+   "target": "roasted",
+   "why": "\"Roast\" gives the cooking method in one word: dry heat in an oven or over a fire, with no water.",
+   "avoid": "Do not use \"roast\" for bread or cakes; they are baked. Food cooked in a pan with oil is fried. In informal English \"to roast somebody\" means to make hard jokes about them or to criticize them strongly; do not use that meaning in formal writing."
+  },
+  "related": [
+   {
+    "word": "bake",
+    "note": "Also dry heat in an oven, but the usual word for bread, cakes and biscuits. Potatoes can be baked (whole, in their skins) or roasted (in pieces, with a little oil)."
+   },
+   {
+    "word": "grill",
+    "note": "To cook food on metal bars close to strong heat. Grilling is quick; roasting takes longer."
+   },
+   {
+    "word": "toast",
+    "note": "To make bread brown and crisp with dry heat."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "roost",
+    "note": "A place where birds rest or sleep. One letter is different, and the meaning has nothing to do with cooking."
+   }
+  ],
+  "members": [
+   {
+    "word": "roast",
+    "pos": "verb",
+    "role": "base",
+    "def": "To cook meat or vegetables with dry heat in an oven or over a fire, without water.",
+    "bn": "ঝলসানো; ওভেনে বা আগুনের তাপে রান্না করা",
+    "ipa": "/roʊst/",
+    "say": "ROHST",
+    "ex": {
+     "everyday": "Roast the potatoes for forty minutes, until they are brown and crisp.",
+     "professional": "The kitchen roasts all its meat in the morning and cuts it to order.",
+     "speaking": "On special days my family roasts a whole chicken, and everyone waits for it beside the oven.",
+     "writing": "Vegetables that are roasted with a little oil keep much of their flavor and need very little salt."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "roast a chicken",
+     "roast the vegetables",
+     "roast in the oven",
+     "roast slowly",
+     "roast coffee beans",
+     "roast nuts"
+    ],
+    "grammar": "Usually with an object: roast something. Also without an object: \"The meat is roasting.\" Coffee beans and nuts are also roasted, which means heated until they are dry and brown. Informal: \"I'm roasting\" means \"I am very hot\".",
+    "mistakes": "Bread and cakes are baked, not roasted. Meat, potatoes and other vegetables are roasted. \"She roasted a cake\" is wrong; say \"She baked a cake.\"",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "ROAST and TOAST rhyme, and both use dry heat that turns food brown.",
+    "formation": "Base word. It came into English from Old French rostir, which itself came from an older Germanic word.",
+    "affixes": [],
+    "forms": [
+     "roasts",
+     "roasted",
+     "roasting"
+    ]
+   },
+   {
+    "word": "roast",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A large piece of meat that has been cooked in an oven, or a meal with this meat.",
+    "bn": "ঝলসানো মাংস; রোস্ট",
+    "ipa": "/roʊst/",
+    "say": "ROHST",
+    "ex": {
+     "everyday": "We had a roast with potatoes and carrots on Sunday.",
+     "professional": "The chef takes the roast out of the oven and lets it rest before cutting it.",
+     "speaking": "My favorite meal is my grandmother's roast, which she makes with a whole chicken for every family gathering.",
+     "writing": "In some cultures the family roast is a weekly tradition that brings several generations to the same table."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a Sunday roast",
+     "a beef roast",
+     "a pot roast",
+     "cook a roast",
+     "carve the roast"
+    ],
+    "grammar": "Countable noun: a roast, two roasts. In British English \"a Sunday roast\" is a traditional meal of roast meat, potatoes and vegetables.",
+    "mistakes": "Do not say \"a roast of chicken\". Say \"a roast chicken\" (adjective + noun) or just \"a roast\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "First you roast (verb) the meat; an hour later the roast (noun) is on the table.",
+    "formation": "roast (verb) → roast (noun), with no change of form: the thing that has been roasted.",
+    "affixes": [],
+    "forms": [
+     "roasts"
+    ]
+   },
+   {
+    "word": "roast",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Cooked in an oven or over a fire.",
+    "bn": "ঝলসানো; রোস্ট করা",
+    "ipa": "/roʊst/",
+    "say": "ROHST",
+    "ex": {
+     "everyday": "We ordered roast chicken with salad.",
+     "professional": "Today's lunch menu offers roast lamb or grilled fish.",
+     "speaking": "I really like roast potatoes, especially when they are crisp on the outside.",
+     "writing": "A meal of roast vegetables and rice costs little and can feed a large family."
+    },
+    "syn": [
+     "roasted"
+    ],
+    "ant": [],
+    "col": [
+     "roast chicken",
+     "roast beef",
+     "roast lamb",
+     "roast potatoes",
+     "roast vegetables",
+     "a roast dinner"
+    ],
+    "grammar": "Adjective, only before a noun: roast chicken, roast potatoes. \"Roasted\" is also used before a noun, especially for vegetables, nuts and coffee: roasted peanuts, roasted peppers. For traditional meat dishes \"roast\" is more usual: roast beef.",
+    "mistakes": "Do not use it after \"be\". Say \"The chicken is roasted\", not \"The chicken is roast\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "On a menu the short form wins: ROAST chicken, ROAST beef, ROAST potatoes.",
+    "formation": "roast (verb) → roast (adjective), with no change of form. It is an old short form of \"roasted\" that has stayed in the names of dishes.",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ }
+]

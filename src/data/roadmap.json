@@ -1,0 +1,79 @@
+{
+  "note": "The roadmap is Lexivane's own study plan. Its practice material is original and is not official IELTS examination content. Finishing it does not guarantee any score.",
+  "stages": [
+    {
+      "id": "foundation", "title": "Foundation", "weight": 0.15,
+      "summary": "Find your starting point and make the most common word families automatic.",
+      "milestones": [
+        { "id": "placement", "title": "Find your starting level", "text": "Take the 24-question placement test, or confirm the level you chose.", "link": "assessment", "measure": { "type": "assessment" } },
+        { "id": "first-families", "title": "Learn your first word families", "text": "Work through the first lessons of your pathway: common verbs, adjectives and everyday expressions.", "link": "today", "measure": { "type": "families", "share": 0.1, "min": 5 } },
+        { "id": "review-habit", "title": "Build the review habit", "text": "Answer reviews on at least five different days. Reviews at the right moment are what move words into long-term memory.", "link": "review", "measure": { "type": "days", "n": 5 } },
+        { "id": "sound-and-spelling", "title": "Connect sound and spelling", "text": "Hear a word and type it, and pick the correct spelling from its meaning.", "skill": "listening", "link": "tests", "measure": { "type": "practice", "modes": ["listening", "spelling"], "n": 30, "accuracy": 0.7 } },
+        { "id": "recall-basics", "title": "Recall, not only recognise", "text": "Bring your first words to the Recalled stage by answering from memory.", "link": "review", "measure": { "type": "stage", "stage": 3, "share": 0.05, "min": 10 } }
+      ]
+    },
+    {
+      "id": "expansion", "title": "Vocabulary expansion", "weight": 0.25,
+      "summary": "Grow the number of families you know and learn how English builds new words.",
+      "milestones": [
+        { "id": "families-30", "title": "Reach 30% of your pathway", "text": "Keep learning new families every day until you have started three in ten.", "link": "today", "measure": { "type": "families", "share": 0.3 } },
+        { "id": "affixes", "title": "Prefixes and suffixes", "text": "Use Word parts to see how un-, re-, -tion, -able and other parts change a word.", "link": "builder", "measure": { "type": "practice", "modes": ["completion", "recall", "grammar"], "n": 30, "accuracy": 0.7 } },
+        { "id": "transform", "title": "Word transformation", "text": "Change a base word so it fits a sentence: decide, decision, decisive, decisively.", "link": "tests", "measure": { "type": "practice", "modes": ["transform"], "n": 40, "accuracy": 0.7 } },
+        { "id": "collocations", "title": "Words that go together", "text": "Practise natural partnerships such as make progress and heavy traffic.", "link": "tests", "measure": { "type": "practice", "modes": ["collocation"], "n": 30, "accuracy": 0.7 } },
+        { "id": "synonyms", "title": "Synonyms and antonyms", "text": "Compare words with close meanings and learn where they differ.", "link": "tests", "measure": { "type": "practice", "modes": ["synonym"], "n": 30, "accuracy": 0.7 } },
+        { "id": "context", "title": "Words in context", "text": "Choose the sentence a word belongs in, and complete sentences with the right word.", "link": "tests", "measure": { "type": "practice", "modes": ["context", "fill"], "n": 40, "accuracy": 0.75 } }
+      ]
+    },
+    {
+      "id": "core", "title": "IELTS core preparation", "weight": 0.2,
+      "summary": "Cover the topics that come up most often and learn to say one idea in several ways.",
+      "milestones": [
+        { "id": "topics", "title": "Topic vocabulary", "text": "Start word families in at least six exam topics, such as education, environment and health.", "link": "pathways-topics", "measure": { "type": "topics", "n": 6 } },
+        { "id": "families-60", "title": "Reach 60% of your pathway", "text": "Six in ten of your planned families started.", "link": "today", "measure": { "type": "families", "share": 0.6 } },
+        { "id": "paraphrase", "title": "Paraphrasing", "text": "Rewrite basic sentences with more precise words and compare your version with a model.", "skill": "writing", "link": "sentences-upgrade", "measure": { "type": "practice", "modes": ["improve"], "n": 24 } },
+        { "id": "confused", "title": "Common language errors", "text": "Sort out pairs that learners often mix up, such as affect and effect.", "link": "tests", "measure": { "type": "practice", "modes": ["confused"], "n": 30, "accuracy": 0.75 } },
+        { "id": "reading-first", "title": "Reading vocabulary", "text": "Finish three reading passages and answer their questions.", "skill": "reading", "link": "reading", "measure": { "type": "reading", "n": 3 } }
+      ]
+    },
+    {
+      "id": "skills", "title": "Skill development", "weight": 0.2,
+      "summary": "Use your vocabulary in each of the four skills.",
+      "milestones": [
+        { "id": "listening", "title": "Listening: recognise and spell", "text": "Type words, numbers, dates and times that you hear.", "skill": "listening", "link": "tests", "measure": { "type": "practice", "modes": ["listening", "numbers"], "n": 60, "accuracy": 0.8 } },
+        { "id": "reading", "title": "Reading: meaning from context", "text": "Finish six passages at your pathway's level, including the vocabulary and inference questions.", "skill": "reading", "link": "reading", "measure": { "type": "reading", "n": 6, "pathway": true } },
+        { "id": "writing-language", "title": "Writing: the language of the tasks", "text": "Study the language sets for your module: describing data or writing letters for Task 1, and opinion, comparison, cause and effect and linking for Task 2.", "skill": "writing", "link": "language", "measure": { "type": "language", "skill": "writing", "n": 4 } },
+        { "id": "writing-tasks", "title": "Writing: plan and draft", "text": "Write at least two practice answers and compare them with the model language. Lexivane does not grade writing.", "skill": "writing", "link": "pathways-topics", "measure": { "type": "drafts", "n": 2 } },
+        { "id": "speaking-language", "title": "Speaking: natural expressions", "text": "Learn phrases for giving opinions, gaining time and extending an answer.", "skill": "speaking", "link": "language", "measure": { "type": "language", "skill": "speaking", "n": 2 } },
+        { "id": "speaking-practice", "title": "Speaking: say it aloud", "text": "Practise pronunciation, repeat model sentences and answer Part 1, 2 and 3 style prompts aloud.", "skill": "speaking", "link": "speaking", "measure": { "type": "practice", "modes": ["pronounce", "shadow", "useit"], "n": 30 } }
+      ]
+    },
+    {
+      "id": "application", "title": "Advanced application", "weight": 0.12,
+      "summary": "Produce the words yourself, in harder contexts and in the right register.",
+      "milestones": [
+        { "id": "families-85", "title": "Reach 85% of your pathway", "text": "Nearly all of your planned families started.", "link": "today", "measure": { "type": "families", "share": 0.85 } },
+        { "id": "produce", "title": "Produce from memory", "text": "Type the word from its meaning, and write every form of a family you remember.", "link": "tests", "measure": { "type": "practice", "modes": ["reverse", "recall"], "n": 60, "accuracy": 0.7 } },
+        { "id": "applied", "title": "Move words to Applied", "text": "Bring four in ten of your studied words to the Applied stage through exercises where you type or build the answer yourself.", "link": "review", "measure": { "type": "stage", "stage": 4, "share": 0.4, "of": "studied", "min": 40 } },
+        { "id": "hard-reading", "title": "Harder reading", "text": "Finish the most advanced passages available for your pathway.", "skill": "reading", "link": "reading", "measure": { "type": "reading", "n": 3, "hardest": true } },
+        { "id": "build-sentences", "title": "Sentence construction", "text": "Rebuild model sentences word by word and write your own with target words.", "skill": "writing", "link": "sentences", "measure": { "type": "practice", "modes": ["order", "useit"], "n": 30 } }
+      ]
+    },
+    {
+      "id": "exam", "title": "Examination preparation", "weight": 0.08,
+      "summary": "Practise under time pressure, close the gaps and get ready for the day.",
+      "milestones": [
+        { "id": "timed", "title": "Timed practice", "text": "Complete three timed mixed tests.", "link": "tests", "measure": { "type": "practice", "modes": ["timed"], "n": 3, "unit": "tests" } },
+        { "id": "weak-words", "title": "Clear your weak words", "text": "Review the words marked as needing attention until fewer than ten remain.", "link": "review", "measure": { "type": "attention", "max": 10 } },
+        { "id": "accuracy", "title": "Steady recall", "text": "Keep recall accuracy at 80% or more over a week with at least 100 answers.", "link": "analytics", "measure": { "type": "accuracy", "days": 7, "answers": 100, "accuracy": 0.8 } },
+        { "id": "checklist", "title": "Readiness checklist", "text": "Tick each item when it is true for you.", "link": "roadmap-exam", "measure": { "type": "checks", "items": [
+          { "id": "format", "text": "I know the format and timing of each part of my test module." },
+          { "id": "official", "text": "I have done at least one complete practice test from an official source under timed conditions." },
+          { "id": "task1", "text": "I can plan a Task 1 answer in three minutes." },
+          { "id": "task2", "text": "I can plan a Task 2 answer in five minutes." },
+          { "id": "speaking", "text": "I have spoken for two minutes on a cue-card topic without stopping." },
+          { "id": "logistics", "text": "I know where the test centre is and what identification I must bring." }
+        ] } }
+      ]
+    }
+  ]
+}

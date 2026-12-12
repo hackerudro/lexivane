@@ -1,0 +1,268 @@
+[
+  {
+    "id": "reverse",
+    "base": "reverse",
+    "lists": ["awl", "oxford3000", "ielts", "science"],
+    "topics": ["environment", "government", "healthcare", "transportation"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Reverse (verb) is the action of changing something to its opposite, or moving backward. The reverse (noun) is the opposite of what was just mentioned, or the back side. A reversal is a complete change to the opposite. Reversible describes something that can be changed back. Irreversible is the negative: impossible to change back.",
+    "root": { "form": "re- + vertere", "origin": "Latin", "meaning": "to turn back" },
+    "usage": {
+      "basic": "The new government changed the decision back to what it was before.",
+      "improved": "The new government reversed the decision.",
+      "target": "reversed",
+      "why": "\"Reverse\" means to change a decision, process or trend so that it goes the opposite way. One verb replaces \"changed back to what it was before\".",
+      "avoid": "Do not use \"reverse\" for going back to a place. \"I reversed home after work\" is wrong; say \"I went back home\". For a person, \"reverse\" only works for driving a car backward."
+    },
+    "related": [
+      { "word": "undo", "note": "To cancel the effect of an action (undo the damage, undo a mistake). More informal than reverse." },
+      { "word": "overturn", "note": "To officially cancel a legal decision. A higher court overturns a ruling." },
+      { "word": "opposite", "note": "Completely different. \"The opposite\" and \"the reverse\" are often used in the same way." }
+    ],
+    "lookalikes": [
+      { "word": "reserve", "note": "To book something or keep it for later (reserve a table). The letters s and v change places, so check your spelling." },
+      { "word": "revise", "note": "To change something to improve it, or (British) to study again before an exam." },
+      { "word": "inverse", "note": "A mathematics and formal word for a relationship in which one thing goes up as the other goes down." }
+    ],
+    "members": [
+      {
+        "word": "reverse",
+        "pos": "verb",
+        "role": "base",
+        "def": "To change something so that it becomes the opposite of what it was; also to move or drive backward.",
+        "bn": "উল্টে দেওয়া, আগের অবস্থায় ফিরিয়ে নেওয়া; (গাড়ি) পিছনে চালানো",
+        "ipa": "/rɪˈvɜːrs/",
+        "say": "rih-VURS",
+        "ex": {
+          "everyday": "He reversed the car slowly out of the narrow garage.",
+          "professional": "The company reversed its decision to close the branch after customers complained.",
+          "speaking": "I think it will take many years to reverse the damage done to the rivers in my country.",
+          "writing": "Urgent action is needed to reverse the decline in biodiversity."
+        },
+        "syn": ["undo", "overturn", "turn around"],
+        "ant": ["continue", "maintain", "uphold"],
+        "col": ["reverse a decision", "reverse the trend", "reverse the decline", "reverse the damage", "reverse the order", "reverse the effects of", "reverse a policy"],
+        "grammar": "Transitive: reverse + noun (reverse a trend). For driving, it can be intransitive or transitive: She reversed (the car) into the space; in American English \"back up\" is more common for cars.",
+        "mistakes": "Do not confuse with \"reserve\" (to book). \"I reversed a table\" is wrong for \"I reserved a table\". Also \"reverse back\" is unnecessary; say only \"reverse\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "The R on a car's gear stick means Reverse: the car goes the opposite way. Reverse a trend = put the trend into R.",
+        "formation": "Latin re- (back) + vertere (to turn) → reversus (turned back) → reverse.",
+        "affixes": ["re-"],
+        "forms": ["reverses", "reversed", "reversing"]
+      },
+      {
+        "word": "reverse",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The opposite of what has just been mentioned; also the back side of something, or the car gear for going backward.",
+        "bn": "বিপরীত, উল্টোটা; উল্টো পিঠ",
+        "ipa": "/rɪˈvɜːrs/",
+        "say": "rih-VURS",
+        "ex": {
+          "everyday": "Put the car in reverse and move back a little.",
+          "professional": "We expected costs to fall, but the reverse happened.",
+          "speaking": "People think I am very confident, but actually the reverse is true.",
+          "writing": "Lower taxes do not always increase investment; in some cases, the reverse is true."
+        },
+        "syn": ["opposite", "contrary", "back"],
+        "ant": ["front"],
+        "col": ["the reverse is true", "quite the reverse", "in reverse", "go into reverse", "the reverse of", "on the reverse"],
+        "grammar": "Noun, usually \"the reverse\". Patterns: the reverse OF something; in reverse = in the opposite order or direction. The word is also used as an adjective before a noun: in reverse order, the reverse side, the reverse effect.",
+        "mistakes": "Say \"the reverse is true\", not \"the reverse is truth\". \"Quite the reverse\" is a complete short answer meaning \"No, the opposite\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Learn two ready phrases: \"the reverse is true\" (for essays) and \"in reverse order\" (for lists and steps).",
+        "formation": "From Latin reversus (turned back). The same form works as verb, noun and adjective.",
+        "affixes": ["re-"],
+        "forms": []
+      },
+      {
+        "word": "reversal",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A complete change of a decision, situation or trend to its opposite.",
+        "bn": "সম্পূর্ণ উল্টো পরিবর্তন, পাল্টে যাওয়া",
+        "ipa": "/rɪˈvɜːrsəl/",
+        "say": "rih-VUR-sul",
+        "ex": {
+          "everyday": "In a strange reversal, my little brother now gives me advice about money.",
+          "professional": "The announcement marked a complete reversal of the company's earlier policy.",
+          "speaking": "There has been a kind of role reversal in my family, because now I look after my parents.",
+          "writing": "The sudden reversal of the government's position on fuel taxes confused many voters."
+        },
+        "syn": ["turnaround", "U-turn", "change"],
+        "ant": ["continuation"],
+        "col": ["a complete reversal", "role reversal", "a reversal of policy", "a dramatic reversal", "a reversal of fortune", "a sudden reversal"],
+        "grammar": "Countable or uncountable noun. Pattern: a reversal OF something (a reversal of the trend). \"Role reversal\" = two people exchange their usual roles.",
+        "mistakes": "Do not say \"the reverse of the decision\" for the act of changing it; say \"the reversal of the decision\". \"The reverse\" is the opposite thing; \"a reversal\" is the change.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "-al makes a noun of action: arrive → arrival, refuse → refusal, reverse → reversal.",
+        "formation": "reverse (verb) + -al → reversal (noun). The e is dropped.",
+        "affixes": ["re-", "-al"],
+        "forms": ["reversals"]
+      },
+      {
+        "word": "reversible",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Able to be changed back to the earlier state; also, of clothes, able to be worn with either side out.",
+        "bn": "আগের অবস্থায় ফেরানো যায় এমন; দুই পিঠেই ব্যবহারযোগ্য",
+        "ipa": "/rɪˈvɜːrsəbəl/",
+        "say": "rih-VUR-suh-bul",
+        "ex": {
+          "everyday": "I bought a reversible jacket that is black on one side and red on the other.",
+          "professional": "Fortunately, the change to the settings is fully reversible.",
+          "speaking": "My doctor told me that the condition is reversible if I change my diet and exercise.",
+          "writing": "Some effects of deforestation are reversible, provided that replanting begins quickly."
+        },
+        "syn": ["changeable", "two-sided"],
+        "ant": ["irreversible", "permanent"],
+        "col": ["a reversible jacket", "fully reversible", "easily reversible", "a reversible process", "reversible damage", "not reversible"],
+        "grammar": "Adjective. Before a noun (a reversible process) or after be (The damage is reversible). Often with fully, easily or partly.",
+        "mistakes": "Spelling: the ending is -ible, not -able: reversible, not \"reversable\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "A reversible jacket can be turned inside out and back again; a reversible change can also be turned back.",
+        "formation": "reverse (verb) + -ible (can be done) → reversible. The e is dropped.",
+        "affixes": ["re-", "-ible"],
+        "forms": []
+      },
+      {
+        "word": "irreversible",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Impossible to change back to the earlier state.",
+        "bn": "অপরিবর্তনীয়; যা আর আগের অবস্থায় ফেরানো যায় না",
+        "ipa": "/ˌɪrɪˈvɜːrsəbəl/",
+        "say": "ir-ih-VUR-suh-bul",
+        "ex": {
+          "everyday": "Think carefully before you get a tattoo, because it is almost irreversible.",
+          "professional": "Deleting the account is irreversible, so please confirm before you continue.",
+          "speaking": "I believe some of the damage we have done to the oceans is already irreversible.",
+          "writing": "Without immediate action, climate change may cause irreversible damage to the planet."
+        },
+        "syn": ["permanent", "irreparable", "final"],
+        "ant": ["reversible", "temporary"],
+        "col": ["irreversible damage", "irreversible change", "an irreversible decision", "irreversible harm", "an irreversible process", "irreversible decline"],
+        "grammar": "Adjective. Before a noun (irreversible damage) or after be / become. It is already absolute, so avoid \"very irreversible\"; say \"completely irreversible\" or \"almost irreversible\".",
+        "mistakes": "The prefix is ir- with double r, and the ending is -ible: irreversible. Not \"unreversible\", \"inreversible\" or \"irreversable\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "\"Irreversible damage\" is the key phrase for environment essays: the damage cannot be turned back.",
+        "formation": "ir- (not) + reversible → irreversible. The prefix in- becomes ir- before r.",
+        "affixes": ["ir-", "re-", "-ible"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "resolve",
+    "base": "resolve",
+    "lists": ["awl", "oxford3000", "ielts", "business", "leadership"],
+    "topics": ["government", "society", "employment"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Resolve is the action of ending a problem, conflict or doubt, or of deciding firmly to do something. Resolution is the noun: the ending of a problem, a firm decision, or a formal decision made by a vote. Unresolved is the negative adjective: not yet settled or answered.",
+    "root": { "form": "re- + solvere", "origin": "Latin", "meaning": "to loosen, to untie" },
+    "usage": {
+      "basic": "The two companies ended their disagreement without going to court.",
+      "improved": "The two companies resolved their dispute without going to court.",
+      "target": "resolved",
+      "why": "\"Resolve\" means to end a disagreement or difficulty in a way that both sides accept. \"Resolve a dispute / a conflict / an issue\" are standard professional phrases.",
+      "avoid": "Do not use \"resolve\" for a puzzle, a crime or a mathematics question. \"I resolved the equation\" is wrong; say \"I solved the equation\". Resolve is for conflicts, disputes, issues, complaints and doubts."
+    },
+    "related": [
+      { "word": "solve", "note": "To find the answer to a problem, puzzle or crime. Solve = find the answer; resolve = bring a conflict or difficulty to an end. (Solve and solution are a separate family in this app.)" },
+      { "word": "settle", "note": "To end an argument or a legal case by agreement. Very close to resolve, and a little less formal." },
+      { "word": "determination", "note": "The quality of continuing to try. The noun \"resolve\" (strong determination) has a similar meaning: \"The setback strengthened her resolve\"." }
+    ],
+    "lookalikes": [
+      { "word": "revolve", "note": "To turn in a circle around something (The Earth revolves around the Sun)." },
+      { "word": "dissolve", "note": "To mix into a liquid and disappear, or to officially end an organization." },
+      { "word": "resolute", "note": "Very determined. It comes from the same Latin root but is a separate, formal adjective." }
+    ],
+    "members": [
+      {
+        "word": "resolve",
+        "pos": "verb",
+        "role": "base",
+        "def": "To find a way to end a problem, disagreement or doubt; also to make a firm decision to do something.",
+        "bn": "মীমাংসা করা, নিষ্পত্তি করা; দৃঢ় সংকল্প করা",
+        "ipa": "/rɪˈzɑːlv/",
+        "say": "rih-ZAHLV",
+        "ex": {
+          "everyday": "My sister and I resolved our argument over a cup of tea.",
+          "professional": "Our support team resolves most customer complaints within 24 hours.",
+          "speaking": "After failing the test, I resolved to study for at least two hours every day.",
+          "writing": "International conflicts should be resolved through negotiation rather than military force."
+        },
+        "syn": ["settle", "sort out", "decide"],
+        "ant": ["worsen", "prolong"],
+        "col": ["resolve a dispute", "resolve a conflict", "resolve an issue", "resolve the problem", "resolve differences", "resolve a complaint", "resolve to do something"],
+        "grammar": "Transitive verb: resolve + noun (resolve the issue). For a firm decision: resolve TO + verb, or resolve THAT + clause (She resolved to try again). \"Resolve\" is also an uncountable noun meaning strong determination (It strengthened my resolve).",
+        "mistakes": "Do not use it for mathematics or puzzles: \"solve a puzzle\", not \"resolve a puzzle\". The s sounds like z: rih-ZAHLV. No preposition before the object: \"resolve the issue\", not \"resolve with the issue\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "A conflict is like a tight knot. To reSOLVE it is to loosen the knot until both sides are free.",
+        "formation": "Latin re- (back, completely) + solvere (to loosen) → resolve.",
+        "affixes": ["re-"],
+        "forms": ["resolves", "resolved", "resolving"]
+      },
+      {
+        "word": "resolution",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of ending a problem or disagreement; a firm decision to do something; also a formal decision made by a vote.",
+        "bn": "মীমাংসা, নিষ্পত্তি; সংকল্প; (ভোটে গৃহীত) প্রস্তাব",
+        "ipa": "/ˌrezəˈluːʃən/",
+        "say": "rez-uh-LOO-shun",
+        "ex": {
+          "everyday": "My New Year's resolution is to walk to work instead of taking the bus.",
+          "professional": "We are hoping for a quick resolution of the dispute with the supplier.",
+          "speaking": "I made a resolution to read one book a month, and so far I have kept it.",
+          "writing": "The peaceful resolution of conflicts depends on strong international institutions."
+        },
+        "syn": ["settlement", "decision", "solution"],
+        "ant": ["conflict", "indecision"],
+        "col": ["conflict resolution", "a New Year's resolution", "a peaceful resolution", "pass a resolution", "the resolution of a dispute", "make a resolution", "high resolution"],
+        "grammar": "Uncountable for the ending of a problem (the resolution OF a conflict; conflict resolution). Countable for a personal decision (make / keep / break a resolution) and for a formal vote (pass a UN resolution). On screens, resolution = how sharp the image is.",
+        "mistakes": "Say \"make a resolution\", not \"do a resolution\" or \"take a resolution\". Pronunciation changes: rih-ZAHLV but rez-uh-LOO-shun, with the stress on LOO.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Every January people make New Year's resolutions: firm decisions to change something.",
+        "formation": "resolve (verb) → resolut- + -ion → resolution (noun). The v changes to u.",
+        "affixes": ["re-", "-ion"],
+        "forms": ["resolutions"]
+      },
+      {
+        "word": "unresolved",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not yet settled, answered or ended.",
+        "bn": "অমীমাংসিত",
+        "ipa": "/ˌʌnrɪˈzɑːlvd/",
+        "say": "un-rih-ZAHLVD",
+        "ex": {
+          "everyday": "We went to bed with the argument still unresolved.",
+          "professional": "Three issues from the last meeting remain unresolved.",
+          "speaking": "I do not like leaving problems unresolved, so I try to talk about them immediately.",
+          "writing": "The question of who should pay for elderly care remains unresolved in many countries."
+        },
+        "syn": ["unsettled", "open", "outstanding"],
+        "ant": ["resolved", "settled"],
+        "col": ["remain unresolved", "an unresolved issue", "an unresolved conflict", "unresolved questions", "leave something unresolved", "still unresolved"],
+        "grammar": "Adjective. Before a noun (unresolved issues) or, very often, after remain / be / leave: The matter remains unresolved.",
+        "mistakes": "Do not confuse with \"unsolved\". A crime, mystery or puzzle is unsolved; a conflict, issue or question is unresolved.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "\"Remains unresolved\" is a strong, formal way to end a sentence about a problem nobody has fixed yet.",
+        "formation": "un- (not) + resolved (past participle of resolve) → unresolved.",
+        "affixes": ["un-", "re-", "-ed"],
+        "forms": []
+      }
+    ]
+  }
+]

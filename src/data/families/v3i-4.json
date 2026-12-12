@@ -1,0 +1,1126 @@
+[
+ {
+  "id": "door",
+  "base": "door",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [],
+  "level": "A2",
+  "priority": 1,
+  "relation": "A door is the flat piece of wood, glass or metal that you open and close to go into a room or a building. A doorway is the open space where a door is. A doorstep is the step outside the door of a house. A doorbell is the bell that visitors press at the door. Indoor describes things that are or happen inside a building, and outdoor describes things that are or happen outside, in the open air.",
+  "root": {
+   "form": "duru",
+   "origin": "Old English",
+   "meaning": "door, gate"
+  },
+  "usage": {
+   "basic": "The hotel has a swimming pool inside the building.",
+   "improved": "The hotel has an indoor swimming pool.",
+   "target": "indoor",
+   "why": "One adjective before the noun replaces the phrase \"inside the building\". It is the normal way to describe sports, pools and markets that are under a roof.",
+   "avoid": "Do not use \"indoor\" or \"outdoor\" after a verb. \"The children are playing outdoor\" is wrong; the adverb has an s: \"playing outdoors\", or simply \"playing outside\"."
+  },
+  "related": [
+   {
+    "word": "gate",
+    "note": "A kind of door in a fence or an outside wall, not in a building."
+   },
+   {
+    "word": "entrance",
+    "note": "The place where you go into a building. A large building may have several entrances, each with its own doors."
+   },
+   {
+    "word": "exit",
+    "note": "The way out of a building or a vehicle."
+   }
+  ],
+  "members": [
+   {
+    "word": "door",
+    "pos": "noun",
+    "role": "base",
+    "def": "A flat piece of wood, glass or metal that you open and close to go into or out of a room, a building or a vehicle.",
+    "bn": "দরজা",
+    "ipa": "/dɔr/",
+    "say": "DOR",
+    "ex": {
+     "everyday": "Please close the door quietly, because the baby is asleep.",
+     "professional": "Visitors must sign in at the front door before they enter the factory.",
+     "speaking": "My neighbors are friendly, and someone is always knocking on my door with food.",
+     "writing": "A good education opens doors to better jobs and a more secure future."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "open the door",
+     "close the door",
+     "lock the door",
+     "knock on the door",
+     "answer the door",
+     "the front door",
+     "next door"
+    ],
+    "grammar": "Countable noun: a door, doors. Someone \"at the door\" is waiting outside it. \"Answer the door\" means to open it for a visitor. \"Next door\" means in the next house or room: the family next door. To \"open doors\" for someone means to give them new chances.",
+    "mistakes": "Say \"knock on the door\" or \"knock at the door\", not \"knock the door\". And a visitor is \"at the door\", not \"in the door\": \"There is someone at the door\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "The word door has two round letters o in the middle, like two round handles, one on each side of the door.",
+    "formation": "A basic English word, from Old English duru. It is not built from smaller parts.",
+    "affixes": [],
+    "forms": [
+     "doors"
+    ]
+   },
+   {
+    "word": "doorway",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The open space in a wall where a door is, through which you go in and out.",
+    "bn": "দরজার মুখ; প্রবেশপথ",
+    "ipa": "/ˈdɔrweɪ/",
+    "say": "DOR-way",
+    "ex": {
+     "everyday": "She stood in the doorway and waved until the car had gone.",
+     "professional": "Please do not leave boxes in the doorway, because it must be kept clear in case of fire.",
+     "speaking": "When it suddenly started raining, I waited in a shop doorway until it stopped.",
+     "writing": "In many large cities, homeless people can be seen sleeping in shop doorways at night."
+    },
+    "syn": [
+     "entrance",
+     "entry"
+    ],
+    "ant": [],
+    "col": [
+     "stand in the doorway",
+     "appear in the doorway",
+     "block the doorway",
+     "through the doorway",
+     "a narrow doorway",
+     "a shop doorway"
+    ],
+    "grammar": "Countable noun: a doorway, doorways. Use \"in\" for position and \"through\" for movement: stand in the doorway; walk through the doorway.",
+    "mistakes": "A doorway is the space, not the door itself. You open and close a door, but you stand in a doorway. Use \"in\" for a person inside the frame: \"He stood in the doorway\", not \"on the doorway\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "door + way: the way through the wall, where the door is.",
+    "formation": "door (noun) + way (noun) → doorway (noun).",
+    "affixes": [],
+    "forms": [
+     "doorways"
+    ]
+   },
+   {
+    "word": "doorstep",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The step just outside the door of a house or a building.",
+    "bn": "দোরগোড়া; দরজার সামনের ধাপ",
+    "ipa": "/ˈdɔrstɛp/",
+    "say": "DOR-step",
+    "ex": {
+     "everyday": "The delivery man left the parcel on the doorstep.",
+     "professional": "The company delivers fresh vegetables to the customer's doorstep within a day.",
+     "speaking": "I am lucky because there is a good park right on my doorstep.",
+     "writing": "Basic health services should be available on people's doorsteps, not only in distant city hospitals."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "on the doorstep",
+     "on your doorstep",
+     "right on our doorstep",
+     "leave it on the doorstep",
+     "deliver to your doorstep",
+     "the front doorstep"
+    ],
+    "grammar": "Countable noun: a doorstep, doorsteps. For position the usual preposition is \"on\": on the doorstep. For deliveries, \"to your doorstep\" is common. \"On your doorstep\" also means very near the place where you live: There is a beach on our doorstep.",
+    "mistakes": "For a thing or a person that is there, say \"on the doorstep\": \"The cat was sitting on the doorstep\", not \"in the doorstep\". Write it as one word, not \"door step\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "door + step: the step at the door. Something on your doorstep is as near to your home as it can be.",
+    "formation": "door (noun) + step (noun) → doorstep (noun).",
+    "affixes": [],
+    "forms": [
+     "doorsteps"
+    ]
+   },
+   {
+    "word": "doorbell",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A bell or a button at the door of a house that visitors press to make a sound inside.",
+    "bn": "দরজার ঘণ্টি; কলিং বেল",
+    "ipa": "/ˈdɔrbɛl/",
+    "say": "DOR-bel",
+    "ex": {
+     "everyday": "The doorbell rang just as we sat down to eat.",
+     "professional": "The electrician fitted a new doorbell with a small camera beside the front door.",
+     "speaking": "Our doorbell is so loud that it makes me jump every time someone presses it.",
+     "writing": "Doorbells with cameras may make homes safer, but they also raise questions about the privacy of neighbors."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "ring the doorbell",
+     "press the doorbell",
+     "the doorbell rang",
+     "hear the doorbell",
+     "a video doorbell"
+    ],
+    "grammar": "Countable noun: a doorbell, doorbells. The visitor rings or presses the doorbell; then \"the doorbell rings\". The person inside \"answers the door\".",
+    "mistakes": "In South Asia this is often called a \"calling bell\". Many English speakers in other countries do not know that name, so say \"doorbell\". The verb is \"ring\" (rang, rung) or \"press\": \"Someone rang the doorbell\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "door + bell: the bell at the door. A visitor rings it, and you answer the door.",
+    "formation": "door (noun) + bell (noun) → doorbell (noun).",
+    "affixes": [],
+    "forms": [
+     "doorbells"
+    ]
+   },
+   {
+    "word": "indoor",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Happening, used or placed inside a building, not in the open air.",
+    "bn": "ঘরের ভেতরের; ভবনের ভেতরে হয় এমন",
+    "ipa": "/ˈɪndɔr/",
+    "say": "IN-dor",
+    "ex": {
+     "everyday": "We bought some indoor plants to make the living room look greener.",
+     "professional": "The gym offers indoor cycling classes early in the morning.",
+     "speaking": "I prefer indoor activities such as chess and table tennis, especially during the rainy season.",
+     "writing": "Cities need more indoor sports halls so that people can exercise in every season."
+    },
+    "syn": [
+     "inside",
+     "interior"
+    ],
+    "ant": [
+     "outdoor"
+    ],
+    "col": [
+     "indoor plants",
+     "indoor games",
+     "indoor sports",
+     "an indoor pool",
+     "an indoor market",
+     "indoor air"
+    ],
+    "grammar": "Adjective, used only before a noun: an indoor pool, indoor games. The adverb is indoors, with an s, and it comes after a verb: \"We stayed indoors all day\". So: an indoor game (adjective + noun), but play indoors (verb + adverb).",
+    "mistakes": "Do not use indoor after a verb. Say \"The children played indoors\", not \"The children played indoor\". And do not use indoors before a noun: \"an indoor stadium\", not \"an indoors stadium\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "in + door: inside the doors of a building. No s before a noun (indoor games); add the s when the word stands after a verb (stay indoors).",
+    "formation": "in (preposition) + door (noun) → indoor (adjective): inside the doors of a building.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "outdoor",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Happening, used or placed outside, in the open air, not in a building.",
+    "bn": "ঘরের বাইরের; খোলা জায়গার",
+    "ipa": "/ˈaʊtdɔr/",
+    "say": "OWT-dor",
+    "ex": {
+     "everyday": "The café has a few outdoor tables under a big tree.",
+     "professional": "The school holds outdoor lessons in the garden when the weather is good.",
+     "speaking": "My favorite outdoor activity is cycling along the river early in the morning.",
+     "writing": "Children who have few chances for outdoor play may become less active and less confident."
+    },
+    "syn": [
+     "outside",
+     "open-air"
+    ],
+    "ant": [
+     "indoor"
+    ],
+    "col": [
+     "outdoor activities",
+     "outdoor play",
+     "outdoor sports",
+     "an outdoor market",
+     "an outdoor pool",
+     "outdoor furniture"
+    ],
+    "grammar": "Adjective, used only before a noun: outdoor activities, an outdoor concert. The adverb is outdoors, with an s, and it comes after a verb: \"We ate outdoors\". As a noun, \"the outdoors\" means the countryside and the open air: She loves the outdoors.",
+    "mistakes": "Do not use outdoor after a verb. Say \"We like eating outdoors\" or \"eating outside\", not \"eating outdoor\". Before a noun, drop the s: \"outdoor games\", not \"outdoors games\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "out + door: out of the doors, under the open sky. Outdoor + noun; verb + outdoors.",
+    "formation": "out (adverb) + door (noun) → outdoor (adjective): outside the doors of a building.",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "air",
+  "base": "air",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "transportation",
+   "environment"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Air is the mixture of gases around us that we breathe, and also the space above the ground where planes fly. Airy describes a room or building with a lot of space and fresh air. The other members are compounds about flying: an aircraft is any vehicle that flies, an airline is a company that carries passengers by plane, and an airport is the place where planes take off and land.",
+  "root": {
+   "form": "aer",
+   "origin": "Greek, through Latin and Old French",
+   "meaning": "air; the lower part of the sky"
+  },
+  "usage": {
+   "basic": "We flew to the coast with a cheap plane company.",
+   "improved": "We flew to the coast with a low-cost airline.",
+   "target": "airline",
+   "why": "\"Airline\" is the exact word for a company that carries people by plane. \"Plane company\" is understood, but it is not what English speakers say.",
+   "avoid": "Do not use \"aircraft\" in casual talk about your own trip. \"My aircraft was late\" sounds like a pilot's report; say \"My plane was late\" or \"My flight was late\"."
+  },
+  "related": [
+   {
+    "word": "plane",
+    "note": "The everyday word for an aircraft with wings. In conversation people say plane, not aircraft."
+   },
+   {
+    "word": "flight",
+    "note": "A journey by air: \"My flight leaves at six.\" The airline is the company; the flight is the trip."
+   },
+   {
+    "word": "atmosphere",
+    "note": "The whole layer of gases around the earth. A more scientific word than air."
+   },
+   {
+    "word": "breeze",
+    "note": "A light, gentle wind. Air that moves softly is a breeze."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "heir",
+    "note": "A person who will receive money or property when someone dies. The h is silent, so heir sounds exactly like air, but the meaning is completely different."
+   }
+  ],
+  "members": [
+   {
+    "word": "air",
+    "pos": "noun",
+    "role": "base",
+    "def": "The mixture of gases around the earth that people, animals and plants need to breathe.",
+    "bn": "বাতাস; বায়ু",
+    "ipa": "/er/",
+    "say": "AIR",
+    "ex": {
+     "everyday": "Open the window and let some fresh air into the room.",
+     "professional": "The factory must test the air inside the building every month.",
+     "speaking": "I love walking early in the morning because the air feels cool and clean.",
+     "writing": "Polluted air is a serious danger to the health of people who live in large cities."
+    },
+    "syn": [
+     "atmosphere"
+    ],
+    "ant": [],
+    "col": [
+     "fresh air",
+     "air pollution",
+     "air quality",
+     "clean air",
+     "by air",
+     "air travel"
+    ],
+    "grammar": "Uncountable in this meaning: say \"fresh air\", not \"a fresh air\". Common patterns: in the air (a bird in the air), by air (travel by air = by plane), on the air (being broadcast on radio or TV). Before another noun it often means \"connected with flying\": air travel, air traffic. There is also a verb \"air\": a TV show airs on Monday, and you can air your views (say them in public).",
+    "mistakes": "The fixed phrase is \"by air\", with no article and no plural: \"The goods were sent by air\", not \"by the air\" or \"by airs\". And air is not counted: \"The air is fresh here\", not \"The airs are fresh here\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "Three compounds begin with it and all three are about flying: AIRport, AIRline, AIRcraft. Planes travel through the air.",
+    "formation": "A simple base word. It came into English from Old French air, which goes back to Latin and Greek aer.",
+    "affixes": [],
+    "forms": [],
+    "senses": [
+     {
+      "id": "air|noun#2",
+      "def": "The space above the ground, where birds and planes fly.",
+      "bn": "আকাশ; শূন্য",
+      "ex": "The children threw their caps into the air."
+     }
+    ]
+   },
+   {
+    "word": "airy",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "With a lot of open space and fresh air, so that it feels light and pleasant inside.",
+    "bn": "খোলামেলা; আলো-বাতাসপূর্ণ",
+    "ipa": "/ˈeri/",
+    "say": "AIR-ee",
+    "ex": {
+     "everyday": "Their new flat is small, but the high ceiling makes it feel airy.",
+     "professional": "The office was redesigned to give staff a bright, airy place to work.",
+     "speaking": "My favorite room at home is the kitchen, because it is light and airy in the morning.",
+     "writing": "Schools should provide airy, well-lit classrooms so that students remain comfortable during long lessons."
+    },
+    "syn": [
+     "spacious",
+     "open",
+     "breezy"
+    ],
+    "ant": [
+     "stuffy",
+     "cramped"
+    ],
+    "col": [
+     "light and airy",
+     "bright and airy",
+     "an airy room",
+     "an airy kitchen",
+     "an airy feel"
+    ],
+    "grammar": "Adjective, before a noun (an airy room) or after be, feel or look (the hall feels airy). Comparative airier, superlative airiest. Very often in the pair \"light and airy\". A second, less common meaning is \"not serious, not worried\": an airy wave of the hand.",
+    "mistakes": "Airy is about rooms and buildings, not about the weather. For a day with a lot of moving air say \"windy\" or \"breezy\": \"It is windy today\", not \"It is airy today\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "air + y = full of air. An airy room has room for the air to move.",
+    "formation": "air (noun) + -y → airy (adjective). The ending -y often means \"full of\" or \"having\": wind → windy, sun → sunny.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "airier",
+     "airiest"
+    ]
+   },
+   {
+    "word": "airline",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A company that carries passengers or goods by plane.",
+    "bn": "বিমান সংস্থা",
+    "ipa": "/ˈerlaɪn/",
+    "say": "AIR-lyne",
+    "ex": {
+     "everyday": "Which airline are you flying with next week?",
+     "professional": "The airline sent an email to say that our flight had been moved to the evening.",
+     "speaking": "When I book a ticket, I usually choose the airline with the best baggage allowance, not the cheapest one.",
+     "writing": "Low-cost airlines have made foreign travel possible for many people with ordinary incomes."
+    },
+    "syn": [
+     "carrier"
+    ],
+    "ant": [],
+    "col": [
+     "a low-cost airline",
+     "a budget airline",
+     "a national airline",
+     "an airline ticket",
+     "airline staff",
+     "the airline industry"
+    ],
+    "grammar": "Countable noun: an airline, two airlines. You fly with an airline (American English also says \"fly on\"). Often used before another noun: an airline pilot, airline food.",
+    "mistakes": "An airline is the company, not the plane. Do not say \"I got on the airline at six\"; say \"I got on the plane at six\". Write it as one word, not \"air line\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Think of a line drawn through the air from one city to another. The company that flies along that line is the airline.",
+    "formation": "air (noun) + line → airline (noun). A compound: at first it meant a regular route (a line) through the air, and then the company that runs it.",
+    "affixes": [],
+    "forms": [
+     "airlines"
+    ]
+   },
+   {
+    "word": "airport",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A place where planes take off and land, with buildings where passengers wait.",
+    "bn": "বিমানবন্দর",
+    "ipa": "/ˈerpɔːrt/",
+    "say": "AIR-port",
+    "ex": {
+     "everyday": "My brother will pick us up from the airport at nine.",
+     "professional": "Please arrive at the airport at least three hours before an international flight.",
+     "speaking": "I actually enjoy waiting at the airport, because I like watching people from all over the world.",
+     "writing": "Building a new airport close to a city brings jobs, but it also brings noise and traffic."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "an international airport",
+     "at the airport",
+     "airport security",
+     "an airport terminal",
+     "arrive at the airport",
+     "an airport lounge"
+    ],
+    "grammar": "Countable noun. Use \"at\" for the place (I am at the airport) and \"to\" for movement (a taxi to the airport). Often before another noun: airport staff, airport security.",
+    "mistakes": "For the place in general, the usual preposition is \"at\": \"I will meet you at the airport\", not \"I will meet you on the airport\". Do not confuse it with \"port\" or \"harbor\", which are for ships.",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "A port is where ships come and go. An AIRport is a port for the air: planes come and go there.",
+    "formation": "air (noun) + port → airport (noun). A compound: a port (a place where ships arrive and leave) for travel by air.",
+    "affixes": [],
+    "forms": [
+     "airports"
+    ]
+   },
+   {
+    "word": "aircraft",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Any vehicle that can fly, such as a plane or a helicopter.",
+    "bn": "বিমান; উড়োজাহাজ; আকাশযান",
+    "ipa": "/ˈerkræft/",
+    "say": "AIR-kraft",
+    "ex": {
+     "everyday": "From the roof we could see a small aircraft flying low over the fields.",
+     "professional": "Engineers check every aircraft carefully before it is allowed to take off.",
+     "speaking": "I once sat next to the wing, and it was amazing to see how big the aircraft really was.",
+     "writing": "Modern aircraft use less fuel than older models, yet air travel still adds to pollution."
+    },
+    "syn": [
+     "plane",
+     "airplane"
+    ],
+    "ant": [],
+    "col": [
+     "a passenger aircraft",
+     "a military aircraft",
+     "a light aircraft",
+     "board the aircraft",
+     "an aircraft engine",
+     "aircraft noise"
+    ],
+    "grammar": "Countable noun, but the plural is the same as the singular: one aircraft, two aircraft. It is a formal, general word that covers planes, helicopters and other flying machines. In everyday talk people say \"plane\".",
+    "mistakes": "The plural has no -s. Say \"Three aircraft were waiting\", not \"Three aircrafts were waiting\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "A craft is a boat or vehicle. An AIRcraft is a craft for the air. Like \"sheep\", it does not change in the plural: one aircraft, ten aircraft.",
+    "formation": "air (noun) + craft → aircraft (noun). A compound: craft is an old word for a boat or vehicle, so an aircraft is a vehicle for the air. The plural is also aircraft.",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "sea",
+  "base": "sea",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "environment"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "The sea is the salt water that covers most of the earth. The other members are compounds built on it. The seashore is the land along the edge of the sea, and the seaside is a place by the sea where people go for a holiday. Seafood is fish and other sea animals eaten as food. Overseas means in or to a foreign country, across the sea.",
+  "root": {
+   "form": "sǣ",
+   "origin": "Old English",
+   "meaning": "sea; a large area of water"
+  },
+  "usage": {
+   "basic": "My cousin works in another country far away and sends money home.",
+   "improved": "My cousin works overseas and sends money home.",
+   "target": "overseas",
+   "why": "\"Overseas\" says \"in a foreign country\" in one word. It is very common in talk about work, study and trade.",
+   "avoid": "Do not put a preposition before it. \"He lives in overseas\" and \"She went to overseas\" are mistakes; say \"He lives overseas\" and \"She went overseas\". For a neighboring country that you reach by road, \"abroad\" is the safer word."
+  },
+  "related": [
+   {
+    "word": "ocean",
+    "note": "One of the very large seas, such as the Pacific. American speakers often say \"the ocean\" where British speakers say \"the sea\"."
+   },
+   {
+    "word": "beach",
+    "note": "The strip of sand or small stones at the edge of the sea where people sit and swim."
+   },
+   {
+    "word": "coast",
+    "note": "The land next to the sea, seen as part of a country or a map: the east coast, a town on the coast."
+   },
+   {
+    "word": "abroad",
+    "note": "In or to a foreign country. Very close to overseas, and usable for any foreign country, near or far."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "see",
+    "note": "To notice something with your eyes. See and sea sound exactly the same, so check the spelling: you see with your eyes, and you swim in the sea."
+   }
+  ],
+  "members": [
+   {
+    "word": "sea",
+    "pos": "noun",
+    "role": "base",
+    "def": "The large area of salt water that covers most of the earth's surface.",
+    "bn": "সমুদ্র; সাগর",
+    "ipa": "/siː/",
+    "say": "SEE",
+    "ex": {
+     "everyday": "The children ran into the sea as soon as we reached the beach.",
+     "professional": "The company sends its heavy goods by sea because it is cheaper than sending them by air.",
+     "speaking": "I grew up far from the coast, so I saw the sea for the first time when I was fifteen.",
+     "writing": "Plastic waste that reaches the sea harms fish, birds and the people who depend on fishing."
+    },
+    "syn": [
+     "ocean"
+    ],
+    "ant": [
+     "land"
+    ],
+    "col": [
+     "by sea",
+     "at sea",
+     "the open sea",
+     "a calm sea",
+     "a rough sea",
+     "sea level"
+    ],
+    "grammar": "Countable noun, usually with \"the\": swim in the sea, a house by the sea. Two fixed phrases have no article: by sea (travel by ship) and at sea (on a ship, far from land). In names it takes a capital letter: the Red Sea. American speakers often say \"the ocean\" where British speakers say \"the sea\".",
+    "mistakes": "Three prepositions give three meanings: \"in the sea\" is in the water, \"at sea\" is traveling on a ship, and \"by the sea\" is near it. So do not say \"We have a house in the sea\"; say \"We have a house by the sea\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "You go to the coast to SEE the SEA. The sound is the same; the word for water has an A, like wAter.",
+    "formation": "A simple base word from Old English. It is the first part of many compounds: seaside, seashore, seafood.",
+    "affixes": [],
+    "forms": [
+     "seas"
+    ]
+   },
+   {
+    "word": "seaside",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A place by the sea, especially one where people go for a day out or a holiday.",
+    "bn": "সমুদ্রতীর; সমুদ্রের ধারের এলাকা",
+    "ipa": "/ˈsiːsaɪd/",
+    "say": "SEE-side",
+    "ex": {
+     "everyday": "We spent the whole weekend at the seaside and came home with sand in our shoes.",
+     "professional": "The hotel is in a quiet seaside town about two hours from the capital.",
+     "speaking": "When I was a child, a trip to the seaside was the best part of every summer.",
+     "writing": "Tourism gives work to many people who live at the seaside, but most of the jobs last only a few months."
+    },
+    "syn": [
+     "coast",
+     "beach",
+     "seashore"
+    ],
+    "ant": [],
+    "col": [
+     "at the seaside",
+     "a seaside town",
+     "a seaside resort",
+     "a seaside holiday",
+     "a trip to the seaside",
+     "a day at the seaside"
+    ],
+    "grammar": "Noun, used with \"the\": at the seaside, go to the seaside. It has no plural in normal use. Very often it stands before another noun like an adjective: a seaside town, a seaside hotel. It is more common in British English; American speakers usually say \"the beach\" or \"the shore\".",
+    "mistakes": "The preposition is \"at\" (or \"by\"): \"We had lunch at the seaside\", not \"in the seaside\" or \"on the seaside\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "sea + side: the land at the SIDE of the SEA, where you sit with an ice cream.",
+    "formation": "sea (noun) + side → seaside (noun). A compound: the land at the side of the sea.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "seafood",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Fish and other animals from the sea that people eat, such as prawns and crabs.",
+    "bn": "সামুদ্রিক খাবার",
+    "ipa": "/ˈsiːfuːd/",
+    "say": "SEE-food",
+    "ex": {
+     "everyday": "My sister cannot eat seafood because it makes her ill.",
+     "professional": "The restaurant buys fresh seafood from the harbor every morning.",
+     "speaking": "I am not a big fan of seafood, but I do like grilled prawns with lemon.",
+     "writing": "As the demand for seafood grows, some kinds of fish are being caught faster than they can be replaced."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "fresh seafood",
+     "a seafood restaurant",
+     "a seafood dish",
+     "eat seafood",
+     "a seafood allergy",
+     "local seafood"
+    ],
+    "grammar": "Uncountable noun: some seafood, a lot of seafood, never \"a seafood\" or \"seafoods\". It takes a singular verb: \"The seafood here is excellent.\" It often stands before another noun: a seafood restaurant, seafood soup.",
+    "mistakes": "Do not count it. Say \"I ate a lot of seafood\", not \"I ate many seafoods\". Write it as one word, not \"sea food\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "sea + food: food that comes from the sea. An old joke helps: \"I am on a seafood diet. I see food and I eat it.\"",
+    "formation": "sea (noun) + food → seafood (noun). A compound: food from the sea.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "seashore",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The land along the edge of the sea, usually covered with sand or stones.",
+    "bn": "সমুদ্রতট; সমুদ্রের পাড়",
+    "ipa": "/ˈsiːʃɔːr/",
+    "say": "SEE-shor",
+    "ex": {
+     "everyday": "The children collected shells along the seashore until it got dark.",
+     "professional": "Volunteers clean the seashore every month and record the kinds of waste they find.",
+     "speaking": "For me, nothing is more relaxing than walking barefoot on the seashore at sunset.",
+     "writing": "Rising water levels may slowly destroy villages that were built close to the seashore."
+    },
+    "syn": [
+     "shore",
+     "beach",
+     "coast"
+    ],
+    "ant": [],
+    "col": [
+     "on the seashore",
+     "along the seashore",
+     "walk along the seashore",
+     "a sandy seashore",
+     "a rocky seashore"
+    ],
+    "grammar": "Noun, usually singular with \"the\": on the seashore, along the seashore. The shorter word \"shore\" is more common and can also be used for a lake; seashore is only for the sea.",
+    "mistakes": "Use \"on\" or \"along\", not \"in\": \"We walked on the seashore\", not \"We walked in the seashore\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "sea + shore: the shore is where the water meets the land. On the seashore you find seashells.",
+    "formation": "sea (noun) + shore → seashore (noun). A compound: shore means the land at the edge of water.",
+    "affixes": [],
+    "forms": [
+     "seashores"
+    ]
+   },
+   {
+    "word": "overseas",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In or to a foreign country, especially one that is across the sea.",
+    "bn": "বিদেশে; প্রবাসে",
+    "ipa": "/ˌoʊvərˈsiːz/",
+    "say": "oh-ver-SEEZ",
+    "ex": {
+     "everyday": "Both of my uncles live overseas, so we talk to them by video call.",
+     "professional": "The firm plans to sell its products overseas from next year.",
+     "speaking": "I would love to study overseas for a year, mainly to improve my English.",
+     "writing": "Many young graduates choose to work overseas because salaries at home are low."
+    },
+    "syn": [
+     "abroad"
+    ],
+    "ant": [
+     "at home"
+    ],
+    "col": [
+     "work overseas",
+     "study overseas",
+     "live overseas",
+     "travel overseas",
+     "go overseas",
+     "from overseas"
+    ],
+    "grammar": "Adverb: it follows the verb with no preposition (live overseas, move overseas). \"From overseas\" is possible: visitors from overseas. The same word is also an adjective before a noun: overseas students, overseas markets. It always ends in -s.",
+    "mistakes": "Do not add \"to\" or \"in\": say \"She went overseas\", not \"She went to overseas\"; \"He works overseas\", not \"He works in overseas\". And keep the final -s: \"oversea\" is not the normal form.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "over + seas: to go overseas is to go over the seas to another country.",
+    "formation": "over + sea (noun) + -s → overseas (adverb). A compound: across (over) the seas. The final -s is part of the word.",
+    "affixes": [
+     "over-"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "river",
+  "base": "river",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "environment"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A river is a large natural stream of water that flows across the land to the sea or to a lake. The two other members are compounds. A riverbank is the ground along the edge of a river. The riverside is the whole area beside a river, with its paths, houses and parks.",
+  "root": {
+   "form": "riviere",
+   "origin": "Old French, from Latin ripa",
+   "meaning": "river or riverside; Latin ripa meant the bank of a river"
+  },
+  "usage": {
+   "basic": "We had a picnic on the ground next to the river.",
+   "improved": "We had a picnic on the riverbank.",
+   "target": "riverbank",
+   "why": "\"Riverbank\" names the exact place: the strip of ground at the edge of the water. One word replaces a whole phrase.",
+   "avoid": "Do not use \"river\" for a small, narrow flow of water that you can step across; that is a \"stream\". And a long waterway dug by people is a \"canal\", not a river."
+  },
+  "related": [
+   {
+    "word": "stream",
+    "note": "A small, narrow river. You can often walk across a stream."
+   },
+   {
+    "word": "canal",
+    "note": "A long channel of water made by people, for boats or for bringing water to fields. A river is natural; a canal is dug."
+   },
+   {
+    "word": "lake",
+    "note": "A large area of water with land all around it. A river flows; a lake stays in one place."
+   },
+   {
+    "word": "flood",
+    "note": "A large amount of water covering land that is usually dry, often because a river has risen too high."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "rival",
+    "note": "A person, team or company that competes with another. It looks like river but is a different word with a different sound: RY-vul."
+   }
+  ],
+  "members": [
+   {
+    "word": "river",
+    "pos": "noun",
+    "role": "base",
+    "def": "A large natural flow of water that moves across the land and ends in the sea, a lake or another river.",
+    "bn": "নদী",
+    "ipa": "/ˈrɪvər/",
+    "say": "RIV-er",
+    "ex": {
+     "everyday": "The boys swim in the river behind the village every afternoon.",
+     "professional": "The city takes most of its drinking water from the river and cleans it before use.",
+     "speaking": "My hometown stands on a wide river, and I used to cross it by boat to get to school.",
+     "writing": "A factory that pours waste into a river puts at risk everyone who lives further down it."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "cross the river",
+     "along the river",
+     "a wide river",
+     "the river flows",
+     "the mouth of the river",
+     "a river valley"
+    ],
+    "grammar": "Countable noun. A town is on a river; you swim in a river; you walk along a river. Names of rivers take \"the\". American English usually puts the name first (the Mississippi River); British English often puts the word river first (the River Thames). \"Up the river\" is against the flow and \"down the river\" is with it.",
+    "mistakes": "Names of rivers need \"the\": \"The Padma is a wide river\", not \"Padma is a wide river\". Also, the usual verb is flow: \"The river flows into the sea.\" \"The river falls in the sea\" is not natural modern English.",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "Every RIVer ARRIVes at the sea in the end. The two words even share a history: both go back to the Latin word for a bank or shore.",
+    "formation": "A simple base word. It came from Old French riviere, which goes back to Latin ripa, the bank of a river.",
+    "affixes": [],
+    "forms": [
+     "rivers"
+    ]
+   },
+   {
+    "word": "riverside",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The land along the side of a river.",
+    "bn": "নদীর ধার; নদীতীর",
+    "ipa": "/ˈrɪvərsaɪd/",
+    "say": "RIV-er-side",
+    "ex": {
+     "everyday": "On warm evenings half the town goes for a walk by the riverside.",
+     "professional": "The council plans to build a riverside path for walkers and cyclists.",
+     "speaking": "There is a small riverside café near my home where I like to sit and read.",
+     "writing": "In many cities, old riverside warehouses have been turned into flats, shops and offices."
+    },
+    "syn": [
+     "riverbank",
+     "waterside"
+    ],
+    "ant": [],
+    "col": [
+     "by the riverside",
+     "along the riverside",
+     "a riverside path",
+     "a riverside park",
+     "a riverside restaurant",
+     "a riverside walk"
+    ],
+    "grammar": "Noun, usually singular with \"the\": by the riverside, on the riverside. Much of the time it stands before another noun like an adjective: a riverside park, a riverside hotel.",
+    "mistakes": "Write it as one word: \"a riverside café\", not \"a river side café\". For the narrow strip of ground at the water's edge, where someone sits or fishes, \"riverbank\" is the more exact word.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "river + side: the land at the SIDE of the RIVER. Compare seaside, the land at the side of the sea.",
+    "formation": "river (noun) + side → riverside (noun). A compound: the side of the river.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "riverbank",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The ground at the edge of a river, where the land meets the water.",
+    "bn": "নদীর পাড়; নদীর তীর",
+    "ipa": "/ˈrɪvərbæŋk/",
+    "say": "RIV-er-bank",
+    "ex": {
+     "everyday": "An old man sat on the riverbank with a fishing rod and a flask of tea.",
+     "professional": "Workers put large stones along the riverbank to stop the soil from washing away.",
+     "speaking": "In my village, people still gather on the riverbank in the evening to chat and cool down.",
+     "writing": "Planting trees along a riverbank can be a cheap way to protect nearby farmland from floods."
+    },
+    "syn": [
+     "bank",
+     "riverside"
+    ],
+    "ant": [],
+    "col": [
+     "on the riverbank",
+     "along the riverbank",
+     "a steep riverbank",
+     "a muddy riverbank",
+     "sit on the riverbank",
+     "the opposite riverbank"
+    ],
+    "grammar": "Countable noun: a riverbank, both riverbanks. The usual preposition is \"on\": sit on the riverbank. It is also written as two words, river bank. When it is already clear that you mean a river, people just say \"the bank\".",
+    "mistakes": "This \"bank\" has nothing to do with money. And the preposition is \"on\", not \"in\": \"They camped on the riverbank\", not \"They camped in the riverbank\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A money bank keeps money in; a riverBANK keeps the river in. It is the wall of earth on each side of the water.",
+    "formation": "river (noun) + bank → riverbank (noun). A compound: bank here means the raised ground at the side of a river, not a place for money.",
+    "affixes": [],
+    "forms": [
+     "riverbanks"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hill",
+  "base": "hill",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "environment"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A hill is a piece of land that is higher than the land around it but smaller than a mountain. Hilly is the adjective for a place with many hills. The two other members are compounds: a hillside is the sloping side of a hill, and a hilltop is the highest part of a hill.",
+  "root": {
+   "form": "hyll",
+   "origin": "Old English",
+   "meaning": "hill; a raised piece of land"
+  },
+  "usage": {
+   "basic": "The area around the town has a lot of hills, so riding a bicycle there is hard.",
+   "improved": "The area around the town is hilly, so riding a bicycle there is hard.",
+   "target": "hilly",
+   "why": "One adjective does the job of \"has a lot of hills\". The sentence is shorter and sounds more natural in a description of a place.",
+   "avoid": "Do not use \"hill\" or \"hilly\" for very high, rocky land with snow on top. Those are \"mountains\", and the area is \"mountainous\". A hill is something most people can walk up without special equipment."
+  },
+  "related": [
+   {
+    "word": "mountain",
+    "note": "Much higher and steeper than a hill, often with rock or snow at the top."
+   },
+   {
+    "word": "slope",
+    "note": "Ground that goes up or down. The side of a hill is a slope."
+   },
+   {
+    "word": "valley",
+    "note": "The low land between hills or mountains, often with a river in it. It is the opposite of a hilltop."
+   },
+   {
+    "word": "peak",
+    "note": "The pointed top of a mountain. For a hill, people normally say \"the top\" or \"the hilltop\"."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "heel",
+    "note": "The back part of your foot, or of a shoe. It has a long vowel (HEEL), and hill has a short one (HIL). Many learners say the two words in the same way."
+   }
+  ],
+  "members": [
+   {
+    "word": "hill",
+    "pos": "noun",
+    "role": "base",
+    "def": "An area of land that is higher than the land around it, but not as high as a mountain.",
+    "bn": "পাহাড়; টিলা",
+    "ipa": "/hɪl/",
+    "say": "HIL",
+    "ex": {
+     "everyday": "We pushed our bikes up the hill and then rode down the other side.",
+     "professional": "The new water tank will be built on a hill so that water can flow down to the houses.",
+     "speaking": "My grandparents' house is at the top of a hill, and the view from their garden is lovely.",
+     "writing": "Cutting down the trees on a hill makes the soil loose and can lead to landslides."
+    },
+    "syn": [
+     "mound"
+    ],
+    "ant": [
+     "valley"
+    ],
+    "col": [
+     "climb a hill",
+     "a steep hill",
+     "up the hill",
+     "down the hill",
+     "the top of the hill",
+     "the foot of the hill"
+    ],
+    "grammar": "Countable noun. You go up or down a hill; a house stands on a hill; a hill has a top and a foot (the bottom). The plural \"the hills\" can mean a whole area of high land: a village in the hills.",
+    "mistakes": "Say it with a short vowel, /hɪl/. With a long vowel it becomes \"heel\", the back of your foot. Also say \"on a hill\", not \"in a hill\": \"The school stands on a hill.\"",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Look at the two tall letters at the end of hiLL: they stand up above the other letters like two small hills above flat land.",
+    "formation": "A simple base word from Old English. It forms the adjective hilly and compounds such as hillside and hilltop.",
+    "affixes": [],
+    "forms": [
+     "hills"
+    ]
+   },
+   {
+    "word": "hilly",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having a lot of hills.",
+    "bn": "পাহাড়ি; উঁচু-নিচু",
+    "ipa": "/ˈhɪli/",
+    "say": "HIL-ee",
+    "ex": {
+     "everyday": "The road to my aunt's village is so hilly that the bus takes two hours.",
+     "professional": "Building a railway through hilly land costs far more than building one across a plain.",
+     "speaking": "I come from a hilly part of the country, so I am used to walking up and down slopes.",
+     "writing": "In hilly regions, farmers often cut flat steps into the slopes in order to grow crops."
+    },
+    "syn": [
+     "rolling"
+    ],
+    "ant": [
+     "flat"
+    ],
+    "col": [
+     "a hilly area",
+     "a hilly region",
+     "hilly country",
+     "hilly land",
+     "a hilly road",
+     "hilly terrain"
+    ],
+    "grammar": "Adjective, before a noun (a hilly area) or after be (the island is hilly). Comparative hillier, superlative hilliest. It describes land, roads and places, not one single hill.",
+    "mistakes": "Hilly means \"with many hills\", not \"high\". Do not say \"a hilly building\" or \"a hilly mountain\". For land with real mountains, use \"mountainous\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "hill + y = full of hills, in the same way that rain + y = rainy and sand + y = sandy.",
+    "formation": "hill (noun) + -y → hilly (adjective). The ending -y means \"having a lot of\".",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "hillier",
+     "hilliest"
+    ]
+   },
+   {
+    "word": "hillside",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The sloping side of a hill, between the bottom and the top.",
+    "bn": "পাহাড়ের ঢাল",
+    "ipa": "/ˈhɪlsaɪd/",
+    "say": "HIL-side",
+    "ex": {
+     "everyday": "Goats were eating grass on the hillside above the village.",
+     "professional": "The company grows tea on a steep hillside where machines cannot be used.",
+     "speaking": "The hotel I stayed in was built on a hillside, so every room looked out over the valley.",
+     "writing": "Houses built on a bare hillside are in danger when heavy rain loosens the soil."
+    },
+    "syn": [
+     "slope"
+    ],
+    "ant": [],
+    "col": [
+     "on the hillside",
+     "a steep hillside",
+     "a green hillside",
+     "a bare hillside",
+     "a hillside village",
+     "down the hillside"
+    ],
+    "grammar": "Countable noun. The usual preposition is \"on\": a farm on the hillside. It can stand before another noun: a hillside village, hillside farming.",
+    "mistakes": "Say \"on the hillside\", not \"in the hillside\" or \"at the hillside\". And remember that it is the slope, not the top: the highest point is the hilltop.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "hill + side: a hill has a top and it has sides. The hillSIDE is the sloping part you climb to reach the top.",
+    "formation": "hill (noun) + side → hillside (noun). A compound: the side of a hill.",
+    "affixes": [],
+    "forms": [
+     "hillsides"
+    ]
+   },
+   {
+    "word": "hilltop",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The highest part of a hill.",
+    "bn": "পাহাড়ের চূড়া",
+    "ipa": "/ˈhɪltɑːp/",
+    "say": "HIL-top",
+    "ex": {
+     "everyday": "From the hilltop we could see the whole town and the river beyond it.",
+     "professional": "The phone company put a new tower on the hilltop to improve the signal in the valley.",
+     "speaking": "Last winter I climbed to a hilltop before sunrise, and the view was worth the early start.",
+     "writing": "Many old towns were built on a hilltop because such a position was easy to defend."
+    },
+    "syn": [
+     "summit",
+     "top"
+    ],
+    "ant": [],
+    "col": [
+     "on the hilltop",
+     "from the hilltop",
+     "reach the hilltop",
+     "a hilltop village",
+     "a hilltop town",
+     "a hilltop fort"
+    ],
+    "grammar": "Countable noun. Use \"on\" for position (a house on the hilltop) and \"from\" for a view (the view from the hilltop). Often before another noun: a hilltop village. \"The top of the hill\" means the same and is more common in speech.",
+    "mistakes": "A hilltop belongs to a hill. For a mountain, say \"mountaintop\", \"peak\" or \"summit\". Write hilltop as one word, not \"hill top\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "hill + top: the top of the hill. If the hillside is the climb, the hilltop is the prize.",
+    "formation": "hill (noun) + top → hilltop (noun). A compound: the top of a hill.",
+    "affixes": [],
+    "forms": [
+     "hilltops"
+    ]
+   }
+  ]
+ }
+]

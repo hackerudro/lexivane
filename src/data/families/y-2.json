@@ -1,0 +1,578 @@
+[
+  {
+    "id": "credit",
+    "base": "credit",
+    "lists": ["oxford3000", "business", "everyday", "ielts"],
+    "topics": ["economy", "education"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Credit (noun) is an arrangement to buy now and pay later, and also praise for something good you did. Credit (verb) means to add money to an account, or to say that someone is responsible for a good result. A creditor is a person or company that you owe money to.",
+    "root": { "form": "credere", "origin": "Latin", "meaning": "to believe, to trust" },
+    "usage": {
+      "basic": "The whole team should be praised for this success.",
+      "improved": "The whole team deserves credit for this success.",
+      "target": "credit",
+      "why": "\"Deserve credit for\" is the natural expression for saying that someone should be recognized for a good result. It sounds fair and professional.",
+      "avoid": "Credit is only for good results. Do not say \"He got the credit for the accident\" — for something bad, say \"He got the blame for the accident\"."
+    },
+    "related": [
+      { "word": "loan", "note": "A fixed amount of money you borrow and pay back. Credit is the wider idea of being trusted to pay later." },
+      { "word": "debit", "note": "Money taken out of a bank account. It is the opposite of a credit in banking." },
+      { "word": "recognition", "note": "Public praise for your work. Close to the \"praise\" meaning of credit." }
+    ],
+    "lookalikes": [
+      { "word": "credible", "note": "Able to be believed (a credible story). It shares the Latin root but belongs to a different family." },
+      { "word": "discredit", "note": "To make people stop trusting someone or something. It is about reputation, not money." }
+    ],
+    "members": [
+      {
+        "word": "credit",
+        "pos": "noun",
+        "role": "base",
+        "def": "A way of buying something now and paying later; also praise for something good you have done.",
+        "bn": "ঋণসুবিধা, বাকি; কৃতিত্ব",
+        "ipa": "/ˈkredɪt/",
+        "say": "KRED-it",
+        "ex": {
+          "everyday": "We bought the fridge on credit and paid for it over six months.",
+          "professional": "The bank offers credit to small businesses at a low interest rate.",
+          "speaking": "I try not to buy things on credit because I don't like owing money.",
+          "writing": "Easy access to credit allows poor farmers to buy seeds and equipment."
+        },
+        "syn": ["loan", "praise", "recognition"],
+        "ant": ["debit", "blame"],
+        "col": ["credit card", "on credit", "give credit to", "take credit for", "deserve credit", "access to credit"],
+        "grammar": "Usually uncountable for both main meanings: buy on credit; get credit FOR something. Countable for a unit of study (a three-credit course) and for money added to an account.",
+        "mistakes": "Say \"buy on credit\", not \"buy in credit\" or \"buy by credit\". Say \"give her credit for the idea\", not \"give her a credit of the idea\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "Credit comes from \"believe\": the shop BELIEVES you will pay later, and people BELIEVE you did the good work.",
+        "formation": "From Latin creditum (something trusted to another person). It is the base word of the family.",
+        "affixes": [],
+        "forms": ["credits"]
+      },
+      {
+        "word": "credit",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To add money to a bank account; to say that someone is responsible for something good.",
+        "bn": "হিসাবে টাকা জমা করা; কৃতিত্ব দেওয়া",
+        "ipa": "/ˈkredɪt/",
+        "say": "KRED-it",
+        "ex": {
+          "everyday": "The shop will credit the money to my card within three days.",
+          "professional": "The refund has been credited to your account.",
+          "speaking": "I credit my English teacher with giving me the confidence to speak.",
+          "writing": "The new policy is widely credited with reducing youth unemployment."
+        },
+        "syn": ["attribute", "acknowledge"],
+        "ant": ["debit", "blame"],
+        "col": ["credit an account", "be credited with", "widely credited", "credit someone for", "credit the money to"],
+        "grammar": "Transitive verb. Patterns: credit money TO an account; credit an account WITH money; credit someone WITH an achievement. Very often passive: She is credited with the discovery.",
+        "mistakes": "With achievements, use with: not \"He is credited for inventing it\" in formal writing, but \"He is credited with inventing it\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "In the film CREDITS at the end, everyone is credited WITH their work.",
+        "formation": "The same form as the noun credit; no ending is added.",
+        "affixes": [],
+        "forms": ["credits", "credited", "crediting"]
+      },
+      {
+        "word": "creditor",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person, bank or company that someone owes money to.",
+        "bn": "পাওনাদার, ঋণদাতা",
+        "ipa": "/ˈkredɪtər/",
+        "say": "KRED-ih-ter",
+        "ex": {
+          "everyday": "He sold his car to pay his creditors.",
+          "professional": "The firm is negotiating a new payment plan with its creditors.",
+          "speaking": "I once read about a man who avoided his creditors for years, which I found shocking.",
+          "writing": "When a company fails, its creditors rarely recover the full amount they are owed."
+        },
+        "syn": ["lender"],
+        "ant": ["debtor", "borrower"],
+        "col": ["pay off creditors", "major creditor", "creditors' meeting", "owe creditors", "foreign creditors"],
+        "grammar": "Countable noun for a person or organization. Usually plural or with a possessive: its creditors, the company's creditors.",
+        "mistakes": "Do not mix up the two sides: the creditor GIVES the money and waits to be paid; the debtor OWES the money.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "The creditOR is the one who gave credit, like a donOR is the one who gave a donation.",
+        "formation": "credit + -or (a person who does something) → creditor.",
+        "affixes": ["-or"],
+        "forms": ["creditors"]
+      }
+    ]
+  },
+  {
+    "id": "debt",
+    "base": "debt",
+    "lists": ["oxford3000", "business", "ielts", "everyday"],
+    "topics": ["economy", "society"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Debt is money that you owe. A debtor is the person or country that owes it. Indebted describes someone who owes money, or who feels very grateful to another person.",
+    "root": { "form": "debitum", "origin": "Latin", "meaning": "something that is owed" },
+    "usage": {
+      "basic": "After university, many students owe a lot of money.",
+      "improved": "Many students leave university deeply in debt.",
+      "target": "debt",
+      "why": "\"In debt\" describes the whole situation of owing money, and \"deeply\" shows how serious it is. It is the standard phrase in essays about money problems.",
+      "avoid": "Do not use \"debt\" for a small favor between friends. \"I have a debt of one coffee to you\" sounds strange — say \"I owe you a coffee\"."
+    },
+    "related": [
+      { "word": "loan", "note": "The money that is lent to you. After you take a loan, you have a debt." },
+      { "word": "owe", "note": "The verb for having a debt: I owe the bank 5,000 dollars." },
+      { "word": "mortgage", "note": "A large, long loan used to buy a house." }
+    ],
+    "lookalikes": [
+      { "word": "debit", "note": "Money taken out of a bank account (a debit card). Here the b is pronounced." },
+      { "word": "doubt", "note": "A feeling of not being sure. Another word with a silent b, but a completely different meaning." }
+    ],
+    "members": [
+      {
+        "word": "debt",
+        "pos": "noun",
+        "role": "base",
+        "def": "Money that you owe to a person, a bank or a company.",
+        "bn": "ঋণ, দেনা",
+        "ipa": "/det/",
+        "say": "DET",
+        "ex": {
+          "everyday": "He finally paid off all his debts last month.",
+          "professional": "The company has reduced its debt by selling two factories.",
+          "speaking": "I try to avoid debt, so I only buy what I can pay for right away.",
+          "writing": "Many graduates begin their working lives with a heavy burden of student debt."
+        },
+        "syn": ["liability", "dues"],
+        "ant": ["credit", "savings"],
+        "col": ["in debt", "pay off a debt", "national debt", "student debt", "heavy debt", "get into debt"],
+        "grammar": "Countable (pay your debts) or uncountable (a lot of debt). Key patterns: be in debt, get into debt, get out of debt, a debt OF 500 dollars.",
+        "mistakes": "The b is silent: say DET, never \"debt\" with a b sound. Say \"I am in debt\", not \"I am on debt\" or \"I have debted\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "The B in deBt is hiding — just like people hide from their debts.",
+        "formation": "From Latin debitum (something owed). The silent b was added to the spelling to match the Latin word.",
+        "affixes": [],
+        "forms": ["debts"]
+      },
+      {
+        "word": "debtor",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person, company or country that owes money.",
+        "bn": "দেনাদার, ঋণগ্রহীতা",
+        "ipa": "/ˈdetər/",
+        "say": "DET-er",
+        "ex": {
+          "everyday": "The shopkeeper keeps a list of debtors behind the counter.",
+          "professional": "We send a reminder letter to every debtor after thirty days.",
+          "speaking": "I would hate to be a debtor, so I always pay my bills on time.",
+          "writing": "Some economists argue that the poorest debtor nations should have their loans cancelled."
+        },
+        "syn": ["borrower"],
+        "ant": ["creditor", "lender"],
+        "col": ["debtor nation", "debtor country", "debtors and creditors", "chase debtors"],
+        "grammar": "Countable noun for a person, company or country. Often used before another noun: debtor nations.",
+        "mistakes": "The b is silent here too: DET-er. Do not confuse debtor (owes money) with creditor (is owed money).",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "The debtOR is the one with the debt — the creditOR is waiting at the door.",
+        "formation": "debt + -or (a person) → debtor.",
+        "affixes": ["-or"],
+        "forms": ["debtors"]
+      },
+      {
+        "word": "indebted",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Owing money; or very grateful to someone for their help.",
+        "bn": "ঋণগ্রস্ত; কৃতজ্ঞ, ঋণী",
+        "ipa": "/ɪnˈdetɪd/",
+        "say": "in-DET-id",
+        "ex": {
+          "everyday": "I am deeply indebted to my neighbors for looking after my mother.",
+          "professional": "We are indebted to our partners for their support during this project.",
+          "speaking": "I feel indebted to my parents because they gave up so much for my education.",
+          "writing": "Heavily indebted countries often cut spending on schools and hospitals."
+        },
+        "syn": ["grateful", "obliged", "in debt"],
+        "ant": ["debt-free"],
+        "col": ["heavily indebted", "deeply indebted to", "indebted countries", "forever indebted", "indebted households"],
+        "grammar": "Adjective. Meaning \"grateful\": be indebted TO someone FOR something. Meaning \"owing money\": usually with heavily, before a noun (heavily indebted companies).",
+        "mistakes": "Here in- does not mean \"not\". Indebted means IN debt, not \"without debt\". The b is silent: in-DET-id.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "in + debt + ed = you are IN DEBT — with money, or with thanks.",
+        "formation": "in- (in, into) + debt + -ed → indebted. The prefix in- here means \"in\", not \"not\".",
+        "affixes": ["in-", "-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "donate",
+    "base": "donate",
+    "lists": ["oxford3000", "ielts", "healthcare", "everyday"],
+    "topics": ["society", "healthcare"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Donate is the action: to give money, things or blood to help others. A donation is what is given. A donor is the person or organization that gives.",
+    "root": { "form": "donum / donare", "origin": "Latin", "meaning": "a gift; to give as a gift" },
+    "usage": {
+      "basic": "She gave some money to the children's hospital to help.",
+      "improved": "She donated some money to the children's hospital.",
+      "target": "donated",
+      "why": "\"Donated\" already includes the idea of giving freely to help a good cause, so you do not need to add \"to help\".",
+      "avoid": "Do not use \"donate\" for presents to family or friends. \"I donated a watch to my father\" is wrong — say \"I gave my father a watch\"."
+    },
+    "related": [
+      { "word": "contribute", "note": "To give money or effort together with other people. More general than donate." },
+      { "word": "charity", "note": "An organization that helps people in need; donations often go to charities." },
+      { "word": "sponsor", "note": "To pay for an event or a person, often in return for advertising." }
+    ],
+    "members": [
+      {
+        "word": "donate",
+        "pos": "verb",
+        "role": "base",
+        "def": "To give money, things or blood to help a person or an organization.",
+        "bn": "দান করা",
+        "ipa": "/ˈdoʊneɪt/",
+        "say": "DOH-nayt",
+        "ex": {
+          "everyday": "We donated our old clothes to a local shelter.",
+          "professional": "The company donates one percent of its profits to education projects.",
+          "speaking": "I donate blood twice a year because I know it can save lives.",
+          "writing": "Wealthy individuals should be encouraged to donate part of their income to charity."
+        },
+        "syn": ["give", "contribute"],
+        "ant": ["keep"],
+        "col": ["donate money", "donate blood", "donate to charity", "donate generously", "donate an organ"],
+        "grammar": "Transitive or intransitive. Pattern: donate something TO someone / an organization. You can also say simply: Please donate.",
+        "mistakes": "Do not say \"donate the hospital money\". Say \"donate money to the hospital\". For personal presents use give, not donate.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "DONate, DONation and DONor all start with DON — the Latin word for a gift.",
+        "formation": "From Latin donare (to give). The ending -ate marks the verb.",
+        "affixes": ["-ate"],
+        "forms": ["donates", "donated", "donating"]
+      },
+      {
+        "word": "donation",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Money or things that you give to help a person or an organization.",
+        "bn": "দান, অনুদান",
+        "ipa": "/doʊˈneɪʃən/",
+        "say": "doh-NAY-shun",
+        "ex": {
+          "everyday": "We made a small donation to the animal shelter.",
+          "professional": "The museum depends on donations from private companies.",
+          "speaking": "Last year I made a donation to a charity that builds schools in villages.",
+          "writing": "Public hospitals should be funded by the state rather than by private donations."
+        },
+        "syn": ["contribution", "gift"],
+        "ant": [],
+        "col": ["make a donation", "generous donation", "blood donation", "charitable donation", "donation to charity", "organ donation"],
+        "grammar": "Countable (make a donation) or uncountable (organ donation). Patterns: a donation TO an organization; a donation OF 100 dollars.",
+        "mistakes": "Say \"make a donation\", not \"do a donation\" or \"give a donation for\". Use to for the receiver: a donation to the school.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "The stress moves: DOH-nayt (verb) but doh-NAY-shun (noun).",
+        "formation": "donate (verb) → donat- + -ion → donation (noun). The final e is dropped.",
+        "affixes": ["-ion"],
+        "forms": ["donations"]
+      },
+      {
+        "word": "donor",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person or organization that gives money, blood or a body part to help others.",
+        "bn": "দাতা",
+        "ipa": "/ˈdoʊnər/",
+        "say": "DOH-ner",
+        "ex": {
+          "everyday": "My brother is a regular blood donor.",
+          "professional": "We sent a thank-you report to every major donor.",
+          "speaking": "I registered as an organ donor because I want to help someone after I die.",
+          "writing": "Many poor nations rely on foreign donors to pay for vaccination programs."
+        },
+        "syn": ["giver", "contributor", "supporter"],
+        "ant": ["recipient"],
+        "col": ["blood donor", "organ donor", "major donor", "donor country", "anonymous donor", "donor agency"],
+        "grammar": "Countable noun. It usually has a word before it showing what is given or who gives: a blood donor, international donors.",
+        "mistakes": "Spelling: donor ends in -or, not \"doner\" or \"donator\". The person who receives is the recipient.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "A donOR gives, like an actOR acts: -or is the person who does it.",
+        "formation": "donate → don- + -or (a person who does something) → donor.",
+        "affixes": ["-or"],
+        "forms": ["donors"]
+      }
+    ]
+  },
+  {
+    "id": "earn",
+    "base": "earn",
+    "lists": ["oxford3000", "essential", "everyday", "business"],
+    "topics": ["employment", "economy"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Earn is the action: to get money for your work, or to get something because you deserve it. Earnings are the money a person or company earns. An earner is a person who earns money.",
+    "usage": {
+      "basic": "She gets a good salary from her job.",
+      "improved": "She earns a good salary.",
+      "target": "earns",
+      "why": "\"Earn\" shows that the money comes from her own work. \"Get\" is vague — you can get money as a gift, too.",
+      "avoid": "Do not use \"earn\" for money that comes from luck. \"He earned the lottery\" is wrong — say \"He won the lottery\"."
+    },
+    "related": [
+      { "word": "win", "note": "To get something by luck or by beating others (win a prize). Earn is for work or effort." },
+      { "word": "income", "note": "All the money a person receives regularly, from work or other sources." },
+      { "word": "deserve", "note": "To have the right to something because of what you did. You earn respect; you deserve respect." }
+    ],
+    "lookalikes": [
+      { "word": "earnest", "note": "Very serious and sincere (an earnest student). It is not connected with earning money." }
+    ],
+    "members": [
+      {
+        "word": "earn",
+        "pos": "verb",
+        "role": "base",
+        "def": "To get money for the work you do; to get something because you deserve it.",
+        "bn": "উপার্জন করা, আয় করা; অর্জন করা",
+        "ipa": "/ɜːrn/",
+        "say": "URN",
+        "ex": {
+          "everyday": "My sister earns more than I do, but she works longer hours.",
+          "professional": "The firm earned a strong reputation for reliable service.",
+          "speaking": "I started to earn my own money when I was nineteen, by teaching children after class.",
+          "writing": "People who earn high salaries should pay a larger share of their income in tax."
+        },
+        "syn": ["make", "be paid", "gain"],
+        "ant": ["spend", "lose"],
+        "col": ["earn money", "earn a living", "earn a salary", "earn respect", "earn a degree", "earn a reputation"],
+        "grammar": "Transitive verb: earn + amount / money / respect. Common pattern: earn a living (BY doing / AS a job). Regular verb: earned.",
+        "mistakes": "You earn money by working but win money by luck: not \"earn a prize in the lottery\" but \"win a prize\". Do not say \"earn money from job\" without an article: \"from my job\".",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "You have to lEARN before you EARN — earn is hiding inside learn.",
+        "formation": "A base verb. earn + -er → earner; earn + -ings → earnings.",
+        "affixes": [],
+        "forms": ["earns", "earned", "earning"]
+      },
+      {
+        "word": "earnings",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The money that a person gets for work, or the profit that a company makes.",
+        "bn": "উপার্জন, আয়",
+        "ipa": "/ˈɜːrnɪŋz/",
+        "say": "UR-ningz",
+        "ex": {
+          "everyday": "He sends half of his earnings to his parents in the village.",
+          "professional": "The company reported record earnings for the third quarter.",
+          "speaking": "I save about a fifth of my monthly earnings for future travel.",
+          "writing": "Women's average earnings are still lower than men's in most countries."
+        },
+        "syn": ["income", "pay", "wages"],
+        "ant": ["spending", "losses"],
+        "col": ["average earnings", "annual earnings", "export earnings", "earnings growth", "loss of earnings", "lifetime earnings"],
+        "grammar": "Plural noun: always with -s and a plural verb (Earnings have risen). There is no singular \"an earning\".",
+        "mistakes": "Not \"my earning is low\" but \"my earnings are low\". Use a plural verb.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Earnings always come in the plural, like savings and belongings.",
+        "formation": "earn (verb) + -ing + -s → earnings (plural noun).",
+        "affixes": ["-ing"],
+        "forms": []
+      },
+      {
+        "word": "earner",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who earns money by working.",
+        "bn": "উপার্জনকারী",
+        "ipa": "/ˈɜːrnər/",
+        "say": "UR-ner",
+        "ex": {
+          "everyday": "My mother is the main earner in our family.",
+          "professional": "The new tax will affect high earners the most.",
+          "speaking": "I became an earner quite early because my family needed the extra income.",
+          "writing": "Low earners spend a much larger share of their income on food and rent."
+        },
+        "syn": ["worker", "breadwinner"],
+        "ant": ["dependent"],
+        "col": ["high earner", "low earner", "main earner", "wage earner", "top earner"],
+        "grammar": "Countable noun. Almost always used with a word before it: a high earner, the main earner, wage earners.",
+        "mistakes": "Do not use it alone as a job title. Not \"He is an earner in a bank\" but \"He works in a bank\" or \"He is a high earner\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "-er is the person who does it: a teacher teaches, an earner earns.",
+        "formation": "earn (verb) + -er (a person) → earner.",
+        "affixes": ["-er"],
+        "forms": ["earners"]
+      }
+    ]
+  },
+  {
+    "id": "expense",
+    "base": "expense",
+    "lists": ["oxford3000", "business", "everyday", "ielts"],
+    "topics": ["economy", "government"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "An expense is money you spend on something. Expensive describes something with a high price. Inexpensive is the polite opposite: not costing much. Expenditure is the formal word for the total money spent, especially by a government or company. Expend is the formal verb: to use up money, time or energy.",
+    "root": { "form": "ex- + pendere", "origin": "Latin", "meaning": "to weigh out, to pay out" },
+    "usage": {
+      "basic": "The government spends too much money on the army.",
+      "improved": "Government expenditure on the army is too high.",
+      "target": "expenditure",
+      "why": "\"Expenditure\" turns the action into a formal noun, which is the usual style in reports and IELTS Writing when you talk about public money.",
+      "avoid": "\"Expenditure\" is too formal for small personal spending. Do not say \"my expenditure on lunch\" — say \"what I spend on lunch\"."
+    },
+    "related": [
+      { "word": "spend", "note": "The everyday verb for using money. Expend is its formal relative and is used more for energy and effort." },
+      { "word": "budget", "note": "A plan that shows how much money you have and how you will spend it." },
+      { "word": "cost", "note": "The amount of money needed for something. An expense is a cost that you actually pay." }
+    ],
+    "lookalikes": [
+      { "word": "expand", "note": "To become bigger. Expend (with e) means to use up; expand (with a) means to grow." },
+      { "word": "expanse", "note": "A wide open area of land, sea or sky. One letter different from expense." }
+    ],
+    "members": [
+      {
+        "word": "expense",
+        "pos": "noun",
+        "role": "base",
+        "def": "Money that you spend on something; a thing that makes you spend money.",
+        "bn": "খরচ, ব্যয়",
+        "ipa": "/ɪkˈspens/",
+        "say": "ik-SPENS",
+        "ex": {
+          "everyday": "Rent is our biggest monthly expense.",
+          "professional": "Please keep your receipts so we can pay back your travel expenses.",
+          "speaking": "My main expenses are food and transport, because I still live with my parents.",
+          "writing": "The expense of raising children discourages many couples from having large families."
+        },
+        "syn": ["cost", "spending", "outlay"],
+        "ant": ["income"],
+        "col": ["living expenses", "travel expenses", "medical expenses", "cover expenses", "at the expense of", "unexpected expense"],
+        "grammar": "Countable or uncountable. The plural expenses often means money spent for work that your employer pays back. Fixed phrase: at the expense OF (causing harm to).",
+        "mistakes": "Do not confuse expense (noun) with expensive (adjective): not \"It is very expense\" but \"It is very expensive\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "EX = out, as in exit: an EXpense is money going OUT of your pocket.",
+        "formation": "From Latin expensa (money paid out). ex- (out) + pend / pens (pay).",
+        "affixes": ["ex-"],
+        "forms": ["expenses"]
+      },
+      {
+        "word": "expensive",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Costing a lot of money.",
+        "bn": "দামি, ব্যয়বহুল",
+        "ipa": "/ɪkˈspensɪv/",
+        "say": "ik-SPEN-siv",
+        "ex": {
+          "everyday": "This restaurant is too expensive for a normal weekday dinner.",
+          "professional": "Replacing the whole system would be expensive and slow.",
+          "speaking": "Housing is the most expensive part of living in my city.",
+          "writing": "Private health care is so expensive that only the rich can use it."
+        },
+        "syn": ["costly", "pricey", "high-priced"],
+        "ant": ["cheap", "inexpensive", "affordable"],
+        "col": ["very expensive", "too expensive", "expensive to run", "expensive mistake", "expensive taste", "increasingly expensive"],
+        "grammar": "Adjective. Comparative: more expensive; superlative: the most expensive. Pattern: expensive + to + verb (expensive to maintain).",
+        "mistakes": "A thing is expensive, but a price is high: not \"The price is expensive\" but \"The price is high\". Not \"expensiver\" but \"more expensive\".",
+        "cefr": "A1",
+        "freq": "high",
+        "memory": "expens(e) + ive = full of expense.",
+        "formation": "expense (noun) → expens- + -ive → expensive (adjective). The final e is dropped.",
+        "affixes": ["-ive"],
+        "forms": []
+      },
+      {
+        "word": "inexpensive",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not costing much money; low in price but still good.",
+        "bn": "কম দামি, সস্তা",
+        "ipa": "/ˌɪnɪkˈspensɪv/",
+        "say": "in-ik-SPEN-siv",
+        "ex": {
+          "everyday": "We found a clean, inexpensive hotel near the beach.",
+          "professional": "The team is looking for an inexpensive way to test the new product.",
+          "speaking": "Street food in my hometown is tasty and inexpensive, so I eat it quite often.",
+          "writing": "Solar lamps offer an inexpensive source of light for villages without electricity."
+        },
+        "syn": ["cheap", "affordable", "low-cost"],
+        "ant": ["expensive", "costly"],
+        "col": ["relatively inexpensive", "inexpensive way", "inexpensive hotel", "simple and inexpensive", "quick and inexpensive"],
+        "grammar": "Adjective. Before a noun (an inexpensive meal) or after be. Often used with relatively or fairly.",
+        "mistakes": "The prefix is in-, not un-: inexpensive, never \"unexpensive\". It is more polite than cheap, which can suggest poor quality.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "in- = not: NOT expensive. Use it when \"cheap\" might sound rude.",
+        "formation": "in- (not) + expensive → inexpensive.",
+        "affixes": ["in-", "-ive"],
+        "forms": []
+      },
+      {
+        "word": "expenditure",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The total amount of money that a government, company or person spends.",
+        "bn": "ব্যয়, মোট খরচ",
+        "ipa": "/ɪkˈspendɪtʃər/",
+        "say": "ik-SPEN-dih-cher",
+        "ex": {
+          "everyday": "The club treasurer wrote down every item of expenditure in a notebook.",
+          "professional": "Total expenditure on staff training rose by eight percent last year.",
+          "speaking": "I think public expenditure on libraries is money well spent.",
+          "writing": "Government expenditure on health should be increased in rural areas."
+        },
+        "syn": ["spending", "outlay", "costs"],
+        "ant": ["income", "revenue"],
+        "col": ["public expenditure", "government expenditure", "expenditure on education", "reduce expenditure", "total expenditure", "capital expenditure"],
+        "grammar": "Uncountable or countable; formal. Pattern: expenditure ON something (not \"for\" or \"in\"). Very common in IELTS Writing Task 1 charts.",
+        "mistakes": "Use on: not \"expenditure for education\" but \"expenditure on education\". In everyday talk, use spending instead.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Expenditure is \"spending\" wearing a suit — the same meaning, but for reports and essays.",
+        "formation": "expend (verb) + -iture → expenditure (noun).",
+        "affixes": ["ex-", "-ure"],
+        "forms": ["expenditures"]
+      },
+      {
+        "word": "expend",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To use up money, time or energy in order to do something (formal).",
+        "bn": "ব্যয় করা (শক্তি, সময় বা অর্থ)",
+        "ipa": "/ɪkˈspend/",
+        "say": "ik-SPEND",
+        "ex": {
+          "everyday": "I expended a lot of energy cleaning the whole house today.",
+          "professional": "We have expended considerable effort on improving customer support.",
+          "speaking": "I don't like to expend too much energy on things I cannot change.",
+          "writing": "Governments expend vast resources on defense while basic services remain weak."
+        },
+        "syn": ["use up", "spend", "consume"],
+        "ant": ["save", "conserve"],
+        "col": ["expend energy", "expend effort", "expend resources", "expend time", "expend money on"],
+        "grammar": "Transitive and formal. Pattern: expend something ON / IN doing something. Most often used with energy, effort, time and resources.",
+        "mistakes": "For ordinary shopping use spend, not expend: not \"I expended 500 taka on lunch\" but \"I spent 500 taka on lunch\". Do not confuse with expand (grow).",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "ex + SPEND: expend is simply a formal way to SPEND.",
+        "formation": "From Latin expendere: ex- (out) + pendere (to weigh, to pay). expend → expense, expenditure.",
+        "affixes": ["ex-"],
+        "forms": ["expends", "expended", "expending"]
+      }
+    ]
+  }
+]

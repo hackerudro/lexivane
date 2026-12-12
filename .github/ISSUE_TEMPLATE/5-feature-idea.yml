@@ -1,0 +1,36 @@
+name: Feature idea
+description: Suggest something Lexivane could do better for learners.
+title: "Idea: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the problem before the solution. A clear problem is more useful than a detailed design.
+        Lexivane is free, with no advertisements, no tracking and no paid online services. Ideas that need any of those cannot be accepted.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: Who has it, and when? What are they trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you do today instead
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Check
+      options:
+        - label: It works for guests, with no account.
+        - label: It needs no payment, no advertising, no tracking and no paid online service.
+          required: true
+        - label: It shows learners only figures that can be measured from real activity.

@@ -1,0 +1,950 @@
+[
+ {
+  "id": "doctor",
+  "base": "doctor",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "healthcare",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "education"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A doctor is a person who has been trained to treat sick people. The word first meant \"teacher\", and it is also the title of a person who has the highest university degree. That degree is a doctorate, and doctoral describes anything connected with it, such as a doctoral student.",
+  "root": {
+   "form": "doctor",
+   "origin": "Latin",
+   "meaning": "teacher (from docere, to teach)"
+  },
+  "usage": {
+   "basic": "She is studying for the highest university degree in chemistry.",
+   "improved": "She is studying for a doctorate in chemistry.",
+   "target": "doctorate",
+   "why": "\"Doctorate\" is the exact word for the highest university degree. One word replaces a long phrase, and it is the word used in applications and job descriptions.",
+   "avoid": "Do not say \"I am doing doctor\" for the degree; say \"I am doing a doctorate\" or \"a PhD\". In casual talk \"PhD\" is more common than \"doctorate\". Remember too that not everyone with the title \"Dr.\" is a medical doctor."
+  },
+  "related": [
+   {
+    "word": "physician",
+    "note": "A formal word, used mostly in American English, for a medical doctor."
+   },
+   {
+    "word": "surgeon",
+    "note": "A doctor who is trained to cut into the body to repair or remove a part of it."
+   },
+   {
+    "word": "PhD",
+    "note": "The most common kind of doctorate. People say \"She has a PhD in physics\" far more often than \"She has a doctorate in physics\"."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "doctrine",
+    "note": "A set of beliefs taught by a religion, a party or a government. It looks like doctor, but it is not about medicine or degrees."
+   }
+  ],
+  "members": [
+   {
+    "word": "doctor",
+    "pos": "noun",
+    "role": "base",
+    "def": "A person who has been trained to treat people who are ill or hurt.",
+    "bn": "ডাক্তার; চিকিৎসক",
+    "ipa": "/ˈdɑːktər/",
+    "say": "DOK-ter",
+    "ex": {
+     "everyday": "You should see a doctor if the cough does not go away.",
+     "professional": "The company doctor checks every new worker before the first day on the job.",
+     "speaking": "When I was a child, I wanted to be a doctor because our village did not have one.",
+     "writing": "Rural areas often have too few doctors, so patients must travel long distances for basic care."
+    },
+    "syn": [
+     "physician"
+    ],
+    "ant": [],
+    "col": [
+     "see a doctor",
+     "go to the doctor",
+     "call a doctor",
+     "a family doctor",
+     "a junior doctor",
+     "a doctor's appointment"
+    ],
+    "grammar": "Countable noun. See a doctor; go to the doctor. As a title it is written Dr. before a name: Dr. Rahman. The verb \"to doctor\" is a different, less common use: to change something in order to trick people (to doctor the figures).",
+    "mistakes": "Say \"I went to the doctor\" or \"I saw a doctor\", not \"I went to doctor\". Use the short title only with a name: \"Dr. Rahman is here\", but \"The doctor is here\", not \"The Dr. is here\".",
+    "cefr": "A1",
+    "freq": "high",
+    "senses": [
+     {
+      "id": "doctor|noun#2",
+      "def": "A person who has the highest degree that a university gives.",
+      "bn": "ডক্টরেট ডিগ্রিধারী ব্যক্তি",
+      "ex": "After six years of research she became a doctor of philosophy."
+     }
+    ],
+    "memory": "A doctor was first a teacher (Latin docere, to teach). A good doctor still teaches you how to stay well.",
+    "formation": "From Latin doctor (teacher), from docere (to teach). It is the base of the family.",
+    "affixes": [],
+    "forms": [
+     "doctors"
+    ]
+   },
+   {
+    "word": "doctoral",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with a doctorate, the highest university degree.",
+    "bn": "ডক্টরেট-সংক্রান্ত; পিএইচডি পর্যায়ের",
+    "ipa": "/ˈdɑːktərəl/",
+    "say": "DOK-ter-ul",
+    "ex": {
+     "everyday": "My cousin is a doctoral student, so she spends most of her day in the library.",
+     "professional": "The institute offers funding for doctoral research in public health.",
+     "speaking": "I'd like to do doctoral studies abroad one day, if I can get a scholarship.",
+     "writing": "Doctoral programs should train students not only to do research but also to teach."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a doctoral student",
+     "a doctoral degree",
+     "a doctoral thesis",
+     "doctoral research",
+     "a doctoral program",
+     "doctoral studies"
+    ],
+    "grammar": "Adjective, only before a noun: a doctoral student, doctoral research. It is not used after \"be\" and has no comparative. It refers to the university degree, never to medical doctors.",
+    "mistakes": "Doctoral is about the university degree, not about medicine. For hospital matters say \"medical\": medical advice, not \"doctoral advice\". The usual stress is on the first syllable: DOK-ter-ul.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "doctor + -al, like person → personal. A doctoral student is working to earn the title \"Dr.\"",
+    "formation": "doctor (noun) + -al → doctoral (adjective).",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "doctorate",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The highest degree that a university gives.",
+    "bn": "ডক্টরেট ডিগ্রি; বিশ্ববিদ্যালয়ের সর্বোচ্চ ডিগ্রি",
+    "ipa": "/ˈdɑːktərət/",
+    "say": "DOK-ter-ut",
+    "ex": {
+     "everyday": "My sister finally finished her doctorate after six long years.",
+     "professional": "Applicants for the post must hold a doctorate in a related subject.",
+     "speaking": "I'm not sure I want to do a doctorate, because it takes so many years of study.",
+     "writing": "A doctorate shows that a person can carry out original research without close supervision."
+    },
+    "syn": [
+     "PhD",
+     "doctoral degree"
+    ],
+    "ant": [],
+    "col": [
+     "a doctorate in physics",
+     "earn a doctorate",
+     "hold a doctorate",
+     "complete a doctorate",
+     "study for a doctorate",
+     "an honorary doctorate"
+    ],
+    "grammar": "Countable noun: a doctorate in + subject (a doctorate in law), from + university. Verbs: do, earn, complete, hold, be awarded a doctorate.",
+    "mistakes": "The preposition for the subject is in: \"a doctorate in history\", not \"a doctorate of history\" or \"a doctorate on history\". \"A doctorate degree\" is heard, but careful writers prefer \"a doctorate\" or \"a doctoral degree\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The ending -ate here sounds like \"ut\", not like \"eight\": DOK-ter-ut. A doctorate is what makes you a \"Dr.\" of your subject.",
+    "formation": "doctor (noun) + -ate → doctorate (noun, the degree).",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "doctorates"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "domestic",
+  "base": "domestic",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "government",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Domestic is the adjective: inside one country, not foreign; or connected with the home and family. Domestically is the adverb: inside the country. To domesticate an animal or plant is to change it over a long time from wild to one that lives with people or is grown by them. Domesticated describes an animal or plant that has been changed in this way.",
+  "root": {
+   "form": "domus",
+   "origin": "Latin",
+   "meaning": "house, home (domesticus: belonging to the house)"
+  },
+  "usage": {
+   "basic": "The airline has more flights inside the country than flights to other countries.",
+   "improved": "The airline has more domestic flights than international ones.",
+   "target": "domestic",
+   "why": "\"Domestic\" is the standard one-word way to say \"inside one country\", and it pairs naturally with \"international\" or \"foreign\".",
+   "avoid": "Do not use \"domestic\" to mean \"homemade\". Say \"homemade bread\", not \"domestic bread\". Also avoid \"a domestic\" as a noun for a house servant: it is old-fashioned and can sound rude."
+  },
+  "related": [
+   {
+    "word": "national",
+    "note": "Connected with a whole nation. National news is about the country; domestic news is the same thing seen as \"not foreign\"."
+   },
+   {
+    "word": "internal",
+    "note": "Inside a country, an organization or a body: internal affairs, internal email. Domestic is used for countries and homes only."
+   },
+   {
+    "word": "household",
+    "note": "All the people who live together in one home; before a noun it means \"of the home\": household chores, household goods."
+   },
+   {
+    "word": "tame",
+    "note": "A tame animal is one animal that is not afraid of people. A domesticated animal belongs to a kind that has lived with people for many generations."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "dominant",
+    "note": "More powerful or more important than others. It begins with the same letters, but its meaning is about power, not about home or country."
+   }
+  ],
+  "members": [
+   {
+    "word": "domestic",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Inside one country; not foreign or international.",
+    "bn": "অভ্যন্তরীণ; দেশীয়",
+    "ipa": "/dəˈmestɪk/",
+    "say": "duh-MES-tik",
+    "ex": {
+     "everyday": "We took a domestic flight to the coast, so we did not need our passports.",
+     "professional": "The factory sells most of its products on the domestic market.",
+     "speaking": "I prefer domestic travel because there is still so much of my own country that I haven't seen.",
+     "writing": "Governments often protect domestic industries by taxing imported goods."
+    },
+    "syn": [
+     "national",
+     "internal",
+     "home"
+    ],
+    "ant": [
+     "foreign",
+     "international"
+    ],
+    "col": [
+     "domestic flights",
+     "the domestic market",
+     "domestic policy",
+     "domestic violence",
+     "domestic animals",
+     "domestic chores"
+    ],
+    "grammar": "Adjective, almost always before a noun: domestic flights, domestic policy, domestic chores. It does not take \"very\". Gross domestic product (GDP) is the value of everything that a country produces in a year.",
+    "mistakes": "For products, domestic means \"made in this country\", not \"made in the kitchen\": domestic cars are cars made in your own country. For food made at home say \"homemade food\", not \"domestic food\".",
+    "cefr": "B2",
+    "freq": "high",
+    "senses": [
+     {
+      "id": "domestic|adjective#2",
+      "def": "Connected with the home, housework or family life.",
+      "bn": "গৃহস্থালি; পারিবারিক",
+      "ex": "My brother and I share the domestic chores equally."
+     }
+    ],
+    "memory": "Latin domus = house. Domestic work is work in the house; domestic news is news about your \"home\" country.",
+    "formation": "From Latin domesticus (belonging to the house), from domus (house). It is the base of the family.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "domestically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Inside one's own country, not abroad.",
+    "bn": "দেশের অভ্যন্তরে; দেশীয়ভাবে",
+    "ipa": "/dəˈmestɪkli/",
+    "say": "duh-MES-tik-lee",
+    "ex": {
+     "everyday": "Most of the rice we eat is grown domestically.",
+     "professional": "The company sells half of its output domestically and exports the rest.",
+     "speaking": "I've only traveled domestically so far, but I hope to go abroad next year.",
+     "writing": "Countries that produce enough food domestically are less affected by sudden rises in world prices."
+    },
+    "syn": [
+     "nationally",
+     "internally",
+     "at home"
+    ],
+    "ant": [
+     "abroad",
+     "internationally",
+     "overseas"
+    ],
+    "col": [
+     "produced domestically",
+     "grown domestically",
+     "sell domestically",
+     "travel domestically",
+     "domestically produced goods",
+     "both domestically and internationally"
+    ],
+    "grammar": "Adverb. After the verb (sell domestically) or before a past participle (domestically produced). It often appears in the pair \"domestically and internationally\".",
+    "mistakes": "Spelling: domestic + -ally = domestically, not \"domesticly\". The letters -al- are written but hardly pronounced: duh-MES-tik-lee.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Domestically is the opposite of \"abroad\": made domestically = made at home, in your own country.",
+    "formation": "domestic (adjective) + -ally → domestically (adverb).",
+    "affixes": [
+     "-ally"
+    ],
+    "forms": []
+   },
+   {
+    "word": "domesticate",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To change a wild animal or plant over a long time so that it can live with people or be grown by them.",
+    "bn": "পোষ মানানো; গৃহপালিত করা",
+    "ipa": "/dəˈmestɪkeɪt/",
+    "say": "duh-MES-tih-kayt",
+    "ex": {
+     "everyday": "You cannot domesticate a tiger just by feeding it every day.",
+     "professional": "The museum's new display shows how early farmers domesticated wild grasses.",
+     "speaking": "I think dogs were the first animals that people domesticated, and they are still our closest friends.",
+     "writing": "Once humans began to domesticate plants and animals, they no longer needed to move in search of food."
+    },
+    "syn": [
+     "tame",
+     "cultivate"
+    ],
+    "ant": [],
+    "col": [
+     "domesticate animals",
+     "domesticate plants",
+     "domesticate crops",
+     "domesticate the horse",
+     "first domesticated in"
+    ],
+    "grammar": "Transitive verb: domesticate an animal or a plant. It is often passive: Cattle were domesticated a very long time ago. The noun is domestication (the domestication of the horse).",
+    "mistakes": "Domesticate is about a whole kind of animal over many generations. For one wild animal that learns not to fear people, use tame: \"He tamed the bird\", not \"He domesticated the bird\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "domestic + -ate (to make): to make an animal \"of the house\". The wolf was domesticated and became the dog.",
+    "formation": "domestic (adjective) + -ate (to make) → domesticate (verb).",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "domesticates",
+     "domesticated",
+     "domesticating"
+    ]
+   },
+   {
+    "word": "domesticated",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "(Of an animal or plant) of a kind that lives with people or is grown by them; not wild.",
+    "bn": "গৃহপালিত; পোষ মানা",
+    "ipa": "/dəˈmestɪkeɪtɪd/",
+    "say": "duh-MES-tih-kay-tid",
+    "ex": {
+     "everyday": "Cats are domesticated animals, but they still love to hunt.",
+     "professional": "The farm keeps only domesticated breeds that are suited to the local climate.",
+     "speaking": "I grew up with domesticated animals like cows and goats, so I'm not afraid of them.",
+     "writing": "Domesticated crops usually give more food than their wild relatives but need more care."
+    },
+    "syn": [
+     "tame"
+    ],
+    "ant": [
+     "wild"
+    ],
+    "col": [
+     "domesticated animals",
+     "domesticated plants",
+     "domesticated crops",
+     "a domesticated species",
+     "fully domesticated"
+    ],
+    "grammar": "Adjective, before a noun (domesticated animals) or after \"be\" (The horse is fully domesticated). The same spelling is the past form of the verb domesticate. As a joke, a domesticated person is one who has become good at housework.",
+    "mistakes": "Domestic animals and domesticated animals are close in meaning, and both are correct. But for a country the word is always domestic: say \"domestic flights\" and \"domestic policy\", never \"domesticated flights\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Domesticated = made domestic. Wild → domesticated: wolf → dog, wild grass → wheat.",
+    "formation": "domesticate (verb) + -ed → domesticated (adjective). Only -d is added because the verb already ends in -e.",
+    "affixes": [
+     "-ate",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "dose",
+  "base": "dose",
+  "lists": [
+   "healthcare",
+   "science",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "science"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A dose is the amount of a medicine that you take at one time. Dosage is the plan for a medicine: how much to take and how often. An overdose is too much of a drug taken at one time, which can be dangerous.",
+  "root": {
+   "form": "dosis",
+   "origin": "Greek",
+   "meaning": "a giving; a portion that is given"
+  },
+  "usage": {
+   "basic": "Take the right amount of the medicine twice a day.",
+   "improved": "Take one dose of the medicine twice a day.",
+   "target": "dose",
+   "why": "A dose is one measured amount of medicine taken at one time. The word is exact, and it is the one used on medicine labels and by doctors.",
+   "avoid": "Do not use \"dose\" for ordinary food or drink. \"A dose of rice\" sounds like a joke; say \"a portion of rice\" or \"a helping of rice\". (The informal phrase \"a dose of reality\" is fine: it treats an unpleasant truth like medicine.)"
+  },
+  "related": [
+   {
+    "word": "prescription",
+    "note": "The doctor's written order for a medicine. It tells the pharmacist which medicine to give and tells you the dosage."
+   },
+   {
+    "word": "portion",
+    "note": "An amount of food for one person. Food comes in portions; medicine comes in doses."
+   },
+   {
+    "word": "medication",
+    "note": "A formal word for medicine, especially medicine that a person takes regularly."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "doze",
+    "note": "To sleep lightly for a short time. Doze has a /z/ sound and rhymes with \"nose\"; dose has an /s/ sound."
+   }
+  ],
+  "members": [
+   {
+    "word": "dose",
+    "pos": "noun",
+    "role": "base",
+    "def": "The amount of a medicine or drug that is taken at one time.",
+    "bn": "ওষুধের মাত্রা; ডোজ",
+    "ipa": "/doʊs/",
+    "say": "DOHSS",
+    "ex": {
+     "everyday": "Give the child one dose of the syrup after breakfast.",
+     "professional": "The nurse records every dose in the patient's file.",
+     "speaking": "I forgot to take my evening dose yesterday, so I set an alarm on my phone today.",
+     "writing": "Patients who miss doses of their medicine may recover more slowly, so clear instructions are essential."
+    },
+    "syn": [
+     "amount",
+     "measure",
+     "quantity"
+    ],
+    "ant": [],
+    "col": [
+     "a dose of medicine",
+     "a high dose",
+     "a low dose",
+     "take a dose",
+     "miss a dose",
+     "the recommended dose"
+    ],
+    "grammar": "Countable noun: a dose of + medicine (a dose of antibiotics). Common adjectives: high, low, large, small, daily, single. Informal and figurative: a dose of reality, a dose of good luck. The verb \"to dose someone\" (to give medicine) exists but is less common.",
+    "mistakes": "Do not confuse dose and dosage: \"Take one dose now\" (one amount), not \"Take one dosage now\". The s is pronounced /s/: dose rhymes with \"close\" in \"a close friend\", not with \"nose\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "One DOSE = one go of medicine. It rhymes with \"close\" as in \"a close friend\".",
+    "formation": "From Greek dosis (a giving, a portion), through Latin and French. It is the base of the family.",
+    "affixes": [],
+    "forms": [
+     "doses"
+    ]
+   },
+   {
+    "word": "dosage",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The amount of a medicine that should be taken and how often, as decided by a doctor or written on the label.",
+    "bn": "সেবনমাত্রা; ওষুধ সেবনের নিয়ম",
+    "ipa": "/ˈdoʊsɪdʒ/",
+    "say": "DOH-sij",
+    "ex": {
+     "everyday": "Check the dosage on the box before you give the tablets to a child.",
+     "professional": "The doctor lowered the dosage because the patient felt sleepy all day.",
+     "speaking": "My father's doctor changed his dosage last month, and he feels much better now.",
+     "writing": "The correct dosage depends on the patient's age and weight, so medicines should never be shared."
+    },
+    "syn": [
+     "amount",
+     "dose"
+    ],
+    "ant": [],
+    "col": [
+     "the recommended dosage",
+     "the correct dosage",
+     "increase the dosage",
+     "reduce the dosage",
+     "exceed the dosage",
+     "dosage instructions"
+    ],
+    "grammar": "Usually a singular or uncountable noun: the dosage, the correct dosage of a drug. A dose is one amount taken at one time; the dosage is the whole plan (for example, one tablet three times a day).",
+    "mistakes": "Do not use dosage for a single amount: say \"I took a dose this morning\", not \"I took a dosage this morning\". In everyday speech people sometimes mix the two words, but labels and careful writing keep the difference.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "DosAGE ends like packAGE: the whole package of instructions. A dose is just one piece of it.",
+    "formation": "dose (noun) + -age → dosage (noun). The final -e of dose is dropped.",
+    "affixes": [
+     "-age"
+    ],
+    "forms": [
+     "dosages"
+    ]
+   },
+   {
+    "word": "overdose",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Too much of a drug or medicine taken at one time, which can make a person very ill or kill them.",
+    "bn": "মাত্রাতিরিক্ত সেবন; অতিরিক্ত মাত্রা",
+    "ipa": "/ˈoʊvərdoʊs/",
+    "say": "OH-ver-dohss",
+    "ex": {
+     "everyday": "Keep medicines locked away so that a child cannot take an overdose by accident.",
+     "professional": "Hospital staff are trained to treat an overdose as quickly as possible.",
+     "speaking": "I read every label carefully, because even an overdose of ordinary painkillers can be dangerous.",
+     "writing": "Clear labels and smaller packets can reduce the risk of an accidental overdose at home."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a drug overdose",
+     "an accidental overdose",
+     "take an overdose",
+     "die of an overdose",
+     "a fatal overdose",
+     "an overdose of painkillers"
+    ],
+    "grammar": "Countable noun: an overdose of + drug (an overdose of sleeping pills). The stress is on the first part: OH-ver-dohss. The same word is a verb, usually with on: He overdosed on painkillers. Informally it is also used for too much of anything: an overdose of television.",
+    "mistakes": "Write it as one word: overdose, not \"over dose\". Do not use it for an amount that is only large: a high dose is planned by a doctor, but an overdose is more than the body can safely take.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "over- means \"too much\" (overeat, oversleep, overwork). Overdose = too much of a dose.",
+    "formation": "over- (too much) + dose (noun) → overdose (noun).",
+    "affixes": [
+     "over-"
+    ],
+    "forms": [
+     "overdoses"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "drain",
+  "base": "drain",
+  "lists": [
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "environment",
+   "urbanization",
+   "economy"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Drain is the action: to make water or another liquid flow away, or to use up someone's energy or money. A drain is a pipe or hole that carries waste water away, or something that keeps using up money or strength. Drainage is the system or process by which water flows away from land, streets or buildings. Drained describes a person who has no energy left.",
+  "root": {
+   "form": "drēahnian",
+   "origin": "Old English",
+   "meaning": "to strain liquid out of something; related to the word dry"
+  },
+  "usage": {
+   "basic": "After the long meeting I was very, very tired.",
+   "improved": "After the long meeting I felt completely drained.",
+   "target": "drained",
+   "why": "\"Drained\" says that all your energy has flowed out of you, like water out of a sink. It is stronger and more exact than \"very tired\".",
+   "avoid": "\"Drained\" is for deep tiredness of body or mind after hard effort or strong feelings. Do not use it for ordinary sleepiness at bedtime; say \"I'm sleepy\"."
+  },
+  "related": [
+   {
+    "word": "sewer",
+    "note": "A large underground pipe that carries waste water away from many buildings. The drains of a street lead into the sewer."
+   },
+   {
+    "word": "gutter",
+    "note": "The channel at the edge of a road or a roof that carries rainwater to a drain."
+   },
+   {
+    "word": "exhausted",
+    "note": "Extremely tired. It is the closest word to drained, and it is a little more neutral and more common in formal writing."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "drown",
+    "note": "To die because you are under water and cannot breathe. It begins with the same letters and is also about water, but the meaning is very different."
+   }
+  ],
+  "members": [
+   {
+    "word": "drain",
+    "pos": "verb",
+    "role": "base",
+    "def": "To make water or another liquid flow away from something; or to slowly use up someone's energy, money or strength.",
+    "bn": "পানি নিষ্কাশন করা; নিঃশেষ করা",
+    "ipa": "/dreɪn/",
+    "say": "DRAYN",
+    "ex": {
+     "everyday": "Boil the rice for ten minutes, then drain the water carefully.",
+     "professional": "Workers drained the flooded basement before they checked the wiring.",
+     "speaking": "Long video calls drain my energy much more than face-to-face meetings do.",
+     "writing": "Caring for an aging population can drain public funds unless governments plan ahead."
+    },
+    "syn": [
+     "empty",
+     "pour off",
+     "use up",
+     "exhaust"
+    ],
+    "ant": [
+     "fill"
+    ],
+    "col": [
+     "drain the water",
+     "drain the land",
+     "drain away",
+     "drain someone's energy",
+     "drain resources",
+     "drain the battery"
+    ],
+    "grammar": "Transitive: drain something (drain the tank, drain the rice). Intransitive: The water drained away; Leave the dishes to drain. With energy or money: The work drained him; drain someone of energy. An activity that tires you is draining: a draining day.",
+    "mistakes": "For tiredness, the thing drains the person: say \"The work drained me\" or \"I felt drained\", not \"I drained after work\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Drain has RAIN inside it: after the rain, the water must drain away.",
+    "formation": "A native English word, from Old English. It is the base of the family.",
+    "affixes": [],
+    "forms": [
+     "drains",
+     "drained",
+     "draining"
+    ]
+   },
+   {
+    "word": "drain",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A pipe or hole that carries waste water away; or something that keeps using up money, time or energy.",
+    "bn": "নর্দমা; নালা; (অর্থ বা শক্তি) ক্ষয়ের কারণ",
+    "ipa": "/dreɪn/",
+    "say": "DRAYN",
+    "ex": {
+     "everyday": "The kitchen drain is blocked again, so the sink will not empty.",
+     "professional": "The old machines are a drain on the budget because they break down every month.",
+     "speaking": "In my area the drains overflow whenever it rains heavily, and the streets fill with dirty water.",
+     "writing": "The loss of skilled workers to richer countries, often called the brain drain, can weaken a developing economy."
+    },
+    "syn": [
+     "pipe",
+     "sewer",
+     "burden"
+    ],
+    "ant": [],
+    "col": [
+     "a blocked drain",
+     "unblock a drain",
+     "an open drain",
+     "a drain on resources",
+     "the brain drain",
+     "down the drain"
+    ],
+    "grammar": "Countable noun: a drain, the drains. Pattern for the second meaning: a drain on + money, time, energy or resources. Idiom: money or work that goes \"down the drain\" is wasted. \"The brain drain\" is the movement of educated people to other countries.",
+    "mistakes": "The preposition is on: \"a drain on our savings\", not \"a drain of our savings\" or \"a drain for our savings\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Money \"down the drain\" is gone, like dirty water down the hole in the sink.",
+    "formation": "drain (verb) → drain (noun): the same spelling, used as a thing. No ending is added.",
+    "affixes": [],
+    "forms": [
+     "drains"
+    ]
+   },
+   {
+    "word": "drainage",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The system or process by which water or waste liquid flows away from land, streets or buildings.",
+    "bn": "নিষ্কাশন ব্যবস্থা; পানি নিষ্কাশন",
+    "ipa": "/ˈdreɪnɪdʒ/",
+    "say": "DRAY-nij",
+    "ex": {
+     "everyday": "The garden floods every monsoon because the drainage is so poor.",
+     "professional": "The engineers designed a new drainage system for the housing project.",
+     "speaking": "Poor drainage is one of the biggest problems in my city during the rainy season.",
+     "writing": "Rapidly growing cities must invest in drainage if they are to avoid serious flooding."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a drainage system",
+     "poor drainage",
+     "good drainage",
+     "improve drainage",
+     "a drainage ditch",
+     "drainage channels"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". It is often used before another noun: drainage system, drainage pipe, drainage ditch. A drain is one pipe or hole; drainage is the whole system or process.",
+    "mistakes": "Do not make it plural or countable: say \"The city needs better drainage\", not \"better drainages\" or \"a better drainage\". For one pipe, use drain.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "drain + -age, like store → storage. Storage is how things are kept; drainage is how water gets away.",
+    "formation": "drain (verb) + -age → drainage (noun).",
+    "affixes": [
+     "-age"
+    ],
+    "forms": []
+   },
+   {
+    "word": "drained",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very tired, with no energy left in body or mind.",
+    "bn": "নিঃশেষিত; অবসন্ন; অত্যন্ত ক্লান্ত",
+    "ipa": "/dreɪnd/",
+    "say": "DRAYND",
+    "ex": {
+     "everyday": "I felt completely drained after looking after three small children all day.",
+     "professional": "By the end of the audit week the whole team looked drained.",
+     "speaking": "After my final exams I was so drained that I slept for almost two days.",
+     "writing": "Employees who feel drained every evening are unlikely to do their best work for long."
+    },
+    "syn": [
+     "exhausted",
+     "worn out",
+     "tired"
+    ],
+    "ant": [
+     "energetic",
+     "refreshed"
+    ],
+    "col": [
+     "feel drained",
+     "look drained",
+     "completely drained",
+     "emotionally drained",
+     "physically drained",
+     "drained of energy"
+    ],
+    "grammar": "Adjective, usually after feel, be or look: I feel drained. Common adverbs: completely, totally, emotionally, physically. Pattern: drained of + energy, color or strength. The same spelling is the past form of the verb drain (She drained the rice).",
+    "mistakes": "Drained is the feeling; draining is the cause. Say \"I am drained\" and \"The day was draining\", not \"I am draining\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Think of a phone at 1% battery: fully drained. That is you after a very hard day.",
+    "formation": "drain (verb) + -ed → drained (adjective).",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "dwell",
+  "base": "dwell",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "urbanization",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Dwell is a formal or literary verb: to live in a place. With \"on\", it means to keep thinking or talking about something, usually something unpleasant. A dweller is a person or animal that lives in the place that is named, as in \"city dweller\". A dwelling is a formal word for a house, apartment or other place where people live.",
+  "root": {
+   "form": "dwellan",
+   "origin": "Old English",
+   "meaning": "to delay or hold back; later, to stay in a place and so to live there"
+  },
+  "usage": {
+   "basic": "People who live in cities often have less space than people in villages.",
+   "improved": "City dwellers often have less space than people in villages.",
+   "target": "dwellers",
+   "why": "\"City dwellers\" is a neat, slightly formal phrase for \"people who live in cities\". It is common in essays and news reports about urban life.",
+   "avoid": "Do not use \"dwell\" for \"live\" in ordinary speech. \"I dwell in Dhaka\" sounds like a line from an old story; say \"I live in Dhaka\". In modern English the common uses are \"dwell on something\", \"city dweller\", and \"dwelling\" in formal or official writing."
+  },
+  "related": [
+   {
+    "word": "reside",
+    "note": "A formal verb for \"live in a place\", used in official and legal English. It sounds official; dwell sounds literary."
+   },
+   {
+    "word": "inhabitant",
+    "note": "A person or animal that lives in a place. It can stand alone (the inhabitants of the island), while dweller usually needs a word in front."
+   },
+   {
+    "word": "housing",
+    "note": "Houses and apartments in general, as a subject for planners and governments. One dwelling is one home; housing is all of them together."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "dwindle",
+    "note": "To become smaller or fewer little by little. It begins with the same letters, but it is not connected with living in a place."
+   }
+  ],
+  "members": [
+   {
+    "word": "dwell",
+    "pos": "verb",
+    "role": "base",
+    "def": "To live in a place (formal or literary). With \"on\": to keep thinking or talking about something, especially something unpleasant.",
+    "bn": "বাস করা; বসবাস করা; (কোনো বিষয় নিয়ে) পড়ে থাকা",
+    "ipa": "/dwel/",
+    "say": "DWEL",
+    "ex": {
+     "everyday": "In the old story, a giant dwells in a cave at the top of the mountain.",
+     "professional": "Let us not dwell on last year's losses; the question is what we do next.",
+     "speaking": "I try not to dwell on my mistakes, because worrying about them doesn't change anything.",
+     "writing": "Those who dwell in crowded informal settlements are often the first to suffer when a city floods."
+    },
+    "syn": [
+     "live",
+     "reside",
+     "inhabit"
+    ],
+    "ant": [],
+    "col": [
+     "dwell on the past",
+     "dwell on a problem",
+     "dwell on mistakes",
+     "dwell in a cave",
+     "dwell among the trees"
+    ],
+    "grammar": "Intransitive verb. dwell in, at or among + place (formal or literary). dwell on or upon + a subject (common in everyday English). Past tense and past participle: dwelt or dwelled; both are correct.",
+    "mistakes": "Do not use dwell for live in normal conversation: say \"I live in an apartment\", not \"I dwell in an apartment\". Dwell also needs a preposition: \"dwell in a cave\", \"dwell on a problem\", not \"dwell a cave\" or \"dwell a problem\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "To dwell on something is to let your mind \"live\" in it: your thoughts move in and will not move out.",
+    "formation": "A native English word, from Old English. It is the base of the family.",
+    "affixes": [],
+    "forms": [
+     "dwells",
+     "dwelt",
+     "dwelled",
+     "dwelling"
+    ]
+   },
+   {
+    "word": "dweller",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person or animal that lives in the place that is named.",
+    "bn": "বাসিন্দা; অধিবাসী",
+    "ipa": "/ˈdwelər/",
+    "say": "DWEL-er",
+    "ex": {
+     "everyday": "As a city dweller, my cousin was surprised by how dark the village was at night.",
+     "professional": "The survey asked apartment dwellers what they wanted most from a new building.",
+     "speaking": "I'm a city dweller through and through, so I get bored after two days in the countryside.",
+     "writing": "Urban dwellers generally have better access to hospitals than people in remote areas."
+    },
+    "syn": [
+     "resident",
+     "inhabitant",
+     "occupant"
+    ],
+    "ant": [],
+    "col": [
+     "city dwellers",
+     "urban dwellers",
+     "rural dwellers",
+     "slum dwellers",
+     "apartment dwellers",
+     "cave dwellers"
+    ],
+    "grammar": "Countable noun, almost always after a word that names the place: city dweller, forest dweller, cave dweller. It is rarely used alone; for \"the people who live here\", say residents.",
+    "mistakes": "Dweller sounds odd alone or with \"of\": say \"city dwellers\" or \"the residents of the building\", not \"the dwellers of the building\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-er = the one who does it. A city dweller dwells (lives) in a city.",
+    "formation": "dwell (verb) + -er → dweller (noun, a person or animal).",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "dwellers"
+    ]
+   },
+   {
+    "word": "dwelling",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A house, apartment or other place where a person lives (a formal word).",
+    "bn": "বাসস্থান; আবাস; বাসগৃহ",
+    "ipa": "/ˈdwelɪŋ/",
+    "say": "DWEL-ing",
+    "ex": {
+     "everyday": "The old dwelling at the end of the lane has been empty for years.",
+     "professional": "The plan allows two hundred new dwellings on the site of the old factory.",
+     "speaking": "In my grandparents' village, a typical dwelling was a small house with a tin roof and a yard.",
+     "writing": "Every dwelling should have clean water and safe electricity, whatever the income of the family inside."
+    },
+    "syn": [
+     "home",
+     "house",
+     "residence"
+    ],
+    "ant": [],
+    "col": [
+     "a private dwelling",
+     "a single-family dwelling",
+     "new dwellings",
+     "a dwelling place",
+     "a temporary dwelling",
+     "cave dwellings"
+    ],
+    "grammar": "Countable noun, formal. It is used in law, planning, census reports and history: 200 new dwellings, ancient cave dwellings. In everyday English say house, home or apartment.",
+    "mistakes": "Do not use dwelling in friendly conversation: \"Welcome to my dwelling\" sounds like a joke. Say \"Welcome to my home\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A dwelling is where someone dwells. Planners count dwellings; families call them homes.",
+    "formation": "dwell (verb) + -ing → dwelling (noun, a place where someone lives).",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": [
+     "dwellings"
+    ]
+   }
+  ]
+ }
+]

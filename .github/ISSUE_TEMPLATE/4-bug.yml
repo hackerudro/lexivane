@@ -1,0 +1,74 @@
+name: Bug
+description: Something in the website, the workspace or the single-file edition does not work as it should.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not report a security problem here: follow `SECURITY.md`.
+        Do not include passwords, keys, tokens or anyone's personal data. Remove them from screenshots too.
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: Step by step, so someone else can do the same.
+      placeholder: |
+        1. Opened Revision
+        2. Answered three cards
+        3. Pressed "Finish"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Include the exact text of any message. A screenshot helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Where
+      options:
+        - The public website
+        - The learning workspace (hosted)
+        - The single-file edition (Lexivane.html)
+        - A local development copy
+        - The administration workspace
+        - A script or the build
+    validations:
+      required: true
+  - type: dropdown
+    id: account
+    attributes:
+      label: Guest or signed in
+      options:
+        - Guest
+        - Signed in
+        - Does not apply
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser, version and device
+      placeholder: "Firefox 133 on Windows 11; or Chrome on an Android phone"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: If you know it.
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Does it happen every time? Did it work before?

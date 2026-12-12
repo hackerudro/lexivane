@@ -1,0 +1,43 @@
+# Checks every pull request. It needs no secrets: it installs the locked dependencies, validates
+# the vocabulary and runs the tests. Database tests run in an in-process Postgres, so no Supabase
+# project is involved. Nothing is built for deployment and nothing is published from here.
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install the locked dependencies
+        run: npm ci
+
+      - name: Validate the vocabulary and run the unit tests
+        run: npm run validate && npm test
+
+      - name: Run the database tests (in-process Postgres)
+        run: npm run test:db
+
+      - name: Check that docs/COVERAGE.md matches the data
+        run: node scripts/coverage.mjs --check
+
+      - name: Look for secrets, dumps and real email addresses
+        run: node scripts/check-secrets.mjs

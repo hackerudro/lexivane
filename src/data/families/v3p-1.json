@@ -1,0 +1,1096 @@
+[
+ {
+  "id": "watch",
+  "base": "watch",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "government"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Watch is the action: to look at something for some time and pay attention to what happens. A watch is also the small clock you wear on your wrist, and the act of guarding or looking out (\"keep watch\"). Watchful describes a person who is paying careful attention. A watchman is a person whose job is to guard a building. A watchdog is a dog that guards a place, or a person or group that checks that companies and public bodies behave properly.",
+  "root": {
+   "form": "wæccan",
+   "origin": "Old English",
+   "meaning": "to be awake, to stay awake and keep guard"
+  },
+  "usage": {
+   "basic": "The teacher looked carefully at the children all the time while they crossed the road.",
+   "improved": "The teacher kept a watchful eye on the children while they crossed the road.",
+   "target": "watchful",
+   "why": "\"Keep a watchful eye on\" says in one natural phrase that someone is looking carefully and is ready to act if there is danger.",
+   "avoid": "Do not use \"watch\" for a quick look, or for things that do not move or change. \"I watched the photo\" sounds wrong; say \"I looked at the photo\". We watch things that happen over time: a match, a film, a child playing."
+  },
+  "related": [
+   {
+    "word": "look",
+    "note": "To turn your eyes toward something on purpose. You look at a photo, but you watch a film."
+   },
+   {
+    "word": "see",
+    "note": "To notice something with your eyes, often without trying. You can see a bird by accident; you watch it when you follow what it does."
+   },
+   {
+    "word": "observe",
+    "note": "A more formal word: to watch something carefully in order to learn about it."
+   },
+   {
+    "word": "guard",
+    "note": "To protect a person or place from danger. A watchman guards a building."
+   }
+  ],
+  "members": [
+   {
+    "word": "watch",
+    "pos": "verb",
+    "role": "base",
+    "def": "To look at something or someone for some time and pay attention to what happens.",
+    "bn": "দেখা; লক্ষ করা; নজর রাখা",
+    "ipa": "/wɑːtʃ/",
+    "say": "WOCH",
+    "ex": {
+     "everyday": "We watched a cricket match on television last night.",
+     "professional": "The managers are watching the costs of the project very closely.",
+     "speaking": "In my free time I like to watch documentaries about nature and history.",
+     "writing": "Parents should watch how much time their children spend in front of screens."
+    },
+    "syn": [
+     "observe",
+     "view",
+     "look at"
+    ],
+    "ant": [
+     "ignore"
+    ],
+    "col": [
+     "watch television",
+     "watch a film",
+     "watch closely",
+     "watch carefully",
+     "watch out for",
+     "watch your step"
+    ],
+    "grammar": "Transitive or intransitive. Patterns: watch something; watch someone do something or watch someone doing something (I watched him leave / leaving). \"Watch out!\" is a warning. The -ing noun appears in compounds such as birdwatching.",
+    "mistakes": "Do not say \"I watched him to cross the road\". After watch + a person, use the base verb or the -ing form: \"I watched him cross the road\" or \"I watched him crossing the road\".",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "You look at a photo, you see things by accident, but you WATCH things that move and change: a match, a film, the clock.",
+    "formation": "The base word of the family. It comes from an Old English verb that meant to stay awake.",
+    "affixes": [],
+    "forms": [
+     "watches",
+     "watched",
+     "watching"
+    ]
+   },
+   {
+    "word": "watch",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A small clock that you wear on your wrist.",
+    "bn": "হাতঘড়ি; ঘড়ি",
+    "ipa": "/wɑːtʃ/",
+    "say": "WOCH",
+    "ex": {
+     "everyday": "My watch is five minutes fast, so I am never late.",
+     "professional": "He looked at his watch twice during the meeting, which seemed rude.",
+     "speaking": "My father gave me a watch when I passed my exams, and I still wear it every day.",
+     "writing": "Today even a cheap watch can count steps and measure sleep as well as show the time."
+    },
+    "syn": [
+     "wristwatch",
+     "timepiece"
+    ],
+    "ant": [],
+    "col": [
+     "wear a watch",
+     "look at your watch",
+     "check your watch",
+     "a digital watch",
+     "keep watch",
+     "on watch"
+    ],
+    "grammar": "Countable noun: a watch, two watches. In the sense of guarding it is used without \"a\" in fixed phrases: keep watch (over something), be on watch, be on the watch for something.",
+    "mistakes": "A watch is worn on the body; a clock stands on a table or hangs on a wall. Do not say \"the watch on the classroom wall\"; say \"the clock on the classroom wall\".",
+    "cefr": "A1",
+    "senses": [
+     {
+      "id": "watch|noun#2",
+      "def": "The act of watching or guarding something carefully, or a period of time when someone does this.",
+      "bn": "পাহারা; নজরদারি",
+      "ex": "Two soldiers kept watch at the gate all night."
+     }
+    ],
+    "freq": "high",
+    "memory": "You WATCH the time on your WATCH: one word for the action and for the small clock on your wrist.",
+    "formation": "watch (verb) → watch (noun), with no change of form.",
+    "affixes": [],
+    "forms": [
+     "watches"
+    ]
+   },
+   {
+    "word": "watchful",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Paying careful attention to what is happening, so that you notice any danger or problem quickly.",
+    "bn": "সতর্ক; সজাগ",
+    "ipa": "/ˈwɑːtʃfəl/",
+    "say": "WOCH-ful",
+    "ex": {
+     "everyday": "The mother duck stayed watchful while her ducklings swam near the bank.",
+     "professional": "Under the watchful eye of a senior nurse, the trainees gave their first injections.",
+     "speaking": "When I walk home late at night, I try to stay watchful and keep my phone in my pocket.",
+     "writing": "Citizens must remain watchful if hard-won freedoms are to be protected."
+    },
+    "syn": [
+     "alert",
+     "attentive",
+     "observant",
+     "vigilant"
+    ],
+    "ant": [
+     "careless",
+     "inattentive"
+    ],
+    "col": [
+     "a watchful eye",
+     "remain watchful",
+     "stay watchful",
+     "watchful parents",
+     "under the watchful eye of",
+     "watchful waiting"
+    ],
+    "grammar": "Adjective. Before a noun (a watchful eye) or after be / stay / remain (stay watchful). Very common in two phrases: keep a watchful eye on someone, and under the watchful eye of someone. Adverb: watchfully. Noun: watchfulness.",
+    "mistakes": "Watchful does not mean \"nice to watch\". Do not say \"a watchful film\"; say \"a film worth watching\". Watchful describes the person who is watching carefully.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "watch + ful = full of watching. A watchful guard is \"full of\" attention.",
+    "formation": "watch (verb) + -ful → watchful (adjective).",
+    "affixes": [
+     "-ful"
+    ],
+    "forms": []
+   },
+   {
+    "word": "watchdog",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person or group whose job is to check that companies or public bodies obey the rules and treat people fairly; also, a dog that is kept to guard a place.",
+    "bn": "নজরদারি সংস্থা; পাহারাদার কুকুর",
+    "ipa": "/ˈwɑːtʃdɔːɡ/",
+    "say": "WOCH-dawg",
+    "ex": {
+     "everyday": "Their watchdog barks at every stranger who comes near the gate.",
+     "professional": "The consumer watchdog asked the company to explain its sudden price rise.",
+     "speaking": "I think a free press works as a watchdog, because it tells people when leaders do something wrong.",
+     "writing": "An independent watchdog is needed to make sure that public money is spent honestly."
+    },
+    "syn": [
+     "monitor",
+     "regulator",
+     "guard dog"
+    ],
+    "ant": [],
+    "col": [
+     "a consumer watchdog",
+     "an independent watchdog",
+     "a watchdog group",
+     "a financial watchdog",
+     "act as a watchdog",
+     "a watchdog role"
+    ],
+    "grammar": "Countable noun: a watchdog, watchdogs. Often used before another noun: a watchdog group, a watchdog role. It is common in news English.",
+    "mistakes": "Written as one word: watchdog, not \"watch dog\". In the news it nearly always means an organization, not an animal: \"the energy watchdog\" is a body that checks energy companies.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A watchdog barks when a thief comes. A watchdog group \"barks\" in public when a company or an official breaks the rules.",
+    "formation": "watch (verb) + dog (noun) → watchdog (noun), a compound written as one word.",
+    "affixes": [],
+    "forms": [
+     "watchdogs"
+    ]
+   },
+   {
+    "word": "watchman",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is to guard a building or place, especially at night.",
+    "bn": "পাহারাদার; প্রহরী; চৌকিদার",
+    "ipa": "/ˈwɑːtʃmən/",
+    "say": "WOCH-mun",
+    "ex": {
+     "everyday": "The night watchman checks every door of the school after dark.",
+     "professional": "The factory employs two watchmen to guard the storeroom.",
+     "speaking": "The watchman of our building knows everyone by name, so I feel safe there.",
+     "writing": "In a small market town, a single watchman was once responsible for the safety of every shop."
+    },
+    "syn": [
+     "guard",
+     "security guard"
+    ],
+    "ant": [],
+    "col": [
+     "a night watchman",
+     "employ a watchman",
+     "work as a watchman",
+     "the watchman's hut"
+    ],
+    "grammar": "Countable noun with an irregular plural: one watchman, two watchmen. The neutral modern word is \"security guard\" or simply \"guard\".",
+    "mistakes": "The plural is watchmen, not \"watchmans\". In modern formal writing, \"security guard\" is usually the better choice, because it does not say whether the person is a man or a woman.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "watch + man: the man who keeps watch while everyone else sleeps.",
+    "formation": "watch (noun, the act of guarding) + man (noun) → watchman (noun), a compound written as one word.",
+    "affixes": [],
+    "forms": [
+     "watchmen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wave",
+  "base": "wave",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "environment",
+   "science"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A wave is a raised line of water that moves across the sea. The same word is used for a movement of the hand, for a sudden increase (a wave of complaints, a heat wave) and for the way sound and light travel. Wave is also the action: to move your hand from side to side to say hello or goodbye. Wavy describes hair or a line with gentle curves like waves. A wavelength is the distance between one wave of sound or light and the next; people who are \"on the same wavelength\" think in the same way.",
+  "usage": {
+   "basic": "Suddenly a lot of people started to complain about the new timetable.",
+   "improved": "The new timetable caused a wave of complaints.",
+   "target": "wave",
+   "why": "\"A wave of\" something shows that many things of one kind arrived suddenly, one after another, like water coming onto a beach. It is shorter and stronger than \"a lot of ... suddenly\".",
+   "avoid": "Do not use \"a wave of\" for something small or steady. \"A wave of two complaints\" sounds wrong, and so does \"a wave of slow growth\": a wave is large and sudden."
+  },
+  "related": [
+   {
+    "word": "ripple",
+    "note": "A very small wave on the surface of water, like the rings made by a stone dropped into a pond."
+   },
+   {
+    "word": "tide",
+    "note": "The regular rise and fall of the sea each day. Waves come every few seconds; the tide changes over hours."
+   },
+   {
+    "word": "surge",
+    "note": "A sudden strong increase or forward movement: a surge in prices. Close to \"a wave of\", but it stresses speed and force."
+   },
+   {
+    "word": "gesture",
+    "note": "Any movement of the hand or head that shows a meaning. A wave is one kind of gesture."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "waive",
+    "note": "Same sound, different word: to waive a fee or a right is to decide not to demand it."
+   },
+   {
+    "word": "waver",
+    "note": "It looks like wave + -er, but it is a separate verb: to become unsteady or to be unable to decide."
+   }
+  ],
+  "members": [
+   {
+    "word": "wave",
+    "pos": "noun",
+    "role": "base",
+    "def": "A raised line of water that moves across the surface of the sea or a lake.",
+    "bn": "ঢেউ; তরঙ্গ",
+    "ipa": "/weɪv/",
+    "say": "WAYV",
+    "ex": {
+     "everyday": "The children jumped over the small waves at the edge of the sea.",
+     "professional": "The harbor wall protects the fishing boats from high waves during storms.",
+     "speaking": "I love sitting on the beach and listening to the waves, because the sound helps me relax.",
+     "writing": "Strong waves can slowly wear away a low coastline and put nearby villages at risk."
+    },
+    "syn": [
+     "breaker",
+     "ripple",
+     "surge"
+    ],
+    "ant": [],
+    "col": [
+     "huge waves",
+     "waves crash",
+     "a wave of protest",
+     "a heat wave",
+     "sound waves",
+     "a crime wave"
+    ],
+    "grammar": "Countable noun: a wave, waves. For a sudden increase, use \"a wave of\" + noun: a wave of anger, a wave of new students. With the hand: give someone a wave.",
+    "mistakes": "Do not write \"waive\" for this word; to waive is to give up a right or a rule (waive a fee). Say \"a wave of protests\", not \"a wave from protests\".",
+    "cefr": "A2",
+    "senses": [
+     {
+      "id": "wave|noun#2",
+      "def": "A movement of your hand from side to side, used to say hello or goodbye or to get attention.",
+      "bn": "হাত নাড়া",
+      "ex": "She gave us a friendly wave from the window."
+     },
+     {
+      "id": "wave|noun#3",
+      "def": "A sudden increase in a feeling, an activity or a kind of event.",
+      "bn": "ঢেউ; জোয়ার",
+      "ex": "A wave of excitement passed through the crowd."
+     },
+     {
+      "id": "wave|noun#4",
+      "def": "The form in which sound, light and heat travel.",
+      "bn": "তরঙ্গ",
+      "ex": "Sound waves travel more slowly than light waves."
+     }
+    ],
+    "freq": "high",
+    "memory": "Write W several times without lifting your pen: WWWW. It looks like waves on the sea. W is for wave.",
+    "formation": "The base word of the family. The noun and the verb have the same form.",
+    "affixes": [],
+    "forms": [
+     "waves"
+    ]
+   },
+   {
+    "word": "wave",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To move your hand from side to side in the air to say hello or goodbye, or to get someone's attention.",
+    "bn": "হাত নাড়া; হাত নেড়ে ইশারা করা",
+    "ipa": "/weɪv/",
+    "say": "WAYV",
+    "ex": {
+     "everyday": "My little nephew waves to every bus that passes the house.",
+     "professional": "The guard waved the delivery truck through the gate.",
+     "speaking": "When I left for university, my whole family stood at the station and waved goodbye to me.",
+     "writing": "It is not enough for leaders to wave at crowds; they must also listen to them."
+    },
+    "syn": [
+     "signal",
+     "gesture",
+     "flutter"
+    ],
+    "ant": [],
+    "col": [
+     "wave goodbye",
+     "wave to someone",
+     "wave at someone",
+     "wave a flag",
+     "wave your hand",
+     "wave someone through"
+    ],
+    "grammar": "Intransitive or transitive. Patterns: wave to / at someone; wave goodbye (to someone); wave something (wave a flag); wave someone through / on / away (signal with your hand that they may pass or must go).",
+    "mistakes": "Say \"She waved to me\" or \"She waved at me\", not \"She waved me\". (With a direction it is possible: \"She waved me through\".) \"Wave goodbye\" takes no preposition before \"goodbye\".",
+    "cefr": "A2",
+    "senses": [
+     {
+      "id": "wave|verb#2",
+      "def": "To move from side to side in the air, or to make something do this.",
+      "bn": "দোলা; ওড়া; নাড়ানো",
+      "ex": "Flags were waving in the wind above the stadium."
+     }
+    ],
+    "freq": "high",
+    "memory": "When you wave, your hand rises and falls like a wave on the sea.",
+    "formation": "wave (noun) and wave (verb) have the same form: no ending is added to make the verb.",
+    "affixes": [],
+    "forms": [
+     "waves",
+     "waved",
+     "waving"
+    ]
+   },
+   {
+    "word": "wavy",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having gentle curves that go up and down or from side to side, like waves; not straight.",
+    "bn": "ঢেউখেলানো; আঁকাবাঁকা",
+    "ipa": "/ˈweɪvi/",
+    "say": "WAY-vee",
+    "ex": {
+     "everyday": "My sister has long wavy hair, but mine is completely straight.",
+     "professional": "A red wavy line under a word shows that the spelling may be wrong.",
+     "speaking": "I was born with wavy hair, so I've never needed to do much with it.",
+     "writing": "On the map, a wavy blue line marks the course of the river."
+    },
+    "syn": [
+     "curved",
+     "rippled"
+    ],
+    "ant": [
+     "straight"
+    ],
+    "col": [
+     "wavy hair",
+     "a wavy line",
+     "wavy edges",
+     "naturally wavy",
+     "slightly wavy"
+    ],
+    "grammar": "Adjective, before a noun or after be: wavy hair; her hair is wavy. Comparative wavier, superlative waviest (neither is common).",
+    "mistakes": "Spelling: drop the -e of wave before -y: wavy, not \"wavey\". Wavy hair has soft, wide curves; curly hair has small tight rings.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "wave + y = like waves. Wavy hair looks like small waves on the sea.",
+    "formation": "wave (noun) + -y → wavy (adjective). The final -e is dropped.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "wavier",
+     "waviest"
+    ]
+   },
+   {
+    "word": "wavelength",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The distance between one wave of sound, light or radio and the next. In the phrase \"on the same wavelength\", it means a shared way of thinking.",
+    "bn": "তরঙ্গদৈর্ঘ্য",
+    "ipa": "/ˈweɪvleŋθ/",
+    "say": "WAYV-length",
+    "ex": {
+     "everyday": "My brother and I are on the same wavelength, so we rarely argue about plans.",
+     "professional": "The designer and the client were on different wavelengths, and the first three drafts were rejected.",
+     "speaking": "My best friend and I are on the same wavelength; we often say the same thing at the same moment.",
+     "writing": "Each color of light has its own wavelength, and red light has a longer wavelength than blue light."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "on the same wavelength",
+     "on a different wavelength",
+     "a long wavelength",
+     "a short wavelength",
+     "the wavelength of light"
+    ],
+    "grammar": "Countable noun: a wavelength, wavelengths. In science: the wavelength of light / of a sound. The idiom is \"be on the same wavelength (as someone)\", always with \"on\".",
+    "mistakes": "Written as one word: wavelength, not \"wave length\". Say \"on the same wavelength\", not \"in the same wavelength\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "wave + length: the length of one wave. Two radios on the same wavelength receive the same program; two people on the same wavelength understand each other at once.",
+    "formation": "wave (noun) + length (noun) → wavelength (noun), a compound written as one word.",
+    "affixes": [],
+    "forms": [
+     "wavelengths"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "weary",
+  "base": "weary",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "psychology"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "Weary is the adjective: very tired, especially after working hard or doing something for a long time. You can also be weary of something that has gone on too long. Wearily is the adverb: in a very tired way. Weariness is the noun: the state of being very tired.",
+  "root": {
+   "form": "werig",
+   "origin": "Old English",
+   "meaning": "tired"
+  },
+  "usage": {
+   "basic": "After walking for ten hours, the travelers were very, very tired.",
+   "improved": "After walking for ten hours, the travelers were weary.",
+   "target": "weary",
+   "why": "Weary is one strong word for a deep tiredness that has built up over a long time. It also gives a description a more literary tone than \"very tired\".",
+   "avoid": "Weary is a rather literary word. In casual talk about an ordinary day it sounds too heavy: after a normal class say \"I'm tired\" or \"I'm worn out\", not \"I am weary\"."
+  },
+  "related": [
+   {
+    "word": "tired",
+    "note": "The ordinary everyday word. Weary is stronger and more literary."
+   },
+   {
+    "word": "exhausted",
+    "note": "Extremely tired, with no energy left at all."
+   },
+   {
+    "word": "fatigue",
+    "note": "A formal noun for great tiredness, common in medical and workplace English."
+   },
+   {
+    "word": "fed up",
+    "note": "Informal: annoyed and bored because something has gone on too long. Close to \"weary of\"."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "wary",
+    "note": "Careful because you think there may be danger: wary of strangers. The first vowel is the vowel of \"air\", not the vowel of \"ear\"."
+   },
+   {
+    "word": "wear",
+    "note": "To have clothes on your body. It is a different word with a different vowel sound; weary is not formed from it."
+   }
+  ],
+  "members": [
+   {
+    "word": "weary",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Very tired, especially after working hard or doing something for a long time.",
+    "bn": "ক্লান্ত; পরিশ্রান্ত; অবসন্ন",
+    "ipa": "/ˈwɪri/",
+    "say": "WEER-ee",
+    "ex": {
+     "everyday": "The weary farmers walked home slowly as the sun went down.",
+     "professional": "After a month of late nights, the whole team looked weary.",
+     "speaking": "By the end of exam week I felt so weary that I slept for twelve hours.",
+     "writing": "People who are weary of city noise often dream of a quieter life in the countryside."
+    },
+    "syn": [
+     "tired",
+     "exhausted",
+     "worn out",
+     "fatigued"
+    ],
+    "ant": [
+     "energetic",
+     "fresh",
+     "rested"
+    ],
+    "col": [
+     "weary travelers",
+     "grow weary",
+     "feel weary",
+     "weary of waiting",
+     "a weary smile",
+     "a weary sigh"
+    ],
+    "grammar": "Adjective, before a noun (a weary traveler) or after be / feel / look / grow. \"Weary of\" + noun or -ing means tired of something that has gone on too long: weary of waiting. Comparative wearier, superlative weariest. Weary is also a formal verb: \"She soon wearied of the game.\"",
+    "mistakes": "Do not confuse weary (very tired) with wary (careful because you expect danger). \"I am weary of strangers\" means you are tired of them; \"I am wary of strangers\" means you do not trust them easily.",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "weary|adjective#2",
+      "def": "No longer interested in something or patient with it, because it has gone on too long (weary of something).",
+      "bn": "বিরক্ত; অতিষ্ঠ",
+      "ex": "Voters have grown weary of promises that are never kept."
+     }
+    ],
+    "freq": "medium",
+    "memory": "Weary rhymes with dreary. A long, dreary day leaves you weary.",
+    "formation": "The base word of the family. It comes from an Old English word that meant tired; it is not formed from the verb wear.",
+    "affixes": [],
+    "forms": [
+     "wearier",
+     "weariest"
+    ]
+   },
+   {
+    "word": "wearily",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that shows you are very tired.",
+    "bn": "ক্লান্তভাবে; অবসন্নভাবে",
+    "ipa": "/ˈwɪrəli/",
+    "say": "WEER-uh-lee",
+    "ex": {
+     "everyday": "He dropped his bag by the door and sat down wearily.",
+     "professional": "The nurse smiled wearily at the end of her double shift.",
+     "speaking": "After the long bus ride I walked wearily up the stairs and went straight to bed.",
+     "writing": "The families walked wearily along the road, carrying whatever they had managed to save from the flood."
+    },
+    "syn": [
+     "tiredly"
+    ],
+    "ant": [
+     "energetically",
+     "briskly"
+    ],
+    "col": [
+     "sigh wearily",
+     "smile wearily",
+     "walk wearily",
+     "say wearily",
+     "nod wearily"
+    ],
+    "grammar": "Adverb of manner. It usually comes after the verb or its object: she sighed wearily; he rubbed his eyes wearily. Common in stories, with verbs of speaking and moving.",
+    "mistakes": "Spelling: the -y of weary changes to -i before -ly: wearily, not \"wearyly\". With a verb, use the adverb: \"She sighed wearily\", not \"She sighed weary\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "weary → weari + ly, like happy → happily. Picture someone climbing the last stairs wearily, one slow step at a time.",
+    "formation": "weary (adjective) + -ly → wearily (adverb). The -y changes to -i.",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "weariness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The state of being very tired in your body or your mind.",
+    "bn": "ক্লান্তি; অবসাদ",
+    "ipa": "/ˈwɪrinəs/",
+    "say": "WEER-ee-nus",
+    "ex": {
+     "everyday": "A hot bath took away some of the weariness of the journey.",
+     "professional": "Signs of weariness among the staff led the manager to cancel weekend work.",
+     "speaking": "I felt a deep weariness after my final exams, and it took me a week to feel normal again.",
+     "writing": "Public weariness with long political disputes can lead to low interest in elections."
+    },
+    "syn": [
+     "tiredness",
+     "fatigue",
+     "exhaustion"
+    ],
+    "ant": [
+     "energy"
+    ],
+    "col": [
+     "a sense of weariness",
+     "deep weariness",
+     "weariness with something",
+     "overcome by weariness",
+     "physical weariness",
+     "growing weariness"
+    ],
+    "grammar": "Uncountable noun: no plural, and no \"a\" unless an adjective comes before it (a deep weariness). The cause follows \"with\" or \"of\": weariness with politics; the weariness of travel.",
+    "mistakes": "Spelling: weary → weariness, with -i-, not \"wearyness\". It is uncountable, so do not say \"many wearinesses\"; say \"great weariness\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ness makes a state: sad → sadness, weary → weariness. Weariness is the state of being weary.",
+    "formation": "weary (adjective) + -ness → weariness (noun). The -y changes to -i.",
+    "affixes": [
+     "-ness"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "weave",
+  "base": "weave",
+  "lists": [
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "culture",
+   "economy"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "Weave is the action: to make cloth, a basket or a mat by passing threads or strips over and under each other. A weaver is a person who does this. Woven describes something made in this way. To interweave things is to join them so closely that they are hard to separate; its most common form is interwoven.",
+  "root": {
+   "form": "wefan",
+   "origin": "Old English",
+   "meaning": "to make cloth by crossing threads"
+  },
+  "usage": {
+   "basic": "The writer puts real history and a family story together very closely in the novel.",
+   "improved": "The writer weaves real history into a family story.",
+   "target": "weaves",
+   "why": "\"Weave\" gives a picture of threads crossing in cloth. It shows that the two parts are joined so skillfully that the reader cannot easily pull them apart.",
+   "avoid": "Do not use \"weave\" for making clothes with needles or for sewing. A sweater is knitted and a button is sewn on; only cloth, baskets and mats made by crossing threads or strips are woven."
+  },
+  "related": [
+   {
+    "word": "knit",
+    "note": "To make clothes from wool with two long needles. Sweaters are knitted, not woven."
+   },
+   {
+    "word": "sew",
+    "note": "To join pieces of cloth with a needle and thread. A tailor sews; a weaver makes the cloth."
+   },
+   {
+    "word": "spin",
+    "note": "To make thread by twisting cotton or wool. Thread is spun first and woven afterward."
+   },
+   {
+    "word": "braid",
+    "note": "To twist three or more lengths of hair or rope over and under each other."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "wave",
+    "note": "To move your hand from side to side, or a raised line of water. One different vowel, and a completely different meaning."
+   },
+   {
+    "word": "we've",
+    "note": "The short form of \"we have\". It sounds exactly like weave."
+   }
+  ],
+  "members": [
+   {
+    "word": "weave",
+    "pos": "verb",
+    "role": "base",
+    "def": "To make cloth, a basket or a mat by passing threads or strips over and under each other.",
+    "bn": "বোনা; বয়ন করা",
+    "ipa": "/wiːv/",
+    "say": "WEEV",
+    "ex": {
+     "everyday": "My grandmother wove mats from palm leaves when she was young.",
+     "professional": "The workshop weaves fine cotton cloth for shops in the capital.",
+     "speaking": "In my home district, many families still weave saris by hand, and I'm proud of that tradition.",
+     "writing": "A good essay weaves evidence and argument together instead of listing facts one by one."
+    },
+    "syn": [
+     "braid",
+     "intertwine",
+     "combine"
+    ],
+    "ant": [
+     "unravel"
+    ],
+    "col": [
+     "weave cloth",
+     "weave a basket",
+     "weave by hand",
+     "weave a story",
+     "weave something into something",
+     "weave through traffic"
+    ],
+    "grammar": "Usually transitive: weave cloth; weave a basket from / out of leaves; weave ideas into a story. It is irregular for making cloth and for stories: weave, wove, woven. For moving left and right through traffic or a crowd, the regular form \"weaved\" is usual: \"She weaved through the crowd.\" The craft itself is called weaving.",
+    "mistakes": "For cloth, the past forms are wove and woven, not \"weaved\": \"She wove the cloth herself\" and \"The cloth was woven by hand\".",
+    "cefr": "B2",
+    "senses": [
+     {
+      "id": "weave|verb#2",
+      "def": "To put different facts, ideas or stories together skillfully so that they make one whole.",
+      "bn": "গেঁথে তোলা; বুনে তোলা",
+      "ex": "The film weaves three love stories into one."
+     },
+     {
+      "id": "weave|verb#3",
+      "def": "To move along by turning left and right to avoid things in your way.",
+      "bn": "এঁকেবেঁকে চলা",
+      "ex": "A motorbike weaved through the slow traffic."
+     }
+    ],
+    "freq": "medium",
+    "memory": "WEAve and WEAr both begin with WEA: first you weave the cloth, then you wear it. Picture the thread going over, under, over, under.",
+    "formation": "The base word of the family, from Old English wefan.",
+    "affixes": [],
+    "forms": [
+     "weaves",
+     "wove",
+     "woven",
+     "weaved",
+     "weaving"
+    ]
+   },
+   {
+    "word": "weaver",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who makes cloth, baskets or mats by weaving.",
+    "bn": "তাঁতি; বয়নশিল্পী",
+    "ipa": "/ˈwiːvər/",
+    "say": "WEE-ver",
+    "ex": {
+     "everyday": "The weaver showed us how the colored threads cross on the loom.",
+     "professional": "The cooperative buys cotton in large amounts and sells it to local weavers at a fair price.",
+     "speaking": "My grandfather was a weaver, and as a child I loved watching him work at his loom.",
+     "writing": "When cheap factory cloth fills the markets, traditional weavers find it hard to earn a living."
+    },
+    "syn": [
+     "textile worker"
+    ],
+    "ant": [],
+    "col": [
+     "a skilled weaver",
+     "a handloom weaver",
+     "a basket weaver",
+     "a carpet weaver",
+     "traditional weavers",
+     "a community of weavers"
+    ],
+    "grammar": "Countable noun: a weaver, weavers. The product or the tool often comes before it: a carpet weaver, a basket weaver, a handloom weaver.",
+    "mistakes": "A weaver makes cloth; a tailor cuts and sews cloth into clothes. Do not call the person who makes your shirt a weaver.",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "-er makes the person: teach → teacher, weave → weaver. The weaver weaves.",
+    "formation": "weave (verb) + -er → weaver (noun, a person). Only -r is added, because weave already ends in -e.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "weavers"
+    ]
+   },
+   {
+    "word": "woven",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Made by passing threads or strips over and under each other.",
+    "bn": "বোনা; তাঁতে বোনা",
+    "ipa": "/ˈwoʊvən/",
+    "say": "WOH-vun",
+    "ex": {
+     "everyday": "She carried the vegetables home in a woven basket.",
+     "professional": "The shop sells woven mats and bags made by local craftspeople.",
+     "speaking": "I prefer woven cotton shirts in summer because they feel cool and light.",
+     "writing": "Tightly woven social ties can help a community recover after a disaster."
+    },
+    "syn": [
+     "braided"
+    ],
+    "ant": [],
+    "col": [
+     "a woven basket",
+     "woven fabric",
+     "a woven mat",
+     "tightly woven",
+     "loosely woven",
+     "hand-woven cloth"
+    ],
+    "grammar": "Adjective, usually before a noun: a woven basket, woven fabric. Often with an adverb or in a compound: tightly woven, loosely woven, hand-woven. Woven is also the past participle of weave (the cloth was woven in the village).",
+    "mistakes": "Do not say \"a weaved basket\" or \"a wove mat\". The adjective is woven: \"a woven basket\", \"a woven mat\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "weave → wove → woven, like speak → spoke → spoken and freeze → froze → frozen.",
+    "formation": "The past participle of weave (verb), used as an adjective: weave → wove → woven (adjective).",
+    "affixes": [
+     "-en"
+    ],
+    "forms": []
+   },
+   {
+    "word": "interweave",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To join two or more things together so closely that they are hard to separate, like threads in cloth.",
+    "bn": "ওতপ্রোতভাবে জড়ানো; একসঙ্গে গাঁথা",
+    "ipa": "/ˌɪntərˈwiːv/",
+    "say": "in-ter-WEEV",
+    "ex": {
+     "everyday": "In our town, family life and work are interwoven, because most shops are run from people's homes.",
+     "professional": "The trainer interweaves short talks with practical exercises to keep the group interested.",
+     "speaking": "For me, food and memories are closely interwoven; one smell can take me back to my childhood.",
+     "writing": "Economic and environmental problems are so closely interwoven that neither can be solved alone."
+    },
+    "syn": [
+     "intertwine",
+     "blend",
+     "combine"
+    ],
+    "ant": [
+     "separate",
+     "untangle"
+    ],
+    "col": [
+     "closely interwoven",
+     "interwoven with",
+     "deeply interwoven",
+     "tightly interwoven",
+     "interweave fact and fiction"
+    ],
+    "grammar": "Transitive or intransitive; irregular: interweave, interwove, interwoven. Patterns: interweave A with B; A and B are interwoven. The form you will meet most often is the passive \"be (closely) interwoven with\".",
+    "mistakes": "The past participle is interwoven, not \"interweaved\": \"The two stories are interwoven.\" Use \"with\", not \"to\": \"interwoven with daily life\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "inter- means \"between\" (international = between nations). To interweave is to weave one thing between the threads of another.",
+    "formation": "inter- (between, together) + weave (verb) → interweave (verb).",
+    "affixes": [
+     "inter-"
+    ],
+    "forms": [
+     "interweaves",
+     "interwove",
+     "interwoven",
+     "interweaving"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wed",
+  "base": "wed",
+  "lists": [
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Wed is a short, rather formal or newspaper word for \"marry\". A wedding is the ceremony at which two people get married, and usually the meal or party after it. A newlywed is a person who got married a short time ago.",
+  "root": {
+   "form": "weddian",
+   "origin": "Old English",
+   "meaning": "to promise; to make a pledge"
+  },
+  "usage": {
+   "basic": "My cousin's marriage party was held in our village, and five hundred guests came.",
+   "improved": "My cousin's wedding was held in our village, and five hundred guests came.",
+   "target": "wedding",
+   "why": "Wedding is the exact word for the ceremony and the celebration on the day. \"Marriage\" is the relationship that continues for years afterward.",
+   "avoid": "Do not use \"wed\" in ordinary conversation. \"We are going to wed in June\" sounds like a newspaper headline; say \"We are getting married in June\"."
+  },
+  "related": [
+   {
+    "word": "marry",
+    "note": "The ordinary verb. People marry or get married; newspapers sometimes say they wed."
+   },
+   {
+    "word": "marriage",
+    "note": "The relationship between two married people, which continues after the wedding day."
+   },
+   {
+    "word": "bride",
+    "note": "A woman on her wedding day. The man is the groom or bridegroom."
+   },
+   {
+    "word": "engagement",
+    "note": "An agreement to marry. The engagement comes first and the wedding follows."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "we'd",
+    "note": "The short form of \"we had\" or \"we would\", with a long vowel like \"weed\". The apostrophe changes the word completely."
+   },
+   {
+    "word": "weed",
+    "note": "A wild plant that grows where you do not want it. It has a long vowel; wed has a short one."
+   }
+  ],
+  "members": [
+   {
+    "word": "wed",
+    "pos": "verb",
+    "role": "base",
+    "def": "To marry someone. It is a short, formal word used mostly in newspapers and in fixed phrases.",
+    "bn": "বিয়ে করা; বিবাহ করা",
+    "ipa": "/wed/",
+    "say": "WED",
+    "ex": {
+     "everyday": "The newspaper said the two actors would wed in a small private ceremony.",
+     "professional": "The headline read: \"Local teachers to wed after ten-year friendship.\"",
+     "speaking": "My grandparents wed when they were very young, and they stayed together for sixty years.",
+     "writing": "In some communities, couples are expected to wed before they live together."
+    },
+    "syn": [
+     "marry",
+     "get married"
+    ],
+    "ant": [
+     "divorce",
+     "separate"
+    ],
+    "col": [
+     "plan to wed",
+     "wed in a private ceremony",
+     "set to wed",
+     "wedded to an idea",
+     "wedded bliss"
+    ],
+    "grammar": "Transitive or intransitive: they wed in June; he wed his childhood friend. The past tense and past participle are wed or wedded (both are used). \"Wedded to\" an idea means strongly attached to it and unwilling to change: \"He is wedded to the old system.\" In everyday English, use \"marry\" or \"get married\".",
+    "mistakes": "Do not use \"wed with\". Say \"She wed her neighbor\" or, more naturally, \"She married her neighbor\", not \"She wed with her neighbor\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "WED is the first half of WEDding. At a wedding, two people wed.",
+    "formation": "The base word of the family. It comes from an Old English verb that meant to promise.",
+    "affixes": [],
+    "forms": [
+     "weds",
+     "wedded",
+     "wedding"
+    ]
+   },
+   {
+    "word": "wedding",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A ceremony at which two people get married, and usually the meal or party that follows it.",
+    "bn": "বিয়ে; বিয়ের অনুষ্ঠান; বিবাহ অনুষ্ঠান",
+    "ipa": "/ˈwedɪŋ/",
+    "say": "WED-ing",
+    "ex": {
+     "everyday": "We are going to my cousin's wedding in Sylhet next Friday.",
+     "professional": "The hotel earns most of its income from weddings and business conferences.",
+     "speaking": "The best day I remember is my sister's wedding, because the whole family came together.",
+     "writing": "In many cultures, families spend years of savings on a single wedding, which can leave them in debt."
+    },
+    "syn": [
+     "marriage ceremony"
+    ],
+    "ant": [],
+    "col": [
+     "a wedding ceremony",
+     "a wedding dress",
+     "a wedding ring",
+     "a wedding invitation",
+     "attend a wedding",
+     "a wedding anniversary"
+    ],
+    "grammar": "Countable noun: a wedding, weddings. Often before another noun: wedding day, wedding ring, wedding guests. Prepositions: at a wedding; go to a wedding; be invited to a wedding.",
+    "mistakes": "A wedding is the event on one day; marriage is the relationship afterward. Say \"They had a big wedding\" but \"They have had a happy marriage for twenty years\", not \"a happy wedding for twenty years\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "WEDDING has a double D, like the two people who stand side by side at the ceremony.",
+    "formation": "wed (verb) + -ing → wedding (noun). The d is doubled.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": [
+     "weddings"
+    ]
+   },
+   {
+    "word": "newlywed",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who got married a short time ago.",
+    "bn": "নববিবাহিত; নবদম্পতি",
+    "ipa": "/ˈnuːliwed/",
+    "say": "NOO-lee-wed",
+    "ex": {
+     "everyday": "The newlyweds moved into a small flat near her parents' house.",
+     "professional": "The travel agency offers special holiday packages for newlyweds.",
+     "speaking": "As a newlywed, my brother is still learning how to share the housework.",
+     "writing": "High housing costs force many newlyweds to live with their parents for several years."
+    },
+    "syn": [
+     "newly married person"
+    ],
+    "ant": [],
+    "col": [
+     "the newlyweds",
+     "a newlywed couple",
+     "young newlyweds",
+     "happy newlyweds",
+     "newlywed life"
+    ],
+    "grammar": "Countable noun, nearly always plural because people usually speak about the couple: the newlyweds. It can come before another noun: a newlywed couple.",
+    "mistakes": "Written as one word: newlyweds, not \"newly weds\". As an adjective before a noun you can also write \"newly married\": a newly married couple.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "newly + wed = newly married. Newlyweds are the people whose wedding was only a short time ago.",
+    "formation": "newly (adverb) + wed (verb, in its past participle form) → newlywed (noun), a compound written as one word.",
+    "affixes": [],
+    "forms": [
+     "newlyweds"
+    ]
+   }
+  ]
+ }
+]

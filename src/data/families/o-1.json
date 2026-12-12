@@ -1,0 +1,504 @@
+[
+  {
+    "id": "revise",
+    "base": "revise",
+    "lists": ["awl", "ielts", "oxford3000", "business"],
+    "topics": ["education", "government", "employment"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Revise is the action: to look at something again and change it to make it better. Revision is the act of changing it, or the changed version. Revised describes something that has already been changed and improved.",
+    "root": { "form": "re- + vis", "origin": "Latin", "meaning": "to see again" },
+    "usage": {
+      "basic": "The company changed its plan after it got new information.",
+      "improved": "The company revised its plan after it got new information.",
+      "target": "revised",
+      "why": "\"Changed\" could mean anything. \"Revised\" tells us they looked at the old plan again and corrected or improved it, which is exactly what happened.",
+      "avoid": "Do not use \"revise\" for changing something completely or for changing physical things. \"I revised my clothes\" is wrong — say \"I changed my clothes\"."
+    },
+    "related": [
+      { "word": "edit", "note": "To correct and prepare a text or video. Edit is about the details of the text; revise is about improving the content or the plan." },
+      { "word": "review", "note": "To look at something again to judge it. You review first; then you may revise (change) it. In American English, students \"review\" for an exam; in British English they \"revise\"." },
+      { "word": "amend", "note": "To make a small official change to a law or document." }
+    ],
+    "lookalikes": [
+      { "word": "reverse", "note": "To turn something the opposite way, or to undo a decision. Different word, different meaning." },
+      { "word": "devise", "note": "To invent a plan or method. It rhymes with revise but is not in this family." }
+    ],
+    "members": [
+      {
+        "word": "revise",
+        "pos": "verb",
+        "role": "base",
+        "def": "To look at something again and change it to make it better or more correct. In British English it also means to study your notes again before an exam.",
+        "bn": "সংশোধন করা, পরিমার্জন করা; (পরীক্ষার আগে) পড়া ঝালিয়ে নেওয়া",
+        "ipa": "/rɪˈvaɪz/",
+        "say": "rih-VYZE",
+        "ex": {
+          "everyday": "I had to revise my travel plans because of the rain.",
+          "professional": "We revised the budget after the client asked for extra features.",
+          "speaking": "I always revise my essays at least twice before I hand them in.",
+          "writing": "Governments should regularly revise their education policies to match the needs of the job market."
+        },
+        "syn": ["improve", "correct", "update", "amend"],
+        "ant": [],
+        "col": ["revise a plan", "revise an estimate", "revise a draft", "revise upward / downward", "revise for an exam"],
+        "grammar": "Transitive verb: revise + noun (revise the report). Numbers are \"revised upward / downward\". British English also uses it without an object: \"I am revising for my exam\".",
+        "mistakes": "Do not say \"I revised about my essay\". Say \"I revised my essay\". Revise does not mean \"read once more\" only — it means read again AND improve.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "RE (again) + VISE (see, like vision): you SEE it AGAIN and fix what is wrong.",
+        "formation": "Latin re- (again) + vis (see) → revise. The same \"vis\" is in vision and visit.",
+        "affixes": ["re-"],
+        "forms": ["revises", "revised", "revising"]
+      },
+      {
+        "word": "revision",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A change that improves or corrects something, or the act of making such changes. In British English, also study before an exam.",
+        "bn": "সংশোধন, পরিমার্জন; পরীক্ষার আগে পড়া ঝালিয়ে নেওয়া",
+        "ipa": "/rɪˈvɪʒən/",
+        "say": "rih-VIZH-un",
+        "ex": {
+          "everyday": "My teacher asked for one more revision of my story.",
+          "professional": "The contract needs a few small revisions before both sides can sign it.",
+          "speaking": "I think the school timetable in my country needs serious revision.",
+          "writing": "A thorough revision of traffic laws is necessary to reduce the number of road accidents."
+        },
+        "syn": ["correction", "change", "amendment", "update"],
+        "ant": [],
+        "col": ["make revisions", "a minor revision", "a major revision", "revision of the law", "subject to revision"],
+        "grammar": "Countable (two revisions) or uncountable (the plan needs revision). Pattern: a revision OF / TO something. Verb: make a revision.",
+        "mistakes": "Say \"make revisions\", not \"do revisions\" (for changes to a text). Notice the sound: the s is /ʒ/ like in \"television\", not /z/.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Revision rhymes with television and decision: -vision, -cision, same soft /ʒ/ sound.",
+        "formation": "revise (verb) − e + -ion → revision (noun). The vowel changes from /aɪ/ to /ɪ/.",
+        "affixes": ["re-", "-ion"],
+        "forms": ["revisions"]
+      },
+      {
+        "word": "revised",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Changed in some ways to be better, more correct or more up to date.",
+        "bn": "সংশোধিত, পরিমার্জিত",
+        "ipa": "/rɪˈvaɪzd/",
+        "say": "rih-VYZD",
+        "ex": {
+          "everyday": "The school sent parents a revised timetable for the exams.",
+          "professional": "Please use the revised version of the form from now on.",
+          "speaking": "I bought the revised edition of the grammar book because it has more practice tests.",
+          "writing": "The revised policy offers greater protection to workers in low-paid jobs."
+        },
+        "syn": ["updated", "corrected", "improved", "amended"],
+        "ant": ["original"],
+        "col": ["revised edition", "revised version", "revised estimate", "revised plan", "revised schedule"],
+        "grammar": "Adjective, almost always before a noun: a revised plan. It is the -ed form of the verb used as a describing word.",
+        "mistakes": "\"They revised the plan\" (verb, an action) is different from \"the revised plan\" (adjective, describes the plan). Do not write \"the revise plan\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "Look at book covers: \"Revised Edition\" means the same book, but corrected and updated.",
+        "formation": "revise (verb) + -d → revised (past participle used as an adjective).",
+        "affixes": ["re-", "-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "shift",
+    "base": "shift",
+    "lists": ["awl", "ielts", "oxford3000", "business"],
+    "topics": ["employment", "society", "economy"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Shift the verb is the action: to move or change from one position, idea or direction to another. Shift the noun is the change itself, and it also names a fixed period of work, such as the night shift.",
+    "usage": {
+      "basic": "People's ideas about working from home have changed a lot.",
+      "improved": "There has been a major shift in people's ideas about working from home.",
+      "target": "shift",
+      "why": "\"A shift\" shows that opinion has moved from one position to another. It also lets you add a strong adjective (major, gradual, dramatic), which is very useful in IELTS Writing Task 1 and Task 2.",
+      "avoid": "Do not use \"shift\" for moving to a new home in formal or international English. \"I shifted to Dhaka\" is common in South Asia, but the standard form is \"I moved to Dhaka\"."
+    },
+    "related": [
+      { "word": "move", "note": "The general word. Shift is usually a small move, or a change of direction, attention or opinion." },
+      { "word": "transition", "note": "A slow change from one state to another. More formal than shift." },
+      { "word": "switch", "note": "To change suddenly and completely from one thing to another." }
+    ],
+    "lookalikes": [
+      { "word": "shaft", "note": "A long narrow part or passage (an elevator shaft). One letter is different; the meaning is not connected." }
+    ],
+    "members": [
+      {
+        "word": "shift",
+        "pos": "verb",
+        "role": "base",
+        "def": "To move from one place or position to another, or to change an opinion, direction or focus.",
+        "bn": "সরানো, সরে যাওয়া; (মত, মনোযোগ বা দিক) বদলে যাওয়া",
+        "ipa": "/ʃɪft/",
+        "say": "SHIFT",
+        "ex": {
+          "everyday": "Can you help me shift this table closer to the window?",
+          "professional": "The company is shifting its focus from stores to online sales.",
+          "speaking": "My interests have shifted a lot since I left school; now I prefer reading to playing games.",
+          "writing": "Public opinion has shifted in favor of renewable energy over the past ten years."
+        },
+        "syn": ["move", "change", "switch", "transfer"],
+        "ant": ["stay", "remain"],
+        "col": ["shift the focus", "shift attention", "shift the blame", "shift position", "shift from … to …", "shift gradually"],
+        "grammar": "With an object (shift the focus) or without (attitudes shifted). Pattern: shift FROM something TO something; shift TOWARD / AWAY FROM something.",
+        "mistakes": "Do not say \"I shifted to a new flat\" in formal English. Say \"I moved to a new flat\". Use shift for position, focus, opinion or blame.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "The SHIFT key on your keyboard changes a small letter to a capital: to shift is to change position.",
+        "formation": "An old English word with no prefix or suffix. The same form is used as a verb and a noun.",
+        "affixes": [],
+        "forms": ["shifts", "shifted", "shifting"]
+      },
+      {
+        "word": "shift",
+        "pos": "noun",
+        "role": "derived",
+        "def": "1) A change in position, direction or opinion. 2) One of the fixed periods of work in a place that is open for many hours, such as a hospital or factory.",
+        "bn": "পরিবর্তন, দিকবদল; কাজের পালা (শিফট)",
+        "ipa": "/ʃɪft/",
+        "say": "SHIFT",
+        "ex": {
+          "everyday": "My father works the night shift at the hospital.",
+          "professional": "We have seen a clear shift in customer demand toward cheaper products.",
+          "speaking": "When I was a student, I worked evening shifts in a small restaurant.",
+          "writing": "The shift from rural to urban living has created serious housing problems in many cities."
+        },
+        "syn": ["change", "move", "transition"],
+        "ant": [],
+        "col": ["night shift", "work a shift", "a major shift", "a gradual shift", "a shift in attitudes", "a shift toward"],
+        "grammar": "Countable noun. Meaning 1: a shift IN something (a shift in policy), a shift FROM … TO …, a shift TOWARD. Meaning 2: work a shift, be ON the night shift.",
+        "mistakes": "Say \"a shift IN attitudes\", not \"a shift of attitudes\". Say \"I work night shifts\" or \"I am on the night shift\", not \"I do night shifting\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "At the end of a shift, the workers shift: one group moves out and the next group moves in.",
+        "formation": "The verb shift is used as a noun with no change in spelling (this is called conversion).",
+        "affixes": [],
+        "forms": ["shifts"]
+      }
+    ]
+  },
+  {
+    "id": "submit",
+    "base": "submit",
+    "lists": ["awl", "ielts", "oxford3000", "business"],
+    "topics": ["education", "employment", "government"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Submit is the action: to give a document to someone in authority, or to accept another person's power. Submission is the act of giving it, or the document itself, or the state of accepting control. Submissive describes a person who obeys too easily — it comes only from the second meaning.",
+    "root": { "form": "sub- + mittere", "origin": "Latin", "meaning": "to send or put under" },
+    "usage": {
+      "basic": "You must give your application to the office before Friday.",
+      "improved": "You must submit your application before Friday.",
+      "target": "submit",
+      "why": "\"Submit\" is the exact word for officially giving a document to a person or office that will judge it. It is the word used on forms, websites and in university rules.",
+      "avoid": "Do not use \"submit\" for giving ordinary things to friends or family. \"I submitted the keys to my brother\" sounds wrong — say \"I gave the keys to my brother\"."
+    },
+    "related": [
+      { "word": "hand in", "note": "The everyday phrasal verb with the same meaning: hand in your homework. Submit is more formal." },
+      { "word": "surrender", "note": "To stop fighting and accept that you have lost. Stronger than \"submit to\"." },
+      { "word": "apply", "note": "To ask officially for a job or place. You apply FOR a job by submitting an application." }
+    ],
+    "lookalikes": [
+      { "word": "summit", "note": "The top of a mountain, or an important meeting of leaders. It sounds similar but has no b." },
+      { "word": "admit", "note": "To agree that something is true, or to allow someone to enter. It shares the root -mit but has a different meaning." }
+    ],
+    "members": [
+      {
+        "word": "submit",
+        "pos": "verb",
+        "role": "base",
+        "def": "1) To give a document, plan or piece of work to someone in authority so they can study or judge it. 2) To accept that someone has power over you and do what they want.",
+        "bn": "জমা দেওয়া, দাখিল করা; (কারও কর্তৃত্বের কাছে) নতি স্বীকার করা",
+        "ipa": "/səbˈmɪt/",
+        "say": "sub-MIT",
+        "ex": {
+          "everyday": "I forgot to submit my homework before midnight.",
+          "professional": "Please submit your expense claims by the end of the month.",
+          "speaking": "Last year I submitted an application for a scholarship, and luckily I got it.",
+          "writing": "Companies should be required to submit regular reports on the pollution they produce."
+        },
+        "syn": ["hand in", "present", "send in", "give in"],
+        "ant": ["withdraw", "resist"],
+        "col": ["submit an application", "submit a report", "submit a proposal", "submit an assignment", "submit to pressure"],
+        "grammar": "Meaning 1 is transitive: submit something TO someone (submit the form to the office). Meaning 2 has no object: submit TO someone or something (submit to authority). The final t is doubled: submitted, submitting.",
+        "mistakes": "Spelling: \"submitted\" and \"submitting\" have double t. Do not say \"submit to the form\" when you mean \"submit the form\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Every online form ends with a SUBMIT button: you click it to send your information to the people who will check it.",
+        "formation": "Latin sub- (under) + mittere (send) → submit: to put something under another person's judgment.",
+        "affixes": ["sub-"],
+        "forms": ["submits", "submitted", "submitting"]
+      },
+      {
+        "word": "submission",
+        "pos": "noun",
+        "role": "derived",
+        "def": "1) The act of giving a document or piece of work to be judged, or the document itself. 2) The state of accepting another person's power or control.",
+        "bn": "জমা দেওয়া, দাখিল; জমা দেওয়া লেখা বা কাজ; বশ্যতা, আত্মসমর্পণ",
+        "ipa": "/səbˈmɪʃən/",
+        "say": "sub-MISH-un",
+        "ex": {
+          "everyday": "The submission date for the school art competition is next Monday.",
+          "professional": "We received over two hundred submissions for the design contest.",
+          "speaking": "I finished my thesis only two hours before the submission deadline, which was very stressful.",
+          "writing": "Online submission of tax forms saves time for both citizens and government offices."
+        },
+        "syn": ["entry", "proposal", "surrender"],
+        "ant": ["resistance"],
+        "col": ["submission deadline", "online submission", "late submission", "make a submission", "submission of documents"],
+        "grammar": "Uncountable for the act (the submission of the report); countable for a thing that is submitted (three submissions). Pattern: the submission OF something TO someone.",
+        "mistakes": "Do not write \"submittion\" or \"submition\". The verb ends in -mit, but the noun ends in -mission, like permit → permission.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "-mit verbs make -mission nouns: permit → permission, admit → admission, submit → submission.",
+        "formation": "submit (verb) → submiss- + -ion → submission (noun). The t changes to ss.",
+        "affixes": ["sub-", "-ion"],
+        "forms": ["submissions"]
+      },
+      {
+        "word": "submissive",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Too willing to obey other people and accept their control, without giving your own opinion.",
+        "bn": "অতিরিক্ত বাধ্য, বশ্য, মুখ বুজে মেনে নেওয়া স্বভাবের",
+        "ipa": "/səbˈmɪsɪv/",
+        "say": "sub-MIS-iv",
+        "ex": {
+          "everyday": "The puppy was shy and submissive around the bigger dogs.",
+          "professional": "A good manager wants honest team members, not submissive ones who agree with everything.",
+          "speaking": "In the past, children in my culture were expected to be quiet and submissive in front of elders.",
+          "writing": "Traditional attitudes that expect women to be submissive are slowly disappearing in many societies."
+        },
+        "syn": ["obedient", "passive", "meek", "compliant"],
+        "ant": ["assertive", "dominant", "rebellious"],
+        "col": ["submissive behavior", "submissive role", "a submissive attitude", "quiet and submissive"],
+        "grammar": "Adjective for people, animals or behavior. Before a noun (a submissive role) or after be (He is submissive). Usually negative in tone.",
+        "mistakes": "Submissive has nothing to do with submitting documents. \"A submissive student\" is not a student who hands in work on time — it is a student who obeys too easily. For a polite, positive word use \"obedient\" or \"respectful\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "A subMISSive person is MISSing their own voice: they just say yes.",
+        "formation": "submit → submiss- + -ive (adjective ending) → submissive. It uses only the meaning \"accept someone's power\".",
+        "affixes": ["sub-", "-ive"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "substitute",
+    "base": "substitute",
+    "lists": ["awl", "ielts", "oxford5000", "science"],
+    "topics": ["healthcare", "environment", "education"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Substitute the verb is the action: to use one thing or person in place of another. Substitute the noun is the thing or person used in its place. Substitution is the act of making the change.",
+    "root": { "form": "sub- + statuere", "origin": "Latin", "meaning": "to set up in place of" },
+    "usage": {
+      "basic": "You can use honey in place of sugar in this recipe.",
+      "improved": "You can substitute honey for sugar in this recipe.",
+      "target": "substitute",
+      "why": "One verb replaces \"use … in place of\". It sounds more exact and is the standard word in recipes, science and sport.",
+      "avoid": "Be careful with the word order: \"substitute honey for sugar\" means honey is the NEW thing. If you are not sure, the safer verb is \"replace sugar with honey\". Do not use \"substitute\" when something is simply changed, not swapped for another thing."
+    },
+    "related": [
+      { "word": "replace", "note": "The closest synonym, but the order is opposite: replace OLD with NEW; substitute NEW for OLD." },
+      { "word": "alternative", "note": "Another choice that is possible. An alternative is a different option; a substitute actually takes the place of something." },
+      { "word": "swap", "note": "Informal: to exchange one thing for another." }
+    ],
+    "lookalikes": [
+      { "word": "subsidy", "note": "Money that a government pays to keep prices low. It starts with subs- but is not related." },
+      { "word": "institute", "note": "An organization for education or research. It shares the root -stitute but has a different meaning." }
+    ],
+    "members": [
+      {
+        "word": "substitute",
+        "pos": "verb",
+        "role": "base",
+        "def": "To use a new thing or person in place of the usual one.",
+        "bn": "একটির বদলে অন্যটি ব্যবহার করা, প্রতিস্থাপন করা",
+        "ipa": "/ˈsʌbstɪtuːt/",
+        "say": "SUB-stih-toot",
+        "ex": {
+          "everyday": "If you don't have butter, you can substitute oil.",
+          "professional": "The supplier substituted a cheaper material without telling us.",
+          "speaking": "I try to eat healthily, so I often substitute fruit for sweets after dinner.",
+          "writing": "Cities could reduce air pollution if more people substituted public transport for private cars."
+        },
+        "syn": ["replace", "swap", "exchange"],
+        "ant": [],
+        "col": ["substitute A for B", "substitute for someone", "substitute ingredients", "be substituted by", "easily substitute"],
+        "grammar": "Pattern: substitute NEW FOR OLD (substitute oil for butter). Without an object: substitute FOR someone = do their job for a short time (She substituted for the sick teacher).",
+        "mistakes": "Do not mix up the order. \"Substitute sugar for honey\" means you now use SUGAR. If you mean honey is the new thing, say \"substitute honey for sugar\" or \"replace sugar with honey\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "In football, a SUBstitute comes on FOR a tired player. New player FOR old player: substitute new FOR old.",
+        "formation": "Latin sub- (under, in place of) + statuere (to set up) → substitute.",
+        "affixes": ["sub-"],
+        "forms": ["substitutes", "substituted", "substituting"]
+      },
+      {
+        "word": "substitute",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A thing or person that is used in place of another.",
+        "bn": "বিকল্প; বদলি (ব্যক্তি বা খেলোয়াড়)",
+        "ipa": "/ˈsʌbstɪtuːt/",
+        "say": "SUB-stih-toot",
+        "ex": {
+          "everyday": "We had a substitute teacher today because Mr. Rahman was sick.",
+          "professional": "Video calls are useful, but they are not a perfect substitute for face-to-face meetings.",
+          "speaking": "For me, reading news on my phone is a poor substitute for a real newspaper.",
+          "writing": "Technology can support learning, but it is no substitute for a skilled and caring teacher."
+        },
+        "syn": ["replacement", "alternative", "stand-in"],
+        "ant": [],
+        "col": ["a substitute for", "no substitute for", "a poor substitute", "substitute teacher", "sugar substitute", "meat substitute"],
+        "grammar": "Countable noun. Pattern: a substitute FOR something. It can also come before another noun: a substitute teacher, a substitute player.",
+        "mistakes": "Say \"a substitute FOR sugar\", not \"a substitute of sugar\". The fixed phrase is \"There is no substitute for experience\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Remember the phrase \"no substitute for hard work\": nothing can take its place.",
+        "formation": "The verb substitute is used as a noun with the same spelling and the same stress.",
+        "affixes": ["sub-"],
+        "forms": ["substitutes"]
+      },
+      {
+        "word": "substitution",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The act of using one thing or person in place of another.",
+        "bn": "প্রতিস্থাপন, বদল",
+        "ipa": "/ˌsʌbstɪˈtuːʃən/",
+        "say": "sub-stih-TOO-shun",
+        "ex": {
+          "everyday": "The coach made two substitutions in the second half of the game.",
+          "professional": "The menu says that no substitutions are allowed in the set lunch.",
+          "speaking": "My doctor suggested the substitution of water for sugary drinks, and I feel much better now.",
+          "writing": "The substitution of machines for human workers has raised fears of unemployment."
+        },
+        "syn": ["replacement", "exchange", "swap"],
+        "ant": [],
+        "col": ["make a substitution", "the substitution of A for B", "a simple substitution", "ingredient substitution"],
+        "grammar": "Countable or uncountable. Pattern: the substitution OF new FOR old. In sport: make a substitution.",
+        "mistakes": "Substitution is the ACT; substitute is the THING or PERSON. Say \"Honey is a good substitute\", not \"Honey is a good substitution\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "The stress jumps to -TOO-: SUB-stih-toot → sub-stih-TOO-shun, like most -tion words.",
+        "formation": "substitute (verb) − e + -ion → substitution (noun, the act).",
+        "affixes": ["sub-", "-ion"],
+        "forms": ["substitutions"]
+      }
+    ]
+  },
+  {
+    "id": "suspend",
+    "base": "suspend",
+    "lists": ["awl", "ielts", "oxford5000", "business"],
+    "topics": ["government", "crime", "education", "transportation"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Suspend is the action: to stop something for a time, to remove someone from work or school for a time, or to hang something. Suspension is the noun for all three meanings. Suspense comes from the same root but has moved away in meaning: it is the excited, worried feeling when you are waiting to know what will happen.",
+    "root": { "form": "sub- + pendere", "origin": "Latin", "meaning": "to hang up, to hang from below" },
+    "usage": {
+      "basic": "The airline stopped all flights for a short time because of the storm.",
+      "improved": "The airline suspended all flights because of the storm.",
+      "target": "suspended",
+      "why": "\"Suspended\" already means \"stopped for a time, and expected to start again\". You do not need to add \"for a short time\".",
+      "avoid": "Do not use \"suspend\" when something ends forever. If a project will never start again, say it was \"canceled\" or \"ended\", not \"suspended\"."
+    },
+    "related": [
+      { "word": "postpone", "note": "To move an event to a later date before it starts. Suspend = stop something that is already running." },
+      { "word": "pause", "note": "A short, informal stop. Suspend is official and usually longer." },
+      { "word": "expel", "note": "To remove a student from school forever. A suspended student can come back." }
+    ],
+    "lookalikes": [
+      { "word": "suspect", "note": "To think that someone has probably done something wrong. It looks similar at the start but comes from a different root." },
+      { "word": "spend", "note": "To use money or time. It is hidden inside su-spend but is not connected in meaning." }
+    ],
+    "members": [
+      {
+        "word": "suspend",
+        "pos": "verb",
+        "role": "base",
+        "def": "1) To officially stop something for a period of time. 2) To not allow someone to work or go to school for a time as a punishment. 3) To hang something from above.",
+        "bn": "সাময়িকভাবে স্থগিত করা; সাময়িক বরখাস্ত বা বহিষ্কার করা; ঝুলিয়ে রাখা",
+        "ipa": "/səˈspend/",
+        "say": "suh-SPEND",
+        "ex": {
+          "everyday": "The school suspended two boys for fighting in the playground.",
+          "professional": "We have suspended production until the safety checks are complete.",
+          "speaking": "During the floods last year, the authorities suspended train services in my city for three days.",
+          "writing": "Drivers who repeatedly break speed limits should have their licenses suspended."
+        },
+        "syn": ["pause", "halt", "interrupt"],
+        "ant": ["resume", "continue", "reinstate"],
+        "col": ["suspend a service", "suspend a license", "suspend a student", "suspend an account", "be suspended from work", "temporarily suspend"],
+        "grammar": "Transitive verb, very often passive: Flights were suspended. Pattern: suspend someone FROM school / work / duty. For hanging: be suspended FROM the ceiling.",
+        "mistakes": "Do not say \"The match was suspended to next week\". Say \"The match was postponed until next week\". Suspend means stop for now, not move to a new date.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "A SUSPENsion bridge HANGS from cables. A suspended service is also left \"hanging\": not finished, not running.",
+        "formation": "Latin sub- (from below; it becomes sus- before p) + pendere (to hang) → suspend. The same root is in depend and pendant.",
+        "affixes": ["sub-"],
+        "forms": ["suspends", "suspended", "suspending"]
+      },
+      {
+        "word": "suspension",
+        "pos": "noun",
+        "role": "derived",
+        "def": "1) The act of stopping something for a time. 2) A punishment in which someone cannot work, study or play for a time. 3) The parts of a vehicle that make the ride smooth.",
+        "bn": "সাময়িক স্থগিতাদেশ; সাময়িক বরখাস্ত বা বহিষ্কার; গাড়ির ঝাঁকুনি কমানোর ব্যবস্থা (সাসপেনশন)",
+        "ipa": "/səˈspenʃən/",
+        "say": "suh-SPEN-shun",
+        "ex": {
+          "everyday": "The player received a three-match suspension for arguing with the referee.",
+          "professional": "The suspension of deliveries cost the company thousands of dollars a day.",
+          "speaking": "I remember that a classmate got a one-week suspension for cheating in an exam.",
+          "writing": "The suspension of public transport during strikes causes serious difficulties for low-income workers."
+        },
+        "syn": ["pause", "halt", "interruption"],
+        "ant": ["continuation", "resumption"],
+        "col": ["a suspension of service", "a one-week suspension", "license suspension", "suspension from school", "suspension bridge", "under suspension"],
+        "grammar": "Countable or uncountable. Patterns: the suspension OF something (services, talks); suspension FROM school / work.",
+        "mistakes": "Do not confuse suspension (stopping for a time) with suspense (an excited, worried feeling). \"The film was full of suspension\" is wrong — say \"full of suspense\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "suspenD → suspenSION: the d changes to s, just like extend → extension and expand → expansion.",
+        "formation": "suspend (verb) → suspens- + -ion → suspension (noun). The d changes to s.",
+        "affixes": ["sub-", "-ion"],
+        "forms": ["suspensions"]
+      },
+      {
+        "word": "suspense",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The excited or worried feeling you have when you are waiting to find out what will happen next.",
+        "bn": "কী হবে সেই রুদ্ধশ্বাস উৎকণ্ঠা, টানটান উত্তেজনা",
+        "ipa": "/səˈspens/",
+        "say": "suh-SPENS",
+        "ex": {
+          "everyday": "Don't keep me in suspense — did you get the job or not?",
+          "professional": "After a week of suspense, the board finally announced the name of the new director.",
+          "speaking": "I love detective novels because the suspense keeps me reading late into the night.",
+          "writing": "Films that rely on suspense rather than violence are more suitable for younger audiences."
+        },
+        "syn": ["tension", "anticipation", "uncertainty"],
+        "ant": ["certainty", "calm"],
+        "col": ["keep someone in suspense", "full of suspense", "build suspense", "the suspense is killing me", "a suspense novel"],
+        "grammar": "Uncountable noun: no \"a\" and no plural. Fixed phrase: keep / leave someone IN suspense.",
+        "mistakes": "Suspense is a feeling, not an action. It does not mean \"a suspension\". Do not say \"a suspense\" or \"suspenses\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "In suspense your mind is \"left hanging\": you are waiting and you cannot relax until you know the answer.",
+        "formation": "From the same Latin root as suspend (to hang). The idea changed from \"hanging\" to \"left hanging, waiting\". It is not formed with a normal suffix.",
+        "affixes": [],
+        "forms": []
+      }
+    ]
+  }
+]

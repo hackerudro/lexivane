@@ -1,0 +1,1120 @@
+[
+ {
+  "id": "war",
+  "base": "war",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "essential"
+  ],
+  "topics": [
+   "government",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "War is fighting between countries or groups. Warfare is the activity or the method of fighting a war. A warrior is a brave fighter, usually from the past. Wartime is the period when a war is happening. Postwar describes the years after a war.",
+  "root": {
+   "form": "werre",
+   "origin": "Old French (from an older Germanic word)",
+   "meaning": "confusion, fighting"
+  },
+  "usage": {
+   "basic": "During the years when the country was fighting, food was hard to find.",
+   "improved": "During wartime, food was hard to find.",
+   "target": "wartime",
+   "why": "\"Wartime\" packs \"the years when the country was fighting\" into one word. The family gives you exact words for the activity (warfare), the period (wartime) and the years after it (postwar).",
+   "avoid": "Do not use \"war\" for a small argument between people: \"I had a war with my brother\" sounds like a joke — say \"fight\" or \"argument\". And a member of a modern army is a \"soldier\", not a \"warrior\"."
+  },
+  "related": [
+   {
+    "word": "battle",
+    "note": "One fight between two armies. A war is made of many battles."
+   },
+   {
+    "word": "conflict",
+    "note": "A serious disagreement or fight. Softer and more formal than war; it also covers arguments without weapons."
+   },
+   {
+    "word": "peace",
+    "note": "The opposite of war: a time when there is no fighting."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "warn",
+    "note": "To tell someone about a danger before it happens. It begins with the letters w-a-r but has no connection with war."
+   },
+   {
+    "word": "aware",
+    "note": "Knowing that something exists or is happening. The letters w-a-r are inside it, but it is not in this family."
+   }
+  ],
+  "members": [
+   {
+    "word": "war",
+    "pos": "noun",
+    "role": "base",
+    "def": "A long period of fighting between countries or groups, using armies and weapons.",
+    "bn": "যুদ্ধ",
+    "ipa": "/wɔːr/",
+    "say": "WOR",
+    "ex": {
+     "everyday": "My grandfather often tells stories about the war of 1971.",
+     "professional": "The war has pushed up oil prices around the world.",
+     "speaking": "I enjoy films about history, but I find movies about war very sad.",
+     "writing": "Many people believe that the money spent on war would be better used for education and healthcare."
+    },
+    "syn": [
+     "conflict",
+     "fighting",
+     "combat"
+    ],
+    "ant": [
+     "peace"
+    ],
+    "col": [
+     "go to war",
+     "declare war on a country",
+     "civil war",
+     "world war",
+     "war breaks out",
+     "be at war with"
+    ],
+    "grammar": "Countable or uncountable noun. be AT war (with a country); go TO war; declare war ON a country; a war breaks out. Also used for a long fight against a problem: the war on drugs, the war against poverty.",
+    "mistakes": "Do not say \"in war with\" or \"do a war\". Say \"at war with\" and \"fight a war\" or \"go to war\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "WAR is short and hard, like the thing itself. Its opposite, PEACE, is a long, soft word.",
+    "formation": "Base noun. It joins with other words to make compounds: war + fare → warfare; war + time → wartime; post- + war → postwar.",
+    "affixes": [],
+    "forms": [
+     "wars"
+    ]
+   },
+   {
+    "word": "warfare",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The activity of fighting a war, especially one particular way of fighting.",
+    "bn": "যুদ্ধবিগ্রহ; যুদ্ধের কৌশল বা পদ্ধতি",
+    "ipa": "/ˈwɔːrfer/",
+    "say": "WOR-fair",
+    "ex": {
+     "everyday": "The museum shows how warfare changed after guns were invented.",
+     "professional": "Governments are investing heavily in defenses against cyber warfare.",
+     "speaking": "I think modern warfare is frightening because machines can now fight instead of people.",
+     "writing": "Advances in technology have made modern warfare far more destructive than in the past."
+    },
+    "syn": [
+     "combat",
+     "fighting",
+     "armed conflict"
+    ],
+    "ant": [
+     "peace"
+    ],
+    "col": [
+     "modern warfare",
+     "cyber warfare",
+     "nuclear warfare",
+     "chemical warfare",
+     "guerrilla warfare",
+     "psychological warfare"
+    ],
+    "grammar": "Uncountable noun: no \"a\" and no plural. It nearly always has a describing word in front that shows the type: modern warfare, cyber warfare.",
+    "mistakes": "Do not say \"a warfare\" or \"warfares\". And do not use it for one named war: \"the Second World War\", not \"the Second World Warfare\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "War = the event; warFARE = the way it is fought. Think of \"fare\" as \"how it goes\".",
+    "formation": "war + fare (an old word meaning \"going, journey\") → warfare.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "warrior",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A brave and skilled fighter, especially in the past or in stories.",
+    "bn": "যোদ্ধা",
+    "ipa": "/ˈwɔːriər/",
+    "say": "WOR-ee-er",
+    "ex": {
+     "everyday": "My son loves cartoons about brave warriors and dragons.",
+     "professional": "The advertisement presents the athlete as a modern warrior who never gives up.",
+     "speaking": "As a child, I loved stories about ancient warriors who protected their villages.",
+     "writing": "In many traditional societies, warriors held a higher social position than farmers or traders."
+    },
+    "syn": [
+     "fighter",
+     "soldier"
+    ],
+    "ant": [],
+    "col": [
+     "brave warrior",
+     "ancient warriors",
+     "fierce warrior",
+     "warrior king",
+     "warrior culture"
+    ],
+    "grammar": "Countable noun for a person. Used for fighters in history, stories and games, or as a picture of a very determined person (a warrior for justice).",
+    "mistakes": "Do not say \"My uncle is a warrior in the army\". A person in a modern army is a \"soldier\". Spelling: double r, then -ior.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "WARrior = a person of WAR. Samurai and Vikings were warriors; today's army has soldiers.",
+    "formation": "war + -ior (from Old French werreior, \"a person who makes war\"). The r is doubled.",
+    "affixes": [
+     "-ior"
+    ],
+    "forms": [
+     "warriors"
+    ]
+   },
+   {
+    "word": "wartime",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The period of time when a country is fighting a war.",
+    "bn": "যুদ্ধকাল; যুদ্ধের সময়",
+    "ipa": "/ˈwɔːrtaɪm/",
+    "say": "WOR-tym",
+    "ex": {
+     "everyday": "My grandmother still remembers the food shortages of wartime.",
+     "professional": "The factory produced military uniforms during wartime.",
+     "speaking": "My grandparents often talk about their wartime experiences, and I find those stories very moving.",
+     "writing": "In wartime, governments often limit personal freedoms in the name of national security."
+    },
+    "syn": [],
+    "ant": [
+     "peacetime"
+    ],
+    "col": [
+     "in wartime",
+     "during wartime",
+     "wartime experiences",
+     "wartime leader",
+     "wartime economy"
+    ],
+    "grammar": "Uncountable noun, used without an article: in wartime, during wartime. Very often used like an adjective before another noun: wartime memories.",
+    "mistakes": "Write it as one word: wartime, not \"war time\". Do not add \"the\": say \"in wartime\", not \"in the wartime\".",
+    "cefr": null,
+    "freq": "medium",
+    "memory": "war + time = the time of war. Its opposite is built the same way: peace + time = peacetime.",
+    "formation": "Compound noun: war + time → wartime.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "postwar",
+    "alt": [
+     "post-war"
+    ],
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Happening or existing in the period after a war, especially after the Second World War.",
+    "bn": "যুদ্ধোত্তর; যুদ্ধ-পরবর্তী",
+    "ipa": "/ˌpoʊstˈwɔːr/",
+    "say": "pohst-WOR",
+    "ex": {
+     "everyday": "My grandparents grew up in the difficult postwar years.",
+     "professional": "The firm was founded during the postwar economic boom.",
+     "speaking": "I enjoy reading about the postwar period because so many countries rebuilt themselves quickly.",
+     "writing": "Postwar governments invested heavily in housing, education and public health."
+    },
+    "syn": [],
+    "ant": [
+     "prewar"
+    ],
+    "col": [
+     "postwar period",
+     "postwar years",
+     "postwar economy",
+     "postwar generation",
+     "postwar reconstruction"
+    ],
+    "grammar": "Adjective used only before a noun: the postwar period. It is not used after \"be\".",
+    "mistakes": "Do not say \"The economy was postwar\". Say \"the postwar economy\" or \"the economy after the war\". British English usually writes post-war with a hyphen.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "post- means \"after\": postgraduate = after graduating, postwar = after the war.",
+    "formation": "post- (after) + war → postwar. The opposite prefix gives prewar (before the war).",
+    "affixes": [
+     "post-"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "worship",
+  "base": "worship",
+  "lists": [
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "To worship is to show deep respect and love for God or a god, usually by praying. Worship is also the noun for this activity. A worshiper is a person who worships.",
+  "root": {
+   "form": "weorth + -scipe",
+   "origin": "Old English",
+   "meaning": "\"worth-ship\": the state of having great worth"
+  },
+  "usage": {
+   "basic": "Every Friday, hundreds of people come to this mosque to pray and show their respect for God.",
+   "improved": "Every Friday, hundreds of people come to this mosque to worship.",
+   "target": "worship",
+   "why": "\"Worship\" covers praying, showing respect and taking part in a religious service in one word. It also works for every religion.",
+   "avoid": "For one act of asking God for something, use \"pray\" (I prayed for my mother's health). About a person, \"worship\" means loving them so much that you see no faults, so do not use it for normal respect — say \"respect\" or \"admire\" your teacher."
+  },
+  "related": [
+   {
+    "word": "pray",
+    "note": "To speak to God, to give thanks or to ask for help. Praying is one part of worship."
+   },
+   {
+    "word": "admire",
+    "note": "To respect and like someone for what they are or do. Much weaker and more normal than worshiping a person."
+   },
+   {
+    "word": "ceremony",
+    "note": "A formal religious or public event with fixed steps, such as a wedding."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "warship",
+    "note": "A ship used in war. Only one letter is different (a / o), so read carefully."
+   },
+   {
+    "word": "workshop",
+    "note": "A room where things are made or repaired, or a practical training session. The letters are similar, but it is work + shop."
+   }
+  ],
+  "members": [
+   {
+    "word": "worship",
+    "pos": "verb",
+    "role": "base",
+    "def": "To show deep respect and love for God or a god, especially by praying; also, to love and admire someone very much.",
+    "bn": "উপাসনা করা; ইবাদত করা; পূজা করা",
+    "ipa": "/ˈwɜːrʃɪp/",
+    "say": "WUR-ship",
+    "ex": {
+     "everyday": "People of many religions worship in this old part of the city.",
+     "professional": "The law protects every citizen's right to worship freely.",
+     "speaking": "In my neighborhood, Muslims and Hindus worship side by side without any problems.",
+     "writing": "In a free society, people must be allowed to worship as they choose."
+    },
+    "syn": [
+     "pray",
+     "adore",
+     "praise"
+    ],
+    "ant": [],
+    "col": [
+     "worship God",
+     "worship freely",
+     "worship together",
+     "worship at a temple",
+     "the right to worship"
+    ],
+    "grammar": "Transitive (They worship one God) or intransitive (They worship at the local temple). American English usually writes worshiped / worshiping; British English doubles the p: worshipped / worshipping.",
+    "mistakes": "Do not say \"worship to God\". There is no preposition: \"worship God\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Worship was once \"worth-ship\": you worship what you believe has the greatest worth.",
+    "formation": "Base word, from Old English weorthscipe (worth + -ship). The same spelling is used for the verb and the noun.",
+    "affixes": [
+     "-ship"
+    ],
+    "forms": [
+     "worships",
+     "worshiped",
+     "worshiping",
+     "worshipped",
+     "worshipping"
+    ]
+   },
+   {
+    "word": "worship",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The activity of showing respect and love for God or a god, for example by praying or singing.",
+    "bn": "উপাসনা; ইবাদত; আরাধনা",
+    "ipa": "/ˈwɜːrʃɪp/",
+    "say": "WUR-ship",
+    "ex": {
+     "everyday": "The mosque near my house is a peaceful place of worship.",
+     "professional": "The city council approved the plan for a new place of worship.",
+     "speaking": "For my family, Friday is a day of worship and rest.",
+     "writing": "Freedom of worship is a basic human right that every government should guarantee."
+    },
+    "syn": [
+     "prayer",
+     "devotion"
+    ],
+    "ant": [],
+    "col": [
+     "place of worship",
+     "freedom of worship",
+     "act of worship",
+     "daily worship",
+     "hero worship"
+    ],
+    "grammar": "Uncountable noun. \"A place of worship\" is the general phrase for a mosque, temple, church or any other religious building.",
+    "mistakes": "Do not say \"a worship\" or \"worships\" for the noun, and say \"place of worship\", not \"place for worship\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Learn it inside the phrase \"a place of worship\" — one phrase that covers mosque, temple and church.",
+    "formation": "The same word as the verb, used as a noun with no change.",
+    "affixes": [
+     "-ship"
+    ],
+    "forms": []
+   },
+   {
+    "word": "worshiper",
+    "alt": [
+     "worshipper"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who worships God or a god, especially in a religious building.",
+    "bn": "উপাসক; ইবাদতকারী; পূজারি",
+    "ipa": "/ˈwɜːrʃɪpər/",
+    "say": "WUR-ship-er",
+    "ex": {
+     "everyday": "Thousands of worshipers filled the streets around the mosque on Eid morning.",
+     "professional": "The new prayer hall can hold up to five thousand worshipers.",
+     "speaking": "During Durga Puja, worshipers come to my town from many nearby villages.",
+     "writing": "Religious buildings should be designed so that elderly and disabled worshipers can enter easily."
+    },
+    "syn": [
+     "believer",
+     "devotee"
+    ],
+    "ant": [],
+    "col": [
+     "crowds of worshipers",
+     "regular worshiper",
+     "Muslim worshipers",
+     "worshipers gather",
+     "sun worshiper"
+    ],
+    "grammar": "Countable noun for a person. Informal and humorous: a \"sun worshiper\" is someone who loves lying in the sun.",
+    "mistakes": "Both spellings are correct: worshiper (more American) and worshipper (British). Choose one and keep it the same in the whole text.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-er is the doer: teach → teacher, worship → worshiper.",
+    "formation": "worship (verb) + -er → worshiper (noun, a person). British spelling doubles the p: worshipper.",
+    "affixes": [
+     "-ship",
+     "-er"
+    ],
+    "forms": [
+     "worshipers",
+     "worshippers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "entertain",
+  "base": "entertain",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "culture",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "To entertain is to give people enjoyment (or to welcome guests with food and drink). Entertainment is that enjoyment, and the films, music and shows that give it. An entertainer is a person whose job is to amuse people. Entertaining describes something that is fun to watch, read or listen to.",
+  "root": {
+   "form": "inter + tenere",
+   "origin": "Latin, through French entretenir",
+   "meaning": "to hold among, to keep up"
+  },
+  "usage": {
+   "basic": "The film was fun to watch and it also taught me something.",
+   "improved": "The film was both entertaining and educational.",
+   "target": "entertaining",
+   "why": "\"Entertaining\" is the exact adjective for something that is fun to watch or read. Paired with \"educational\", it makes a short, balanced sentence that works well in IELTS.",
+   "avoid": "Do not call serious or sad things \"entertaining\", even if they are good: \"The documentary about the famine was entertaining\" sounds heartless — say \"powerful\" or \"moving\". And for your own feeling say \"I was entertained\" or \"I enjoyed it\", never \"I was entertaining\"."
+  },
+  "related": [
+   {
+    "word": "amuse",
+    "note": "To make someone smile or laugh. Lighter than entertain, and usually for a short time."
+   },
+   {
+    "word": "enjoy",
+    "note": "The feeling of the audience. The show entertains you; you enjoy the show."
+   },
+   {
+    "word": "leisure",
+    "note": "Free time when you are not working or studying. Entertainment is one way to spend your leisure."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "enter",
+    "note": "To go into a place. Entertain is not \"enter + tain\"; the two words are unrelated in meaning."
+   },
+   {
+    "word": "maintain",
+    "note": "To keep something in good condition. It shares the ending -tain (\"hold\") with entertain, contain and obtain, but each belongs to its own family."
+   }
+  ],
+  "members": [
+   {
+    "word": "entertain",
+    "pos": "verb",
+    "role": "base",
+    "def": "To give people enjoyment by doing something interesting or funny; also, to welcome guests and give them food and drink.",
+    "bn": "বিনোদন দেওয়া; আনন্দ দেওয়া; আপ্যায়ন করা",
+    "ipa": "/ˌentərˈteɪn/",
+    "say": "en-ter-TAYN",
+    "ex": {
+     "everyday": "My uncle entertains the children with magic tricks at every family party.",
+     "professional": "We often entertain overseas clients at a restaurant near the office.",
+     "speaking": "When I am bored, I entertain myself by watching cooking videos.",
+     "writing": "Television should educate as well as entertain its audience."
+    },
+    "syn": [
+     "amuse",
+     "delight",
+     "host"
+    ],
+    "ant": [
+     "bore"
+    ],
+    "col": [
+     "entertain guests",
+     "entertain the audience",
+     "entertain children",
+     "entertain clients",
+     "entertain yourself",
+     "keep someone entertained"
+    ],
+    "grammar": "Transitive verb: entertain someone (WITH something). Second meaning: entertain guests = have them at your home or take them out. Formal third meaning: entertain an idea = be willing to think about it.",
+    "mistakes": "The show entertains the person, not the other way round. Not \"I entertained the film\" but \"The film entertained me\" or \"I enjoyed the film\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "The stress is at the end: en-ter-TAYN. A good show holds (-tain) your attention.",
+    "formation": "From French entretenir (to keep up, to hold among). Base verb of the family.",
+    "affixes": [],
+    "forms": [
+     "entertains",
+     "entertained",
+     "entertaining"
+    ]
+   },
+   {
+    "word": "entertainment",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Films, music, shows, games and other things that people watch or do for enjoyment.",
+    "bn": "বিনোদন",
+    "ipa": "/ˌentərˈteɪnmənt/",
+    "say": "en-ter-TAYN-munt",
+    "ex": {
+     "everyday": "There isn't much entertainment in our small town at night.",
+     "professional": "The entertainment industry employs thousands of people in this city.",
+     "speaking": "For entertainment, I usually watch cricket or listen to old Bengali songs.",
+     "writing": "Many young people now rely on social media as their main source of entertainment."
+    },
+    "syn": [
+     "amusement",
+     "fun",
+     "recreation"
+    ],
+    "ant": [
+     "boredom"
+    ],
+    "col": [
+     "entertainment industry",
+     "live entertainment",
+     "a source of entertainment",
+     "a form of entertainment",
+     "family entertainment",
+     "for entertainment"
+    ],
+    "grammar": "Usually uncountable: much entertainment, a form of entertainment, a source of entertainment.",
+    "mistakes": "Do not say \"many entertainments\". Say \"many forms of entertainment\" or \"many kinds of entertainment\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "entertain + ment — nothing is dropped. Count the three n's: eNtertaiNmeNt.",
+    "formation": "entertain (verb) + -ment → entertainment (noun).",
+    "affixes": [
+     "-ment"
+    ],
+    "forms": []
+   },
+   {
+    "word": "entertainer",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person whose job is to amuse people, for example by singing, dancing or telling jokes.",
+    "bn": "বিনোদনশিল্পী",
+    "ipa": "/ˌentərˈteɪnər/",
+    "say": "en-ter-TAY-ner",
+    "ex": {
+     "everyday": "We hired an entertainer for my daughter's birthday party.",
+     "professional": "The hotel employs two entertainers to perform in the evenings.",
+     "speaking": "My favorite entertainer is a comedian who makes fun of everyday family life.",
+     "writing": "Some people argue that famous entertainers are paid far too much compared with doctors and teachers."
+    },
+    "syn": [
+     "performer",
+     "artist"
+    ],
+    "ant": [],
+    "col": [
+     "popular entertainer",
+     "professional entertainer",
+     "children's entertainer",
+     "street entertainer",
+     "a born entertainer"
+    ],
+    "grammar": "Countable noun for a person. It is a general word; singer, comedian, dancer and magician are more exact.",
+    "mistakes": "The ending is -er, not -or: entertainer, not \"entertainor\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-er is the doer: sing → singer, entertain → entertainer.",
+    "formation": "entertain (verb) + -er (a person who does something) → entertainer.",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "entertainers"
+    ]
+   },
+   {
+    "word": "entertaining",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Fun and interesting to watch, read or listen to.",
+    "bn": "উপভোগ্য; মজাদার; বিনোদনমূলক",
+    "ipa": "/ˌentərˈteɪnɪŋ/",
+    "say": "en-ter-TAY-ning",
+    "ex": {
+     "everyday": "That was a very entertaining movie; we laughed the whole time.",
+     "professional": "Her presentation was entertaining as well as informative.",
+     "speaking": "I find cooking shows really entertaining, even though I rarely cook.",
+     "writing": "Lessons that are entertaining tend to hold children's attention for longer."
+    },
+    "syn": [
+     "amusing",
+     "enjoyable",
+     "fun"
+    ],
+    "ant": [
+     "boring",
+     "dull"
+    ],
+    "col": [
+     "highly entertaining",
+     "entertaining story",
+     "entertaining show",
+     "entertaining speaker",
+     "entertaining and informative"
+    ],
+    "grammar": "A true adjective: it takes \"very\" and \"more\" (a very entertaining book). It describes the THING that gives enjoyment; the person who feels it is \"entertained\". In \"She is entertaining guests\" the same spelling is the -ing form of the verb.",
+    "mistakes": "Do not say \"I was entertaining by the film\". Say \"I was entertained by the film\" or \"The film was entertaining\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Like boring / bored: the film is entertainING, the audience is entertainED.",
+    "formation": "entertain (verb) + -ing → entertaining (adjective).",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "fashion",
+  "base": "fashion",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "culture",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Fashion is the style of clothes, hair or behavior that is popular at a particular time. Fashionable describes someone or something that follows that style, and fashionably says how. Unfashionable is the opposite: not popular now. Old-fashioned describes things, ideas or people that belong to the past.",
+  "root": {
+   "form": "factio (from facere)",
+   "origin": "Latin, through French façon",
+   "meaning": "a way of making or doing something"
+  },
+  "usage": {
+   "basic": "My father still thinks in the way people thought many years ago.",
+   "improved": "My father has rather old-fashioned ideas.",
+   "target": "old-fashioned",
+   "why": "\"Old-fashioned\" says in one word that the ideas belong to an earlier time and do not fit modern life. It can be gentle and friendly, not only critical.",
+   "avoid": "Do not use \"old-fashioned\" for something that is just old or worn out: a broken ten-year-old phone is \"old\", not \"old-fashioned\". The word is about style and ideas. And \"fashionable\" is about style, not quality — it does not mean \"good\"."
+  },
+  "related": [
+   {
+    "word": "trend",
+    "note": "A general direction of change, or something that is becoming popular. A trend is the movement; a fashion is the popular style itself."
+   },
+   {
+    "word": "style",
+    "note": "A particular way of dressing or doing something. Style can be personal and lasting; fashion changes every season."
+   },
+   {
+    "word": "outdated",
+    "note": "No longer useful because something newer exists. Used for information, laws and technology more than for clothes."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "passion",
+    "note": "A very strong feeling of love or interest. It rhymes with fashion and looks similar (p-a-s-s-ion / f-a-s-h-ion), but the meaning is unrelated."
+   }
+  ],
+  "members": [
+   {
+    "word": "fashion",
+    "pos": "noun",
+    "role": "base",
+    "def": "A style of clothes, hair or behavior that is popular at a particular time; also, the business of designing and selling clothes.",
+    "bn": "ফ্যাশন; চলতি রীতি",
+    "ipa": "/ˈfæʃən/",
+    "say": "FASH-un",
+    "ex": {
+     "everyday": "Long coats are in fashion again this winter.",
+     "professional": "She has worked in the fashion industry for over ten years.",
+     "speaking": "I am not very interested in fashion; I just wear what feels comfortable.",
+     "writing": "The fashion industry is often criticized for the pollution caused by cheap, short-lived clothing."
+    },
+    "syn": [
+     "style",
+     "trend",
+     "craze"
+    ],
+    "ant": [],
+    "col": [
+     "in fashion",
+     "out of fashion",
+     "fashion industry",
+     "the latest fashion",
+     "fashion designer",
+     "follow fashion"
+    ],
+    "grammar": "Uncountable for the general idea or the business (She studies fashion). Countable for particular styles (the fashions of the 1960s). Phrases: be in fashion, go out of fashion, come into fashion. Formal: in an orderly fashion = in an orderly way.",
+    "mistakes": "Do not say \"This color is fashion\" or \"on fashion\". Say \"This color is in fashion\" or \"This color is fashionable\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Things are IN fashion or OUT of fashion — like being inside or outside a popular club.",
+    "formation": "Base noun, from French façon (a way of doing). Add -able for the adjective: fashion → fashionable.",
+    "affixes": [],
+    "forms": [
+     "fashions"
+    ]
+   },
+   {
+    "word": "fashionable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Popular at this time; following the newest style in clothes, places or ideas.",
+    "bn": "হাল ফ্যাশনের; ফ্যাশনদুরস্ত",
+    "ipa": "/ˈfæʃənəbəl/",
+    "say": "FASH-uh-nuh-bul",
+    "ex": {
+     "everyday": "She always wears fashionable clothes, even at home.",
+     "professional": "The company opened its new office in a fashionable part of the city.",
+     "speaking": "It has become fashionable among my friends to drink coffee instead of tea.",
+     "writing": "It has become fashionable to blame social media for every problem faced by young people."
+    },
+    "syn": [
+     "stylish",
+     "trendy",
+     "popular"
+    ],
+    "ant": [
+     "unfashionable",
+     "old-fashioned",
+     "outdated"
+    ],
+    "col": [
+     "fashionable clothes",
+     "fashionable restaurant",
+     "fashionable area",
+     "become fashionable",
+     "highly fashionable"
+    ],
+    "grammar": "Adjective, before a noun or after be / become. Useful pattern: It is fashionable (for someone) TO do something.",
+    "mistakes": "Do not say \"She is a fashion girl\". Say \"She is a fashionable girl\" or \"She is very fashionable\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "fashion + able: \"able to be in fashion\". Nothing changes in the spelling.",
+    "formation": "fashion (noun) + -able → fashionable (adjective).",
+    "affixes": [
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "fashionably",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that follows the newest style.",
+    "bn": "হাল ফ্যাশন অনুযায়ী; কেতাদুরস্তভাবে",
+    "ipa": "/ˈfæʃənəbli/",
+    "say": "FASH-uh-nuh-blee",
+    "ex": {
+     "everyday": "My cousin is always fashionably dressed, even for a trip to the market.",
+     "professional": "The hotel lobby is fashionably decorated to attract younger guests.",
+     "speaking": "My sister arrives fashionably late to every party — it is almost her trademark.",
+     "writing": "Young people often feel pressure to dress fashionably, even when they cannot afford it."
+    },
+    "syn": [
+     "stylishly",
+     "smartly"
+    ],
+    "ant": [],
+    "col": [
+     "fashionably dressed",
+     "fashionably late",
+     "dress fashionably",
+     "fashionably decorated"
+    ],
+    "grammar": "Adverb. Most often before a past participle (fashionably dressed) or after the verb dress. \"Fashionably late\" is a fixed, humorous phrase: a little late on purpose, to look relaxed and important.",
+    "mistakes": "Spelling: fashionable → drop the -e, add -y: fashionably. Not \"fashionablely\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "Remember the pair \"fashionably dressed\" and \"fashionably late\" — these two phrases cover most uses.",
+    "formation": "fashionable (adjective) − e + -y → fashionably (adverb).",
+    "affixes": [
+     "-able",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unfashionable",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not popular or not in style at this time.",
+    "bn": "এখন আর চলতি নয়; ফ্যাশনের বাইরে",
+    "ipa": "/ʌnˈfæʃənəbəl/",
+    "say": "un-FASH-uh-nuh-bul",
+    "ex": {
+     "everyday": "I still wear my old jacket, even though it is unfashionable now.",
+     "professional": "The brand lost customers because its designs had become unfashionable.",
+     "speaking": "Reading printed newspapers may be unfashionable, but I still enjoy it every morning.",
+     "writing": "Although it has become unfashionable to say so, strict discipline can benefit some students."
+    },
+    "syn": [
+     "outdated",
+     "dated",
+     "out of style"
+    ],
+    "ant": [
+     "fashionable",
+     "trendy",
+     "stylish"
+    ],
+    "col": [
+     "unfashionable clothes",
+     "become unfashionable",
+     "unfashionable view",
+     "unfashionable area",
+     "deeply unfashionable"
+    ],
+    "grammar": "Adjective, used for clothes, places, and also for ideas and opinions (an unfashionable view).",
+    "mistakes": "The prefix is un-, not \"infashionable\" or \"disfashionable\". Unfashionable = not popular now (it may be quite new); old-fashioned = belonging to the past.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "un- + fashionable = not fashionable. The same un- as in unhappy and unusual.",
+    "formation": "un- (not) + fashionable → unfashionable.",
+    "affixes": [
+     "un-",
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "old-fashioned",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Belonging to the past and not modern; (of a person) believing in old ideas and old ways of living.",
+    "bn": "সেকেলে; পুরোনো ধাঁচের",
+    "ipa": "/ˌoʊld ˈfæʃənd/",
+    "say": "ohld-FASH-und",
+    "ex": {
+     "everyday": "My grandmother cooks rice in an old-fashioned clay pot.",
+     "professional": "Our old-fashioned filing system wastes a lot of staff time.",
+     "speaking": "I'm a bit old-fashioned, so I still prefer paper books to e-books.",
+     "writing": "Some people regard handwriting lessons as old-fashioned, but they still develop important skills."
+    },
+    "syn": [
+     "outdated",
+     "traditional",
+     "dated"
+    ],
+    "ant": [
+     "modern",
+     "fashionable",
+     "up-to-date"
+    ],
+    "col": [
+     "old-fashioned ideas",
+     "old-fashioned values",
+     "old-fashioned clothes",
+     "a bit old-fashioned",
+     "good old-fashioned hard work"
+    ],
+    "grammar": "Adjective written with a hyphen, used before a noun or after be. It can be negative (out of date) or warm and positive (good old-fashioned kindness).",
+    "mistakes": "Do not write \"old fashion ideas\" or \"old-fashion\". The adjective needs -ed: old-fashioned ideas.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Made in the OLD FASHION = old-fashionED. Do not forget the -ed, just as in \"blue-eyed\".",
+    "formation": "Compound adjective: old + fashion + -ed → old-fashioned.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "fiction",
+  "base": "fiction",
+  "lists": [
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "education"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Fiction is stories about people and events that are not real. Fictional describes the people, places and events that exist only in a story. Fictitious describes something invented in order to deceive, such as a false name. Nonfiction is writing about real facts and events.",
+  "root": {
+   "form": "fingere → fictio",
+   "origin": "Latin",
+   "meaning": "to shape, to form, to invent"
+  },
+  "usage": {
+   "basic": "Sherlock Holmes is not a real person; a writer made him up for his stories.",
+   "improved": "Sherlock Holmes is a fictional detective.",
+   "target": "fictional",
+   "why": "\"Fictional\" tells the reader in one word that the person exists only in a story. The whole second half of the basic sentence is no longer needed.",
+   "avoid": "Do not use \"fictional\" for a lie told to cheat someone — that is \"fictitious\" or \"false\" (He gave the police a fictitious address). And do not call a factual book \"fiction\": fiction is only for invented stories."
+  },
+  "related": [
+   {
+    "word": "novel",
+    "note": "A long book that tells an invented story. Every novel is fiction, but fiction also includes short stories."
+   },
+   {
+    "word": "imaginary",
+    "note": "Existing only in the mind (a child's imaginary friend). Used for anything unreal, not only things in books."
+   },
+   {
+    "word": "literature",
+    "note": "Written works that are valued as art: novels, poems and plays."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "friction",
+    "note": "The force of two surfaces rubbing together, or disagreement between people. Just one extra letter (r), but a completely different word."
+   },
+   {
+    "word": "fraction",
+    "note": "A small part of something, or a number like 1/2. Similar shape, unrelated meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "fiction",
+    "pos": "noun",
+    "role": "base",
+    "def": "Books and stories about people and events that the writer has invented.",
+    "bn": "কথাসাহিত্য; কল্পকাহিনি",
+    "ipa": "/ˈfɪkʃən/",
+    "say": "FIK-shun",
+    "ex": {
+     "everyday": "I usually read fiction before I go to sleep.",
+     "professional": "The publisher is looking for new fiction by young writers.",
+     "speaking": "I prefer historical fiction because I learn about the past while enjoying a good story.",
+     "writing": "Reading fiction can help children develop imagination and understand other people's feelings."
+    },
+    "syn": [
+     "stories",
+     "novels",
+     "storytelling"
+    ],
+    "ant": [
+     "nonfiction",
+     "fact"
+    ],
+    "col": [
+     "science fiction",
+     "historical fiction",
+     "crime fiction",
+     "a work of fiction",
+     "read fiction",
+     "fact and fiction"
+    ],
+    "grammar": "Uncountable noun for this kind of writing (I love fiction). In formal English, \"a fiction\" (countable) means a statement that is not true.",
+    "mistakes": "Do not say \"I read a fiction last week\". Say \"I read a novel\" or \"I read a work of fiction\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "FICtion is a FICtitious, made-up story — the opposite of FACT. Fact or fiction?",
+    "formation": "From Latin fictio (something shaped or invented). The noun ending is -tion.",
+    "affixes": [
+     "-tion"
+    ],
+    "forms": []
+   },
+   {
+    "word": "fictional",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Invented for a story; not real.",
+    "bn": "কাল্পনিক; গল্পের জন্য বানানো",
+    "ipa": "/ˈfɪkʃənəl/",
+    "say": "FIK-shuh-nul",
+    "ex": {
+     "everyday": "Harry Potter is my nephew's favorite fictional character.",
+     "professional": "The training course uses a fictional company so that no real data is shown.",
+     "speaking": "The story is set in a fictional village, but it reminds me of my own hometown.",
+     "writing": "Fictional heroes can influence the values of young readers as strongly as real role models."
+    },
+    "syn": [
+     "imaginary",
+     "invented",
+     "made-up"
+    ],
+    "ant": [
+     "real",
+     "factual",
+     "true"
+    ],
+    "col": [
+     "fictional character",
+     "fictional world",
+     "fictional story",
+     "fictional town",
+     "purely fictional"
+    ],
+    "grammar": "Adjective, mostly before a noun (a fictional detective). Neutral in tone: nobody is being cheated.",
+    "mistakes": "Fictional = part of a story (a fictional hero). Fictitious = false, made up to deceive (a fictitious name). Do not mix them.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "fiction + al = belonging to fiction. Fictional characters live only in books and films.",
+    "formation": "fiction (noun) + -al → fictional (adjective).",
+    "affixes": [
+     "-tion",
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "fictitious",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Not true or not real, and usually invented in order to deceive people.",
+    "bn": "বানোয়াট; ভুয়া; মনগড়া",
+    "ipa": "/fɪkˈtɪʃəs/",
+    "say": "fik-TISH-us",
+    "ex": {
+     "everyday": "He booked the hotel room under a fictitious name.",
+     "professional": "The accountant was arrested for creating fictitious invoices.",
+     "speaking": "I once received an email from a fictitious bank asking for my password.",
+     "writing": "Fraudsters often use fictitious companies to hide money that was earned illegally."
+    },
+    "syn": [
+     "false",
+     "fake",
+     "invented",
+     "bogus"
+    ],
+    "ant": [
+     "genuine",
+     "real",
+     "true"
+    ],
+    "col": [
+     "fictitious name",
+     "fictitious address",
+     "fictitious company",
+     "fictitious account",
+     "entirely fictitious"
+    ],
+    "grammar": "Adjective, mostly before a noun. Rather formal; common in legal, business and news English.",
+    "mistakes": "Do not say \"a fictitious novel\" — a novel is fiction, and its characters are fictional. Stress the second syllable: fik-TISH-us.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "fictiTIOUS sounds like suspiCIOUS — and a fictitious name should make you suspicious.",
+    "formation": "From the same Latin root as fiction (fict-) + -itious → fictitious (adjective).",
+    "affixes": [
+     "-itious"
+    ],
+    "forms": []
+   },
+   {
+    "word": "nonfiction",
+    "alt": [
+     "non-fiction"
+    ],
+    "pos": "noun",
+    "role": "negative",
+    "def": "Books and writing about real people, facts and events, not invented stories.",
+    "bn": "বাস্তব তথ্যভিত্তিক রচনা (কল্পকাহিনি নয়)",
+    "ipa": "/ˌnɑːnˈfɪkʃən/",
+    "say": "non-FIK-shun",
+    "ex": {
+     "everyday": "My father only reads nonfiction, mostly history and biographies.",
+     "professional": "The publisher's nonfiction list includes several business bestsellers.",
+     "speaking": "These days I read more nonfiction because I want to learn practical skills.",
+     "writing": "Schools should encourage pupils to read nonfiction as well as novels in order to widen their general knowledge."
+    },
+    "syn": [
+     "factual writing"
+    ],
+    "ant": [
+     "fiction"
+    ],
+    "col": [
+     "nonfiction book",
+     "read nonfiction",
+     "a work of nonfiction",
+     "nonfiction writer",
+     "fiction and nonfiction"
+    ],
+    "grammar": "Uncountable noun, often used before another noun (a nonfiction book). It includes biographies, history, science and travel books.",
+    "mistakes": "Do not say \"a nonfiction\". Say \"a nonfiction book\" or \"a work of nonfiction\". British English usually writes non-fiction with a hyphen.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "non- = not. Nonfiction is simply \"not fiction\": everything on the shelf that really happened.",
+    "formation": "non- (not) + fiction → nonfiction.",
+    "affixes": [
+     "non-",
+     "-tion"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,1418 @@
+{
+  "topics": [
+    {
+      "id": "education",
+      "name": "Education",
+      "intro": "IELTS often asks about schools, universities, teachers, and the best ways to learn. Words about studying, skills, and the value of education will help you give clear answers.",
+      "collocations": [
+        { "phrase": "higher education", "example": "More young people are entering higher education than ever before." },
+        { "phrase": "academic performance", "example": "Enough sleep can improve a student's academic performance." },
+        { "phrase": "lifelong learning", "example": "Online courses make lifelong learning possible for busy adults." },
+        { "phrase": "tuition fees", "example": "High tuition fees stop some talented students from going to college." },
+        { "phrase": "practical skills", "example": "Employers often look for practical skills, not only good grades." },
+        { "phrase": "gain a qualification", "example": "She studied at night to gain a qualification in accounting." },
+        { "phrase": "distance learning", "example": "Distance learning lets students in villages study with city teachers." },
+        { "phrase": "extracurricular activities", "example": "Extracurricular activities such as sports teach children teamwork." },
+        { "phrase": "critical thinking", "example": "Good teachers encourage critical thinking instead of memorizing facts." },
+        { "phrase": "a well-rounded education", "example": "Art and music are part of a well-rounded education." }
+      ],
+      "topicWords": [
+        { "word": "curriculum", "pos": "noun", "meaning": "all the subjects that are taught in a school or course", "bn": "পাঠ্যক্রম" },
+        { "word": "tuition", "pos": "noun", "meaning": "teaching, or the money you pay for it", "bn": "শিক্ষাদান; পড়ার খরচ" },
+        { "word": "literacy", "pos": "noun", "meaning": "the ability to read and write", "bn": "সাক্ষরতা" },
+        { "word": "scholarship", "pos": "noun", "meaning": "money given to a good student to help pay for studies", "bn": "বৃত্তি" },
+        { "word": "vocational", "pos": "adjective", "meaning": "teaching the skills needed for a particular job", "bn": "বৃত্তিমূলক" },
+        { "word": "assignment", "pos": "noun", "meaning": "a piece of work a teacher gives a student to do", "bn": "নির্ধারিত কাজ, অ্যাসাইনমেন্ট" },
+        { "word": "lecture", "pos": "noun", "meaning": "a long talk given to a group of students", "bn": "বক্তৃতা, লেকচার" },
+        { "word": "graduate", "pos": "noun", "meaning": "a person who has finished a university degree", "bn": "স্নাতক" },
+        { "word": "qualification", "pos": "noun", "meaning": "an exam result or certificate that shows what you can do", "bn": "শিক্ষাগত যোগ্যতা" },
+        { "word": "discipline", "pos": "noun", "meaning": "the practice of making people follow rules and control their behavior", "bn": "শৃঙ্খলা" }
+      ],
+      "speaking": {
+        "part1": [
+          { "q": "What subject did you enjoy most at school, and why?", "vocab": ["prefer", "motivate", "educational"] },
+          { "q": "Do you prefer to study alone or with other people?", "vocab": ["prefer", "collaborate", "effective"] },
+          { "q": "How do you usually prepare for an exam?", "vocab": ["organize", "method", "prioritize"] },
+          { "q": "Is there a new skill you would like to learn in the future?", "vocab": ["develop", "improve", "ability"] }
+        ],
+        "part2": [
+          {
+            "card": "Describe a teacher who had a strong influence on you.",
+            "points": ["who the teacher was", "what subject he or she taught", "what was special about his or her teaching", "and explain how this teacher influenced you"],
+            "vocab": ["motivate", "explain", "confident", "appreciate"]
+          },
+          {
+            "card": "Describe a course or class that you found very useful.",
+            "points": ["what the course was", "where and when you took it", "what you learned in it", "and explain why it was useful for you"],
+            "vocab": ["benefit", "apply", "improve", "educational"]
+          }
+        ],
+        "part3": [
+          { "q": "Do you think university education should be free for everyone?", "vocab": ["access", "equal", "finance", "benefit"] },
+          { "q": "How has technology changed the way students learn?", "vocab": ["digital", "technology", "access", "transform"] },
+          { "q": "Which matters more for a good career: academic knowledge or practical skills?", "vocab": ["employ", "apply", "require", "theory"] },
+          { "q": "Why do some students lose interest in studying as they get older?", "vocab": ["motivate", "expect", "rely", "consequence"] }
+        ]
+      },
+      "writing": {
+        "task1": [
+          {
+            "type": "bar chart",
+            "prompt": "The bar chart below shows the percentage of new students who chose each of four fields of study at one university in 2000 and 2020. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "data": {
+              "unit": "% of new students",
+              "headers": ["Field of study", "2000", "2020"],
+              "rows": [["Science", 22, 30], ["Business", 28, 35], ["Arts", 30, 15], ["Engineering", 20, 20]]
+            },
+            "vocab": ["compare", "significant", "stable", "reduce", "indicate"]
+          }
+        ],
+        "task2": [
+          {
+            "type": "opinion",
+            "prompt": "Some people believe that universities should focus mainly on preparing students for jobs, rather than on teaching knowledge for its own sake. To what extent do you agree or disagree?",
+            "vocab": ["employ", "educate", "require", "apply", "benefit"],
+            "ideas": [
+              "Job skills help graduates find work quickly and pay back the cost of their studies.",
+              "Subjects such as history and philosophy teach people to think and analyze, which every job needs.",
+              "A balanced approach can combine theory with real work experience."
+            ]
+          },
+          {
+            "type": "discussion",
+            "prompt": "Some people think children should start formal school at a very early age, while others believe they should begin at seven or later. Discuss both views and give your own opinion.",
+            "vocab": ["develop", "educate", "benefit", "psychological", "adapt"],
+            "ideas": [
+              "Starting early can help children learn to read, count, and make friends sooner.",
+              "Young children may learn better through play, and too much pressure can harm their confidence.",
+              "The quality of teaching may matter more than the exact starting age."
+            ]
+          },
+          {
+            "type": "problem-solution",
+            "prompt": "In many countries, a large number of teenagers leave school before they finish. What problems does this cause, and what can be done to solve them?",
+            "vocab": ["unemployment", "consequence", "motivate", "finance", "solve"],
+            "ideas": [
+              "Young people without qualifications often end up in low-paid jobs or have no job at all.",
+              "Governments can give financial help to poor families so that children do not need to work.",
+              "Schools can offer practical and vocational courses to keep less academic students interested."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "intro": "IELTS often asks about pollution, climate change, and who should protect nature. Words for causes, effects, and solutions will help you explain environmental problems clearly.",
+      "collocations": [
+        { "phrase": "renewable energy", "example": "Governments should invest more in renewable energy." },
+        { "phrase": "climate change", "example": "Climate change is making summers hotter in many countries." },
+        { "phrase": "carbon footprint", "example": "Taking the train instead of flying reduces your carbon footprint." },
+        { "phrase": "natural resources", "example": "We are using natural resources faster than the planet can replace them." },
+        { "phrase": "environmentally friendly", "example": "More shoppers now choose environmentally friendly products." },
+        { "phrase": "fossil fuels", "example": "Burning fossil fuels is a major cause of air pollution." },
+        { "phrase": "global warming", "example": "Global warming is causing ice to melt at the poles." },
+        { "phrase": "endangered species", "example": "The law protects endangered species such as tigers." },
+        { "phrase": "waste disposal", "example": "Poor waste disposal has polluted the river near the city." },
+        { "phrase": "air quality", "example": "Air quality in the city improves when fewer cars are on the road." }
+      ],
+      "topicWords": [
+        { "word": "emission", "pos": "noun", "meaning": "gas sent into the air, for example from cars or factories", "bn": "নির্গমন" },
+        { "word": "deforestation", "pos": "noun", "meaning": "the cutting down of large areas of forest", "bn": "বন উজাড়" },
+        { "word": "habitat", "pos": "noun", "meaning": "the natural home of an animal or plant", "bn": "আবাসস্থল" },
+        { "word": "ecosystem", "pos": "noun", "meaning": "all the plants and animals in an area and the way they live together", "bn": "বাস্তুতন্ত্র" },
+        { "word": "drought", "pos": "noun", "meaning": "a long period with little or no rain", "bn": "খরা" },
+        { "word": "biodiversity", "pos": "noun", "meaning": "the variety of plants and animals in a place", "bn": "জীববৈচিত্র্য" },
+        { "word": "recycle", "pos": "verb", "meaning": "to treat used things so that they can be used again", "bn": "পুনর্ব্যবহার করা" },
+        { "word": "landfill", "pos": "noun", "meaning": "a place where garbage is buried under the ground", "bn": "আবর্জনা ফেলার স্থান" },
+        { "word": "extinct", "pos": "adjective", "meaning": "no longer existing as a type of animal or plant", "bn": "বিলুপ্ত" },
+        { "word": "renewable", "pos": "adjective", "meaning": "coming from a source that does not run out, such as sun or wind", "bn": "নবায়নযোগ্য" }
+      ],
+      "speaking": {
+        "part1": [
+          { "q": "What do you do at home to save energy or water?", "vocab": ["conserve", "reduce", "consume"] },
+          { "q": "Is there much pollution in the area where you live?", "vocab": ["pollution", "urban", "transport"] },
+          { "q": "Do you enjoy spending time in nature?", "vocab": ["comfort", "appreciate", "health"] },
+          { "q": "Did you learn about the environment when you were at school?", "vocab": ["educate", "protect", "sustainable"] }
+        ],
+        "part2": [
+          {
+            "card": "Describe a place you know that has been affected by pollution.",
+            "points": ["where the place is", "what kind of pollution there is", "what caused it", "and explain how you feel about it"],
+            "vocab": ["pollute", "destroy", "protect", "sustainable"]
+          },
+          {
+            "card": "Describe a time when you did something to help the environment.",
+            "points": ["what you did", "when and where you did it", "who you did it with", "and explain why you think it was helpful"],
+            "vocab": ["conserve", "reduce", "contribute", "responsible"]
+          }
+        ],
+        "part3": [
+          { "q": "Who should be more responsible for protecting the environment: individuals or governments?", "vocab": ["regulate", "responsible", "consume", "legislation"] },
+          { "q": "Why do some people not care about environmental problems?", "vocab": ["perceive", "consequence", "prioritize", "inform"] },
+          { "q": "Do you think economic development always harms the environment?", "vocab": ["develop", "economy", "sustainable", "destroy"] },
+          { "q": "How can schools teach children to respect nature?", "vocab": ["educate", "demonstrate", "protect", "responsible"] }
+        ]
+      },
+      "writing": {
+        "task1": [
+          {
+            "type": "line graph",
+            "prompt": "The line graph below shows the average amount of carbon dioxide produced per person in three countries between 1990 and 2020. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "data": {
+              "unit": "metric tons per person",
+              "headers": ["Country", "1990", "2000", "2010", "2020"],
+              "rows": [["Country A", 9.5, 9.0, 7.8, 6.1], ["Country B", 2.1, 3.4, 5.6, 7.2], ["Country C", 5.0, 5.2, 4.9, 5.1]]
+            },
+            "vocab": ["reduce", "significant", "stable", "compare", "fluctuate"]
+          }
+        ],
+        "task2": [
+          {
+            "type": "opinion",
+            "prompt": "Some people think that plastic bags and bottles should be completely banned in order to protect the environment. To what extent do you agree or disagree?",
+            "vocab": ["pollute", "legislate", "consume", "sustainable", "reduce"],
+            "ideas": [
+              "Plastic stays in rivers and oceans for hundreds of years and kills wildlife.",
+              "A total ban may be hard for poor families and small shops that rely on cheap packaging.",
+              "A step-by-step plan with cheap alternatives may work better than a sudden ban."
+            ]
+          },
+          {
+            "type": "problem-solution",
+            "prompt": "In many parts of the world, forests are being cut down faster than they can grow back. What problems does this cause, and what measures could be taken to deal with them?",
+            "vocab": ["destroy", "conserve", "regulate", "consequence", "mitigate"],
+            "ideas": [
+              "Losing forests destroys animal habitats and makes floods and climate change worse.",
+              "Governments can pass strict laws against illegal cutting and protect large forest areas.",
+              "Farmers and companies can be paid to plant trees and use land in a sustainable way."
+            ]
+          },
+          {
+            "type": "two-part question",
+            "prompt": "Many people say they care about the environment, but they do not change their daily habits. Why is this the case? What could encourage people to live in a more environmentally friendly way?",
+            "vocab": ["consume", "motivate", "responsible", "sustainable", "comfort"],
+            "ideas": [
+              "Green choices are often more expensive or less convenient than normal ones.",
+              "People feel that one person's actions make no difference to a global problem.",
+              "Lower prices for green products and clear information can make better habits easier."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "intro": "IELTS often asks how technology changes the way we work, study, and communicate. Words about devices, the internet, and the good and bad effects of technology are very useful.",
+      "collocations": [
+        { "phrase": "artificial intelligence", "example": "Artificial intelligence can now write emails and translate languages." },
+        { "phrase": "social media", "example": "Many teenagers spend several hours a day on social media." },
+        { "phrase": "digital devices", "example": "Children today grow up surrounded by digital devices." },
+        { "phrase": "technological advances", "example": "Technological advances have made communication faster and cheaper." },
+        { "phrase": "online privacy", "example": "Users should read the settings carefully to protect their online privacy." },
+        { "phrase": "screen time", "example": "Doctors advise parents to limit their children's screen time." },
+        { "phrase": "stay connected", "example": "Video calls help families stay connected across long distances." },
+        { "phrase": "user-friendly", "example": "The new banking app is simple and user-friendly." },
+        { "phrase": "cutting-edge technology", "example": "The hospital uses cutting-edge technology to find diseases early." },
+        { "phrase": "keep up with", "example": "Older workers sometimes find it hard to keep up with new software." }
+      ],
+      "topicWords": [
+        { "word": "device", "pos": "noun", "meaning": "a machine or tool made for a special purpose, such as a phone or tablet", "bn": "যন্ত্র, ডিভাইস" },
+        { "word": "software", "pos": "noun", "meaning": "the programs that a computer or phone uses", "bn": "সফটওয়্যার" },
+        { "word": "privacy", "pos": "noun", "meaning": "the right to keep your personal life and information secret", "bn": "গোপনীয়তা" },
+        { "word": "gadget", "pos": "noun", "meaning": "a small, clever machine or tool", "bn": "ছোট আধুনিক যন্ত্র" },
+        { "word": "algorithm", "pos": "noun", "meaning": "a set of steps a computer follows to solve a problem", "bn": "অ্যালগরিদম" },
+        { "word": "cybersecurity", "pos": "noun", "meaning": "ways of protecting computers and data from attack", "bn": "সাইবার নিরাপত্তা" },
+        { "word": "obsolete", "pos": "adjective", "meaning": "no longer used because something newer exists", "bn": "অচল, সেকেলে" },
+        { "word": "virtual", "pos": "adjective", "meaning": "happening on a computer or the internet, not in the physical world", "bn": "ভার্চুয়াল" },
+        { "word": "upgrade", "pos": "verb", "meaning": "to change something for a newer or better version", "bn": "উন্নত সংস্করণে নেওয়া" },
+        { "word": "innovation", "pos": "noun", "meaning": "a new idea, product, or way of doing something", "bn": "উদ্ভাবন" }
+      ],
+      "speaking": {
+        "part1": [
+          { "q": "How often do you use a computer or smartphone?", "vocab": ["rely", "digital", "access"] },
+          { "q": "What do you mostly use the internet for?", "vocab": ["communicate", "inform", "connect"] },
+          { "q": "Is there any piece of technology you could not live without?", "vocab": ["depend", "function", "comfort"] },
+          { "q": "Do you find it easy to learn how to use new apps or devices?", "vocab": ["adapt", "simplify", "confident"] }
+        ],
+        "part2": [
+          {
+            "card": "Describe a piece of technology that you use every day.",
+            "points": ["what it is", "when you got it", "what you use it for", "and explain why it is important to you"],
+            "vocab": ["rely", "efficient", "function", "connect"]
+          },
+          {
+            "card": "Describe a time when a piece of technology stopped working.",
+            "points": ["what the technology was", "what happened", "how you solved the problem", "and explain how you felt about the experience"],
+            "vocab": ["solve", "depend", "function", "consequence"]
+          }
+        ],
+        "part3": [
+          { "q": "Do you think people depend too much on technology today?", "vocab": ["depend", "addiction", "rely", "consequence"] },
+          { "q": "How might artificial intelligence change the way people work in the future?", "vocab": ["automate", "employ", "efficient", "transform", "predict"] },
+          { "q": "Should children be given smartphones at an early age?", "vocab": ["access", "addict", "protect", "responsible"] },
+          { "q": "Does technology bring people closer together or push them apart?", "vocab": ["connect", "communicate", "society", "relate"] }
+        ]
+      },
+      "writing": {
+        "task1": [
+          {
+            "type": "pie chart",
+            "prompt": "The pie charts below show the main reasons why people in one country used the internet in 2010 and 2020. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "data": {
+              "unit": "% of internet users",
+              "headers": ["Main purpose", "2010", "2020"],
+              "rows": [["Email and messaging", 35, 20], ["Social media", 15, 30], ["Online shopping", 10, 18], ["News and information", 28, 14], ["Entertainment", 12, 18]]
+            },
+            "vocab": ["constitute", "significant", "compare", "reduce", "distribution"]
+          }
+        ],
+        "task2": [
+          {
+            "type": "advantages-disadvantages",
+            "prompt": "More and more people now work, study, and shop online instead of going out. Do the advantages of this development outweigh the disadvantages?",
+            "vocab": ["digital", "access", "efficient", "connect", "society"],
+            "ideas": [
+              "Online services save travel time and money and are open at any hour.",
+              "People who stay home too much may feel lonely and become less active.",
+              "Local stores and city centers may lose customers and close down."
+            ]
+          },
+          {
+            "type": "discussion",
+            "prompt": "Some people think that robots and artificial intelligence will make life better for everyone, while others fear they will take away many jobs. Discuss both views and give your own opinion.",
+            "vocab": ["automate", "unemployment", "productive", "adapt", "benefit"],
+            "ideas": [
+              "Machines can do dangerous or boring work and make products cheaper.",
+              "Workers in factories, offices, and transportation may lose their jobs.",
+              "Training programs can help people adapt and move into new kinds of work."
+            ]
+          },
+          {
+            "type": "opinion",
+            "prompt": "Some people believe that all children should learn computer programming in primary school. To what extent do you agree or disagree?",
+            "vocab": ["compute", "educate", "logic", "create", "require"],
+            "ideas": [
+              "Programming teaches logical thinking and problem solving from a young age.",
+              "Young children still need time for reading, math, and physical play.",
+              "Many schools do not have enough computers or trained teachers."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "healthcare",
+      "name": "Healthcare",
+      "intro": "IELTS often asks about healthy lifestyles, medical care, and who should pay for it. Words about illness, treatment, diet, and prevention will make your answers more exact.",
+      "collocations": [
+        { "phrase": "public health", "example": "Clean water is essential for public health." },
+        { "phrase": "balanced diet", "example": "A balanced diet includes plenty of fruit and vegetables." },
+        { "phrase": "healthy lifestyle", "example": "Regular sleep is part of a healthy lifestyle." },
+        { "phrase": "medical treatment", "example": "People in remote villages often travel far to get medical treatment." },
+        { "phrase": "mental health", "example": "Long working hours can damage a person's mental health." },
+        { "phrase": "life expectancy", "example": "Life expectancy has risen because of better medicine and food." },
+        { "phrase": "health care system", "example": "A strong health care system needs enough doctors and nurses." },
+        { "phrase": "regular exercise", "example": "Regular exercise lowers the risk of heart disease." },
+        { "phrase": "chronic disease", "example": "Diabetes is a chronic disease that needs lifelong care." },
+        { "phrase": "preventive care", "example": "Preventive care, such as regular checkups, saves money in the long run." }
+      ],
+      "topicWords": [
+        { "word": "symptom", "pos": "noun", "meaning": "a sign that you have an illness, such as a fever or cough", "bn": "উপসর্গ" },
+        { "word": "obesity", "pos": "noun", "meaning": "the condition of being very overweight in a way that is unhealthy", "bn": "স্থূলতা" },
+        { "word": "vaccine", "pos": "noun", "meaning": "a substance given to people to stop them from getting a disease", "bn": "টিকা" },
+        { "word": "surgery", "pos": "noun", "meaning": "medical treatment in which a doctor cuts into the body", "bn": "অস্ত্রোপচার" },
+        { "word": "epidemic", "pos": "noun", "meaning": "a disease that spreads quickly to many people in one area", "bn": "মহামারি" },
+        { "word": "prescription", "pos": "noun", "meaning": "a doctor's written order for a medicine", "bn": "ব্যবস্থাপত্র" },
+        { "word": "infection", "pos": "noun", "meaning": "an illness caused by germs entering the body", "bn": "সংক্রমণ" },
+        { "word": "recover", "pos": "verb", "meaning": "to become healthy again after an illness or injury", "bn": "সুস্থ হয়ে ওঠা" },
+        { "word": "sedentary", "pos": "adjective", "meaning": "involving a lot of sitting and very little physical activity", "bn": "শারীরিক পরিশ্রমহীন" },
+        { "word": "well-being", "pos": "noun", "meaning": "the state of feeling healthy, comfortable, and happy", "bn": "ভালো থাকা, সুস্থতা" }
+      ],
+      "speaking": {
+        "part1": [
+          { "q": "What do you do to stay healthy?", "vocab": ["nutrition", "healthy", "prevent"] },
+          { "q": "Do you think you eat a healthy diet?", "vocab": ["nutritious", "consume", "vary"] },
+          { "q": "How many hours do you usually sleep at night?", "vocab": ["require", "function", "stable"] },
+          { "q": "What do you do to relax when you feel stressed?", "vocab": ["comfort", "manage", "psychological"] }
+        ],
+        "part2": [
+          {
+            "card": "Describe a healthy habit that you have or would like to have.",
+            "points": ["what the habit is", "when you started it or plan to start it", "how it fits into your day", "and explain why it is good for your health"],
+            "vocab": ["improve", "benefit", "sustain", "prevent"]
+          },
+          {
+            "card": "Describe a time when you or someone you know was sick and got better.",
+            "points": ["who was sick", "what the illness was", "what treatment or help the person received", "and explain how you felt during that time"],
+            "vocab": ["diagnose", "treatment", "medicine", "depend"]
+          }
+        ],
+        "part3": [
+          { "q": "Should governments spend more money on preventing illness or on treating it?", "vocab": ["prevent", "treatment", "finance", "prioritize", "effective"] },
+          { "q": "Why are more people becoming overweight in many countries?", "vocab": ["nutrition", "consume", "urban", "consequence"] },
+          { "q": "Do you think health care should be free for everyone?", "vocab": ["access", "equal", "finance", "responsible"] },
+          { "q": "How can employers help their workers stay healthy?", "vocab": ["employ", "flexible", "psychological", "productive"] }
+        ]
+      },
+      "writing": {
+        "task1": [
+          {
+            "type": "table",
+            "prompt": "The table below shows the percentage of adults in four age groups who exercised at least three times a week in one country in 2000, 2010, and 2020. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "data": {
+              "unit": "% of adults",
+              "headers": ["Age group", "2000", "2010", "2020"],
+              "rows": [["18-29", 42, 45, 51], ["30-44", 35, 33, 38], ["45-59", 28, 30, 36], ["60 and over", 15, 22, 34]]
+            },
+            "vocab": ["improve", "significant", "compare", "stable", "indicate"]
+          }
+        ],
+        "task2": [
+          {
+            "type": "opinion",
+            "prompt": "Some people think that those who choose an unhealthy lifestyle should pay more for their medical care. To what extent do you agree or disagree?",
+            "vocab": ["responsible", "treatment", "equal", "ethical", "prevent"],
+            "ideas": [
+              "Extra costs could push people to stop smoking or to eat better.",
+              "It is hard to prove that an illness was caused only by a person's own choices.",
+              "Health education and cheaper healthy food may be fairer than punishment."
+            ]
+          },
+          {
+            "type": "problem-solution",
+            "prompt": "In many countries, more and more young people suffer from stress and anxiety. What are the causes of this problem, and what can be done to solve it?",
+            "vocab": ["psychological", "compete", "expect", "digital", "solve"],
+            "ideas": [
+              "Exam pressure and high expectations from parents make young people worry about failure.",
+              "Social media makes teenagers compare their lives with others all the time.",
+              "Schools can offer counseling, and families can encourage sports and time away from screens."
+            ]
+          },
+          {
+            "type": "advantages-disadvantages",
+            "prompt": "Nowadays many people look for medical advice on the internet instead of visiting a doctor. What are the advantages and disadvantages of this trend?",
+            "vocab": ["access", "diagnose", "accurate", "inform", "rely"],
+            "ideas": [
+              "Online advice is fast, free, and useful for people who live far from a clinic.",
+              "Information on websites is not always accurate, and people may diagnose themselves wrongly.",
+              "Serious illnesses can be missed if people delay seeing a doctor."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "government",
+      "name": "Government",
+      "intro": "IELTS often asks what governments should pay for and how much they should control people's lives. Words about laws, taxes, spending, and public services will help you discuss these ideas.",
+      "collocations": [
+        { "phrase": "public services", "example": "Taxes pay for public services such as schools and hospitals." },
+        { "phrase": "public spending", "example": "The government plans to cut public spending next year." },
+        { "phrase": "raise taxes", "example": "No party wants to raise taxes just before an election." },
+        { "phrase": "introduce a law", "example": "The country introduced a law to ban smoking in restaurants." },
+        { "phrase": "government funding", "example": "Many museums depend on government funding to stay open." },
+        { "phrase": "local authorities", "example": "Local authorities are responsible for collecting garbage." },
+        { "phrase": "national budget", "example": "Education takes a large share of the national budget." },
+        { "phrase": "the public sector", "example": "Teachers and nurses usually work in the public sector." },
+        { "phrase": "hold an election", "example": "The country holds an election every five years." },
+        { "phrase": "tackle a problem", "example": "New policies are needed to tackle the problem of homelessness." }
+      ],
+      "topicWords": [
+        { "word": "tax", "pos": "noun", "meaning": "money that people and companies must pay to the government", "bn": "কর" },
+        { "word": "policy", "pos": "noun", "meaning": "a plan of action chosen by a government or organization", "bn": "নীতি" },
+        { "word": "budget", "pos": "noun", "meaning": "a plan of how much money will be spent and on what", "bn": "বাজেট" },
+        { "word": "election", "pos": "noun", "meaning": "an event in which people vote to choose a leader or government", "bn": "নির্বাচন" },
+        { "word": "welfare", "pos": "noun", "meaning": "help, often money, that a government gives to people in need", "bn": "জনকল্যাণ, সরকারি সহায়তা" },
+        { "word": "subsidy", "pos": "noun", "meaning": "money a government pays to keep the price of something low", "bn": "ভর্তুকি" },
+        { "word": "authority", "pos": "noun", "meaning": "an official group with the power to make decisions", "bn": "কর্তৃপক্ষ" },
+        { "word": "citizen", "pos": "noun", "meaning": "a person who legally belongs to a country", "bn": "নাগরিক" },
+        { "word": "democracy", "pos": "noun", "meaning": "a system in which people choose their government by voting", "bn": "গণতন্ত্র" },
+        { "word": "corruption", "pos": "noun", "meaning": "dishonest behavior by people in power, such as taking bribes", "bn": "দুর্নীতি" }
+      ],
+      "speaking": {
+        "part1": [
+          { "q": "Do you follow the news about politics in your country?", "vocab": ["politics", "inform", "prefer"] },
+          { "q": "What public services do you use most often?", "vocab": ["access", "transport", "rely"] },
+          { "q": "Have you ever taken part in a vote of any kind?", "vocab": ["decide", "responsible", "society"] },
+          { "q": "Is there a rule in your town or city that you think is very useful?", "vocab": ["regulate", "protect", "benefit"] }
+        ],
+        "part2": [
+          {
+            "card": "Describe a law or rule in your country that you think is good.",
+            "points": ["what the law or rule is", "who it affects", "how it works in practice", "and explain why you think it is a good law"],
+            "vocab": ["legislation", "protect", "regulate", "effective"]
+          },
+          {
+            "card": "Describe a public service in your area that you think should be improved.",
+            "points": ["what the service is", "who uses it", "what the problems are", "and explain how it could be improved"],
+            "vocab": ["improve", "finance", "efficient", "access"]
+          }
+        ],
+        "part3": [
+          { "q": "What should governments spend most of their money on?", "vocab": ["prioritize", "invest", "health", "educate"] },
+          { "q": "Should rich people pay much higher taxes than everyone else?", "vocab": ["equal", "contribute", "economy", "justify"] },
+          { "q": "Why do many young people show little interest in politics?", "vocab": ["political", "perceive", "relate", "motivate"] },
+          { "q": "How much should a government control what people do in their daily lives?", "vocab": ["regulate", "govern", "responsible", "tolerate"] }
+        ]
+      },
+      "writing": {
+        "task1": [
+          {
+            "type": "bar chart",
+            "prompt": "The bar chart below shows the share of total government spending that one country gave to five main areas in 2005 and 2020. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "data": {
+              "unit": "% of total government spending",
+              "headers": ["Area", "2005", "2020"],
+              "rows": [["Education", 20, 17], ["Health care", 18, 26], ["Defense", 15, 10], ["Transportation", 9, 11], ["Social support", 24, 27]]
+            },
+            "vocab": ["distribute", "prioritize", "significant", "reduce", "compare"]
+          }
+        ],
+        "task2": [
+          {
+            "type": "discussion",
+            "prompt": "Some people think governments should spend money on art and culture, while others believe this money should go to basic services such as hospitals and roads. Discuss both views and give your own opinion.",
+            "vocab": ["culture", "prioritize", "finance", "benefit", "society"],
+            "ideas": [
+              "Museums, theaters, and festivals protect a nation's culture and bring in tourists.",
+              "Sick people and poor families need hospitals and clean water before entertainment.",
+              "A small part of the budget for culture can exist next to strong basic services."
+            ]
+          },
+          {
+            "type": "opinion",
+            "prompt": "Some people believe that governments should make laws to control what people eat and drink in order to improve public health. To what extent do you agree or disagree?",
+            "vocab": ["legislate", "regulate", "health", "responsible", "consume"],
+            "ideas": [
+              "Taxes on sugar and limits on junk food ads can reduce obesity and hospital costs.",
+              "Adults have the right to decide what they put into their own bodies.",
+              "Clear food labels and education respect freedom while still guiding people."
+            ]
+          },
+          {
+            "type": "two-part question",
+            "prompt": "In some countries, fewer and fewer people vote in elections. Why does this happen? What can be done to encourage more people to vote?",
+            "vocab": ["political", "motivate", "inform", "responsible", "access"],
+            "ideas": [
+              "Many people feel that politicians do not listen and that one vote changes nothing.",
+              "Schools can teach young people how government works and why voting matters.",
+              "Voting can be made easier, for example with more voting places or longer opening hours."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "society",
+      "name": "Society",
+      "intro": "IELTS often asks about family life, old and young people, and the gap between rich and poor. Words about community, fairness, and social change will help you describe how people live together.",
+      "collocations": [
+        { "phrase": "the gap between rich and poor", "example": "The gap between rich and poor is growing in many large cities." },
+        { "phrase": "aging population", "example": "An aging population puts pressure on hospitals and pension systems." },
+        { "phrase": "sense of community", "example": "Small villages often have a strong sense of community." },
+        { "phrase": "standard of living", "example": "The standard of living has improved a lot over the last fifty years." },
+        { "phrase": "generation gap", "example": "Technology has made the generation gap wider in many families." },
+        { "phrase": "volunteer work", "example": "She does volunteer work at a home for elderly people every weekend." },
+        { "phrase": "family values", "example": "Respect for parents is one of the main family values in my culture." },
+        { "phrase": "quality of life", "example": "Parks and clean air improve the quality of life in a city." },
+        { "phrase": "social problems", "example": "Poverty often leads to other social problems such as crime." },
+        { "phrase": "antisocial behavior", "example": "Loud music late at night is a common form of antisocial behavior." }
+      ],
+      "topicWords": [
+        { "word": "poverty", "pos": "noun", "meaning": "the state of being very poor", "bn": "দারিদ্র্য" },
+        { "word": "elderly", "pos": "adjective", "meaning": "old (a polite word used for people)", "bn": "বয়স্ক" },
+        { "word": "generation", "pos": "noun", "meaning": "all the people who were born at about the same time", "bn": "প্রজন্ম" },
+        { "word": "community", "pos": "noun", "meaning": "the people who live in one area or share something in common", "bn": "সম্প্রদায়, এলাকার মানুষ" },
+        { "word": "volunteer", "pos": "noun", "meaning": "a person who does work without being paid", "bn": "স্বেচ্ছাসেবক" },
+        { "word": "charity", "pos": "noun", "meaning": "an organization that collects money to help people in need", "bn": "দাতব্য সংস্থা" },
+        { "word": "isolation", "pos": "noun", "meaning": "the state of being alone and separated from other people", "bn": "নিঃসঙ্গতা, বিচ্ছিন্নতা" },
+        { "word": "discrimination", "pos": "noun", "meaning": "unfair treatment of people because of their sex, race, age, or religion", "bn": "বৈষম্য" },
+        { "word": "household", "pos": "noun", "meaning": "all the people who live together in one home", "bn": "পরিবার, গৃহস্থালি" },
+        { "word": "upbringing", "pos": "noun", "meaning": "the way a child is cared for and taught while growing up", "bn": "লালন-পালন" }
+      ],
+      "speaking": {
+        "part1": [
+          { "q": "Do you know your neighbors well?", "vocab": ["connect", "communicate", "rely"] },
+          { "q": "How much time do you spend with your family?", "vocab": ["appreciate", "prioritize", "relationship"] },
+          { "q": "Have you ever done any volunteer work?", "vocab": ["contribute", "benefit", "society"] },
+          { "q": "Do you prefer to spend your free time with friends or by yourself?", "vocab": ["prefer", "social", "comfortable"] }
+        ],
+        "part2": [
+          {
+            "card": "Describe a person who helps other people in your community.",
+            "points": ["who this person is", "how you know him or her", "what he or she does to help others", "and explain why you admire this person"],
+            "vocab": ["contribute", "responsible", "society", "appreciate"]
+          },
+          {
+            "card": "Describe a change in your society that you think is positive.",
+            "points": ["what the change is", "when it started", "who it affects", "and explain why you think it is positive"],
+            "vocab": ["improve", "equality", "transform", "benefit"]
+          }
+        ],
+        "part3": [
+          { "q": "Why is the gap between rich and poor growing in many countries?", "vocab": ["inequality", "economy", "access", "consequence"] },
+          { "q": "Who should take care of old people: their families or the government?", "vocab": ["responsible", "depend", "finance", "tradition"] },
+          { "q": "How has family life changed in your country in recent decades?", "vocab": ["tradition", "urban", "employ", "transform"] },
+          { "q": "Do you think people today are less connected to their neighbors than in the past?", "vocab": ["connect", "digital", "rely", "society"] }
+        ]
+      },
+      "writing": {
+        "task1": [
+          {
+            "type": "line graph",
+            "prompt": "The line graph below shows the percentage of the population aged 65 and over in three countries from 1980 to 2020, with a prediction for 2040. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "data": {
+              "unit": "% of population aged 65 and over",
+              "headers": ["Country", "1980", "2000", "2020", "2040"],
+              "rows": [["Country A", 9, 12, 18, 25], ["Country B", 4, 5, 8, 15], ["Country C", 11, 13, 15, 17]]
+            },
+            "vocab": ["predict", "accelerate", "significant", "compare", "population"]
+          }
+        ],
+        "task2": [
+          {
+            "type": "two-part question",
+            "prompt": "In many countries, far more people live alone today than in the past. What are the reasons for this? Is it a positive or negative development?",
+            "vocab": ["independent", "urban", "prefer", "consequence", "society"],
+            "ideas": [
+              "Young adults move to cities for work and marry later than their parents did.",
+              "Living alone gives people freedom and teaches them to be independent.",
+              "It can also lead to loneliness, especially for elderly people, and higher housing costs."
+            ]
+          },
+          {
+            "type": "opinion",
+            "prompt": "Some people believe that everyone should do some unpaid work for their community, such as helping the elderly or cleaning public places. To what extent do you agree or disagree?",
+            "vocab": ["contribute", "responsible", "benefit", "society", "require"],
+            "ideas": [
+              "Unpaid work builds a sense of community and helps people who need support.",
+              "Forcing people to help may make them do the work badly or unwillingly.",
+              "Schools and employers could encourage volunteering instead of making it a rule."
+            ]
+          },
+          {
+            "type": "discussion",
+            "prompt": "Some people think that old people should live with their adult children, while others think it is better for them to live in special homes for the elderly. Discuss both views and give your own opinion.",
+            "vocab": ["tradition", "comfort", "depend", "health", "responsible"],
+            "ideas": [
+              "Living with family gives older people love, company, and a role in the home.",
+              "Care homes have trained staff and medical help available day and night.",
+              "The best choice depends on the person's health and the family's time and money."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "employment",
+      "name": "Employment",
+      "intro": "IELTS often asks about jobs, careers, and the balance between work and private life. Words about skills, pay, and working conditions will help you talk about the world of work.",
+      "collocations": [
+        { "phrase": "job satisfaction", "example": "For many people, job satisfaction matters more than a big salary." },
+        { "phrase": "work-life balance", "example": "Flexible hours help parents keep a good work-life balance." },
+        { "phrase": "job security", "example": "Government jobs are popular because they offer job security." },
+        { "phrase": "career prospects", "example": "Speaking English well improves your career prospects." },
+        { "phrase": "earn a living", "example": "He earns a living by repairing phones and computers." },
+        { "phrase": "working conditions", "example": "The workers asked for better pay and safer working conditions." },
+        { "phrase": "the job market", "example": "The job market is very competitive for new graduates." },
+        { "phrase": "meet a deadline", "example": "The team worked late to meet the deadline." },
+        { "phrase": "work remotely", "example": "Many software engineers now work remotely from home." },
+        { "phrase": "apply for a job", "example": "She applied for a job at an international bank." }
+      ],
+      "topicWords": [
+        { "word": "salary", "pos": "noun", "meaning": "money that an employee is paid every month", "bn": "বেতন" },
+        { "word": "career", "pos": "noun", "meaning": "the series of jobs a person has in one area of work during his or her life", "bn": "কর্মজীবন, পেশা" },
+        { "word": "promotion", "pos": "noun", "meaning": "a move to a higher position at work", "bn": "পদোন্নতি" },
+        { "word": "retire", "pos": "verb", "meaning": "to stop working, usually because of age", "bn": "অবসর নেওয়া" },
+        { "word": "colleague", "pos": "noun", "meaning": "a person you work with", "bn": "সহকর্মী" },
+        { "word": "workforce", "pos": "noun", "meaning": "all the people who work in a company or a country", "bn": "কর্মীবাহিনী" },
+        { "word": "resign", "pos": "verb", "meaning": "to tell your employer officially that you are leaving your job", "bn": "পদত্যাগ করা" },
+        { "word": "recruit", "pos": "verb", "meaning": "to find new people to work for a company", "bn": "নিয়োগ দেওয়া" },
+        { "word": "wage", "pos": "noun", "meaning": "money paid for work, often counted by the hour or the day", "bn": "মজুরি" },
+        { "word": "workload", "pos": "noun", "meaning": "the amount of work that a person has to do", "bn": "কাজের চাপ" }
+      ],
+      "speaking": {
+        "part1": [
+          { "q": "Do you work, or are you a student?", "vocab": ["employ", "responsible", "manage"] },
+          { "q": "What kind of job would you like to have in the future?", "vocab": ["prefer", "achieve", "create"] },
+          { "q": "Would you rather work for a big company or a small one?", "vocab": ["prefer", "flexible", "stable"] },
+          { "q": "Is it easy to find a good job in your country?", "vocab": ["compete", "unemployment", "require"] }
+        ],
+        "part2": [
+          {
+            "card": "Describe a job you would like to do in the future.",
+            "points": ["what the job is", "what skills it requires", "how you could get this job", "and explain why you would like to do it"],
+            "vocab": ["require", "achieve", "motivate", "develop"]
+          },
+          {
+            "card": "Describe a person you know who enjoys his or her work.",
+            "points": ["who the person is", "what job he or she does", "what a normal working day is like for this person", "and explain why you think he or she enjoys this work"],
+            "vocab": ["motivate", "manage", "responsible", "achieve"]
+          }
+        ],
+        "part3": [
+          { "q": "Apart from the salary, what makes a job satisfying?", "vocab": ["motivate", "achieve", "flexible", "appreciate"] },
+          { "q": "Why do some people change jobs many times during their working lives?", "vocab": ["adapt", "expect", "compete", "stable"] },
+          { "q": "How will working from home change companies in the future?", "vocab": ["digital", "flexible", "communicate", "productive", "collaborate"] },
+          { "q": "Is it better to be an employee or to run your own business?", "vocab": ["employ", "profit", "stable", "responsible", "manage"] }
+        ]
+      },
+      "writing": {
+        "task1": [
+          {
+            "type": "bar chart",
+            "prompt": "The bar chart below shows the unemployment rate for three age groups in four countries in 2022. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "data": {
+              "unit": "% unemployed",
+              "headers": ["Country", "Ages 15-24", "Ages 25-54", "Ages 55-64"],
+              "rows": [["Country A", 18, 6, 5], ["Country B", 9, 4, 4], ["Country C", 25, 11, 8], ["Country D", 12, 7, 9]]
+            },
+            "vocab": ["unemployment", "compare", "vary", "significant", "indicate"]
+          }
+        ],
+        "task2": [
+          {
+            "type": "advantages-disadvantages",
+            "prompt": "Some companies now allow their employees to work four days a week instead of five for the same pay. Do the advantages of this outweigh the disadvantages?",
+            "vocab": ["productive", "flexible", "efficient", "health", "profit"],
+            "ideas": [
+              "Workers who rest more are often healthier, happier, and more productive.",
+              "Some businesses, such as hospitals and stores, cannot easily close for an extra day.",
+              "Longer days may be needed to finish the same work, which can cause stress."
+            ]
+          },
+          {
+            "type": "opinion",
+            "prompt": "Some people believe that enjoying your job is more important than earning a high salary. To what extent do you agree or disagree?",
+            "vocab": ["motivate", "finance", "achieve", "stable", "prioritize"],
+            "ideas": [
+              "People spend most of their day at work, so enjoying it is good for mental health.",
+              "A good income is necessary to support a family and feel secure.",
+              "The right balance changes at different stages of life."
+            ]
+          },
+          {
+            "type": "problem-solution",
+            "prompt": "In many countries, young people find it hard to get a job after they finish their studies. What are the causes of this problem, and what solutions can you suggest?",
+            "vocab": ["unemployment", "compete", "require", "educate", "invest"],
+            "ideas": [
+              "Many graduates have theory but no work experience or practical skills.",
+              "Universities can work with companies to offer internships and job training.",
+              "Governments can support new businesses that create jobs for young people."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "economy",
+      "name": "Economy",
+      "intro": "IELTS often asks about money, prices, spending, and why some countries are richer than others. Words about income, business, and saving will help you explain economic ideas in a simple way.",
+      "collocations": [
+        { "phrase": "economic growth", "example": "Tourism has brought fast economic growth to the region." },
+        { "phrase": "cost of living", "example": "The cost of living in the capital is much higher than in small towns." },
+        { "phrase": "consumer spending", "example": "Consumer spending usually goes up before big holidays." },
+        { "phrase": "interest rates", "example": "When interest rates rise, fewer people borrow money." },
+        { "phrase": "small businesses", "example": "Small businesses create most of the new jobs in my city." },
+        { "phrase": "household income", "example": "Rent takes almost half of the average household income." },
+        { "phrase": "disposable income", "example": "Young workers with no children often have more disposable income." },
+        { "phrase": "boost the economy", "example": "Lower taxes may boost the economy by encouraging people to spend." },
+        { "phrase": "go bankrupt", "example": "Several airlines went bankrupt when fuel prices rose." },
+        { "phrase": "supply and demand", "example": "Prices of vegetables change with supply and demand." }
+      ],
+      "topicWords": [
+        { "word": "inflation", "pos": "noun", "meaning": "a general rise in prices over time", "bn": "মূল্যস্ফীতি" },
+        { "word": "recession", "pos": "noun", "meaning": "a period when business is bad and many people lose their jobs", "bn": "অর্থনৈতিক মন্দা" },
+        { "word": "income", "pos": "noun", "meaning": "the money a person or family earns", "bn": "আয়" },
+        { "word": "debt", "pos": "noun", "meaning": "money that you owe to someone", "bn": "ঋণ, দেনা" },
+        { "word": "export", "pos": "noun", "meaning": "a product that is sold to another country", "bn": "রপ্তানি" },
+        { "word": "revenue", "pos": "noun", "meaning": "the money that a company or government receives", "bn": "রাজস্ব, আয়" },
+        { "word": "wealth", "pos": "noun", "meaning": "a large amount of money and valuable things", "bn": "সম্পদ" },
+        { "word": "currency", "pos": "noun", "meaning": "the money used in a particular country", "bn": "মুদ্রা" },
+        { "word": "afford", "pos": "verb", "meaning": "to have enough money to pay for something", "bn": "কেনার সামর্থ্য থাকা" },
+        { "word": "entrepreneur", "pos": "noun", "meaning": "a person who starts a business and takes the risks", "bn": "উদ্যোক্তা" }
+      ],
+      "speaking": {
+        "part1": [
+          { "q": "Do you try to save money every month?", "vocab": ["finance", "prioritize", "manage"] },
+          { "q": "Do you prefer to pay with cash or with a card or phone?", "vocab": ["prefer", "digital", "comfortable"] },
+          { "q": "What do you spend most of your money on?", "vocab": ["consume", "require", "decide"] },
+          { "q": "Have prices changed a lot in your country in recent years?", "vocab": ["fluctuate", "significant", "economy"] }
+        ],
+        "part2": [
+          {
+            "card": "Describe something expensive that you saved money to buy.",
+            "points": ["what it was", "how long you saved for it", "how you saved the money", "and explain why you wanted it so much"],
+            "vocab": ["finance", "decide", "achieve", "prioritize"]
+          },
+          {
+            "card": "Describe a small business that you know and like.",
+            "points": ["what the business is", "where it is", "what it sells or does", "and explain why you like it"],
+            "vocab": ["profit", "compete", "manage", "market"]
+          }
+        ],
+        "part3": [
+          { "q": "Why are some countries much richer than others?", "vocab": ["economy", "invest", "educate", "stable", "govern"] },
+          { "q": "Should schools teach children how to manage money?", "vocab": ["finance", "educate", "responsible", "manage"] },
+          { "q": "Is it good for a country when people spend a lot of money on shopping?", "vocab": ["consume", "economy", "sustainable", "profit"] },
+          { "q": "How do small businesses help the economy?", "vocab": ["employ", "compete", "contribute", "create"] }
+        ]
+      },
+      "writing": {
+        "task1": [
+          {
+            "type": "line graph",
+            "prompt": "The line graph below shows the average price of three basic foods in one country between 2016 and 2022. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "data": {
+              "unit": "dollars per kilogram",
+              "headers": ["Food", "2016", "2018", "2020", "2022"],
+              "rows": [["Rice", 1.2, 1.3, 1.6, 2.1], ["Chicken", 3.5, 3.4, 4.0, 4.8], ["Tomatoes", 1.8, 2.4, 1.9, 2.6]]
+            },
+            "vocab": ["fluctuate", "stable", "accelerate", "compare", "significant"]
+          }
+        ],
+        "task2": [
+          {
+            "type": "opinion",
+            "prompt": "Some people think that governments should give financial support to small local businesses instead of trying to attract large international companies. To what extent do you agree or disagree?",
+            "vocab": ["invest", "compete", "employ", "profit", "economy"],
+            "ideas": [
+              "Local businesses keep their profits in the community and understand local needs.",
+              "Large companies bring many jobs, new technology, and training.",
+              "A country can support both, with fair rules so small firms can compete."
+            ]
+          },
+          {
+            "type": "discussion",
+            "prompt": "Some people think it is better to save money for the future, while others believe that money should be spent and enjoyed now. Discuss both views and give your own opinion.",
+            "vocab": ["finance", "stable", "prioritize", "consequence", "comfort"],
+            "ideas": [
+              "Savings protect a family during illness, job loss, or old age.",
+              "Life is short, and experiences such as travel give happiness and memories.",
+              "A sensible plan is to save a fixed part of your income and enjoy the rest."
+            ]
+          },
+          {
+            "type": "two-part question",
+            "prompt": "In many countries, people are borrowing more money than ever before to buy houses, cars, and other things. Why is this happening? What effects does it have on individuals and society?",
+            "vocab": ["consume", "finance", "market", "consequence", "depend"],
+            "ideas": [
+              "Banks and stores make loans and credit cards very easy to get.",
+              "Advertising makes people want things they cannot yet afford.",
+              "Heavy debt causes stress for families and can damage the whole economy in a crisis."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "globalization",
+      "name": "Globalization",
+      "intro": "IELTS often asks how trade, travel, and the internet connect countries and change local life. Words about business between countries, cultural exchange, and their effects are useful here.",
+      "collocations": [
+        { "phrase": "global trade", "example": "Global trade has made foreign products cheaper for everyone." },
+        { "phrase": "multinational companies", "example": "Multinational companies have offices in dozens of countries." },
+        { "phrase": "cultural exchange", "example": "Student programs abroad encourage cultural exchange." },
+        { "phrase": "international cooperation", "example": "Problems like climate change require international cooperation." },
+        { "phrase": "developing countries", "example": "Many developing countries depend on selling clothes and food abroad." },
+        { "phrase": "free trade", "example": "Free trade allows goods to move between countries without extra taxes." },
+        { "phrase": "cultural identity", "example": "Some people fear that global brands weaken their cultural identity." },
+        { "phrase": "the global market", "example": "Local farmers now compete in the global market." },
+        { "phrase": "a global village", "example": "The internet has turned the world into a global village." },
+        { "phrase": "the world economy", "example": "A crisis in one large country can affect the world economy." }
+      ],
+      "topicWords": [
+        { "word": "trade", "pos": "noun", "meaning": "the buying and selling of goods between people or countries", "bn": "বাণিজ্য" },
+        { "word": "border", "pos": "noun", "meaning": "the line that separates two countries", "bn": "সীমান্ত" },
+        { "word": "multinational", "pos": "adjective", "meaning": "working in or involving many countries", "bn": "বহুজাতিক" },
+        { "word": "import", "pos": "verb", "meaning": "to bring products into a country from another country", "bn": "আমদানি করা" },
+        { "word": "tariff", "pos": "noun", "meaning": "a tax on goods coming into a country", "bn": "শুল্ক" },
+        { "word": "outsource", "pos": "verb", "meaning": "to pay another company, often abroad, to do part of your work", "bn": "বাইরের প্রতিষ্ঠানকে দিয়ে কাজ করানো" },
+        { "word": "foreign", "pos": "adjective", "meaning": "from or in a country that is not your own", "bn": "বিদেশি" },
+        { "word": "overseas", "pos": "adverb", "meaning": "in or to a country across the sea", "bn": "বিদেশে" },
+        { "word": "cooperation", "pos": "noun", "meaning": "the act of working together for a shared goal", "bn": "সহযোগিতা" },
+        { "word": "brand", "pos": "noun", "meaning": "a product or group of products with its own well-known name", "bn": "ব্র্যান্ড" }
+      ],
+      "speaking": {
+        "part1": [
+          { "q": "Do you often buy products made in other countries?", "vocab": ["consume", "prefer", "global"] },
+          { "q": "Do you like trying food from other countries?", "vocab": ["culture", "diverse", "prefer"] },
+          { "q": "Do you have any friends from other countries?", "vocab": ["connect", "communicate", "diverse"] },
+          { "q": "Would you like to live or work abroad one day?", "vocab": ["migrate", "adapt", "expand"] }
+        ],
+        "part2": [
+          {
+            "card": "Describe a foreign product that is popular in your country.",
+            "points": ["what the product is", "where it comes from", "who usually buys it", "and explain why it is so popular"],
+            "vocab": ["market", "consume", "compete", "global"]
+          },
+          {
+            "card": "Describe a person from another country whom you have met or would like to meet.",
+            "points": ["who the person is", "where he or she comes from", "how you met or why you would like to meet", "and explain what you learned or could learn from this person"],
+            "vocab": ["culture", "communicate", "diverse", "perceive"]
+          }
+        ],
+        "part3": [
+          { "q": "Does globalization make countries more similar to each other?", "vocab": ["globalization", "culture", "diverse", "tradition"] },
+          { "q": "Who benefits most from international trade?", "vocab": ["benefit", "profit", "economy", "compete"] },
+          { "q": "Why do so many people want to learn English today?", "vocab": ["communicate", "employ", "access", "global"] },
+          { "q": "Can small local companies survive when big international companies arrive?", "vocab": ["compete", "adapt", "market", "strategy"] }
+        ]
+      },
+      "writing": {
+        "task1": [
+          {
+            "type": "table",
+            "prompt": "The table below shows the value of goods exported by four countries in 2000, 2010, and 2020. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "data": {
+              "unit": "billions of dollars",
+              "headers": ["Country", "2000", "2010", "2020"],
+              "rows": [["Country A", 120, 210, 340], ["Country B", 80, 95, 90], ["Country C", 45, 130, 260], ["Country D", 200, 220, 215]]
+            },
+            "vocab": ["expand", "significant", "stable", "compare", "fluctuate"]
+          }
+        ],
+        "task2": [
+          {
+            "type": "advantages-disadvantages",
+            "prompt": "Today the same stores, brands, and restaurants can be found in cities all over the world. Do the advantages of this outweigh the disadvantages?",
+            "vocab": ["globalization", "diverse", "consume", "culture", "compete"],
+            "ideas": [
+              "Shoppers get more choice, familiar quality, and often lower prices.",
+              "Cities start to look the same, and local stores and foods may disappear.",
+              "Global brands create jobs, but much of the profit leaves the country."
+            ]
+          },
+          {
+            "type": "opinion",
+            "prompt": "Some people believe that international companies should pay workers in poorer countries the same wages as workers in rich countries. To what extent do you agree or disagree?",
+            "vocab": ["equal", "ethical", "profit", "employ", "economy"],
+            "ideas": [
+              "Equal pay for equal work is fair and would reduce poverty.",
+              "Companies may stop investing in poorer countries if costs become too high.",
+              "A fair local wage with safe working conditions may be a more realistic goal."
+            ]
+          },
+          {
+            "type": "discussion",
+            "prompt": "Some people think that having one global language will bring the world together, while others worry that it will cause smaller languages to disappear. Discuss both views and give your own opinion.",
+            "vocab": ["communicate", "culture", "diverse", "protect", "global"],
+            "ideas": [
+              "A shared language makes trade, travel, and science easier for everyone.",
+              "When a language dies, its stories, songs, and knowledge are lost too.",
+              "People can learn a global language while still using their mother tongue at home and school."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "intro": "IELTS often asks about scientific research, inventions, and whether science is always good for society. Words about discovery, testing ideas, and results will help you answer well.",
+      "collocations": [
+        { "phrase": "scientific research", "example": "Scientific research needs time, money, and patience." },
+        { "phrase": "conduct an experiment", "example": "The students conducted an experiment to test the water quality." },
+        { "phrase": "scientific breakthrough", "example": "The new vaccine was a major scientific breakthrough." },
+        { "phrase": "space exploration", "example": "Space exploration has given us satellites and better weather reports." },
+        { "phrase": "make a discovery", "example": "The team made a discovery that could change cancer care." },
+        { "phrase": "genetic engineering", "example": "Genetic engineering can produce crops that need less water." },
+        { "phrase": "test a theory", "example": "Scientists must test a theory many times before they accept it." },
+        { "phrase": "collect data", "example": "Researchers collected data from over five thousand patients." },
+        { "phrase": "scientific progress", "example": "Scientific progress has doubled the length of human life." },
+        { "phrase": "carry out a study", "example": "The university carried out a study on sleep and memory." }
+      ],
+      "topicWords": [
+        { "word": "laboratory", "pos": "noun", "meaning": "a room or building used for scientific tests", "bn": "গবেষণাগার" },
+        { "word": "data", "pos": "noun", "meaning": "facts and numbers collected to learn about something", "bn": "উপাত্ত, তথ্য" },
+        { "word": "breakthrough", "pos": "noun", "meaning": "an important new success after a lot of work", "bn": "যুগান্তকারী সাফল্য" },
+        { "word": "gene", "pos": "noun", "meaning": "a part of a cell that controls what a living thing is like", "bn": "জিন" },
+        { "word": "astronomy", "pos": "noun", "meaning": "the scientific study of stars, planets, and space", "bn": "জ্যোতির্বিজ্ঞান" },
+        { "word": "curiosity", "pos": "noun", "meaning": "a strong wish to know or learn about something", "bn": "কৌতূহল" },
+        { "word": "phenomenon", "pos": "noun", "meaning": "something that happens in nature or society, especially something interesting", "bn": "প্রাকৃতিক বা সামাজিক ঘটনা" },
+        { "word": "satellite", "pos": "noun", "meaning": "a machine sent into space that moves around the Earth", "bn": "কৃত্রিম উপগ্রহ" },
+        { "word": "funding", "pos": "noun", "meaning": "money given for a special purpose, such as a project", "bn": "অর্থায়ন" },
+        { "word": "explore", "pos": "verb", "meaning": "to travel through or study something to learn about it", "bn": "অনুসন্ধান করা" }
+      ],
+      "speaking": {
+        "part1": [
+          { "q": "Did you enjoy science lessons at school?", "vocab": ["experiment", "science", "prefer"] },
+          { "q": "Do you like watching programs or videos about science?", "vocab": ["discover", "inform", "explain"] },
+          { "q": "Is there a scientific subject you would like to know more about?", "vocab": ["research", "theory", "technology"] },
+          { "q": "Do you think science is important in everyday life?", "vocab": ["apply", "medicine", "rely"] }
+        ],
+        "part2": [
+          {
+            "card": "Describe an invention that has changed people's lives.",
+            "points": ["what the invention is", "when it appeared or who invented it", "how people use it", "and explain why you think it is important"],
+            "vocab": ["invent", "transform", "technology", "benefit"]
+          },
+          {
+            "card": "Describe a science topic or lesson that you found interesting.",
+            "points": ["what the topic was", "when and where you learned about it", "what you learned", "and explain why it interested you"],
+            "vocab": ["experiment", "discover", "observe", "explain"]
+          }
+        ],
+        "part3": [
+          { "q": "Should governments spend money on space research?", "vocab": ["research", "invest", "prioritize", "discover", "justify"] },
+          { "q": "Why are fewer young people choosing to study science in some countries?", "vocab": ["perceive", "motivate", "complicated", "employ"] },
+          { "q": "Should scientists be responsible for how their discoveries are used?", "vocab": ["responsible", "ethical", "consequence", "regulate"] },
+          { "q": "How can scientists explain their work better to ordinary people?", "vocab": ["communicate", "simplify", "clarify", "demonstrate"] }
+        ]
+      },
+      "writing": {
+        "task1": [
+          {
+            "type": "bar chart",
+            "prompt": "The bar chart below shows how much money one country spent on research in four fields in 2010 and 2020. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "data": {
+              "unit": "millions of dollars",
+              "headers": ["Field of research", "2010", "2020"],
+              "rows": [["Medicine", 420, 610], ["Energy", 180, 390], ["Space", 260, 240], ["Agriculture", 150, 170]]
+            },
+            "vocab": ["research", "invest", "significant", "compare", "stable"]
+          }
+        ],
+        "task2": [
+          {
+            "type": "opinion",
+            "prompt": "Some people believe that scientists should only work on research that has a clear practical use. To what extent do you agree or disagree?",
+            "vocab": ["research", "apply", "discover", "benefit", "predict"],
+            "ideas": [
+              "Public money is limited, so research should solve real problems such as disease.",
+              "Many useful inventions came from research that seemed to have no purpose at first.",
+              "Nobody can predict which discovery will become important in the future."
+            ]
+          },
+          {
+            "type": "discussion",
+            "prompt": "Some people think that testing new medicines on animals is necessary, while others believe it is cruel and should be stopped. Discuss both views and give your own opinion.",
+            "vocab": ["experiment", "ethical", "medicine", "verify", "protect"],
+            "ideas": [
+              "Animal tests help doctors check that a new drug is safe before people take it.",
+              "Animals feel pain, and their bodies do not always react like human bodies.",
+              "Computer models and cell tests can replace some animal experiments."
+            ]
+          },
+          {
+            "type": "two-part question",
+            "prompt": "Many people do not trust what scientists say about topics such as climate or health. Why do you think this is? What can be done to increase public trust in science?",
+            "vocab": ["communicate", "inform", "verify", "perceive", "educate"],
+            "ideas": [
+              "False information spreads quickly on social media and confuses people.",
+              "Scientific language is difficult, and advice sometimes changes as new facts appear.",
+              "Scientists can explain their work in simple words, and schools can teach how to check sources."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "culture",
+      "name": "Culture",
+      "intro": "IELTS often asks about traditions, festivals, art, and how culture changes over time. Words about customs, history, and protecting the past will help you describe your own culture.",
+      "collocations": [
+        { "phrase": "cultural heritage", "example": "Old temples and mosques are part of our cultural heritage." },
+        { "phrase": "local customs", "example": "Visitors should learn about local customs before they travel." },
+        { "phrase": "pass down from generation to generation", "example": "These songs have been passed down from generation to generation." },
+        { "phrase": "national identity", "example": "Language is an important part of national identity." },
+        { "phrase": "cultural diversity", "example": "Big cities are known for their cultural diversity." },
+        { "phrase": "works of art", "example": "The gallery holds works of art from five centuries." },
+        { "phrase": "historic buildings", "example": "The city has spent millions on repairing its historic buildings." },
+        { "phrase": "way of life", "example": "Tourism has changed the way of life on the island." },
+        { "phrase": "celebrate a festival", "example": "Families gather to celebrate the festival with special food." },
+        { "phrase": "keep traditions alive", "example": "Grandparents help keep traditions alive by telling old stories." }
+      ],
+      "topicWords": [
+        { "word": "heritage", "pos": "noun", "meaning": "the history, buildings, and customs that a country has had for a long time", "bn": "উত্তরাধিকার, ঐতিহ্য" },
+        { "word": "custom", "pos": "noun", "meaning": "a way of behaving that is usual in a particular society", "bn": "প্রথা, রীতি" },
+        { "word": "festival", "pos": "noun", "meaning": "a special day or time when people celebrate something", "bn": "উৎসব" },
+        { "word": "ritual", "pos": "noun", "meaning": "a set of actions always done in the same way, often for religion", "bn": "আচার-অনুষ্ঠান" },
+        { "word": "preserve", "pos": "verb", "meaning": "to keep something safe and in good condition", "bn": "সংরক্ষণ করা" },
+        { "word": "ancestor", "pos": "noun", "meaning": "a member of your family who lived a long time ago", "bn": "পূর্বপুরুষ" },
+        { "word": "craft", "pos": "noun", "meaning": "a skill of making things by hand, such as pottery or weaving", "bn": "হস্তশিল্প" },
+        { "word": "ceremony", "pos": "noun", "meaning": "a formal public or religious event, such as a wedding", "bn": "আনুষ্ঠানিক অনুষ্ঠান" },
+        { "word": "monument", "pos": "noun", "meaning": "a building or statue that reminds people of a famous person or event", "bn": "স্মৃতিস্তম্ভ" },
+        { "word": "cuisine", "pos": "noun", "meaning": "the style of cooking of a country or region", "bn": "রন্ধনশৈলী" }
+      ],
+      "speaking": {
+        "part1": [
+          { "q": "What is your favorite festival or celebration?", "vocab": ["tradition", "culture", "appreciate"] },
+          { "q": "Do you enjoy visiting museums or art galleries?", "vocab": ["culture", "educational", "prefer"] },
+          { "q": "What kind of music is traditional in your country?", "vocab": ["traditional", "diverse", "relate"] },
+          { "q": "Do you like to wear traditional clothes?", "vocab": ["tradition", "comfortable", "reflect"] }
+        ],
+        "part2": [
+          {
+            "card": "Describe a traditional festival or event in your country.",
+            "points": ["what the festival is", "when it takes place", "what people do during it", "and explain why it is important to people"],
+            "vocab": ["tradition", "culture", "society", "reflect"]
+          },
+          {
+            "card": "Describe a historic or cultural place you have visited.",
+            "points": ["where the place is", "when you went there", "what you saw and did", "and explain why you remember it"],
+            "vocab": ["culture", "appreciate", "protect", "discover"]
+          }
+        ],
+        "part3": [
+          { "q": "Why is it important to protect old buildings and traditions?", "vocab": ["protect", "conserve", "culture", "reflect"] },
+          { "q": "Are young people today less interested in traditional culture than older people?", "vocab": ["tradition", "global", "digital", "perceive"] },
+          { "q": "How does tourism affect local culture?", "vocab": ["profit", "destroy", "sustain", "diverse"] },
+          { "q": "Should the government pay for museums and art galleries?", "vocab": ["finance", "access", "educate", "culture"] }
+        ]
+      },
+      "writing": {
+        "task1": [
+          {
+            "type": "pie chart",
+            "prompt": "The pie charts below show the share of visitors to a national museum from four age groups in 2000 and 2020. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "data": {
+              "unit": "% of visitors",
+              "headers": ["Age group", "2000", "2020"],
+              "rows": [["Under 18", 15, 26], ["18-34", 20, 31], ["35-59", 38, 25], ["60 and over", 27, 18]]
+            },
+            "vocab": ["constitute", "diverse", "significant", "compare", "reduce"]
+          }
+        ],
+        "task2": [
+          {
+            "type": "two-part question",
+            "prompt": "In many places, traditional skills and crafts are disappearing. Why is this happening? Does it matter if these skills are lost?",
+            "vocab": ["tradition", "automate", "culture", "conserve", "consequence"],
+            "ideas": [
+              "Factory products are cheaper and faster to make than handmade goods.",
+              "Young people prefer modern jobs with a stable income.",
+              "Losing crafts means losing part of a community's history and identity."
+            ]
+          },
+          {
+            "type": "advantages-disadvantages",
+            "prompt": "More and more tourists now visit places where traditional communities live. What are the advantages and disadvantages of this for local people?",
+            "vocab": ["culture", "profit", "tradition", "destroy", "sustainable"],
+            "ideas": [
+              "Tourism brings jobs and money for schools, roads, and clinics.",
+              "Customs may turn into shows for visitors and lose their real meaning.",
+              "Too many visitors can damage nature and raise local prices."
+            ]
+          },
+          {
+            "type": "opinion",
+            "prompt": "Some people believe that watching foreign movies and TV shows damages a country's own culture. To what extent do you agree or disagree?",
+            "vocab": ["culture", "global", "diverse", "perceive", "tolerate"],
+            "ideas": [
+              "Young people may copy foreign fashions and forget local stories and music.",
+              "Foreign shows teach viewers about other ways of life and build tolerance.",
+              "A strong local movie industry can exist next to foreign entertainment."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "transportation",
+      "name": "Transportation",
+      "intro": "IELTS often asks how people travel, why traffic is a problem, and how cities can move people better. Words about vehicles, roads, and public transportation will help you describe trips and solutions.",
+      "collocations": [
+        { "phrase": "public transportation", "example": "Good public transportation reduces the number of cars on the road." },
+        { "phrase": "traffic congestion", "example": "Traffic congestion wastes hours of people's time every week." },
+        { "phrase": "rush hour", "example": "Buses are extremely crowded during rush hour." },
+        { "phrase": "road safety", "example": "Schools teach children about road safety from an early age." },
+        { "phrase": "commute to work", "example": "He commutes to work by train every morning." },
+        { "phrase": "traffic jam", "example": "We were stuck in a traffic jam for almost two hours." },
+        { "phrase": "bike lanes", "example": "The city built bike lanes to make cycling safer." },
+        { "phrase": "fuel-efficient vehicles", "example": "Fuel-efficient vehicles save drivers money and cut pollution." },
+        { "phrase": "long-distance travel", "example": "Fast trains have made long-distance travel much easier." },
+        { "phrase": "get around", "example": "It is easy to get around the city by subway." }
+      ],
+      "topicWords": [
+        { "word": "commute", "pos": "verb", "meaning": "to travel regularly between home and work or school", "bn": "নিয়মিত যাতায়াত করা" },
+        { "word": "congestion", "pos": "noun", "meaning": "the state of being too full of traffic", "bn": "যানজট" },
+        { "word": "vehicle", "pos": "noun", "meaning": "a machine such as a car, bus, or truck that carries people or things", "bn": "যানবাহন" },
+        { "word": "pedestrian", "pos": "noun", "meaning": "a person who is walking in a street", "bn": "পথচারী" },
+        { "word": "fare", "pos": "noun", "meaning": "the money you pay to travel by bus, train, or taxi", "bn": "যাত্রী ভাড়া" },
+        { "word": "infrastructure", "pos": "noun", "meaning": "basic systems such as roads, bridges, and power lines that a country needs", "bn": "অবকাঠামো" },
+        { "word": "passenger", "pos": "noun", "meaning": "a person who is traveling in a vehicle but not driving it", "bn": "যাত্রী" },
+        { "word": "route", "pos": "noun", "meaning": "the way you follow to get from one place to another", "bn": "পথ, রুট" },
+        { "word": "highway", "pos": "noun", "meaning": "a wide main road that connects towns and cities", "bn": "মহাসড়ক" },
+        { "word": "fuel", "pos": "noun", "meaning": "something such as gas or oil that is burned to produce power", "bn": "জ্বালানি" }
+      ],
+      "speaking": {
+        "part1": [
+          { "q": "How do you usually travel to work or school?", "vocab": ["transport", "efficient", "prefer"] },
+          { "q": "Is public transportation good in your city?", "vocab": ["reliable", "access", "improve"] },
+          { "q": "Do you enjoy long trips by bus or train?", "vocab": ["comfortable", "prefer", "flexible"] },
+          { "q": "Would you like to own a car in the future?", "vocab": ["depend", "finance", "pollution"] }
+        ],
+        "part2": [
+          {
+            "card": "Describe a trip that took longer than you expected.",
+            "points": ["where you were going", "how you were traveling", "what caused the delay", "and explain how you felt about it"],
+            "vocab": ["expect", "transport", "consequence", "manage"]
+          },
+          {
+            "card": "Describe a form of transportation that you enjoy using.",
+            "points": ["what it is", "how often you use it", "where you usually go", "and explain why you enjoy using it"],
+            "vocab": ["comfortable", "efficient", "reliable", "prefer"]
+          }
+        ],
+        "part3": [
+          { "q": "How can cities reduce traffic jams?", "vocab": ["reduce", "invest", "regulate", "urban", "efficient"] },
+          { "q": "Should public transportation be free for everyone?", "vocab": ["finance", "access", "pollution", "benefit"] },
+          { "q": "How do you think people will travel in cities fifty years from now?", "vocab": ["automate", "predict", "technology", "sustainable"] },
+          { "q": "Why do many people still prefer cars even when public transportation is available?", "vocab": ["comfort", "flexible", "rely", "perceive"] }
+        ]
+      },
+      "writing": {
+        "task1": [
+          {
+            "type": "table",
+            "prompt": "The table below shows the percentage of people who used different types of transportation to travel to work in one city in 1990, 2005, and 2020. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "data": {
+              "unit": "% of workers",
+              "headers": ["Type of transportation", "1990", "2005", "2020"],
+              "rows": [["Car", 58, 52, 41], ["Bus", 24, 20, 18], ["Train or subway", 8, 15, 24], ["Bicycle", 4, 6, 11], ["Walking", 6, 7, 6]]
+            },
+            "vocab": ["reduce", "significant", "stable", "compare", "transport"]
+          }
+        ],
+        "task2": [
+          {
+            "type": "problem-solution",
+            "prompt": "In many cities, the number of road accidents involving young drivers is rising. What are the causes of this, and what measures could reduce the problem?",
+            "vocab": ["regulate", "prevent", "responsible", "educate", "legislation"],
+            "ideas": [
+              "Young drivers have little experience and often drive too fast or use their phones.",
+              "Longer training and a harder driving test can prepare them better.",
+              "Strict fines and speed cameras can prevent dangerous driving."
+            ]
+          },
+          {
+            "type": "discussion",
+            "prompt": "Some people think governments should spend money on building more roads, while others think the money should be used to improve buses and trains. Discuss both views and give your own opinion.",
+            "vocab": ["invest", "transport", "efficient", "pollution", "prioritize"],
+            "ideas": [
+              "New roads help trucks deliver goods and connect villages to cities.",
+              "More roads often bring more cars, so jams return after a few years.",
+              "Good buses and trains move more people with less pollution and at a lower cost."
+            ]
+          },
+          {
+            "type": "advantages-disadvantages",
+            "prompt": "In the future, cars that drive themselves may replace cars driven by people. Do you think the advantages of this would outweigh the disadvantages?",
+            "vocab": ["automate", "technology", "prevent", "unemployment", "rely"],
+            "ideas": [
+              "Computers do not get tired or angry, so there may be fewer accidents.",
+              "Elderly and disabled people could travel more independently.",
+              "Taxi and truck drivers could lose their jobs, and the technology could fail or be attacked."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "crime",
+      "name": "Crime",
+      "intro": "IELTS often asks why people break the law, how criminals should be punished, and how to make communities safer. Words about types of crime, punishment, and prevention are important for this topic.",
+      "collocations": [
+        { "phrase": "commit a crime", "example": "People who commit a crime should face the consequences." },
+        { "phrase": "crime rate", "example": "The crime rate fell after more streetlights were installed." },
+        { "phrase": "prison sentence", "example": "The thief received a prison sentence of three years." },
+        { "phrase": "youth crime", "example": "Sports clubs can help reduce youth crime." },
+        { "phrase": "break the law", "example": "Drivers who break the law should pay a fine." },
+        { "phrase": "law enforcement", "example": "Law enforcement officers need modern tools to fight online crime." },
+        { "phrase": "community service", "example": "The judge ordered him to do 100 hours of community service." },
+        { "phrase": "violent crime", "example": "Violent crime is rare in this quiet town." },
+        { "phrase": "act as a deterrent", "example": "Security cameras act as a deterrent to shoplifters." },
+        { "phrase": "repeat offender", "example": "Job training in prison lowers the number of repeat offenders." }
+      ],
+      "topicWords": [
+        { "word": "offender", "pos": "noun", "meaning": "a person who has broken the law", "bn": "অপরাধী" },
+        { "word": "punishment", "pos": "noun", "meaning": "something unpleasant done to a person because he or she did something wrong", "bn": "শাস্তি" },
+        { "word": "prison", "pos": "noun", "meaning": "a building where people are kept after breaking the law", "bn": "কারাগার" },
+        { "word": "theft", "pos": "noun", "meaning": "the crime of stealing something", "bn": "চুরি" },
+        { "word": "victim", "pos": "noun", "meaning": "a person who has been hurt or harmed by a crime or accident", "bn": "ভুক্তভোগী" },
+        { "word": "fraud", "pos": "noun", "meaning": "the crime of tricking people to get their money", "bn": "প্রতারণা" },
+        { "word": "rehabilitation", "pos": "noun", "meaning": "the process of helping someone return to a normal, useful life", "bn": "পুনর্বাসন" },
+        { "word": "deterrent", "pos": "noun", "meaning": "something that makes people decide not to do a bad thing", "bn": "নিবারক (যা অপরাধ থেকে বিরত রাখে)" },
+        { "word": "fine", "pos": "noun", "meaning": "money you must pay as a punishment for breaking a rule", "bn": "জরিমানা" },
+        { "word": "violence", "pos": "noun", "meaning": "behavior that is meant to hurt or kill people", "bn": "সহিংসতা" }
+      ],
+      "speaking": {
+        "part1": [
+          { "q": "Do you feel safe in the area where you live?", "vocab": ["protect", "comfortable", "crime"] },
+          { "q": "What do people in your area do to keep their homes safe?", "vocab": ["prevent", "protect", "technology"] },
+          { "q": "Do you like watching crime movies or TV shows?", "vocab": ["crime", "investigate", "prefer"] },
+          { "q": "Do you often see police officers on the streets in your city?", "vocab": ["prevent", "observe", "confident"] }
+        ],
+        "part2": [
+          {
+            "card": "Describe a rule or law that you think people often break.",
+            "points": ["what the rule or law is", "where or when people break it", "why they break it", "and explain what you think should be done about it"],
+            "vocab": ["regulate", "consequence", "responsible", "prevent"]
+          },
+          {
+            "card": "Describe a time when you or someone you know lost something or had something stolen.",
+            "points": ["what the thing was", "when and where it happened", "what was done about it", "and explain how you felt about the experience"],
+            "vocab": ["crime", "investigate", "protect", "consequence"]
+          }
+        ],
+        "part3": [
+          { "q": "Why do some young people get involved in crime?", "vocab": ["unemployment", "educate", "society", "motivate"] },
+          { "q": "Is prison the best way to punish criminals?", "vocab": ["criminal", "effective", "prevent", "society"] },
+          { "q": "How has technology changed crime and the way the police work?", "vocab": ["digital", "investigate", "identify", "technology"] },
+          { "q": "Can education help to reduce crime?", "vocab": ["educate", "reduce", "employ", "ethical"] }
+        ]
+      },
+      "writing": {
+        "task1": [
+          {
+            "type": "line graph",
+            "prompt": "The line graph below shows the number of reported cases of three types of crime in one city from 2005 to 2020. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "data": {
+              "unit": "cases per 100,000 people",
+              "headers": ["Type of crime", "2005", "2010", "2015", "2020"],
+              "rows": [["Car theft", 420, 350, 240, 180], ["Burglary", 380, 360, 300, 210], ["Online fraud", 40, 110, 260, 450]]
+            },
+            "vocab": ["reduce", "accelerate", "significant", "compare", "indicate"]
+          }
+        ],
+        "task2": [
+          {
+            "type": "opinion",
+            "prompt": "Some people think that people who commit minor crimes should do unpaid work in the community instead of going to prison. To what extent do you agree or disagree?",
+            "vocab": ["crime", "society", "effective", "responsible", "prevent"],
+            "ideas": [
+              "Community work lets offenders repay society and keep their jobs and families.",
+              "Prison is expensive and can bring minor offenders into contact with serious criminals.",
+              "Some people may see unpaid work as too soft, so it must be well supervised."
+            ]
+          },
+          {
+            "type": "two-part question",
+            "prompt": "In many countries, crimes committed on the internet are increasing quickly. Why is this happening? What can individuals and governments do to protect people?",
+            "vocab": ["digital", "protect", "legislate", "inform", "identify"],
+            "ideas": [
+              "More banking and shopping is done online, and criminals can hide in another country.",
+              "People should use strong passwords and learn to recognize fake messages.",
+              "Governments can pass modern laws and work with other countries to catch offenders."
+            ]
+          },
+          {
+            "type": "discussion",
+            "prompt": "Some people think that security cameras in public places make cities safer, while others feel that they take away people's privacy. Discuss both views and give your own opinion.",
+            "vocab": ["prevent", "observe", "protect", "identify", "justify"],
+            "ideas": [
+              "Cameras discourage theft and help the police identify offenders.",
+              "Being watched all the time can make honest people feel uncomfortable.",
+              "Clear rules about who can see the recordings can protect both safety and privacy."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "urbanization",
+      "name": "Urbanization",
+      "intro": "IELTS often asks why people move to cities and what problems fast-growing cities face. Words about housing, crowding, and city planning will help you compare city and country life.",
+      "collocations": [
+        { "phrase": "urban sprawl", "example": "Urban sprawl is covering farmland around the capital." },
+        { "phrase": "rural areas", "example": "Rural areas often have fewer hospitals and schools." },
+        { "phrase": "affordable housing", "example": "Young families struggle to find affordable housing in big cities." },
+        { "phrase": "city center", "example": "Rents are highest in the city center." },
+        { "phrase": "green spaces", "example": "Green spaces give city residents a place to relax and exercise." },
+        { "phrase": "housing shortage", "example": "The housing shortage has pushed prices up sharply." },
+        { "phrase": "public facilities", "example": "New neighborhoods need public facilities such as libraries and parks." },
+        { "phrase": "move to the city", "example": "Thousands of young people move to the city every year to find work." },
+        { "phrase": "high-rise buildings", "example": "High-rise buildings allow more people to live on less land." },
+        { "phrase": "urban planning", "example": "Good urban planning prevents traffic and housing problems." }
+      ],
+      "topicWords": [
+        { "word": "rural", "pos": "adjective", "meaning": "connected with the countryside, not the city", "bn": "গ্রামীণ" },
+        { "word": "suburb", "pos": "noun", "meaning": "an area where people live outside the center of a city", "bn": "শহরতলি" },
+        { "word": "slum", "pos": "noun", "meaning": "a very poor, crowded area of a city with bad housing", "bn": "বস্তি" },
+        { "word": "housing", "pos": "noun", "meaning": "houses and apartments for people to live in", "bn": "আবাসন" },
+        { "word": "overcrowded", "pos": "adjective", "meaning": "having too many people in one place", "bn": "অতিরিক্ত জনাকীর্ণ" },
+        { "word": "skyscraper", "pos": "noun", "meaning": "a very tall building in a city", "bn": "আকাশচুম্বী ভবন" },
+        { "word": "outskirts", "pos": "noun", "meaning": "the parts of a town or city that are farthest from the center", "bn": "শহরের প্রান্ত এলাকা" },
+        { "word": "neighborhood", "pos": "noun", "meaning": "an area of a town and the people who live there", "bn": "পাড়া, মহল্লা" },
+        { "word": "rent", "pos": "noun", "meaning": "money you pay regularly to live in a home that someone else owns", "bn": "বাড়ি ভাড়া" },
+        { "word": "density", "pos": "noun", "meaning": "the number of people or things in a certain area", "bn": "ঘনত্ব" }
+      ],
+      "speaking": {
+        "part1": [
+          { "q": "Do you live in a city, a town, or a village?", "vocab": ["urban", "reside", "populate"] },
+          { "q": "What do you like most about the place where you live?", "vocab": ["comfortable", "access", "appreciate"] },
+          { "q": "Has your hometown changed much in recent years?", "vocab": ["develop", "expand", "transform"] },
+          { "q": "Would you prefer to live in the city or in the countryside?", "vocab": ["prefer", "urban", "pollution"] }
+        ],
+        "part2": [
+          {
+            "card": "Describe a city you have visited and liked.",
+            "points": ["which city it was", "when you went there", "what you did there", "and explain why you liked it"],
+            "vocab": ["urban", "transport", "culture", "diverse"]
+          },
+          {
+            "card": "Describe a part of your town or city that has changed a lot.",
+            "points": ["where it is", "what it was like before", "what has changed", "and explain whether you think the change is good"],
+            "vocab": ["develop", "urbanization", "transform", "resident"]
+          }
+        ],
+        "part3": [
+          { "q": "Why do so many people move from the countryside to cities?", "vocab": ["migrate", "employ", "access", "urbanization"] },
+          { "q": "What problems do very large cities face?", "vocab": ["overpopulated", "pollution", "transport", "consequence"] },
+          { "q": "How can cities be made better places to live?", "vocab": ["sustainable", "invest", "improve", "resident"] },
+          { "q": "Will people still want to live in big cities in the future?", "vocab": ["digital", "flexible", "predict", "urban"] }
+        ]
+      },
+      "writing": {
+        "task1": [
+          {
+            "type": "bar chart",
+            "prompt": "The bar chart below shows the percentage of the population living in cities in four countries in 1980 and 2020, with a prediction for 2050. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.",
+            "data": {
+              "unit": "% of population living in cities",
+              "headers": ["Country", "1980", "2020", "2050"],
+              "rows": [["Country A", 30, 55, 70], ["Country B", 72, 80, 85], ["Country C", 18, 36, 52], ["Country D", 48, 61, 68]]
+            },
+            "vocab": ["urban", "population", "predict", "significant", "compare"]
+          }
+        ],
+        "task2": [
+          {
+            "type": "problem-solution",
+            "prompt": "In many countries, young people are leaving villages to live in cities, and rural areas are losing their population. What problems does this cause, and what can be done about it?",
+            "vocab": ["migrate", "urbanization", "invest", "employ", "consequence"],
+            "ideas": [
+              "Villages are left with elderly people, closed schools, and too few farm workers.",
+              "Cities become overcrowded, and housing gets more expensive.",
+              "Governments can invest in rural jobs, internet access, hospitals, and schools."
+            ]
+          },
+          {
+            "type": "advantages-disadvantages",
+            "prompt": "In many cities, people now live in tall apartment buildings rather than in houses. Do the advantages of this outweigh the disadvantages?",
+            "vocab": ["urban", "resident", "efficient", "comfort", "population"],
+            "ideas": [
+              "Tall buildings house many people on little land, close to jobs and stores.",
+              "Residents may have less space, less privacy, and no garden for children.",
+              "Shared parks and good building design can reduce these problems."
+            ]
+          },
+          {
+            "type": "opinion",
+            "prompt": "Some people believe that governments should build new towns in the countryside instead of allowing existing cities to keep growing. To what extent do you agree or disagree?",
+            "vocab": ["develop", "invest", "urban", "sustainable", "distribute"],
+            "ideas": [
+              "New towns can reduce crowding, traffic, and housing costs in big cities.",
+              "Building them is very expensive and may destroy farmland and nature.",
+              "People will only move there if jobs, schools, and transportation arrive first."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

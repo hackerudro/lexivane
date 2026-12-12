@@ -1,0 +1,1015 @@
+[
+ {
+  "id": "urgent",
+  "base": "urgent",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "business",
+   "healthcare"
+  ],
+  "topics": [
+   "healthcare",
+   "environment",
+   "government"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Urgent describes something that needs attention right now. Urgency is the quality of being urgent. Urgently describes how something is needed or done. Urge is the action of strongly pushing or advising someone to do something.",
+  "root": {
+   "form": "urgere",
+   "origin": "Latin",
+   "meaning": "to press, to push hard"
+  },
+  "usage": {
+   "basic": "This problem is very important and we must fix it right now.",
+   "improved": "This problem is urgent.",
+   "target": "urgent",
+   "why": "\"Urgent\" joins two ideas in one word: the matter is important AND there is very little time. \"Important\" alone does not tell people to act now.",
+   "avoid": "Do not call every small request \"urgent\". If you write \"URGENT\" on an email about a meeting next month, people will stop believing you. For things that matter but can wait, say \"important\"."
+  },
+  "related": [
+   {
+    "word": "pressing",
+    "note": "A formal adjective with almost the same meaning: a pressing problem = an urgent problem."
+   },
+   {
+    "word": "emergency",
+    "note": "A sudden dangerous situation. An emergency is always urgent, but an urgent email is not an emergency."
+   },
+   {
+    "word": "immediate",
+    "note": "Happening or needed now, without delay. \"Immediate action\" is what an urgent problem needs."
+   }
+  ],
+  "members": [
+   {
+    "word": "urgent",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Very important and needing attention or action right now.",
+    "bn": "জরুরি",
+    "ipa": "/ˈɜːrdʒənt/",
+    "say": "UR-junt",
+    "ex": {
+     "everyday": "I got an urgent call from my mother, so I left the party early.",
+     "professional": "Please reply today; the client's request is urgent.",
+     "speaking": "In my city, the most urgent problem is definitely traffic congestion.",
+     "writing": "There is an urgent need for governments to invest in clean energy."
+    },
+    "syn": [
+     "pressing",
+     "critical",
+     "immediate"
+    ],
+    "ant": [
+     "unimportant",
+     "minor"
+    ],
+    "col": [
+     "urgent need",
+     "urgent action",
+     "urgent attention",
+     "urgent message",
+     "urgent problem",
+     "in urgent need of"
+    ],
+    "grammar": "Adjective. Before a noun (an urgent message) or after be (It is urgent). Common patterns: It is urgent THAT ... ; in urgent need OF something.",
+    "mistakes": "Do not say \"an emergency meeting\" and \"an urgent meeting\" as if they were the same: emergency = sudden danger, urgent = must be done soon. Also, do not say \"very much urgent\"; say \"very urgent\" or \"extremely urgent\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "UR-GENT: \"You aRe needed, GENTleman, right now!\" Something urgent cannot wait.",
+    "formation": "From Latin urgent- (pressing). The base adjective of the family; the verb urge has the same root.",
+    "affixes": [
+     "-ent"
+    ],
+    "forms": []
+   },
+   {
+    "word": "urgency",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The need to act quickly because something is very important.",
+    "bn": "জরুরি প্রয়োজন, তাগিদ",
+    "ipa": "/ˈɜːrdʒənsi/",
+    "say": "UR-jun-see",
+    "ex": {
+     "everyday": "I could hear the urgency in her voice when she asked me to come home.",
+     "professional": "The team worked with a real sense of urgency to meet the deadline.",
+     "speaking": "I think people in my country do not feel enough urgency about plastic pollution.",
+     "writing": "Many politicians fail to recognize the urgency of the climate crisis."
+    },
+    "syn": [
+     "importance",
+     "pressure",
+     "haste"
+    ],
+    "ant": [
+     "delay"
+    ],
+    "col": [
+     "a sense of urgency",
+     "a matter of urgency",
+     "the urgency of the situation",
+     "great urgency",
+     "with urgency"
+    ],
+    "grammar": "Uncountable noun. Very common in the phrase \"a sense of urgency\". Pattern: the urgency OF something. Formal: \"as a matter of urgency\" = very quickly.",
+    "mistakes": "Do not say \"an urgency\" or \"urgencies\". Say \"a sense of urgency\" or \"a matter of urgency\". For a dangerous event, use \"an emergency\", not \"an urgency\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "urgenT → urgenCY, just like emergenT → emergenCY and frequenT → frequenCY.",
+    "formation": "urgent (adjective) − t + -cy → urgency (noun). The final t changes to c.",
+    "affixes": [
+     "-cy"
+    ],
+    "forms": []
+   },
+   {
+    "word": "urgently",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that needs to happen right now, without delay.",
+    "bn": "জরুরিভাবে, জরুরি ভিত্তিতে",
+    "ipa": "/ˈɜːrdʒəntli/",
+    "say": "UR-junt-lee",
+    "ex": {
+     "everyday": "I urgently need a new phone charger because mine just broke.",
+     "professional": "We urgently need more staff in the customer service department.",
+     "speaking": "My hometown urgently needs a better public transport system.",
+     "writing": "Affordable housing is urgently required in many large cities."
+    },
+    "syn": [
+     "immediately",
+     "desperately",
+     "quickly"
+    ],
+    "ant": [],
+    "col": [
+     "urgently need",
+     "urgently required",
+     "urgently needed",
+     "urgently call for",
+     "urgently address"
+    ],
+    "grammar": "Adverb. Usually comes before the main verb or the past participle: urgently need, is urgently needed.",
+    "mistakes": "Do not write \"urgentely\" or \"urgantly\". Just add -ly: urgent + ly = urgently.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Hospital signs say \"Doctors URGENTLY needed\": the need cannot wait.",
+    "formation": "urgent (adjective) + -ly → urgently (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "urge",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To strongly advise or ask someone to do something.",
+    "bn": "জোর অনুরোধ করা, তাগিদ দেওয়া",
+    "ipa": "/ɜːrdʒ/",
+    "say": "URJ",
+    "ex": {
+     "everyday": "My parents urged me to see a doctor about my cough.",
+     "professional": "The manager urged the team to check every figure before sending the report.",
+     "speaking": "My teachers always urged me to read more English books, and they were right.",
+     "writing": "Health experts urge governments to limit the advertising of fast food to children."
+    },
+    "syn": [
+     "encourage",
+     "press",
+     "advise strongly"
+    ],
+    "ant": [
+     "discourage"
+    ],
+    "col": [
+     "urge someone to do something",
+     "strongly urge",
+     "urge caution",
+     "urge the government",
+     "urge people to"
+    ],
+    "grammar": "Transitive verb. Main pattern: urge + person + TO + verb (She urged me to apply). Also urge + noun (urge caution) and urge THAT + clause. \"Urge\" is also a countable noun meaning a strong wish: an urge to laugh.",
+    "mistakes": "Do not say \"She urged me apply\" or \"urged to me\". Say \"She urged me to apply\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "URGE is the first four letters of URGEnt: when something is urgent, you urge people to act.",
+    "formation": "From Latin urgere (to press). It is the short root of the family: urge → urgent → urgency.",
+    "affixes": [],
+    "forms": [
+     "urges",
+     "urged",
+     "urging"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vital",
+  "base": "vital",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "healthcare",
+   "business"
+  ],
+  "topics": [
+   "healthcare",
+   "education",
+   "economy"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Vital describes something so important that you cannot manage without it. Vitally makes an adjective like \"important\" stronger. Vitality is a different idea from the same root: energy and life. Revitalize is the action of giving new life and energy to something.",
+  "root": {
+   "form": "vita",
+   "origin": "Latin",
+   "meaning": "life"
+  },
+  "usage": {
+   "basic": "Clean water is very, very important for health.",
+   "improved": "Clean water is vital for health.",
+   "target": "vital",
+   "why": "\"Vital\" means \"necessary for life or success\", so it is much stronger than \"very important\" and you do not need to repeat \"very\".",
+   "avoid": "\"Vital\" is already extreme, so do not say \"very vital\" (say \"absolutely vital\"). Do not use it for things that are only nice to have: \"A big TV is vital\" sounds silly."
+  },
+  "related": [
+   {
+    "word": "essential",
+    "note": "Almost the same meaning: completely necessary. \"Essential\" and \"vital\" can usually replace each other."
+   },
+   {
+    "word": "crucial",
+    "note": "Extremely important because other things depend on it: a crucial decision."
+   },
+   {
+    "word": "energy",
+    "note": "The everyday word for what \"vitality\" means."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "vitamin",
+    "note": "A natural substance in food that the body needs. It was built from the same Latin word for life, but it is a separate word, not a form of \"vital\"."
+   },
+   {
+    "word": "viral",
+    "note": "About a virus, or spreading very fast online. One letter different, completely different meaning."
+   }
+  ],
+  "members": [
+   {
+    "word": "vital",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Extremely important and necessary; something you cannot do without.",
+    "bn": "অত্যাবশ্যক, অপরিহার্য",
+    "ipa": "/ˈvaɪtəl/",
+    "say": "VY-tul",
+    "ex": {
+     "everyday": "Sleep is vital if you want to stay healthy.",
+     "professional": "Good communication is vital to the success of this project.",
+     "speaking": "I believe English plays a vital role in getting a good job in my country.",
+     "writing": "It is vital that children learn basic financial skills at school."
+    },
+    "syn": [
+     "essential",
+     "crucial",
+     "critical"
+    ],
+    "ant": [
+     "unimportant",
+     "optional"
+    ],
+    "col": [
+     "play a vital role",
+     "vital importance",
+     "vital information",
+     "absolutely vital",
+     "vital for",
+     "vital to"
+    ],
+    "grammar": "Adjective. Patterns: vital FOR / TO something; It is vital TO do something; It is vital THAT + clause. In medicine, \"vital signs\" are pulse, breathing and temperature.",
+    "mistakes": "Do not say \"very vital\" or \"more vital\". It is an extreme adjective, so use \"absolutely vital\". Say \"vital for health\", not \"vital of health\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "VITAl and VITAmin both start with VITA = life. Something vital is as necessary as life.",
+    "formation": "Latin vita (life) + -al (adjective ending) → vital.",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "vitally",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Extremely; in a way that is necessary. Used mostly before \"important\".",
+    "bn": "অত্যন্ত, অপরিহার্যভাবে",
+    "ipa": "/ˈvaɪtəli/",
+    "say": "VY-tuh-lee",
+    "ex": {
+     "everyday": "It is vitally important to lock the door when you leave.",
+     "professional": "Accurate data is vitally important for our forecast.",
+     "speaking": "For me, it is vitally important to spend time with my family every week.",
+     "writing": "Education is vitally important for reducing poverty in developing countries."
+    },
+    "syn": [
+     "extremely",
+     "critically",
+     "crucially"
+    ],
+    "ant": [],
+    "col": [
+     "vitally important",
+     "vitally necessary",
+     "vitally needed"
+    ],
+    "grammar": "Adverb of degree. Almost always used in the fixed phrase \"vitally important\". It comes before the adjective.",
+    "mistakes": "Do not use it with ordinary verbs: not \"I vitally need it\". Say \"I urgently need it\" or \"It is vitally important\". Spelling: double l (vital + ly).",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Learn it as one block: \"vitally important\". The two words almost always travel together.",
+    "formation": "vital (adjective) + -ly → vitally (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "vitality",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Great energy and liveliness; the strength to stay active and alive.",
+    "bn": "প্রাণশক্তি, সজীবতা",
+    "ipa": "/vaɪˈtæləti/",
+    "say": "vy-TAL-uh-tee",
+    "ex": {
+     "everyday": "My grandmother is eighty, but she is still full of vitality.",
+     "professional": "New small businesses add vitality to the local economy.",
+     "speaking": "I love the old market in my town because of its color and vitality.",
+     "writing": "Cultural events contribute to the economic vitality of a city."
+    },
+    "syn": [
+     "energy",
+     "liveliness",
+     "vigor"
+    ],
+    "ant": [
+     "weakness",
+     "tiredness"
+    ],
+    "col": [
+     "full of vitality",
+     "economic vitality",
+     "energy and vitality",
+     "lose vitality",
+     "restore vitality"
+    ],
+    "grammar": "Uncountable noun. Used for people (full of vitality) and for places, economies and cultures (the vitality of the city center).",
+    "mistakes": "Vitality does NOT mean \"importance\". For the importance of something, say \"the vital importance of water\", not \"the vitality of water\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The stress moves: VY-tul → vy-TAL-uh-tee. VITA = life, so vitality = how much life is in you.",
+    "formation": "vital (adjective) + -ity (noun ending) → vitality.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": []
+   },
+   {
+    "word": "revitalize",
+    "alt": [
+     "revitalise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To give new life, energy or success to something that has become weak.",
+    "bn": "পুনরুজ্জীবিত করা, নতুন প্রাণ দেওয়া",
+    "ipa": "/ˌriːˈvaɪtəlaɪz/",
+    "say": "ree-VY-tuh-lyze",
+    "ex": {
+     "everyday": "A short holiday by the sea really revitalized me.",
+     "professional": "The new CEO wants to revitalize the brand with a modern design.",
+     "speaking": "The government is trying to revitalize the old part of my city by opening cafes and museums.",
+     "writing": "Investment in public transport can revitalize declining urban areas."
+    },
+    "syn": [
+     "revive",
+     "renew",
+     "refresh"
+    ],
+    "ant": [
+     "weaken"
+    ],
+    "col": [
+     "revitalize the economy",
+     "revitalize the city center",
+     "revitalize an industry",
+     "revitalize a community",
+     "revitalize a brand"
+    ],
+    "grammar": "Transitive verb: revitalize + noun. The object is usually an economy, an area, an industry or a company. Noun: revitalization.",
+    "mistakes": "Do not use it for starting something new. You can only revitalize something that already exists and has become weak. British spelling: revitalise.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "RE (again) + VITAL (life) + IZE (make) = make it alive again.",
+    "formation": "re- (again) + vital + -ize (to make) → revitalize.",
+    "affixes": [
+     "re-",
+     "-ize"
+    ],
+    "forms": [
+     "revitalizes",
+     "revitalized",
+     "revitalizing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vulnerable",
+  "base": "vulnerable",
+  "lists": [
+   "oxford5000",
+   "ielts",
+   "healthcare",
+   "technology"
+  ],
+  "topics": [
+   "society",
+   "healthcare",
+   "environment",
+   "technology"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Vulnerable describes a person, group or thing that can easily be hurt or attacked. Vulnerability is the state of being like that, or one particular weak point.",
+  "root": {
+   "form": "vulnus",
+   "origin": "Latin",
+   "meaning": "a wound"
+  },
+  "usage": {
+   "basic": "Old people can easily be hurt by very hot weather.",
+   "improved": "Old people are vulnerable to very hot weather.",
+   "target": "vulnerable",
+   "why": "\"Vulnerable to\" is the exact phrase for \"can easily be harmed by\". It is short, formal and very common in essays about health, society and the environment.",
+   "avoid": "Do not use \"vulnerable\" for someone who is only weak at a skill. \"I am vulnerable in math\" is wrong; say \"I am weak at math\". Vulnerable means open to harm, not bad at something."
+  },
+  "related": [
+   {
+    "word": "at risk",
+    "note": "A simpler phrase with a similar meaning: children at risk = vulnerable children."
+   },
+   {
+    "word": "fragile",
+    "note": "Easily broken. Used for objects, health and peace; \"vulnerable\" is used more for people and systems."
+   },
+   {
+    "word": "exposed",
+    "note": "Not protected from something harmful: exposed to danger."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "valuable",
+    "note": "Worth a lot of money or very useful. It sounds a little similar, but the meaning is completely different."
+   },
+   {
+    "word": "venerable",
+    "note": "Respected because of age or history. A rare word that learners sometimes mix up with vulnerable."
+   }
+  ],
+  "members": [
+   {
+    "word": "vulnerable",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Able to be hurt, harmed or attacked easily.",
+    "bn": "ঝুঁকিপূর্ণ, সহজে ক্ষতিগ্রস্ত হতে পারে এমন",
+    "ipa": "/ˈvʌlnərəbəl/",
+    "say": "VUL-ner-uh-bul",
+    "ex": {
+     "everyday": "Small children are especially vulnerable to colds in winter.",
+     "professional": "Without regular updates, our system is vulnerable to cyber attacks.",
+     "speaking": "I felt quite vulnerable when I first moved to a new city alone.",
+     "writing": "Governments have a duty to protect the most vulnerable members of society."
+    },
+    "syn": [
+     "at risk",
+     "exposed",
+     "defenseless"
+    ],
+    "ant": [
+     "safe",
+     "protected",
+     "secure"
+    ],
+    "col": [
+     "vulnerable to",
+     "vulnerable groups",
+     "vulnerable people",
+     "the most vulnerable",
+     "highly vulnerable",
+     "leave someone vulnerable"
+    ],
+    "grammar": "Adjective. Main pattern: vulnerable TO + noun (vulnerable to disease, to attack, to flooding). \"The vulnerable\" = vulnerable people as a group.",
+    "mistakes": "The preposition is \"to\": not \"vulnerable for floods\" or \"vulnerable of attack\". Say \"vulnerable to floods\". Do not forget the first l: vuLnerable.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Latin vulnus = wound. A vulner-ABLE person is ABLE to be wounded.",
+    "formation": "Latin vulnerare (to wound) + -able (can be) → vulnerable = can be wounded.",
+    "affixes": [
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "vulnerability",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The state of being easy to hurt or attack, or a weak point that can be used to cause harm.",
+    "bn": "ঝুঁকিপ্রবণতা, দুর্বল দিক",
+    "ipa": "/ˌvʌlnərəˈbɪləti/",
+    "say": "vul-ner-uh-BIL-uh-tee",
+    "ex": {
+     "everyday": "He rarely shows his vulnerability, even to close friends.",
+     "professional": "The security team found a serious vulnerability in the payment software.",
+     "speaking": "The floods last year showed the vulnerability of villages near the river in my region.",
+     "writing": "Poverty increases the vulnerability of communities to natural disasters."
+    },
+    "syn": [
+     "weakness",
+     "exposure",
+     "weak point"
+    ],
+    "ant": [
+     "strength",
+     "security",
+     "protection"
+    ],
+    "col": [
+     "vulnerability to",
+     "security vulnerability",
+     "reduce vulnerability",
+     "expose a vulnerability",
+     "a sense of vulnerability"
+    ],
+    "grammar": "Uncountable for the general state (the vulnerability of the poor). Countable for a particular weak point, especially in computing (three vulnerabilities). Pattern: vulnerability TO something.",
+    "mistakes": "Say \"vulnerability to climate change\", not \"vulnerability of climate change\" when climate change is the danger. \"Of\" shows who is vulnerable: the vulnerability of farmers.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-able → -ability: able → ability, capable → capability, vulnerable → vulnerability.",
+    "formation": "vulnerable − le + -ility → vulnerability. The ending -able becomes -ability.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": [
+     "vulnerabilities"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "weak",
+  "base": "weak",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "healthcare",
+   "government"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Weak describes someone or something with little strength or power. Weakness is the quality of being weak, or one weak point. Weaken is the action of making something weaker or becoming weaker. Weakly describes doing something with little strength.",
+  "usage": {
+   "basic": "The long war made the country's economy less strong.",
+   "improved": "The long war weakened the country's economy.",
+   "target": "weakened",
+   "why": "One exact verb replaces \"made ... less strong\". \"Weaken\" is the natural word for economies, arguments, health and positions losing strength.",
+   "avoid": "Do not use \"weak\" to mean \"bad\" for everything. \"The food was weak\" is wrong (only tea or coffee can be weak). For a subject or skill, say \"I am weak at English\" or \"My English is weak\" (\"weak in English\" is also correct)."
+  },
+  "related": [
+   {
+    "word": "strong",
+    "note": "The opposite of weak. Its family works the same way: strong, strength, strengthen, strongly."
+   },
+   {
+    "word": "fragile",
+    "note": "Easily broken or damaged. A fragile glass; a fragile peace."
+   },
+   {
+    "word": "feeble",
+    "note": "Very weak, often because of age or illness. More literary than weak."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "week",
+    "note": "Seven days. It sounds exactly the same as \"weak\" but is spelled with ee."
+   },
+   {
+    "word": "wake",
+    "note": "To stop sleeping. Same letters in a different order."
+   }
+  ],
+  "members": [
+   {
+    "word": "weak",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Not strong; having little power, energy or effect.",
+    "bn": "দুর্বল",
+    "ipa": "/wiːk/",
+    "say": "WEEK",
+    "ex": {
+     "everyday": "I felt weak for a few days after the fever.",
+     "professional": "Sales were weak in the first quarter, but they are improving now.",
+     "speaking": "My listening is good, but I am still weak at spelling long words.",
+     "writing": "A weak education system makes it harder for a country to develop."
+    },
+    "syn": [
+     "feeble",
+     "frail",
+     "powerless"
+    ],
+    "ant": [
+     "strong",
+     "powerful"
+    ],
+    "col": [
+     "weak point",
+     "weak economy",
+     "weak argument",
+     "weak signal",
+     "feel weak",
+     "weak at"
+    ],
+    "grammar": "Adjective. Comparative: weaker; superlative: weakest. Pattern for skills: weak AT something. Also used for drinks (weak tea) and for arguments or evidence.",
+    "mistakes": "Do not confuse the spelling with \"week\" (seven days). For skills, the usual pattern is \"weak at math\" (\"weak in\" is also heard).",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "wEAk has EA like \"tEA\": weak tea has little taste, a weak person has little strength.",
+    "formation": "A basic Old English/Norse adjective. It is the root of weakness, weaken and weakly.",
+    "affixes": [],
+    "forms": [
+     "weaker",
+     "weakest"
+    ]
+   },
+   {
+    "word": "weakness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The state of not being strong, or a fault or weak point in a person or thing.",
+    "bn": "দুর্বলতা",
+    "ipa": "/ˈwiːknəs/",
+    "say": "WEEK-nus",
+    "ex": {
+     "everyday": "Chocolate is my biggest weakness; I cannot say no to it.",
+     "professional": "The report describes the strengths and weaknesses of each supplier.",
+     "speaking": "My main weakness is that I sometimes leave things until the last minute.",
+     "writing": "One weakness of online education is the lack of face-to-face contact."
+    },
+    "syn": [
+     "fault",
+     "flaw",
+     "frailty"
+    ],
+    "ant": [
+     "strength"
+    ],
+    "col": [
+     "strengths and weaknesses",
+     "main weakness",
+     "a sign of weakness",
+     "a weakness for",
+     "a weakness in",
+     "muscle weakness"
+    ],
+    "grammar": "Uncountable for the general state (muscle weakness). Countable for a particular fault (two weaknesses). \"A weakness IN a plan\" = a fault. \"A weakness FOR sweets\" = you like them too much.",
+    "mistakes": "Do not say \"my weak point is weakness in grammar\". Say \"Grammar is my weakness\" or \"My weakness is grammar\". In job interviews, the question is \"What are your strengths and weaknesses?\"",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "The famous interview pair: strengths and weaknesses. Learn the two nouns together.",
+    "formation": "weak (adjective) + -ness (noun ending) → weakness.",
+    "affixes": [
+     "-ness"
+    ],
+    "forms": [
+     "weaknesses"
+    ]
+   },
+   {
+    "word": "weaken",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make something less strong, or to become less strong.",
+    "bn": "দুর্বল করা, দুর্বল হয়ে পড়া",
+    "ipa": "/ˈwiːkən/",
+    "say": "WEE-kun",
+    "ex": {
+     "everyday": "Not eating properly can weaken your body.",
+     "professional": "Late deliveries have weakened our relationship with the client.",
+     "speaking": "I think too much screen time weakens children's ability to concentrate.",
+     "writing": "Corruption weakens public trust in government institutions."
+    },
+    "syn": [
+     "reduce",
+     "undermine",
+     "damage"
+    ],
+    "ant": [
+     "strengthen"
+    ],
+    "col": [
+     "weaken the economy",
+     "weaken the immune system",
+     "weaken an argument",
+     "weaken someone's position",
+     "seriously weaken"
+    ],
+    "grammar": "Transitive (Stress weakens the body) and intransitive (The storm weakened). The opposite verb is \"strengthen\".",
+    "mistakes": "Do not say \"make weak the economy\" or \"weak the economy\". \"Weak\" is not a verb. Say \"weaken the economy\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-en makes a verb from an adjective: weak → weaken, short → shorten, wide → widen.",
+    "formation": "weak (adjective) + -en (to make) → weaken (verb).",
+    "affixes": [
+     "-en"
+    ],
+    "forms": [
+     "weakens",
+     "weakened",
+     "weakening"
+    ]
+   },
+   {
+    "word": "weakly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "With little strength, energy or force.",
+    "bn": "দুর্বলভাবে",
+    "ipa": "/ˈwiːkli/",
+    "say": "WEEK-lee",
+    "ex": {
+     "everyday": "The sick boy smiled weakly at his mother.",
+     "professional": "The two variables were only weakly connected in our data.",
+     "speaking": "After the long hike I could only wave weakly and sit down.",
+     "writing": "Laws that are weakly enforced do little to reduce pollution."
+    },
+    "syn": [
+     "feebly",
+     "faintly"
+    ],
+    "ant": [
+     "strongly",
+     "firmly"
+    ],
+    "col": [
+     "smile weakly",
+     "weakly enforced",
+     "weakly related",
+     "weakly linked",
+     "say weakly"
+    ],
+    "grammar": "Adverb of manner. After a verb (smile weakly) or before a past participle (weakly enforced, weakly linked).",
+    "mistakes": "Do not confuse \"weakly\" (without strength) with \"weekly\" (every week). \"A weekly meeting\" happens every week.",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "wEAkly = wEAk + ly (no strength). wEEkly = wEEk + ly (every seven days).",
+    "formation": "weak (adjective) + -ly → weakly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "wise",
+  "base": "wise",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "leadership",
+   "everyday"
+  ],
+  "topics": [
+   "society",
+   "culture",
+   "education"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Wise describes a person or decision that shows good judgment based on experience. Wisdom is that quality. Wisely describes acting with good judgment. Unwise is the opposite: showing poor judgment.",
+  "usage": {
+   "basic": "It was a good and sensible idea to save some money before changing jobs.",
+   "improved": "It was wise to save some money before changing jobs.",
+   "target": "wise",
+   "why": "\"Wise\" says more than \"good\": it means the decision shows experience and careful thinking about the future.",
+   "avoid": "Do not use \"wise\" for someone who simply knows many facts or gets high marks; that is \"intelligent\" or \"clever\". And calling a small child \"wise\" sounds odd unless you are joking."
+  },
+  "related": [
+   {
+    "word": "intelligent",
+    "note": "Able to learn and think quickly. A young person can be intelligent; wisdom usually comes with experience."
+   },
+   {
+    "word": "sensible",
+    "note": "Practical and reasonable. A sensible choice is safe; a wise choice also shows deep understanding."
+   },
+   {
+    "word": "prudent",
+    "note": "A formal word for careful and wise, especially with money and risk."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "-wise",
+    "note": "An ending that means \"in this direction\" or \"about this\": clockwise, otherwise, likewise. It has nothing to do with being wise."
+   },
+   {
+    "word": "wish",
+    "note": "To want something. One letter different."
+   }
+  ],
+  "members": [
+   {
+    "word": "wise",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Able to make good decisions because of experience and good judgment.",
+    "bn": "জ্ঞানী, বিচক্ষণ",
+    "ipa": "/waɪz/",
+    "say": "WYZE",
+    "ex": {
+     "everyday": "My grandfather is a wise man; everybody asks him for advice.",
+     "professional": "It would be wise to get a second quote before we sign the contract.",
+     "speaking": "I think the wisest decision I ever made was to continue my studies.",
+     "writing": "It is wise for governments to invest in prevention rather than only in treatment."
+    },
+    "syn": [
+     "sensible",
+     "prudent",
+     "sound"
+    ],
+    "ant": [
+     "foolish",
+     "unwise"
+    ],
+    "col": [
+     "wise decision",
+     "wise choice",
+     "wise advice",
+     "wise man",
+     "it is wise to",
+     "older and wiser"
+    ],
+    "grammar": "Adjective. Comparative: wiser; superlative: wisest. Patterns: It is wise TO do something; a wise + noun. Used for people, decisions, words and advice.",
+    "mistakes": "Do not say \"He is a wise student\" when you mean he gets good marks; say \"a bright / clever student\". Wise is about judgment, not marks.",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "The WISE old owl: in English stories the owl is the bird that thinks before it speaks.",
+    "formation": "A basic Old English adjective, from the same old root as \"wit\" (to know). Root of wisdom and wisely.",
+    "affixes": [],
+    "forms": [
+     "wiser",
+     "wisest"
+    ]
+   },
+   {
+    "word": "wisdom",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The ability to make good decisions using knowledge and experience.",
+    "bn": "প্রজ্ঞা, বিচক্ষণতা",
+    "ipa": "/ˈwɪzdəm/",
+    "say": "WIZ-dum",
+    "ex": {
+     "everyday": "My grandmother shares her wisdom through old stories.",
+     "professional": "I would question the wisdom of launching the product before testing it.",
+     "speaking": "I really value the wisdom of older people in my family.",
+     "writing": "Traditional wisdom about farming is being lost as young people move to cities."
+    },
+    "syn": [
+     "good judgment",
+     "insight",
+     "good sense"
+    ],
+    "ant": [
+     "foolishness"
+    ],
+    "col": [
+     "conventional wisdom",
+     "words of wisdom",
+     "question the wisdom of",
+     "wisdom and experience",
+     "traditional wisdom"
+    ],
+    "grammar": "Uncountable noun. \"Conventional wisdom\" = what most people believe. \"Question / doubt the wisdom OF doing something\" = politely say it may be a bad idea.",
+    "mistakes": "Do not say \"a wisdom\" or \"wisdoms\". The vowel changes: wise has /aɪ/ but wisdom has a short /ɪ/ (WIZ-dum, not WYZE-dum). No e in the spelling: wisdom, not \"wisedom\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "WISe + DOM (a state, as in freeDOM, kingDOM) = the state of being wise.",
+    "formation": "wise − e + -dom (state) → wisdom. The e is dropped and the vowel becomes short.",
+    "affixes": [
+     "-dom"
+    ],
+    "forms": []
+   },
+   {
+    "word": "wisely",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that shows good judgment.",
+    "bn": "বিচক্ষণতার সাথে, বুদ্ধিমানের মতো",
+    "ipa": "/ˈwaɪzli/",
+    "say": "WYZE-lee",
+    "ex": {
+     "everyday": "You only have one free day, so use it wisely.",
+     "professional": "We must spend the remaining budget wisely.",
+     "speaking": "I try to use my time wisely, so I plan my week every Sunday.",
+     "writing": "If natural resources are not used wisely, future generations will suffer."
+    },
+    "syn": [
+     "sensibly",
+     "carefully",
+     "prudently"
+    ],
+    "ant": [
+     "foolishly",
+     "unwisely"
+    ],
+    "col": [
+     "use wisely",
+     "spend wisely",
+     "choose wisely",
+     "invest wisely",
+     "act wisely"
+    ],
+    "grammar": "Adverb of manner. Usually after the verb and object: spend money wisely. At the start of a clause it comments on the choice: \"Wisely, she said nothing.\"",
+    "mistakes": "Keep the e: wisely, not \"wisly\". Do not say \"use wise your time\"; say \"use your time wisely\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "The three most common partners all concern limited things: spend, use, choose ... wisely.",
+    "formation": "wise (adjective) + -ly → wisely (adverb). The e stays.",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "unwise",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not sensible; likely to cause problems later.",
+    "bn": "অবিবেচনাপ্রসূত, অবিজ্ঞ",
+    "ipa": "/ˌʌnˈwaɪz/",
+    "say": "un-WYZE",
+    "ex": {
+     "everyday": "It is unwise to go swimming right after a heavy meal.",
+     "professional": "It would be unwise to depend on a single supplier.",
+     "speaking": "Looking back, it was unwise of me to choose a subject only because my friends chose it.",
+     "writing": "It would be unwise to ignore the long-term costs of cheap fossil fuels."
+    },
+    "syn": [
+     "foolish",
+     "ill-advised",
+     "imprudent"
+    ],
+    "ant": [
+     "wise",
+     "sensible"
+    ],
+    "col": [
+     "unwise decision",
+     "it would be unwise to",
+     "unwise investment",
+     "unwise choice",
+     "unwise of someone"
+    ],
+    "grammar": "Adjective. Used for actions and decisions, not usually as a label for a person. Patterns: It is / would be unwise TO do something; It was unwise OF you.",
+    "mistakes": "\"Unwise\" is a polite, formal way to criticize. Do not use it as an insult for a person (\"He is unwise\"); say the action was unwise: \"That was an unwise decision\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "\"It would be unwise to ...\" is the polite office way to say \"That is a bad idea\".",
+    "formation": "un- (not) + wise → unwise.",
+    "affixes": [
+     "un-"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

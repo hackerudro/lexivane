@@ -1,0 +1,993 @@
+[
+ {
+  "id": "epidemic",
+  "base": "epidemic",
+  "lists": [
+   "healthcare",
+   "science",
+   "ielts",
+   "oxford5000"
+  ],
+  "topics": [
+   "healthcare",
+   "science",
+   "research"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "An epidemic is a disease that spreads quickly to many people in one place or area. Epidemiology is the science that studies how diseases spread in a population and how they can be controlled. An epidemiologist is a scientist who does this work. Epidemiological is the adjective for the studies, data and methods of this science.",
+  "root": {
+   "form": "epi + demos",
+   "origin": "Greek",
+   "meaning": "upon + people: something that comes upon the people"
+  },
+  "usage": {
+   "basic": "The illness spread very fast and made a lot of people in the region sick.",
+   "improved": "The illness became an epidemic that affected people across the whole region.",
+   "target": "epidemic",
+   "why": "\"Epidemic\" says in one word that a disease is spreading fast and reaching many people in an area. It is the standard word in news reports and health writing.",
+   "avoid": "Do not use \"epidemic\" for a few cases of an illness. In formal writing, also avoid it for small problems: \"an epidemic of late homework\" is a joke, not a serious description."
+  },
+  "related": [
+   {
+    "word": "pandemic",
+    "note": "A sister word, not a member here. An epidemic affects one area or country; a pandemic spreads across many countries or the whole world."
+   },
+   {
+    "word": "outbreak",
+    "note": "The sudden start of a disease in a place. An outbreak is usually smaller than an epidemic, and it may grow into one."
+   },
+   {
+    "word": "contagious",
+    "note": "Describes a disease that passes easily from one person to another. Epidemics are often caused by contagious diseases."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "endemic",
+    "note": "Always present in a certain place or group of people. An endemic disease does not come and go quickly; an epidemic is a sudden rise."
+   }
+  ],
+  "members": [
+   {
+    "word": "epidemic",
+    "pos": "noun",
+    "role": "base",
+    "def": "A disease that spreads quickly and makes many people in one place or area ill at the same time. Also, a sudden, fast increase in something bad.",
+    "bn": "মহামারি; রোগের ব্যাপক প্রাদুর্ভাব",
+    "ipa": "/ˌɛpɪˈdɛmɪk/",
+    "say": "ep-ih-DEM-ik",
+    "ex": {
+     "everyday": "The school closed for a week during the flu epidemic.",
+     "professional": "The health department prepared extra hospital beds in case the epidemic reached the city.",
+     "speaking": "When I was a child there was a measles epidemic in our town, and I remember staying at home for weeks.",
+     "writing": "Governments can limit the damage of an epidemic by acting early and giving the public clear information."
+    },
+    "syn": [
+     "outbreak"
+    ],
+    "ant": [],
+    "col": [
+     "a flu epidemic",
+     "an epidemic breaks out",
+     "control an epidemic",
+     "the spread of an epidemic",
+     "reach epidemic proportions",
+     "an epidemic of crime"
+    ],
+    "grammar": "Countable noun: an epidemic, two epidemics. The disease often comes first (a cholera epidemic) or follows \"of\" (an epidemic of flu). The word is also used before a noun like an adjective, mostly in a few fixed phrases: \"reach epidemic proportions\", \"epidemic levels\".",
+    "mistakes": "Do not mix up epidemic and pandemic. An epidemic affects one area or country; a pandemic spreads across many countries. Remember \"an\": an epidemic, not \"a epidemic\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "epi (upon) + dem (people, as in democracy): an epidemic is a disease that falls upon the people.",
+    "formation": "From Greek epi (upon) + demos (people), through Latin and French. The same form is used as a noun and, before a noun, like an adjective (epidemic proportions).",
+    "affixes": [
+     "epi-",
+     "-ic"
+    ],
+    "forms": [
+     "epidemics"
+    ]
+   },
+   {
+    "word": "epidemiology",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The science that studies how often diseases happen in groups of people, how they spread and how they can be controlled.",
+    "bn": "রোগতত্ত্ব; মহামারিবিদ্যা",
+    "ipa": "/ˌɛpɪˌdiːmiˈɑːlədʒi/",
+    "say": "ep-ih-dee-mee-AH-luh-jee",
+    "ex": {
+     "everyday": "My cousin chose epidemiology because she wanted to understand why some villages get sick more often than others.",
+     "professional": "The public health team includes two doctors with training in epidemiology.",
+     "speaking": "If I studied medicine, I think I would enjoy epidemiology, because it looks at whole communities and not just one patient.",
+     "writing": "Epidemiology helps governments decide where vaccines and clean water are needed most."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "study epidemiology",
+     "the epidemiology of a disease",
+     "a professor of epidemiology",
+     "a department of epidemiology",
+     "infectious disease epidemiology"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"an\". Often followed by \"of\": the epidemiology of malaria (the facts about how it spreads and whom it affects).",
+    "mistakes": "Epidemiology is not only about epidemics. It also studies illnesses that do not pass from person to person, such as heart disease. Spelling: epidemi + ology, with \"io\" in the middle.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ology means \"the study of\" (biology, geology). Epidemiology began as the study of epidemics.",
+    "formation": "epidemi- (the stem of epidemic) + -ology (the study of) → epidemiology (noun).",
+    "affixes": [
+     "epi-",
+     "-ology"
+    ],
+    "forms": []
+   },
+   {
+    "word": "epidemiologist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A scientist who studies how diseases spread among groups of people and how to stop them.",
+    "bn": "রোগতত্ত্ববিদ; মহামারি বিশেষজ্ঞ",
+    "ipa": "/ˌɛpɪˌdiːmiˈɑːlədʒɪst/",
+    "say": "ep-ih-dee-mee-AH-luh-jist",
+    "ex": {
+     "everyday": "An epidemiologist came on the evening news to explain why washing hands still matters.",
+     "professional": "The ministry hired an epidemiologist to find the source of the food poisoning cases.",
+     "speaking": "I once heard an epidemiologist speak at my college, and she made numbers and maps sound really exciting.",
+     "writing": "Epidemiologists rely on accurate local records to see where a disease is spreading fastest."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a leading epidemiologist",
+     "a public health epidemiologist",
+     "an infectious disease epidemiologist",
+     "work as an epidemiologist",
+     "epidemiologists warn that"
+    ],
+    "grammar": "Countable noun for a person: an epidemiologist, epidemiologists. Often followed by a reporting verb in news writing: epidemiologists say, warn, estimate.",
+    "mistakes": "An epidemiologist is not usually the doctor who treats you. The job is to study patterns of disease in a whole population. Say \"an epidemiologist\", with \"an\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ist is the ending for a person (scientist, dentist). The epidemiologist is the disease detective who asks: who got sick, where, and why?",
+    "formation": "epidemiology (noun) - y + -ist → epidemiologist (noun, a person).",
+    "affixes": [
+     "epi-",
+     "-ist"
+    ],
+    "forms": [
+     "epidemiologists"
+    ]
+   },
+   {
+    "word": "epidemiological",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with the study of how diseases spread and whom they affect.",
+    "bn": "রোগতাত্ত্বিক; রোগতত্ত্ব-সংক্রান্ত",
+    "ipa": "/ˌɛpɪˌdiːmiəˈlɑːdʒɪkəl/",
+    "say": "ep-ih-dee-mee-uh-LAH-jih-kul",
+    "ex": {
+     "everyday": "The article was full of epidemiological terms, so I had to read it twice.",
+     "professional": "The clinic sends epidemiological data to the regional health office every month.",
+     "speaking": "I don't understand epidemiological models in detail, but I know they help planners guess how fast an illness might spread.",
+     "writing": "Epidemiological studies can show a link between a habit and a disease, but they cannot always prove the cause."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "an epidemiological study",
+     "epidemiological data",
+     "epidemiological evidence",
+     "epidemiological research",
+     "an epidemiological survey"
+    ],
+    "grammar": "Adjective, almost always before a noun: an epidemiological study. A shorter form, epidemiologic, is also used, mainly in American medical writing.",
+    "mistakes": "Do not use epidemiological to mean \"spreading like an epidemic\". For that meaning use the word epidemic itself: \"The problem has reached epidemic proportions\", not \"epidemiological proportions\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "Many science adjectives end in -logical: biological, geological, epidemiological. Take -logy and change it to -logical.",
+    "formation": "epidemiology (noun) - y + -ical → epidemiological (adjective).",
+    "affixes": [
+     "epi-",
+     "-ical"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "fatigue",
+  "base": "fatigue",
+  "lists": [
+   "healthcare",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "employment"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Fatigue is the noun: very great tiredness of the body or the mind. Fatigue is also a verb, mostly formal: to make someone very tired. Fatigued is the adjective for a person who feels this deep tiredness.",
+  "root": {
+   "form": "fatigare",
+   "origin": "Latin",
+   "meaning": "to tire, to wear out"
+  },
+  "usage": {
+   "basic": "After weeks of night shifts, the nurses were very, very tired and started to make mistakes.",
+   "improved": "After weeks of night shifts, the nurses were suffering from fatigue and started to make mistakes.",
+   "target": "fatigue",
+   "why": "\"Fatigue\" names a deep tiredness that builds up over time and does not go away after a short rest. It is the word used in health, safety and workplace writing.",
+   "avoid": "Do not use \"fatigue\" for ordinary tiredness in casual talk. \"I have fatigue, let's go home\" sounds like a medical report; say \"I'm tired\"."
+  },
+  "related": [
+   {
+    "word": "exhaustion",
+    "note": "The state of having no energy left at all. Exhaustion is stronger than fatigue: fatigue is deep tiredness, exhaustion is the end of your strength."
+   },
+   {
+    "word": "tiredness",
+    "note": "The everyday, neutral word. Tiredness can be light and normal; fatigue is heavier and lasts longer."
+   },
+   {
+    "word": "drowsiness",
+    "note": "The feeling of being sleepy and almost falling asleep. You can feel fatigue without being sleepy."
+   }
+  ],
+  "members": [
+   {
+    "word": "fatigue",
+    "pos": "noun",
+    "role": "base",
+    "def": "Very great tiredness of the body or the mind, usually after hard work, illness or too little sleep.",
+    "bn": "ক্লান্তি; অবসাদ; শ্রান্তি",
+    "ipa": "/fəˈtiːɡ/",
+    "say": "fuh-TEEG",
+    "ex": {
+     "everyday": "After the long bus journey, fatigue hit me as soon as I sat down.",
+     "professional": "Driver fatigue is one of the main risks that the transport company trains its staff to notice.",
+     "speaking": "During exam season I often suffer from mental fatigue, so I take short walks to clear my head.",
+     "writing": "Long working hours lead to fatigue, which in turn makes accidents at work more likely."
+    },
+    "syn": [
+     "tiredness",
+     "exhaustion",
+     "weariness"
+    ],
+    "ant": [
+     "energy"
+    ],
+    "col": [
+     "suffer from fatigue",
+     "mental fatigue",
+     "physical fatigue",
+     "chronic fatigue",
+     "driver fatigue",
+     "signs of fatigue"
+    ],
+    "grammar": "Uncountable noun in this meaning: no \"a\" and no plural (suffer from fatigue, not \"a fatigue\"). In engineering, \"metal fatigue\" is weakness in metal after long use. The plural \"fatigues\" has a different meaning: a soldier's working clothes.",
+    "mistakes": "Pronunciation: the letters -ue are silent and the g is hard. Say fuh-TEEG, two syllables, not \"fa-ti-gyoo\". Also do not write \"a fatigue\" for the feeling.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The ending -gue is just a hard g, as in league and vague. Fatigue is tiredness so deep that even its last two letters are too tired to speak.",
+    "formation": "From Latin fatigare (to tire), through French fatigue. The noun and the verb have the same form.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "fatigue",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make a person, or a part of the body, very tired. A formal word; in everyday English people say \"tire\" or \"wear out\".",
+    "bn": "ক্লান্ত করা; অবসন্ন করা",
+    "ipa": "/fəˈtiːɡ/",
+    "say": "fuh-TEEG",
+    "ex": {
+     "everyday": "The steep climb fatigued the older walkers long before they reached the top.",
+     "professional": "Staring at a screen for hours fatigues the eyes, so the office encourages regular breaks.",
+     "speaking": "Long video calls fatigue me much more than face-to-face meetings do.",
+     "writing": "Tasks that demand constant attention fatigue workers quickly and should be shared across a team."
+    },
+    "syn": [
+     "tire",
+     "wear out",
+     "exhaust"
+    ],
+    "ant": [
+     "refresh"
+    ],
+    "col": [
+     "fatigue the eyes",
+     "fatigue the muscles",
+     "fatigue the mind",
+     "fatigue easily",
+     "fatigue quickly"
+    ],
+    "grammar": "Regular verb, usually transitive: something fatigues a person or a part of the body. It is often passive (\"She was fatigued by the journey\"). In sports and medical writing it can also be used without an object: \"Untrained muscles fatigue quickly\". Drop the final e before -ing: fatiguing.",
+    "mistakes": "The verb is formal and much less common than the noun. In conversation, \"The trip fatigued me\" sounds stiff; \"The trip tired me out\" is more natural. Spelling of the -ing form: fatiguing, not \"fatigueing\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "One word, two jobs: fatigue (noun) is the deep tiredness; to fatigue (verb) is to give someone that tiredness.",
+    "formation": "fatigue (noun) → fatigue (verb): the same form, used as an action. No ending is added.",
+    "affixes": [],
+    "forms": [
+     "fatigues",
+     "fatigued",
+     "fatiguing"
+    ]
+   },
+   {
+    "word": "fatigued",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very tired in body or mind, usually after long effort or because of illness.",
+    "bn": "ক্লান্ত; অবসন্ন; পরিশ্রান্ত",
+    "ipa": "/fəˈtiːɡd/",
+    "say": "fuh-TEEGD",
+    "ex": {
+     "everyday": "By the end of the wedding week the whole family looked fatigued.",
+     "professional": "A fatigued pilot must report it and may not fly until properly rested.",
+     "speaking": "I feel fatigued if I sleep fewer than six hours for several nights in a row.",
+     "writing": "Fatigued employees work more slowly and are more likely to make serious errors."
+    },
+    "syn": [
+     "exhausted",
+     "weary",
+     "worn out"
+    ],
+    "ant": [
+     "rested",
+     "refreshed",
+     "energetic"
+    ],
+    "col": [
+     "feel fatigued",
+     "become fatigued",
+     "look fatigued",
+     "mentally fatigued",
+     "easily fatigued",
+     "fatigued muscles"
+    ],
+    "grammar": "Adjective, usually after feel, look, be or become: \"She felt fatigued\". It can also come before a noun: fatigued drivers. It is more formal than \"tired\" and suggests deep tiredness. Compare fatiguing, which describes the thing that causes the tiredness: a fatiguing journey.",
+    "mistakes": "Do not confuse fatigued (how the person feels) with fatiguing (what the work or journey is like). A tired person says \"I am fatigued\", not \"I am fatiguing\". In relaxed conversation, \"I'm really tired\" is more natural than either.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "tired → very tired → fatigued. Think of fatigued as the word a doctor or a safety report uses for \"very tired\".",
+    "formation": "fatigue (verb) + -d → fatigued (adjective). It is the past participle of the verb, used as an adjective.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "fracture",
+  "base": "fracture",
+  "lists": [
+   "healthcare",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "science"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A fracture is a break or crack, especially in a bone. To fracture is to break or crack something hard, or to be broken in this way; it is also used when a group splits. Fractured describes a bone that is broken, or a group that is divided.",
+  "root": {
+   "form": "frangere, fractura",
+   "origin": "Latin",
+   "meaning": "to break; a break"
+  },
+  "usage": {
+   "basic": "The X-ray showed that she had a small break in a bone in her wrist.",
+   "improved": "The X-ray showed a small fracture in her wrist.",
+   "target": "fracture",
+   "why": "\"Fracture\" is the exact medical word for a break or crack in a bone. It is shorter, and it is the word that doctors, reports and insurance forms use.",
+   "avoid": "Do not use \"fracture\" for ordinary objects that break in daily life. \"I fractured my phone screen\" sounds odd; say \"I cracked my phone screen\". Keep fracture for bones, rock, metal, and groups that split."
+  },
+  "related": [
+   {
+    "word": "break",
+    "note": "The everyday word. \"He broke his arm\" and \"He fractured his arm\" mean the same; fracture is more medical and more formal."
+   },
+   {
+    "word": "crack",
+    "note": "A thin line where something has broken but not come apart. A small fracture can be only a crack in the bone."
+   },
+   {
+    "word": "sprain",
+    "note": "An injury to a joint, such as the ankle, in which the bone is not broken. A doctor may take an X-ray to see whether it is a sprain or a fracture."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "fraction",
+    "note": "A small part of something, or a number such as 1/2. It comes from the same Latin word for \"break\", but it is not about injuries."
+   },
+   {
+    "word": "friction",
+    "note": "The force when two surfaces rub together, or disagreement between people. Only the sound is similar."
+   }
+  ],
+  "members": [
+   {
+    "word": "fracture",
+    "pos": "noun",
+    "role": "base",
+    "def": "A break or crack in a bone, or in another hard material such as rock or metal.",
+    "bn": "হাড় ভাঙা; অস্থিভঙ্গ; ফাটল",
+    "ipa": "/ˈfræktʃər/",
+    "say": "FRAK-chur",
+    "ex": {
+     "everyday": "My brother fell off his bike and has a fracture in his left arm.",
+     "professional": "The engineer found a small fracture in the pipe and ordered it to be replaced.",
+     "speaking": "I had a fracture in my ankle when I was twelve, and I couldn't play cricket for two months.",
+     "writing": "For an older person, a hip fracture can mean a long loss of independence."
+    },
+    "syn": [
+     "break",
+     "crack"
+    ],
+    "ant": [],
+    "col": [
+     "a hip fracture",
+     "a skull fracture",
+     "a stress fracture",
+     "a hairline fracture",
+     "suffer a fracture",
+     "a fracture of the wrist"
+    ],
+    "grammar": "Countable noun: a fracture, two fractures. Patterns: a fracture in / of a bone; a fracture to the skull. The place often comes first: a wrist fracture.",
+    "mistakes": "A fracture already means a break, so do not join the two words: say \"He has a fracture in his leg\" or \"He has a broken leg\", not \"a broken fracture\". Use the article: \"He has a fracture\", not \"He has fracture\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "FRACture and FRACtion both come from a Latin word for \"break\": a fraction is a number broken into parts; a fracture is a bone broken into parts.",
+    "formation": "From Latin fractura (a break), from frangere (to break). The noun and the verb have the same form.",
+    "affixes": [
+     "-ure"
+    ],
+    "forms": [
+     "fractures"
+    ]
+   },
+   {
+    "word": "fracture",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To break or crack something hard, especially a bone; to be broken in this way. Also, of a group: to split into parts that disagree.",
+    "bn": "(হাড়) ভাঙা; ফাটল ধরা; বিভক্ত হয়ে পড়া",
+    "ipa": "/ˈfræktʃər/",
+    "say": "FRAK-chur",
+    "ex": {
+     "everyday": "She fractured her wrist when she slipped on the wet stairs.",
+     "professional": "The alliance fractured after its members failed to agree on a budget.",
+     "speaking": "I fractured two fingers playing volleyball, so I had to write my exams with my left hand.",
+     "writing": "Bones fracture more easily in old age, which is why a simple fall can be so dangerous."
+    },
+    "syn": [
+     "break",
+     "crack",
+     "split"
+    ],
+    "ant": [
+     "heal",
+     "mend",
+     "unite"
+    ],
+    "col": [
+     "fracture a bone",
+     "fracture your skull",
+     "fracture a rib",
+     "fracture your wrist",
+     "fracture easily"
+    ],
+    "grammar": "Regular verb. With an object (\"He fractured his leg\") or without one (\"The bone fractured in two places\"). With parts of your own body use a possessive: \"I fractured my arm\". The meaning about groups is formal and common in news writing: \"The party fractured\".",
+    "mistakes": "Learners sometimes write \"He got fracture in his leg\". Say \"He fractured his leg\" or \"He has a fracture in his leg\". In everyday speech, \"He broke his leg\" is just as correct and more common.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "The ending -ture sounds like \"chur\", as in picture and nature: FRAK-chur. You can almost hear the crack in the first syllable.",
+    "formation": "fracture (noun) → fracture (verb): the same form, used as an action. No ending is added.",
+    "affixes": [],
+    "forms": [
+     "fractures",
+     "fractured",
+     "fracturing"
+    ]
+   },
+   {
+    "word": "fractured",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Broken or cracked (of a bone); or split into parts that do not work together (of a group or a society).",
+    "bn": "ভাঙা; ভগ্ন; বিভক্ত",
+    "ipa": "/ˈfræktʃərd/",
+    "say": "FRAK-churd",
+    "ex": {
+     "everyday": "He spent the holidays at home with a fractured collarbone.",
+     "professional": "The new director's first job was to bring a fractured team back together.",
+     "speaking": "I once played a whole match with a fractured toe because I thought it was only a bruise.",
+     "writing": "In a fractured society, groups stop listening to each other and trust in public institutions falls."
+    },
+    "syn": [
+     "broken",
+     "cracked",
+     "divided"
+    ],
+    "ant": [
+     "intact",
+     "whole",
+     "united"
+    ],
+    "col": [
+     "a fractured skull",
+     "a fractured rib",
+     "a fractured wrist",
+     "a fractured society",
+     "a fractured relationship",
+     "badly fractured"
+    ],
+    "grammar": "Adjective, usually before a noun: a fractured arm, a fractured party. For bones it is a more exact and more formal word than \"broken\". It does not normally take \"very\"; say badly fractured or deeply fractured.",
+    "mistakes": "Fractured is for bones and for groups of people, not for machines or everyday objects. Say \"a broken phone\" and \"a broken chair\", not \"a fractured phone\" or \"a fractured chair\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A fractured bone has a crack in it; a fractured family or party has a crack in it too. One picture, two uses.",
+    "formation": "fracture (verb) + -d → fractured (adjective). It is the past participle of the verb, used as an adjective.",
+    "affixes": [
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "inflame",
+  "base": "inflame",
+  "lists": [
+   "healthcare",
+   "science",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "science",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Inflame is the action: to make feelings or a situation more angry and violent, or to make a part of the body red, swollen and painful. Inflammation is the red, painful swelling itself. Inflamed describes the part of the body that has it. Inflammatory describes something connected with inflammation, or words that are likely to make people angry. Anti-inflammatory describes a medicine that reduces inflammation. Notice the spelling: inflame and inflamed have one m, but inflammation, inflammatory and anti-inflammatory have two.",
+  "root": {
+   "form": "in- + flamma",
+   "origin": "Latin",
+   "meaning": "into + flame: to set on fire"
+  },
+  "usage": {
+   "basic": "My knee was red, swollen and painful after the fall, so the doctor gave me tablets to make it better.",
+   "improved": "The doctor gave me tablets to reduce the inflammation in my knee after the fall.",
+   "target": "inflammation",
+   "why": "\"Inflammation\" names the whole condition in one word: redness, swelling, heat and pain together. It is the word that doctors and health articles use.",
+   "avoid": "Do not use \"inflame\" for lighting a real fire: \"He inflamed the wood\" is wrong; say \"He set fire to the wood\". And do not call a small disagreement \"inflammatory\"; the word is for speech that is likely to cause real anger."
+  },
+  "related": [
+   {
+    "word": "swelling",
+    "note": "A part of the body that has become bigger than normal. Swelling is one sign of inflammation; the others are redness, heat and pain."
+   },
+   {
+    "word": "infection",
+    "note": "An illness caused by germs that enter the body. An infection often causes inflammation, but inflammation can also happen without any germs, for example after an injury."
+   },
+   {
+    "word": "provoke",
+    "note": "To make someone angry on purpose, or to cause a reaction. It is close to the \"feelings\" meaning of inflame, but inflame suggests making existing anger worse."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "inflammable",
+    "note": "Able to catch fire easily. It comes from the same Latin word, but it has kept the meaning of real fire. The in- here does not mean \"not\": inflammable and flammable mean the same thing. It is not used about the body or about feelings."
+   },
+   {
+    "word": "inflate",
+    "note": "To fill something with air or gas so that it becomes bigger, or to make a number or price higher. It has nothing to do with flames or with swelling of the body."
+   }
+  ],
+  "members": [
+   {
+    "word": "inflame",
+    "pos": "verb",
+    "role": "base",
+    "def": "To make people's feelings, or a difficult situation, more angry or violent. In medicine: to make a part of the body red, swollen and painful.",
+    "bn": "উসকে দেওয়া; আরও উত্তপ্ত করা; প্রদাহ সৃষ্টি করা",
+    "ipa": "/ɪnˈfleɪm/",
+    "say": "in-FLAYM",
+    "ex": {
+     "everyday": "His rude reply only inflamed the argument between the two neighbors.",
+     "professional": "The manager chose her words carefully so as not to inflame the dispute with the union.",
+     "speaking": "I try not to answer angry messages at once, because a quick reply usually inflames the situation.",
+     "writing": "Careless reporting can inflame tensions between communities instead of informing the public."
+    },
+    "syn": [
+     "provoke",
+     "stir up",
+     "aggravate"
+    ],
+    "ant": [
+     "calm",
+     "soothe"
+    ],
+    "col": [
+     "inflame tensions",
+     "inflame the situation",
+     "inflame passions",
+     "inflame public opinion",
+     "inflame the debate"
+    ],
+    "grammar": "Regular transitive verb: something inflames a feeling, a situation or a group of people. The medical meaning is mostly seen in the passive or as the adjective inflamed (\"The joint is inflamed\").",
+    "mistakes": "Spelling: the verb has one m (inflame, inflamed), but the noun and the -ory adjective have two (inflammation, inflammatory). Also, inflame is not used for starting a real fire; say \"set fire to\" or \"light\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "You can see FLAME inside inFLAME. To inflame a situation is to put a flame to it: the anger burns hotter.",
+    "formation": "From Latin in- (into) + flamma (flame): to set on fire. In modern English the \"fire\" is usually a fire of feeling or of the body.",
+    "affixes": [
+     "in-"
+    ],
+    "forms": [
+     "inflames",
+     "inflamed",
+     "inflaming"
+    ]
+   },
+   {
+    "word": "inflammation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A condition in which a part of the body becomes red, swollen, hot and painful, usually because of an injury, an infection or an allergy.",
+    "bn": "প্রদাহ",
+    "ipa": "/ˌɪnfləˈmeɪʃən/",
+    "say": "in-fluh-MAY-shun",
+    "ex": {
+     "everyday": "Put some ice on your ankle; it will help with the inflammation.",
+     "professional": "The nurse checked the wound each morning for signs of inflammation.",
+     "speaking": "I get inflammation in my gums if I forget to clean my teeth properly for a few days.",
+     "writing": "Pain and inflammation after an injury are natural signs that the body has begun to repair itself."
+    },
+    "syn": [
+     "swelling",
+     "soreness"
+    ],
+    "ant": [],
+    "col": [
+     "reduce inflammation",
+     "cause inflammation",
+     "chronic inflammation",
+     "signs of inflammation",
+     "inflammation of the lungs",
+     "inflammation in the joints"
+    ],
+    "grammar": "Usually uncountable: \"The cream reduces inflammation\". Patterns: inflammation of + a part of the body (inflammation of the throat); inflammation in the knee. A countable use is also possible: an inflammation of the eye.",
+    "mistakes": "Spelling: inflammation has a double m and no e: not \"inflamation\" or \"inflamemation\". Do not confuse it with infection: an infection is caused by germs; inflammation is the body's reaction and can happen without germs.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Think of a small fire under the skin: the place is red and hot, like a flame. That is inflammation.",
+    "formation": "inflame (verb) - e + -ation → inflammation (noun). The m is doubled: inflame, but inflammation.",
+    "affixes": [
+     "in-",
+     "-ation"
+    ],
+    "forms": []
+   },
+   {
+    "word": "inflamed",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Red, swollen, hot and painful (of a part of the body).",
+    "bn": "প্রদাহযুক্ত; ফুলে লাল হয়ে ওঠা",
+    "ipa": "/ɪnˈfleɪmd/",
+    "say": "in-FLAYMD",
+    "ex": {
+     "everyday": "My throat is so inflamed that it hurts to swallow.",
+     "professional": "The dentist said the gum around the tooth was inflamed and needed treatment first.",
+     "speaking": "My eyes get inflamed when there is a lot of dust in the air, so I carry eye drops.",
+     "writing": "When the airways are inflamed, even light exercise can make breathing difficult."
+    },
+    "syn": [
+     "swollen",
+     "sore",
+     "red"
+    ],
+    "ant": [],
+    "col": [
+     "an inflamed throat",
+     "inflamed gums",
+     "inflamed joints",
+     "inflamed skin",
+     "become inflamed",
+     "red and inflamed"
+    ],
+    "grammar": "Adjective, before a noun (an inflamed knee) or after be, become or look (\"The cut became inflamed\"). It is used mainly about parts of the body. In formal writing it can also describe strong feelings: inflamed passions.",
+    "mistakes": "Do not use inflamed for a thing that is burning. A house on fire is \"burning\" or \"in flames\", not \"inflamed\". Spelling: one m, like the verb.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "An inflamed finger looks as if a small flame has touched it: red, hot and sore.",
+    "formation": "inflame (verb) + -d → inflamed (adjective). It is the past participle of the verb, used as an adjective.",
+    "affixes": [
+     "in-",
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "inflammatory",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Likely to make people very angry (of words or actions). In medicine: connected with inflammation of the body, or causing it.",
+    "bn": "উসকানিমূলক; প্রদাহজনিত",
+    "ipa": "/ɪnˈflæməˌtɔːri/",
+    "say": "in-FLAM-uh-tor-ee",
+    "ex": {
+     "everyday": "He posted an inflammatory comment online and then acted surprised when people got angry.",
+     "professional": "The spokesperson was told to avoid inflammatory language during the negotiations.",
+     "speaking": "I stopped following that page because its headlines were too inflammatory for me.",
+     "writing": "Inflammatory speeches during an election can deepen divisions that take years to heal."
+    },
+    "syn": [
+     "provocative"
+    ],
+    "ant": [
+     "calming",
+     "soothing"
+    ],
+    "col": [
+     "inflammatory remarks",
+     "inflammatory language",
+     "an inflammatory speech",
+     "an inflammatory disease",
+     "an inflammatory response",
+     "highly inflammatory"
+    ],
+    "grammar": "Adjective, usually before a noun. It has two uses: about speech and writing (inflammatory remarks, inflammatory language) and about the body (an inflammatory disease, the inflammatory response). The noun after it makes the meaning clear.",
+    "mistakes": "Inflammatory does not mean \"easy to burn\". For materials that catch fire easily, use flammable: \"a flammable liquid\", not \"an inflammatory liquid\". Stress the second syllable: in-FLAM-uh-tor-ee.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Inflammatory words are like matches thrown into a dry field: they start a fire of anger.",
+    "formation": "inflame (verb) → inflammat- (the stem seen in inflammation) + -ory → inflammatory (adjective). The m is doubled.",
+    "affixes": [
+     "in-",
+     "-ory"
+    ],
+    "forms": []
+   },
+   {
+    "word": "anti-inflammatory",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Able to reduce inflammation (redness, swelling and pain) in the body: said of a medicine, or of the effect of a food or treatment.",
+    "bn": "প্রদাহনাশক; প্রদাহরোধী",
+    "ipa": "/ˌænti ɪnˈflæməˌtɔːri/",
+    "say": "an-tee-in-FLAM-uh-tor-ee",
+    "ex": {
+     "everyday": "The pharmacist suggested an anti-inflammatory gel for my sore shoulder.",
+     "professional": "Patients should tell their doctor if they take anti-inflammatory tablets every day.",
+     "speaking": "When my back hurts I take an anti-inflammatory tablet, but only after a meal.",
+     "writing": "Anti-inflammatory drugs relieve pain quickly, but long-term use should be supervised by a doctor."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "anti-inflammatory drugs",
+     "anti-inflammatory medication",
+     "an anti-inflammatory cream",
+     "an anti-inflammatory effect",
+     "anti-inflammatory properties"
+    ],
+    "grammar": "Adjective, almost always before a noun: anti-inflammatory drugs. It is also used as a countable noun for the medicine itself: \"The doctor gave me an anti-inflammatory\". It is written with a hyphen. Many Americans say the first part as \"an-ty\".",
+    "mistakes": "An anti-inflammatory is not the same as an antibiotic. Antibiotics kill bacteria; anti-inflammatory medicines reduce swelling and pain. Keep the hyphen and the double m: anti-inflammatory.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "anti- means \"against\" (antivirus, anti-war). An anti-inflammatory medicine fights against inflammation.",
+    "formation": "anti- (against) + inflammatory (adjective) → anti-inflammatory (adjective).",
+    "affixes": [
+     "anti-",
+     "-ory"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "pharmacy",
+  "base": "pharmacy",
+  "lists": [
+   "healthcare",
+   "science",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "science"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A pharmacy is a shop, or a part of a hospital, where medicines are prepared and given out; it is also the study of preparing medicines. A pharmacist is the trained person who works there. Pharmaceutical describes anything connected with making and selling medicines. Pharmacology is the science of how medicines act on the body.",
+  "root": {
+   "form": "pharmakon",
+   "origin": "Greek",
+   "meaning": "a drug or medicine"
+  },
+  "usage": {
+   "basic": "The person in the medicine shop told me not to take the two medicines together.",
+   "improved": "The pharmacist warned me not to take the two medicines together.",
+   "target": "pharmacist",
+   "why": "\"Pharmacist\" is the exact name of the trained professional who prepares and gives out medicines. It shows that the advice came from a qualified person.",
+   "avoid": "Do not use \"pharmaceutical\" for the local shop: \"I bought it at the pharmaceutical\" is wrong; say \"at the pharmacy\". Pharmaceutical is for the industry and its products."
+  },
+  "related": [
+   {
+    "word": "drugstore",
+    "note": "The everyday American word for a shop that sells medicines and also many other things, such as soap and snacks."
+   },
+   {
+    "word": "chemist",
+    "note": "In British English, a pharmacist, and \"the chemist's\" is the shop. In all kinds of English a chemist is also a scientist who works in chemistry."
+   },
+   {
+    "word": "prescription",
+    "note": "The written order from a doctor that you take to the pharmacy to get your medicine."
+   }
+  ],
+  "members": [
+   {
+    "word": "pharmacy",
+    "pos": "noun",
+    "role": "base",
+    "def": "A shop, or a part of a hospital, where medicines are prepared and sold or given out. Also, the study of how to prepare medicines.",
+    "bn": "ওষুধের দোকান; ঔষধালয়; ফার্মেসি",
+    "ipa": "/ˈfɑːrməsi/",
+    "say": "FAR-muh-see",
+    "ex": {
+     "everyday": "Is there a pharmacy near here that stays open at night?",
+     "professional": "The hospital pharmacy checks every prescription before the medicine goes to the ward.",
+     "speaking": "There's a small pharmacy at the end of my street, and the owner knows every family in the area.",
+     "writing": "In rural areas, the local pharmacy is often the first place people go for medical advice."
+    },
+    "syn": [
+     "drugstore",
+     "chemist's"
+    ],
+    "ant": [],
+    "col": [
+     "a local pharmacy",
+     "a hospital pharmacy",
+     "an online pharmacy",
+     "a 24-hour pharmacy",
+     "study pharmacy",
+     "a pharmacy degree"
+    ],
+    "grammar": "Countable for the shop: a pharmacy, two pharmacies; \"at the pharmacy\". Uncountable for the subject: \"She studied pharmacy\". British speakers often say \"the chemist's\" for the shop; Americans also say \"drugstore\".",
+    "mistakes": "Do not confuse the place with the person: you go to the pharmacy and you ask the pharmacist. \"Medicine shop\" and \"medical store\" are heard in South Asia, but the usual international word is pharmacy.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "The ph sounds like f: FAR-muh-see. Picture the green cross sign outside a shop: that shop is the pharmacy.",
+    "formation": "From Greek pharmakon (a drug or medicine), through Latin and French. The ending -y makes the noun for the place and the subject.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "pharmacies"
+    ]
+   },
+   {
+    "word": "pharmacist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who is trained to prepare medicines, give them to people and explain how to take them safely.",
+    "bn": "ফার্মাসিস্ট; ঔষধবিদ",
+    "ipa": "/ˈfɑːrməsɪst/",
+    "say": "FAR-muh-sist",
+    "ex": {
+     "everyday": "Ask the pharmacist whether this cough syrup is safe for children.",
+     "professional": "The pharmacist noticed that the two medicines should not be taken together and phoned the doctor.",
+     "speaking": "My aunt is a pharmacist, and the whole family calls her before taking any new medicine.",
+     "writing": "Pharmacists can reduce pressure on hospitals by giving advice on minor illnesses in the community."
+    },
+    "syn": [
+     "chemist"
+    ],
+    "ant": [],
+    "col": [
+     "a qualified pharmacist",
+     "a hospital pharmacist",
+     "a community pharmacist",
+     "a registered pharmacist",
+     "ask your pharmacist"
+    ],
+    "grammar": "Countable noun for a person: a pharmacist, pharmacists. Common pattern: ask / consult / speak to a pharmacist. In British English the person is also called a chemist.",
+    "mistakes": "A pharmacist is not a doctor. The doctor decides what is wrong and writes the prescription; the pharmacist prepares the medicine and explains how to take it. The ending is -ist: not \"pharmacian\" or \"pharmacyst\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ist is a person (dentist, scientist). The pharmacist is the person in the pharmacy.",
+    "formation": "pharmacy (noun) - y + -ist → pharmacist (noun, a person).",
+    "affixes": [
+     "-ist"
+    ],
+    "forms": [
+     "pharmacists"
+    ]
+   },
+   {
+    "word": "pharmaceutical",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with making and selling medicines.",
+    "bn": "ঔষধ-সংক্রান্ত; ঔষধশিল্পের",
+    "ipa": "/ˌfɑːrməˈsuːtɪkəl/",
+    "say": "far-muh-SOO-tih-kul",
+    "ex": {
+     "everyday": "My neighbor works for a pharmaceutical company and visits clinics all week.",
+     "professional": "The pharmaceutical industry must test every new product carefully before it can be sold.",
+     "speaking": "I'd like to work in pharmaceutical research one day, because new medicines can change so many lives.",
+     "writing": "Pharmaceutical companies should be required to publish the results of all their trials, not only the successful ones."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a pharmaceutical company",
+     "the pharmaceutical industry",
+     "pharmaceutical products",
+     "pharmaceutical research",
+     "a pharmaceutical firm"
+    ],
+    "grammar": "Adjective, only before a noun: the pharmaceutical industry. It has no comparative. The plural noun pharmaceuticals means medicines as products: \"The country exports pharmaceuticals\".",
+    "mistakes": "Sound and spelling: the c is soft and the eu sounds like \"oo\": far-muh-SOO-tih-kul, not \"far-ma-KYOO-tical\". Do not write \"pharmacutical\"; remember the letters e-u after the c.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "People often shorten the medicine business to \"pharma\". If it is about that business, it is pharmaceutical.",
+    "formation": "pharmacy (noun) → pharmaceut- (a stem from Greek pharmakeutikos, about drugs) + -ical → pharmaceutical (adjective).",
+    "affixes": [
+     "-ical"
+    ],
+    "forms": []
+   },
+   {
+    "word": "pharmacology",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The science of medicines and drugs: how they act on the body and how the body deals with them.",
+    "bn": "ঔষধবিজ্ঞান; ফার্মাকোলজি",
+    "ipa": "/ˌfɑːrməˈkɑːlədʒi/",
+    "say": "far-muh-KAH-luh-jee",
+    "ex": {
+     "everyday": "My sister says pharmacology is the hardest subject in her nursing course.",
+     "professional": "Every new doctor needs a sound knowledge of pharmacology in order to prescribe safely.",
+     "speaking": "I find pharmacology fascinating, because a tiny amount of a chemical can change how the whole body works.",
+     "writing": "Advances in pharmacology have turned several once-deadly diseases into conditions that can be managed."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "study pharmacology",
+     "clinical pharmacology",
+     "a professor of pharmacology",
+     "a pharmacology textbook",
+     "the pharmacology of a drug"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". A person who works in this science is a pharmacologist; the adjective is pharmacological.",
+    "mistakes": "Pharmacology and pharmacy are different. Pharmacy is the work of preparing and giving out medicines; pharmacology is the science of how medicines act in the body. In pharmacology the c is hard: far-muh-KAH-luh-jee.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ology means \"the study of\" (biology, geology). Pharmacology is the study of what a drug does once it is inside you.",
+    "formation": "pharmaco- (the Greek stem of pharmacy, meaning drug) + -logy (the study of) → pharmacology (noun).",
+    "affixes": [
+     "-ology"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

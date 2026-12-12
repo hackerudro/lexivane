@@ -1,0 +1,95 @@
+{
+  "note": "These pathways are Lexivane's own planning guide. The descriptions are our own broad summaries in simple English; they are not the official IELTS band descriptors. The entry counts are internal curriculum planning targets, not IELTS requirements. Learning vocabulary helps, but vocabulary alone cannot guarantee any IELTS score.",
+  "bands": [
+    {
+      "id": "5.0", "slug": "band-5", "target": 1600,
+      "represents": "You can manage simple, familiar situations in English. You understand the general meaning in everyday topics, but you make many mistakes and often cannot find the word you need.",
+      "skills": ["Know the most common everyday words without stopping to think", "Build simple, correct sentences", "Recognise the basic forms of a word family, such as decide and decision"],
+      "vocabulary": ["Everyday words", "Common verbs and simple adjectives", "Words for familiar topics such as family, work, food and travel", "Basic word families"],
+      "intensity": "Light and steady: 15 to 30 minutes a day is enough to make progress.",
+      "activities": ["Meaning recognition", "Listening and spelling", "Sentence completion", "Flashcards", "Short guided lessons"],
+      "focus": ["Everyday words", "Basic sentence construction", "Common verbs", "Simple adjectives", "Familiar topics", "Basic word families", "Pronunciation", "Meaning recognition"],
+      "engine": { "start": "A2", "ceiling": "B1", "lists": ["essential", "everyday"], "production": 0.25, "modes": ["meaning", "listening", "spelling", "fill", "completion"], "reading": ["B1"], "example": "everyday", "newShare": 0.5 }
+    },
+    {
+      "id": "5.5", "slug": "band-5-5", "target": 2000,
+      "represents": "You communicate in everyday situations and can usually make yourself understood. You begin to say the same idea in a second way, though your word choice is still limited.",
+      "skills": ["Use common synonyms instead of repeating one word", "Say a simple idea in another way", "Change a word into its common forms: verb, noun, adjective"],
+      "vocabulary": ["Everyday communication", "Common synonyms", "Practical collocations", "The most frequent word-family changes"],
+      "intensity": "Steady: about 30 minutes a day.",
+      "activities": ["Sentence completion", "Family completion", "Synonym comparison", "Rebuilding sentences", "Listening and spelling"],
+      "focus": ["Everyday communication", "Common synonyms", "Basic paraphrasing", "Sentence formation", "Practical collocations", "Frequently used word-family transformations"],
+      "engine": { "start": "A2", "ceiling": "B1", "lists": ["essential", "everyday", "oxford3000"], "production": 0.3, "modes": ["meaning", "fill", "completion", "synonym", "order", "spelling"], "reading": ["B1"], "example": "everyday", "newShare": 0.5 }
+    },
+    {
+      "id": "6.0", "slug": "band-6", "target": 2800,
+      "represents": "You use English well enough for most situations, with some mistakes and some wrong word choices. You can follow and take part in discussions about familiar topics.",
+      "skills": ["Choose the word that fits the context, not only the meaning", "Use topic vocabulary for common exam themes", "Avoid the most common grammar mistakes with new words"],
+      "vocabulary": ["Intermediate vocabulary", "Common academic expressions", "Topic words for education, health, work, technology and the environment"],
+      "intensity": "Regular: 30 to 45 minutes a day.",
+      "activities": ["Sentence completion", "Word transformation", "Right word, right sentence", "Commonly confused words", "Reading passages at intermediate level"],
+      "focus": ["Intermediate vocabulary", "Common academic expressions", "Contextual word usage", "Topic-specific vocabulary", "Improved sentence variety", "Common grammatical mistakes"],
+      "engine": { "start": "B1", "ceiling": "B2", "lists": ["oxford3000", "ielts"], "production": 0.4, "modes": ["fill", "transform", "context", "confused", "grammar", "collocation"], "reading": ["B1", "B2"], "example": "professional", "newShare": 0.5 }
+    },
+    {
+      "id": "6.5", "slug": "band-6-5", "target": 3600,
+      "represents": "You handle most situations well and can discuss topics in some detail. Your vocabulary is wide enough for most tasks, but it is not always precise or natural.",
+      "skills": ["Use academic words correctly in writing", "Use natural collocations such as make progress and raise awareness", "Paraphrase a sentence by changing the word form"],
+      "vocabulary": ["Academic vocabulary", "Natural collocations", "Writing vocabulary for giving opinions, reasons and examples", "Topic-based vocabulary"],
+      "intensity": "Committed: about 45 minutes a day.",
+      "activities": ["Word transformation", "Word partnerships", "Synonym comparison", "Sentence improvement", "Reading passages with questions", "Topic writing tasks"],
+      "focus": ["Academic vocabulary", "Natural collocations", "Paraphrasing", "Word transformation", "Topic-based discussion", "Reading comprehension", "Writing vocabulary"],
+      "engine": { "start": "B1", "ceiling": "B2", "lists": ["ielts", "awl"], "production": 0.45, "modes": ["transform", "collocation", "synonym", "improve", "context", "fill"], "reading": ["B2"], "example": "writing", "newShare": 0.45 }
+    },
+    {
+      "id": "7.0", "slug": "band-7", "target": 4400,
+      "represents": "You use English well in most situations, including detailed arguments, with only occasional mistakes. You can choose words with some flexibility and precision.",
+      "skills": ["Choose the precise word, not just an acceptable one", "Tell close synonyms apart, such as affect and influence", "Use less common words naturally and correctly"],
+      "vocabulary": ["Advanced general English", "Academic word families", "Natural professional expressions", "Less common but useful words"],
+      "intensity": "Committed: 45 to 60 minutes a day.",
+      "activities": ["Word transformation", "Synonym comparison", "Sentence improvement", "Typing the word from its meaning", "Upper-level reading passages", "Speaking and writing tasks by topic"],
+      "focus": ["Advanced general English", "Academic word families", "Precise word choice", "Natural professional expressions", "Synonym differentiation", "Less common but useful vocabulary", "Complex contextual exercises"],
+      "engine": { "start": "B2", "ceiling": "C1", "lists": ["awl", "ielts", "oxford5000"], "production": 0.5, "modes": ["transform", "synonym", "improve", "reverse", "collocation", "context", "confused"], "reading": ["B2", "C1"], "example": "writing", "newShare": 0.45 }
+    },
+    {
+      "id": "7.5", "slug": "band-7-5", "target": 5200,
+      "represents": "You use English confidently and flexibly. You develop arguments clearly, and mistakes are rare and small.",
+      "skills": ["Paraphrase freely without losing meaning", "Match your words to the situation: formal, neutral or informal", "Use academic collocations without sounding forced"],
+      "vocabulary": ["Sophisticated but natural English", "Academic collocations", "Words that show register", "Language for building an argument"],
+      "intensity": "Intensive: about 60 minutes a day.",
+      "activities": ["Sentence improvement", "Typing the word from its meaning", "Word transformation", "Word partnerships", "Advanced reading passages", "Speaking practice and writing tasks"],
+      "focus": ["Sophisticated but natural English", "Advanced paraphrasing", "Academic collocations", "Register awareness", "Flexible vocabulary usage", "Argument development", "Complex word transformations", "Speaking fluency"],
+      "engine": { "start": "B2", "ceiling": "C1", "lists": ["awl", "oxford5000", "ielts"], "production": 0.55, "modes": ["improve", "reverse", "transform", "collocation", "synonym", "order", "confused"], "reading": ["B2", "C1"], "example": "writing", "newShare": 0.4 }
+    },
+    {
+      "id": "8.0", "slug": "band-8", "target": 6000,
+      "represents": "You have a very good command of English. You handle complex, detailed argument well and misunderstand only in unfamiliar situations.",
+      "skills": ["Express fine differences in meaning", "Understand hard texts without a dictionary", "Use idiomatic language only where it is natural"],
+      "vocabulary": ["Nuanced vocabulary", "Sophisticated academic expressions", "Related words with small differences in meaning", "Natural idiomatic language"],
+      "intensity": "Intensive: 60 to 90 minutes a day.",
+      "activities": ["Synonym comparison", "Sentence improvement", "Typing the word from its meaning", "Advanced reading passages", "Writing tasks", "Speaking practice"],
+      "focus": ["Nuanced vocabulary", "Precision", "Complex reading material", "Sophisticated academic expressions", "Subtle distinctions between related words", "Natural idiomatic language", "Advanced contextual understanding"],
+      "engine": { "start": "B2", "ceiling": "C2", "lists": ["awl", "oxford5000", "science"], "production": 0.6, "modes": ["synonym", "improve", "reverse", "transform", "confused", "context", "collocation"], "reading": ["C1"], "example": "writing", "newShare": 0.4 }
+    },
+    {
+      "id": "8.5", "slug": "band-8-5", "target": 7200,
+      "represents": "You use English with very few mistakes and adjust your style easily. Only rare or highly specialised language causes difficulty.",
+      "skills": ["Tell near-synonyms apart and choose between them quickly", "Move between formal and informal styles", "Use specialised vocabulary accurately"],
+      "vocabulary": ["High-level academic language", "Near-synonyms", "Specialised vocabulary", "Formal and informal alternatives for the same idea"],
+      "intensity": "Intensive: about 90 minutes a day.",
+      "activities": ["Synonym comparison", "Sentence improvement", "Typing the word from its meaning", "Commonly confused words", "The hardest reading passages", "Free writing with model answers"],
+      "focus": ["High-level academic language", "Near-synonym distinctions", "Stylistic flexibility", "Specialized vocabulary", "Formal and informal register switching", "Complex argumentation", "Advanced comprehension"],
+      "engine": { "start": "C1", "ceiling": "C2", "lists": ["awl", "oxford5000", "science", "leadership"], "production": 0.65, "modes": ["synonym", "improve", "reverse", "confused", "transform", "collocation"], "reading": ["C1"], "example": "writing", "newShare": 0.35 }
+    },
+    {
+      "id": "9.0", "slug": "band-9", "target": 8000,
+      "represents": "You use English fully, accurately and naturally, with complete understanding. Your word choice is precise even on unfamiliar subjects.",
+      "skills": ["Produce the right word from memory in any context", "Handle unfamiliar topics without losing precision", "Use advanced word formation with confidence"],
+      "vocabulary": ["The complete library, including the least common entries", "Advanced morphology", "Nuanced collocations", "Academic and professional language"],
+      "intensity": "Very intensive: 90 to 120 minutes a day over a long period.",
+      "activities": ["Typing the word from its meaning", "Sentence improvement", "Synonym comparison", "Word transformation", "The hardest reading passages", "Free writing and speaking practice"],
+      "focus": ["Comprehensive vocabulary development", "Natural and precise expression", "Sophisticated linguistic flexibility", "Unfamiliar contexts", "Advanced morphology", "Nuanced collocations", "Independent vocabulary production", "Academic and professional mastery"],
+      "engine": { "start": "C1", "ceiling": "C2", "lists": ["awl", "oxford5000", "science", "leadership", "business"], "production": 0.7, "modes": ["reverse", "improve", "synonym", "transform", "confused", "collocation"], "reading": ["C1"], "example": "writing", "newShare": 0.35 }
+    }
+  ]
+}

@@ -1,0 +1,1040 @@
+[
+ {
+  "id": "mortal",
+  "base": "mortal",
+  "lists": [
+   "ielts",
+   "healthcare"
+  ],
+  "topics": [
+   "philosophy",
+   "literature",
+   "healthcare"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Mortal is the adjective: not able to live forever; certain to die one day. Mortality is the noun: the number of deaths in a group, and also the fact that we must die. Immortal is the opposite adjective: living or remembered forever. Immortality is the state of living or being remembered forever.",
+  "root": {
+   "form": "mors, mort-",
+   "origin": "Latin",
+   "meaning": "death"
+  },
+  "usage": {
+   "basic": "The number of babies who die has fallen since the new clinic opened.",
+   "improved": "Infant mortality has fallen since the new clinic opened.",
+   "target": "mortality",
+   "why": "\"Mortality\" is the usual formal noun for the number of deaths in a group. \"Infant mortality\" is the fixed phrase in writing about health.",
+   "avoid": "Do not use \"mortal\" to mean \"deadly\" in ordinary sentences about accidents and illness. \"A mortal accident\" is wrong; say \"a fatal accident\". In this meaning \"mortal\" lives on only in a few fixed, rather literary phrases such as \"mortal danger\" and \"a mortal wound\"."
+  },
+  "related": [
+   {
+    "word": "fatal",
+    "note": "Causing death: a fatal accident, a fatal disease. This is the everyday word when something kills."
+   },
+   {
+    "word": "deadly",
+    "note": "Able to kill: a deadly poison, a deadly snake."
+   },
+   {
+    "word": "eternal",
+    "note": "Lasting forever. Immortal is used for living beings and fame; eternal is used for time, love and truth."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "moral",
+    "note": "Connected with right and wrong: a moral question. There is no t. Mortal, with a t, is about death."
+   },
+   {
+    "word": "morality",
+    "note": "Ideas about right and wrong behavior. Mortality, with a t, is about death and the number of deaths."
+   }
+  ],
+  "members": [
+   {
+    "word": "mortal",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Not able to live forever; certain to die one day.",
+    "bn": "মরণশীল; নশ্বর",
+    "ipa": "/ˈmɔːrtəl/",
+    "say": "MOR-tul",
+    "ex": {
+     "everyday": "The funeral reminded all of us that we are mortal.",
+     "professional": "Good doctors remember that they are mortal too, and they speak to dying patients with kindness.",
+     "speaking": "When my grandfather fell ill, I understood for the first time that my parents are mortal as well.",
+     "writing": "Because human beings are mortal, the question of how to use limited time is central to philosophy."
+    },
+    "syn": [],
+    "ant": [
+     "immortal"
+    ],
+    "col": [
+     "mortal beings",
+     "mortal life",
+     "mortal danger",
+     "a mortal enemy",
+     "a mortal wound"
+    ],
+    "grammar": "Adjective. In the main meaning it comes after be (We are all mortal) or before a noun (mortal beings). In the meaning \"deadly\" it comes only before a noun, in fixed phrases: mortal danger, a mortal enemy. Mortal is also a noun, often humorous: \"ordinary mortals like us\" means ordinary people.",
+    "mistakes": "Do not confuse mortal with moral. Moral (no t) is about right and wrong: \"a moral question\". Mortal is about death: \"All humans are mortal.\"",
+    "cefr": "C1",
+    "senses": [
+     {
+      "id": "mortal|adjective#2",
+      "def": "Very serious and likely to cause death (only in a few fixed phrases).",
+      "bn": "প্রাণঘাতী; মারাত্মক",
+      "ex": "The climbers knew that they were in mortal danger."
+     }
+    ],
+    "freq": "medium",
+    "memory": "Mort- is the Latin root for death. Mortal beings die; immortal beings (im- = not) never do.",
+    "formation": "Base word, from Latin mortalis, from mors, mort- (death).",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "mortality",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The number of deaths in a particular group or period.",
+    "bn": "মৃত্যুহার; মৃত্যুর সংখ্যা",
+    "ipa": "/mɔːrˈtæləti/",
+    "say": "mor-TAL-uh-tee",
+    "ex": {
+     "everyday": "The news report compared mortality in the city with mortality in the villages around it.",
+     "professional": "The hospital reviews its mortality figures every month to find problems early.",
+     "speaking": "I think clean water is the simplest way to reduce child mortality in poor areas.",
+     "writing": "Low infant mortality is generally regarded as a sign of an effective health system."
+    },
+    "syn": [
+     "death rate"
+    ],
+    "ant": [
+     "survival"
+    ],
+    "col": [
+     "infant mortality",
+     "mortality rate",
+     "child mortality",
+     "reduce mortality",
+     "high mortality",
+     "maternal mortality"
+    ],
+    "grammar": "Uncountable noun. Often before another noun: mortality rate, mortality figures. Patterns: mortality from + cause (mortality from heart disease); mortality among + group. In the second meaning it follows a possessive: his own mortality.",
+    "mistakes": "Do not confuse mortality with morality. Morality is about right and wrong; mortality is about death. Write \"the mortality rate\", not \"the morality rate\". Also, it does not mean one death: say \"There was one death\", not \"one mortality\".",
+    "cefr": "C1",
+    "senses": [
+     {
+      "id": "mortality|noun#2",
+      "def": "The fact that every living person must die one day.",
+      "bn": "মরণশীলতা; নশ্বরতা",
+      "ex": "After the accident he began to think about his own mortality."
+     }
+    ],
+    "freq": "medium",
+    "memory": "mortal + ity. Health reports count mortality (deaths) in one column and survival in the other.",
+    "formation": "mortal (adjective) + -ity → mortality (noun). The stress moves to -TAL-.",
+    "affixes": [
+     "-al",
+     "-ity"
+    ],
+    "forms": []
+   },
+   {
+    "word": "immortal",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Living forever; or so famous that it will always be remembered.",
+    "bn": "অমর; অবিনশ্বর",
+    "ipa": "/ɪˈmɔːrtəl/",
+    "say": "ih-MOR-tul",
+    "ex": {
+     "everyday": "Teenagers on motorbikes often behave as if they were immortal.",
+     "professional": "No brand is immortal; even the most loved product needs fresh ideas.",
+     "speaking": "When I was a child, I thought my grandparents were immortal and would always be there.",
+     "writing": "In many ancient stories the gods are immortal, while humans must accept that their time is short."
+    },
+    "syn": [
+     "undying",
+     "everlasting",
+     "eternal"
+    ],
+    "ant": [
+     "mortal"
+    ],
+    "col": [
+     "an immortal soul",
+     "the immortal gods",
+     "immortal words",
+     "immortal fame",
+     "become immortal"
+    ],
+    "grammar": "Adjective, before a noun (immortal words) or after be (Nobody is immortal). \"In the immortal words of...\" introduces a famous sentence that people still repeat. It is not normally used with \"very\".",
+    "mistakes": "Spelling: double m, because the prefix in- changes to im- before m. Do not write \"imortal\" or \"unmortal\". And do not confuse it with immoral, which means doing wrong.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "im- = not, mortal = dying: not dying. A great song can make its singer immortal, because people keep playing it.",
+    "formation": "im- (the form of in-, \"not\", used before m) + mortal (adjective) → immortal (adjective).",
+    "affixes": [
+     "im-",
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "immortality",
+    "pos": "noun",
+    "role": "negative",
+    "def": "The state of living forever or of being remembered forever.",
+    "bn": "অমরত্ব; অমরতা",
+    "ipa": "/ˌɪmɔːrˈtæləti/",
+    "say": "im-or-TAL-uh-tee",
+    "ex": {
+     "everyday": "The old king in the story searches the whole world for the secret of immortality.",
+     "professional": "The architect joked that designing the city library was her one chance of immortality.",
+     "speaking": "I don't want immortality, to be honest; I just want a long and healthy life.",
+     "writing": "Writers and artists have often sought a kind of immortality through work that outlives them."
+    },
+    "syn": [
+     "eternal life",
+     "lasting fame"
+    ],
+    "ant": [
+     "mortality"
+    ],
+    "col": [
+     "achieve immortality",
+     "the secret of immortality",
+     "a kind of immortality",
+     "the immortality of the soul",
+     "seek immortality"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"an\". Pattern: the immortality of + noun (the immortality of the soul).",
+    "mistakes": "Do not confuse immortality with immorality. Immorality (no t) is bad behavior; immortality is life or fame without end. Write \"The poet achieved immortality\", not \"achieved immorality\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "immortal + ity. Statues, books and songs are people's attempts at immortality.",
+    "formation": "immortal (adjective) + -ity → immortality (noun). The stress moves to -TAL-.",
+    "affixes": [
+     "im-",
+     "-al",
+     "-ity"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "absurd",
+  "base": "absurd",
+  "lists": [
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "philosophy",
+   "literature"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Absurd is the adjective: completely unreasonable or silly, so that it cannot be taken seriously. Absurdity is the noun: the quality of being absurd, or an absurd thing. Absurdly is the adverb: in an absurd way, or to a degree that is hard to believe.",
+  "root": {
+   "form": "absurdus",
+   "origin": "Latin",
+   "meaning": "out of tune; making no sense"
+  },
+  "usage": {
+   "basic": "It is very silly and makes no sense to expect a child to study for twelve hours a day.",
+   "improved": "It is absurd to expect a child to study for twelve hours a day.",
+   "target": "absurd",
+   "why": "\"Absurd\" is stronger and more exact than \"very silly\". It says that the idea goes so far against reason that nobody should take it seriously.",
+   "avoid": "Do not use \"absurd\" for something that is only unusual, surprising or slightly wrong. If a colleague's estimate is a little high, \"That is absurd\" is rude and too strong; say \"That seems a little high\". Keep the word for ideas that truly go against common sense."
+  },
+  "related": [
+   {
+    "word": "ridiculous",
+    "note": "Very close in meaning and a little more informal. It stresses that something deserves to be laughed at."
+   },
+   {
+    "word": "illogical",
+    "note": "Not following the rules of reason. It is a cool, neutral word with no laughter in it."
+   },
+   {
+    "word": "nonsense",
+    "note": "A noun: words or ideas that have no meaning or are not true."
+   },
+   {
+    "word": "irrational",
+    "note": "Not based on clear thinking. It is often used for fears and feelings: an irrational fear of the dark."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "absorbed",
+    "note": "Very interested in something, or taken in like water into a cloth. The first letters are the same, but the meaning is completely different."
+   }
+  ],
+  "members": [
+   {
+    "word": "absurd",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Completely unreasonable or silly, so that it is impossible to take seriously.",
+    "bn": "অযৌক্তিক; উদ্ভট; হাস্যকর",
+    "ipa": "/əbˈsɜːrd/",
+    "say": "ub-SURD",
+    "ex": {
+     "everyday": "It's absurd to pay that much for a cup of tea.",
+     "professional": "The deadline is absurd; nobody can test the whole system in two days.",
+     "speaking": "I find it absurd that some people queue all night just to buy a new phone.",
+     "writing": "It would be absurd to blame teachers alone for problems that begin outside the classroom."
+    },
+    "syn": [
+     "ridiculous",
+     "senseless",
+     "unreasonable"
+    ],
+    "ant": [
+     "sensible",
+     "reasonable",
+     "logical"
+    ],
+    "col": [
+     "an absurd idea",
+     "an absurd situation",
+     "completely absurd",
+     "clearly absurd",
+     "sound absurd",
+     "absurd to suggest"
+    ],
+    "grammar": "Adjective, before a noun (an absurd idea) or after be, seem, sound and look. Common patterns: it is absurd to + verb; it is absurd that + clause. Because it is already a strong word, it is more often used with completely, utterly or quite than with \"very\". \"The absurd\" (with the) is a noun in philosophy and theater for the idea that life has no clear meaning.",
+    "mistakes": "The stress is on the second syllable: ub-SURD, not AB-surd. Also, absurd is not a countable noun: say \"That is absurd\" or \"That is an absurdity\", not \"That is an absurd\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Absurd comes from a Latin word meaning \"out of tune\". An absurd idea is out of tune with reason, like a singer who hits every wrong note.",
+    "formation": "Base word, from Latin absurdus (out of tune, senseless).",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "absurdity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being completely unreasonable or silly; also, a thing that is like this.",
+    "bn": "অযৌক্তিকতা; উদ্ভটতা",
+    "ipa": "/əbˈsɜːrdəti/",
+    "say": "ub-SUR-duh-tee",
+    "ex": {
+     "everyday": "We both laughed at the absurdity of arguing about who loved the dog more.",
+     "professional": "The audit exposed several absurdities, including a form that had to be approved by the person who wrote it.",
+     "speaking": "I love comedy shows that point out the absurdity of everyday office life.",
+     "writing": "The absurdity of the rule becomes clear when it is applied to a real case."
+    },
+    "syn": [
+     "nonsense",
+     "foolishness"
+    ],
+    "ant": [
+     "sense",
+     "reason",
+     "logic"
+    ],
+    "col": [
+     "the absurdity of",
+     "the sheer absurdity",
+     "see the absurdity",
+     "the height of absurdity",
+     "an obvious absurdity",
+     "laugh at the absurdity"
+    ],
+    "grammar": "Uncountable for the quality (the absurdity of the situation), countable for a particular absurd thing or statement (the absurdities of the old system). Common pattern: the absurdity of + noun or -ing.",
+    "mistakes": "The usual noun is absurdity; \"absurdness\" exists but is rare, so prefer absurdity. Use of after it: \"the absurdity of the plan\", not \"the absurdity about the plan\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "absurd + ity, like stupid → stupidity. When a situation is so silly that you have to laugh, you are laughing at its absurdity.",
+    "formation": "absurd (adjective) + -ity → absurdity (noun).",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": [
+     "absurdities"
+    ]
+   },
+   {
+    "word": "absurdly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a completely unreasonable or silly way; or to a degree that is hard to believe.",
+    "bn": "অযৌক্তিকভাবে; হাস্যকরভাবে; অবিশ্বাস্য রকম",
+    "ipa": "/əbˈsɜːrdli/",
+    "say": "ub-SURD-lee",
+    "ex": {
+     "everyday": "The shoes were absurdly expensive, so I put them back on the shelf.",
+     "professional": "The first schedule was absurdly optimistic and had to be rewritten within a week.",
+     "speaking": "The test turned out to be absurdly easy, and I finished it in half the time.",
+     "writing": "Rents in some city centers have become absurdly high in relation to local wages."
+    },
+    "syn": [
+     "ridiculously",
+     "unreasonably"
+    ],
+    "ant": [
+     "reasonably",
+     "sensibly"
+    ],
+    "col": [
+     "absurdly expensive",
+     "absurdly easy",
+     "absurdly high",
+     "absurdly low",
+     "absurdly simple",
+     "absurdly optimistic"
+    ],
+    "grammar": "Adverb, used mostly before an adjective to mean \"to a degree that is hard to believe\": absurdly expensive, absurdly easy. It can also describe a verb: He behaved absurdly.",
+    "mistakes": "Absurdly is stronger than very and shows the writer's opinion. In a neutral report write \"The price was very high\"; \"absurdly high\" adds your judgment that the price makes no sense.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "When a price makes you laugh instead of cry, it is absurdly high.",
+    "formation": "absurd (adjective) + -ly → absurdly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "profound",
+  "base": "profound",
+  "lists": [
+   "oxford5000",
+   "ielts"
+  ],
+  "topics": [
+   "philosophy",
+   "literature",
+   "education"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Profound is the adjective: very great and deeply felt, or showing deep thought and understanding. Profoundly is the adverb: very deeply, to a very great degree. Profundity is the formal noun for depth of thought or feeling.",
+  "root": {
+   "form": "profundus",
+   "origin": "Latin",
+   "meaning": "deep"
+  },
+  "usage": {
+   "basic": "Moving to another country had a very big and deep effect on how she saw her own culture.",
+   "improved": "Moving to another country had a profound effect on how she saw her own culture.",
+   "target": "profound",
+   "why": "\"Profound\" says that the effect was both very great and deep inside the person, not only on the surface. \"A profound effect\" is a strong, natural phrase in academic writing.",
+   "avoid": "Do not use \"profound\" for physical depth or for small matters. \"A profound river\" is wrong; say \"a deep river\". \"The delay had a profound effect on my lunch\" is too grand for something that only changed your plans for an hour."
+  },
+  "related": [
+   {
+    "word": "deep",
+    "note": "The ordinary word, for water and holes as well as for feelings and ideas. Profound is only for feelings, ideas, effects and changes."
+   },
+   {
+    "word": "significant",
+    "note": "Large or important enough to matter. It is weaker and cooler than profound."
+   },
+   {
+    "word": "thoughtful",
+    "note": "Showing careful thought: a thoughtful answer. A profound answer goes further and reaches a deep truth."
+   },
+   {
+    "word": "insight",
+    "note": "A clear, deep understanding of something. A profound remark gives the listener a new insight."
+   }
+  ],
+  "members": [
+   {
+    "word": "profound",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Very great and deeply felt (used for effects, changes and feelings).",
+    "bn": "গভীর; সুগভীর; প্রগাঢ়",
+    "ipa": "/prəˈfaʊnd/",
+    "say": "pruh-FOWND",
+    "ex": {
+     "everyday": "Losing his job had a profound effect on the whole family.",
+     "professional": "The new software has brought a profound change in the way our team shares information.",
+     "speaking": "My first teacher had a profound influence on me, and she is the reason I love reading.",
+     "writing": "The spread of the internet has had a profound impact on how people find and judge information."
+    },
+    "syn": [
+     "deep",
+     "great",
+     "far-reaching"
+    ],
+    "ant": [
+     "slight",
+     "superficial",
+     "shallow"
+    ],
+    "col": [
+     "a profound effect",
+     "a profound impact",
+     "a profound change",
+     "a profound influence",
+     "a profound sense of",
+     "profound respect"
+    ],
+    "grammar": "Adjective, usually before a noun: a profound effect, a profound change. Common pattern: have a profound effect / impact / influence on + noun. It is used for effects, feelings, ideas and questions, not for physical depth.",
+    "mistakes": "Do not use profound for water, holes or anything you can measure: \"a deep lake\", not \"a profound lake\". After effect, impact and influence the preposition is on: \"a profound effect on students\", not \"to students\".",
+    "cefr": "C1",
+    "senses": [
+     {
+      "id": "profound|adjective#2",
+      "def": "Showing or needing deep thought and understanding.",
+      "bn": "গভীর অর্থপূর্ণ; জ্ঞানগর্ভ",
+      "ex": "It is a simple story with a profound message about forgiveness."
+     }
+    ],
+    "freq": "high",
+    "memory": "Profound comes from the Latin word for deep. A profound idea goes to the bottom, while a shallow idea stays on the surface.",
+    "formation": "Base word, from Latin profundus (deep).",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "profoundly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Very deeply; to a very great degree.",
+    "bn": "গভীরভাবে; প্রগাঢ়ভাবে",
+    "ipa": "/prəˈfaʊndli/",
+    "say": "pruh-FOWND-lee",
+    "ex": {
+     "everyday": "The whole village was profoundly shocked by the news.",
+     "professional": "Remote work has profoundly changed how our managers measure performance.",
+     "speaking": "I was profoundly moved by the film, and I couldn't speak for a few minutes after it ended.",
+     "writing": "Early childhood experiences can profoundly affect a person's confidence in later life."
+    },
+    "syn": [
+     "deeply",
+     "greatly",
+     "extremely"
+    ],
+    "ant": [
+     "slightly",
+     "superficially"
+    ],
+    "col": [
+     "profoundly affect",
+     "profoundly change",
+     "profoundly moved",
+     "profoundly different",
+     "profoundly important",
+     "profoundly deaf"
+    ],
+    "grammar": "Adverb. Before an adjective or past participle (profoundly different, profoundly moved) or before the main verb (profoundly affect, profoundly change). \"Profoundly deaf\" is a fixed medical phrase for a person who can hear almost nothing.",
+    "mistakes": "Profoundly goes with serious feelings and big changes, not with everyday likes. \"I profoundly like this café\" sounds strange; say \"I really like this café\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "profound + ly. If deeply is a swimming pool, profoundly is the ocean: the same direction, much further down.",
+    "formation": "profound (adjective) + -ly → profoundly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "profundity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Depth of thought, understanding or feeling; the quality of being profound.",
+    "bn": "চিন্তার গভীরতা; প্রগাঢ়তা",
+    "ipa": "/prəˈfʌndəti/",
+    "say": "pruh-FUN-duh-tee",
+    "ex": {
+     "everyday": "I expected a light comedy, so the profundity of the last scene surprised me.",
+     "professional": "Reviewers praised the profundity of her analysis as much as its clear style.",
+     "speaking": "What I admire in my favorite poet is the profundity he reaches with very simple words.",
+     "writing": "The profundity of an argument should not be judged by the difficulty of its language."
+    },
+    "syn": [
+     "depth",
+     "wisdom"
+    ],
+    "ant": [
+     "shallowness",
+     "superficiality"
+    ],
+    "col": [
+     "the profundity of",
+     "great profundity",
+     "intellectual profundity",
+     "philosophical profundity",
+     "a moment of profundity"
+    ],
+    "grammar": "Formal noun, usually uncountable: the profundity of her ideas. The plural profundities (deep remarks) is rare and is often used with gentle humor. In everyday English people say \"depth\".",
+    "mistakes": "The spelling and the sound change: profound has -ou- (FOWND), but profundity has -u- (FUN). Do not write \"profoundity\". In ordinary writing \"depth\" is usually the more natural choice: \"the depth of her knowledge\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "proFOUNd → proFUNdity: the vowel gets shorter, as in pronounce → pronunciation. Learn the two pairs together.",
+    "formation": "profound (adjective) → profund- + -ity → profundity (noun). The spelling changes from -ou- to -u-.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "essence",
+  "base": "essence",
+  "lists": [
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "philosophy",
+   "education",
+   "science"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Essence is the noun: the most important quality of something, the part that makes it what it is. Essential is the adjective: completely necessary, or connected with the basic nature of something. Essentially is the adverb: in its basic nature, or simply \"basically\". An essential (noun, usually plural: essentials) is a thing that you really need.",
+  "root": {
+   "form": "esse",
+   "origin": "Latin",
+   "meaning": "to be: the essence of a thing is what it really is"
+  },
+  "usage": {
+   "basic": "The most important thing in good teaching is patience.",
+   "improved": "The essence of good teaching is patience.",
+   "target": "essence",
+   "why": "\"The essence of\" says more than \"an important part of\". It says that this one quality is what the thing really is: without it, the thing would be something else.",
+   "avoid": "Do not use \"essence\" for the content of a small everyday message. \"What was the essence of your text message?\" sounds heavy; say \"What did your message say?\" Also, \"very essential\" sounds unnatural, because essential is already a strong word."
+  },
+  "related": [
+   {
+    "word": "core",
+    "note": "The central part of something: the core of the problem. Close to essence, but more common in everyday speech."
+   },
+   {
+    "word": "vital",
+    "note": "Extremely important, needed for life or success. Very close to essential, and often a little stronger in feeling."
+   },
+   {
+    "word": "necessary",
+    "note": "Needed. Essential is stronger: a necessary thing is needed, an essential thing cannot be left out at all."
+   },
+   {
+    "word": "gist",
+    "note": "The main meaning of what someone said or wrote, without the details. More informal than essence: \"I got the gist of it.\""
+   }
+  ],
+  "members": [
+   {
+    "word": "essence",
+    "pos": "noun",
+    "role": "base",
+    "def": "The most important quality of something, the part that makes it what it is.",
+    "bn": "সারমর্ম; মূল সত্তা",
+    "ipa": "/ˈɛsəns/",
+    "say": "ES-uns",
+    "ex": {
+     "everyday": "The essence of a good vacation, for me, is having no fixed plan.",
+     "professional": "The essence of the proposal is simple: fewer meetings and clearer goals.",
+     "speaking": "I think the essence of friendship is trust, because without it nothing else works.",
+     "writing": "The essence of education is not the memorizing of facts but the ability to think independently."
+    },
+    "syn": [
+     "core",
+     "heart",
+     "nature"
+    ],
+    "ant": [],
+    "col": [
+     "the essence of something",
+     "in essence",
+     "capture the essence",
+     "the very essence",
+     "time is of the essence"
+    ],
+    "grammar": "Usually uncountable, in the pattern \"the essence of + noun\". \"In essence\" means \"basically\". \"Time is of the essence\" means that it is very important to act quickly. It is countable only in its second meaning, a strong liquid taken from a plant (essences).",
+    "mistakes": "Say \"in essence\", with no article: \"In essence, the two plans are the same\", not \"In the essence\". The preposition after the noun is of: \"the essence of the problem\", not \"the essence from the problem\".",
+    "cefr": "C1",
+    "senses": [
+     {
+      "id": "essence|noun#2",
+      "def": "A strong liquid taken from a plant, used to give flavor or smell.",
+      "bn": "নির্যাস",
+      "ex": "Add a few drops of vanilla essence to the cake mixture."
+     }
+    ],
+    "freq": "medium",
+    "memory": "Essence comes from the Latin verb for \"to be\". The essence of a thing is what it really IS when you take away everything extra.",
+    "formation": "From Latin essentia (being), from esse (to be). It is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "essences"
+    ]
+   },
+   {
+    "word": "essential",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Completely necessary; so important that you cannot do without it.",
+    "bn": "অপরিহার্য; অত্যাবশ্যক",
+    "ipa": "/ɪˈsɛnʃəl/",
+    "say": "ih-SEN-shul",
+    "ex": {
+     "everyday": "A good pair of shoes is essential if you plan to walk all day.",
+     "professional": "It is essential that every new employee completes the safety training.",
+     "speaking": "For me, a quiet room is essential when I study, because I lose focus very easily.",
+     "writing": "Access to clean water is essential for public health and should be available to every household."
+    },
+    "syn": [
+     "vital",
+     "crucial",
+     "necessary",
+     "indispensable"
+    ],
+    "ant": [
+     "unnecessary",
+     "optional",
+     "nonessential"
+    ],
+    "col": [
+     "essential for",
+     "essential to",
+     "absolutely essential",
+     "essential services",
+     "essential skills",
+     "an essential part"
+    ],
+    "grammar": "Adjective. Patterns: essential for / to something; it is essential to do something; it is essential that someone does (or, more formally, do) something. Because it already means \"completely necessary\", strengthen it with \"absolutely\", not \"very\". A second meaning is \"basic, belonging to the real nature of something\": the essential difference between the two plans.",
+    "mistakes": "\"Very essential\" sounds unnatural. Say \"absolutely essential\" or just \"essential\". Also say \"essential for success\" or \"essential to success\", not \"essential of success\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Essential things belong to the essence: take them away and the thing no longer works. Think of water for a plant.",
+    "formation": "essence (noun) + -ial → essential (adjective). The -ce of essence changes to -t-: essen-t-ial.",
+    "affixes": [
+     "-ial"
+    ],
+    "forms": []
+   },
+   {
+    "word": "essentially",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Basically; when you look at the most important facts and leave out the small details.",
+    "bn": "মূলত; প্রকৃতপক্ষে",
+    "ipa": "/ɪˈsɛnʃəli/",
+    "say": "ih-SEN-shuh-lee",
+    "ex": {
+     "everyday": "The two phones are essentially the same, but one costs much more.",
+     "professional": "The new contract is essentially a copy of last year's agreement with a higher price.",
+     "speaking": "My hometown is essentially a quiet farming town, although it has grown in recent years.",
+     "writing": "The problem is essentially one of funding rather than of public attitudes."
+    },
+    "syn": [
+     "basically",
+     "fundamentally",
+     "in essence"
+    ],
+    "ant": [
+     "superficially"
+    ],
+    "col": [
+     "essentially the same",
+     "essentially different",
+     "essentially true",
+     "essentially a question of",
+     "remain essentially unchanged"
+    ],
+    "grammar": "Adverb. It usually comes before an adjective or a noun phrase (essentially the same, essentially a business decision), or at the start of a sentence with a comma: \"Essentially, we need more time.\"",
+    "mistakes": "Essentially does not mean \"necessarily\" or \"certainly\". \"You must essentially come to the meeting\" is wrong; say \"It is essential that you come to the meeting.\"",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Essentially = in essence. If you can replace it with \"basically\", you are using it correctly.",
+    "formation": "essential (adjective) + -ly → essentially (adverb). Keep both l's.",
+    "affixes": [
+     "-ial",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "essential",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A thing that you really need in a particular situation; a basic and necessary thing or fact.",
+    "bn": "অপরিহার্য জিনিস; মৌলিক বিষয়",
+    "ipa": "/ɪˈsɛnʃəl/",
+    "say": "ih-SEN-shul",
+    "ex": {
+     "everyday": "We packed only the essentials: a tent, warm clothes and food for two days.",
+     "professional": "The first day of training covers the essentials of customer service.",
+     "speaking": "When I travel, I carry just the bare essentials, so I never need a big suitcase.",
+     "writing": "When incomes fall, families have less to spend on anything other than essentials such as food and rent."
+    },
+    "syn": [
+     "necessity",
+     "basics",
+     "must-have"
+    ],
+    "ant": [
+     "luxury",
+     "extra"
+    ],
+    "col": [
+     "the bare essentials",
+     "the essentials of",
+     "basic essentials",
+     "everyday essentials",
+     "travel essentials"
+    ],
+    "grammar": "Countable noun, nearly always plural: the essentials. Common patterns: the bare essentials (only the most necessary things); the essentials of + a subject (the basic facts of it). The singular is possible but less common: \"A map is an essential on this walk.\"",
+    "mistakes": "Learners sometimes use the singular for a group of things: \"I bought the essential for the trip.\" Use the plural: \"I bought the essentials for the trip.\"",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Imagine a small bag with only a toothbrush, a phone charger and your keys: those are the essentials.",
+    "formation": "essential (adjective) → essential (noun), with no change in form. The adjective is used as a noun for \"an essential thing\", usually in the plural: essentials.",
+    "affixes": [
+     "-ial"
+    ],
+    "forms": [
+     "essentials"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "enlighten",
+  "base": "enlighten",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "philosophy",
+   "education",
+   "culture"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Enlighten is the verb: to help someone understand something by giving them knowledge or a clear explanation. Enlightenment is the noun: the state of understanding something clearly or, in some religions, a state of deep spiritual understanding. Enlightened describes a person, an attitude or a policy that shows wise, open and modern understanding. Enlightening describes a thing, such as a talk or a book, that teaches you something and makes a subject clearer.",
+  "usage": {
+   "basic": "The talk taught me a lot; now I finally understand how banks work.",
+   "improved": "The talk was enlightening; now I finally understand how banks work.",
+   "target": "enlightening",
+   "why": "Enlightening says more than \"interesting\" or \"useful\". It says that something that was dark or confusing to you has become clear.",
+   "avoid": "Do not use \"enlighten\" for simple everyday information. \"Can you enlighten me about the bus times?\" sounds too grand; say \"Can you tell me when the bus leaves?\" Be careful with \"Enlighten me\" on its own: it often sounds sarcastic."
+  },
+  "related": [
+   {
+    "word": "educate",
+    "note": "To teach someone over a period of time. Enlighten is about one subject becoming clear, often in a single moment."
+   },
+   {
+    "word": "inform",
+    "note": "To give someone facts. It is neutral and everyday; enlighten suggests real new understanding, not only facts."
+   },
+   {
+    "word": "clarify",
+    "note": "To make a statement or situation clearer. You clarify a point, but you enlighten a person."
+   },
+   {
+    "word": "insight",
+    "note": "A clear, deep understanding of something. An enlightening talk gives you insight."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "lighten",
+    "note": "To make something less heavy, less dark or less serious (lighten the load, lighten the mood). It is not about understanding."
+   },
+   {
+    "word": "enliven",
+    "note": "To make something more lively or interesting (music enlivened the party). It looks similar but comes from \"life\", not \"light\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "enlighten",
+    "pos": "verb",
+    "role": "base",
+    "def": "To help someone understand something by giving them new knowledge or a clear explanation.",
+    "bn": "জ্ঞানদান করা; বিষয়টি পরিষ্কার করে বোঝানো",
+    "ipa": "/ɪnˈlaɪtən/",
+    "say": "in-LY-tun",
+    "ex": {
+     "everyday": "I had no idea why the rent had gone up until my neighbor enlightened me.",
+     "professional": "Could you enlighten us about how the new approval process works?",
+     "speaking": "My grandfather often enlightens me about the history of our village, which I find fascinating.",
+     "writing": "A good documentary should enlighten its viewers rather than simply entertain them."
+    },
+    "syn": [
+     "inform",
+     "educate",
+     "explain to"
+    ],
+    "ant": [
+     "confuse",
+     "mislead"
+    ],
+    "col": [
+     "enlighten someone about something",
+     "enlighten someone on something",
+     "enlighten the public",
+     "enlighten readers",
+     "care to enlighten me"
+    ],
+    "grammar": "Transitive verb: its object is a person or a group. Patterns: enlighten someone; enlighten someone about / on / as to something. It is fairly formal.",
+    "mistakes": "The object is the person, not the subject. Say \"She enlightened us about the rules\", not \"She enlightened the rules to us\". If you want the topic as the object, use explain: \"She explained the rules to us.\"",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "en-LIGHT-en: to put light into a dark place. When someone enlightens you, a light goes on in your mind.",
+    "formation": "en- (to put into, to cause) + light (noun) + -en (verb ending) → enlighten (verb): to \"put light into\" someone's mind. It is the base word of this family.",
+    "affixes": [
+     "en-",
+     "-en"
+    ],
+    "forms": [
+     "enlightens",
+     "enlightened",
+     "enlightening"
+    ]
+   },
+   {
+    "word": "enlightenment",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The state of understanding something clearly; in some religions, a state of deep spiritual understanding and peace.",
+    "bn": "জ্ঞানোদয়; বোধোদয়",
+    "ipa": "/ɪnˈlaɪtənmənt/",
+    "say": "in-LY-tun-munt",
+    "ex": {
+     "everyday": "I read the manual twice, but it brought me no enlightenment at all.",
+     "professional": "The staff survey was a source of enlightenment for managers who had never asked employees for their views.",
+     "speaking": "For me, travel is a kind of enlightenment, because it shows me how other people live and think.",
+     "writing": "In several religious traditions, enlightenment is described as freedom from desire and suffering."
+    },
+    "syn": [
+     "understanding",
+     "insight",
+     "awareness"
+    ],
+    "ant": [
+     "ignorance"
+    ],
+    "col": [
+     "spiritual enlightenment",
+     "seek enlightenment",
+     "reach enlightenment",
+     "a moment of enlightenment",
+     "a source of enlightenment"
+    ],
+    "grammar": "Uncountable noun: no plural. Verbs: seek, find, reach, achieve enlightenment. With a capital letter, \"the Enlightenment\" is the name of a period in European history, mainly the 1700s, when many writers stressed reason and science.",
+    "mistakes": "Do not use enlightenment for lamps or electric light. \"The enlightenment in this room is poor\" is wrong; say \"The lighting in this room is poor.\"",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "enlighten + ment: the result of the light going on. Picture a person sitting calmly who suddenly sees everything clearly.",
+    "formation": "enlighten (verb) + -ment → enlightenment (noun).",
+    "affixes": [
+     "en-",
+     "-en",
+     "-ment"
+    ],
+    "forms": []
+   },
+   {
+    "word": "enlightened",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having or showing a wise, open and modern understanding, free from old prejudices. It describes people and their attitudes, ideas or policies.",
+    "bn": "আলোকিত; উদার ও প্রজ্ঞাবান",
+    "ipa": "/ɪnˈlaɪtənd/",
+    "say": "in-LY-tund",
+    "ex": {
+     "everyday": "My parents were quite enlightened for their time and sent all their daughters to college.",
+     "professional": "The firm has an enlightened policy on flexible working hours.",
+     "speaking": "I would say my school had an enlightened attitude, because teachers listened to students' opinions.",
+     "writing": "An enlightened approach to city planning gives as much attention to parks and footpaths as to roads."
+    },
+    "syn": [
+     "open-minded",
+     "progressive",
+     "wise"
+    ],
+    "ant": [
+     "unenlightened",
+     "narrow-minded",
+     "backward"
+    ],
+    "col": [
+     "an enlightened attitude",
+     "an enlightened approach",
+     "an enlightened policy",
+     "an enlightened view",
+     "an enlightened employer",
+     "enlightened self-interest"
+    ],
+    "grammar": "Adjective, before a noun (an enlightened policy) or after be (they were enlightened for their time). It describes the person, group or idea that HAS understanding. Compare enlightening, which describes the thing that GIVES understanding. \"Enlightened self-interest\" means helping others because, in the end, it helps you too.",
+    "mistakes": "Do not use enlightened for a talk or a book that taught you something. \"The lecture was very enlightened\" is not what you mean; say \"The lecture was very enlightening.\" It also does not mean \"lit by lamps\": a room is well lit, not enlightened.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ed = the one who has received the light. An enlightenED person already HAS understanding.",
+    "formation": "enlighten (verb) + -ed → enlightened (adjective). It is the past participle of the verb, used as an adjective for a person or idea that has clear, wise understanding.",
+    "affixes": [
+     "en-",
+     "-en",
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "enlightening",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Giving you new knowledge or making a subject much clearer to you. It describes a thing, such as a talk, a book or an experience.",
+    "bn": "জ্ঞানবর্ধক; শিক্ষণীয়",
+    "ipa": "/ɪnˈlaɪtənɪŋ/",
+    "say": "in-LY-tun-ing",
+    "ex": {
+     "everyday": "The visit to the farm was enlightening; I never knew how much work goes into a glass of milk.",
+     "professional": "Thank you for a most enlightening presentation on the new tax rules.",
+     "speaking": "I watched an enlightening program about sleep last week, and it changed my evening habits.",
+     "writing": "Comparing two school systems can be enlightening, because it shows which features are choices and not necessities."
+    },
+    "syn": [
+     "informative",
+     "instructive",
+     "illuminating",
+     "eye-opening"
+    ],
+    "ant": [
+     "confusing",
+     "uninformative"
+    ],
+    "col": [
+     "an enlightening experience",
+     "an enlightening discussion",
+     "an enlightening talk",
+     "find something enlightening",
+     "most enlightening",
+     "an enlightening read"
+    ],
+    "grammar": "Adjective, before a noun (an enlightening talk) or after be / find (I found it enlightening). It describes the THING that gives understanding. Compare enlightened, which describes the PERSON or idea that has understanding. The pair works like interesting / interested.",
+    "mistakes": "Do not say \"I was enlightening by the book.\" The book is enlightening; you were enlightened by it (the verb, in the passive). In everyday English it is often more natural to say \"I learned a lot from the book.\"",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ing = the thing that is doing the action. An enlightenING book is still shining its light on you.",
+    "formation": "enlighten (verb) + -ing → enlightening (adjective). It is the -ing form of the verb, used as an adjective for something that gives understanding.",
+    "affixes": [
+     "en-",
+     "-en",
+     "-ing"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

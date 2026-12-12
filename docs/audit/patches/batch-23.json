@@ -1,0 +1,137 @@
+{
+  "batch": "23",
+  "reviewed": [
+    "pretend",
+    "propose",
+    "receive",
+    "refuse",
+    "regret",
+    "remove",
+    "repeat",
+    "resist",
+    "reward",
+    "separate",
+    "serve",
+    "settle",
+    "speak",
+    "suffer",
+    "supply",
+    "support",
+    "surprise",
+    "suspect",
+    "sympathy",
+    "tempt",
+    "think",
+    "translate",
+    "travel",
+    "trust",
+    "use",
+    "warn",
+    "accident",
+    "ambition"
+  ],
+  "patches": [
+    {
+      "family": "accident",
+      "field": "lookalike:accent",
+      "old": "The way a person pronounces a language. Same first four letters only.",
+      "new": "The way a person pronounces a language. Same first three letters only.",
+      "category": "spelling",
+      "reason": "accent and accident share only the first three letters (acc-); the fourth letter is e in one and i in the other."
+    },
+    {
+      "family": "reward",
+      "field": "lookalike:award",
+      "old": "An official prize or honor decided by judges (a film award), or the verb for giving it. One letter different from reward: an award is formal and public; a reward is given in return for effort or help.",
+      "new": "An official prize or honor decided by judges (a film award), or the verb for giving it. It looks and sounds like reward (both end in -ward): an award is formal and public; a reward is given in return for effort or help.",
+      "category": "spelling",
+      "reason": "award (5 letters) and reward (6 letters) do not differ by one letter; a- is replaced by re-."
+    },
+    {
+      "family": "reward",
+      "word": "reward",
+      "pos": "verb",
+      "field": "say",
+      "old": "rih-WORD",
+      "new": "rih-WAWRD",
+      "category": "pronunciation",
+      "reason": "The respelling WORD reads as the English word \"word\" (/wɜːrd/), which is the wrong vowel for /rɪˈwɔːrd/; WAWRD matches the WAWRM respelling used for warm."
+    },
+    {
+      "family": "reward",
+      "word": "reward",
+      "pos": "noun",
+      "field": "say",
+      "old": "rih-WORD",
+      "new": "rih-WAWRD",
+      "category": "pronunciation",
+      "reason": "The respelling WORD reads as the English word \"word\" (/wɜːrd/), which is the wrong vowel for /rɪˈwɔːrd/; WAWRD matches the WAWRM respelling used for warm."
+    },
+    {
+      "family": "reward",
+      "word": "rewarding",
+      "pos": "adjective",
+      "field": "say",
+      "old": "rih-WOR-ding",
+      "new": "rih-WAWR-ding",
+      "category": "pronunciation",
+      "reason": "WOR-ding reads like the word \"wording\" (/ˈwɜːrdɪŋ/); the vowel here is /ɔːr/, so use WAWR as in the corrected base word."
+    },
+    {
+      "family": "resist",
+      "word": "irresistible",
+      "pos": "adjective",
+      "field": "say",
+      "old": "eer-ih-ZIS-tuh-bul",
+      "new": "ir-ih-ZIS-tuh-bul",
+      "category": "pronunciation",
+      "reason": "The first syllable is a short /ɪr/, not a long \"ear\" sound; the database respells the same sound as ir- in irresponsible (ir-ih-SPON-suh-bul) and irreversible."
+    }
+  ],
+  "flags": [
+    {
+      "family": "trust",
+      "field": "lookalike:trustee",
+      "category": "derivation",
+      "issue": "Trustee is a genuine derivative of trust (trust + -ee), not a lookalike. The note itself is accurate, but it is filed in the wrong list; I would move it to the related words (or add it as a low-frequency member) rather than present it as a confusable unrelated word."
+    },
+    {
+      "family": "remove",
+      "field": "lookalike:remote",
+      "category": "etymology",
+      "issue": "The note says remote has \"no connection in meaning\" with remove, but remote comes from Latin remotus, the past participle of the same verb removere (literally \"moved far away\"). I would reword to something like: \"Far away from other places (a remote village). It comes from the same Latin verb, but today it is a separate word.\""
+    },
+    {
+      "family": "supply",
+      "word": "supply",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "collocation",
+      "issue": "The note says the order \"demand and supply\" is wrong. \"Supply and demand\" is the usual idiom, but \"demand and supply\" is also standard in economics textbooks (especially British and South Asian ones), so calling it a mistake is too strong. Suggest: \"The usual order is 'supply and demand'.\" The second half of the note (in short supply) is fine."
+    },
+    {
+      "family": "use",
+      "word": "reuse",
+      "pos": "verb",
+      "field": "syn",
+      "category": "other",
+      "issue": "The synonym list gives \"recycle\", but the same entry's mistakes note (correctly) teaches that reuse and recycle are different things. Consider dropping \"recycle\" from the synonyms so the entry does not contradict itself."
+    },
+    {
+      "family": "translate",
+      "word": "translator",
+      "pos": "noun",
+      "field": "syn",
+      "category": "other",
+      "issue": "The synonym list gives \"interpreter\" (and the verb translate lists \"interpret\"), while the family's usage.avoid note, the related note and this entry's mistakes note all teach that an interpreter (spoken) is not a translator (written). Consider removing \"interpreter\" / \"interpret\" from the synonym lists for consistency."
+    },
+    {
+      "family": "reward",
+      "word": "reward",
+      "pos": "verb",
+      "field": "say",
+      "category": "pronunciation",
+      "issue": "Database-wide respelling of /wɔːr/ is inconsistent: warm is WAWRM, but war is WOR, warn is WORN and warning is WOR-ning. WORN is harmless (worn is a true homophone of warn), but one convention should be chosen; I patched only the reward family, where WORD / WOR-ding collide with the real words \"word\" and \"wording\"."
+    }
+  ]
+}

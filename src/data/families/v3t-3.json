@@ -1,0 +1,953 @@
+[
+ {
+  "id": "humid",
+  "base": "humid",
+  "lists": [
+   "ielts",
+   "everyday",
+   "science"
+  ],
+  "topics": [
+   "environment",
+   "science"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Humid is the adjective: the air is warm and full of water, so it feels wet and heavy. Humidity is the noun: the amount of water in the air. A humidifier is a machine that adds water to dry air in a room.",
+  "root": {
+   "form": "humidus",
+   "origin": "Latin",
+   "meaning": "wet, moist"
+  },
+  "usage": {
+   "basic": "In July the weather here is hot and wet, so you sweat all day.",
+   "improved": "In July the weather here is hot and humid, so you sweat all day.",
+   "target": "humid",
+   "why": "\"Humid\" is the exact word for air that holds a lot of water. \"Wet\" makes the listener think of rain or a wet surface, not of heavy, sticky air.",
+   "avoid": "Use \"humid\" for air, weather and climate, not for objects. A towel, a wall or the ground is \"damp\" or \"wet\", not \"humid\"."
+  },
+  "related": [
+   {
+    "word": "damp",
+    "note": "Slightly wet, often in an unpleasant way. It is used for things and places: a damp towel, a damp wall."
+   },
+   {
+    "word": "moist",
+    "note": "Slightly wet in a good or neutral way: moist cake, moist soil. It is not used for weather."
+   },
+   {
+    "word": "muggy",
+    "note": "An informal word for weather that is warm and humid in an unpleasant way: a muggy afternoon."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "humility",
+    "note": "The quality of not being proud. It looks like humidity, but it is about character, not about air."
+   }
+  ],
+  "members": [
+   {
+    "word": "humid",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Humid air or weather is warm and has a lot of water in it, so it feels wet and heavy.",
+    "bn": "আর্দ্র; ভ্যাপসা",
+    "ipa": "/ˈhjuːmɪd/",
+    "say": "HYOO-mid",
+    "ex": {
+     "everyday": "It was so humid last night that the clothes on the balcony did not dry.",
+     "professional": "Keep the printer paper away from humid rooms, because it bends when it takes in water.",
+     "speaking": "I grew up in a hot, humid city, so cold dry winters still feel strange to me.",
+     "writing": "In humid regions, buildings need good air flow to stay comfortable without heavy use of air conditioning."
+    },
+    "syn": [
+     "muggy",
+     "sticky"
+    ],
+    "ant": [
+     "dry",
+     "arid"
+    ],
+    "col": [
+     "hot and humid",
+     "humid weather",
+     "a humid climate",
+     "humid air",
+     "a humid day",
+     "warm and humid"
+    ],
+    "grammar": "Adjective. Before a noun (a humid climate) or after be, feel or get (It gets very humid in June). Comparative: more humid; superlative: most humid.",
+    "mistakes": "Do not use humid for objects. Say \"My shirt is damp\" or \"The towel is wet\", not \"My shirt is humid\". Humid describes air, weather or a place.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "HUmid air HUgs you: it is warm, wet and close around your skin.",
+    "formation": "From Latin humidus (wet, moist). It is the base word of this family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "humidity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The amount of water that is in the air; also the state of being humid.",
+    "bn": "আর্দ্রতা",
+    "ipa": "/hjuːˈmɪdəti/",
+    "say": "hyoo-MID-uh-tee",
+    "ex": {
+     "everyday": "I can stand the heat, but the humidity makes me tired.",
+     "professional": "The museum keeps the humidity in each room at a steady level to protect the old paintings.",
+     "speaking": "What I find hardest about the rainy season is the humidity, because nothing ever feels dry.",
+     "writing": "High humidity makes hot weather harder to bear, since sweat cannot easily leave the skin."
+    },
+    "syn": [
+     "dampness"
+    ],
+    "ant": [
+     "dryness"
+    ],
+    "col": [
+     "high humidity",
+     "low humidity",
+     "humidity level",
+     "relative humidity",
+     "heat and humidity",
+     "control the humidity"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Say \"the humidity is high / low\" and \"high humidity\".",
+    "mistakes": "Say \"high humidity\" and \"low humidity\", not \"big humidity\" or \"small humidity\". Do not confuse humidity with humility (being modest, not proud).",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A weather app shows two numbers on a sticky day: temperature and humidity. The second one tells you how wet the air is.",
+    "formation": "humid (adjective) + -ity → humidity (noun).",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": []
+   },
+   {
+    "word": "humidifier",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A machine that puts very small drops of water into the air of a room so that the air is less dry.",
+    "bn": "বাতাসে আর্দ্রতা বাড়ানোর যন্ত্র; হিউমিডিফায়ার",
+    "ipa": "/hjuːˈmɪdɪfaɪər/",
+    "say": "hyoo-MID-ih-fy-ur",
+    "ex": {
+     "everyday": "We run a small humidifier in the bedroom in winter because the heating dries the air.",
+     "professional": "The office manager ordered two humidifiers after staff complained of dry eyes.",
+     "speaking": "I bought a humidifier last year, and honestly I sleep much better with it on.",
+     "writing": "In very dry climates a humidifier can make indoor air more comfortable, although it must be cleaned regularly."
+    },
+    "syn": [],
+    "ant": [
+     "dehumidifier"
+    ],
+    "col": [
+     "a room humidifier",
+     "run a humidifier",
+     "turn on the humidifier",
+     "fill the humidifier",
+     "clean the humidifier"
+    ],
+    "grammar": "Countable noun: a humidifier, two humidifiers. The verb humidify (to add water to the air) exists but is much less common. The opposite machine, which takes water out of the air, is a dehumidifier.",
+    "mistakes": "A humidifier adds water to the air; it does not cool the room, so do not use the word for an air conditioner or a fan. Spelling: -ifier, not \"humidifyer\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "humid + -ify (make) + -er (machine): a humidifier is a machine that makes the air humid.",
+    "formation": "humid (adjective) + -ify (to make) → humidify (verb); humidify + -er (a machine that does it) → humidifier (noun). The y changes to i.",
+    "affixes": [
+     "-ify",
+     "-er"
+    ],
+    "forms": [
+     "humidifiers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "illusion",
+  "base": "illusion",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "psychology",
+   "society",
+   "politics"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "An illusion is something that seems real or true but is not. Illusory describes a thing like that. To disillusion someone is to take away a pleasant false belief. Disillusioned describes the person afterwards: disappointed because something was not as good as they believed. Disillusionment is that feeling.",
+  "root": {
+   "form": "illudere",
+   "origin": "Latin",
+   "meaning": "to play with, to trick (in- + ludere, to play)"
+  },
+  "usage": {
+   "basic": "Having many online friends can give you a false feeling that you are close to people.",
+   "improved": "Having many online friends can give you the illusion of being close to people.",
+   "target": "illusion",
+   "why": "\"The illusion of\" names in one word a feeling or picture that seems real but is not. It is shorter and more exact than \"a false feeling that\".",
+   "avoid": "Do not use \"illusion\" for a simple mistake of fact. If you thought the shop closed at six and it closed at five, that was \"a mistake\" or \"a wrong idea\", not \"an illusion\"."
+  },
+  "related": [
+   {
+    "word": "delusion",
+    "note": "A false belief that a person holds very strongly, sometimes because of illness. It is stronger and more serious than an illusion."
+   },
+   {
+    "word": "mirage",
+    "note": "Something you seem to see in great heat, such as water on a desert road, that is not really there. Also used for a hope that cannot come true."
+   },
+   {
+    "word": "disappointment",
+    "note": "Sadness because something was not as good as you hoped. Disillusionment goes deeper: you lose a belief, not just a hope about one event."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "allusion",
+    "note": "An indirect mention of something: an allusion to an old story. It sounds almost the same as illusion, but it has nothing to do with false pictures or beliefs."
+   }
+  ],
+  "members": [
+   {
+    "word": "illusion",
+    "pos": "noun",
+    "role": "base",
+    "def": "Something that seems real or true but is not; a false idea or a false picture.",
+    "bn": "ভ্রম; বিভ্রম; মায়া",
+    "ipa": "/ɪˈluːʒən/",
+    "say": "ih-LOO-zhun",
+    "ex": {
+     "everyday": "The big mirror gives the illusion that the room is twice its real size.",
+     "professional": "A full calendar can create the illusion of progress when little real work is being done.",
+     "speaking": "I have no illusions about the exam; I know I need months of practice.",
+     "writing": "Cheap credit may give families the illusion of wealth while their debts continue to grow."
+    },
+    "syn": [
+     "false impression",
+     "fantasy",
+     "mirage"
+    ],
+    "ant": [
+     "reality",
+     "fact"
+    ],
+    "col": [
+     "an optical illusion",
+     "create an illusion",
+     "give the illusion of",
+     "be under the illusion that",
+     "have no illusions about",
+     "shatter an illusion"
+    ],
+    "grammar": "Countable or uncountable noun. Patterns: the illusion of + noun / -ing (the illusion of control); the illusion that + clause; be under the illusion that...; have no illusions about something.",
+    "mistakes": "Do not confuse illusion with allusion (an indirect mention). Also, the fixed phrase is \"be under the illusion that\", not \"be in the illusion that\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Think of an optical illusion: two lines that look different in length but are the same. Your eyes say one thing; the truth is another.",
+    "formation": "From Latin illusio, from illudere (to play with, to trick). It is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "illusions"
+    ]
+   },
+   {
+    "word": "illusory",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Seeming real or true, but in fact not real or not true.",
+    "bn": "অলীক; ভ্রান্ত; অবাস্তব",
+    "ipa": "/ɪˈluːsəri/",
+    "say": "ih-LOO-suh-ree",
+    "ex": {
+     "everyday": "The feeling of saving money in a sale is often illusory, because you buy things you do not need.",
+     "professional": "The savings promised in the first plan proved illusory once the hidden costs were counted.",
+     "speaking": "I used to think fame brought happiness, but now I believe that kind of happiness is mostly illusory.",
+     "writing": "The sense of privacy that many users feel online is largely illusory."
+    },
+    "syn": [
+     "false",
+     "unreal",
+     "deceptive"
+    ],
+    "ant": [
+     "real",
+     "genuine"
+    ],
+    "col": [
+     "prove illusory",
+     "largely illusory",
+     "an illusory sense of",
+     "illusory benefits",
+     "illusory gains"
+    ],
+    "grammar": "Formal adjective. After be, prove or seem (The gains proved illusory) or before a noun (an illusory sense of safety). It is more often used with largely, purely or entirely than with \"very\".",
+    "mistakes": "Illusory describes the thing that tricks you, not the person. Say \"His hopes were illusory\", not \"He was illusory\". For the person, use \"mistaken\", or \"disillusioned\" once the truth is known.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "illus(ion) + -ory: an illusory profit is a profit that is only an illusion.",
+    "formation": "illusion (noun) → illus- + -ory → illusory (adjective). The ending -ion is replaced by -ory.",
+    "affixes": [
+     "-ory"
+    ],
+    "forms": []
+   },
+   {
+    "word": "disillusion",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make someone stop believing something pleasant that is not true, so that they feel disappointed.",
+    "bn": "মোহভঙ্গ করা; ভুল ধারণা ভেঙে দেওয়া",
+    "ipa": "/ˌdɪsɪˈluːʒən/",
+    "say": "dis-ih-LOO-zhun",
+    "ex": {
+     "everyday": "I hate to disillusion you, but the cake in the photo was made by a shop, not by me.",
+     "professional": "Two years of broken promises disillusioned even the most loyal members of the team.",
+     "speaking": "I don't want to disillusion my little cousin, so I let her believe that the magician's tricks are real.",
+     "writing": "Repeated failures to keep election promises tend to disillusion young voters."
+    },
+    "syn": [
+     "disenchant",
+     "disappoint"
+    ],
+    "ant": [],
+    "col": [
+     "disillusion someone",
+     "hate to disillusion you",
+     "disillusion voters",
+     "disillusion the public",
+     "disillusion a generation"
+    ],
+    "grammar": "Transitive verb: disillusion somebody. The active verb is not very common; the adjective disillusioned (be / become disillusioned with something) is used far more often. \"I hate to disillusion you, but...\" introduces an unwelcome truth.",
+    "mistakes": "The verb needs a person as its object. \"The job disillusioned him\" is correct. If you mean that he lost his belief, do not say \"He disillusioned\"; say \"He became disillusioned\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "dis- (take away) + illusion: to disillusion people is to take their illusion away.",
+    "formation": "dis- (remove, take away) + illusion (noun) → disillusion (verb).",
+    "affixes": [
+     "dis-"
+    ],
+    "forms": [
+     "disillusions",
+     "disillusioned",
+     "disillusioning"
+    ]
+   },
+   {
+    "word": "disillusioned",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Disappointed because you have learned that someone or something is not as good as you believed.",
+    "bn": "মোহভঙ্গ হয়েছে এমন; আশাহত",
+    "ipa": "/ˌdɪsɪˈluːʒənd/",
+    "say": "dis-ih-LOO-zhund",
+    "ex": {
+     "everyday": "After three bad landlords, she is completely disillusioned with renting.",
+     "professional": "Many new nurses become disillusioned when they see how little time they have for each patient.",
+     "speaking": "I became a bit disillusioned with social media when I noticed how much of it was advertising.",
+     "writing": "Citizens who feel ignored by their leaders may grow disillusioned with politics and stop voting."
+    },
+    "syn": [
+     "disenchanted",
+     "disappointed",
+     "let down"
+    ],
+    "ant": [
+     "hopeful",
+     "enthusiastic"
+    ],
+    "col": [
+     "disillusioned with",
+     "become disillusioned",
+     "grow disillusioned",
+     "deeply disillusioned",
+     "feel disillusioned",
+     "disillusioned voters"
+    ],
+    "grammar": "Adjective, usually after be, become, feel or grow. Preposition: disillusioned with something (most common), also disillusioned by something. Before a noun: disillusioned voters.",
+    "mistakes": "The usual preposition is with, not from: \"disillusioned with her job\", not \"disillusioned from her job\". The word does not simply mean \"sad\"; it means you once believed in something and have lost that belief.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Before: a bright picture in your head (an illusion). After the truth: the picture is gone and you are disillusioned.",
+    "formation": "disillusion (verb) + -ed → disillusioned (adjective). It is the past participle, used as an adjective for a person who has lost a belief.",
+    "affixes": [
+     "dis-",
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "disillusionment",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The feeling of disappointment when you find out that something is not as good as you believed.",
+    "bn": "মোহভঙ্গ; আশাভঙ্গ",
+    "ipa": "/ˌdɪsɪˈluːʒənmənt/",
+    "say": "dis-ih-LOO-zhun-munt",
+    "ex": {
+     "everyday": "His disillusionment with city life began with the first rent bill.",
+     "professional": "The exit interviews showed growing disillusionment among staff after the second round of pay cuts.",
+     "speaking": "I went through a period of disillusionment in my first year at university, when the course was nothing like the brochure.",
+     "writing": "Widespread disillusionment with public institutions can weaken a democracy over time."
+    },
+    "syn": [
+     "disenchantment",
+     "disappointment"
+    ],
+    "ant": [
+     "enthusiasm"
+    ],
+    "col": [
+     "disillusionment with",
+     "growing disillusionment",
+     "widespread disillusionment",
+     "a sense of disillusionment",
+     "public disillusionment"
+    ],
+    "grammar": "Uncountable noun. Preposition: disillusionment with something. Often after growing, widespread or deep, or in the phrase \"a sense of disillusionment\".",
+    "mistakes": "Keep the preposition with: \"disillusionment with politics\", not \"disillusionment of politics\". The noun \"disillusion\" also exists, but disillusionment is the more common noun for the feeling.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ment makes a noun for a state or result (disappointment, excitement). Disillusionment is the state of being disillusioned.",
+    "formation": "disillusion (verb) + -ment → disillusionment (noun).",
+    "affixes": [
+     "dis-",
+     "-ment"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "imitate",
+  "base": "imitate",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "education",
+   "culture",
+   "psychology"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Imitate is the action: to copy how someone speaks, moves or behaves, or to copy how something looks or works. Imitation is the act of copying, or a copy of something. An imitator is a person who copies someone else.",
+  "root": {
+   "form": "imitari",
+   "origin": "Latin",
+   "meaning": "to copy"
+  },
+  "usage": {
+   "basic": "Small children learn to speak by doing the same as the adults around them.",
+   "improved": "Small children learn to speak by imitating the adults around them.",
+   "target": "imitating",
+   "why": "\"Imitate\" is the exact verb for copying the way a person speaks or behaves. It replaces the loose phrase \"do the same as\" with one clear word.",
+   "avoid": "Do not use \"imitate\" for copying a file, a text or homework. Say \"copy the file\" and \"He copied my answers\", not \"He imitated my answers\". Imitate is about behavior, sound, style or appearance."
+  },
+  "related": [
+   {
+    "word": "copy",
+    "note": "The general word: to make or do something the same as another thing. You copy a file, a sentence or a person; you imitate only behavior, sound, style or appearance."
+   },
+   {
+    "word": "mimic",
+    "note": "To copy someone's voice or movements closely, often to make people laugh."
+   },
+   {
+    "word": "fake",
+    "note": "Made to look like the real thing in order to trick people: a fake passport. An imitation is not always meant to trick anyone."
+   }
+  ],
+  "members": [
+   {
+    "word": "imitate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To copy the way someone speaks, moves or behaves, or to copy how something looks or works.",
+    "bn": "অনুকরণ করা; নকল করা",
+    "ipa": "/ˈɪmɪteɪt/",
+    "say": "IM-ih-tayt",
+    "ex": {
+     "everyday": "My little brother imitates everything I do, even the way I hold my cup.",
+     "professional": "Rival companies quickly imitated the design, so the product lost its advantage.",
+     "speaking": "When I started learning English, I tried to imitate the accents I heard in films.",
+     "writing": "Children tend to imitate the behavior of adults, which is why role models matter in early education."
+    },
+    "syn": [
+     "copy",
+     "mimic"
+    ],
+    "ant": [],
+    "col": [
+     "imitate someone's voice",
+     "imitate the behavior of",
+     "try to imitate",
+     "imitate a style",
+     "imitate the sound of",
+     "widely imitated"
+    ],
+    "grammar": "Transitive verb: imitate somebody / something, with no preposition (She imitates her sister). Often passive for products and styles: a design that is widely imitated.",
+    "mistakes": "Do not add a preposition: say \"He imitated his teacher\", not \"He imitated to his teacher\". Spelling: one m (imitate), not \"immitate\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Think of a parrot: it imitates human speech without understanding it. Imitate = copy what you see or hear.",
+    "formation": "From Latin imitari (to copy). It is the base word of this family.",
+    "affixes": [
+     "-ate"
+    ],
+    "forms": [
+     "imitates",
+     "imitated",
+     "imitating"
+    ]
+   },
+   {
+    "word": "imitation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of copying someone or something; also a copy of something, often a cheaper one.",
+    "bn": "অনুকরণ; নকল",
+    "ipa": "/ˌɪmɪˈteɪʃən/",
+    "say": "im-ih-TAY-shun",
+    "ex": {
+     "everyday": "That is not a real leather bag; it is a cheap imitation.",
+     "professional": "The brand loses money every year to low-quality imitations sold online.",
+     "speaking": "My friend does a very funny imitation of our old math teacher.",
+     "writing": "Much early learning takes place through imitation rather than formal teaching."
+    },
+    "syn": [
+     "copy",
+     "replica",
+     "impression"
+    ],
+    "ant": [
+     "original"
+    ],
+    "col": [
+     "a cheap imitation",
+     "a pale imitation of",
+     "learn by imitation",
+     "do an imitation of",
+     "imitation leather",
+     "imitation jewelry"
+    ],
+    "grammar": "Uncountable for the act (learn by imitation); countable for a copy or a performance (a cheap imitation; do an imitation of someone). It is also used before another noun, like an adjective: imitation leather, imitation fur.",
+    "mistakes": "When a person copies another person's voice or manner, say \"do an imitation of someone\", not \"make an imitation of someone\". \"Make an imitation\" is for objects, for example a factory that makes imitations of expensive watches.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Imitation leather looks like leather but is not. An imitation always points back to an original.",
+    "formation": "imitate (verb) + -ion → imitation (noun). The final e is dropped.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": [
+     "imitations"
+    ]
+   },
+   {
+    "word": "imitator",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who copies the way someone else speaks, behaves, works or creates things.",
+    "bn": "অনুকরণকারী; নকলকারী",
+    "ipa": "/ˈɪmɪteɪtər/",
+    "say": "IM-ih-tay-tur",
+    "ex": {
+     "everyday": "The singer has many imitators, but none of them has her voice.",
+     "professional": "A successful product soon attracts imitators, so the firm protects its designs carefully.",
+     "speaking": "I would rather be a beginner with my own style than a good imitator of somebody else.",
+     "writing": "An original artist is often followed by a generation of imitators who repeat the style without adding to it."
+    },
+    "syn": [
+     "mimic",
+     "copycat"
+    ],
+    "ant": [
+     "innovator"
+    ],
+    "col": [
+     "a mere imitator",
+     "attract imitators",
+     "inspire imitators",
+     "a host of imitators",
+     "many imitators"
+    ],
+    "grammar": "Countable noun for a person, sometimes for a company. Often plural: \"The show had many imitators\". Pattern: an imitator of somebody / something.",
+    "mistakes": "Spelling: the ending is -or, not -er: imitator, not \"imitater\". The informal word copycat is fine in speech, but in an essay use imitator.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-or marks the person who does the action (actor, visitor). An imitator is a person who imitates.",
+    "formation": "imitate (verb) + -or → imitator (noun, a person). The final e is dropped.",
+    "affixes": [
+     "-or"
+    ],
+    "forms": [
+     "imitators"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "immense",
+  "base": "immense",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Immense is the adjective: extremely large in size, amount or degree. Immensely is the adverb: to a very great degree (immensely popular). Immensity is the noun: the very great size of something.",
+  "root": {
+   "form": "immensus",
+   "origin": "Latin",
+   "meaning": "not measured, too big to measure (in-, not + mensus, measured)"
+  },
+  "usage": {
+   "basic": "The new bridge has been very, very useful to people in the villages.",
+   "improved": "The new bridge has been of immense value to people in the villages.",
+   "target": "immense",
+   "why": "\"Immense\" is one strong word for \"extremely great\". It avoids repeating \"very\" and suits formal writing.",
+   "avoid": "Do not use \"immense\" for ordinary large things in daily talk. \"I ate an immense sandwich\" sounds like a joke; say \"a huge sandwich\". Also avoid \"very immense\", because the word is already at the top of the scale."
+  },
+  "related": [
+   {
+    "word": "huge",
+    "note": "The everyday word for very large: a huge house, a huge mistake."
+   },
+   {
+    "word": "enormous",
+    "note": "Very large, common in both speech and writing. Immense is a little more formal and is often used for things you cannot touch: immense pressure, immense value."
+   },
+   {
+    "word": "vast",
+    "note": "Extremely large in area or amount: a vast desert, the vast majority."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "immerse",
+    "note": "To put something completely under a liquid, or to give all your attention to an activity. Only the ending differs from immense."
+   },
+   {
+    "word": "imminent",
+    "note": "About to happen very soon: an imminent danger. It is about time, not size."
+   }
+  ],
+  "members": [
+   {
+    "word": "immense",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Extremely large or great in size, amount or degree.",
+    "bn": "বিশাল; বিপুল; অপরিসীম",
+    "ipa": "/ɪˈmens/",
+    "say": "ih-MENS",
+    "ex": {
+     "everyday": "It was an immense relief to hear that everyone was safe after the storm.",
+     "professional": "The deadline put immense pressure on a team of only four people.",
+     "speaking": "My grandparents had an immense effect on me, because I lived with them until I was ten.",
+     "writing": "Clean drinking water is of immense importance to public health."
+    },
+    "syn": [
+     "huge",
+     "enormous",
+     "vast",
+     "tremendous"
+    ],
+    "ant": [
+     "tiny",
+     "minor"
+    ],
+    "col": [
+     "immense pressure",
+     "immense value",
+     "an immense amount of",
+     "immense relief",
+     "of immense importance",
+     "immense wealth"
+    ],
+    "grammar": "Adjective, usually before a noun (immense pressure, an immense amount of work). Common pattern: of immense + noun (of immense value). It already means \"extremely large\", so it is not normally used with \"very\"; for extra force writers use \"truly\" or \"absolutely\".",
+    "mistakes": "\"Very immense\" sounds odd, because immense already means extremely large; write \"immense\" alone. Spelling: double m and -se at the end (immense), not \"imense\" or \"immence\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "im- (not) + mense (measure): so big that you cannot measure it, like an ocean with no far edge in sight.",
+    "formation": "From Latin immensus: in- (not) + mensus (measured). It is the base word of this family.",
+    "affixes": [
+     "im-"
+    ],
+    "forms": []
+   },
+   {
+    "word": "immensely",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "To a very great degree; extremely.",
+    "bn": "অত্যন্ত; ভীষণভাবে; অপরিসীমভাবে",
+    "ipa": "/ɪˈmensli/",
+    "say": "ih-MENS-lee",
+    "ex": {
+     "everyday": "We enjoyed the wedding immensely, especially the food.",
+     "professional": "Her advice was immensely helpful when we were preparing the budget.",
+     "speaking": "I have benefited immensely from reading an English newspaper every morning.",
+     "writing": "Mobile banking has been immensely valuable to people who live far from a town."
+    },
+    "syn": [
+     "extremely",
+     "enormously",
+     "hugely",
+     "greatly"
+    ],
+    "ant": [
+     "slightly",
+     "barely"
+    ],
+    "col": [
+     "immensely popular",
+     "immensely helpful",
+     "immensely proud",
+     "enjoy something immensely",
+     "benefit immensely",
+     "immensely powerful"
+    ],
+    "grammar": "Adverb of degree. Before an adjective (immensely popular) or after a verb and its object (I enjoyed the trip immensely).",
+    "mistakes": "Keep the e: immense + -ly = immensely, not \"immensly\". Do not add \"very\": \"very immensely\" is not natural English.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "immense + ly. If you liked a film immensely, your enjoyment was immense.",
+    "formation": "immense (adjective) + -ly → immensely (adverb). The final e stays.",
+    "affixes": [
+     "im-",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "immensity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The very great size or extent of something.",
+    "bn": "বিশালতা; অসীমতা",
+    "ipa": "/ɪˈmensəti/",
+    "say": "ih-MEN-suh-tee",
+    "ex": {
+     "everyday": "Standing on the beach at night, you feel the immensity of the sea.",
+     "professional": "Only after the first site visit did the engineers understand the immensity of the task.",
+     "speaking": "What struck me in the mountains was the immensity of the landscape; I felt very small.",
+     "writing": "The immensity of the challenge posed by climate change requires cooperation between nations."
+    },
+    "syn": [
+     "vastness",
+     "scale"
+    ],
+    "ant": [
+     "smallness"
+    ],
+    "col": [
+     "the immensity of the task",
+     "the immensity of the universe",
+     "the immensity of the problem",
+     "the sheer immensity of",
+     "the immensity of the ocean"
+    ],
+    "grammar": "Uncountable noun, nearly always in the pattern the immensity of + noun (the immensity of the task). It is formal and a little literary.",
+    "mistakes": "Do not use immensity for a large number. Say \"the huge number of visitors\", not \"the immensity of visitors\". Immensity is about size, extent or seriousness: \"the immensity of the desert\", \"the immensity of the problem\".",
+    "cefr": null,
+    "freq": "low",
+    "memory": "Look up at the night sky: so many stars, so much space. That feeling of endless size is immensity.",
+    "formation": "immense (adjective) + -ity → immensity (noun). The final e is dropped.",
+    "affixes": [
+     "im-",
+     "-ity"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "increase",
+  "base": "increase",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "society"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Increase is the verb: to become larger in number, amount or level, or to make something larger. The noun increase is a rise in number, amount or level; the stress moves to the first syllable. Increasingly is the adverb: more and more as time passes.",
+  "root": {
+   "form": "increscere",
+   "origin": "Latin",
+   "meaning": "to grow (in- + crescere, to grow)"
+  },
+  "usage": {
+   "basic": "The number of people who work from home went up a lot last year.",
+   "improved": "The number of people who work from home increased sharply last year.",
+   "target": "increased",
+   "why": "\"Increased\" is the standard verb for describing numbers and trends, and it combines with exact adverbs such as sharply, slightly and steadily. \"Went up a lot\" is fine in speech but too loose for a report.",
+   "avoid": "Do not use \"increase\" for things that are not amounts or levels. A child \"grows\", a learner \"improves\" her English, and a balloon \"rises\"; none of them \"increases\". You can increase the size of a house, but you do not \"increase a house\"."
+  },
+  "related": [
+   {
+    "word": "rise",
+    "note": "To go up. It never takes an object: \"Prices rose\", not \"They rose prices\"."
+   },
+   {
+    "word": "raise",
+    "note": "To make something go up. It always takes an object: \"They raised prices\"."
+   },
+   {
+    "word": "grow",
+    "note": "To get bigger over time. It is also used for living things, where increase is not possible: \"The child grew\"."
+   },
+   {
+    "word": "decrease",
+    "note": "The opposite: to become smaller in number or amount, or to make something smaller."
+   }
+  ],
+  "members": [
+   {
+    "word": "increase",
+    "pos": "verb",
+    "role": "base",
+    "def": "To become larger in number, amount or level, or to make something larger.",
+    "bn": "বাড়া; বাড়ানো; বৃদ্ধি পাওয়া",
+    "ipa": "/ɪnˈkriːs/",
+    "say": "in-KREES",
+    "ex": {
+     "everyday": "The landlord wants to increase the rent again next month.",
+     "professional": "Sales increased by ten percent after we opened the online store.",
+     "speaking": "The traffic in my city has increased a lot since I was a child.",
+     "writing": "Governments could increase spending on public transport to reduce congestion in large cities."
+    },
+    "syn": [
+     "rise",
+     "grow",
+     "raise",
+     "boost"
+    ],
+    "ant": [
+     "decrease",
+     "reduce",
+     "fall"
+    ],
+    "col": [
+     "increase sharply",
+     "increase steadily",
+     "increase by 10 percent",
+     "increase the number of",
+     "increase the risk of",
+     "increase in value"
+    ],
+    "grammar": "Intransitive (Prices increased) or transitive (They increased prices). Prepositions: increase by + amount (increase by 5 percent); increase from X to Y; increase in size / value / number. The stress is on the second syllable: in-CREASE. The -ing and -ed forms are common before nouns: increasing demand, increased costs.",
+    "mistakes": "Use by for the size of the change and to for the final figure: \"The price increased by 20 dollars\" (the change), but \"increased to 120 dollars\" (the new price). Mixing them up changes the meaning.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "The -crease part comes from Latin crescere, to grow, like the crescent moon that grows night by night. To increase is to grow.",
+    "formation": "From Latin increscere: in- + crescere (to grow). It is the base word of this family.",
+    "affixes": [
+     "in-"
+    ],
+    "forms": [
+     "increases",
+     "increased",
+     "increasing"
+    ]
+   },
+   {
+    "word": "increase",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A rise in the number, amount or level of something.",
+    "bn": "বৃদ্ধি",
+    "ipa": "/ˈɪnkriːs/",
+    "say": "IN-krees",
+    "ex": {
+     "everyday": "Everyone in the building is complaining about the increase in rent.",
+     "professional": "The manager asked for a small increase in the training budget.",
+     "speaking": "I've noticed a big increase in the number of cafés in my neighborhood.",
+     "writing": "A sharp increase in car ownership usually brings more noise and air pollution to a city."
+    },
+    "syn": [
+     "rise",
+     "growth"
+    ],
+    "ant": [
+     "decrease",
+     "fall",
+     "reduction"
+    ],
+    "col": [
+     "an increase in",
+     "a sharp increase",
+     "a steady increase",
+     "a pay increase",
+     "a price increase",
+     "on the increase"
+    ],
+    "grammar": "Countable or uncountable noun. Prepositions: an increase in something (an increase in prices); an increase of + amount (an increase of 5 percent). \"On the increase\" means becoming more common. As a noun the stress is on the first syllable: IN-crease.",
+    "mistakes": "Say \"an increase in prices\", not \"an increase of prices\". Use of only before the amount: \"an increase of 50 dollars\". In speech, remember the stress: the noun is IN-crease, the verb is in-CREASE.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Noun = stress first (IN-crease); verb = stress second (in-CREASE). The same happens in REcord / reCORD and IMport / imPORT.",
+    "formation": "increase (verb) used as a noun → increase (noun). The spelling is the same; only the stress moves to the first syllable.",
+    "affixes": [
+     "in-"
+    ],
+    "forms": [
+     "increases"
+    ]
+   },
+   {
+    "word": "increasingly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "More and more as time passes.",
+    "bn": "ক্রমশ; ক্রমবর্ধমানভাবে; দিন দিন আরও",
+    "ipa": "/ɪnˈkriːsɪŋli/",
+    "say": "in-KREE-sing-lee",
+    "ex": {
+     "everyday": "It is increasingly hard to find a cheap flat near the city center.",
+     "professional": "Customers increasingly expect a reply within a few hours.",
+     "speaking": "I'm increasingly interested in cooking, so I try a new recipe every weekend.",
+     "writing": "Young people are increasingly dependent on their phones for news and entertainment."
+    },
+    "syn": [
+     "more and more",
+     "progressively"
+    ],
+    "ant": [
+     "less and less"
+    ],
+    "col": [
+     "increasingly popular",
+     "increasingly difficult",
+     "increasingly common",
+     "increasingly important",
+     "become increasingly",
+     "increasingly clear"
+    ],
+    "grammar": "Adverb. Before an adjective (increasingly popular) or before the main verb (People increasingly shop online). It often follows become: \"It became increasingly clear that...\". In formal writing it replaces \"more and more\".",
+    "mistakes": "Do not use increasingly together with a comparative. Say \"increasingly difficult\", not \"increasingly more difficult\", because increasingly already means \"more and more\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "increasingly = \"more and more\" in one word. More and more popular → increasingly popular.",
+    "formation": "increase (verb) + -ing → increasing (adjective); increasing + -ly → increasingly (adverb). The final e of increase is dropped before -ing.",
+    "affixes": [
+     "in-",
+     "-ing",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

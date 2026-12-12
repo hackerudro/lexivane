@@ -1,0 +1,827 @@
+[
+ {
+  "id": "candidate",
+  "base": "candidate",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "politics",
+   "employment",
+   "education"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A candidate is a person who is trying to be elected or to get a job, or a person who is taking an exam. Candidacy is the fact of being a candidate, especially in an election. Candidature has the same meaning as candidacy; it is used mainly in British and South Asian English, often in formal letters about jobs.",
+  "root": {
+   "form": "candidatus",
+   "origin": "Latin",
+   "meaning": "dressed in white, from candidus (white): in ancient Rome, men who wanted to be elected wore white clothes"
+  },
+  "usage": {
+   "basic": "Each person who wants the manager's job will be interviewed on Monday.",
+   "improved": "Each candidate for the manager's job will be interviewed on Monday.",
+   "target": "candidate",
+   "why": "\"Candidate\" is the exact word for a person who is being considered for a job or a position. It is shorter and sounds professional.",
+   "avoid": "Do not use \"candidate\" for people who take part in a game or a show. \"The candidates in the cooking show\" sounds wrong; say \"the contestants\"."
+  },
+  "related": [
+   {
+    "word": "applicant",
+    "note": "A person who has formally asked for a job or a place by sending an application. An applicant becomes a candidate when the employer starts to consider them seriously."
+   },
+   {
+    "word": "nominee",
+    "note": "A person whom others have officially suggested for a position or a prize."
+   },
+   {
+    "word": "contestant",
+    "note": "A person who takes part in a competition, a quiz or a game show."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "candid",
+    "note": "Honest and direct in what you say. It goes back to the same Latin word for \"white\", but it is a separate word family and has nothing to do with elections or jobs."
+   }
+  ],
+  "members": [
+   {
+    "word": "candidate",
+    "pos": "noun",
+    "role": "base",
+    "def": "A person who is trying to be elected to a position or to be chosen for a job; also a person who is taking an exam.",
+    "bn": "প্রার্থী; পরীক্ষার্থী",
+    "ipa": "/ˈkændɪdeɪt/",
+    "say": "KAN-dih-dayt",
+    "ex": {
+     "everyday": "My neighbor is a candidate in the local election.",
+     "professional": "We interviewed five candidates and offered the job to the second one.",
+     "speaking": "When I was a candidate for my first job, I practiced my answers in front of a mirror.",
+     "writing": "Voters can make a sensible choice only when every candidate explains their policies clearly."
+    },
+    "syn": [
+     "applicant",
+     "contender",
+     "nominee"
+    ],
+    "ant": [],
+    "col": [
+     "a candidate for the job",
+     "a strong candidate",
+     "the successful candidate",
+     "interview a candidate",
+     "a presidential candidate",
+     "stand as a candidate"
+    ],
+    "grammar": "Countable noun. Pattern: a candidate for + a job or position (a candidate for mayor). A person can \"stand as a candidate\" (British English) or \"run as a candidate\" (American English). Many speakers say the last syllable weakly: KAN-dih-dut.",
+    "mistakes": "The preposition is \"for\": \"a candidate for the post\", not \"a candidate of the post\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Roman candidates wore bright white clothes to look clean and honest. Picture a candidate in a spotless white shirt at an interview.",
+    "formation": "From Latin candidatus (dressed in white), from candidus (white). It is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "candidates"
+    ],
+    "senses": [
+     {
+      "id": "candidate|noun#2",
+      "def": "A person or thing that is thought to be suitable for something, or likely to get it.",
+      "bn": "উপযুক্ত ব্যক্তি বা বস্তু",
+      "ex": "The old bridge is a strong candidate for repair this year."
+     }
+    ]
+   },
+   {
+    "word": "candidacy",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The fact of being a candidate, especially in an election.",
+    "bn": "প্রার্থিতা",
+    "ipa": "/ˈkændɪdəsi/",
+    "say": "KAN-dih-duh-see",
+    "ex": {
+     "everyday": "She announced her candidacy for class president at lunch, and half the table cheered.",
+     "professional": "The board supported his candidacy for the position of chairperson.",
+     "speaking": "I'd think very carefully before announcing my candidacy for anything, because I don't enjoy being judged in public.",
+     "writing": "A candidacy that depends entirely on a few rich supporters raises questions about political independence."
+    },
+    "syn": [
+     "candidature"
+    ],
+    "ant": [],
+    "col": [
+     "announce your candidacy",
+     "declare your candidacy",
+     "withdraw your candidacy",
+     "support someone's candidacy",
+     "candidacy for president"
+    ],
+    "grammar": "Countable or uncountable noun, usually with a possessive: her candidacy, the minister's candidacy. Pattern: candidacy for + a position.",
+    "mistakes": "Candidacy is the situation; candidate is the person. Say \"He is a strong candidate\", not \"He is a strong candidacy\", and \"She announced her candidacy\", not \"She announced her candidate\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-cy makes a noun for a state: private → privacy, accurate → accuracy, candidate → candidacy.",
+    "formation": "candidate (noun) + -cy → candidacy (noun); the ending -te is dropped.",
+    "affixes": [
+     "-cy"
+    ],
+    "forms": [
+     "candidacies"
+    ]
+   },
+   {
+    "word": "candidature",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The fact of being a candidate for a job, a place or an election. It means the same as candidacy and is used mainly in British and South Asian English.",
+    "bn": "প্রার্থিতা",
+    "ipa": "/ˈkændɪdətʃər/",
+    "say": "KAN-dih-duh-chur",
+    "ex": {
+     "everyday": "My cousin's candidature for the scholarship was accepted after he sent the missing documents.",
+     "professional": "We regret that your candidature cannot be considered, because the application arrived after the closing date.",
+     "speaking": "I withdrew my candidature for the post when I learned that the job was in another city.",
+     "writing": "A candidature should be judged on merit alone, not on personal connections."
+    },
+    "syn": [
+     "candidacy"
+    ],
+    "ant": [],
+    "col": [
+     "withdraw your candidature",
+     "announce your candidature",
+     "support a candidature",
+     "reject a candidature",
+     "candidature for the post"
+    ],
+    "grammar": "Countable or uncountable noun; formal. It is common in official letters about jobs and exams in British and South Asian English. In American English the normal word is candidacy.",
+    "mistakes": "Do not use it for the person: \"He is a good candidate\", not \"He is a good candidature\". When you write for American readers, choose candidacy.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-ure as in signature and departure. You often meet it in official letters: \"your candidature\".",
+    "formation": "candidate (noun) + -ure → candidature (noun); the final e is dropped.",
+    "affixes": [
+     "-ure"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "contagious",
+  "base": "contagious",
+  "lists": [
+   "healthcare",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "society"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Contagious is the adjective: a contagious disease passes from one person to another, and a contagious feeling, such as laughter, spreads quickly through a group. Contagion is the noun: the spread of a disease by contact, or the fast spread of a feeling or a problem.",
+  "root": {
+   "form": "con- + tangere",
+   "origin": "Latin",
+   "meaning": "together + to touch: passing on by touching"
+  },
+  "usage": {
+   "basic": "Stay at home, because other people can easily catch this illness from you.",
+   "improved": "Stay at home, because this illness is highly contagious.",
+   "target": "contagious",
+   "why": "\"Contagious\" says in one word that the illness passes from person to person. \"Highly contagious\" is the usual way to say that it passes very easily.",
+   "avoid": "Do not use \"contagious\" for things that are simply popular. \"This phone is contagious among teenagers\" sounds wrong; say \"very popular\". Keep it for diseases, and for feelings or behavior that people catch from each other, such as laughter, yawning or panic."
+  },
+  "related": [
+   {
+    "word": "infectious",
+    "note": "Caused by germs that can enter the body. In everyday English it is often used like contagious, but strictly a contagious disease is one that passes directly from person to person."
+   },
+   {
+    "word": "catching",
+    "note": "An informal adjective with the same meaning, used after be: \"Don't come too close, it might be catching.\""
+   },
+   {
+    "word": "spread",
+    "note": "The ordinary verb and noun for moving from one person or place to many: the disease spread quickly; the spread of the disease."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "contiguous",
+    "note": "A formal word meaning touching or next to each other, used for land and areas (two contiguous fields). It has nothing to do with disease."
+   }
+  ],
+  "members": [
+   {
+    "word": "contagious",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Passing easily from one person to another. It is used for a disease, and also for a feeling or habit such as laughter or fear.",
+    "bn": "ছোঁয়াচে; সংক্রামক",
+    "ipa": "/kənˈteɪdʒəs/",
+    "say": "kun-TAY-jus",
+    "ex": {
+     "everyday": "Keep your son at home until the rash is no longer contagious.",
+     "professional": "Staff with a contagious illness must not work in the kitchen.",
+     "speaking": "My best friend's laugh is so contagious that I start laughing before I even hear the joke.",
+     "writing": "Because the disease is highly contagious, crowded housing allows it to spread quickly."
+    },
+    "syn": [
+     "infectious",
+     "catching",
+     "communicable"
+    ],
+    "ant": [
+     "non-contagious"
+    ],
+    "col": [
+     "highly contagious",
+     "a contagious disease",
+     "contagious laughter",
+     "contagious enthusiasm",
+     "no longer contagious",
+     "a contagious smile"
+    ],
+    "grammar": "Adjective. Before a noun (a contagious disease) or after be (the flu is contagious). A person can also be contagious: \"You are contagious for about five days.\" Common adverbs before it: highly, extremely, very.",
+    "mistakes": "Do not call every infectious illness contagious. Malaria comes from mosquito bites, not from contact with a sick person, so it is infectious but not contagious. Spelling: contagious, with -gious, not \"contageous\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "CONTAgious and CONTAct begin with the same letters and come from the same Latin root: a contagious disease spreads by contact.",
+    "formation": "From Latin contagio (a touching, contact) + -ous (having this quality) → contagious (adjective).",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "contagion",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The spread of a disease from person to person by contact. Also the quick spread of a feeling, an idea or a problem from one person or place to another.",
+    "bn": "সংক্রমণ; ছোঁয়াচ; রোগের বিস্তার",
+    "ipa": "/kənˈteɪdʒən/",
+    "say": "kun-TAY-jun",
+    "ex": {
+     "everyday": "People stayed away from the market because they were afraid of contagion.",
+     "professional": "The finance team warned that panic selling in one market could cause contagion in others.",
+     "speaking": "I think fear spreads by a kind of contagion, because when one person panics, everyone nearby starts to worry too.",
+     "writing": "Hospitals reduce the risk of contagion by keeping infected patients in separate rooms."
+    },
+    "syn": [
+     "transmission",
+     "spread",
+     "infection"
+    ],
+    "ant": [],
+    "col": [
+     "the risk of contagion",
+     "fear of contagion",
+     "prevent contagion",
+     "financial contagion",
+     "emotional contagion",
+     "the spread of contagion"
+    ],
+    "grammar": "Usually an uncountable noun: the risk of contagion, to prevent contagion. It is a formal word; in everyday speech people say \"the spread of the disease\" or \"catching it\".",
+    "mistakes": "Contagion is not the illness itself. Do not say \"He has a contagion\"; say \"He has a contagious disease\" or \"He has an infection\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "Contagion ends in -ion like infection and transmission. All three name a process of passing something on.",
+    "formation": "From Latin contagio (contact, a touching). Contagion (noun) is the noun beside contagious (adjective); the ending -ion marks a process.",
+    "affixes": [
+     "-ion"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "psychiatry",
+  "base": "psychiatry",
+  "lists": [
+   "healthcare",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "psychology"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Psychiatry is the part of medicine that studies and treats mental illness. A psychiatrist is a doctor who works in this field. Psychiatric is the adjective: connected with mental illness or its treatment (a psychiatric hospital).",
+  "root": {
+   "form": "psykhe + iatreia",
+   "origin": "Greek",
+   "meaning": "mind or soul + healing: the healing of the mind"
+  },
+  "usage": {
+   "basic": "After months of very low mood, he went to a doctor who treats illnesses of the mind.",
+   "improved": "After months of very low mood, he went to a psychiatrist.",
+   "target": "psychiatrist",
+   "why": "\"Psychiatrist\" is the exact name for a medical doctor who treats mental illness and can prescribe medicine. One word replaces a long explanation.",
+   "avoid": "Do not use these words as a joke or an insult about someone's behavior, as in \"You need a psychiatrist!\" It can hurt people who really have a mental illness. Also, do not call every helper a psychiatrist: a counselor or a psychologist is a different profession."
+  },
+  "related": [
+   {
+    "word": "psychologist",
+    "note": "A person trained in psychology, the study of the mind and behavior. A psychologist usually helps people by talking and testing and, unlike a psychiatrist, is not normally a medical doctor."
+   },
+   {
+    "word": "therapy",
+    "note": "Treatment over a period of time. For the mind, it usually means regular talks with a trained person."
+   },
+   {
+    "word": "counselor",
+    "note": "A person trained to listen and give advice about personal problems. A counselor does not prescribe medicine."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "psychic",
+    "note": "A person who claims to read minds or see the future, or the adjective for such powers. It is not a medical word."
+   }
+  ],
+  "members": [
+   {
+    "word": "psychiatry",
+    "pos": "noun",
+    "role": "base",
+    "def": "The part of medicine that deals with illnesses of the mind and how to treat them.",
+    "bn": "মনোরোগবিদ্যা; মানসিক রোগের চিকিৎসাবিজ্ঞান",
+    "ipa": "/saɪˈkaɪətri/",
+    "say": "sy-KY-uh-tree",
+    "ex": {
+     "everyday": "My cousin wants to study psychiatry after she finishes medical school.",
+     "professional": "The hospital has opened a new department of psychiatry for young patients.",
+     "speaking": "I find psychiatry interesting because it mixes medicine with questions about how people think and feel.",
+     "writing": "Greater public investment in psychiatry would allow more people with mental illness to receive early treatment."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "study psychiatry",
+     "a department of psychiatry",
+     "child psychiatry",
+     "a professor of psychiatry",
+     "specialize in psychiatry",
+     "modern psychiatry"
+    ],
+    "grammar": "Uncountable noun: no plural, and no \"a\" or \"the\" when you mean the subject in general (She works in psychiatry). The first letter p is silent.",
+    "mistakes": "Do not confuse psychiatry with psychology. Psychiatry is a branch of medicine, and its doctors can prescribe medicine. Psychology is the wider study of the mind and behavior. Also, do not pronounce the p: say sy-KY-uh-tree.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Psych- is the mind (psychology), and -iatry means healing (as in pediatrics, the healing of children). Psychiatry is the healing of the mind.",
+    "formation": "From Greek psykhe (mind, soul) + iatreia (healing) → psychiatry (noun).",
+    "affixes": [
+     "psych-",
+     "-iatry"
+    ],
+    "forms": []
+   },
+   {
+    "word": "psychiatrist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A medical doctor who is trained to find and treat illnesses of the mind.",
+    "bn": "মনোরোগ বিশেষজ্ঞ; মানসিক রোগের চিকিৎসক",
+    "ipa": "/saɪˈkaɪətrɪst/",
+    "say": "sy-KY-uh-trist",
+    "ex": {
+     "everyday": "Her family doctor advised her to see a psychiatrist about her panic attacks.",
+     "professional": "The clinic employs two psychiatrists and a team of nurses.",
+     "speaking": "I think seeing a psychiatrist should be as normal as seeing a dentist, but where I live many people still feel shy about it.",
+     "writing": "In many rural areas there is not a single psychiatrist, so patients must travel long distances for care."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "see a psychiatrist",
+     "a consultant psychiatrist",
+     "a child psychiatrist",
+     "be referred to a psychiatrist",
+     "a trained psychiatrist"
+    ],
+    "grammar": "Countable noun for a person: a psychiatrist, two psychiatrists. Common patterns: see a psychiatrist, be referred to a psychiatrist.",
+    "mistakes": "A psychiatrist is not the same as a psychologist. A psychiatrist is a medical doctor and can prescribe medicine; a psychologist usually helps people by talking and testing. Do not use the adjective for the person: \"She is a psychiatrist\", not \"She is a psychiatric\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "-ist is the ending for a person with a job or skill (dentist, scientist). A psychiatrist is the -ist of psychiatry.",
+    "formation": "psychiatry (noun) + -ist → psychiatrist (noun, a person). The final y is dropped.",
+    "affixes": [
+     "psych-",
+     "-ist"
+    ],
+    "forms": [
+     "psychiatrists"
+    ]
+   },
+   {
+    "word": "psychiatric",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with illnesses of the mind or with their medical treatment.",
+    "bn": "মনোরোগ সংক্রান্ত; মানসিক রোগের চিকিৎসা বিষয়ক",
+    "ipa": "/ˌsaɪkiˈætrɪk/",
+    "say": "sy-kee-AT-rik",
+    "ex": {
+     "everyday": "He spent two weeks in a psychiatric hospital and is much better now.",
+     "professional": "All new patients receive a full psychiatric assessment in their first week.",
+     "speaking": "In my city, psychiatric care is expensive, so a lot of people just try to manage alone.",
+     "writing": "Governments should treat psychiatric illness as seriously as physical illness when they plan health budgets."
+    },
+    "syn": [
+     "mental"
+    ],
+    "ant": [],
+    "col": [
+     "a psychiatric hospital",
+     "psychiatric treatment",
+     "psychiatric care",
+     "a psychiatric nurse",
+     "a psychiatric disorder",
+     "a psychiatric assessment"
+    ],
+    "grammar": "Adjective, almost always before a noun: psychiatric care, a psychiatric nurse. It is not used with \"very\". Notice the stress: psy-CHI-a-try, but psy-chi-AT-ric.",
+    "mistakes": "Do not use psychiatric to describe a person directly: \"He is psychiatric\" is wrong and sounds rude. Say \"He has a psychiatric illness\" or \"He is a psychiatric patient\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The stress jumps to AT: psychi-AT-ric. A psychiatric ward is the place where psychiatrists work.",
+    "formation": "psychiatry (noun) + -ic → psychiatric (adjective). The final y is dropped and the stress moves to -at-.",
+    "affixes": [
+     "psych-",
+     "-ic"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "respiratory",
+  "base": "respiratory",
+  "lists": [
+   "healthcare",
+   "science",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "science",
+   "environment"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "Respiratory is the adjective: connected with breathing and the lungs (a respiratory disease). Respiration is the noun: the act of breathing, a formal and scientific word. A respirator is a device: a mask that cleans the air you breathe, or a machine that helps a patient to breathe.",
+  "root": {
+   "form": "re- + spirare",
+   "origin": "Latin",
+   "meaning": "again + to breathe: to breathe in and out, again and again"
+  },
+  "usage": {
+   "basic": "Dirty air in big cities causes many illnesses of the nose, throat and lungs.",
+   "improved": "Dirty air in big cities causes many respiratory illnesses.",
+   "target": "respiratory",
+   "why": "\"Respiratory\" covers the nose, the throat and the lungs in one exact word. It is the usual term in health reports and in essays about air pollution.",
+   "avoid": "In everyday talk about yourself, \"respiratory\" and \"respiration\" sound too medical. Say \"I have trouble breathing\" or \"I was breathing fast\", not \"My respiration was fast\"."
+  },
+  "related": [
+   {
+    "word": "breathing",
+    "note": "The ordinary word for taking air in and out. Respiration is its formal and medical name."
+   },
+   {
+    "word": "ventilator",
+    "note": "A hospital machine that moves air in and out of the lungs of a patient who cannot breathe alone. For this machine it is now more common than respirator."
+   },
+   {
+    "word": "pulmonary",
+    "note": "A medical adjective for the lungs only (pulmonary disease). Respiratory is wider: it includes the nose and throat too."
+   },
+   {
+    "word": "inhale",
+    "note": "To breathe in. It names one half of respiration; the other half is exhale."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "perspiration",
+    "note": "Sweat, or the act of sweating. It looks and sounds like respiration, but it is about the skin, not the lungs."
+   }
+  ],
+  "members": [
+   {
+    "word": "respiratory",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Connected with breathing or with the parts of the body used for breathing, such as the nose, throat and lungs.",
+    "bn": "শ্বাসযন্ত্র সংক্রান্ত; শ্বাস-প্রশ্বাস বিষয়ক",
+    "ipa": "/ˈrɛspərəˌtɔri/",
+    "say": "RES-pur-uh-tor-ee",
+    "ex": {
+     "everyday": "The doctor said my cough was caused by a respiratory infection.",
+     "professional": "Workers who cut stone without protection are at risk of respiratory disease.",
+     "speaking": "In winter the air in my city gets very smoky, and a lot of children develop respiratory problems.",
+     "writing": "Cities that reduce traffic fumes can expect fewer cases of respiratory illness among children and older people."
+    },
+    "syn": [
+     "pulmonary"
+    ],
+    "ant": [],
+    "col": [
+     "the respiratory system",
+     "a respiratory infection",
+     "respiratory disease",
+     "respiratory problems",
+     "the respiratory tract",
+     "respiratory failure"
+    ],
+    "grammar": "Adjective, almost always before a noun: the respiratory system, a respiratory infection. It has no comparative form. Many British speakers stress the second syllable instead: rih-SPIR-uh-tree.",
+    "mistakes": "Spelling: respiratory has -ator- in the middle (respir + atory). Do not write \"respitory\" or \"respiratary\". It is not a noun: say \"a respiratory illness\", not \"a respiratory\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "reSPIRatory contains \"spir\", the same piece as in inSPIRe and exPIRe, from the Latin word for breathe. Respiratory = about breathing.",
+    "formation": "From Latin respirare (to breathe) + -atory (connected with) → respiratory (adjective).",
+    "affixes": [
+     "re-",
+     "-ory"
+    ],
+    "forms": []
+   },
+   {
+    "word": "respiration",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of breathing air in and out. It is a formal and medical word for breathing.",
+    "bn": "শ্বাস-প্রশ্বাস; শ্বসন",
+    "ipa": "/ˌrɛspəˈreɪʃən/",
+    "say": "res-puh-RAY-shun",
+    "ex": {
+     "everyday": "The first-aid teacher showed us how to check a person's respiration and pulse.",
+     "professional": "The nurse recorded the patient's temperature, pulse and respiration every four hours.",
+     "speaking": "I learned in a first-aid class that normal respiration is quiet and regular, so noisy breathing can be a warning sign.",
+     "writing": "During hard exercise, respiration becomes faster so that the muscles receive more oxygen."
+    },
+    "syn": [
+     "breathing"
+    ],
+    "ant": [],
+    "col": [
+     "artificial respiration",
+     "the rate of respiration",
+     "normal respiration",
+     "shallow respiration",
+     "pulse and respiration",
+     "cellular respiration"
+    ],
+    "grammar": "Usually an uncountable noun: his respiration is slow, the rate of respiration. In medical notes the plural respirations means single breaths (16 respirations a minute). It is formal; in daily life say \"breathing\".",
+    "mistakes": "Do not use respiration in ordinary conversation where \"breathing\" or \"breath\" is natural. Say \"I was out of breath after the stairs\", not \"I lost my respiration\". Do not confuse it with perspiration, which means sweat.",
+    "cefr": "C1",
+    "freq": "low",
+    "senses": [
+     {
+      "id": "respiration|noun#2",
+      "def": "In biology, the process by which living cells get energy from food, usually with the help of oxygen.",
+      "bn": "কোষীয় শ্বসন",
+      "ex": "Respiration goes on in the cells of a plant by day and by night."
+     }
+    ],
+    "memory": "re + spir + ation: breathing again and again. The same \"spir\" is in inspire, which once meant to breathe in.",
+    "formation": "From Latin respirare (to breathe) + -ation (an action or process) → respiration (noun). It is the noun beside respiratory (adjective).",
+    "affixes": [
+     "re-",
+     "-ation"
+    ],
+    "forms": [
+     "respirations"
+    ]
+   },
+   {
+    "word": "respirator",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A mask worn over the nose and mouth that cleans the air you breathe. Also, a machine in a hospital that helps a very sick person to breathe.",
+    "bn": "বায়ু পরিশোধক মুখোশ; কৃত্রিম শ্বাসযন্ত্র",
+    "ipa": "/ˈrɛspəˌreɪtər/",
+    "say": "RES-puh-ray-tur",
+    "ex": {
+     "everyday": "My father wears a respirator when he sprays paint in the garage.",
+     "professional": "Every worker who enters the dusty area must wear a respirator that fits tightly.",
+     "speaking": "When the smoke from the fires reached our town, I bought a respirator because an ordinary mask was not enough.",
+     "writing": "Employers have a duty to supply respirators wherever workers are exposed to harmful dust or fumes."
+    },
+    "syn": [
+     "mask",
+     "ventilator"
+    ],
+    "ant": [],
+    "col": [
+     "wear a respirator",
+     "a respirator mask",
+     "a dust respirator",
+     "a properly fitted respirator",
+     "be put on a respirator"
+    ],
+    "grammar": "Countable noun: a respirator, two respirators. You wear a respirator (the mask); a patient is on a respirator or is put on a respirator (the hospital machine). For the hospital machine, \"ventilator\" is now the more common word.",
+    "mistakes": "A respirator is a thing, not the act of breathing. Do not write \"His respirator was fast\"; say \"His breathing was fast\". Spelling: it ends in -or, not -er.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "-ator often names a machine or device (generator, calculator, elevator). A respirator is a device for respiration.",
+    "formation": "respir- (to breathe, the stem of respiration) + -ator (a device that does something) → respirator (noun).",
+    "affixes": [
+     "re-",
+     "-ator"
+    ],
+    "forms": [
+     "respirators"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vein",
+  "base": "vein",
+  "lists": [
+   "healthcare",
+   "science"
+  ],
+  "topics": [
+   "healthcare",
+   "science"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "A vein is one of the tubes that carry blood back to the heart. The other two members are built on vena, the Latin word that vein comes from. Intravenous is the adjective: going into a vein (an intravenous drip). Intravenously is the adverb: through a vein. In hospitals both are often shortened to IV.",
+  "root": {
+   "form": "vena",
+   "origin": "Latin",
+   "meaning": "a blood vessel, a vein"
+  },
+  "usage": {
+   "basic": "She was too sick to swallow tablets, so the medicine was put straight into her blood through a needle.",
+   "improved": "She was too sick to swallow tablets, so the medicine was given intravenously.",
+   "target": "intravenously",
+   "why": "One exact word says how the medicine entered the body: through a vein. It is the normal term in hospitals and in health writing.",
+   "avoid": "Do not use \"vein\" for every tube that carries blood. The tubes that take blood away from the heart are arteries. And when you speak to a worried patient or a child, \"a drip\" or \"through a small needle in your arm\" is kinder and clearer than \"intravenously\"."
+  },
+  "related": [
+   {
+    "word": "artery",
+    "note": "A tube that carries blood away from the heart to the rest of the body. Veins bring the blood back."
+   },
+   {
+    "word": "blood vessel",
+    "note": "The general name for any tube that carries blood. Veins and arteries are both blood vessels."
+   },
+   {
+    "word": "drip",
+    "note": "The everyday word for the bag and tube that slowly put liquid into a vein: \"He is on a drip.\""
+   },
+   {
+    "word": "injection",
+    "note": "The act of putting medicine into the body with a needle. Not every injection goes into a vein; many go into a muscle."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "vain",
+    "note": "Same sound, different word. Vain means too proud of your looks, and \"in vain\" means without success."
+   },
+   {
+    "word": "vane",
+    "note": "Same sound again. A weather vane is the pointer on a roof that shows the direction of the wind."
+   }
+  ],
+  "members": [
+   {
+    "word": "vein",
+    "pos": "noun",
+    "role": "base",
+    "def": "One of the thin tubes in your body that carry blood back to your heart.",
+    "bn": "শিরা",
+    "ipa": "/veɪn/",
+    "say": "VAYN",
+    "ex": {
+     "everyday": "When my grandfather lifts something heavy, the veins stand out on his arms.",
+     "professional": "The nurse found a vein in the patient's left arm and took a blood sample.",
+     "speaking": "I hate blood tests, because the nurse can never find my veins and has to try two or three times.",
+     "writing": "Blood returns to the heart through the veins, which have thinner walls than the arteries."
+    },
+    "syn": [
+     "blood vessel"
+    ],
+    "ant": [],
+    "col": [
+     "a vein in the arm",
+     "find a vein",
+     "a blocked vein",
+     "varicose veins",
+     "veins and arteries",
+     "a deep vein"
+    ],
+    "grammar": "Countable noun: a vein, veins. Blood flows through a vein; a needle goes into a vein. The medical adjective for veins is venous (venous blood), a word used mainly by specialists.",
+    "mistakes": "Do not confuse vein with vain. \"We searched in vain\" (without success) is correct; \"We searched in vein\" is a spelling mistake. Also remember that veins carry blood to the heart, and arteries carry it away.",
+    "cefr": "B2",
+    "freq": "medium",
+    "senses": [
+     {
+      "id": "vein|noun#2",
+      "def": "A particular style or mood in speaking or writing, in the phrases \"in the same vein\" and \"in a similar vein\".",
+      "bn": "ধারা; ভঙ্গি; সুর",
+      "ex": "The second speaker continued in the same vein and praised the volunteers."
+     }
+    ],
+    "memory": "vEIn has the same EI and the same \"ay\" sound as EIght and wEIght. And veINs bring blood IN to the heart.",
+    "formation": "Base word. It came into English through French veine from Latin vena (a blood vessel).",
+    "affixes": [],
+    "forms": [
+     "veins"
+    ]
+   },
+   {
+    "word": "intravenous",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Going into a vein, or given through a vein, usually by a needle or a thin tube.",
+    "bn": "শিরায় প্রদত্ত; শিরাপথের",
+    "ipa": "/ˌɪntrəˈviːnəs/",
+    "say": "in-truh-VEE-nus",
+    "ex": {
+     "everyday": "After the operation, my aunt had an intravenous drip in her hand for two days.",
+     "professional": "The patient was given intravenous fluids because he could not drink.",
+     "speaking": "When I had food poisoning, the hospital put me on an intravenous drip, and I felt better within a few hours.",
+     "writing": "Patients who cannot swallow may need intravenous feeding until they are strong enough to eat again."
+    },
+    "syn": [
+     "IV"
+    ],
+    "ant": [
+     "oral"
+    ],
+    "col": [
+     "an intravenous drip",
+     "intravenous fluids",
+     "intravenous antibiotics",
+     "an intravenous injection",
+     "an intravenous line",
+     "intravenous feeding"
+    ],
+    "grammar": "Adjective, almost always before a noun: an intravenous drip, intravenous fluids. Doctors and nurses usually shorten it to IV (say \"eye-vee\"): an IV drip, IV fluids.",
+    "mistakes": "The spelling and the sound follow Latin vena, not the English word vein. Write intravenous, not \"intraveinous\", and say in-truh-VEE-nus, not \"in-truh-VAY-nus\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "intra- means inside (an intranet is a network inside one company). intra + ven + ous: inside a vein.",
+    "formation": "intra- (inside) + ven- (from Latin vena, the source of vein) + -ous → intravenous (adjective).",
+    "affixes": [
+     "intra-",
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "intravenously",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Through a vein; by putting a liquid straight into a vein.",
+    "bn": "শিরাপথে; শিরার মধ্য দিয়ে",
+    "ipa": "/ˌɪntrəˈviːnəsli/",
+    "say": "in-truh-VEE-nus-lee",
+    "ex": {
+     "everyday": "The vet said our cat was too weak to drink, so she was given water intravenously.",
+     "professional": "This drug must be given intravenously by a trained nurse.",
+     "speaking": "I was so weak after the fever that the doctors had to feed me intravenously for a day.",
+     "writing": "Medicines given intravenously enter the blood at once, whereas tablets must first pass through the stomach."
+    },
+    "syn": [
+     "through a vein",
+     "by IV"
+    ],
+    "ant": [
+     "orally"
+    ],
+    "col": [
+     "given intravenously",
+     "fed intravenously",
+     "administered intravenously",
+     "injected intravenously",
+     "delivered intravenously"
+    ],
+    "grammar": "Adverb. It usually comes after a passive verb: be given intravenously, be fed intravenously. It answers the question \"How was the medicine given?\"",
+    "mistakes": "Do not use the adjective where the adverb is needed: \"The drug was given intravenously\", not \"The drug was given intravenous\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "intravenous + ly. Orally = by mouth; intravenously = by vein. Both words name the road the medicine takes.",
+    "formation": "intravenous (adjective) + -ly → intravenously (adverb).",
+    "affixes": [
+     "intra-",
+     "-ous",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

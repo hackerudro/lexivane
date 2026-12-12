@@ -1,0 +1,904 @@
+[
+ {
+  "id": "field",
+  "base": "field",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "environment",
+   "research"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "Field is the noun: an area of open land, especially one where crops grow or farm animals feed; it is also a piece of ground for a sport, and an area of study or work. Field is also a verb: to catch or stop the ball in cricket or baseball, or to deal with questions from many people. A fielder is a player who fields the ball. Fieldwork is study or research done out in the real place, not in a classroom or a laboratory.",
+  "root": {
+   "form": "feld",
+   "origin": "Old English",
+   "meaning": "open land without trees"
+  },
+  "usage": {
+   "basic": "Farmers grow rice in the big pieces of land near our village.",
+   "improved": "Farmers grow rice in the fields near our village.",
+   "target": "fields",
+   "why": "\"Field\" is the exact word for a piece of farm land with clear edges, used for crops or animals. \"Pieces of land\" is correct but vague.",
+   "avoid": "Do not use \"field\" for the land beside a house where flowers or vegetables grow; that is a garden (a yard in American English). For the place where football or cricket is played, British speakers usually say \"pitch\", while Americans say \"field\"."
+  },
+  "related": [
+   {
+    "word": "meadow",
+    "note": "A field of grass and wild flowers, not one used for crops. It is a softer, more poetic word."
+   },
+   {
+    "word": "pitch",
+    "note": "The British word for a piece of ground marked for football, cricket or hockey. American English uses field."
+   },
+   {
+    "word": "farm",
+    "note": "The whole place: the house, the buildings and all the land. One farm usually has several fields."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "filed",
+    "note": "The past form of the verb file (to put papers in order, or to send in a complaint). The letters i and e are in the opposite order, and it is said FYLD, not FEELD."
+   }
+  ],
+  "members": [
+   {
+    "word": "field",
+    "pos": "noun",
+    "role": "base",
+    "def": "An area of open land, often with a fence or a line of bushes around it, where crops grow or farm animals feed.",
+    "bn": "মাঠ; খেত",
+    "ipa": "/fiːld/",
+    "say": "FEELD",
+    "ex": {
+     "everyday": "The children ran across the field to reach the river.",
+     "professional": "The farm manager decided to plant wheat in the largest field this year.",
+     "speaking": "When I was a child, I used to play cricket in a field behind my school.",
+     "writing": "When cities grow, the fields and forests around them are often replaced by roads and houses."
+    },
+    "senses": [
+     {
+      "id": "field|noun#2",
+      "def": "An area of study or work.",
+      "bn": "ক্ষেত্র; বিষয়",
+      "ex": "She is an expert in the field of child health."
+     },
+     {
+      "id": "field|noun#3",
+      "def": "A piece of ground marked for playing a sport.",
+      "bn": "খেলার মাঠ",
+      "ex": "The two teams walked onto the field together."
+     }
+    ],
+    "syn": [
+     "meadow",
+     "pasture"
+    ],
+    "ant": [],
+    "col": [
+     "a field of rice",
+     "work in the fields",
+     "an open field",
+     "a football field",
+     "a field of study",
+     "in the field of medicine"
+    ],
+    "grammar": "Countable noun: a field, two fields. For farm land the usual preposition is \"in\" (cows in a field); for sport it is \"on\" (players on the field). For an area of study: in the field of + noun, or in my field.",
+    "mistakes": "For an area of study, say \"She is an expert in the field of law\", not \"on the field of law\" or \"at the field of law\". For farm work, \"The farmers are working in the fields\" is the natural phrase.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Think of a cricket field: wide, flat and open. A farmer's field is the same kind of open land, and your \"field of study\" is your own piece of ground in the world of knowledge.",
+    "formation": "A simple base word from Old English feld (open land). The meanings \"sports ground\" and \"area of study\" grew later from the idea of a marked piece of open land.",
+    "affixes": [],
+    "forms": [
+     "fields"
+    ]
+   },
+   {
+    "word": "field",
+    "pos": "verb",
+    "role": "derived",
+    "def": "In cricket or baseball, to catch or stop the ball after it has been hit.",
+    "bn": "ফিল্ডিং করা; বল ধরা বা থামানো",
+    "ipa": "/fiːld/",
+    "say": "FEELD",
+    "ex": {
+     "everyday": "My brother fielded the ball cleanly and threw it back to the bowler.",
+     "professional": "The coach wants every player to spend an hour a day fielding.",
+     "speaking": "I'm not much of a batter, but I field well because I can run fast.",
+     "writing": "A team that fields badly will often lose a close match, however strong its batting may be."
+    },
+    "senses": [
+     {
+      "id": "field|verb#2",
+      "def": "To answer or deal with questions, phone calls or complaints, often a large number of them.",
+      "bn": "প্রশ্ন বা অভিযোগ সামলানো",
+      "ex": "The manager fielded questions from reporters for almost an hour."
+     },
+     {
+      "id": "field|verb#3",
+      "def": "To choose a team or a person to take part in a game or an election.",
+      "bn": "দল বা প্রার্থী নামানো",
+      "ex": "The club fielded a very young team in the final."
+     }
+    ],
+    "syn": [
+     "catch",
+     "stop"
+    ],
+    "ant": [
+     "bat"
+    ],
+    "col": [
+     "field the ball",
+     "field well",
+     "field first",
+     "field questions",
+     "field calls",
+     "field a team"
+    ],
+    "grammar": "Usually transitive: field the ball, field a question, field a team. In cricket it is also used with no object: \"We fielded first\" means the other team batted first. Regular verb: fielded, fielding.",
+    "mistakes": "Do not add a preposition after it. Say \"She fielded the questions calmly\", not \"She fielded to the questions\" or \"fielded with the questions\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "In cricket one team bats and the other team is out in the FIELD. What they do there is the verb: they field. A speaker who \"fields questions\" catches them one by one, like balls.",
+    "formation": "field (noun) → field (verb), with no change in form. The players who stand out in the field are the ones who field the ball.",
+    "affixes": [],
+    "forms": [
+     "fields",
+     "fielded",
+     "fielding"
+    ]
+   },
+   {
+    "word": "fielder",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A player in cricket or baseball whose job is to catch or stop the ball after it has been hit.",
+    "bn": "ফিল্ডার",
+    "ipa": "/ˈfiːldər/",
+    "say": "FEEL-der",
+    "ex": {
+     "everyday": "The fielder dived to his left and caught the ball with one hand.",
+     "professional": "The sports reporter wrote that the youngest fielder had saved the match.",
+     "speaking": "I was never a good batter at school, but I was a quick fielder.",
+     "writing": "In cricket, a skilled fielder can change the result of a match as much as a good bowler can."
+    },
+    "syn": [],
+    "ant": [
+     "batter"
+    ],
+    "col": [
+     "a brilliant fielder",
+     "the nearest fielder",
+     "place the fielders",
+     "a fielder catches the ball",
+     "a close fielder"
+    ],
+    "grammar": "Countable noun for a person: a fielder, the fielders. Baseball also has the compound words infielder and outfielder.",
+    "mistakes": "A fielder is a player in a game, not a person who works on the land. Someone who works in the fields is a farm worker or a farmer, not a \"fielder\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "field + -er, like teach and teacher: the fielder is the person who fields.",
+    "formation": "field (verb) + -er (a person who does the action) → fielder (noun).",
+    "affixes": [
+     "-er"
+    ],
+    "forms": [
+     "fielders"
+    ]
+   },
+   {
+    "word": "fieldwork",
+    "pos": "noun",
+    "role": "derived",
+    "def": "Study or research that is done in the real place, outside the classroom, the office or the laboratory.",
+    "bn": "মাঠপর্যায়ের কাজ; ক্ষেত্রসমীক্ষা",
+    "ipa": "/ˈfiːldwɜːrk/",
+    "say": "FEELD-wurk",
+    "ex": {
+     "everyday": "My sister is away for two weeks doing fieldwork in a fishing village.",
+     "professional": "The survey team will finish its fieldwork before the rainy season begins.",
+     "speaking": "The part of my geography course I enjoyed most was the fieldwork, because we actually went to the river and measured it.",
+     "writing": "Fieldwork gives students practical experience that they cannot gain from textbooks alone."
+    },
+    "syn": [
+     "field research"
+    ],
+    "ant": [],
+    "col": [
+     "do fieldwork",
+     "carry out fieldwork",
+     "fieldwork in a village",
+     "geography fieldwork",
+     "months of fieldwork",
+     "a fieldwork trip"
+    ],
+    "grammar": "Uncountable noun: no plural and no \"a\". Say \"do fieldwork\" or \"carry out fieldwork\". It is normally written as one word; \"field work\" as two words is also seen.",
+    "mistakes": "Do not say \"a fieldwork\" or \"fieldworks\". Say \"We did some fieldwork\" or \"a piece of fieldwork\". The verb is \"do\" or \"carry out\", not \"make\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "field + work: work done out in the field, where the real people and things are, not at a desk.",
+    "formation": "field (noun) + work (noun) → fieldwork (noun), a compound written as one word. Here \"the field\" means the real place where things happen, outside the classroom or laboratory.",
+    "affixes": [],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "weed",
+  "base": "weed",
+  "lists": [
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "environment"
+  ],
+  "level": "B1",
+  "priority": 3,
+  "relation": "Weed is the noun: a wild plant that grows where people do not want it, for example in a garden or among crops. Weed is also the verb: to take these plants out of the ground. To weed out means to remove the people or things that are not good enough. Seaweed is a plant that grows in the sea; the word is built from sea + weed, although seaweed is often useful and some kinds are eaten.",
+  "root": {
+   "form": "weod",
+   "origin": "Old English",
+   "meaning": "a small wild plant; grass"
+  },
+  "usage": {
+   "basic": "I spent the morning taking the wild plants out of the vegetable garden.",
+   "improved": "I spent the morning weeding the vegetable garden.",
+   "target": "weeding",
+   "why": "One verb, \"weed\", says the whole action: finding the unwanted plants and pulling them out. It is the word that gardeners and farmers really use.",
+   "avoid": "\"Weed\" is also a very informal word for the drug cannabis. In formal writing about drugs, use \"cannabis\" or \"marijuana\", and remember this meaning so that a sentence such as \"He sells weed\" is not misunderstood."
+  },
+  "related": [
+   {
+    "word": "pest",
+    "note": "An insect or small animal that damages crops. Weeds and pests are the two great enemies of a farmer."
+   },
+   {
+    "word": "herbicide",
+    "note": "The formal, scientific word for a chemical that kills weeds. In everyday English people say weedkiller."
+   },
+   {
+    "word": "algae",
+    "note": "The scientific name for the large group of simple water plants that includes seaweed."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "we'd",
+    "note": "The short form of \"we would\" or \"we had\". It sounds exactly the same as weed, but it is always written with an apostrophe."
+   }
+  ],
+  "members": [
+   {
+    "word": "weed",
+    "pos": "noun",
+    "role": "base",
+    "def": "A wild plant that grows where it is not wanted, especially in a garden or among crops.",
+    "bn": "আগাছা",
+    "ipa": "/wiːd/",
+    "say": "WEED",
+    "ex": {
+     "everyday": "The path behind our house is full of weeds after the rain.",
+     "professional": "The farm adviser showed the workers how to control weeds without strong chemicals.",
+     "speaking": "My father hates weeds, so he checks his vegetable garden almost every evening.",
+     "writing": "Weeds compete with crops for water, light and food from the ground, so farmers must keep them under control."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "pull up weeds",
+     "be full of weeds",
+     "control weeds",
+     "garden weeds",
+     "be overgrown with weeds"
+    ],
+    "grammar": "Countable noun, usually plural: a weed, weeds. A place can be \"full of weeds\" or \"overgrown with weeds\". A chemical that kills them is called weedkiller (often written weed killer in American English).",
+    "mistakes": "Not every wild plant is a weed. A weed is a plant in the wrong place, one that people do not want there. For the wild plants of a forest or a hillside, say \"wild plants\", not \"weeds\".",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "WEED rhymes with SPEED, and weeds grow with great speed: leave a garden alone for two weeks and they are everywhere.",
+    "formation": "A simple base word from Old English weod (a small wild plant).",
+    "affixes": [],
+    "forms": [
+     "weeds"
+    ]
+   },
+   {
+    "word": "weed",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To take the unwanted wild plants out of a garden or a field.",
+    "bn": "আগাছা তোলা; নিড়ানি দেওয়া",
+    "ipa": "/wiːd/",
+    "say": "WEED",
+    "ex": {
+     "everyday": "I need to weed the flower beds before the guests arrive.",
+     "professional": "The gardeners weed the rose beds in the park once a week during the summer.",
+     "speaking": "On weekends I help my mother weed her little vegetable garden, and honestly I find it relaxing.",
+     "writing": "On small farms, families often weed their fields by hand, which takes many hours of labor."
+    },
+    "senses": [
+     {
+      "id": "weed|verb#2",
+      "def": "Weed out: to find and remove the people or things that are not wanted or not good enough.",
+      "bn": "বাছাই করে বাদ দেওয়া; ছেঁটে ফেলা",
+      "ex": "The first interview is used to weed out candidates who lack the basic skills."
+     }
+    ],
+    "syn": [],
+    "ant": [],
+    "col": [
+     "weed the garden",
+     "weed the flower beds",
+     "weed by hand",
+     "weed out weak candidates",
+     "weed out mistakes"
+    ],
+    "grammar": "Transitive (weed the garden) or with no object (\"I was weeding all morning\"). Regular verb: weeded, weeding. Phrasal verb: weed out + the people or things that are removed (weed out errors).",
+    "mistakes": "The object of \"weed\" is the place, not the plants. Say \"weed the garden\", not \"weed the weeds\". For the plants themselves, say \"pull up the weeds\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "To weed a garden is to take the weeds away, just as to dust a shelf is to take the dust away. The verb removes the noun.",
+    "formation": "weed (noun) → weed (verb), with no change in form. The verb means to remove the thing that the noun names, like \"dust\" and \"peel\".",
+    "affixes": [],
+    "forms": [
+     "weeds",
+     "weeded",
+     "weeding"
+    ]
+   },
+   {
+    "word": "seaweed",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A plant that grows in the sea or on rocks at the edge of the sea.",
+    "bn": "সামুদ্রিক শৈবাল",
+    "ipa": "/ˈsiːwiːd/",
+    "say": "SEE-weed",
+    "ex": {
+     "everyday": "After the storm, the beach was covered with dark green seaweed.",
+     "professional": "The restaurant buys dried seaweed from a supplier on the coast.",
+     "speaking": "The first time I tried seaweed in a soup, I was surprised that it tasted quite good.",
+     "writing": "In some coastal areas, seaweed is farmed as a source of both food and income."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "dried seaweed",
+     "a piece of seaweed",
+     "seaweed farming",
+     "be covered with seaweed",
+     "seaweed soup"
+    ],
+    "grammar": "Usually uncountable: some seaweed, a piece of seaweed. The plural \"seaweeds\" is used only for different kinds, mostly in science writing.",
+    "mistakes": "Do not say \"a seaweed\" for one piece. Say \"a piece of seaweed\" or \"some seaweed\". Write it as one word, not \"sea weed\".",
+    "cefr": "B2",
+    "freq": "low",
+    "memory": "sea + weed: the \"weed\" of the sea. On land a weed is unwanted, but seaweed is often welcome: people cook it, eat it and even farm it.",
+    "formation": "sea (noun) + weed (noun) → seaweed (noun), a compound written as one word. Here \"weed\" keeps its older, wider meaning of a small wild plant, so seaweed is not always something unwanted.",
+    "affixes": [],
+    "forms": [
+     "seaweeds"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "language",
+  "base": "language",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "education",
+   "culture",
+   "society"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Language is the noun: the system of words that people use to speak and write, or the words of one country or group, such as Bengali or English. Body language is the way people show their feelings with the face, hands and body, without words. Sign language is a full language made of hand movements, used mainly by people who cannot hear. Both are built on the word language: the word in front says what kind of \"language\" it is.",
+  "root": {
+   "form": "lingua",
+   "origin": "Latin",
+   "meaning": "tongue; speech. It reached English through Old French langage. The same Latin word gives linguistic and bilingual, which are separate families."
+  },
+  "usage": {
+   "basic": "She could see from the way he sat and moved that he was nervous.",
+   "improved": "She could see from his body language that he was nervous.",
+   "target": "body language",
+   "why": "\"Body language\" names in two words all the signals people give with the face, hands and body. It is the usual expression in everyday talk and in advice about interviews.",
+   "avoid": "Do not use \"language\" for a single word or sentence. \"He said a bad language\" is not English; say \"He used bad language\" (no \"a\") or \"He said a rude word\"."
+  },
+  "related": [
+   {
+    "word": "speech",
+    "note": "Spoken language, or the ability to speak. Language covers speaking, writing and signing; speech is only the spoken part."
+   },
+   {
+    "word": "dialect",
+    "note": "A form of a language that is spoken in one area, with some different words and sounds."
+   },
+   {
+    "word": "linguistic",
+    "note": "The adjective for things connected with language (linguistic skills). It comes from the same Latin root, lingua, but belongs to a separate family."
+   },
+   {
+    "word": "gesture",
+    "note": "One movement of the hand or head that shows a meaning. Gestures are a part of body language."
+   }
+  ],
+  "members": [
+   {
+    "word": "language",
+    "pos": "noun",
+    "role": "base",
+    "def": "The system of words and rules that people use to speak and write; also the words used in one country or by one group of people.",
+    "bn": "ভাষা",
+    "ipa": "/ˈlæŋɡwɪdʒ/",
+    "say": "LANG-gwij",
+    "ex": {
+     "everyday": "My grandmother speaks three languages, but she never went to school.",
+     "professional": "Please write the report in simple language so that every customer can understand it.",
+     "speaking": "English is my second language, so I still practice it every day by talking with my friends.",
+     "writing": "Learning a foreign language at a young age helps children to understand other cultures."
+    },
+    "senses": [
+     {
+      "id": "language|noun#2",
+      "def": "A system of words and signs used to write instructions for a computer.",
+      "bn": "প্রোগ্রামিং ভাষা",
+      "ex": "Which programming language did you learn first?"
+     }
+    ],
+    "syn": [
+     "tongue",
+     "speech"
+    ],
+    "ant": [],
+    "col": [
+     "learn a language",
+     "speak a language",
+     "a foreign language",
+     "first language",
+     "language skills",
+     "bad language"
+    ],
+    "grammar": "Countable for one language (a language, two languages); uncountable for language in general or for a style of words (formal language, bad language). With a name, say \"English\" or \"the English language\"; \"the English\" alone means the people.",
+    "mistakes": "Do not say \"I can speak English language\". Say \"I can speak English\" or, more formally, \"the English language\". Watch the spelling too: l-a-n-g-u-a-g-e, with the u before the a.",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "The lang- in language once meant \"tongue\". English still says \"mother tongue\" for a first language: the tongue makes the language.",
+    "formation": "From Old French langage, which comes from Latin lingua (tongue, speech). The ending -age is a French noun ending, as in message and village, but in English language is learned as one whole word.",
+    "affixes": [],
+    "forms": [
+     "languages"
+    ]
+   },
+   {
+    "word": "body language",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The way people show what they feel or think through the position and movements of the body and face, not through words.",
+    "bn": "শরীরী ভাষা; অঙ্গভঙ্গির ভাষা",
+    "ipa": "/ˈbɑːdi ˌlæŋɡwɪdʒ/",
+    "say": "BAH-dee lang-gwij",
+    "ex": {
+     "everyday": "His body language told me he was bored, even though he kept smiling.",
+     "professional": "In a job interview, your body language matters almost as much as your answers.",
+     "speaking": "I pay attention to people's body language, because it often shows how they really feel.",
+     "writing": "Teachers who can read the body language of their students notice confusion before anyone asks a question."
+    },
+    "syn": [
+     "nonverbal communication"
+    ],
+    "ant": [],
+    "col": [
+     "read someone's body language",
+     "positive body language",
+     "open body language",
+     "negative body language",
+     "confident body language"
+    ],
+    "grammar": "Uncountable: no plural and no \"a\". It is written as two words. A possessive often comes before it: his body language, the speaker's body language.",
+    "mistakes": "Do not say \"a body language\" or \"body languages\". Say \"Her body language was friendly\". You \"read\" body language; you do not \"listen to\" it.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Your body \"speaks\" a language of its own: folded arms, a smile, eyes fixed on the floor. That silent speaking is body language.",
+    "formation": "body (noun) + language (noun) → body language (noun), a compound written as two words. \"Language\" is used here in a wider way: not words, but signals that carry meaning.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "sign language",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A language that uses movements of the hands, face and body in place of spoken words, used mainly by people who cannot hear.",
+    "bn": "ইশারা ভাষা; সাংকেতিক ভাষা",
+    "ipa": "/ˈsaɪn ˌlæŋɡwɪdʒ/",
+    "say": "SYNE lang-gwij",
+    "ex": {
+     "everyday": "My cousin is deaf, so the whole family learned sign language to talk with her.",
+     "professional": "The hospital has a member of staff who can explain treatment in sign language.",
+     "speaking": "I'd love to learn sign language one day, because I think more people should be able to use it.",
+     "writing": "Television news with sign language allows deaf viewers to follow public events."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "use sign language",
+     "learn sign language",
+     "communicate in sign language",
+     "a sign language interpreter",
+     "sign language classes"
+    ],
+    "grammar": "Uncountable when it means this way of communicating (use sign language, in sign language); countable for the separate languages of different countries (the sign languages of the world). The verb for using it is \"sign\".",
+    "mistakes": "Sign language is not just pointing and simple gestures, and it is not one language for the whole world: different countries have their own sign languages, each with its own grammar. Also say \"in sign language\", not \"by sign language\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "sign + language: a language you can see. Each hand sign does the work that a spoken word does.",
+    "formation": "sign (noun: a movement that carries a meaning) + language (noun) → sign language (noun), a compound written as two words.",
+    "affixes": [],
+    "forms": [
+     "sign languages"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "degree",
+  "base": "degree",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "ielts"
+  ],
+  "topics": [
+   "education",
+   "employment"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Degree is the noun. Its oldest meaning is a step or level on a scale, and all its modern meanings come from that idea: the qualification a university gives when you finish a course (a degree in law), a unit for measuring temperature or angles (30 degrees), and an amount or level of something (a high degree of skill). A bachelor's degree is the first university degree. A master's degree is the higher degree that some people take after it.",
+  "root": {
+   "form": "de- + gradus",
+   "origin": "Latin",
+   "meaning": "down + step: a step of a stair, then a level on any scale. It reached English through Old French degré. The same gradus gives grade and graduate, which are separate families."
+  },
+  "usage": {
+   "basic": "My sister passed her university course in economics last year.",
+   "improved": "My sister earned a degree in economics last year.",
+   "target": "degree",
+   "why": "\"Degree\" is the exact name of the qualification that a university gives, and \"a degree in\" introduces the subject in the natural way.",
+   "avoid": "Do not use \"degree\" for a school certificate or a short training course. \"I got a degree from a three-week computer course\" is wrong; say \"a certificate\"."
+  },
+  "related": [
+   {
+    "word": "qualification",
+    "note": "The general word for any exam passed or course completed that makes you fit for a job. A degree is one kind of qualification."
+   },
+   {
+    "word": "diploma",
+    "note": "The paper or the qualification from a school or a shorter course. In most countries it is below a degree."
+   },
+   {
+    "word": "extent",
+    "note": "How far something is true. \"To some extent\" and \"to some degree\" mean the same."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "grade",
+    "note": "A mark for a piece of work (grade A) or a year of school (grade 5). It comes from the same Latin word for \"step\", but it is not a university qualification."
+   },
+   {
+    "word": "decree",
+    "note": "An official order from a ruler or a court. Only one letter is different, but the meaning has nothing to do with study or measuring."
+   }
+  ],
+  "members": [
+   {
+    "word": "degree",
+    "pos": "noun",
+    "role": "base",
+    "def": "The qualification that a university or college gives to a student who has completed a course of study.",
+    "bn": "ডিগ্রি; বিশ্ববিদ্যালয়ের উপাধি",
+    "ipa": "/dɪˈɡriː/",
+    "say": "dih-GREE",
+    "ex": {
+     "everyday": "My brother has a degree in physics, but he now works as a photographer.",
+     "professional": "The job requires a degree in accounting and two years of experience.",
+     "speaking": "I'm in the final year of my degree, so I'm spending most of my time on my project.",
+     "writing": "A university degree no longer guarantees a well-paid job, so graduates also need practical skills."
+    },
+    "senses": [
+     {
+      "id": "degree|noun#2",
+      "def": "A unit for measuring temperature or the size of an angle, written with the sign °.",
+      "bn": "ডিগ্রি (তাপমাত্রা বা কোণের একক)",
+      "ex": "It was 38 degrees in the shade yesterday afternoon."
+     },
+     {
+      "id": "degree|noun#3",
+      "def": "An amount or level of something.",
+      "bn": "মাত্রা; পরিমাণ",
+      "ex": "Nursing needs a high degree of patience."
+     }
+    ],
+    "syn": [
+     "qualification"
+    ],
+    "ant": [],
+    "col": [
+     "a degree in law",
+     "earn a degree",
+     "a university degree",
+     "a degree course",
+     "a high degree of",
+     "to some degree"
+    ],
+    "grammar": "Countable noun. Qualification: a degree in + subject (a degree in history), from + a university; verbs: do, get, earn, complete, have a degree. Measuring: 30 degrees, but 1 degree. Amount: a degree of + uncountable noun (a degree of risk), to some degree.",
+    "mistakes": "Say \"a degree in economics\", not \"a degree of economics\" or \"a degree on economics\". \"Degree of\" is for an amount: \"a high degree of risk\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "Think of a ladder. Each step is one degree: the temperature climbs by degrees, and a university degree is a step up the ladder of education.",
+    "formation": "From Old French degré, built on Latin de- (down) + gradus (step). The first meaning was a step of a stair, then a level on a scale. Temperature, angles and stages of study are all counted in such levels, which is why one word serves for all three.",
+    "affixes": [],
+    "forms": [
+     "degrees"
+    ]
+   },
+   {
+    "word": "bachelor's degree",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The first degree that a student gets at a university, usually after three or four years of study.",
+    "bn": "স্নাতক ডিগ্রি",
+    "ipa": "/ˈbætʃələrz dɪˌɡriː/",
+    "say": "BACH-uh-lurz dih-gree",
+    "ex": {
+     "everyday": "My cousin finished her bachelor's degree last summer and is now looking for work.",
+     "professional": "Applicants must hold a bachelor's degree in nursing or a related subject.",
+     "speaking": "I did my bachelor's degree in my home city, and then I moved abroad for further study.",
+     "writing": "In many professions, a bachelor's degree is now the lowest qualification that employers will accept."
+    },
+    "syn": [
+     "undergraduate degree",
+     "first degree"
+    ],
+    "ant": [],
+    "col": [
+     "a bachelor's degree in",
+     "hold a bachelor's degree",
+     "complete a bachelor's degree",
+     "earn a bachelor's degree",
+     "a four-year bachelor's degree"
+    ],
+    "grammar": "Countable: a bachelor's degree, two bachelor's degrees. The subject follows \"in\": a bachelor's degree in chemistry. The apostrophe comes before the s. People also say just \"a bachelor's\". The full titles have no apostrophe and no s: Bachelor of Arts, Bachelor of Science.",
+    "mistakes": "In careful writing the standard form is \"bachelor's degree\", with the apostrophe, not \"bachelors degree\". Do not say \"I passed bachelor\"; say \"I have a bachelor's degree\" or \"I completed my bachelor's degree\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Bachelor's = \"of a bachelor\". In the old universities a bachelor was a young person at the first level of study, so the first degree is the bachelor's degree.",
+    "formation": "bachelor (in the old universities, a person at the first level of study) + 's + degree (noun) → bachelor's degree (noun), a compound written as two words. Today \"bachelor\" alone usually means a man who has never married, so the meaning cannot be guessed from the parts.",
+    "affixes": [],
+    "forms": [
+     "bachelor's degrees"
+    ]
+   },
+   {
+    "word": "master's degree",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A higher university degree that a student can take after a first degree, usually with one or two more years of study.",
+    "bn": "স্নাতকোত্তর ডিগ্রি",
+    "ipa": "/ˈmæstərz dɪˌɡriː/",
+    "say": "MAS-turz dih-gree",
+    "ex": {
+     "everyday": "She is saving money so that she can do a master's degree next year.",
+     "professional": "Our new team leader has a master's degree in public health.",
+     "speaking": "After I finish my first degree, I'd like to do a master's degree abroad, probably in data science.",
+     "writing": "A master's degree allows graduates to study one area in greater depth and may improve their chances of finding skilled work."
+    },
+    "syn": [
+     "postgraduate degree"
+    ],
+    "ant": [],
+    "col": [
+     "a master's degree in",
+     "do a master's degree",
+     "have a master's degree",
+     "study for a master's degree",
+     "a one-year master's degree"
+    ],
+    "grammar": "Countable: a master's degree, two master's degrees. The subject follows \"in\". In speech people often shorten it: \"I'm doing a master's.\" The full titles have no apostrophe and no s: Master of Science, Master of Arts.",
+    "mistakes": "Do not say \"I am doing masters on economics\". Say \"I am doing a master's degree in economics\" or \"a master's in economics\": with \"a\", with the apostrophe, and with \"in\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A master is someone who knows a subject very well. A master's degree shows that you have gone beyond the first level and \"mastered\" more of your subject.",
+    "formation": "master (a person with great knowledge or skill) + 's + degree (noun) → master's degree (noun), a compound written as two words. It names the level above a bachelor's degree.",
+    "affixes": [],
+    "forms": [
+     "master's degrees"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "boss",
+  "base": "boss",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "everyday",
+   "business"
+  ],
+  "topics": [
+   "employment"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "Boss is the noun: the person who is in charge of you at work and tells you what to do. Boss is also an informal verb: to keep telling someone what to do in a way that annoys them, usually in the phrase \"boss around\". Bossy is the adjective for a person who likes giving orders too much.",
+  "root": {
+   "form": "baas",
+   "origin": "Dutch",
+   "meaning": "master; the head of a group of workers"
+  },
+  "usage": {
+   "basic": "My little sister always tells everyone what to do.",
+   "improved": "My little sister is very bossy.",
+   "target": "bossy",
+   "why": "\"Bossy\" says in one word that a person gives orders too much and that this is annoying. It carries the speaker's negative feeling, which the basic sentence does not.",
+   "avoid": "\"Boss\" is informal. In a job application, a report or other formal writing, use \"manager\", \"supervisor\" or \"employer\": write \"I discussed the matter with my manager\", not \"with my boss\"."
+  },
+  "related": [
+   {
+    "word": "manager",
+    "note": "The neutral, more formal word for a person who is in charge of a team, a shop or a department."
+   },
+   {
+    "word": "supervisor",
+    "note": "A person who watches and checks the daily work of a group of workers. Usually one level above them, not the head of the company."
+   },
+   {
+    "word": "employer",
+    "note": "The person or company that pays you to work. It is the formal and legal word; your boss is the person you report to each day."
+   }
+  ],
+  "members": [
+   {
+    "word": "boss",
+    "pos": "noun",
+    "role": "base",
+    "def": "The person who is in charge of you at work and tells you what to do.",
+    "bn": "বস; ঊর্ধ্বতন কর্মকর্তা; কর্তা",
+    "ipa": "/bɔːs/",
+    "say": "BAWSS",
+    "ex": {
+     "everyday": "My boss let me leave early because my son was sick.",
+     "professional": "I will need to ask my boss before I agree to the new deadline.",
+     "speaking": "I get along well with my boss, because she listens to our ideas and never shouts.",
+     "writing": "Employees tend to work harder when they believe that their boss treats them fairly."
+    },
+    "syn": [
+     "manager",
+     "supervisor",
+     "chief"
+    ],
+    "ant": [
+     "employee"
+    ],
+    "col": [
+     "my boss",
+     "a good boss",
+     "a new boss",
+     "ask the boss",
+     "be your own boss",
+     "the big boss"
+    ],
+    "grammar": "Countable noun: a boss, bosses. Usually with a possessive: my boss, her boss. \"Be your own boss\" means to work for yourself. The word is informal; in formal writing, manager or employer is the safer choice.",
+    "mistakes": "The plural is bosses, with -es: \"Both my bosses are away\", not \"my boss's\" or \"my bosss\". The form boss's is the possessive of one boss: \"my boss's office\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "A short word with big power: the boss is the person whose \"yes\" you need before you can go ahead.",
+    "formation": "A simple base word. English took it from Dutch baas (master) in North America, several hundred years ago.",
+    "affixes": [],
+    "forms": [
+     "bosses"
+    ]
+   },
+   {
+    "word": "boss",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To keep telling someone what to do, in a way that annoys them.",
+    "bn": "হুকুম চালানো; খবরদারি করা",
+    "ipa": "/bɔːs/",
+    "say": "BAWSS",
+    "ex": {
+     "everyday": "Stop bossing your little brother around and let him choose the game.",
+     "professional": "A good team leader guides people; she does not boss them around.",
+     "speaking": "I don't like it when a colleague at the same level tries to boss me around.",
+     "writing": "Managers who boss their staff around instead of explaining decisions rarely earn respect."
+    },
+    "syn": [
+     "order around",
+     "push around"
+    ],
+    "ant": [],
+    "col": [
+     "boss someone around",
+     "boss someone about",
+     "boss people around",
+     "stop bossing me around",
+     "be bossed around"
+    ],
+    "grammar": "Transitive and informal, nearly always with \"around\" (British English also uses \"about\"): boss + person + around. A pronoun goes in the middle: \"boss me around\", not \"boss around me\". Regular verb: bossed, bossing.",
+    "mistakes": "Do not use this verb for normal managing. \"She bosses a team of ten\" sounds wrong and rude; say \"She manages a team of ten\". The verb always suggests giving orders in an annoying way.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "To boss someone around is to act like their boss when you are not their boss, or more than a boss should.",
+    "formation": "boss (noun) → boss (verb), with no change in form: to behave like a boss toward someone.",
+    "affixes": [],
+    "forms": [
+     "bosses",
+     "bossed",
+     "bossing"
+    ]
+   },
+   {
+    "word": "bossy",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Always telling other people what to do, in a way they do not like.",
+    "bn": "কর্তৃত্বপরায়ণ; মাতব্বরি স্বভাবের",
+    "ipa": "/ˈbɔːsi/",
+    "say": "BAW-see",
+    "ex": {
+     "everyday": "My older sister was so bossy when we were children that I used to hide from her.",
+     "professional": "He means well, but some colleagues find his manner a little bossy.",
+     "speaking": "I try not to be bossy when I lead a group project, so I ask people what they want to do first.",
+     "writing": "A leader who is seen as bossy may be obeyed, but seldom wins real cooperation."
+    },
+    "syn": [
+     "domineering",
+     "controlling",
+     "pushy"
+    ],
+    "ant": [
+     "easygoing"
+    ],
+    "col": [
+     "a bossy older sister",
+     "a bossy manner",
+     "a bit bossy",
+     "sound bossy",
+     "get bossy"
+    ],
+    "grammar": "Adjective, before a noun (a bossy child) or after be, seem, sound (Don't be so bossy). Comparative bossier, superlative bossiest. It is informal and always negative. The noun is bossiness.",
+    "mistakes": "Bossy does not mean \"like a good boss\" or \"powerful\". It is a criticism. To praise someone, say \"a strong leader\" or \"confident\", not \"bossy\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "boss + y = bossy: acting like everyone's boss, even at home, even in a game.",
+    "formation": "boss (noun) + -y (having the quality of) → bossy (adjective). The word already ends in double s, so nothing else changes.",
+    "affixes": [
+     "-y"
+    ],
+    "forms": [
+     "bossier",
+     "bossiest"
+    ]
+   }
+  ]
+ }
+]

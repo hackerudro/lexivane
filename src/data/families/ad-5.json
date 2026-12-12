@@ -1,0 +1,587 @@
+[
+  {
+    "id": "smuggle",
+    "base": "smuggle",
+    "lists": ["oxford5000", "ielts"],
+    "topics": ["crime", "globalization", "economy"],
+    "level": "B2",
+    "priority": 3,
+    "relation": "To smuggle is to move goods or people secretly and illegally into or out of a country. A smuggler is a person who does this. Smuggling is the crime itself.",
+    "usage": {
+      "basic": "Some people secretly bring gold into the country without telling customs.",
+      "improved": "Some people smuggle gold into the country.",
+      "target": "smuggle",
+      "why": "\"Smuggle\" already contains the ideas \"secretly\", \"illegally\" and \"across a border\", so the sentence becomes short and exact.",
+      "avoid": "Do not use \"smuggle\" for legal trade or for simply carrying something. \"The company smuggles rice from India\" accuses the company of a crime — if the trade is legal, say \"imports rice\"."
+    },
+    "related": [
+      { "word": "trafficking", "note": "Illegal buying and selling, especially of drugs or people. Smuggling is about crossing a border secretly; trafficking is about the illegal trade." },
+      { "word": "import", "note": "To bring goods into a country legally to sell them. Smuggling is the illegal version." },
+      { "word": "contraband", "note": "Goods that are brought into or out of a country illegally — the things that smugglers carry." },
+      { "word": "customs", "note": "The government office at a border or airport that checks goods and collects taxes on them." }
+    ],
+    "lookalikes": [
+      { "word": "struggle", "note": "To try very hard to do something difficult. Similar spelling and rhythm, unrelated meaning." },
+      { "word": "snuggle", "note": "To lie close to someone to feel warm and comfortable. One letter different from smuggle." }
+    ],
+    "members": [
+      {
+        "word": "smuggle",
+        "pos": "verb",
+        "role": "base",
+        "def": "To take goods or people secretly and illegally into or out of a country or place.",
+        "bn": "চোরাচালান করা; পাচার করা",
+        "ipa": "/ˈsmʌɡəl/",
+        "say": "SMUG-ul",
+        "ex": {
+          "everyday": "My friend smuggled some snacks into the cinema in her bag.",
+          "professional": "Customs officers stopped a man who was trying to smuggle rare birds out of the country.",
+          "speaking": "I read about a passenger who tried to smuggle gold bars through the airport inside his shoes.",
+          "writing": "Criminal gangs smuggle weapons across poorly guarded borders, which increases violence in the region."
+        },
+        "syn": ["traffic", "sneak", "bootleg"],
+        "ant": [],
+        "col": ["smuggle drugs", "smuggle goods across the border", "smuggle something into a country", "smuggle out", "smuggle gold", "try to smuggle"],
+        "grammar": "Transitive verb. Patterns: smuggle something INTO / OUT OF / ACROSS / THROUGH a place. In informal speech it is also used for sneaking small things into a place where they are not allowed.",
+        "mistakes": "Do not forget the direction word: \"smuggle drugs into the country\", not \"smuggle drugs the country\". Spelling: double g.",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A sMUGgler looks SMUG (too pleased with himself) when he gets past customs.",
+        "formation": "A verb borrowed from Dutch or Low German in the 1600s. The -le ending is part of the word, not a suffix.",
+        "affixes": [],
+        "forms": ["smuggles", "smuggled", "smuggling"]
+      },
+      {
+        "word": "smuggler",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who takes goods or people secretly and illegally into or out of a country.",
+        "bn": "চোরাকারবারি; পাচারকারী",
+        "ipa": "/ˈsmʌɡlər/",
+        "say": "SMUG-ler",
+        "ex": {
+          "everyday": "The old cave was once used by smugglers to hide tea and silk.",
+          "professional": "Border police arrested four smugglers and seized two trucks of cigarettes.",
+          "speaking": "I saw a documentary about smugglers who carry phones across the river at night.",
+          "writing": "Desperate migrants often pay smugglers large sums for a dangerous journey by sea."
+        },
+        "syn": ["trafficker", "runner"],
+        "ant": [],
+        "col": ["drug smuggler", "people smugglers", "gold smuggler", "a gang of smugglers", "arrest a smuggler"],
+        "grammar": "Countable noun for a person. Usually has a word before it that shows what is smuggled: a drug smuggler, people smugglers.",
+        "mistakes": "Two syllables: SMUG-ler. Do not write \"smuggeler\" — just add r to smuggle.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "smuggle + r: the person who smuggles.",
+        "formation": "smuggle (verb) + -er (a person who does it) → smuggler. Only r is added because the verb ends in e.",
+        "affixes": ["-er"],
+        "forms": ["smugglers"]
+      },
+      {
+        "word": "smuggling",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The crime of taking goods or people secretly and illegally into or out of a country.",
+        "bn": "চোরাচালান; পাচার",
+        "ipa": "/ˈsmʌɡlɪŋ/",
+        "say": "SMUG-ling",
+        "ex": {
+          "everyday": "He was sent to prison for cigarette smuggling.",
+          "professional": "New scanners at the port have reduced smuggling by almost half.",
+          "speaking": "Smuggling is a real problem in the border area where my grandparents live.",
+          "writing": "High import taxes can encourage smuggling, because illegal goods become much cheaper than legal ones."
+        },
+        "syn": ["trafficking", "illegal trade"],
+        "ant": [],
+        "col": ["drug smuggling", "people smuggling", "gold smuggling", "smuggling ring", "smuggling route", "prevent smuggling"],
+        "grammar": "Uncountable noun. Usually has a word before it (drug smuggling) or OF after it (the smuggling of weapons). Used before nouns: a smuggling ring, a smuggling route.",
+        "mistakes": "Uncountable: do not say \"a smuggling\" or \"smugglings\". Say \"a case of smuggling\" or \"a smuggling operation\".",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "The -ing noun names the crime: smuggling, trafficking, shoplifting.",
+        "formation": "smuggle (verb) + -ing → smuggling (noun for the activity). Drop the final e.",
+        "affixes": ["-ing"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "reform",
+    "base": "reform",
+    "lists": ["oxford5000", "ielts", "business", "leadership"],
+    "topics": ["government", "society", "education", "economy"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "To reform is to change a system, a law or an organization in order to make it better. A reform is a change of this kind. A reformer is a person who works to bring such changes.",
+    "root": { "form": "re- + formare", "origin": "Latin", "meaning": "to form again, to give a new shape" },
+    "usage": {
+      "basic": "The government wants to change the tax system to make it better and fairer.",
+      "improved": "The government wants to reform the tax system.",
+      "target": "reform",
+      "why": "\"Reform\" means \"change a system in order to improve it\". The idea of improvement is inside the word, so you do not need to add \"to make it better\".",
+      "avoid": "Do not use \"reform\" for small personal changes or repairs. \"I reformed my room\" and \"I reformed my CV\" are wrong — say \"I tidied my room\" and \"I updated my CV\". Reform is for systems, laws and institutions."
+    },
+    "related": [
+      { "word": "improve", "note": "To make anything better. Reform is used for big, planned changes to systems and laws." },
+      { "word": "amend", "note": "To make a small change to a law or document. Amend = change a part; reform = change the system." },
+      { "word": "overhaul", "note": "To examine a system completely and repair or change it. Close to reform but also used for machines." },
+      { "word": "revolution", "note": "A sudden, complete change, often with force. Reform is gradual and works inside the existing system." }
+    ],
+    "lookalikes": [
+      { "word": "re-form", "note": "With a hyphen, it means to form again: \"The band re-formed after ten years.\" Without the hyphen, reform means to improve a system." },
+      { "word": "perform", "note": "To do a task or to act, sing or play for an audience. It also ends in -form but has a different meaning." },
+      { "word": "inform", "note": "To give someone information. Another -form word that is not in this family." }
+    ],
+    "members": [
+      {
+        "word": "reform",
+        "pos": "verb",
+        "role": "base",
+        "def": "To change a system, a law or an organization so that it works better or is fairer.",
+        "bn": "সংস্কার করা",
+        "ipa": "/rɪˈfɔːrm/",
+        "say": "rih-FORM",
+        "ex": {
+          "everyday": "The new head teacher wants to reform the way homework is given.",
+          "professional": "The board has promised to reform the company's pay structure this year.",
+          "speaking": "I think my country needs to reform its education system so that students memorize less and think more.",
+          "writing": "Governments should reform their prisons so that offenders leave with useful skills."
+        },
+        "syn": ["improve", "restructure", "overhaul"],
+        "ant": ["preserve", "worsen"],
+        "col": ["reform the system", "reform the law", "reform education", "reform the economy", "radically reform", "promise to reform"],
+        "grammar": "Transitive verb: reform + system / law / institution. It can also be used for a person who stops behaving badly: \"He has completely reformed\" or \"a reformed criminal\".",
+        "mistakes": "Do not say \"reform about the system\" or \"make reform the system\". Say \"reform the system\" (verb) or \"introduce reforms\" (noun).",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "re + FORM: give the system a new and better FORM.",
+        "formation": "re- (again) + form (to shape) → reform. Written as one word with no hyphen.",
+        "affixes": ["re-"],
+        "forms": ["reforms", "reformed", "reforming"]
+      },
+      {
+        "word": "reform",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A change that is made to a system, a law or an organization in order to improve it.",
+        "bn": "সংস্কার",
+        "ipa": "/rɪˈfɔːrm/",
+        "say": "rih-FORM",
+        "ex": {
+          "everyday": "Parents welcomed the reform that made school lunches free.",
+          "professional": "The banking reforms require every lender to hold more cash.",
+          "speaking": "In my view, the most urgent reform we need is in public transportation.",
+          "writing": "Without serious land reform, the gap between rich and poor farmers will continue to grow."
+        },
+        "syn": ["improvement", "change", "amendment"],
+        "ant": [],
+        "col": ["education reform", "economic reform", "introduce reforms", "tax reform", "call for reform", "land reform", "reform of the system"],
+        "grammar": "Countable or uncountable: \"a major reform\", \"several reforms\", \"the need for reform\". Patterns: reform OF / TO a system. Verbs: introduce / carry out / call for / push through reforms.",
+        "mistakes": "Say \"introduce a reform\" or \"carry out reforms\", not \"do a reform\". The stress stays on the second syllable for both the noun and the verb: rih-FORM.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "News headlines love it: tax REFORM, education REFORM, police REFORM.",
+        "formation": "The same word as the verb reform, used as a noun. Unlike record or protest, the stress does not move.",
+        "affixes": ["re-"],
+        "forms": ["reforms"]
+      },
+      {
+        "word": "reformer",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A person who works to improve a system, a law or society.",
+        "bn": "সংস্কারক",
+        "ipa": "/rɪˈfɔːrmər/",
+        "say": "rih-FOR-mer",
+        "ex": {
+          "everyday": "The statue in the park honors a famous social reformer.",
+          "professional": "The new minister is seen as a reformer who wants to cut unnecessary paperwork.",
+          "speaking": "I admire Begum Rokeya, a social reformer who fought for girls' education in Bengal.",
+          "writing": "Reformers argue that the voting age should be lowered so that young people have a voice."
+        },
+        "syn": ["campaigner", "activist", "modernizer"],
+        "ant": ["conservative", "traditionalist"],
+        "col": ["social reformer", "political reformer", "a great reformer", "prison reformer", "education reformers"],
+        "grammar": "Countable noun for a person. Usually has an adjective before it showing the area: a social reformer, an economic reformer.",
+        "mistakes": "A reformer improves things peacefully inside the system. Do not use it for someone who repairs objects or for a violent rebel.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "reform + er: the person who reforms, like teach → teacher.",
+        "formation": "reform (verb) + -er (a person who does it) → reformer (noun).",
+        "affixes": ["re-", "-er"],
+        "forms": ["reformers"]
+      }
+    ]
+  },
+  {
+    "id": "diplomat",
+    "base": "diplomat",
+    "lists": ["oxford5000", "ielts", "leadership", "business"],
+    "topics": ["government", "globalization", "society"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "A diplomat is a person who represents their country in another country. Diplomacy is the work of managing relations between countries, or the skill of dealing with people without upsetting them. Diplomatic describes this work or a careful, polite way of speaking. Diplomatically describes how something is said or done.",
+    "root": { "form": "diploma", "origin": "Greek, through French", "meaning": "a folded paper, an official document carried by a state's representative" },
+    "usage": {
+      "basic": "She told him about his mistake in a careful and polite way so that he would not be upset.",
+      "improved": "She pointed out his mistake diplomatically.",
+      "target": "diplomatically",
+      "why": "\"Diplomatically\" packs \"carefully and politely, so that nobody is upset\" into one adverb. It is a very useful word for describing good communication at work.",
+      "avoid": "Do not call someone \"diplomatic\" when you simply mean friendly or kind. \"My grandmother is very diplomatic; she always gives me sweets\" is wrong — say \"kind\". A diplomatic person chooses words carefully in a difficult situation."
+    },
+    "related": [
+      { "word": "ambassador", "note": "The most senior diplomat that a country sends to another country." },
+      { "word": "embassy", "note": "The office where an ambassador and other diplomats work in a foreign capital." },
+      { "word": "tactful", "note": "Careful not to say anything that will upset people. A close synonym of diplomatic for personal behavior." },
+      { "word": "negotiation", "note": "Formal discussion to reach an agreement — the main tool of diplomacy." }
+    ],
+    "lookalikes": [
+      { "word": "diploma", "note": "A certificate you receive after finishing a course. It is the origin of the word diplomat, but today the meanings are completely different." }
+    ],
+    "members": [
+      {
+        "word": "diplomat",
+        "pos": "noun",
+        "role": "base",
+        "def": "A person whose job is to represent their country in a foreign country and manage relations with it.",
+        "bn": "কূটনীতিক",
+        "ipa": "/ˈdɪpləmæt/",
+        "say": "DIP-luh-mat",
+        "ex": {
+          "everyday": "Our neighbor is a retired diplomat who has lived in six countries.",
+          "professional": "Senior diplomats from both countries met to discuss the trade agreement.",
+          "speaking": "When I was younger, I dreamed of becoming a diplomat so that I could travel the world.",
+          "writing": "Skilled diplomats can prevent small disagreements between nations from turning into wars."
+        },
+        "syn": ["envoy", "ambassador", "representative"],
+        "ant": [],
+        "col": ["senior diplomat", "foreign diplomat", "career diplomat", "a Western diplomat", "expel a diplomat", "a born diplomat"],
+        "grammar": "Countable noun for a person. It can also describe anyone who is good at dealing with people: \"You need to be a real diplomat to manage that team.\"",
+        "mistakes": "Stress on the first syllable: DIP-luh-mat. But the stress moves in the family: dih-PLOH-muh-see (diplomacy), dip-luh-MAT-ik (diplomatic).",
+        "cefr": "B2",
+        "freq": "medium",
+        "memory": "A DIPLOMAt once carried a DIPLOMA — an official folded letter from his king.",
+        "formation": "From French diplomate, from Greek diploma (a folded official paper).",
+        "affixes": [],
+        "forms": ["diplomats"]
+      },
+      {
+        "word": "diplomacy",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The work of managing relations between countries; also the skill of dealing with people without upsetting them.",
+        "bn": "কূটনীতি",
+        "ipa": "/dɪˈploʊməsi/",
+        "say": "dih-PLOH-muh-see",
+        "ex": {
+          "everyday": "It took a lot of diplomacy to get my two uncles to sit at the same table.",
+          "professional": "Handling an angry client requires patience and diplomacy.",
+          "speaking": "I believe diplomacy is always better than fighting, both between countries and between people.",
+          "writing": "Disputes over shared rivers should be settled through diplomacy rather than threats."
+        },
+        "syn": ["tact", "negotiation", "statecraft"],
+        "ant": ["rudeness", "tactlessness", "aggression"],
+        "col": ["international diplomacy", "through diplomacy", "quiet diplomacy", "skilled in diplomacy", "require diplomacy", "a triumph of diplomacy"],
+        "grammar": "Uncountable noun. Common patterns: through / by diplomacy; diplomacy BETWEEN two countries.",
+        "mistakes": "Uncountable: do not say \"a diplomacy\" or \"diplomacies\". The ending is -cy, not -sy: diplomacy.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Democra-CY, priva-CY, diploma-CY: -cy makes an abstract noun.",
+        "formation": "diplomat → diploma- + -cy (noun ending) → diplomacy. The t disappears and the stress moves to -PLOH-.",
+        "affixes": ["-cy"],
+        "forms": []
+      },
+      {
+        "word": "diplomatic",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with managing relations between countries; also careful and polite so that people are not upset.",
+        "bn": "কূটনৈতিক; কৌশলী",
+        "ipa": "/ˌdɪpləˈmætɪk/",
+        "say": "dip-luh-MAT-ik",
+        "ex": {
+          "everyday": "He gave a diplomatic answer when his wife asked about her new haircut.",
+          "professional": "Try to be diplomatic when you give feedback to a colleague from another team.",
+          "speaking": "I try to be diplomatic when my friends argue, because I do not like taking sides.",
+          "writing": "The two countries restored diplomatic relations after ten years of silence."
+        },
+        "syn": ["tactful", "polite", "sensitive"],
+        "ant": ["undiplomatic", "tactless", "blunt"],
+        "col": ["diplomatic relations", "diplomatic solution", "diplomatic efforts", "a diplomatic answer", "diplomatic ties", "diplomatic mission"],
+        "grammar": "Adjective. Meaning 1 (international relations) is used only before a noun: diplomatic relations. Meaning 2 (tactful) can also come after be: \"She was very diplomatic.\" The opposite for behavior is \"undiplomatic\".",
+        "mistakes": "\"Diplomatic relations\" is always plural and has no article: \"The countries have diplomatic relations\", not \"a diplomatic relation\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "A diploMATic answer keeps everyone calm — like a soft MAT under a falling glass.",
+        "formation": "diplomat (noun) + -ic (adjective ending) → diplomatic. The stress moves to -MAT-.",
+        "affixes": ["-ic"],
+        "forms": []
+      },
+      {
+        "word": "diplomatically",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a careful and polite way that does not upset people; also by means of diplomacy between countries.",
+        "bn": "কূটনৈতিকভাবে; কৌশলে",
+        "ipa": "/ˌdɪpləˈmætɪkli/",
+        "say": "dip-luh-MAT-ik-lee",
+        "ex": {
+          "everyday": "\"It is an interesting color,\" she said diplomatically.",
+          "professional": "He diplomatically suggested that the deadline might be too ambitious.",
+          "speaking": "When I disagree with my manager, I try to say so diplomatically.",
+          "writing": "The conflict can only be resolved diplomatically, since neither side can win by force."
+        },
+        "syn": ["tactfully", "politely", "carefully"],
+        "ant": ["bluntly", "rudely", "tactlessly"],
+        "col": ["put it diplomatically", "say diplomatically", "diplomatically isolated", "resolve a dispute diplomatically", "respond diplomatically"],
+        "grammar": "Adverb of manner. It comes after the verb or object (say it diplomatically) or before the main verb (He diplomatically refused). \"To put it diplomatically, …\" introduces a gentle way of saying something negative.",
+        "mistakes": "Spelling: diplomatic + ally = diplomatically, not \"diplomaticly\". The -al- is written but hardly heard.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "Adjectives ending in -ic take -ally: basic → basically, diplomatic → diplomatically.",
+        "formation": "diplomatic (adjective) + -ally → diplomatically (adverb).",
+        "affixes": ["-ic", "-ally"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "parliament",
+    "base": "parliament",
+    "lists": ["oxford5000", "ielts"],
+    "topics": ["government", "society"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "A parliament is the group of elected people who make the laws of a country. Parliamentary describes things connected with a parliament. A parliamentarian is a member of a parliament, especially an experienced one.",
+    "root": { "form": "parler + -ment", "origin": "Old French", "meaning": "speaking, a talk — a parliament is literally a place for talking" },
+    "usage": {
+      "basic": "The country has a system where the elected lawmakers choose the leader of the government.",
+      "improved": "The country has a parliamentary system of government.",
+      "target": "parliamentary",
+      "why": "\"Parliamentary system\" is the exact political term. It tells the reader in two words how the government is formed, where the basic sentence needs a long explanation.",
+      "avoid": "Do not use \"parliament\" for every country's lawmakers. The United States has \"Congress\", not a parliament. Use the name each country uses, or the general word \"legislature\"."
+    },
+    "related": [
+      { "word": "congress", "note": "The name of the law-making body in the United States and some other countries." },
+      { "word": "legislature", "note": "The general, formal word for any group of people with the power to make laws." },
+      { "word": "assembly", "note": "A group of people who meet to make decisions or laws: a national assembly." },
+      { "word": "MP", "note": "Short for Member of Parliament — the usual title for a person elected to a parliament." }
+    ],
+    "lookalikes": [
+      { "word": "parlor", "note": "An old word for a sitting room, or a shop such as a beauty parlor. It comes from the same French word for \"talk\" but is not in this family." }
+    ],
+    "members": [
+      {
+        "word": "parliament",
+        "pos": "noun",
+        "role": "base",
+        "def": "The group of people who are elected to make and change the laws of a country.",
+        "bn": "সংসদ; আইনসভা",
+        "ipa": "/ˈpɑːrləmənt/",
+        "say": "PAR-luh-munt",
+        "ex": {
+          "everyday": "We watched the debate in parliament live on television.",
+          "professional": "The new budget must be approved by parliament before July.",
+          "speaking": "In my country, the parliament has three hundred and fifty seats.",
+          "writing": "A strong parliament can question ministers and prevent the misuse of public money."
+        },
+        "syn": ["legislature", "assembly", "congress"],
+        "ant": [],
+        "col": ["member of parliament", "pass through parliament", "elected to parliament", "a seat in parliament", "an act of parliament", "the national parliament"],
+        "grammar": "Countable noun. Often used without an article when it means the institution of one country: \"Parliament voted yesterday.\" Capital P for a particular country's Parliament. Preposition: IN parliament.",
+        "mistakes": "Spelling: there is a silent i — parl-i-ament. Do not write \"parlament\" or \"parliment\". The word has three syllables: PAR-luh-munt.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "\"I AM in parliament\": the letters I-A-M sit in the middle of parl-IAM-ent.",
+        "formation": "From Old French parlement: parler (to speak) + -ment (noun ending). The i was added to the spelling later.",
+        "affixes": ["-ment"],
+        "forms": ["parliaments"]
+      },
+      {
+        "word": "parliamentary",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with a parliament or done by a parliament.",
+        "bn": "সংসদীয়",
+        "ipa": "/ˌpɑːrləˈmentəri/",
+        "say": "par-luh-MEN-tuh-ree",
+        "ex": {
+          "everyday": "The parliamentary election will be held in January.",
+          "professional": "A parliamentary committee is examining the new banking rules.",
+          "speaking": "My country follows a parliamentary system, so the prime minister is the head of government.",
+          "writing": "In a parliamentary democracy, the government can be removed if it loses the support of the house."
+        },
+        "syn": ["legislative"],
+        "ant": [],
+        "col": ["parliamentary election", "parliamentary democracy", "parliamentary system", "parliamentary committee", "parliamentary debate", "parliamentary seat"],
+        "grammar": "Adjective, used only before a noun: a parliamentary debate. You cannot say \"The debate was parliamentary.\"",
+        "mistakes": "Keep the silent i in the spelling: parliamentary. Often compared with \"presidential\": a parliamentary system versus a presidential system.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "parliament + ary: \"of the parliament\", like element → elementary.",
+        "formation": "parliament (noun) + -ary (connected with) → parliamentary (adjective). The stress moves to -MEN-.",
+        "affixes": ["-ment", "-ary"],
+        "forms": []
+      },
+      {
+        "word": "parliamentarian",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A member of a parliament, especially one who is experienced and respected.",
+        "bn": "সংসদ সদস্য; সাংসদ",
+        "ipa": "/ˌpɑːrləmənˈteriən/",
+        "say": "par-luh-mun-TAIR-ee-un",
+        "ex": {
+          "everyday": "A group of parliamentarians visited our village after the flood.",
+          "professional": "The trade body invited several parliamentarians to discuss the new export rules.",
+          "speaking": "My grandfather respected one old parliamentarian who always spoke for the farmers.",
+          "writing": "Women parliamentarians remain a minority in most national assemblies around the world."
+        },
+        "syn": ["member of parliament", "MP", "legislator", "lawmaker"],
+        "ant": [],
+        "col": ["veteran parliamentarian", "women parliamentarians", "a group of parliamentarians", "senior parliamentarian", "experienced parliamentarian"],
+        "grammar": "Countable noun for a person. More formal than \"MP\" or \"member of parliament\", and common in news and official reports.",
+        "mistakes": "In everyday speech say \"MP\" or \"member of parliament\". \"Parliamentarian\" is long and formal; do not confuse it with the adjective \"parliamentary\".",
+        "cefr": "C2",
+        "freq": "low",
+        "memory": "-arian is a person: librarian, vegetarian, parliamentarian.",
+        "formation": "parliament (noun) + -arian (a person connected with) → parliamentarian. The stress moves to -TAIR-.",
+        "affixes": ["-ment", "-arian"],
+        "forms": ["parliamentarians"]
+      }
+    ]
+  },
+  {
+    "id": "president",
+    "base": "president",
+    "lists": ["oxford3000", "ielts", "leadership", "business"],
+    "topics": ["government", "society"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "A president is the leader of a country or an organization. The presidency is the job of a president, or the period when someone holds it. Presidential describes things connected with a president. To preside is to be in charge of a meeting or an official event.",
+    "root": { "form": "prae- + sedere", "origin": "Latin", "meaning": "to sit in front, to sit before the others" },
+    "usage": {
+      "basic": "The judge was in charge of the meeting and controlled it.",
+      "improved": "The judge presided over the meeting.",
+      "target": "presided",
+      "why": "\"Preside over\" is the formal, exact way to say that someone officially led a meeting, a court or a ceremony. It is common in news and business reports.",
+      "avoid": "Do not use \"preside\" for informal gatherings. \"I presided over my birthday party\" sounds like a joke — say \"I hosted my birthday party\"."
+    },
+    "related": [
+      { "word": "prime minister", "note": "The head of government in a parliamentary system. In some countries the president is the head of state and the prime minister runs the government." },
+      { "word": "chair", "note": "The person in charge of a meeting or committee (also chairperson). To chair a meeting is close to preside over it, but less formal." },
+      { "word": "head of state", "note": "The official leader of a country — a president, a king or a queen." },
+      { "word": "leader", "note": "The general word for a person who guides a group, a party or a country." }
+    ],
+    "lookalikes": [
+      { "word": "precedent", "note": "An earlier decision or event that is used as an example for later ones (PRES-ih-dunt). It sounds almost the same as president, so check the spelling." },
+      { "word": "resident", "note": "A person who lives in a place. Only the first letter is missing, but it comes from a different verb (reside)." }
+    ],
+    "members": [
+      {
+        "word": "president",
+        "pos": "noun",
+        "role": "base",
+        "def": "The leader of a country that has no king or queen; also the person in charge of an organization, a club or a company.",
+        "bn": "রাষ্ট্রপতি; সভাপতি; প্রেসিডেন্ট",
+        "ipa": "/ˈprezɪdənt/",
+        "say": "PREZ-ih-dunt",
+        "ex": {
+          "everyday": "My uncle is the president of the local cricket club.",
+          "professional": "The president of the company will announce the annual results tomorrow.",
+          "speaking": "At university I was elected president of the debating society, which taught me how to lead.",
+          "writing": "In some systems the president holds real power, while in others the role is mainly ceremonial."
+        },
+        "syn": ["head of state", "leader", "chair"],
+        "ant": [],
+        "col": ["elect a president", "the president of a country", "vice president", "former president", "run for president", "president of the club"],
+        "grammar": "Countable noun. Pattern: the president OF a country / company. Capital P when it is a title before a name: President Lincoln. No article after \"elect\" or \"run for\": \"She was elected president.\"",
+        "mistakes": "The s is pronounced z: PREZ-ih-dunt. And do not confuse the spelling with \"precedent\" (an earlier example).",
+        "cefr": "A2",
+        "freq": "high",
+        "memory": "The president PRESIDEs: the person who sits at the front of the table.",
+        "formation": "preside (verb) + -ent (a person who does something) → president. The stress moves to the first syllable.",
+        "affixes": ["pre-", "-ent"],
+        "forms": ["presidents"]
+      },
+      {
+        "word": "presidency",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The job of being president, or the period of time when someone is president.",
+        "bn": "রাষ্ট্রপতির পদ; রাষ্ট্রপতির মেয়াদকাল",
+        "ipa": "/ˈprezɪdənsi/",
+        "say": "PREZ-ih-dun-see",
+        "ex": {
+          "everyday": "He decided to run for the presidency of the students' union.",
+          "professional": "During her presidency, the association doubled its number of members.",
+          "speaking": "I think the economy improved a lot during the last presidency.",
+          "writing": "Limiting the presidency to two terms prevents one person from holding power for too long."
+        },
+        "syn": ["term of office", "leadership"],
+        "ant": [],
+        "col": ["during his presidency", "run for the presidency", "win the presidency", "the presidency of the country", "a two-term presidency"],
+        "grammar": "Countable noun, usually singular with \"the\" or a possessive: the presidency, her presidency. Pattern: the presidency OF a country or organization.",
+        "mistakes": "Presidency is the job or the period, not the person. \"The presidency said…\" is wrong — say \"The president said…\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "-cy names a position or state: agency, democracy, presidency.",
+        "formation": "president → presiden- + -cy (noun ending) → presidency. The t disappears.",
+        "affixes": ["pre-", "-cy"],
+        "forms": ["presidencies"]
+      },
+      {
+        "word": "presidential",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Connected with a president or the job of a president.",
+        "bn": "রাষ্ট্রপতি-সংক্রান্ত; রাষ্ট্রপতির",
+        "ipa": "/ˌprezɪˈdenʃəl/",
+        "say": "prez-ih-DEN-shul",
+        "ex": {
+          "everyday": "Everyone in the café was talking about the presidential election.",
+          "professional": "Markets reacted calmly to the result of the presidential vote.",
+          "speaking": "I stayed up all night to watch the presidential debate on television.",
+          "writing": "In a presidential system, voters choose the head of government directly."
+        },
+        "syn": ["executive"],
+        "ant": [],
+        "col": ["presidential election", "presidential candidate", "presidential system", "presidential debate", "presidential campaign", "presidential palace"],
+        "grammar": "Adjective, used almost always before a noun: the presidential election. Informally, \"He looked presidential\" means he looked serious and suitable to be president.",
+        "mistakes": "The t is pronounced \"sh\": prez-ih-DEN-shul, not \"president-ial\". Spelling: -tial, not -cial.",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "president + ial, like resident → residential. The stress jumps to DEN.",
+        "formation": "president (noun) + -ial (adjective ending) → presidential. The stress moves to -DEN-.",
+        "affixes": ["pre-", "-ial"],
+        "forms": []
+      },
+      {
+        "word": "preside",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To be the person in charge of a formal meeting, a court or a ceremony.",
+        "bn": "সভাপতিত্ব করা",
+        "ipa": "/prɪˈzaɪd/",
+        "say": "prih-ZYDE",
+        "ex": {
+          "everyday": "The oldest member of the family presided over the wedding dinner.",
+          "professional": "The finance director will preside at the annual shareholders' meeting.",
+          "speaking": "Our head teacher presided over the prize ceremony, and I received my award from her.",
+          "writing": "A judge who presides over a trial must be completely independent of the government."
+        },
+        "syn": ["chair", "lead", "head"],
+        "ant": [],
+        "col": ["preside over a meeting", "preside over a trial", "preside at a ceremony", "the presiding judge", "preside over a period of growth"],
+        "grammar": "Intransitive verb: it needs OVER or AT before the noun — preside OVER a meeting, preside AT a ceremony. \"Preside over\" can also mean to be the leader during a period: \"He presided over ten years of growth.\"",
+        "mistakes": "Never drop the preposition: \"She presided over the meeting\", not \"She presided the meeting\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "pre (in front) + side (sit): the one who SITS in FRONT leads the meeting.",
+        "formation": "From Latin praesidere: prae- (before) + sedere (to sit). President is built on this verb.",
+        "affixes": ["pre-"],
+        "forms": ["presides", "presided", "presiding"]
+      }
+    ]
+  }
+]

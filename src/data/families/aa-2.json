@@ -1,0 +1,1303 @@
+[
+ {
+  "id": "forest",
+  "base": "forest",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "science",
+   "essential"
+  ],
+  "topics": [
+   "environment",
+   "science",
+   "economy"
+  ],
+  "level": "A2",
+  "priority": 1,
+  "relation": "A forest is a large area covered with trees. A rainforest is a thick forest in a hot, wet region. Deforestation is the cutting down of forests; reforestation is planting them again. Forestry is the science and work of looking after forests.",
+  "root": {
+   "form": "forestis (silva)",
+   "origin": "Latin",
+   "meaning": "the outside woods, woodland beyond the fence"
+  },
+  "usage": {
+   "basic": "People are cutting down too many trees in large areas, and animals are losing their homes.",
+   "improved": "Deforestation is destroying the homes of countless animals.",
+   "target": "Deforestation",
+   "why": "\"Deforestation\" names the whole problem in one precise noun, so the sentence becomes shorter and more academic. It is a key word for IELTS environment essays.",
+   "avoid": "Do not use \"deforestation\" for cutting down a few trees in a garden or on a street. It means clearing large forest areas. Also, do not call a small group of trees a forest — that is \"a wood\" or \"some trees\"."
+  },
+  "related": [
+   {
+    "word": "jungle",
+    "note": "A thick tropical forest that is hard to walk through. Less scientific than rainforest."
+   },
+   {
+    "word": "woods",
+    "note": "A small forest. \"A walk in the woods\" is more everyday than \"a walk in the forest\"."
+   },
+   {
+    "word": "logging",
+    "note": "The business of cutting down trees for wood. Illegal logging is one cause of deforestation."
+   },
+   {
+    "word": "timber",
+    "note": "Wood that is used for building. Forests are cut down to produce timber."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "forecast",
+    "note": "A statement about what will happen, especially the weather forecast. It begins like forest but is from fore- (before) + cast."
+   },
+   {
+    "word": "foster",
+    "note": "To help something grow or develop, or to care for a child. Similar letters in a different order."
+   }
+  ],
+  "members": [
+   {
+    "word": "forest",
+    "pos": "noun",
+    "role": "base",
+    "def": "A large area of land covered with trees.",
+    "bn": "বন",
+    "ipa": "/ˈfɔːrɪst/",
+    "say": "FOR-ist",
+    "ex": {
+     "everyday": "We walked through the forest and heard many different birds.",
+     "professional": "The company only buys paper made from responsibly managed forests.",
+     "speaking": "There is a famous mangrove forest in the south of my country, and it is home to the Bengal tiger.",
+     "writing": "Forests absorb huge amounts of carbon dioxide and therefore play a vital role in slowing climate change."
+    },
+    "syn": [
+     "woods",
+     "woodland",
+     "jungle"
+    ],
+    "ant": [],
+    "col": [
+     "a dense forest",
+     "a mangrove forest",
+     "forest fire",
+     "protect the forest",
+     "forest area",
+     "deep in the forest"
+    ],
+    "grammar": "Countable or uncountable noun: a forest, large areas of forest. Preposition: IN the forest. Used before nouns: forest fire, forest land.",
+    "mistakes": "Spelling: one r — forest, not \"forrest\". Say \"in the forest\", not \"at the forest\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "A FOREST is a place FOR trees to REST and grow: FOR + REST.",
+    "formation": "Base noun.",
+    "affixes": [],
+    "forms": [
+     "forests"
+    ]
+   },
+   {
+    "word": "rainforest",
+    "alt": [
+     "rain forest"
+    ],
+    "pos": "noun",
+    "role": "derived",
+    "def": "A thick forest in a hot part of the world where it rains a lot.",
+    "bn": "বৃষ্টিবহুল ঘন বন (রেইনফরেস্ট)",
+    "ipa": "/ˈreɪnfɔːrɪst/",
+    "say": "RAYN-for-ist",
+    "ex": {
+     "everyday": "I watched a beautiful film about monkeys living in the rainforest.",
+     "professional": "The charity works with local farmers to protect the rainforest from illegal logging.",
+     "speaking": "If I could travel anywhere, I would visit the Amazon rainforest to see its amazing wildlife.",
+     "writing": "The destruction of tropical rainforests threatens thousands of species that live nowhere else."
+    },
+    "syn": [
+     "jungle",
+     "tropical forest"
+    ],
+    "ant": [],
+    "col": [
+     "tropical rainforest",
+     "the Amazon rainforest",
+     "rainforest destruction",
+     "protect the rainforest",
+     "rainforest species"
+    ],
+    "grammar": "Countable or uncountable noun. Usually written as one word. Often used with \"the\" and \"tropical\": the tropical rainforests of South America.",
+    "mistakes": "A rainforest is not any forest where it rains. It is a special type of thick forest in hot, very wet regions.",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "rain + forest: the forest where it rains almost every day.",
+    "formation": "Compound noun: rain + forest → rainforest.",
+    "affixes": [],
+    "forms": [
+     "rainforests"
+    ]
+   },
+   {
+    "word": "deforestation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The cutting down or burning of all the trees in a large area.",
+    "bn": "বন উজাড়",
+    "ipa": "/diːˌfɔːrɪˈsteɪʃən/",
+    "say": "dee-for-ih-STAY-shun",
+    "ex": {
+     "everyday": "The hills near my village look bare now because of deforestation.",
+     "professional": "Our supply chain policy bans palm oil that is linked to deforestation.",
+     "speaking": "In my opinion, deforestation is the main reason why floods and landslides have become worse.",
+     "writing": "Deforestation not only destroys wildlife habitats but also speeds up global warming."
+    },
+    "syn": [
+     "forest clearance",
+     "tree felling"
+    ],
+    "ant": [
+     "reforestation"
+    ],
+    "col": [
+     "tropical deforestation",
+     "cause deforestation",
+     "stop deforestation",
+     "the rate of deforestation",
+     "illegal deforestation",
+     "the effects of deforestation"
+    ],
+    "grammar": "Uncountable noun, no plural and normally no article: Deforestation is a global problem. The verb \"deforest\" exists but is much less common; people usually say \"clear\" or \"cut down\" forests.",
+    "mistakes": "Do not say \"a deforestation\" or \"deforestations\". Say \"Deforestation is increasing\" or \"the deforestation of the Amazon\".",
+    "cefr": "C1",
+    "freq": "high",
+    "memory": "de- means \"remove\" (as in delete). de + forest + ation = removing the forest.",
+    "formation": "de- (remove) + forest + -ation (process) → deforestation.",
+    "affixes": [
+     "de-",
+     "-ation"
+    ],
+    "forms": []
+   },
+   {
+    "word": "reforestation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The planting of new trees in a place where a forest was cut down.",
+    "bn": "পুনর্বনায়ন",
+    "ipa": "/ˌriːfɔːrɪˈsteɪʃən/",
+    "say": "ree-for-ih-STAY-shun",
+    "ex": {
+     "everyday": "Students from our school joined a reforestation day and planted two hundred trees.",
+     "professional": "The bank finances reforestation projects as part of its climate program.",
+     "speaking": "I once volunteered for a reforestation program, and it felt great to plant trees with my own hands.",
+     "writing": "Large-scale reforestation can restore damaged land and create jobs in rural areas."
+    },
+    "syn": [
+     "replanting",
+     "tree planting"
+    ],
+    "ant": [
+     "deforestation"
+    ],
+    "col": [
+     "reforestation projects",
+     "reforestation programs",
+     "reforestation efforts",
+     "large-scale reforestation",
+     "invest in reforestation"
+    ],
+    "grammar": "Uncountable noun. Often used before another noun: a reforestation project. Similar word: \"afforestation\" = planting a forest where there was none before.",
+    "mistakes": "Do not confuse the prefixes: DEforestation removes forests, REforestation brings them back.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "re- means \"again\" (as in rebuild). re + forest + ation = making a forest again.",
+    "formation": "re- (again) + forest + -ation (process) → reforestation.",
+    "affixes": [
+     "re-",
+     "-ation"
+    ],
+    "forms": []
+   },
+   {
+    "word": "forestry",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The science and work of planting, growing and looking after forests.",
+    "bn": "বনবিদ্যা",
+    "ipa": "/ˈfɔːrɪstri/",
+    "say": "FOR-ih-stree",
+    "ex": {
+     "everyday": "My cousin studied forestry and now works in a national park.",
+     "professional": "The forestry department gives permits for cutting trees in protected areas.",
+     "speaking": "If I had not chosen business, I might have studied forestry because I love being outdoors.",
+     "writing": "Sustainable forestry allows countries to produce timber without destroying their natural forests."
+    },
+    "syn": [
+     "forest management",
+     "woodland management"
+    ],
+    "ant": [],
+    "col": [
+     "sustainable forestry",
+     "the forestry department",
+     "the forestry industry",
+     "forestry workers",
+     "study forestry"
+    ],
+    "grammar": "Uncountable noun. It is a field of study or an industry, like chemistry or dentistry. Often used before a noun: forestry officials.",
+    "mistakes": "Forestry is not a place. Do not say \"We walked in the forestry\"; say \"We walked in the forest\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-ry often names a field of work: dentistry, chemistry, forestry.",
+    "formation": "forest (noun) + -ry (a field of work or study) → forestry.",
+    "affixes": [
+     "-ry"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "inhabit",
+  "base": "inhabit",
+  "lists": [
+   "oxford5000",
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "environment",
+   "urbanization",
+   "society",
+   "science"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Inhabit is the action of living in a place. An inhabitant is a person or animal that lives there. A habitat is the natural home of an animal or plant. Habitable means good enough to live in. Uninhabited means nobody lives there; uninhabitable means nobody can live there.",
+  "root": {
+   "form": "habitare",
+   "origin": "Latin",
+   "meaning": "to live in a place, to dwell"
+  },
+  "usage": {
+   "basic": "When forests are cut down, animals lose the natural places where they live.",
+   "improved": "When forests are cut down, animals lose their natural habitat.",
+   "target": "habitat",
+   "why": "\"Habitat\" is the exact word for the natural home of an animal or plant. It replaces a whole clause and is the term used in science and in IELTS texts.",
+   "avoid": "Do not use \"inhabit\" for one person's home in conversation. \"I inhabit an apartment\" sounds strange and too formal — say \"I live in an apartment\". Do not call a person's house a \"habitat\"."
+  },
+  "related": [
+   {
+    "word": "resident",
+    "note": "A person who lives in a particular building, street or city. More common than inhabitant for people in everyday and official English."
+   },
+   {
+    "word": "dwell",
+    "note": "A formal or literary verb meaning to live somewhere. City dwellers = people who live in cities."
+   },
+   {
+    "word": "occupy",
+    "note": "To live in or use a space: The family occupies the top floor."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "habit",
+    "note": "Something you do regularly, such as drinking tea every morning. It shares an old root but today it is a different family."
+   },
+   {
+    "word": "inhibit",
+    "note": "To stop or slow something: Fear inhibits learning. One letter different from inhabit."
+   }
+  ],
+  "members": [
+   {
+    "word": "inhabit",
+    "pos": "verb",
+    "role": "base",
+    "def": "To live in a place (used about groups of people or animals).",
+    "bn": "বসবাস করা",
+    "ipa": "/ɪnˈhæbɪt/",
+    "say": "in-HAB-it",
+    "ex": {
+     "everyday": "Many kinds of birds inhabit the wetlands near our town.",
+     "professional": "The survey covers the communities that inhabit the land around the proposed mine.",
+     "speaking": "Several indigenous groups inhabit the hill areas of my country, and each has its own language.",
+     "writing": "The regions inhabited by the poorest people are often the most exposed to natural disasters."
+    },
+    "syn": [
+     "live in",
+     "occupy",
+     "populate"
+    ],
+    "ant": [
+     "leave",
+     "abandon"
+    ],
+    "col": [
+     "inhabit the area",
+     "inhabit the island",
+     "inhabit the region",
+     "densely inhabited",
+     "inhabited by"
+    ],
+    "grammar": "Transitive verb with no preposition: Tigers inhabit the forest. Very often passive: The island is inhabited by fishermen. It is formal; in speech use \"live in\".",
+    "mistakes": "Do not say \"inhabit in the forest\". Say \"inhabit the forest\" or \"live in the forest\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "in + habit: living IN a place is your daily HABIT.",
+    "formation": "From Latin in- (in) + habitare (to live).",
+    "affixes": [
+     "in-"
+    ],
+    "forms": [
+     "inhabits",
+     "inhabited",
+     "inhabiting"
+    ]
+   },
+   {
+    "word": "inhabitant",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person or animal that lives in a particular place.",
+    "bn": "অধিবাসী",
+    "ipa": "/ɪnˈhæbɪtənt/",
+    "say": "in-HAB-ih-tunt",
+    "ex": {
+     "everyday": "The village has only about three hundred inhabitants.",
+     "professional": "The city provides one hospital bed for every thousand inhabitants.",
+     "speaking": "My hometown is quite small, with around fifty thousand inhabitants, so people know each other well.",
+     "writing": "The inhabitants of large cities often suffer from noise, pollution and a lack of green space."
+    },
+    "syn": [
+     "resident",
+     "citizen",
+     "local"
+    ],
+    "ant": [
+     "visitor",
+     "outsider"
+    ],
+    "col": [
+     "the inhabitants of the city",
+     "local inhabitants",
+     "the original inhabitants",
+     "per thousand inhabitants",
+     "the island's inhabitants"
+    ],
+    "grammar": "Countable noun, usually plural. Pattern: the inhabitants OF a place. Common with numbers: a town of 20,000 inhabitants.",
+    "mistakes": "Spelling ends in -ant, not \"-ent\": inhabitant. For a person living in a building or street, \"resident\" is more natural.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ant is a person or thing that does something: assistant, applicant, inhabitant.",
+    "formation": "inhabit (verb) + -ant (one who does) → inhabitant (noun).",
+    "affixes": [
+     "in-",
+     "-ant"
+    ],
+    "forms": [
+     "inhabitants"
+    ]
+   },
+   {
+    "word": "habitat",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The natural place where an animal or plant normally lives.",
+    "bn": "প্রাণী বা উদ্ভিদের স্বাভাবিক আবাসস্থল",
+    "ipa": "/ˈhæbɪtæt/",
+    "say": "HAB-ih-tat",
+    "ex": {
+     "everyday": "The zoo tries to make each cage look like the animal's natural habitat.",
+     "professional": "Before construction begins, we must check whether the site is a protected habitat.",
+     "speaking": "I feel sad when I see wild animals in cages, because they belong in their natural habitat.",
+     "writing": "Habitat loss caused by farming and city growth is the greatest threat to endangered species."
+    },
+    "syn": [
+     "home",
+     "environment",
+     "territory"
+    ],
+    "ant": [],
+    "col": [
+     "natural habitat",
+     "habitat loss",
+     "habitat destruction",
+     "wildlife habitat",
+     "protect the habitat",
+     "a marine habitat"
+    ],
+    "grammar": "Countable or uncountable noun. Patterns: the habitat OF the tiger; in its natural habitat. Used before nouns: habitat loss.",
+    "mistakes": "Do not use it for people's houses. Say \"people's homes\" or \"housing\", but \"the tiger's habitat\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "A HABITat is where an animal has its daily HABITs: eating, sleeping and hunting.",
+    "formation": "From Latin habitat, \"it lives\". It shares the root habit- (to live) with inhabit.",
+    "affixes": [],
+    "forms": [
+     "habitats"
+    ]
+   },
+   {
+    "word": "habitable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Good enough or safe enough for people to live in.",
+    "bn": "বাসযোগ্য",
+    "ipa": "/ˈhæbɪtəbəl/",
+    "say": "HAB-ih-tuh-bul",
+    "ex": {
+     "everyday": "After the repairs, the old house is finally habitable again.",
+     "professional": "The landlord has a legal duty to keep the property habitable.",
+     "speaking": "I worry that if temperatures keep rising, some parts of my country will no longer be habitable.",
+     "writing": "Protecting the environment is essential if the planet is to remain habitable for future generations."
+    },
+    "syn": [
+     "livable",
+     "fit to live in"
+    ],
+    "ant": [
+     "uninhabitable"
+    ],
+    "col": [
+     "a habitable planet",
+     "habitable land",
+     "remain habitable",
+     "make something habitable",
+     "barely habitable"
+    ],
+    "grammar": "Adjective. Used before a noun (habitable land) or after be / become / remain. Note: \"inhabitable\" also exists and means the same, but it confuses people, so prefer \"habitable\".",
+    "mistakes": "Do not think \"inhabitable\" is the opposite. The opposite of habitable is \"uninhabitable\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "habit (live) + able (can): a place where people are ABLE to live.",
+    "formation": "habit- (to live) + -able (can be) → habitable.",
+    "affixes": [
+     "-able"
+    ],
+    "forms": []
+   },
+   {
+    "word": "uninhabited",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "With no people living there.",
+    "bn": "জনবসতিহীন",
+    "ipa": "/ˌʌnɪnˈhæbɪtɪd/",
+    "say": "un-in-HAB-ih-tid",
+    "ex": {
+     "everyday": "The boat took us to a small uninhabited island for a picnic.",
+     "professional": "The pipeline will pass mainly through uninhabited land, so few families will be affected.",
+     "speaking": "Near my grandparents' village there is an old uninhabited house that children believe is haunted.",
+     "writing": "Even remote, uninhabited regions of the planet now show signs of plastic pollution."
+    },
+    "syn": [
+     "empty",
+     "unpopulated",
+     "deserted"
+    ],
+    "ant": [
+     "inhabited",
+     "populated"
+    ],
+    "col": [
+     "an uninhabited island",
+     "uninhabited areas",
+     "largely uninhabited",
+     "remain uninhabited",
+     "an uninhabited building"
+    ],
+    "grammar": "Adjective, before a noun or after be. It states a fact (nobody lives there now). It does not say whether people could live there.",
+    "mistakes": "Uninhabited = nobody lives there. Uninhabitable = nobody CAN live there. An island can be uninhabited but perfectly habitable.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "un + inhabited: NOT lived in. Think of a tiny island with only birds on it.",
+    "formation": "un- (not) + inhabit + -ed → uninhabited.",
+    "affixes": [
+     "un-",
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "uninhabitable",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not fit or not safe for people to live in.",
+    "bn": "বসবাসের অযোগ্য",
+    "ipa": "/ˌʌnɪnˈhæbɪtəbəl/",
+    "say": "un-in-HAB-ih-tuh-bul",
+    "ex": {
+     "everyday": "The fire left the apartment uninhabitable, so the family moved in with relatives.",
+     "professional": "The inspector declared the building uninhabitable because of serious cracks in the walls.",
+     "speaking": "After the last big flood, hundreds of houses in my area were uninhabitable for weeks.",
+     "writing": "Rising sea levels could make many low-lying islands uninhabitable within a few decades."
+    },
+    "syn": [
+     "unlivable",
+     "unfit to live in"
+    ],
+    "ant": [
+     "habitable",
+     "livable"
+    ],
+    "col": [
+     "become uninhabitable",
+     "make something uninhabitable",
+     "declare a building uninhabitable",
+     "leave a house uninhabitable",
+     "virtually uninhabitable"
+    ],
+    "grammar": "Adjective, mostly after verbs like be, become, make, leave, declare: The storm made the village uninhabitable.",
+    "mistakes": "Do not shorten it to \"inhabitable\" to mean the opposite — \"inhabitable\" means you CAN live there. Always use \"uninhabitable\" for the negative.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "un (not) + inhabit (live in) + able (can): people canNOT live in it.",
+    "formation": "un- (not) + inhabit + -able → uninhabitable.",
+    "affixes": [
+     "un-",
+     "-able"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "irrigate",
+  "base": "irrigate",
+  "lists": [
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "environment",
+   "science",
+   "economy"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "Irrigate is the action of bringing water to land so crops can grow. Irrigation is the system or the process of doing it.",
+  "root": {
+   "form": "in- + rigare",
+   "origin": "Latin",
+   "meaning": "to bring water into, to make wet"
+  },
+  "usage": {
+   "basic": "Farmers in dry areas need a good system to bring water to their fields.",
+   "improved": "Farmers in dry areas depend on efficient irrigation.",
+   "target": "irrigation",
+   "why": "\"Irrigation\" is the precise farming word for supplying water to fields through canals, pipes or pumps. It replaces a long description with one noun.",
+   "avoid": "Do not use \"irrigate\" for watering a few plants at home. \"I irrigate my flowers every morning\" sounds wrong — say \"I water my flowers\". Irrigate is for farmland and large areas."
+  },
+  "related": [
+   {
+    "word": "water",
+    "note": "As a verb: to give water to plants or animals. The everyday word for gardens and house plants."
+   },
+   {
+    "word": "drain",
+    "note": "To take water away from land. Drainage removes water; irrigation brings it."
+   },
+   {
+    "word": "cultivate",
+    "note": "To prepare land and grow crops on it. Irrigated land is easier to cultivate."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "irritate",
+    "note": "To make someone a little angry, or to make skin sore. Only one letter different from irrigate (g becomes t)."
+   }
+  ],
+  "members": [
+   {
+    "word": "irrigate",
+    "pos": "verb",
+    "role": "base",
+    "def": "To supply land or crops with water through pipes, canals or pumps.",
+    "bn": "জমিতে সেচ দেওয়া",
+    "ipa": "/ˈɪrɪɡeɪt/",
+    "say": "IR-ih-gayt",
+    "ex": {
+     "everyday": "My uncle uses a pump to irrigate his rice fields in the dry season.",
+     "professional": "The project will irrigate ten thousand hectares of farmland with treated river water.",
+     "speaking": "In my village, farmers irrigate their land with water from deep wells because winter rain is rare.",
+     "writing": "Using scarce groundwater to irrigate thirsty crops is not a sustainable practice."
+    },
+    "syn": [
+     "water",
+     "supply with water"
+    ],
+    "ant": [
+     "drain"
+    ],
+    "col": [
+     "irrigate the fields",
+     "irrigate crops",
+     "irrigate farmland",
+     "irrigated land",
+     "irrigate with groundwater"
+    ],
+    "grammar": "Transitive verb: irrigate + land / fields / crops. Often passive: The fields are irrigated by canals. The -ed form is common as an adjective: irrigated land.",
+    "mistakes": "Spelling: double r, one g — irrigate. Do not use it for giving water to a few garden plants; use \"water\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Rain is IRRegular, so farmers IRRigate: they bring the water themselves.",
+    "formation": "From Latin in- (into; it becomes ir- before r) + rigare (to water) + -ate (verb ending).",
+    "affixes": [
+     "ir-",
+     "-ate"
+    ],
+    "forms": [
+     "irrigates",
+     "irrigated",
+     "irrigating"
+    ]
+   },
+   {
+    "word": "irrigation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The supply of water to farmland through pipes, canals or pumps so that crops can grow.",
+    "bn": "সেচ",
+    "ipa": "/ˌɪrɪˈɡeɪʃən/",
+    "say": "ir-ih-GAY-shun",
+    "ex": {
+     "everyday": "Without irrigation, nothing would grow here in the winter months.",
+     "professional": "The ministry has approved funding for a modern irrigation system in the northern districts.",
+     "speaking": "Farming in my region depends heavily on irrigation, since we get almost no rain for half the year.",
+     "writing": "Investment in efficient irrigation can raise food production while saving large amounts of water."
+    },
+    "syn": [
+     "watering",
+     "water supply"
+    ],
+    "ant": [
+     "drainage"
+    ],
+    "col": [
+     "irrigation system",
+     "irrigation canal",
+     "irrigation water",
+     "drip irrigation",
+     "irrigation project",
+     "depend on irrigation"
+    ],
+    "grammar": "Uncountable noun. Very often used before another noun: irrigation canals, irrigation pumps. Pattern: the irrigation OF farmland.",
+    "mistakes": "Do not say \"an irrigation\" or \"irrigations\". Say \"an irrigation system\" or \"irrigation projects\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "irrigate → irrigation, the usual -ate → -ation change (educate → education).",
+    "formation": "irrigate (verb) − e + -ion → irrigation (noun).",
+    "affixes": [
+     "ir-",
+     "-ation"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "mountain",
+  "base": "mountain",
+  "lists": [
+   "oxford3000",
+   "ielts",
+   "everyday",
+   "essential"
+  ],
+  "topics": [
+   "environment",
+   "culture"
+  ],
+  "level": "A2",
+  "priority": 2,
+  "relation": "A mountain is a very high hill. Mountainous describes a region with many mountains. Mountaineering is the sport of climbing mountains, and a mountaineer is a person who does it.",
+  "root": {
+   "form": "mons / montem",
+   "origin": "Latin",
+   "meaning": "mountain"
+  },
+  "usage": {
+   "basic": "It is hard to build roads in areas that have a lot of high hills.",
+   "improved": "It is difficult to build roads in mountainous areas.",
+   "target": "mountainous",
+   "why": "\"Mountainous\" is one adjective that replaces \"that have a lot of high hills\". It is the natural word for describing the geography of a region.",
+   "avoid": "Do not use \"mountain\" for small high ground — that is a \"hill\". Do not use \"mountainous\" to mean \"very big\" in formal writing; \"a mountainous task\" is rare, but \"a mountain of work\" is a normal informal phrase."
+  },
+  "related": [
+   {
+    "word": "hill",
+    "note": "An area of high land that is smaller and lower than a mountain."
+   },
+   {
+    "word": "peak",
+    "note": "The pointed top of a mountain. Also the highest point of anything: peak hours."
+   },
+   {
+    "word": "summit",
+    "note": "The very top of a mountain; also an important meeting between leaders."
+   },
+   {
+    "word": "range",
+    "note": "A line of mountains: a mountain range such as the Himalayas."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "mount",
+    "note": "As a verb: to get on a horse or bike, or to increase (pressure is mounting). As a name: Mount Everest. Related in origin, but used differently."
+   },
+   {
+    "word": "fountain",
+    "note": "A structure that sends water up into the air. It rhymes with mountain but is not connected."
+   }
+  ],
+  "members": [
+   {
+    "word": "mountain",
+    "pos": "noun",
+    "role": "base",
+    "def": "A very high area of land, much higher than a hill.",
+    "bn": "পর্বত",
+    "ipa": "/ˈmaʊntən/",
+    "say": "MOWN-tun",
+    "ex": {
+     "everyday": "We could see snow on the top of the mountain.",
+     "professional": "The resort attracts tourists who want clean mountain air and quiet surroundings.",
+     "speaking": "I prefer the mountains to the beach because I enjoy cool weather and long walks.",
+     "writing": "Melting ice on the world's highest mountains threatens the water supply of millions of people."
+    },
+    "syn": [
+     "peak",
+     "mount"
+    ],
+    "ant": [
+     "valley",
+     "plain"
+    ],
+    "col": [
+     "climb a mountain",
+     "a mountain range",
+     "in the mountains",
+     "mountain peak",
+     "mountain road",
+     "a mountain of work"
+    ],
+    "grammar": "Countable noun. \"In the mountains\" (plural) = in a mountain region. Used before nouns: mountain village, mountain bike. Informal: a mountain of + noun = a very large amount.",
+    "mistakes": "Say \"climb a mountain\", not \"climb on a mountain\". Say \"a holiday in the mountains\", not \"in the mountain\". The second syllable is weak: MOWN-tun, not \"moun-TAIN\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "You MOUNT (go up) a MOUNTain. The word \"mount\" is hiding inside.",
+    "formation": "Base noun, from Latin mons, \"mountain\".",
+    "affixes": [],
+    "forms": [
+     "mountains"
+    ]
+   },
+   {
+    "word": "mountainous",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having many mountains.",
+    "bn": "পার্বত্য",
+    "ipa": "/ˈmaʊntənəs/",
+    "say": "MOWN-tuh-nus",
+    "ex": {
+     "everyday": "The north of the country is very mountainous and cold.",
+     "professional": "Delivery costs are higher in mountainous regions because the roads are narrow and slow.",
+     "speaking": "Most of my country is flat, but there is a small mountainous area in the southeast that tourists love.",
+     "writing": "People in remote mountainous areas often have limited access to hospitals and schools."
+    },
+    "syn": [
+     "hilly",
+     "rugged",
+     "highland"
+    ],
+    "ant": [
+     "flat",
+     "level"
+    ],
+    "col": [
+     "mountainous areas",
+     "mountainous regions",
+     "mountainous terrain",
+     "a mountainous country",
+     "mountainous landscape"
+    ],
+    "grammar": "Adjective. Used before a noun (mountainous terrain) or after be (The island is mountainous).",
+    "mistakes": "Spelling: mountain + ous — mountainous, not \"mountanous\" or \"mountainious\". Do not say \"mountain areas are difficult\" in formal writing; prefer \"mountainous areas\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "-ous means \"full of\": dangerous = full of danger, mountainous = full of mountains.",
+    "formation": "mountain (noun) + -ous (full of) → mountainous (adjective).",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "mountaineering",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The sport or activity of climbing high mountains.",
+    "bn": "পর্বতারোহণ",
+    "ipa": "/ˌmaʊntəˈnɪrɪŋ/",
+    "say": "mown-tuh-NEER-ing",
+    "ex": {
+     "everyday": "Mountaineering is exciting, but you need proper training and equipment.",
+     "professional": "The shop sells mountaineering equipment to clubs and tour companies.",
+     "speaking": "I have never tried mountaineering, but I admire people who have the courage to do it.",
+     "writing": "The growth of commercial mountaineering has left large amounts of waste on famous peaks."
+    },
+    "syn": [
+     "mountain climbing",
+     "climbing"
+    ],
+    "ant": [],
+    "col": [
+     "mountaineering equipment",
+     "a mountaineering expedition",
+     "a mountaineering club",
+     "go mountaineering",
+     "mountaineering skills"
+    ],
+    "grammar": "Uncountable noun. Pattern: go mountaineering (like go swimming). Often used before a noun: mountaineering boots.",
+    "mistakes": "Do not say \"do a mountaineering\" or \"play mountaineering\". Say \"go mountaineering\". For easy walks on hills, say \"hiking\" or \"trekking\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "A mountainEER is like an enginEER of the mountains, and mountaineerING is what they do.",
+    "formation": "mountain + -eer (a person who works with something) + -ing (activity) → mountaineering.",
+    "affixes": [
+     "-eer",
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "mountaineer",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who climbs high mountains as a sport or a job.",
+    "bn": "পর্বতারোহী",
+    "ipa": "/ˌmaʊntəˈnɪr/",
+    "say": "mown-tuh-NEER",
+    "ex": {
+     "everyday": "A famous mountaineer came to our school and showed photos from Everest.",
+     "professional": "The film crew hired two experienced mountaineers as safety guides.",
+     "speaking": "A person I admire is a mountaineer from my country who reached the top of Mount Everest.",
+     "writing": "Local guides risk their lives every season so that foreign mountaineers can reach the summit."
+    },
+    "syn": [
+     "climber",
+     "mountain climber"
+    ],
+    "ant": [],
+    "col": [
+     "an experienced mountaineer",
+     "a famous mountaineer",
+     "a professional mountaineer",
+     "a team of mountaineers"
+    ],
+    "grammar": "Countable noun for a person. The stress is at the end: mown-tuh-NEER.",
+    "mistakes": "Do not say \"mountainer\". The ending is -eer, as in engineer and volunteer.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "-eer is a person: engineer, volunteer, mountaineer. All are stressed on -EER.",
+    "formation": "mountain (noun) + -eer (a person who works with something) → mountaineer.",
+    "affixes": [
+     "-eer"
+    ],
+    "forms": [
+     "mountaineers"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cycle",
+  "base": "cycle",
+  "lists": [
+   "awl",
+   "oxford3000",
+   "ielts",
+   "science",
+   "everyday"
+  ],
+  "topics": [
+   "transportation",
+   "environment",
+   "urbanization",
+   "economy",
+   "science"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "A cycle is a set of events that repeats in the same order, like a circle. Cyclical describes something that happens in cycles. To cycle is to ride a bicycle; cycling is the activity and a cyclist is the rider. To recycle is to send used material round the circle again; recycling is the process, and recyclable describes material that can be recycled.",
+  "root": {
+   "form": "kyklos",
+   "origin": "Greek",
+   "meaning": "circle, wheel"
+  },
+  "usage": {
+   "basic": "If more people used bikes to go to work, the roads would be less busy and the air would be cleaner.",
+   "improved": "If more people cycled to work, the roads would be less busy and the air would be cleaner.",
+   "target": "cycled",
+   "why": "\"Cycle to work\" is shorter and more natural than \"use bikes to go to work\". One verb carries the whole idea, which is useful in transportation essays.",
+   "avoid": "Do not use \"cycle\" for a motorbike: you ride a motorbike, you do not cycle it. In American conversation \"bike\" or \"ride a bike\" is more common than \"cycle\". Do not say \"recycle\" when you simply use something again without processing it — that is \"reuse\"."
+  },
+  "related": [
+   {
+    "word": "reuse",
+    "note": "To use something again without changing it, such as a glass bottle. Recycle = break it down and make something new."
+   },
+   {
+    "word": "bike",
+    "note": "The everyday word for bicycle, and also a verb: I bike to work."
+   },
+   {
+    "word": "circle",
+    "note": "A round shape. A cycle is like a circle in time: it comes back to the start."
+   },
+   {
+    "word": "pedestrian",
+    "note": "A person who is walking in a street. Roads are shared by pedestrians, cyclists and drivers."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "cyclone",
+    "note": "A very strong tropical storm that turns in a circle. Same Greek root, but it is a weather word, not a member of this family in modern use."
+   },
+   {
+    "word": "bicycle",
+    "note": "A vehicle with two wheels (bi- = two). It is where the verb cycle comes from, but \"bicycle\" itself is only the vehicle, never a repeating series of events."
+   }
+  ],
+  "members": [
+   {
+    "word": "cycle",
+    "pos": "noun",
+    "role": "base",
+    "def": "A set of events that happens again and again in the same order.",
+    "bn": "চক্র",
+    "ipa": "/ˈsaɪkəl/",
+    "say": "SY-kul",
+    "ex": {
+     "everyday": "The washing machine has a quick cycle that takes only thirty minutes.",
+     "professional": "Our sales follow a yearly cycle, with a peak just before the main holiday.",
+     "speaking": "I studied the water cycle at school, and I still remember drawing clouds and rivers in my notebook.",
+     "writing": "Education is the most effective way to break the cycle of poverty."
+    },
+    "syn": [
+     "round",
+     "series",
+     "pattern"
+    ],
+    "ant": [],
+    "col": [
+     "the life cycle",
+     "the water cycle",
+     "the cycle of poverty",
+     "a vicious cycle",
+     "break the cycle",
+     "the business cycle"
+    ],
+    "grammar": "Countable noun. Pattern: a cycle OF something (a cycle of violence). In British and South Asian English \"a cycle\" can also mean a bicycle; in American English people say \"bike\".",
+    "mistakes": "Do not say \"a circle of poverty\". The fixed phrases are \"a cycle of poverty\" and \"a vicious cycle\" (or \"vicious circle\").",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "A bicycle has two round wheels that turn and come back to the same point. Every CYCLE comes back to the start.",
+    "formation": "Base noun, from Greek kyklos, \"circle\".",
+    "affixes": [],
+    "forms": [
+     "cycles"
+    ]
+   },
+   {
+    "word": "cycle",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To ride a bicycle.",
+    "bn": "সাইকেল চালানো",
+    "ipa": "/ˈsaɪkəl/",
+    "say": "SY-kul",
+    "ex": {
+     "everyday": "I cycle to the market because it is faster than walking.",
+     "professional": "Staff who cycle to the office can use the new showers and bike parking.",
+     "speaking": "When I was a student, I cycled to college every day, and it kept me fit.",
+     "writing": "If cities built safe bike lanes, far more residents would cycle instead of driving."
+    },
+    "syn": [
+     "bike",
+     "ride a bike",
+     "pedal"
+    ],
+    "ant": [],
+    "col": [
+     "cycle to work",
+     "cycle to school",
+     "cycle home",
+     "cycle along the river",
+     "cycle ten kilometers"
+    ],
+    "grammar": "Intransitive verb, usually with a place: cycle TO work, cycle home, cycle along a road. Spelling: cycle → cycling (drop the e).",
+    "mistakes": "Do not say \"I cycle my bike\" or \"cycle a motorbike\". Say \"I cycle to work\" or \"I ride my bike to work\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "biCYCLE → cycle: just remove \"bi\" and you have the verb.",
+    "formation": "Short for bicycle, used as a verb. Same form as the noun.",
+    "affixes": [],
+    "forms": [
+     "cycles",
+     "cycled",
+     "cycling"
+    ]
+   },
+   {
+    "word": "cyclist",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who rides a bicycle.",
+    "bn": "সাইকেল আরোহী",
+    "ipa": "/ˈsaɪklɪst/",
+    "say": "SY-klist",
+    "ex": {
+     "everyday": "A cyclist rang his bell and passed us on the left.",
+     "professional": "The new road design separates cyclists from buses and trucks.",
+     "speaking": "I am a regular cyclist, but honestly the roads in my city are not safe for us.",
+     "writing": "Cities should protect cyclists and pedestrians by reducing speed limits in residential areas."
+    },
+    "syn": [
+     "rider",
+     "biker"
+    ],
+    "ant": [],
+    "col": [
+     "a keen cyclist",
+     "a regular cyclist",
+     "cyclists and pedestrians",
+     "protect cyclists",
+     "a professional cyclist"
+    ],
+    "grammar": "Countable noun for a person. Often used together with \"pedestrians\" and \"drivers / motorists\" in writing about road safety.",
+    "mistakes": "Do not say \"cycler\" or \"cycle man\". The person is a \"cyclist\". (In American English \"biker\" often means a motorcycle rider.)",
+    "cefr": "B1",
+    "freq": "medium",
+    "memory": "-ist is a person: artist, tourist, cyclist.",
+    "formation": "cycle (verb) − e + -ist (a person) → cyclist.",
+    "affixes": [
+     "-ist"
+    ],
+    "forms": [
+     "cyclists"
+    ]
+   },
+   {
+    "word": "cycling",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The activity or sport of riding a bicycle.",
+    "bn": "সাইকেল চালানো (শখ, ব্যায়াম বা খেলা হিসেবে)",
+    "ipa": "/ˈsaɪklɪŋ/",
+    "say": "SY-kling",
+    "ex": {
+     "everyday": "Cycling is a cheap and healthy way to get around town.",
+     "professional": "The council plans to spend more on cycling infrastructure next year.",
+     "speaking": "I took up cycling two years ago, and now I go for a long ride every Friday morning.",
+     "writing": "Promoting cycling and walking would reduce both traffic congestion and air pollution."
+    },
+    "syn": [
+     "biking",
+     "bike riding"
+    ],
+    "ant": [],
+    "col": [
+     "go cycling",
+     "cycling lanes",
+     "cycling infrastructure",
+     "take up cycling",
+     "cycling and walking"
+    ],
+    "grammar": "Uncountable noun. Pattern: go cycling (like go swimming). Used before nouns: a cycling club, a cycling helmet. As a noun it is a real activity name, not only the -ing form of the verb.",
+    "mistakes": "Do not say \"do cycling\" or \"play cycling\". Say \"go cycling\". Spelling: no e — cycling, not \"cycleing\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "go swimming, go running, go cycling — sports with -ing use \"go\".",
+    "formation": "cycle (verb) − e + -ing → cycling (noun for the activity).",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "cyclical",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Happening again and again in the same order, in cycles.",
+    "bn": "চক্রাকারে ঘটে এমন",
+    "ipa": "/ˈsaɪklɪkəl/",
+    "say": "SY-klih-kul",
+    "ex": {
+     "everyday": "Fashion is cyclical; the clothes my parents wore are popular again.",
+     "professional": "Construction is a cyclical industry that slows down sharply in a recession.",
+     "speaking": "I think trends in music are cyclical, because old styles keep coming back with a modern touch.",
+     "writing": "Unemployment in tourism is often cyclical, rising in the low season and falling in the high season."
+    },
+    "syn": [
+     "recurring",
+     "repeating",
+     "periodic"
+    ],
+    "ant": [
+     "one-time",
+     "linear"
+    ],
+    "col": [
+     "a cyclical pattern",
+     "a cyclical industry",
+     "cyclical changes",
+     "cyclical unemployment",
+     "cyclical nature"
+    ],
+    "grammar": "Adjective. Used before a noun (a cyclical pattern) or after be. A shorter form \"cyclic\" is used mainly in science. Some speakers say SIK-lih-kul.",
+    "mistakes": "It has nothing to do with bicycles. \"A cyclical route\" is wrong for a bike path — say \"a cycling route\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "cyclical = like a cycle: it goes round and comes back, as seasons and fashions do.",
+    "formation": "cycle (noun) → cycl- + -ical (adjective ending) → cyclical.",
+    "affixes": [
+     "-ical"
+    ],
+    "forms": []
+   },
+   {
+    "word": "recycle",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To treat used things such as paper, glass or plastic so that the material can be used again.",
+    "bn": "ব্যবহৃত জিনিস প্রক্রিয়া করে পুনরায় ব্যবহারযোগ্য করা",
+    "ipa": "/ˌriːˈsaɪkəl/",
+    "say": "ree-SY-kul",
+    "ex": {
+     "everyday": "We recycle all our plastic bottles and old newspapers.",
+     "professional": "The factory recycles ninety percent of the water it uses in production.",
+     "speaking": "At home I try to recycle as much as I can, although my area has no proper collection service.",
+     "writing": "Governments should make it easier for households to recycle their waste."
+    },
+    "syn": [
+     "reprocess",
+     "reuse"
+    ],
+    "ant": [
+     "throw away",
+     "discard"
+    ],
+    "col": [
+     "recycle waste",
+     "recycle plastic",
+     "recycle paper",
+     "recycle old clothes",
+     "recycled paper",
+     "recycled materials"
+    ],
+    "grammar": "Transitive verb: recycle + material. Also used without an object: Do you recycle? Often passive: Glass can be recycled many times. The -ed form is a common adjective: recycled paper.",
+    "mistakes": "Recycle ≠ reuse. If you wash a jar and use it again, you reuse it. If the glass is melted to make a new jar, it is recycled.",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "re (again) + cycle (circle): the material goes round the circle again. Think of the three green arrows in a triangle.",
+    "formation": "re- (again) + cycle → recycle (verb).",
+    "affixes": [
+     "re-"
+    ],
+    "forms": [
+     "recycles",
+     "recycled",
+     "recycling"
+    ]
+   },
+   {
+    "word": "recycling",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The process of collecting used materials and making them into something new; also the things collected for this.",
+    "bn": "পুনর্ব্যবহারের জন্য বর্জ্য প্রক্রিয়াজাতকরণ",
+    "ipa": "/ˌriːˈsaɪklɪŋ/",
+    "say": "ree-SY-kling",
+    "ex": {
+     "everyday": "Please put the empty cans in the recycling, not in the trash.",
+     "professional": "Our office introduced a recycling program and cut its waste by half.",
+     "speaking": "Recycling is not very common in my neighborhood yet, but young people are starting to care about it.",
+     "writing": "Recycling alone cannot solve the waste problem unless people also consume less."
+    },
+    "syn": [
+     "reprocessing",
+     "waste recovery"
+    ],
+    "ant": [
+     "dumping"
+    ],
+    "col": [
+     "recycling bin",
+     "recycling program",
+     "recycling plant",
+     "plastic recycling",
+     "recycling rate",
+     "the recycling of waste"
+    ],
+    "grammar": "Uncountable noun. Pattern: the recycling OF something. Very often used before a noun: recycling center, recycling scheme.",
+    "mistakes": "Do not say \"a recycling\" or \"recyclings\". Say \"Recycling is important\" or \"a recycling program\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "The bin with the three arrows is the recycling bin: what goes in comes back as something new.",
+    "formation": "recycle (verb) − e + -ing → recycling (noun).",
+    "affixes": [
+     "re-",
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "recyclable",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Able to be recycled.",
+    "bn": "পুনর্ব্যবহারযোগ্য",
+    "ipa": "/ˌriːˈsaɪkləbəl/",
+    "say": "ree-SY-kluh-bul",
+    "ex": {
+     "everyday": "Is this coffee cup recyclable, or should I throw it in the trash?",
+     "professional": "By next year, all of our packaging will be fully recyclable.",
+     "speaking": "I try to buy products in recyclable packaging, even if they cost a little more.",
+     "writing": "Manufacturers should be required to use recyclable materials wherever possible."
+    },
+    "syn": [
+     "reusable",
+     "reprocessable"
+    ],
+    "ant": [
+     "non-recyclable",
+     "disposable"
+    ],
+    "col": [
+     "recyclable materials",
+     "recyclable packaging",
+     "recyclable waste",
+     "fully recyclable",
+     "easily recyclable"
+    ],
+    "grammar": "Adjective. Used before a noun (recyclable plastic) or after be (This bottle is recyclable). The plural noun \"recyclables\" means things that can be recycled.",
+    "mistakes": "Recyclable = it CAN be recycled. Recycled = it HAS been recycled. \"Recyclable paper\" is not the same as \"recycled paper\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "recycle + able = ABLE to be recycled.",
+    "formation": "recycle (verb) − e + -able (can be) → recyclable (adjective).",
+    "affixes": [
+     "re-",
+     "-able"
+    ],
+    "forms": []
+   }
+  ]
+ }
+]

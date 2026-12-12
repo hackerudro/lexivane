@@ -1,0 +1,855 @@
+[
+ {
+  "id": "glacier",
+  "base": "glacier",
+  "lists": [
+   "ielts",
+   "science"
+  ],
+  "topics": [
+   "environment",
+   "science"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A glacier is a very large mass of ice that moves slowly down a mountain or across land. Glacial is the adjective: connected with glaciers or ice, and also extremely slow or extremely cold. Glaciation is the scientific noun for the process in which land becomes covered by glaciers, or a period when this happened.",
+  "root": {
+   "form": "glacies",
+   "origin": "Latin, through French glace (ice)",
+   "meaning": "ice"
+  },
+  "usage": {
+   "basic": "Talks between the two sides are moving very, very slowly.",
+   "improved": "Talks between the two sides are moving at a glacial pace.",
+   "target": "glacial",
+   "why": "A glacier moves only a little each day, so \"at a glacial pace\" is a strong and vivid way to say that progress is almost too slow to see.",
+   "avoid": "Do not call any piece of ice a glacier. The ice in a drink is an \"ice cube\", and ice floating in the sea is an \"iceberg\" or \"sea ice\". A glacier is a huge, slow river of ice on land. \"Glaciation\" is a science word; in ordinary talk say \"the ice age\" or \"when ice covered the land\"."
+  },
+  "related": [
+   {
+    "word": "iceberg",
+    "note": "A very large piece of ice floating in the sea, often one that has broken off the end of a glacier."
+   },
+   {
+    "word": "ice sheet",
+    "note": "A thick layer of ice that covers a very large area of land for a very long time."
+   },
+   {
+    "word": "ice age",
+    "note": "A long period in the past when much of the Earth's land was covered in ice. It is the everyday name for a time of glaciation."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "glazier",
+    "note": "A person whose job is to fit glass into windows. In American English it sounds close to glacier, but it comes from glass, not from ice."
+   }
+  ],
+  "members": [
+   {
+    "word": "glacier",
+    "pos": "noun",
+    "role": "base",
+    "def": "A very large mass of ice, formed from snow over many years, that moves very slowly down a mountain or across land.",
+    "bn": "হিমবাহ",
+    "ipa": "/ˈɡleɪʃər/",
+    "say": "GLAY-sher",
+    "ex": {
+     "everyday": "We walked for two hours to reach the foot of the glacier and touch the blue ice.",
+     "professional": "The research team measures how far the glacier retreats each summer.",
+     "speaking": "I've never seen a glacier in real life, but I'd love to visit one before they get any smaller.",
+     "writing": "Melting glaciers threaten the water supply of communities that depend on rivers fed by mountain ice."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a melting glacier",
+     "a retreating glacier",
+     "a mountain glacier",
+     "the foot of the glacier",
+     "glaciers melt",
+     "a glacier retreats"
+    ],
+    "grammar": "Countable noun: a glacier, glaciers. Verbs that go with it: a glacier forms, moves, flows, melts, retreats (gets shorter) or advances (gets longer). British speakers often say GLASS-ee-er.",
+    "mistakes": "Do not confuse glacier with iceberg. A glacier lies on land and moves slowly downhill; an iceberg floats in the sea. Say \"The ship hit an iceberg\", not \"hit a glacier\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "GLACIer holds the French word for ice, glace. A glacier is a river of ice that never hurries.",
+    "formation": "From French glacier, from glace (ice), from Latin glacies (ice).",
+    "affixes": [],
+    "forms": [
+     "glaciers"
+    ]
+   },
+   {
+    "word": "glacial",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Connected with glaciers or made by them; also, extremely slow, or extremely cold.",
+    "bn": "হিমবাহ-সংক্রান্ত; অত্যন্ত ধীর; হিমশীতল",
+    "ipa": "/ˈɡleɪʃəl/",
+    "say": "GLAY-shul",
+    "ex": {
+     "everyday": "The line at the passport office moved at a glacial pace all morning.",
+     "professional": "The valley is a glacial landscape, so the soil is thin and full of stones.",
+     "speaking": "To be honest, progress on the new bridge in my town has been glacial.",
+     "writing": "Glacial meltwater feeds many of the rivers on which farming in the plains depends."
+    },
+    "syn": [
+     "icy",
+     "frozen",
+     "sluggish"
+    ],
+    "ant": [
+     "rapid"
+    ],
+    "col": [
+     "a glacial pace",
+     "a glacial lake",
+     "a glacial valley",
+     "glacial ice",
+     "glacial meltwater",
+     "the last glacial period"
+    ],
+    "grammar": "Adjective, usually before a noun: a glacial valley, a glacial pace. In the meaning \"very slow\" it can also follow be: progress has been glacial. A glacial look or a glacial silence is very cold and unfriendly.",
+    "mistakes": "The fixed phrase is \"at a glacial pace\", not \"at a glacier pace\". For shapes of the land the adjective is also the usual choice: a glacial lake, a glacial valley.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "glacier → glacial: -er changes to -al. Anything that moves like a glacier moves at a glacial pace.",
+    "formation": "glaci- (the stem of glacier, from Latin glacies, ice) + -al → glacial (adjective).",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "glaciation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The process in which land becomes covered by glaciers, or a long period when this happened; also the effect of moving ice on the land.",
+    "bn": "হিমবাহের বিস্তার; হিমবাহের ক্রিয়া",
+    "ipa": "/ˌɡleɪʃiˈeɪʃən/",
+    "say": "glay-shee-AY-shun",
+    "ex": {
+     "everyday": "The guide explained that the deep lake in front of us was formed by glaciation long ago.",
+     "professional": "The survey maps the areas where glaciation has left thick layers of clay and gravel.",
+     "speaking": "I learned about glaciation in geography class, and it changed how I look at mountain valleys.",
+     "writing": "Many of the wide, U-shaped valleys found in high mountain regions are the result of glaciation."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "the last glaciation",
+     "a period of glaciation",
+     "the effects of glaciation",
+     "formed by glaciation",
+     "evidence of glaciation"
+    ],
+    "grammar": "Usually an uncountable noun: formed by glaciation. It is countable when it means one particular cold period: the last glaciation, earlier glaciations. It belongs to geography and earth science. Some speakers say glay-see-AY-shun.",
+    "mistakes": "Do not use glaciation for ordinary freezing. Water in a freezer freezes; it does not undergo glaciation. Glaciation is only about glaciers covering and shaping land.",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "glaci- (ice) + -ation (a process): glaciation is the process of ice taking over the land.",
+    "formation": "glaci- (the stem of glacier and glacial) + -ation → glaciation (noun). It was formed through the less common verb glaciate (to cover with glaciers).",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": [
+     "glaciations"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "glamor",
+  "base": "glamor",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Glamor (more often spelled glamour, even in American English) is the noun: an exciting, attractive quality that makes a person, a job or a place seem special. Glamorous is the adjective: full of glamor. Glamorize is the verb: to make something seem more attractive or exciting than it really is. Unglamorous is the negative adjective: ordinary, with no glamor at all.",
+  "root": {
+   "form": "glamour",
+   "origin": "Scots (18th century), a changed form of the word grammar",
+   "meaning": "magic, a spell; in earlier times book learning was linked with magic"
+  },
+  "usage": {
+   "basic": "Some films make crime look exciting and attractive.",
+   "improved": "Some films glamorize crime.",
+   "target": "glamorize",
+   "why": "Glamorize says in one word that something is shown as more attractive and exciting than it really is. It also carries the speaker's criticism of doing this.",
+   "avoid": "Do not use glamorous for natural beauty or for a thing that is simply pretty. \"A glamorous sunset\" or \"a glamorous flower\" sounds odd; say \"beautiful\" or \"lovely\". Glamorous is about style, fame, money and excitement: a glamorous actress, a glamorous career."
+  },
+  "related": [
+   {
+    "word": "elegant",
+    "note": "Attractive in a simple, graceful way. Elegance is quiet; glamor is brighter and more exciting."
+   },
+   {
+    "word": "charm",
+    "note": "A pleasant quality that makes people like someone or something. It has less to do with wealth and show than glamor."
+   },
+   {
+    "word": "luxury",
+    "note": "Great comfort that comes from expensive things. Luxury is about comfort and cost; glamor is about how exciting something looks."
+   },
+   {
+    "word": "romanticize",
+    "note": "To describe something as better or more exciting than it really is. It is close to glamorize, but often used for the past or for a simple way of life."
+   }
+  ],
+  "members": [
+   {
+    "word": "glamor",
+    "alt": [
+     "glamour"
+    ],
+    "pos": "noun",
+    "role": "base",
+    "def": "An exciting and attractive quality that makes a person, a job or a place seem special, often linked with fame, style or money.",
+    "bn": "জৌলুস; চাকচিক্য; গ্ল্যামার",
+    "ipa": "/ˈɡlæmər/",
+    "say": "GLAM-er",
+    "ex": {
+     "everyday": "Working in a hotel sounds exciting, but there is not much glamor in cleaning forty rooms a day.",
+     "professional": "The brand uses the glamor of old cinema to sell its watches.",
+     "speaking": "I think the glamor of being a pilot disappears once you know how tiring the hours are.",
+     "writing": "Advertising often relies on the glamor of celebrity to persuade young people to buy products they do not need."
+    },
+    "syn": [
+     "allure",
+     "charm",
+     "glitz",
+     "appeal"
+    ],
+    "ant": [
+     "dullness",
+     "plainness"
+    ],
+    "col": [
+     "a touch of glamor",
+     "add glamor",
+     "the glamor of fame",
+     "lose its glamor",
+     "glamor and excitement"
+    ],
+    "grammar": "Uncountable noun: no \"a\" and no plural. Common patterns: the glamor of + noun (the glamor of travel); add or bring glamor to something. Spelling: glamour is the more common spelling, even in American English; glamor is an accepted American variant.",
+    "mistakes": "The noun may keep its u (glamour), but the adjective never does: write glamorous, not \"glamourous\". Also, the noun is uncountable: \"The job has a lot of glamor\", not \"many glamors\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "GLamor makes things GLitter and GLeam. The word once meant a magic spell, and glamor still works like one: it makes ordinary things look special.",
+    "formation": "A Scots word of the 1700s, a changed form of grammar, which once also meant secret learning and magic. Its first meaning was a magic spell.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "glamorous",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Attractive in an exciting and stylish way, often because of fame, money or beautiful clothes.",
+    "bn": "জৌলুসপূর্ণ; চাকচিক্যময়; আকর্ষণীয়",
+    "ipa": "/ˈɡlæmərəs/",
+    "say": "GLAM-er-us",
+    "ex": {
+     "everyday": "My cousin looked so glamorous at her wedding that I hardly recognized her.",
+     "professional": "Sales is not always a glamorous job, but a good salesperson is rarely out of work.",
+     "speaking": "People think living abroad is glamorous, but for me the first year was mostly paperwork and homesickness.",
+     "writing": "Social media presents a glamorous picture of wealth that few young people will ever experience in reality."
+    },
+    "syn": [
+     "stylish",
+     "dazzling",
+     "alluring",
+     "elegant"
+    ],
+    "ant": [
+     "dull",
+     "plain",
+     "unglamorous"
+    ],
+    "col": [
+     "a glamorous lifestyle",
+     "a glamorous career",
+     "a glamorous image",
+     "a glamorous actress",
+     "look glamorous",
+     "sound glamorous"
+    ],
+    "grammar": "Adjective, before a noun (a glamorous job) or after be / look / seem / sound (it sounds glamorous). It describes people, clothes, places, jobs and lifestyles.",
+    "mistakes": "Spelling: there is no u before the r, in American or in British English. Write glamorous, not \"glamourous\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "glamor + ous = full of glamor, just as danger + ous = full of danger.",
+    "formation": "glamor (noun) + -ous → glamorous (adjective). The u of the spelling glamour is always dropped before -ous.",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "glamorize",
+    "alt": [
+     "glamorise"
+    ],
+    "pos": "verb",
+    "role": "derived",
+    "def": "To make something seem more attractive or exciting than it really is, especially something bad or dangerous.",
+    "bn": "আকর্ষণীয় করে দেখানো; মহিমান্বিত করা",
+    "ipa": "/ˈɡlæməraɪz/",
+    "say": "GLAM-uh-ryze",
+    "ex": {
+     "everyday": "My uncle says that old songs glamorize life on the road, which was really lonely and hard.",
+     "professional": "Our health campaign must not glamorize smoking, even by accident, in the photos we choose.",
+     "speaking": "I feel that some TV dramas glamorize violence, and that worries me as an older sister.",
+     "writing": "Films that glamorize organized crime may lead young viewers to underestimate the harm it causes."
+    },
+    "syn": [
+     "romanticize",
+     "idealize",
+     "glorify"
+    ],
+    "ant": [],
+    "col": [
+     "glamorize violence",
+     "glamorize crime",
+     "glamorize war",
+     "glamorize smoking",
+     "glamorize drug use",
+     "tend to glamorize"
+    ],
+    "grammar": "Transitive verb: it needs an object (glamorize war, glamorize the past). It is nearly always a criticism: the speaker thinks the attractive picture is false. It is common in the passive: \"Poverty should not be glamorized.\"",
+    "mistakes": "Do not use glamorize to mean \"decorate\" or \"make beautiful\". \"She glamorized the room with flowers\" is odd; say \"She decorated the room\" or \"She brightened up the room\". Glamorize is about giving a false, attractive picture.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The ending -ize means \"make\": modern → modernize, glamor → glamorize. To glamorize crime is to make it look glamorous when it is not.",
+    "formation": "glamor (noun) + -ize → glamorize (verb). British spelling: glamorise.",
+    "affixes": [
+     "-ize"
+    ],
+    "forms": [
+     "glamorizes",
+     "glamorized",
+     "glamorizing"
+    ]
+   },
+   {
+    "word": "unglamorous",
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not exciting or attractive; ordinary, and often hard or dull, though perhaps useful.",
+    "bn": "জৌলুসহীন; সাদামাটা; চাকচিক্যহীন",
+    "ipa": "/ʌnˈɡlæmərəs/",
+    "say": "un-GLAM-er-us",
+    "ex": {
+     "everyday": "Washing dishes is unglamorous, but somebody has to do it every single night.",
+     "professional": "Much of an accountant's value lies in the unglamorous work of checking figures line by line.",
+     "speaking": "My first job was pretty unglamorous, packing boxes in a warehouse, but it taught me to be on time.",
+     "writing": "Public health depends on unglamorous services such as clean water, drains and waste collection."
+    },
+    "syn": [
+     "ordinary",
+     "dull",
+     "humdrum",
+     "mundane"
+    ],
+    "ant": [
+     "glamorous",
+     "exciting"
+    ],
+    "col": [
+     "unglamorous work",
+     "an unglamorous job",
+     "an unglamorous task",
+     "the unglamorous side of something",
+     "unglamorous but essential"
+    ],
+    "grammar": "Adjective, before a noun (unglamorous work) or after be / seem (the job is unglamorous). It often appears with but: \"unglamorous but necessary\", because the speaker wants to show the hidden value of something.",
+    "mistakes": "Unglamorous does not mean ugly. \"An unglamorous woman\" may sound rude; if you mean that she dresses simply, say \"She dresses simply\". The word is mostly used for jobs, tasks and places.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "un + glamorous. Think of the people backstage at a show: they do the unglamorous jobs that make the glamorous one possible.",
+    "formation": "un- + glamorous (adjective) → unglamorous (adjective): not glamorous.",
+    "affixes": [
+     "un-",
+     "-ous"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "glare",
+  "base": "glare",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "society"
+  ],
+  "level": "C1",
+  "priority": 2,
+  "relation": "To glare (verb) is to look at somebody in a very angry way, or (of a light) to shine so strongly that it hurts the eyes. A glare (noun) is a long angry look, or strong, unpleasant light. Glaring is the adjective: too bright, or, of a mistake or fault, very easy to see. Glaringly is the adverb, used mostly in the phrase \"glaringly obvious\".",
+  "usage": {
+   "basic": "There is a very big mistake in the report that anyone can see.",
+   "improved": "There is a glaring error in the report.",
+   "target": "glaring",
+   "why": "Glaring says that a fault is so clear that it almost shines at you, and it suggests that someone should have noticed it. \"A glaring error\" is a strong, natural phrase in formal English.",
+   "avoid": "Glaring is for bad things only: errors, gaps, faults, injustice. Do not say \"a glaring success\" or \"a glaring improvement\"; say \"a striking success\" or \"a clear improvement\"."
+  },
+  "related": [
+   {
+    "word": "stare",
+    "note": "To look at somebody or something for a long time with wide eyes. A stare may show surprise or interest; a glare always shows anger."
+   },
+   {
+    "word": "glow",
+    "note": "A soft, steady, pleasant light, like the light of a candle. It is the comfortable opposite of a glare."
+   },
+   {
+    "word": "obvious",
+    "note": "Easy to see or understand. It is the neutral word; glaring is stronger and is used for faults."
+   },
+   {
+    "word": "dazzle",
+    "note": "Of a strong light: to make somebody unable to see for a short time. It can also be positive: a dazzling smile."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "glance",
+    "note": "To look at something very quickly. A glance lasts a second and is not angry; a glare is long and hostile."
+   }
+  ],
+  "members": [
+   {
+    "word": "glare",
+    "pos": "verb",
+    "role": "base",
+    "def": "To look at somebody for a long time in a very angry way; or (of a light) to shine with a strong brightness that hurts the eyes.",
+    "bn": "রাগে কটমট করে তাকানো; চোখ ধাঁধিয়ে জ্বলা",
+    "ipa": "/ɡler/",
+    "say": "GLAIR",
+    "ex": {
+     "everyday": "The woman in front glared at us when our phone rang during the film.",
+     "professional": "The two managers glared at each other across the table, and the meeting went quiet.",
+     "speaking": "My mother never shouted; she just glared, and we knew at once that we had gone too far.",
+     "writing": "Bright lights that glare into bedroom windows at night can disturb the sleep of nearby residents."
+    },
+    "syn": [
+     "glower",
+     "scowl",
+     "frown"
+    ],
+    "ant": [
+     "smile",
+     "beam"
+    ],
+    "col": [
+     "glare at somebody",
+     "glare angrily",
+     "glare back",
+     "glare down at somebody",
+     "the sun glared down"
+    ],
+    "grammar": "Intransitive verb. For an angry look, use at: she glared at him. For light, it is used alone or with down / off: the sun glared down; light glared off the snow.",
+    "mistakes": "Do not drop the preposition: \"He glared at me\", not \"He glared me\". A glare is always angry or unfriendly, so do not use the verb for a loving or curious look; use \"gaze\" or \"stare\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "GLARE rhymes with STARE: to glare is to stare with anger in your eyes.",
+    "formation": "A verb from Middle English (glaren, to shine brightly). The meaning \"look angrily\" grew from the idea of fierce, shining eyes.",
+    "affixes": [],
+    "forms": [
+     "glares",
+     "glared",
+     "glaring"
+    ]
+   },
+   {
+    "word": "glare",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A strong, unpleasant brightness that hurts the eyes; or a long, angry look.",
+    "bn": "চোখ ধাঁধানো আলো; ক্রুদ্ধ দৃষ্টি",
+    "ipa": "/ɡler/",
+    "say": "GLAIR",
+    "ex": {
+     "everyday": "I wear a cap when I cycle to keep the glare of the sun out of my eyes.",
+     "professional": "We fitted blinds in the office to reduce glare on the computer screens.",
+     "speaking": "When I told my brother I had scratched his car, he gave me a glare that I still remember.",
+     "writing": "Politicians who live in the glare of publicity have little chance of keeping their family lives private."
+    },
+    "syn": [
+     "dazzle",
+     "brilliance",
+     "scowl",
+     "glower"
+    ],
+    "ant": [],
+    "col": [
+     "the glare of the sun",
+     "the glare of headlights",
+     "reduce glare",
+     "an angry glare",
+     "give somebody a glare",
+     "in the glare of publicity"
+    ],
+    "grammar": "For light it is uncountable or singular: reduce glare, the glare of the headlights. For an angry look it is countable: an icy glare, angry glares. The phrase \"in the glare of publicity\" means with constant attention from the news media.",
+    "mistakes": "Do not use glare for pleasant light. Candles give a \"glow\" and stars \"twinkle\"; a glare is too bright and uncomfortable. \"The warm glare of the candles\" is wrong; say \"the warm glow\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Anti-glare screens and anti-glare glasses fight the same enemy: light that is too strong for comfortable eyes.",
+    "formation": "glare (verb) → glare (noun), with no ending added.",
+    "affixes": [],
+    "forms": [
+     "glares"
+    ]
+   },
+   {
+    "word": "glaring",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "(Of something bad) very easy to see or notice; or (of light or color) too bright and unpleasant to look at.",
+    "bn": "সুস্পষ্ট; চোখে পড়ার মতো; চোখ ধাঁধানো",
+    "ipa": "/ˈɡlerɪŋ/",
+    "say": "GLAIR-ing",
+    "ex": {
+     "everyday": "There was a glaring spelling mistake on the sign above the shop door.",
+     "professional": "The audit found a glaring gap in the company's safety records.",
+     "speaking": "The most glaring problem in my city is the lack of safe places to cross the road.",
+     "writing": "The most glaring weakness of the proposal is that it ignores the cost of training new staff."
+    },
+    "syn": [
+     "obvious",
+     "blatant",
+     "flagrant",
+     "conspicuous"
+    ],
+    "ant": [
+     "hidden",
+     "subtle",
+     "minor"
+    ],
+    "col": [
+     "a glaring error",
+     "a glaring omission",
+     "a glaring example",
+     "a glaring weakness",
+     "a glaring contradiction",
+     "glaring lights"
+    ],
+    "grammar": "Adjective, almost always before a noun: a glaring error, glaring lights. In the meaning \"very obvious\" it goes with negative nouns (error, omission, weakness, injustice). It has the same shape as the -ing form of the verb glare.",
+    "mistakes": "Do not use glaring with good things. \"A glaring advantage\" is unnatural; say \"a clear advantage\" or \"an obvious advantage\". Glaring means obvious and bad.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "A glaring error is like a light shining in your face: you cannot fail to see it.",
+    "formation": "glare (verb) + -ing → glaring (adjective); the final e is dropped. It is a common adjective in its own right.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "glaringly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that is extremely easy to see or notice, usually about something bad.",
+    "bn": "অত্যন্ত স্পষ্টভাবে; চোখে পড়ার মতো করে",
+    "ipa": "/ˈɡlerɪŋli/",
+    "say": "GLAIR-ing-lee",
+    "ex": {
+     "everyday": "It was glaringly obvious that he had not read the book, because he kept getting the hero's name wrong.",
+     "professional": "The figures in the two tables are glaringly inconsistent, so one of them must be wrong.",
+     "speaking": "For me the answer was glaringly obvious, but nobody else in the group seemed to see it.",
+     "writing": "The need for more affordable housing is glaringly apparent in many large cities."
+    },
+    "syn": [
+     "obviously",
+     "blatantly",
+     "plainly",
+     "conspicuously"
+    ],
+    "ant": [
+     "subtly"
+    ],
+    "col": [
+     "glaringly obvious",
+     "glaringly apparent",
+     "glaringly absent",
+     "glaringly inadequate",
+     "glaringly unfair"
+    ],
+    "grammar": "Adverb used before an adjective, most often obvious: glaringly obvious, glaringly absent. It is rarely used with a verb.",
+    "mistakes": "Do not use glaringly as a general word for \"very\". \"Glaringly happy\" and \"glaringly good\" are wrong. Keep it for things that are easy to see and usually bad: \"glaringly obvious\", \"glaringly unfair\".",
+    "cefr": "C2",
+    "freq": "low",
+    "memory": "Learn it as one block: \"glaringly obvious\". That is where you will meet the word most often.",
+    "formation": "glaring (adjective) + -ly → glaringly (adverb).",
+    "affixes": [
+     "-ing",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "graphic",
+  "base": "graphic",
+  "lists": [
+   "ielts",
+   "technology",
+   "oxford5000"
+  ],
+  "topics": [
+   "technology",
+   "education",
+   "research"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Graphic is the adjective: connected with drawing, design and pictures; it also describes a description that is very clear and detailed, often about something unpleasant. Graphics (noun) are the pictures, designs and charts in a book, in a game or on a screen. Graphical is a second adjective, used mainly in computing and for information shown as a picture or chart. Graphically is the adverb for both. A graph is a drawing with lines or bars that shows how numbers are related; the word began as a short form of the phrase \"graphic formula\".",
+  "root": {
+   "form": "graphein",
+   "origin": "Greek",
+   "meaning": "to write, to draw"
+  },
+  "usage": {
+   "basic": "The witness described the accident in a very clear and detailed way that was hard to listen to.",
+   "improved": "The witness gave a graphic description of the accident.",
+   "target": "graphic",
+   "why": "A graphic description gives such clear detail that the listener can picture the scene, and the word usually warns that the scene is unpleasant.",
+   "avoid": "Do not use graphic to praise a clear explanation of something pleasant or neutral. \"The teacher gave a graphic explanation of fractions\" sounds strange; say \"a clear explanation\". In a report on data, name the exact kind of picture (\"the graph\", \"the bar chart\", \"the table\"); \"the graphic\" is vaguer and belongs more to news and design work."
+  },
+  "related": [
+   {
+    "word": "chart",
+    "note": "Information shown as a picture, such as a bar chart or a pie chart. Graph is used mostly for pictures with two axes; chart is the wider word."
+   },
+   {
+    "word": "diagram",
+    "note": "A simple drawing that shows how something works or how its parts are arranged."
+   },
+   {
+    "word": "vivid",
+    "note": "Producing clear, strong pictures in the mind. Vivid can be used for pleasant things; a graphic description is usually unpleasant."
+   },
+   {
+    "word": "visual",
+    "note": "Connected with seeing. Visual aids in a talk include graphs, photos and other graphics."
+   }
+  ],
+  "members": [
+   {
+    "word": "graphic",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Connected with drawing, design, pictures or printed letters; also, (of a description or image) very clear and detailed, especially about something unpleasant.",
+    "bn": "নকশা ও চিত্র-সংক্রান্ত; খুঁটিনাটিসহ স্পষ্ট (বর্ণনা)",
+    "ipa": "/ˈɡræfɪk/",
+    "say": "GRAF-ik",
+    "ex": {
+     "everyday": "My sister studies graphic design and made the poster for our street festival.",
+     "professional": "The news program warned viewers that the report contained graphic images.",
+     "speaking": "I avoid films with graphic violence, because the pictures stay in my head for days.",
+     "writing": "Graphic warnings on cigarette packs are intended to make the dangers of smoking impossible to ignore."
+    },
+    "syn": [
+     "visual",
+     "pictorial",
+     "vivid",
+     "explicit"
+    ],
+    "ant": [
+     "vague"
+    ],
+    "col": [
+     "graphic design",
+     "a graphic designer",
+     "a graphic description",
+     "graphic detail",
+     "graphic images",
+     "graphic violence"
+    ],
+    "grammar": "Adjective, usually before a noun: graphic design, graphic detail. In the meaning \"clear and detailed\" it can follow be: the description was very graphic. The phrase \"in graphic detail\" is very common.",
+    "mistakes": "A graphic description is not simply a good one. The word nearly always means that the details are shocking or unpleasant, so do not write \"a graphic description of the beautiful garden\"; say \"a vivid description\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "GRAPH means write or draw (photoGRAPH, paraGRAPH). Graphic work is drawn; a graphic description draws the picture in your mind.",
+    "formation": "From Greek graphikos (of writing or drawing), from graphein (to write, to draw). The ending -ic marks an adjective.",
+    "affixes": [
+     "-ic"
+    ],
+    "forms": []
+   },
+   {
+    "word": "graphics",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The pictures, drawings, designs and charts used in a book, a game, a website or a presentation.",
+    "bn": "গ্রাফিক্স; ছবি ও নকশা",
+    "ipa": "/ˈɡræfɪks/",
+    "say": "GRAF-iks",
+    "ex": {
+     "everyday": "The graphics in this old video game look funny now, but we loved them as children.",
+     "professional": "Please send the graphics for the brochure to the printer by Friday.",
+     "speaking": "I learn faster from videos with good graphics than from pages of plain text.",
+     "writing": "Clear graphics can help readers to understand complex data that would be difficult to follow in words alone."
+    },
+    "syn": [
+     "images",
+     "visuals",
+     "illustrations",
+     "artwork"
+    ],
+    "ant": [],
+    "col": [
+     "computer graphics",
+     "high-quality graphics",
+     "a graphics card",
+     "graphics software",
+     "on-screen graphics",
+     "create graphics"
+    ],
+    "grammar": "Plural noun: \"The graphics are excellent\", not \"is\". Before another noun it works like an adjective: a graphics card, graphics software. One single picture or chart is sometimes called a graphic.",
+    "mistakes": "Do not treat graphics as singular or drop the s when you mean all the pictures in a game or a book. Say \"The graphics are impressive\" and \"computer graphics\", not \"The graphic is impressive\" or \"computer graphic\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Game reviews talk about two things first: how the game plays and how it looks. The second one is the graphics: everything you see on the screen.",
+    "formation": "graphic (adjective) + -s → graphics (plural noun): graphic things, that is, pictures and designs.",
+    "affixes": [
+     "-ic",
+     "-s"
+    ],
+    "forms": []
+   },
+   {
+    "word": "graphically",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a very clear and detailed way that is easy to picture; or by using a graph, a chart or a picture.",
+    "bn": "বিশদ ও স্পষ্টভাবে; লেখচিত্র বা ছবির সাহায্যে",
+    "ipa": "/ˈɡræfɪkli/",
+    "say": "GRAF-ik-lee",
+    "ex": {
+     "everyday": "The flood damage in our street graphically showed why the old drains had to be replaced.",
+     "professional": "The sales figures are presented graphically on page four of the report.",
+     "speaking": "My grandfather described the storm so graphically that I felt I had been there myself.",
+     "writing": "The photographs graphically illustrate the effect of drought on rural communities."
+    },
+    "syn": [
+     "vividly",
+     "clearly",
+     "visually",
+     "explicitly"
+    ],
+    "ant": [
+     "vaguely"
+    ],
+    "col": [
+     "graphically illustrate",
+     "graphically demonstrate",
+     "graphically describe",
+     "presented graphically",
+     "shown graphically",
+     "graphically depicted"
+    ],
+    "grammar": "Adverb. In the meaning \"clearly and in detail\" it usually comes before the verb or past participle (graphically illustrated). In the meaning \"with a graph or picture\" it usually comes after the verb (the data are shown graphically).",
+    "mistakes": "Spelling: write graphically, with -ally, not \"graphicly\". Adjectives ending in -ic take -ally (basically, automatically).",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Two meanings, one idea: making people SEE. A story told graphically paints a picture; data shown graphically are a picture.",
+    "formation": "graphic (adjective) + -ally → graphically (adverb). Adjectives ending in -ic take -ally.",
+    "affixes": [
+     "-ic",
+     "-ally"
+    ],
+    "forms": []
+   },
+   {
+    "word": "graphical",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Using pictures, charts or diagrams to show information; connected with graphics, especially on a computer.",
+    "bn": "চিত্রভিত্তিক; লেখচিত্রের আকারে",
+    "ipa": "/ˈɡræfɪkəl/",
+    "say": "GRAF-ih-kul",
+    "ex": {
+     "everyday": "The app gives a graphical summary of how many steps I walk each day.",
+     "professional": "Most users prefer a graphical interface with icons to typing commands.",
+     "speaking": "I find a graphical timetable much easier to read than a long list of times.",
+     "writing": "A graphical representation of the survey results allows trends to be identified at a glance."
+    },
+    "syn": [
+     "visual",
+     "pictorial",
+     "diagrammatic"
+    ],
+    "ant": [
+     "textual"
+    ],
+    "col": [
+     "a graphical user interface",
+     "a graphical representation",
+     "a graphical display",
+     "a graphical summary",
+     "in graphical form"
+    ],
+    "grammar": "Adjective, almost always before a noun: a graphical display. Graphic and graphical overlap, but fixed phrases do not change: \"graphic design\" and \"graphic detail\", but \"graphical user interface\" and \"graphical representation\".",
+    "mistakes": "Do not use graphical for shocking detail. Say \"a graphic description of the accident\", not \"a graphical description\". Graphical is about charts, pictures and computer screens.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "GraphicAL goes with dAta and digitAL screens: graphical display, graphical interface. Graphic goes with design and with shocking detail.",
+    "formation": "graphic (adjective) + -al → graphical (adjective). Both adjectives exist; graphical is the one used in computing and for data.",
+    "affixes": [
+     "-ic",
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "graph",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A drawing that uses a line, bars or points to show how two or more sets of numbers are related.",
+    "bn": "লেখচিত্র; গ্রাফ",
+    "ipa": "/ɡræf/",
+    "say": "GRAF",
+    "ex": {
+     "everyday": "The weather app shows a graph of the temperature for the next ten days.",
+     "professional": "The graph on the next slide compares our costs in the two regions.",
+     "speaking": "I'm quite a visual learner, so I understand numbers much better when I see them on a graph.",
+     "writing": "The graph shows that the number of cyclists in the city rose steadily over the ten-year period."
+    },
+    "syn": [
+     "chart",
+     "diagram",
+     "plot"
+    ],
+    "ant": [],
+    "col": [
+     "a line graph",
+     "a bar graph",
+     "draw a graph",
+     "plot a graph",
+     "the graph shows",
+     "shown in the graph"
+    ],
+    "grammar": "Countable noun: a graph, graphs. Information is shown on or in a graph. \"The graph shows / illustrates / compares\" are common ways to begin a description of data. The verb to graph (to draw a graph of something) exists but is much less common.",
+    "mistakes": "Do not call every picture of data a graph. A circle divided into slices is a \"pie chart\", and rows and columns of numbers are a \"table\". In a written description the simple present is normal: \"The graph shows\", rather than \"The graph is showing\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "A graph is a short GRAPHic: the long phrase \"graphic formula\" was cut down to its first five letters.",
+    "formation": "graph (noun) is a short form of the 19th-century phrase \"graphic formula\", so it comes from graphic by cutting, not by adding an ending.",
+    "affixes": [],
+    "forms": [
+     "graphs"
+    ]
+   }
+  ]
+ }
+]

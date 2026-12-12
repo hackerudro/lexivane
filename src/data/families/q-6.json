@@ -1,0 +1,134 @@
+[
+  {
+    "id": "exist",
+    "base": "exist",
+    "lists": ["essential", "oxford3000", "ielts", "everyday"],
+    "topics": ["science", "environment", "society"],
+    "level": "B1",
+    "priority": 1,
+    "relation": "Exist is the verb: to be real or to be present. Existence is the noun: the state of being real or present. Existing describes something that is present or in use now. Nonexistent is the opposite: not real, or not there at all.",
+    "root": { "form": "ex- + sistere", "origin": "Latin", "meaning": "to stand out, to come into view" },
+    "usage": {
+      "basic": "There are still big differences in pay between men and women.",
+      "improved": "Large differences in pay still exist between men and women.",
+      "target": "exist",
+      "why": "Using \"exist\" puts the real topic (differences in pay) at the start of the sentence and sounds more academic than \"there are\".",
+      "avoid": "Do not use \"exist\" for ordinary things in ordinary places. \"A cat exists in my room\" sounds strange — say \"There is a cat in my room\". Exist is for asking whether something is real or is found in the world at all."
+    },
+    "related": [
+      { "word": "occur", "note": "To happen. Events occur; things, problems and differences exist." },
+      { "word": "survive", "note": "To continue to live or exist after a dangerous or difficult time." },
+      { "word": "coexist", "note": "To exist together at the same time or in the same place, usually peacefully." }
+    ],
+    "lookalikes": [
+      { "word": "exit", "note": "The way out of a place, or to leave. Learners often write \"exit\" when they mean \"exist\" — check for the s." }
+    ],
+    "members": [
+      {
+        "word": "exist",
+        "pos": "verb",
+        "role": "base",
+        "def": "To be real; to be present in the world or in a particular place or situation.",
+        "bn": "অস্তিত্ব থাকা; বিদ্যমান থাকা; টিকে থাকা",
+        "ipa": "/ɪɡˈzɪst/",
+        "say": "ig-ZIST",
+        "ex": {
+          "everyday": "Do you think ghosts really exist?",
+          "professional": "No written record of the agreement exists.",
+          "speaking": "I can't imagine how people existed without mobile phones thirty years ago.",
+          "writing": "Significant differences in income still exist between urban and rural areas."
+        },
+        "syn": ["be real", "be present", "survive"],
+        "ant": ["disappear", "vanish", "die out"],
+        "col": ["still exist", "no longer exist", "cease to exist", "exist in", "exist between", "exist on a small income"],
+        "grammar": "No object, no passive, and not used in continuous tenses. exist IN a place; exist BETWEEN groups; exist ON very little money or food = stay alive with only that.",
+        "mistakes": "Do not say \"Many problems are existed\" or \"The problem is existing\". Say \"Many problems exist\" and \"The problem exists\".",
+        "cefr": "B1",
+        "freq": "high",
+        "memory": "EXIST has an S that EXIT does not: S for \"Still here\". To exit is to leave; to exist is to be here.",
+        "formation": "Base verb, from Latin existere (to stand out, to appear).",
+        "affixes": [],
+        "forms": ["exists", "existed", "existing"]
+      },
+      {
+        "word": "existence",
+        "pos": "noun",
+        "role": "derived",
+        "def": "The state of being real or of being present in the world; a way of living, especially a hard one.",
+        "bn": "অস্তিত্ব; বিদ্যমানতা",
+        "ipa": "/ɪɡˈzɪstəns/",
+        "say": "ig-ZIS-tuns",
+        "ex": {
+          "everyday": "I didn't know about the existence of this park until last week.",
+          "professional": "The company has been in existence for over fifty years.",
+          "speaking": "Honestly, I wasn't aware of the existence of this scholarship until my teacher told me.",
+          "writing": "Climate change threatens the very existence of some island nations."
+        },
+        "syn": ["being", "presence", "life", "survival"],
+        "ant": ["nonexistence"],
+        "col": ["in existence", "come into existence", "the existence of", "threaten the existence of", "prove the existence of", "daily existence"],
+        "grammar": "Uncountable noun: the existence OF something; be IN existence; come INTO existence. With \"a\" it means a way of living: a lonely existence.",
+        "mistakes": "Spelling: -ence, not \"existance\". Exist is not a noun: \"the exist of water on Mars\" is wrong — say \"the existence of water on Mars\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "-ence makes the noun: differ → difference, exist → existence.",
+        "formation": "exist (verb) + -ence → existence (noun).",
+        "affixes": ["-ence"],
+        "forms": []
+      },
+      {
+        "word": "existing",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Present or being used now.",
+        "bn": "বর্তমান; বিদ্যমান; চালু",
+        "ipa": "/ɪɡˈzɪstɪŋ/",
+        "say": "ig-ZIS-ting",
+        "ex": {
+          "everyday": "We decided to repair our existing car instead of buying a new one.",
+          "professional": "Existing customers will receive a ten percent discount.",
+          "speaking": "I think my city should improve its existing parks before building new ones.",
+          "writing": "Governments should enforce existing laws more strictly rather than introduce new ones."
+        },
+        "syn": ["current", "present"],
+        "ant": ["new", "future"],
+        "col": ["existing customers", "existing laws", "existing system", "existing staff", "existing resources", "existing knowledge"],
+        "grammar": "Adjective used only before a noun: the existing rules. It often contrasts with \"new\".",
+        "mistakes": "Do not use it after be. \"The law is existing\" is wrong — say \"The law exists\" or \"the existing law\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "existing = what we already have. New ideas are compared with existing ones.",
+        "formation": "exist (verb) + -ing → existing (adjective).",
+        "affixes": ["-ing"],
+        "forms": []
+      },
+      {
+        "word": "nonexistent",
+        "alt": ["non-existent"],
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not real, or not present at all.",
+        "bn": "অস্তিত্বহীন; নেই বললেই চলে",
+        "ipa": "/ˌnɑnɪɡˈzɪstənt/",
+        "say": "nahn-ig-ZIS-tunt",
+        "ex": {
+          "everyday": "Public transport in my village is almost nonexistent.",
+          "professional": "Demand for the old model is now practically nonexistent.",
+          "speaking": "When I was a child, internet access in my area was virtually nonexistent.",
+          "writing": "In many remote regions, basic health care is almost nonexistent."
+        },
+        "syn": ["absent", "missing", "unreal"],
+        "ant": ["existing", "real", "present"],
+        "col": ["almost nonexistent", "virtually nonexistent", "practically nonexistent", "a nonexistent problem"],
+        "grammar": "Adjective, most often after be with almost / virtually / practically. British English usually writes it with a hyphen: non-existent.",
+        "mistakes": "The negative is \"nonexistent\", not \"inexistent\" or \"unexistent\". Do not say \"very nonexistent\"; use \"almost\" or \"completely\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "\"Almost nonexistent\" is a strong way to say \"there is hardly any\": Parking here is almost nonexistent.",
+        "formation": "non- (not) + exist + -ent → nonexistent (adjective).",
+        "affixes": ["non-", "-ent"],
+        "forms": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "batch": "28",
+  "reviewed": [
+    "religion",
+    "revolution",
+    "tribe",
+    "victim",
+    "vote",
+    "war",
+    "worship",
+    "entertain",
+    "fashion",
+    "fiction",
+    "journal",
+    "drama",
+    "photograph",
+    "poem",
+    "theater",
+    "tour",
+    "announce",
+    "apologize",
+    "comment",
+    "converse",
+    "debate",
+    "declare",
+    "exaggerate",
+    "interrupt",
+    "promise",
+    "question",
+    "afford",
+    "bank"
+  ],
+  "patches": [
+    {
+      "family": "fashion",
+      "field": "lookalike:passion",
+      "old": "A very strong feeling of love or interest. It rhymes with fashion and differs in the first letter only.",
+      "new": "A very strong feeling of love or interest. It rhymes with fashion and looks similar (p-a-s-s-ion / f-a-s-h-ion), but the meaning is unrelated.",
+      "category": "spelling",
+      "reason": "Passion and fashion differ in two letters (p/f and s/h), not in the first letter only."
+    },
+    {
+      "family": "drama",
+      "field": "lookalike:trauma",
+      "old": "A very bad shock or injury. It rhymes with drama, and only the first letters differ.",
+      "new": "A very bad shock or injury. It sounds and looks a lot like drama (tr-au-ma / dr-a-ma), but the meaning is unrelated.",
+      "category": "spelling",
+      "reason": "Trauma has six letters and an extra \"u\"; it does not differ from drama in the first letter only, and it rhymes only in some accents."
+    },
+    {
+      "family": "vote",
+      "word": "vote",
+      "pos": "noun",
+      "field": "grammar",
+      "old": "Countable noun: a vote FOR / AGAINST something; take or have a vote ON something. \"The vote\" can also mean the right to vote (Women won the vote in 1920).",
+      "new": "Countable noun: a vote FOR / AGAINST something; take or have a vote ON something. \"The vote\" can also mean the right to vote (Women in the United States won the vote in 1920).",
+      "category": "other",
+      "reason": "The date 1920 is true only for the United States; without the country the example states a false general fact."
+    },
+    {
+      "family": "vote",
+      "word": "vote",
+      "pos": "verb",
+      "field": "syn",
+      "old": "cast a ballot; choose; elect",
+      "new": "cast a ballot; choose",
+      "category": "other",
+      "reason": "\"Elect\" is not a synonym of \"vote\": the family's own related note says people vote and the winner is elected."
+    },
+    {
+      "family": "question",
+      "word": "unquestionably",
+      "pos": "adverb",
+      "field": "mistakes",
+      "old": "It is very strong. Use it only when nobody could reasonably disagree; for your own opinion in an essay, \"arguably\" or \"undoubtedly\" is safer. The adjective is \"unquestionable\"; do not write \"unquestionly\".",
+      "new": "It is very strong. Use it only when nobody could reasonably disagree; for your own opinion in an essay, \"arguably\" is safer. The adjective is \"unquestionable\"; do not write \"unquestionly\".",
+      "category": "other",
+      "reason": "\"Undoubtedly\" is just as strong as \"unquestionably\" (it is listed as its synonym), so it is not a safer choice."
+    },
+    {
+      "family": "revolution",
+      "word": "revolt",
+      "pos": "verb",
+      "field": "formation",
+      "old": "Short form of the same Latin root as revolution (revolvere, to turn around), which came into English through French.",
+      "new": "From French révolter, which goes back to the same Latin root as revolution (revolvere, to turn around).",
+      "category": "etymology",
+      "reason": "Revolt is not a \"short form\" of anything; it is a separate French loan that shares the Latin root."
+    }
+  ],
+  "flags": [
+    {
+      "family": "revolution",
+      "word": "revolt",
+      "pos": "verb",
+      "field": "member",
+      "category": "derivation",
+      "issue": "Revolt is a cognate (same Latin root revolvere), not a word formed from \"revolution\" by prefix, suffix or conversion. The same family lists \"revolve\", an equally close cognate, as a lookalike outside the family, which is inconsistent. Keep it only if cognates are allowed as members; otherwise move it to the related/lookalike notes."
+    },
+    {
+      "family": "interrupt",
+      "word": "interrupt",
+      "pos": "verb",
+      "field": "syn",
+      "category": "other",
+      "issue": "The synonym list includes \"disturb\", but usage.avoid and the related note say that interrupt is different from disturb. Consider removing \"disturb\" from the list for consistency."
+    },
+    {
+      "family": "drama",
+      "word": "dramatist",
+      "pos": "noun",
+      "field": "ex.everyday",
+      "category": "example",
+      "issue": "Examples name real people (Shakespeare and Rabindranath Tagore here; Kazi Nazrul Islam and Jibanananda Das in the poem family; Tagore again in poem usage.basic/usage.improved and in question > unquestionably ex.speaking). The statements are accurate, but if the house rule is \"no named real people in examples\", these need rewording."
+    },
+    {
+      "family": "comment",
+      "word": "comment",
+      "pos": "verb",
+      "field": "mistakes",
+      "category": "grammar",
+      "issue": "The note forbids \"comment about the photo\". \"Comment on\" is the standard pattern, but \"comment about\" is also found in real usage, and the noun entry itself allows \"a comment ON / ABOUT\". Consider softening to \"comment on is the normal pattern\"."
+    }
+  ]
+}

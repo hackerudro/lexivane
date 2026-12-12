@@ -1,0 +1,999 @@
+[
+ {
+  "id": "quality",
+  "base": "quality",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "ielts",
+   "business",
+   "everyday"
+  ],
+  "topics": [
+   "economy",
+   "research",
+   "education"
+  ],
+  "level": "B1",
+  "priority": 1,
+  "relation": "Quality is the noun: how good or bad something is, or a feature of a person's character. High-quality is the adjective for something that is very good. Qualitative is a more academic adjective: about what something is like (its qualities), not about how much of it there is. Qualitatively is the adverb: in a way that concerns what something is like.",
+  "root": {
+   "form": "qualis",
+   "origin": "Latin",
+   "meaning": "of what kind; Latin qualitas meant the kind or nature of a thing"
+  },
+  "usage": {
+   "basic": "The interviews gave the researchers information about people's feelings, not numbers.",
+   "improved": "The interviews gave the researchers qualitative data about people's feelings.",
+   "target": "qualitative",
+   "why": "\"Qualitative data\" is the exact academic term for information in words, such as opinions, feelings and descriptions. Its partner is quantitative data, which is numbers.",
+   "avoid": "Do not use \"qualitative\" to mean \"of good quality\". \"This is a qualitative product\" is a common learner error; say \"a high-quality product\" or \"a good-quality product\"."
+  },
+  "related": [
+   {
+    "word": "quantity",
+    "note": "How much or how many there is of something. Quality and quantity are a common pair: \"quality, not quantity\" means that how good matters more than how many."
+   },
+   {
+    "word": "standard",
+    "note": "A level of quality that people accept or expect: a high standard of work, safety standards."
+   },
+   {
+    "word": "feature",
+    "note": "An important or noticeable part of something. It is close to the countable meaning of quality (a good quality in a person)."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "qualify",
+    "note": "To reach the standard needed to do a job or enter a competition. Its noun qualification (a degree or certificate) is not the same as quality."
+   },
+   {
+    "word": "quantitative",
+    "note": "About numbers and amounts. It looks very like qualitative, but it means the opposite kind of information."
+   }
+  ],
+  "members": [
+   {
+    "word": "quality",
+    "pos": "noun",
+    "role": "base",
+    "def": "How good or bad something is; also, a feature of a person's character or of a thing.",
+    "bn": "মান; গুণ; গুণমান",
+    "ipa": "/ˈkwɑːləti/",
+    "say": "KWAH-luh-tee",
+    "ex": {
+     "everyday": "The quality of the photos from this phone is surprisingly good.",
+     "professional": "We check the quality of every item before it leaves the factory.",
+     "speaking": "For me, the most important quality in a friend is honesty.",
+     "writing": "Governments should invest in the quality of teaching, not only in new school buildings."
+    },
+    "syn": [
+     "standard",
+     "grade",
+     "characteristic",
+     "feature"
+    ],
+    "ant": [],
+    "col": [
+     "high quality",
+     "poor quality",
+     "quality of life",
+     "air quality",
+     "improve the quality",
+     "personal qualities"
+    ],
+    "grammar": "Uncountable for how good something is: the quality of the food; of high / poor quality. Countable for a feature: She has many good qualities. Before a noun it can mean \"very good\": quality time, quality products.",
+    "mistakes": "Say \"high quality\" or \"good quality\", not \"big quality\" or \"much quality\". And quality is not qualification: \"He has the right qualifications for the job\" (degrees, certificates), but \"He has the right qualities\" (patience, honesty).",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "QUALity answers \"how good?\"; QUANTity answers \"how many?\". The N in quantity is for number.",
+    "formation": "From Latin qualitas (the kind or nature of a thing), from qualis (of what kind). It is the base word of this family.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": [
+     "qualities"
+    ]
+   },
+   {
+    "word": "high-quality",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Very good; made or done to a high standard.",
+    "bn": "উচ্চমানের; উন্নত মানের",
+    "ipa": "/ˌhaɪ ˈkwɑːləti/",
+    "say": "hy-KWAH-luh-tee",
+    "ex": {
+     "everyday": "It costs a little more, but it is a high-quality jacket that will last for years.",
+     "professional": "Our clients expect high-quality service at every stage of the project.",
+     "speaking": "I'd rather buy one high-quality pair of shoes than three cheap pairs.",
+     "writing": "Access to high-quality education in early childhood can shape a person's whole life."
+    },
+    "syn": [
+     "excellent",
+     "first-rate",
+     "superior",
+     "fine"
+    ],
+    "ant": [
+     "low-quality",
+     "poor-quality",
+     "inferior"
+    ],
+    "col": [
+     "high-quality products",
+     "high-quality education",
+     "high-quality service",
+     "high-quality materials",
+     "high-quality images",
+     "high-quality care"
+    ],
+    "grammar": "Compound adjective. Before a noun it is written with a hyphen: high-quality goods. After a verb, the usual form is the noun phrase \"of high quality\": The goods are of high quality. Comparative: higher-quality. Opposites: low-quality, poor-quality.",
+    "mistakes": "Do not use \"qualitative\" for this meaning: \"high-quality food\", not \"qualitative food\". And remember the hyphen before a noun: \"a high-quality camera\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "high + quality, with a hyphen holding them together in front of the noun: a high-quality bag.",
+    "formation": "high (adjective) + quality (noun) → high-quality (compound adjective), joined with a hyphen before a noun.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "qualitative",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "About what something is like, described in words, not about amounts or numbers.",
+    "bn": "গুণগত",
+    "ipa": "/ˈkwɑːləteɪtɪv/",
+    "say": "KWAH-luh-tay-tiv",
+    "ex": {
+     "everyday": "The star ratings give numbers, but the written reviews give a more qualitative picture of the hotel.",
+     "professional": "We collected qualitative feedback through interviews with twenty customers.",
+     "speaking": "In my final-year project I did qualitative research, so I interviewed people instead of counting things.",
+     "writing": "Qualitative methods, such as interviews, can explain why people behave as they do, which numbers alone cannot show."
+    },
+    "syn": [
+     "descriptive",
+     "non-numerical"
+    ],
+    "ant": [
+     "quantitative"
+    ],
+    "col": [
+     "qualitative research",
+     "qualitative data",
+     "qualitative analysis",
+     "qualitative methods",
+     "a qualitative study",
+     "a qualitative difference"
+    ],
+    "grammar": "Adjective, almost always before a noun: qualitative data. It is an academic word, usually set against quantitative (about numbers and amounts). It is not used with \"very\".",
+    "mistakes": "Qualitative does not mean \"of good quality\". Not \"a qualitative education\" but \"a high-quality education\" or \"a good education\". Qualitative only tells you the kind of information: words and descriptions, not numbers.",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "quaLitative = what it is Like; quaNtitative = Numbers. L for like, N for numbers.",
+    "formation": "quality (noun) + -ative → qualitative (adjective). The y is dropped: qualit- + -ative.",
+    "affixes": [
+     "-ative"
+    ],
+    "forms": []
+   },
+   {
+    "word": "qualitatively",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a way that concerns what something is like, not how much of it there is.",
+    "bn": "গুণগতভাবে",
+    "ipa": "/ˈkwɑːləteɪtɪvli/",
+    "say": "KWAH-luh-tay-tiv-lee",
+    "ex": {
+     "everyday": "Living abroad is qualitatively different from visiting as a tourist.",
+     "professional": "The new system is not just faster; it is qualitatively better for our users.",
+     "speaking": "I think learning from a good teacher is qualitatively different from learning alone with an app.",
+     "writing": "The answers to the open questions were analyzed qualitatively and grouped into common themes."
+    },
+    "syn": [
+     "in kind",
+     "in nature"
+    ],
+    "ant": [
+     "quantitatively"
+    ],
+    "col": [
+     "qualitatively different",
+     "qualitatively better",
+     "analyze qualitatively",
+     "qualitatively similar",
+     "differ qualitatively"
+    ],
+    "grammar": "Adverb. Most often before an adjective: qualitatively different, qualitatively better. In research writing it follows a verb: The data were analyzed qualitatively.",
+    "mistakes": "\"Qualitatively different\" means different in kind, not just in amount. Do not use the word to mean \"very\" (not \"qualitatively expensive\") or \"well\" (not \"The work was done qualitatively\" but \"The work was done well\").",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "Two things that are qualitatively different are a different KIND of thing: a letter and a phone call, not a short letter and a long letter.",
+    "formation": "qualitative (adjective) + -ly → qualitatively (adverb).",
+    "affixes": [
+     "-ative",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "rapid",
+  "base": "rapid",
+  "lists": [
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "economy",
+   "technology",
+   "urbanization",
+   "environment"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Rapid is the adjective: happening or moving very quickly. Rapidly is the adverb: very quickly. Rapidity is the formal noun: the great speed with which something happens.",
+  "root": {
+   "form": "rapidus",
+   "origin": "Latin",
+   "meaning": "moving fast, sweeping along; from rapere, to seize and carry off"
+  },
+  "usage": {
+   "basic": "The number of people living in the city got bigger very fast.",
+   "improved": "The population of the city grew rapidly.",
+   "target": "rapidly",
+   "why": "\"Grew rapidly\" is the standard formal phrase for a fast change in a report or a description of a graph. It is shorter and more exact than \"got bigger very fast\".",
+   "avoid": "Do not use \"rapid\" for a person, vehicle or machine that is simply fast. \"He is a rapid runner\" and \"a rapid car\" sound unnatural; say \"a fast runner\" and \"a fast car\". Rapid is mostly for changes and processes: rapid growth, a rapid rise."
+  },
+  "related": [
+   {
+    "word": "fast",
+    "note": "The everyday word for high speed, used for people, vehicles and machines: a fast car, a fast learner."
+   },
+   {
+    "word": "swift",
+    "note": "Quick and smooth, often for an action or reply: a swift response. It is a little more formal and literary than rapid."
+   },
+   {
+    "word": "gradual",
+    "note": "Happening slowly, in small steps. It is the usual opposite when you describe change: a gradual rise, but a rapid rise."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "rabid",
+    "note": "Having the disease rabies, or holding extreme opinions (a rabid supporter). One letter is different, and the meaning has nothing to do with speed."
+   }
+  ],
+  "members": [
+   {
+    "word": "rapid",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Happening in a short time or at great speed; very quick.",
+    "bn": "দ্রুত; দ্রুতগতির",
+    "ipa": "/ˈræpɪd/",
+    "say": "RAP-id",
+    "ex": {
+     "everyday": "The patient made a rapid recovery and went home after two days.",
+     "professional": "The company is struggling to manage its rapid growth.",
+     "speaking": "There has been a rapid change in my neighborhood; five years ago it was all farmland.",
+     "writing": "The rapid growth of cities has put heavy pressure on housing and transport."
+    },
+    "syn": [
+     "fast",
+     "quick",
+     "swift",
+     "speedy"
+    ],
+    "ant": [
+     "slow",
+     "gradual"
+    ],
+    "col": [
+     "rapid growth",
+     "rapid change",
+     "a rapid increase",
+     "rapid development",
+     "a rapid decline",
+     "at a rapid pace"
+    ],
+    "grammar": "Adjective, usually before a noun: rapid growth, a rapid decline. It mostly describes changes, movements and processes. Comparative and superlative with more / most: more rapid. The plural noun \"rapids\" means a part of a river where the water runs very fast over rocks.",
+    "mistakes": "Do not use rapid as an adverb: \"Prices rose rapidly\", not \"Prices rose rapid\". And do not use it for fast people or vehicles: \"a fast car\", not \"a rapid car\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Think of river RAPIDS: the place where the water suddenly runs very fast. Rapid growth runs like that water.",
+    "formation": "From Latin rapidus (moving fast, sweeping along), from rapere (to seize). It is the base word of this family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "rapidly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Very quickly; at great speed.",
+    "bn": "দ্রুত; দ্রুতগতিতে",
+    "ipa": "/ˈræpɪdli/",
+    "say": "RAP-id-lee",
+    "ex": {
+     "everyday": "The weather changed rapidly, and we had to run for shelter.",
+     "professional": "Demand for online training is growing rapidly, so we are hiring more tutors.",
+     "speaking": "Technology is changing so rapidly that my phone feels old after two years.",
+     "writing": "In rapidly developing countries, the demand for energy often rises faster than the supply."
+    },
+    "syn": [
+     "quickly",
+     "fast",
+     "swiftly",
+     "speedily"
+    ],
+    "ant": [
+     "slowly",
+     "gradually"
+    ],
+    "col": [
+     "grow rapidly",
+     "rise rapidly",
+     "change rapidly",
+     "spread rapidly",
+     "rapidly growing",
+     "rapidly developing"
+    ],
+    "grammar": "Adverb. After the verb (Prices rose rapidly) or before a participle or adjective (a rapidly growing city, a rapidly aging population). Common with verbs of change: grow, rise, fall, increase, decline, expand, spread.",
+    "mistakes": "Spelling: rapid + ly = rapidly; do not write \"rapidely\". And there is no word \"fastly\": write rapidly or quickly, or use fast itself as the adverb (\"It grew fast\").",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "rapid + ly. For describing graphs, \"rose rapidly\" and \"fell rapidly\" are two phrases worth knowing by heart.",
+    "formation": "rapid (adjective) + -ly → rapidly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "rapidity",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being very fast; great speed.",
+    "bn": "দ্রুততা; দ্রুতগতি",
+    "ipa": "/rəˈpɪdəti/",
+    "say": "ruh-PID-uh-tee",
+    "ex": {
+     "everyday": "The rapidity of the storm's arrival surprised everyone on the beach.",
+     "professional": "Managers were not prepared for the rapidity with which customers moved to online ordering.",
+     "speaking": "What surprises me most is the rapidity of change in my city; it looks different every year.",
+     "writing": "The rapidity of technological change makes it difficult for laws to keep pace."
+    },
+    "syn": [
+     "speed",
+     "swiftness",
+     "quickness"
+    ],
+    "ant": [
+     "slowness"
+    ],
+    "col": [
+     "the rapidity of change",
+     "with great rapidity",
+     "the rapidity with which",
+     "with surprising rapidity",
+     "astonishing rapidity"
+    ],
+    "grammar": "Uncountable noun, formal. Patterns: the rapidity of + noun; with + adjective + rapidity (with great rapidity); the rapidity with which + clause. In everyday English, \"speed\" is far more common.",
+    "mistakes": "The usual noun is rapidity; \"rapidness\" exists but is very rare. In speech and in most writing, \"speed\" is the natural choice (\"the speed of change\"); keep rapidity for formal writing.",
+    "cefr": null,
+    "freq": "low",
+    "memory": "rapid → rapidity, like stupid → stupidity and valid → validity. The stress jumps to PID.",
+    "formation": "rapid (adjective) + -ity → rapidity (noun). The stress moves: RAP-id → ra-PID-i-ty.",
+    "affixes": [
+     "-ity"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "rate",
+  "base": "rate",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "ielts",
+   "business"
+  ],
+  "topics": [
+   "economy",
+   "employment",
+   "society",
+   "crime"
+  ],
+  "level": "B2",
+  "priority": 1,
+  "relation": "Rate (noun) is a measurement of how often or how fast something happens, or a fixed price or payment. Rate (verb) is to judge how good someone or something is. Overrated describes something that people praise more than it deserves; underrated describes something that is better than most people think. These two adjectives come from the verbs overrate and underrate. The noun rating (a score that shows how good something is) is the -ing noun of the verb.",
+  "root": {
+   "form": "rata",
+   "origin": "Medieval Latin",
+   "meaning": "a fixed or calculated amount; from Latin reri, to calculate, to think"
+  },
+  "usage": {
+   "basic": "Not many people in the area are without a job.",
+   "improved": "The unemployment rate in the area is low.",
+   "target": "rate",
+   "why": "\"Rate\" names a measurement: how much of something there is compared with the whole, or how often it happens. \"The unemployment rate\" is the standard term in reports and essays.",
+   "avoid": "Do not use \"rate\" when you only mean a number of things. \"The rate of students in my class is 30\" is wrong; say \"The number of students in my class is 30\". A rate compares one amount with another: so many per hundred people, per year or per hour."
+  },
+  "related": [
+   {
+    "word": "percentage",
+    "note": "An amount shown as a part of 100. Many rates are given as percentages: an interest rate of 5 percent."
+   },
+   {
+    "word": "ratio",
+    "note": "The relation between two amounts, written like 3:1. A ratio compares two groups; a rate usually measures how often or how fast."
+   },
+   {
+    "word": "assess",
+    "note": "To judge the quality or amount of something carefully. It is more formal than the verb rate and does not suggest a score."
+   }
+  ],
+  "members": [
+   {
+    "word": "rate",
+    "pos": "noun",
+    "role": "base",
+    "def": "A measurement of how often or how fast something happens, or of how much there is compared with a total; also, a fixed amount of money that is charged or paid.",
+    "bn": "হার; দর",
+    "ipa": "/reɪt/",
+    "say": "RAYT",
+    "ex": {
+     "everyday": "At this rate, we won't finish painting the room before dark.",
+     "professional": "The bank has raised its interest rate on home loans.",
+     "speaking": "I think the crime rate in my area is quite low, so I feel safe walking home at night.",
+     "writing": "A high unemployment rate among young people can lead to wider social problems."
+    },
+    "syn": [
+     "level",
+     "pace",
+     "speed",
+     "price",
+     "charge"
+    ],
+    "ant": [],
+    "col": [
+     "interest rate",
+     "crime rate",
+     "unemployment rate",
+     "exchange rate",
+     "growth rate",
+     "at a rate of"
+    ],
+    "grammar": "Countable noun. Patterns: the rate of + noun (the rate of inflation); noun + rate (crime rate, birth rate); at a rate of + number (at a rate of 3 percent a year). Verbs: the rate rises, falls, doubles, remains stable. Fixed phrases: at this rate (if things continue like this); at any rate (anyway).",
+    "mistakes": "Use \"at\" with rate, not \"in\" or \"with\": \"growing at a fast rate\", not \"in a fast rate\". And describe a rate as high or low, not big or small: \"a high crime rate\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "A rate always hides the word \"per\": per year, per hour, per hundred people. Kilometers per hour is a rate of speed; percent is a rate per hundred.",
+    "formation": "From Medieval Latin rata (a fixed, calculated amount), through Old French. It is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "rates"
+    ]
+   },
+   {
+    "word": "rate",
+    "pos": "verb",
+    "role": "derived",
+    "def": "To judge how good, important or valuable someone or something is, often by giving a score.",
+    "bn": "মূল্যায়ন করা; মান নির্ধারণ করা",
+    "ipa": "/reɪt/",
+    "say": "RAYT",
+    "ex": {
+     "everyday": "Users rated the app four stars out of five.",
+     "professional": "Employees were asked to rate their managers on communication and fairness.",
+     "speaking": "I'd rate my cooking as average; I can follow a recipe, but that's all.",
+     "writing": "Schools should not be rated only on examination results, since these ignore students' personal development."
+    },
+    "syn": [
+     "judge",
+     "assess",
+     "evaluate",
+     "grade",
+     "rank"
+    ],
+    "ant": [],
+    "col": [
+     "rate something highly",
+     "rate a film",
+     "rate someone as",
+     "highly rated",
+     "rate something out of ten",
+     "be rated among the best"
+    ],
+    "grammar": "Transitive verb. Patterns: rate something + adverb (rate it highly); rate someone / something as + adjective or noun (rate the service as excellent); rate something on a scale (rate it from 1 to 5; rate it 8 out of 10). Often passive: The hotel is rated among the best in the city. Its -ing noun is rating: a five-star rating, a high rating.",
+    "mistakes": "With scores say \"out of\": \"I'd rate it 7 out of 10\", not \"7 from 10\". And the verb takes a direct object: \"Please rate our service\", not \"Please rate about our service\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "When an app asks you to \"rate us\", it wants a judgment in stars. To rate is to give a value.",
+    "formation": "rate (noun) → rate (verb): the same form used as a verb, with no ending added (to give something a rate or value).",
+    "affixes": [],
+    "forms": [
+     "rates",
+     "rated",
+     "rating"
+    ]
+   },
+   {
+    "word": "overrated",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Praised or valued more than it really deserves; not as good as many people say.",
+    "bn": "অতিমূল্যায়িত; যতটা বলা হয় ততটা ভালো নয়",
+    "ipa": "/ˌoʊvərˈreɪtɪd/",
+    "say": "oh-vur-RAY-tid",
+    "ex": {
+     "everyday": "I think that restaurant is overrated; the food is ordinary and the prices are high.",
+     "professional": "In my experience, long meetings are overrated as a way of solving problems.",
+     "speaking": "Honestly, I find most award-winning films a bit overrated, and I prefer small, quiet ones.",
+     "writing": "Some critics argue that natural talent is overrated and that regular practice matters far more."
+    },
+    "syn": [
+     "overvalued",
+     "overpraised",
+     "overestimated"
+    ],
+    "ant": [
+     "underrated"
+    ],
+    "col": [
+     "highly overrated",
+     "vastly overrated",
+     "an overrated film",
+     "the most overrated",
+     "overrated as"
+    ],
+    "grammar": "Adjective, before a noun (an overrated film) or after be / find (I find it overrated). Common adverbs: highly, vastly, hugely, a bit. It comes from the verb overrate (to value something too highly), which is used less often than the adjective.",
+    "mistakes": "Overrated is about opinion and praise, not about price. For a price that is too high, say overpriced: \"The tickets are overpriced\", not \"The tickets are overrated\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "over (too much) + rated (judged). People have rated it too highly, so the stars are higher than the truth.",
+    "formation": "over- (too much) + rate (verb) → overrate (verb); its past participle is used as the adjective overrated.",
+    "affixes": [
+     "over-",
+     "-ed"
+    ],
+    "forms": []
+   },
+   {
+    "word": "underrated",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Better or more important than most people think; not given enough praise.",
+    "bn": "অবমূল্যায়িত; প্রাপ্য স্বীকৃতি না পাওয়া",
+    "ipa": "/ˌʌndərˈreɪtɪd/",
+    "say": "un-dur-RAY-tid",
+    "ex": {
+     "everyday": "This little café is really underrated; hardly anyone knows about it.",
+     "professional": "In my view, careful listening is the most underrated skill a manager can have.",
+     "speaking": "I think my hometown is underrated as a place to visit, because tourists only go to the capital.",
+     "writing": "The contribution that unpaid carers make to society is seriously underrated and deserves greater public recognition."
+    },
+    "syn": [
+     "undervalued",
+     "underestimated",
+     "overlooked"
+    ],
+    "ant": [
+     "overrated"
+    ],
+    "col": [
+     "seriously underrated",
+     "highly underrated",
+     "an underrated skill",
+     "an underrated film",
+     "the most underrated"
+    ],
+    "grammar": "Adjective, before a noun (an underrated player) or after be (The book is underrated). Common adverbs: seriously, highly, hugely. It comes from the verb underrate (to think that someone or something is less good than it really is).",
+    "mistakes": "For numbers, costs and time, the word is underestimated, not underrated: \"We underestimated the cost\". Underrated is for how good something is: an underrated singer, an underrated city.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "under (too little) + rated. An underrated book has three stars but deserves five.",
+    "formation": "under- (too little) + rate (verb) → underrate (verb); its past participle is used as the adjective underrated.",
+    "affixes": [
+     "under-",
+     "-ed"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "reach",
+  "base": "reach",
+  "lists": [
+   "essential",
+   "oxford3000",
+   "ielts",
+   "everyday"
+  ],
+  "topics": [
+   "society",
+   "government"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Reach (verb) is to arrive at a place or level, or to stretch out your hand to touch something. Reach (noun) is the distance you can stretch, or the limit of what someone can get or influence, as in \"out of reach\". Far-reaching describes effects or changes that touch many people or things. Outreach is the work of taking help or services out to people who would not come for them.",
+  "root": {
+   "form": "ræcan",
+   "origin": "Old English",
+   "meaning": "to stretch out the hand, to extend"
+  },
+  "usage": {
+   "basic": "The new law will have big effects on many parts of people's lives.",
+   "improved": "The new law will have far-reaching effects on people's lives.",
+   "target": "far-reaching",
+   "why": "\"Far-reaching\" says that the effects spread widely and touch many areas. It is more exact than \"big\" and goes naturally with effects, consequences, changes and reforms.",
+   "avoid": "Do not use \"far-reaching\" for physical distance or for small, local results. \"A far-reaching bus route\" sounds wrong, and \"The new café had far-reaching effects on my lunch\" sounds like a joke. Keep it for the wide, serious effects of laws, decisions, discoveries and reforms."
+  },
+  "related": [
+   {
+    "word": "arrive",
+    "note": "To get to a place. It needs a preposition (arrive at the station, arrive in London), but reach takes the place directly (reach the station)."
+   },
+   {
+    "word": "achieve",
+    "note": "To succeed in doing something after effort. You reach or achieve a goal; achieve stresses the effort and success."
+   },
+   {
+    "word": "widespread",
+    "note": "Existing or happening over a large area or among many people: widespread support. It is close to far-reaching, which is used for effects and changes."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "rich",
+    "note": "Having a lot of money. Rich has a short vowel; reach has a long \"ee\" sound. Saying them the same way can confuse listeners."
+   }
+  ],
+  "members": [
+   {
+    "word": "reach",
+    "pos": "verb",
+    "role": "base",
+    "def": "To arrive at a place, point or level; also, to stretch out your arm to touch or take something.",
+    "bn": "পৌঁছানো; নাগাল পাওয়া; হাত বাড়ানো",
+    "ipa": "/riːtʃ/",
+    "say": "REECH",
+    "ex": {
+     "everyday": "Can you reach the top shelf for me? I'm not tall enough.",
+     "professional": "After three hours of discussion, the two sides reached an agreement.",
+     "speaking": "It took us about six hours to reach the village, because the road was so bad.",
+     "writing": "Once a city reaches a certain size, traffic becomes difficult to manage without public transport."
+    },
+    "syn": [
+     "arrive at",
+     "get to",
+     "attain",
+     "achieve"
+    ],
+    "ant": [
+     "leave"
+    ],
+    "col": [
+     "reach an agreement",
+     "reach a decision",
+     "reach a conclusion",
+     "reach a goal",
+     "reach the age of",
+     "reach for something"
+    ],
+    "grammar": "Transitive when it means arrive: reach + place / level, with no preposition (reach the airport, reach 40 degrees). With a preposition when it means stretch: reach for the salt, reach into a bag, reach out. Also: reach someone (contact them by phone or email); reach out to someone (offer help or make contact).",
+    "mistakes": "No preposition after reach when it means arrive: \"We reached the hotel at noon\", not \"We reached to the hotel\" or \"reached at the hotel\". Compare: arrive at the hotel, get to the hotel, reach the hotel.",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "rEAch has the long \"ee\" of \"each\". Stretch your arm and say \"reeeach\": the long sound stretches like your arm.",
+    "formation": "From Old English ræcan (to stretch out the hand). It is the base word of this family.",
+    "affixes": [],
+    "forms": [
+     "reaches",
+     "reached",
+     "reaching"
+    ]
+   },
+   {
+    "word": "reach",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The distance that you can stretch your arm; also, the limit of what a person or organization can get, do or influence.",
+    "bn": "নাগাল; আওতা",
+    "ipa": "/riːtʃ/",
+    "say": "REECH",
+    "ex": {
+     "everyday": "Keep all medicines out of the reach of children.",
+     "professional": "Online selling has extended the reach of small businesses far beyond their home towns.",
+     "speaking": "I chose a university within easy reach of my parents' house, so I could visit them on weekends.",
+     "writing": "For many low-income families, a university education remains beyond reach without financial support."
+    },
+    "syn": [
+     "range",
+     "grasp",
+     "scope",
+     "extent"
+    ],
+    "ant": [],
+    "col": [
+     "out of reach",
+     "within reach",
+     "beyond the reach of",
+     "within easy reach of",
+     "extend the reach of",
+     "a global reach"
+    ],
+    "grammar": "Usually uncountable or singular. Fixed phrases: within reach (of), out of reach (of), beyond the reach of, within easy reach of + place. Also: the reach of + organization, law or technology (the reach of the internet).",
+    "mistakes": "Do not confuse \"out of reach\" (too far away or too hard to get) with \"out of touch\" (no longer in contact, or not knowing what is new). A price can be out of reach; an old friend can be out of touch.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Your reach is as far as your arm goes. \"Within reach\" = you can touch it; \"out of reach\" = you cannot.",
+    "formation": "reach (verb) → reach (noun): the same form used as a noun, with no ending added (how far you can reach).",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "far-reaching",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having a strong effect on many people or things, over a wide area or for a long time.",
+    "bn": "সুদূরপ্রসারী",
+    "ipa": "/ˌfɑːr ˈriːtʃɪŋ/",
+    "say": "far-REE-ching",
+    "ex": {
+     "everyday": "Moving to another city was a far-reaching decision for our whole family.",
+     "professional": "The merger will have far-reaching consequences for staff in every department.",
+     "speaking": "I think the invention of the smartphone has had far-reaching effects on how we talk to each other.",
+     "writing": "Far-reaching reforms of the education system are needed if rural schools are to catch up with urban ones."
+    },
+    "syn": [
+     "wide-ranging",
+     "extensive",
+     "sweeping",
+     "widespread"
+    ],
+    "ant": [
+     "limited",
+     "minor",
+     "narrow"
+    ],
+    "col": [
+     "far-reaching consequences",
+     "far-reaching effects",
+     "far-reaching changes",
+     "far-reaching reforms",
+     "far-reaching implications",
+     "a far-reaching decision"
+    ],
+    "grammar": "Compound adjective, written with a hyphen. Usually before a noun (far-reaching changes); it can follow be (The effects were far-reaching). Comparative: more far-reaching. It describes effects, changes, decisions and reforms, not people or places.",
+    "mistakes": "Do not use far-reaching for physical distance: \"a far-reaching village\" is wrong; say \"a remote village\" or \"a distant village\". And keep the -ing form: \"far-reaching effects\", not \"far-reached effects\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "The effects reach far: far in space, far in time, far into many lives. Far + reaching = reaching far.",
+    "formation": "far (adverb) + reaching (-ing form of reach) → far-reaching (adjective): reaching a long way.",
+    "affixes": [
+     "-ing"
+    ],
+    "forms": []
+   },
+   {
+    "word": "outreach",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The work of taking help, advice or services to people in the community who might not otherwise get them.",
+    "bn": "মানুষের কাছে সেবা পৌঁছে দেওয়ার কার্যক্রম; আউটরিচ",
+    "ipa": "/ˈaʊtriːtʃ/",
+    "say": "OWT-reech",
+    "ex": {
+     "everyday": "The library runs an outreach program that takes books to villages without a library of their own.",
+     "professional": "She works in community outreach for a health charity, visiting families at home.",
+     "speaking": "At university I joined an outreach project where we taught basic computer skills to older people.",
+     "writing": "Effective outreach is essential if health services are to help people who rarely visit a clinic."
+    },
+    "syn": [
+     "community work"
+    ],
+    "ant": [],
+    "col": [
+     "community outreach",
+     "an outreach program",
+     "outreach work",
+     "an outreach worker",
+     "outreach services",
+     "public outreach"
+    ],
+    "grammar": "Uncountable noun, very often used before another noun (outreach program, outreach worker). Pattern: outreach to + group (outreach to homeless people). The matching verb idea is the phrase \"reach out to\".",
+    "mistakes": "For this meaning, do not use outreach as a verb: not \"The charity outreaches young people\" but \"The charity reaches out to young people\" or \"does outreach work with young people\". It is normally uncountable, so \"outreach work\" or \"an outreach program\" is safer than \"an outreach\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "Outreach = reaching OUT. The service does not wait for people to come in; it goes out to them.",
+    "formation": "out (adverb) + reach (verb) → outreach (noun), from the phrase \"reach out\". The stress is on OUT.",
+    "affixes": [
+     "out-"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "recite",
+  "base": "recite",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "culture",
+   "education",
+   "literature"
+  ],
+  "level": "B2",
+  "priority": 3,
+  "relation": "Recite is the action: to say a poem, a holy text or a list aloud from memory. A recital is a performance of music or poetry, usually by one person or a small group. Recitation is the act of saying something aloud from memory, or the piece that is recited.",
+  "root": {
+   "form": "re- + citare",
+   "origin": "Latin",
+   "meaning": "again + to call out: to read out, to say aloud"
+  },
+  "usage": {
+   "basic": "The children stood up and said the poem from memory in front of the class.",
+   "improved": "The children stood up and recited the poem in front of the class.",
+   "target": "recited",
+   "why": "\"Recite\" already means \"say aloud from memory, to listeners\", so one word does the work of several.",
+   "avoid": "Do not use \"recite\" for ordinary speaking or for reading silently. \"She recited her problems to me\" only works if you mean she listed them one by one like a learned speech; normally say \"She told me about her problems\". And you read a report, but you recite a poem that you have learned."
+  },
+  "related": [
+   {
+    "word": "memorize",
+    "note": "To learn something so well that you can repeat it exactly. You memorize a poem first; then you can recite it."
+   },
+   {
+    "word": "chant",
+    "note": "To say or sing words again and again with a strong rhythm, often in a group: The crowd chanted his name."
+   },
+   {
+    "word": "perform",
+    "note": "To act, sing, play music or speak in front of an audience. A recital is one kind of performance."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "cite",
+    "note": "To mention something as an example or as the source of an idea: cite a study. Recite does not mean \"cite again\"."
+   }
+  ],
+  "members": [
+   {
+    "word": "recite",
+    "pos": "verb",
+    "role": "base",
+    "def": "To say a poem, a prayer, a holy text or a list aloud from memory, usually to listeners.",
+    "bn": "আবৃত্তি করা; মুখস্থ বলা; তিলাওয়াত করা",
+    "ipa": "/rɪˈsaɪt/",
+    "say": "rih-SYTE",
+    "ex": {
+     "everyday": "My grandfather can still recite poems he learned at school seventy years ago.",
+     "professional": "The guide recited the history of the building without looking at her notes.",
+     "speaking": "When I was a child, I had to recite a poem in front of the whole school, and I was terrified.",
+     "writing": "Students who can only recite facts, without understanding them, are poorly prepared for real problems."
+    },
+    "syn": [
+     "say aloud",
+     "deliver",
+     "repeat"
+    ],
+    "ant": [],
+    "col": [
+     "recite a poem",
+     "recite a prayer",
+     "recite from memory",
+     "recite a verse",
+     "recite a list",
+     "recite the alphabet"
+    ],
+    "grammar": "Transitive verb: recite + a poem, prayer, verse or list (recite something to someone). Sometimes without an object: She recites beautifully. It often goes with \"from memory\" or \"by heart\".",
+    "mistakes": "Do not add \"out\": \"He recited the poem\", not \"He recited out the poem\". Also, recite is not the same as read aloud: if you are looking at the page, say \"read the poem aloud\"; recite normally means from memory.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "re (again) + cite (call out). You recite what you have said again and again until it lives in your memory.",
+    "formation": "From Latin recitare (re-, again + citare, to call out): to read out or say aloud. It is the base word of this family.",
+    "affixes": [
+     "re-"
+    ],
+    "forms": [
+     "recites",
+     "recited",
+     "reciting"
+    ]
+   },
+   {
+    "word": "recital",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A public performance of music or poetry, usually by one person or a small group.",
+    "bn": "সংগীত বা আবৃত্তির অনুষ্ঠান; একক পরিবেশনা",
+    "ipa": "/rɪˈsaɪtəl/",
+    "say": "rih-SY-tul",
+    "ex": {
+     "everyday": "My daughter has a piano recital on Friday, so she is practicing every evening.",
+     "professional": "The cultural center will host a poetry recital to mark the end of the festival.",
+     "speaking": "I once went to a violin recital with my aunt, and I was surprised by how much I enjoyed it.",
+     "writing": "School recitals give young musicians valuable experience of performing before an audience."
+    },
+    "syn": [
+     "performance",
+     "concert"
+    ],
+    "ant": [],
+    "col": [
+     "a piano recital",
+     "a poetry recital",
+     "give a recital",
+     "a solo recital",
+     "a dance recital",
+     "attend a recital"
+    ],
+    "grammar": "Countable noun. Patterns: a piano / violin / poetry recital; give a recital; a recital of + works (a recital of classical songs). A recital is smaller than a concert, usually with one performer or a few. Formal second use: a recital of facts or complaints is a long spoken list of them.",
+    "mistakes": "Do not call a big performance by a band or an orchestra a recital; that is a concert. A recital is small. Also say \"give a recital\", not \"make a recital\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "recite + al. At a recital, a musician \"recites\" music the way a child recites a poem: alone, from memory, to listeners.",
+    "formation": "recite (verb) + -al → recital (noun). The final e is dropped, as in arrive → arrival.",
+    "affixes": [
+     "re-",
+     "-al"
+    ],
+    "forms": [
+     "recitals"
+    ]
+   },
+   {
+    "word": "recitation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The act of saying a poem, text or list aloud from memory; also, the piece that is said.",
+    "bn": "আবৃত্তি; তিলাওয়াত; পাঠ",
+    "ipa": "/ˌresɪˈteɪʃən/",
+    "say": "res-ih-TAY-shun",
+    "ex": {
+     "everyday": "Her recitation of the poem was so moving that the room fell silent.",
+     "professional": "The ceremony opened with a short recitation, followed by the director's welcome speech.",
+     "speaking": "In my school days, we had a recitation competition every year, and I won it once.",
+     "writing": "Learning by recitation trains the memory, but it should be combined with tasks that develop understanding."
+    },
+    "syn": [
+     "reading",
+     "performance"
+    ],
+    "ant": [],
+    "col": [
+     "a poetry recitation",
+     "a recitation competition",
+     "the recitation of a poem",
+     "a recitation from memory",
+     "public recitation",
+     "a recitation of holy verses"
+    ],
+    "grammar": "Uncountable for the activity (learning by recitation); countable for one performance or piece (a fine recitation). Pattern: recitation of + text (the recitation of a prayer).",
+    "mistakes": "Do not mix up recitation and recital. Recitation is speaking words from memory (a recitation of a poem). A recital is a performance event, most often of music (a piano recital). \"A piano recitation\" is wrong.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "recite → recitation, like invite → invitation. The stress moves to TAY: res-i-TAY-tion.",
+    "formation": "recite (verb) + -ation → recitation (noun). The final e is dropped and the stress moves to the third syllable.",
+    "affixes": [
+     "re-",
+     "-ation"
+    ],
+    "forms": [
+     "recitations"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,549 @@
+[
+  {
+    "id": "consent",
+    "base": "consent",
+    "lists": ["awl", "ielts", "oxford5000", "healthcare"],
+    "topics": ["healthcare", "crime", "government"],
+    "level": "C1",
+    "priority": 2,
+    "relation": "Consent (noun) is official or clear agreement that something may happen. To consent (verb) is to give that agreement. Consensual describes something that everyone involved has agreed to.",
+    "root": { "form": "con- + sentire", "origin": "Latin", "meaning": "to feel together, to agree" },
+    "usage": {
+      "basic": "Doctors must ask the patient and get a clear yes before an operation.",
+      "improved": "Doctors must obtain the patient's consent before an operation.",
+      "target": "consent",
+      "why": "\"Consent\" is the exact word for a clear, serious agreement, especially in medicine, law and data protection. It replaces a long phrase with one precise noun.",
+      "avoid": "Do not use \"consent\" for small, casual things. \"I got my friend's consent to borrow a pen\" sounds far too legal — say \"I asked if I could borrow a pen\"."
+    },
+    "related": [
+      { "word": "permission", "note": "The act of allowing someone to do something. More general and more everyday than consent." },
+      { "word": "approval", "note": "A positive opinion, or official agreement to a plan." },
+      { "word": "consensus", "note": "General agreement among a group of people. It comes from the same Latin root but is a separate word." }
+    ],
+    "lookalikes": [
+      { "word": "content", "note": "As an adjective, happy and satisfied; as a noun, what something contains. One letter different from consent." }
+    ],
+    "members": [
+      {
+        "word": "consent",
+        "pos": "noun",
+        "role": "base",
+        "def": "Clear agreement that something may happen or be done.",
+        "bn": "সম্মতি",
+        "ipa": "/kənˈsɛnt/",
+        "say": "kun-SENT",
+        "ex": {
+          "everyday": "Children need their parents' consent to go on the school trip.",
+          "professional": "We cannot share your personal data without your written consent.",
+          "speaking": "I never post photos of my friends online without their consent.",
+          "writing": "Patients must give informed consent before taking part in any medical trial."
+        },
+        "syn": ["permission", "agreement", "approval", "authorization"],
+        "ant": ["refusal", "objection"],
+        "col": ["give consent", "written consent", "informed consent", "without consent", "parental consent", "by mutual consent"],
+        "grammar": "Uncountable noun. Patterns: give / obtain / withdraw consent; consent TO something; WITHOUT someone's consent; BY mutual consent (= both sides agree). \"Informed consent\" = agreement after you understand the risks.",
+        "mistakes": "It is uncountable: do not say \"a consent\" or \"consents\". Say \"give consent\" or \"a consent form\".",
+        "cefr": "C1",
+        "freq": "high",
+        "memory": "You have SENT your yes: con-SENT. A consent form is where you sign that yes.",
+        "formation": "From Latin consentire: con- (together) + sentire (to feel). Base noun; the verb has the same form.",
+        "affixes": ["con-"],
+        "forms": []
+      },
+      {
+        "word": "consent",
+        "pos": "verb",
+        "role": "derived",
+        "def": "To agree to something, or to give permission for it.",
+        "bn": "সম্মতি দেওয়া; রাজি হওয়া",
+        "ipa": "/kənˈsɛnt/",
+        "say": "kun-SENT",
+        "ex": {
+          "everyday": "Her father finally consented to the marriage.",
+          "professional": "The owner has consented to the sale of the land.",
+          "speaking": "My parents consented to my plan to study abroad only after a long discussion.",
+          "writing": "No one should be filmed in a private place unless they have consented to it."
+        },
+        "syn": ["agree", "allow", "permit", "approve"],
+        "ant": ["refuse", "object", "decline"],
+        "col": ["consent to something", "consent to do something", "freely consent", "refuse to consent", "consenting adults"],
+        "grammar": "Intransitive verb, formal. Patterns: consent TO something (consented to the plan), consent TO do something (consented to speak). No direct object.",
+        "mistakes": "Do not say \"She consented the plan\". Add TO: \"She consented to the plan\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Clicking \"I agree\" on a website means you consent to its terms.",
+        "formation": "The noun consent used as a verb, with no change in form or stress.",
+        "affixes": ["con-"],
+        "forms": ["consents", "consented", "consenting"]
+      },
+      {
+        "word": "consensual",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Done with the agreement of all the people involved.",
+        "bn": "পারস্পরিক সম্মতিতে হওয়া; সম্মতিভিত্তিক",
+        "ipa": "/kənˈsɛnʃuəl/",
+        "say": "kun-SEN-shoo-ul",
+        "ex": {
+          "everyday": "The decision to end the lease early was consensual; both the owner and the tenant wanted it.",
+          "professional": "The company prefers a consensual approach to solving disputes with its staff.",
+          "speaking": "In my family, big decisions are usually consensual, so everyone has a say.",
+          "writing": "The law must clearly distinguish between consensual relationships and those based on force."
+        },
+        "syn": ["mutual", "agreed", "voluntary"],
+        "ant": ["forced", "non-consensual", "imposed"],
+        "col": ["consensual relationship", "consensual approach", "consensual decision", "consensual agreement", "non-consensual"],
+        "grammar": "Adjective, formal. Used before a noun (a consensual decision) or after be (The agreement was consensual). Common in legal and political texts.",
+        "mistakes": "Do not use it for one person's choice. \"It was my consensual decision\" is wrong — consensual needs at least two sides who agree. Say \"It was my own decision\".",
+        "cefr": "C2",
+        "freq": "low",
+        "memory": "consenSUAL: US ALL agreed. Everybody involved said yes.",
+        "formation": "From Latin consensus (agreement) + -al (adjective ending) → consensual. It serves as the adjective for both consent and consensus.",
+        "affixes": ["con-", "-al"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "constant",
+    "base": "constant",
+    "lists": ["awl", "ielts", "oxford3000", "science"],
+    "topics": ["science", "society", "employment"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "Constant (adjective) describes something that happens all the time or stays the same. Constantly tells how often: all the time. A constant (noun) is a thing or a number that does not change.",
+    "root": { "form": "con- + stare", "origin": "Latin", "meaning": "to stand firm" },
+    "usage": {
+      "basic": "Nurses work with a lot of pressure all the time.",
+      "improved": "Nurses work under constant pressure.",
+      "target": "constant",
+      "why": "\"Constant\" joins \"a lot\" and \"all the time\" in one adjective, and \"under constant pressure\" is a natural, strong collocation.",
+      "avoid": "Do not use \"constant\" for something that happens regularly but with breaks. \"I take a constant bus to work\" is wrong — say \"a regular bus\"."
+    },
+    "related": [
+      { "word": "continuous", "note": "Going on without any break at all, like a continuous line. Constant can include very short breaks." },
+      { "word": "steady", "note": "Developing or staying at an even level, without sudden changes." },
+      { "word": "consistent", "note": "Always behaving or performing in the same way. About quality, not about time." }
+    ],
+    "lookalikes": [
+      { "word": "consonant", "note": "A speech sound or letter that is not a vowel (b, c, d...). It looks similar but is not related in meaning." },
+      { "word": "instant", "note": "Happening immediately, or a very short moment." }
+    ],
+    "members": [
+      {
+        "word": "constant",
+        "pos": "adjective",
+        "role": "base",
+        "def": "Happening all the time or again and again; also staying the same.",
+        "bn": "অবিরাম; অপরিবর্তিত",
+        "ipa": "/ˈkɑːnstənt/",
+        "say": "KON-stunt",
+        "ex": {
+          "everyday": "The constant noise from the road keeps me awake at night.",
+          "professional": "The vaccines must be stored at a constant temperature.",
+          "speaking": "I am under constant pressure at work, so I really value my weekends.",
+          "writing": "Young children need constant support and encouragement from their parents and teachers."
+        },
+        "syn": ["continuous", "nonstop", "steady", "unchanging"],
+        "ant": ["occasional", "variable", "changing"],
+        "col": ["constant pressure", "constant change", "constant temperature", "constant reminder", "remain constant", "in constant contact"],
+        "grammar": "Adjective. Meaning 1 (all the time): before a noun — constant noise. Meaning 2 (not changing): before a noun or after remain / stay — Prices remained constant.",
+        "mistakes": "Do not say \"The noise is constantly\". Use the adjective after be: \"The noise is constant\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "conSTANt things STAND firm: they do not stop and do not change.",
+        "formation": "From Latin constans: con- (firmly) + stare (to stand) → constant.",
+        "affixes": ["con-", "-ant"],
+        "forms": []
+      },
+      {
+        "word": "constantly",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "All the time, or very often.",
+        "bn": "অনবরত; সবসময়",
+        "ipa": "/ˈkɑːnstəntli/",
+        "say": "KON-stunt-lee",
+        "ex": {
+          "everyday": "My little sister is constantly asking me questions.",
+          "professional": "Technology is constantly changing, so we retrain our staff every year.",
+          "speaking": "I constantly check my phone, which is a habit I really want to break.",
+          "writing": "Modern workers must constantly update their skills in order to remain employable."
+        },
+        "syn": ["always", "continually", "all the time", "nonstop"],
+        "ant": ["occasionally", "rarely", "never"],
+        "col": ["constantly changing", "constantly growing", "constantly looking for", "constantly complain", "constantly aware"],
+        "grammar": "Adverb of frequency. It goes before the main verb (She constantly complains) or after be / an auxiliary (He is constantly talking). With the continuous tense it often shows annoyance.",
+        "mistakes": "Do not use it for something that happens only from time to time. \"I constantly visit my uncle twice a year\" is wrong — say \"I regularly visit my uncle\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "constant + ly: if something is constant, it happens constantly.",
+        "formation": "constant (adjective) + -ly → constantly (adverb).",
+        "affixes": ["con-", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "constant",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Something that never changes; in science and math, a number or amount that always stays the same.",
+        "bn": "অপরিবর্তনীয় বিষয়; ধ্রুবক",
+        "ipa": "/ˈkɑːnstənt/",
+        "say": "KON-stunt",
+        "ex": {
+          "everyday": "My grandmother's cooking was the one constant in my childhood.",
+          "professional": "In this test, the temperature is a constant and only the pressure changes.",
+          "speaking": "In my busy life, my morning walk is the only constant.",
+          "writing": "Change is the only constant in the modern economy, so workers must learn to adapt."
+        },
+        "syn": ["fixed value", "certainty"],
+        "ant": ["variable"],
+        "col": ["the only constant", "a constant in my life", "mathematical constant", "physical constant", "one constant"],
+        "grammar": "Countable noun. In science and math it is the opposite of a variable. In general use: X is a constant IN someone's life.",
+        "mistakes": "The noun is much less common than the adjective. Do not say \"the constant of noise\" — say \"the constant noise\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "In math, the number pi is a constant: it is 3.14159... everywhere and always.",
+        "formation": "The adjective constant used as a noun, with no change in form.",
+        "affixes": ["con-", "-ant"],
+        "forms": ["constants"]
+      }
+    ]
+  },
+  {
+    "id": "constrain",
+    "base": "constrain",
+    "lists": ["awl", "ielts", "oxford5000", "business"],
+    "topics": ["economy", "government", "employment"],
+    "level": "C1",
+    "priority": 2,
+    "relation": "Constrain is the action: to limit what someone or something can do. A constraint is the thing that limits you. Constrained describes a person, budget or situation that is limited and not free.",
+    "root": { "form": "con- + stringere", "origin": "Latin", "meaning": "to tie tightly together" },
+    "usage": {
+      "basic": "We could not finish the research because we did not have enough money or time.",
+      "improved": "We could not finish the research because of financial and time constraints.",
+      "target": "constraints",
+      "why": "\"Constraints\" is the standard academic and business noun for limits that stop you from doing what you want. It makes the reason sound exact, not like an excuse.",
+      "avoid": "Do not use \"constrain\" for physically holding someone. \"The police constrained the thief\" is wrong — say \"restrained the thief\"."
+    },
+    "related": [
+      { "word": "restrict", "note": "To keep something within limits, often by rules. Very close in meaning; restrict is more common in everyday use." },
+      { "word": "restrain", "note": "To hold back a person, an animal or a feeling, often by force." },
+      { "word": "limitation", "note": "A weakness or limit. A limitation is often inside the thing; a constraint usually comes from outside." }
+    ],
+    "lookalikes": [
+      { "word": "strain", "note": "Pressure or stress on a person or thing, or an injury to a muscle. Not the same as constrain." },
+      { "word": "construct", "note": "To build something." }
+    ],
+    "members": [
+      {
+        "word": "constrain",
+        "pos": "verb",
+        "role": "base",
+        "def": "To limit what someone or something can do, or how far something can develop.",
+        "bn": "সীমিত করে রাখা; বাধাগ্রস্ত করা",
+        "ipa": "/kənˈstreɪn/",
+        "say": "kun-STRAYN",
+        "ex": {
+          "everyday": "Our small budget constrained our choice of hotels.",
+          "professional": "Growth has been constrained by a shortage of skilled workers.",
+          "speaking": "I would love to travel more, but I am constrained by my limited holidays.",
+          "writing": "Poor infrastructure continues to constrain economic development in many rural areas."
+        },
+        "syn": ["limit", "restrict", "hold back", "hinder"],
+        "ant": ["free", "enable", "encourage"],
+        "col": ["constrain growth", "constrain development", "constrained by", "constrain spending", "severely constrain", "feel constrained to"],
+        "grammar": "Transitive verb, formal. Very often passive: be constrained BY something. Formal pattern: feel / be constrained TO do something (= feel forced to do it).",
+        "mistakes": "Do not confuse it with \"restrain\". Money, time and rules constrain you; a seat belt or a guard restrains you.",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "Picture a plant in a tiny pot: the pot conSTRAINs it, so it cannot grow freely.",
+        "formation": "From Latin constringere: con- (together) + stringere (to tie tightly), through Old French.",
+        "affixes": ["con-"],
+        "forms": ["constrains", "constrained", "constraining"]
+      },
+      {
+        "word": "constraint",
+        "pos": "noun",
+        "role": "derived",
+        "def": "Something that limits what you can do.",
+        "bn": "সীমাবদ্ধতা; বাধা",
+        "ipa": "/kənˈstreɪnt/",
+        "say": "kun-STRAYNT",
+        "ex": {
+          "everyday": "Because of time constraints, we had to skip the museum.",
+          "professional": "Budget constraints forced us to delay the second phase of the project.",
+          "speaking": "The main constraint on my studies is time, because I also work full time.",
+          "writing": "Financial constraints prevent many talented students from attending university."
+        },
+        "syn": ["limit", "restriction", "limitation", "barrier"],
+        "ant": ["freedom", "opportunity"],
+        "col": ["time constraints", "budget constraints", "financial constraints", "a constraint on", "impose constraints", "within the constraints of"],
+        "grammar": "Countable noun, usually plural. Patterns: a constraint ON something; time / budget / financial constraints; work WITHIN the constraints OF something.",
+        "mistakes": "Do not forget the final t: the noun is \"constraint\"; \"constrain\" is the verb. Also say \"a constraint on growth\", not \"a constraint for growth\".",
+        "cefr": "C1",
+        "freq": "high",
+        "memory": "constrain + t = the Thing that limits you. \"Time constraints\" is the phrase you will meet most.",
+        "formation": "constrain (verb) + -t → constraint (noun), like complain → complaint.",
+        "affixes": ["con-"],
+        "forms": ["constraints"]
+      },
+      {
+        "word": "constrained",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Limited by something; not free to do or say what you want.",
+        "bn": "সীমাবদ্ধ; আড়ষ্ট",
+        "ipa": "/kənˈstreɪnd/",
+        "say": "kun-STRAYND",
+        "ex": {
+          "everyday": "We are on a constrained budget this month, so we are not eating out.",
+          "professional": "In a resource-constrained hospital, staff must decide which cases to treat first.",
+          "speaking": "I feel constrained in very formal meetings and cannot speak freely.",
+          "writing": "Developing countries with constrained budgets cannot always afford modern medical equipment."
+        },
+        "syn": ["limited", "restricted", "tight"],
+        "ant": ["free", "unlimited", "unconstrained"],
+        "col": ["constrained budget", "constrained resources", "feel constrained", "resource-constrained", "financially constrained"],
+        "grammar": "Adjective. Used before a noun (a constrained budget), after feel / be (I felt constrained), or in compounds: resource-constrained, cash-constrained.",
+        "mistakes": "Do not say \"a constrain budget\". The adjective needs -ed: \"a constrained budget\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "A \"constrained budget\" is a budget with a tight belt on.",
+        "formation": "constrain (verb) + -ed → constrained (past participle used as an adjective).",
+        "affixes": ["con-", "-ed"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "contradict",
+    "base": "contradict",
+    "lists": ["awl", "ielts", "oxford5000", "science"],
+    "topics": ["science", "society", "government"],
+    "level": "B2",
+    "priority": 2,
+    "relation": "Contradict is the action: to say the opposite, or to be the opposite of something. A contradiction is a difference between two statements or facts that cannot both be true. Contradictory describes statements, results or advice that are opposite to each other.",
+    "root": { "form": "contra + dicere", "origin": "Latin", "meaning": "to speak against" },
+    "usage": {
+      "basic": "The new results say the opposite of what the first study said.",
+      "improved": "The new results contradict the first study.",
+      "target": "contradict",
+      "why": "\"Contradict\" expresses \"say the opposite of\" in one exact verb and shows that both cannot be true. It is a key word for discussing evidence.",
+      "avoid": "Do not use \"contradict\" when two things are only slightly different. \"His estimate of 50 contradicts my estimate of 52\" is too strong — say \"differs slightly from\"."
+    },
+    "related": [
+      { "word": "deny", "note": "To say that something is not true. You deny a claim; a fact contradicts a claim." },
+      { "word": "dispute", "note": "To argue that something is wrong or not certain." },
+      { "word": "inconsistent", "note": "Not matching or not staying the same. A softer word than contradictory." }
+    ],
+    "members": [
+      {
+        "word": "contradict",
+        "pos": "verb",
+        "role": "base",
+        "def": "To say that what someone said is wrong; also (of facts or statements) to be the opposite of something.",
+        "bn": "উল্টো কথা বলা; বিপরীত হওয়া",
+        "ipa": "/ˌkɑːntrəˈdɪkt/",
+        "say": "kon-truh-DIKT",
+        "ex": {
+          "everyday": "Please do not contradict your grandfather in front of the guests.",
+          "professional": "The latest sales figures contradict our earlier forecast.",
+          "speaking": "I do not like to contradict my manager in meetings, so I talk to him privately afterward.",
+          "writing": "Recent research contradicts the common belief that technology always makes people more productive."
+        },
+        "syn": ["deny", "oppose", "dispute", "conflict with"],
+        "ant": ["confirm", "support", "agree with"],
+        "col": ["contradict a claim", "contradict the evidence", "contradict yourself", "directly contradict", "contradict each other", "flatly contradict"],
+        "grammar": "Transitive verb: contradict + person or statement, with no preposition. Reflexive: contradict yourself (= say two opposite things).",
+        "mistakes": "Do not say \"contradict with\" or \"contradict to\": \"This contradicts with the report\" is wrong. Say \"This contradicts the report\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "CONTRA = against (contrast), DICT = say (dictionary, dictate). To contradict is to say against.",
+        "formation": "From Latin contra (against) + dicere (to say) → contradict.",
+        "affixes": ["contra-"],
+        "forms": ["contradicts", "contradicted", "contradicting"]
+      },
+      {
+        "word": "contradiction",
+        "pos": "noun",
+        "role": "derived",
+        "def": "A difference between two statements, facts or actions that means both cannot be true or right.",
+        "bn": "স্ববিরোধ; পরস্পরবিরোধিতা",
+        "ipa": "/ˌkɑːntrəˈdɪkʃən/",
+        "say": "kon-truh-DIK-shun",
+        "ex": {
+          "everyday": "There is a contradiction between what he says and what he does.",
+          "professional": "The auditor found several contradictions in the financial statements.",
+          "speaking": "It may sound like a contradiction, but I often feel lonely in crowded places.",
+          "writing": "There is a clear contradiction between promoting public health and allowing tobacco advertising."
+        },
+        "syn": ["inconsistency", "conflict", "opposition"],
+        "ant": ["agreement", "consistency"],
+        "col": ["a contradiction between", "in contradiction to", "apparent contradiction", "a contradiction in terms", "clear contradiction", "full of contradictions"],
+        "grammar": "Countable or uncountable noun. Patterns: a contradiction BETWEEN A and B; IN contradiction TO / WITH something. \"A contradiction in terms\" = a phrase whose words cannot both be true (an honest thief).",
+        "mistakes": "Do not say \"a contradiction of A and B\". Say \"a contradiction between A and B\".",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "\"I never, ever tell lies... well, sometimes.\" That sentence contains a contradiction.",
+        "formation": "contradict (verb) + -ion (noun ending) → contradiction.",
+        "affixes": ["contra-", "-ion"],
+        "forms": ["contradictions"]
+      },
+      {
+        "word": "contradictory",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Saying or showing opposite things, so that both cannot be true.",
+        "bn": "পরস্পরবিরোধী",
+        "ipa": "/ˌkɑːntrəˈdɪktəri/",
+        "say": "kon-truh-DIK-tuh-ree",
+        "ex": {
+          "everyday": "The two witnesses gave contradictory descriptions of the thief.",
+          "professional": "Customers are confused by the contradictory information on our website.",
+          "speaking": "I often get contradictory advice from my parents and my friends.",
+          "writing": "Governments sometimes follow contradictory policies, such as taxing fuel while supporting car makers."
+        },
+        "syn": ["conflicting", "opposing", "inconsistent"],
+        "ant": ["consistent", "matching"],
+        "col": ["contradictory evidence", "contradictory statements", "contradictory advice", "contradictory messages", "seem contradictory", "contradictory to"],
+        "grammar": "Adjective. Used before a noun (contradictory advice) or after be / seem. Pattern: contradictory TO something.",
+        "mistakes": "Do not say \"contradicting advice\" in formal writing. The adjective is \"contradictory\" (or \"conflicting\").",
+        "cefr": "C1",
+        "freq": "medium",
+        "memory": "\"Eat more\" and \"eat less\" from two doctors: contradictory advice.",
+        "formation": "contradict (verb) + -ory (adjective ending) → contradictory.",
+        "affixes": ["contra-", "-ory"],
+        "forms": []
+      }
+    ]
+  },
+  {
+    "id": "controversy",
+    "base": "controversy",
+    "lists": ["awl", "ielts", "oxford5000"],
+    "topics": ["society", "government", "science"],
+    "level": "B2",
+    "priority": 1,
+    "relation": "A controversy is strong public disagreement about something. Controversial describes a topic, decision or person that causes this disagreement. Controversially tells how something was done: in a way that many people disagreed with. Uncontroversial describes something that almost everyone accepts.",
+    "root": { "form": "contro- + versus", "origin": "Latin", "meaning": "turned against" },
+    "usage": {
+      "basic": "The new law is something that many people argue about.",
+      "improved": "The new law is highly controversial.",
+      "target": "controversial",
+      "why": "\"Controversial\" means that people strongly disagree in public about something. It is one of the most useful adjectives for introducing a topic in an IELTS essay.",
+      "avoid": "Do not use \"controversial\" for something that is simply bad or that you personally dislike. \"The food was controversial\" is wrong — say \"The food was disappointing\"."
+    },
+    "related": [
+      { "word": "debate", "note": "A serious discussion with different opinions. A debate can be calm; a controversy is heated." },
+      { "word": "dispute", "note": "A disagreement between two sides, often legal or official." },
+      { "word": "scandal", "note": "A shocking event that involves wrong behavior. A scandal is about bad actions; a controversy is about disagreement." }
+    ],
+    "members": [
+      {
+        "word": "controversy",
+        "pos": "noun",
+        "role": "base",
+        "def": "Strong public disagreement or argument about something.",
+        "bn": "বিতর্ক",
+        "ipa": "/ˈkɑːntrəvɜːrsi/",
+        "say": "KON-truh-vur-see",
+        "ex": {
+          "everyday": "The referee's decision caused a lot of controversy.",
+          "professional": "The company wants to avoid any controversy before the product launch.",
+          "speaking": "There has been a lot of controversy in my city about cutting down old trees for a new road.",
+          "writing": "The use of animals in medical research remains a subject of great controversy."
+        },
+        "syn": ["debate", "dispute", "argument", "disagreement"],
+        "ant": ["agreement", "consensus"],
+        "col": ["cause controversy", "spark controversy", "controversy over", "controversy surrounding", "a subject of controversy", "political controversy"],
+        "grammar": "Uncountable or countable noun. Patterns: controversy OVER / ABOUT / SURROUNDING something. Verbs: cause / spark / stir up / avoid controversy.",
+        "mistakes": "Do not say \"make controversy\". Say \"cause controversy\" or \"spark controversy\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "CONTRO = against + VERS = turn: people turn against each other over the topic.",
+        "formation": "From Latin controversia: contro- (against) + versus (turned). Noun ending -y.",
+        "affixes": ["contro-", "-y"],
+        "forms": ["controversies"]
+      },
+      {
+        "word": "controversial",
+        "pos": "adjective",
+        "role": "derived",
+        "def": "Causing a lot of public disagreement and argument.",
+        "bn": "বিতর্কিত",
+        "ipa": "/ˌkɑːntrəˈvɜːrʃəl/",
+        "say": "kon-truh-VUR-shul",
+        "ex": {
+          "everyday": "The film was controversial because of its violent scenes.",
+          "professional": "The board made the controversial decision to close two factories.",
+          "speaking": "I usually avoid controversial topics like politics at family dinners.",
+          "writing": "Capital punishment is one of the most controversial issues in modern society."
+        },
+        "syn": ["disputed", "debatable", "divisive"],
+        "ant": ["uncontroversial", "accepted", "safe"],
+        "col": ["controversial issue", "controversial topic", "controversial decision", "highly controversial", "controversial figure", "remain controversial"],
+        "grammar": "Adjective. Used before a noun (a controversial issue) or after be / remain (The plan remains controversial). Common adverbs: highly, deeply, extremely.",
+        "mistakes": "Do not say \"a controversy topic\". Use the adjective: \"a controversial topic\".",
+        "cefr": "B2",
+        "freq": "high",
+        "memory": "Essay openers love it: \"Whether ... is a controversial issue.\"",
+        "formation": "controversy (noun) → controvers- + -ial (adjective ending). The y is dropped.",
+        "affixes": ["contro-", "-ial"],
+        "forms": []
+      },
+      {
+        "word": "controversially",
+        "pos": "adverb",
+        "role": "derived",
+        "def": "In a way that causes a lot of disagreement.",
+        "bn": "বিতর্কিতভাবে",
+        "ipa": "/ˌkɑːntrəˈvɜːrʃəli/",
+        "say": "kon-truh-VUR-shuh-lee",
+        "ex": {
+          "everyday": "The player was controversially sent off in the first half.",
+          "professional": "The director controversially gave the contract to his former company.",
+          "speaking": "My favorite team lost after a goal was controversially disallowed.",
+          "writing": "Some economists argue, controversially, that a tax on sugar would save public money."
+        },
+        "syn": ["debatably", "divisively"],
+        "ant": [],
+        "col": ["controversially decided", "controversially awarded", "more controversially", "perhaps controversially", "argue controversially"],
+        "grammar": "Adverb. It goes before the verb or participle (was controversially awarded), or between commas to comment on a claim (He argues, controversially, that...).",
+        "mistakes": "Spelling: controversial + ly = controversially (double l). Not \"controversialy\".",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "controversial + ly — sports reports use it all the time: \"controversially sent off\".",
+        "formation": "controversial (adjective) + -ly → controversially (adverb).",
+        "affixes": ["contro-", "-ly"],
+        "forms": []
+      },
+      {
+        "word": "uncontroversial",
+        "pos": "adjective",
+        "role": "negative",
+        "def": "Not causing disagreement; accepted by almost everyone.",
+        "bn": "বিতর্কহীন; সর্বজনগ্রাহ্য",
+        "ipa": "/ˌʌnkɑːntrəˈvɜːrʃəl/",
+        "say": "un-kon-truh-VUR-shul",
+        "ex": {
+          "everyday": "Choosing pizza for the party was an uncontroversial decision.",
+          "professional": "The first item on the agenda is fairly uncontroversial and should pass quickly.",
+          "speaking": "I prefer to start a conversation with an uncontroversial topic such as food or the weather.",
+          "writing": "The idea that children need a balanced diet is uncontroversial, yet many schools still serve unhealthy meals."
+        },
+        "syn": ["accepted", "safe", "undisputed"],
+        "ant": ["controversial", "divisive", "disputed"],
+        "col": ["relatively uncontroversial", "fairly uncontroversial", "uncontroversial choice", "uncontroversial decision", "largely uncontroversial"],
+        "grammar": "Adjective. Used before a noun (an uncontroversial choice) or after be. Often with relatively, fairly or largely.",
+        "mistakes": "The usual negative is \"uncontroversial\", not \"incontroversial\". \"Non-controversial\" also exists but is less common.",
+        "cefr": "C1",
+        "freq": "low",
+        "memory": "un- (not) + controversial: nobody argues about it.",
+        "formation": "un- (not) + controversial (adjective) → uncontroversial.",
+        "affixes": ["un-", "-ial"],
+        "forms": []
+      }
+    ]
+  }
+]

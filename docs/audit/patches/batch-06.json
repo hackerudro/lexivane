@@ -1,0 +1,171 @@
+{
+  "batch": "06",
+  "reviewed": [
+    "embarrass",
+    "annoy",
+    "amaze",
+    "amuse",
+    "bore",
+    "confuse",
+    "delight",
+    "envy",
+    "exhaust",
+    "frighten",
+    "interest",
+    "lonely",
+    "relax",
+    "shock",
+    "cheer",
+    "doubt",
+    "desire",
+    "passion",
+    "child",
+    "adult",
+    "thank",
+    "astonish",
+    "advance",
+    "advantage",
+    "aim",
+    "base",
+    "change",
+    "detail"
+  ],
+  "patches": [
+    {
+      "family": "amaze",
+      "field": "lookalike:amuse",
+      "old": "To make someone smile or laugh. Amaze = great surprise; amuse = light fun. One letter changes everything.",
+      "new": "To make someone smile or laugh. Amaze = great surprise; amuse = light fun. Only two letters are different, but the meaning changes completely.",
+      "category": "other",
+      "reason": "Amaze and amuse differ by two letters (a/u and z/s), not one."
+    },
+    {
+      "family": "amuse",
+      "word": "amuse",
+      "pos": "verb",
+      "field": "memory",
+      "old": "aMUSE has MUSic inside it: music and light fun keep people pleasantly busy.",
+      "new": "aMUSE shares the letters MUS with MUSic: music and light fun keep people pleasantly busy.",
+      "category": "other",
+      "reason": "The word amuse does not contain the word music; only the letters m-u-s are shared."
+    },
+    {
+      "family": "bore",
+      "word": "bore",
+      "pos": "verb",
+      "field": "bn",
+      "old": "একঘেয়ে লাগানো, বিরক্তি ধরানো",
+      "new": "একঘেয়েমি ধরানো, বিরক্তি ধরানো",
+      "category": "translation",
+      "reason": "The causative phrase with লাগানো is not idiomatic Bengali; একঘেয়েমি ধরানো is the natural way to say it."
+    },
+    {
+      "family": "bore",
+      "word": "bored",
+      "pos": "adjective",
+      "field": "bn",
+      "old": "একঘেয়েমিতে বিরক্ত; কিছু ভালো না লাগার অবস্থা",
+      "new": "একঘেয়েমিতে বিরক্ত; কিছুই ভালো লাগছে না এমন",
+      "category": "translation",
+      "reason": "The second gloss was a noun phrase (a state), but the member is an adjective describing a person."
+    },
+    {
+      "family": "lonely",
+      "word": "loneliness",
+      "pos": "noun",
+      "field": "bn",
+      "old": "নিঃসঙ্গতা, একাকীত্ব",
+      "new": "নিঃসঙ্গতা, একাকিত্ব",
+      "category": "translation",
+      "reason": "Standard Bengali spelling is একাকিত্ব (short i before -ত্ব, as in দায়িত্ব and স্থায়িত্ব)."
+    },
+    {
+      "family": "adult",
+      "word": "adulthood",
+      "pos": "noun",
+      "field": "bn",
+      "old": "প্রাপ্তবয়স্ক জীবন, প্রাপ্তবয়স",
+      "new": "প্রাপ্তবয়স্ক জীবন, সাবালকত্ব",
+      "category": "translation",
+      "reason": "প্রাপ্তবয়স is not a standard Bengali noun; সাবালকত্ব is the established word for adulthood."
+    }
+  ],
+  "flags": [
+    {
+      "family": "lonely",
+      "word": "alone",
+      "pos": "adjective",
+      "field": "ex.everyday",
+      "category": "pos",
+      "issue": "The member is labelled adjective, but all four examples use alone adverbially or after a noun (lives alone, solve ... alone, traveling alone, Technology alone). I would either label the member adjective/adverb or replace one example with a clear predicative adjective use such as \"I was alone in the house when the lights went out.\""
+    },
+    {
+      "family": "lonely",
+      "word": "loner",
+      "pos": "noun",
+      "field": "ant",
+      "category": "other",
+      "issue": "\"socializer\" is a very rare word and not a natural antonym for a learner; I would keep only \"extrovert\" (or add \"people person\")."
+    },
+    {
+      "family": "lonely",
+      "word": "lonely",
+      "pos": "adjective",
+      "field": "bn",
+      "category": "translation",
+      "issue": "The second gloss \"একাকী বোধ করা\" is a verb phrase (to feel alone) given for an adjective; consider an adjectival gloss such as \"নিঃসঙ্গ, একাকিত্বে কাতর\"."
+    },
+    {
+      "family": "amaze",
+      "word": "amazement",
+      "pos": "noun",
+      "field": "mistakes",
+      "category": "grammar",
+      "issue": "The note tells learners not to say \"with amazement\", but \"watch/look with amazement\" is acceptable English (the astonish family itself uses \"wrote with astonishment\"). I would limit the warning to \"for my amazement\" and present \"in amazement\" as the most usual pattern."
+    },
+    {
+      "family": "change",
+      "field": "usage.avoid",
+      "category": "other",
+      "issue": "The advice says not to use \"change\" for swapping things in a shop or bank, yet \"change dollars into taka\" and \"change the shirt for a bigger size\" are standard English, and the note half-admits it. I would rephrase: \"exchange\" is the more exact and formal word, while \"change\" is also correct in everyday speech."
+    },
+    {
+      "family": "desire",
+      "word": "desire",
+      "pos": "verb",
+      "field": "ex.professional",
+      "category": "example",
+      "issue": "\"the desired result\" uses desired as a participial adjective before a noun, not as a verb. Acceptable if the grammar note is meant to cover it, but a true verb example would be safer, for example \"Clients who desire more detail can request the full report.\""
+    },
+    {
+      "family": "cheer",
+      "word": "cheer",
+      "pos": "verb",
+      "field": "ex.everyday",
+      "category": "example",
+      "issue": "The example shows the phrasal verb \"cheer up\" (make happier), a sense the definition does not mention (it only covers shouting in support). Either add the cheer up sense to the definition or use an everyday example of shouting support."
+    },
+    {
+      "family": "adult",
+      "word": "adult",
+      "pos": "adjective",
+      "field": "ex.writing",
+      "category": "example",
+      "issue": "\"Around one fifth of the adult population in some countries cannot read or write well\" reads as an unsourced statistic. I would soften it to \"A large share of the adult population in some countries cannot read or write well.\""
+    },
+    {
+      "family": "child",
+      "word": "childhood",
+      "pos": "noun",
+      "field": "memory",
+      "category": "other",
+      "issue": "The -hood list (a stage of life or a state) includes \"neighborhood\", which today names a place, not a stage or state; \"motherhood\" would fit the pattern better."
+    },
+    {
+      "family": "interest",
+      "field": "usage.avoid",
+      "category": "grammar",
+      "issue": "The note says \"I am interesting in music\" means you are an interesting person. Strictly the sentence is simply ungrammatical; only \"I am interesting\" has that meaning. Minor wording point."
+    }
+  ]
+}

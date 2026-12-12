@@ -1,0 +1,976 @@
+[
+ {
+  "id": "vast",
+  "base": "vast",
+  "lists": [
+   "ielts",
+   "oxford3000"
+  ],
+  "topics": [
+   "environment",
+   "economy"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Vast is the adjective: extremely large in area, amount or number. Vastly is the adverb: very much, to a very great degree (vastly different). Vastness is the noun: the quality of being extremely large and wide, especially of land, sea or space.",
+  "root": {
+   "form": "vastus",
+   "origin": "Latin",
+   "meaning": "very wide and empty; huge"
+  },
+  "usage": {
+   "basic": "Almost all the people in the town support the plan.",
+   "improved": "The vast majority of people in the town support the plan.",
+   "target": "vast",
+   "why": "\"The vast majority\" is a strong, natural phrase for \"almost all\". It is more exact than \"most\" and is very common in formal writing.",
+   "avoid": "Do not use vast for ordinary large objects or for people: not \"a vast man\" or \"a vast pizza\". Vast is for areas, amounts, numbers and differences: a vast desert, a vast sum. For objects say huge or enormous."
+  },
+  "related": [
+   {
+    "word": "huge",
+    "note": "Very big; the everyday word for objects, places and amounts. Vast is more formal and suggests great width or quantity."
+   },
+   {
+    "word": "immense",
+    "note": "Extremely large; formal. Often used for things you cannot measure: immense pressure, immense value."
+   },
+   {
+    "word": "extensive",
+    "note": "Covering a large area or including a lot: extensive damage, extensive research. It is about how far something spreads."
+   }
+  ],
+  "members": [
+   {
+    "word": "vast",
+    "pos": "adjective",
+    "role": "base",
+    "def": "Extremely large in area, size, amount or number.",
+    "bn": "বিশাল; বিস্তীর্ণ; বিপুল",
+    "ipa": "/væst/",
+    "say": "VAST",
+    "ex": {
+     "everyday": "From the plane we looked down on a vast forest with no roads at all.",
+     "professional": "The company holds a vast amount of data about its customers' shopping habits.",
+     "speaking": "The vast majority of my friends use their phones for everything, even for paying in shops.",
+     "writing": "Governments spend vast sums on roads, yet public transportation often receives far less support."
+    },
+    "syn": [
+     "huge",
+     "enormous",
+     "immense"
+    ],
+    "ant": [
+     "tiny",
+     "small",
+     "limited"
+    ],
+    "col": [
+     "vast majority",
+     "vast amount",
+     "vast area",
+     "vast sums",
+     "vast number",
+     "vast difference"
+    ],
+    "grammar": "Adjective, usually before a noun: a vast area, the vast majority of + plural noun. It already means \"extremely large\", so it is not normally used with \"very\".",
+    "mistakes": "Avoid \"very vast\": vast is already extreme, so say \"vast\" or \"absolutely vast\". Say \"the vast majority of students\", not \"the vast majority students\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "In American English vast rhymes with \"past\". Picture the vast empty land you have just driven past, with no end in sight.",
+    "formation": "From Latin vastus (very wide, empty). It is the base word of the family.",
+    "affixes": [],
+    "forms": []
+   },
+   {
+    "word": "vastly",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "Very much; to a very great degree.",
+    "bn": "অনেক বেশি; বহুগুণে; ব্যাপকভাবে",
+    "ipa": "/ˈvæstli/",
+    "say": "VAST-lee",
+    "ex": {
+     "everyday": "The new phone is vastly better than my old one, especially the camera.",
+     "professional": "The two suppliers offer vastly different prices for the same parts.",
+     "speaking": "Life in my grandparents' village is vastly different from life in the capital.",
+     "writing": "Access to clean water can vastly improve public health in rural areas."
+    },
+    "syn": [
+     "greatly",
+     "enormously",
+     "hugely"
+    ],
+    "ant": [
+     "slightly"
+    ],
+    "col": [
+     "vastly different",
+     "vastly superior",
+     "vastly improved",
+     "vastly more",
+     "vastly underestimate"
+    ],
+    "grammar": "Adverb of degree. Before adjectives that compare (vastly different, vastly superior), before comparatives (vastly more expensive) and with verbs of change or judgement (vastly improve, vastly underestimate). It is not used with simple adjectives such as big or good.",
+    "mistakes": "Wrong: \"The city is vastly beautiful.\" Vastly needs an idea of comparison or change. Say \"extremely beautiful\", but \"vastly more beautiful than before\".",
+    "cefr": "C1",
+    "freq": "medium",
+    "memory": "vast + ly. Think of a vast gap between two things: vastly different, vastly better, vastly more.",
+    "formation": "vast (adjective) + -ly → vastly (adverb).",
+    "affixes": [
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "vastness",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The quality of being extremely large and wide, especially of land, sea or space.",
+    "bn": "বিশালতা; বিস্তীর্ণতা",
+    "ipa": "/ˈvæstnəs/",
+    "say": "VAST-nus",
+    "ex": {
+     "everyday": "On the beach at night, the children stood silent before the vastness of the sea.",
+     "professional": "The vastness of the country makes delivery to remote customers slow and expensive.",
+     "speaking": "What I remember most from my trip to the desert is the vastness of the sky.",
+     "writing": "The vastness of the oceans makes it difficult to measure how much plastic they contain."
+    },
+    "syn": [
+     "immensity",
+     "hugeness"
+    ],
+    "ant": [
+     "smallness"
+    ],
+    "col": [
+     "the vastness of space",
+     "the vastness of the ocean",
+     "the sheer vastness",
+     "the vastness of the desert"
+    ],
+    "grammar": "Uncountable noun. Almost always the vastness of + a place or thing. Often with sheer: the sheer vastness of the country.",
+    "mistakes": "Vastness is about size and space, not about a quantity of things. Not \"the vastness of homework\"; say \"the huge amount of homework\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "vast + ness. Stand under a night sky full of stars: the feeling of being very small is your answer to its vastness.",
+    "formation": "vast (adjective) + -ness → vastness (noun).",
+    "affixes": [
+     "-ness"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "vegetable",
+  "base": "vegetable",
+  "lists": [
+   "essential",
+   "everyday",
+   "oxford3000",
+   "ielts"
+  ],
+  "topics": [
+   "healthcare",
+   "environment",
+   "culture"
+  ],
+  "level": "B1",
+  "priority": 2,
+  "relation": "A vegetable is a plant, or part of a plant, that people eat. Vegetation is a formal word for all the plants that grow in a place. A vegetarian is a person who does not eat meat or fish; the word was made in English from vegetable. Vegan is a shortened form of vegetarian: a vegan eats no animal products at all, not even milk or eggs.",
+  "root": {
+   "form": "vegetare",
+   "origin": "Latin",
+   "meaning": "to give life to, to make lively; later used for the growing of plants"
+  },
+  "usage": {
+   "basic": "My sister does not eat meat or fish.",
+   "improved": "My sister is a vegetarian.",
+   "target": "vegetarian",
+   "why": "One word gives the whole idea, and it is the word people use on menus, in shops and in conversation.",
+   "avoid": "Do not use vegetation for the vegetables on your plate. \"I ate rice and vegetation\" is wrong. Vegetation means the plants that grow in an area; the plants we cook and eat are vegetables."
+  },
+  "related": [
+   {
+    "word": "fruit",
+    "note": "The sweet part of a plant that holds the seeds, such as a mango or an apple. The usual pair is \"fruit and vegetables\"."
+   },
+   {
+    "word": "plant",
+    "note": "The general word for any living thing that grows in the earth. All vegetables are plants, but most plants are not vegetables."
+   },
+   {
+    "word": "plant-based",
+    "note": "Made from plants only: a plant-based diet. A modern phrase that is close in meaning to vegan when it describes food."
+   }
+  ],
+  "members": [
+   {
+    "word": "vegetable",
+    "pos": "noun",
+    "role": "base",
+    "def": "A plant or part of a plant that is eaten as food, such as a carrot, an onion or spinach.",
+    "bn": "সবজি; শাকসবজি; আনাজ",
+    "ipa": "/ˈvedʒtəbəl/",
+    "say": "VEJ-tuh-bul",
+    "ex": {
+     "everyday": "We buy fresh vegetables from the market every Friday morning.",
+     "professional": "The restaurant gets its vegetables from three local farms.",
+     "speaking": "I try to eat vegetables with every meal, although I have never liked bitter gourd.",
+     "writing": "Schools should serve more fruit and vegetables so that children form healthy eating habits early."
+    },
+    "syn": [
+     "greens"
+    ],
+    "ant": [],
+    "col": [
+     "fresh vegetables",
+     "green vegetables",
+     "grow vegetables",
+     "fruit and vegetables",
+     "vegetable oil",
+     "vegetable garden"
+    ],
+    "grammar": "Countable noun: a vegetable, some vegetables. Usually plural when you talk about food in general. Before another noun it works like an adjective: vegetable soup, vegetable oil.",
+    "mistakes": "Pronunciation: three syllables, VEJ-tuh-bul. The second e is silent, so do not say \"ve-je-TAY-bul\". In the pair \"fruit and vegetables\", fruit stays singular and vegetables is plural.",
+    "cefr": "A1",
+    "freq": "high",
+    "memory": "At home people shorten it to \"veg\" or \"veggies\": the first three letters are enough to know what is on the plate.",
+    "formation": "From Latin vegetabilis (able to grow), through French. At first it meant any plant; later it came to mean a plant grown for food. It is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "vegetables"
+    ]
+   },
+   {
+    "word": "vegetation",
+    "pos": "noun",
+    "role": "derived",
+    "def": "All the plants, trees and grass that grow in a place.",
+    "bn": "গাছপালা; উদ্ভিদরাজি",
+    "ipa": "/ˌvedʒəˈteɪʃən/",
+    "say": "vej-uh-TAY-shun",
+    "ex": {
+     "everyday": "The old railway line is now covered with thick vegetation.",
+     "professional": "The survey team mapped the vegetation along the river before the building work began.",
+     "speaking": "The hills near my hometown have very little vegetation, so they look brown for most of the year.",
+     "writing": "When natural vegetation is cleared for farming, the soil is more easily washed away by rain."
+    },
+    "syn": [
+     "plants",
+     "plant life",
+     "greenery"
+    ],
+    "ant": [],
+    "col": [
+     "dense vegetation",
+     "natural vegetation",
+     "thick vegetation",
+     "vegetation cover",
+     "clear the vegetation",
+     "tropical vegetation"
+    ],
+    "grammar": "Uncountable noun: no plural, no \"a\". Say \"a lot of vegetation\", not \"many vegetations\". Formal and scientific; in everyday speech people say plants or greenery.",
+    "mistakes": "Vegetation is not a formal word for vegetables. Wrong: \"Doctors tell us to eat more vegetation.\" Right: \"Doctors tell us to eat more vegetables.\"",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "vegetATION covers a locATION: it is all the green that covers a place.",
+    "formation": "From Latin vegetatio (growing), from the same root as vegetable. vegeta- + -tion → vegetation (noun): the plants that grow in a place.",
+    "affixes": [
+     "-ation"
+    ],
+    "forms": []
+   },
+   {
+    "word": "vegetarian",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who does not eat meat or fish.",
+    "bn": "নিরামিষাশী; নিরামিষভোজী",
+    "ipa": "/ˌvedʒəˈteriən/",
+    "say": "vej-uh-TAIR-ee-un",
+    "ex": {
+     "everyday": "My cousin has been a vegetarian since she was fifteen.",
+     "professional": "Please tell us in advance if any of your guests are vegetarians.",
+     "speaking": "I'm not a vegetarian, but I only eat meat once or twice a week.",
+     "writing": "Some people become vegetarians for health reasons, while others do so out of concern for animals."
+    },
+    "syn": [],
+    "ant": [
+     "meat-eater"
+    ],
+    "col": [
+     "a strict vegetarian",
+     "become a vegetarian",
+     "vegetarian food",
+     "vegetarian diet",
+     "vegetarian restaurant",
+     "vegetarian option"
+    ],
+    "grammar": "Countable noun: a vegetarian, vegetarians. The same word is an adjective: a vegetarian meal, vegetarian dishes. \"I'm a vegetarian\" and \"I'm vegetarian\" are both correct.",
+    "mistakes": "Do not confuse vegetarian with vegetable. Wrong: \"I eat a lot of vegetarians.\" Right: \"I eat a lot of vegetables.\" In South Asia people often say \"veg\" and \"non-veg\"; these are not understood everywhere, so in international English say \"vegetarian\" and \"I eat meat\".",
+    "cefr": "B1",
+    "freq": "high",
+    "memory": "-arian is a person, as in librarian. A vegetARIAN is a \"vegetable person\".",
+    "formation": "veget(able) (noun) + -arian (a person who) → vegetarian (noun). The word was formed in English in the 1800s.",
+    "affixes": [
+     "-arian"
+    ],
+    "forms": [
+     "vegetarians"
+    ]
+   },
+   {
+    "word": "vegan",
+    "pos": "noun",
+    "role": "derived",
+    "def": "A person who does not eat or use any animal products, such as meat, fish, milk, eggs or leather.",
+    "bn": "ভেগান; যিনি কোনো প্রাণিজ খাবার খান না",
+    "ipa": "/ˈviːɡən/",
+    "say": "VEE-gun",
+    "ex": {
+     "everyday": "My roommate is a vegan, so we keep oat milk in the fridge.",
+     "professional": "The café added three new dishes for vegans to its lunch menu.",
+     "speaking": "I respect vegans, but I honestly don't think I could give up eggs and yogurt.",
+     "writing": "Vegans argue that avoiding animal products reduces both animal suffering and damage to the environment."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "a strict vegan",
+     "become a vegan",
+     "go vegan",
+     "vegan diet",
+     "vegan food",
+     "vegan option"
+    ],
+    "grammar": "Countable noun: a vegan, vegans. Very often an adjective too: vegan food, a vegan restaurant, \"I'm vegan\". The informal phrase go vegan means to start living as a vegan.",
+    "mistakes": "Vegan and vegetarian are not the same. A vegetarian avoids meat and fish but may have milk, cheese and eggs; a vegan avoids all of these. Pronunciation: VEE-gun, with a hard g, not \"VEJ-un\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "Cut the middle out of VEGetariAN and you get VEGAN. A vegan also cuts more foods out.",
+    "formation": "A shortened form of vegetarian (noun): its first three letters and its last two, veg + an → vegan (noun). The word was invented in the 1940s.",
+    "affixes": [],
+    "forms": [
+     "vegans"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verb",
+  "base": "verb",
+  "lists": [
+   "ielts",
+   "oxford3000"
+  ],
+  "topics": [
+   "education",
+   "society"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "A verb is a word for an action or a state, such as go, eat or be. The other members come from the same Latin word, verbum, which meant simply \"word\", so they are about words in general, not about verbs. Verbal means in words, especially spoken words. Verbally is the adverb: in spoken words. Nonverbal means without words: gestures, faces, tone of voice. Verbose means using too many words.",
+  "root": {
+   "form": "verbum",
+   "origin": "Latin",
+   "meaning": "word"
+  },
+  "usage": {
+   "basic": "We only said it to each other; nothing was written down.",
+   "improved": "We only had a verbal agreement; nothing was written down.",
+   "target": "verbal",
+   "why": "A verbal agreement is the usual name for an agreement that was spoken and not written. The phrase is short, and it is understood in business and in law.",
+   "avoid": "Outside grammar books, verbal does not mean \"about verbs\": say \"verb forms\" and \"verb tenses\", not \"verbal tenses\". And do not call a good speaker verbose: verbose is a criticism, meaning too many words."
+  },
+  "related": [
+   {
+    "word": "oral",
+    "note": "Spoken, not written: an oral exam. Close to verbal, but oral is the usual word in education and medicine."
+   },
+   {
+    "word": "spoken",
+    "note": "The plain word for language that is said aloud: spoken English. Verbal is more formal."
+   },
+   {
+    "word": "wordy",
+    "note": "Using too many words. It means the same as verbose but is simpler and less formal."
+   },
+   {
+    "word": "adverb",
+    "note": "A word that adds information to a verb, such as quickly or often. It is built from ad- (to) + verb."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "herbal",
+    "note": "Made from herbs: herbal tea. It sounds close to verbal, but it comes from herb, not from verb."
+   }
+  ],
+  "members": [
+   {
+    "word": "verb",
+    "pos": "noun",
+    "role": "base",
+    "def": "A word that shows an action or a state, such as run, think or be.",
+    "bn": "ক্রিয়া; ক্রিয়াপদ",
+    "ipa": "/vɜːrb/",
+    "say": "VURB",
+    "ex": {
+     "everyday": "My little brother is learning that every sentence needs a verb.",
+     "professional": "Start each line of the job description with a clear verb such as \"manage\" or \"prepare\".",
+     "speaking": "When I started learning English, the irregular verbs were the hardest part for me.",
+     "writing": "In formal writing, one precise verb is usually better than a weak verb with an adverb."
+    },
+    "syn": [],
+    "ant": [],
+    "col": [
+     "irregular verb",
+     "regular verb",
+     "main verb",
+     "phrasal verb",
+     "verb form",
+     "verb tense"
+    ],
+    "grammar": "Countable noun: a verb, verbs. The verb agrees with its subject (she goes, they go). Verb is also used before other nouns: verb form, verb tense.",
+    "mistakes": "Verb is a noun, so do not say \"a verb word\"; just say \"a verb\". The adjective verbal usually means \"in words\" or \"spoken\", not \"of a verb\".",
+    "cefr": "A2",
+    "freq": "high",
+    "memory": "Verb comes from the Latin for \"word\". You can think of the verb as THE word of the sentence, because no sentence works without one.",
+    "formation": "From Latin verbum (word), through French verbe. It is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "verbs"
+    ]
+   },
+   {
+    "word": "verbal",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Using words, especially spoken words and not written ones.",
+    "bn": "মৌখিক; বাচনিক",
+    "ipa": "/ˈvɜːrbəl/",
+    "say": "VUR-bul",
+    "ex": {
+     "everyday": "The landlord gave us a verbal promise to fix the roof, but nothing in writing.",
+     "professional": "After arriving late twice, the employee received a verbal warning from her supervisor.",
+     "speaking": "I think my verbal skills are stronger than my writing, because I enjoy talking to people.",
+     "writing": "Many teachers believe that verbal abuse can harm a child's confidence as seriously as physical punishment."
+    },
+    "syn": [
+     "spoken",
+     "oral"
+    ],
+    "ant": [
+     "written",
+     "nonverbal"
+    ],
+    "col": [
+     "verbal agreement",
+     "verbal warning",
+     "verbal communication",
+     "verbal abuse",
+     "verbal skills",
+     "verbal instructions"
+    ],
+    "grammar": "Adjective, usually before a noun. It has two close meanings: \"spoken, not written\" (a verbal agreement) and \"in words, not in actions or pictures\" (verbal skills, verbal reasoning). In grammar books it can also mean \"of a verb\", but that use is rare elsewhere.",
+    "mistakes": "Verbal means \"in words\", not \"about verbs\": a verbal test is a test of language, not a test of verbs. It is an adjective and needs a noun after it in formal English: \"a verbal warning\", not just \"a verbal\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "A verbal promise is made of spoken words only: it travels through the air, and nothing stays on paper.",
+    "formation": "verb (noun) + -al → verbal (adjective). It keeps the old Latin meaning \"word\", so verbal means \"in words\", not \"about verbs\".",
+    "affixes": [
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "verbally",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In spoken words, not in writing or by actions.",
+    "bn": "মৌখিকভাবে; মুখে মুখে",
+    "ipa": "/ˈvɜːrbəli/",
+    "say": "VUR-buh-lee",
+    "ex": {
+     "everyday": "She agreed verbally to lend me the car, so I did not ask for a note.",
+     "professional": "Please confirm the order by email; it was only approved verbally at the meeting.",
+     "speaking": "I find it easier to explain my ideas verbally than to write them down.",
+     "writing": "Children who are verbally encouraged at home may feel more confident when they speak in class."
+    },
+    "syn": [
+     "orally",
+     "in words"
+    ],
+    "ant": [
+     "in writing"
+    ],
+    "col": [
+     "agree verbally",
+     "communicate verbally",
+     "express verbally",
+     "verbally abuse",
+     "verbally confirm"
+    ],
+    "grammar": "Adverb. After the verb (agreed verbally) or before it (verbally abused, verbally confirmed).",
+    "mistakes": "Spelling: verbal + -ly = verbally, with double l. Do not write \"verbaly\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "verbal + ly. \"Tell me verbally\" simply means \"say it to me\"; no pen is needed.",
+    "formation": "verbal (adjective) + -ly → verbally (adverb).",
+    "affixes": [
+     "-al",
+     "-ly"
+    ],
+    "forms": []
+   },
+   {
+    "word": "nonverbal",
+    "alt": [
+     "non-verbal"
+    ],
+    "pos": "adjective",
+    "role": "negative",
+    "def": "Not using words: communicating through the face, the body, the eyes or the tone of voice.",
+    "bn": "অবাচনিক; অমৌখিক; ইশারা-ইঙ্গিতের",
+    "ipa": "/ˌnɑːnˈvɜːrbəl/",
+    "say": "non-VUR-bul",
+    "ex": {
+     "everyday": "A smile is a nonverbal way of saying that you are happy to see someone.",
+     "professional": "Interviewers notice nonverbal signals such as eye contact and the way a candidate sits.",
+     "speaking": "When I travel, I rely a lot on nonverbal communication, like pointing and smiling.",
+     "writing": "Nonverbal behavior differs between cultures, so a gesture that is polite in one country may offend in another."
+    },
+    "syn": [
+     "unspoken",
+     "wordless"
+    ],
+    "ant": [
+     "verbal"
+    ],
+    "col": [
+     "nonverbal communication",
+     "nonverbal cues",
+     "nonverbal signals",
+     "nonverbal behavior",
+     "nonverbal message"
+    ],
+    "grammar": "Adjective, nearly always before a noun: nonverbal cues. American English usually writes it as one word; British English often writes non-verbal with a hyphen.",
+    "mistakes": "Do not use nonverbal for written text. A letter uses words, so it is written communication, not nonverbal communication. Nonverbal means no words at all: gestures, faces, posture.",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "non + verbal = no words. A raised eyebrow says a lot with no words at all.",
+    "formation": "non- (not) + verbal (adjective) → nonverbal (adjective).",
+    "affixes": [
+     "non-",
+     "-al"
+    ],
+    "forms": []
+   },
+   {
+    "word": "verbose",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Using more words than are needed, so that the speech or writing is long and tiring.",
+    "bn": "শব্দবহুল; বাগাড়ম্বরপূর্ণ",
+    "ipa": "/vɜːrˈboʊs/",
+    "say": "vur-BOHS",
+    "ex": {
+     "everyday": "His text messages are so verbose that I only read the first line.",
+     "professional": "The first draft of the report was verbose, so we cut it from thirty pages to twelve.",
+     "speaking": "I know I can be a bit verbose when I'm nervous, so I try to keep my answers short.",
+     "writing": "A verbose essay tires the reader; clear ideas in few words are far more effective."
+    },
+    "syn": [
+     "wordy",
+     "long-winded"
+    ],
+    "ant": [
+     "concise",
+     "brief"
+    ],
+    "col": [
+     "verbose style",
+     "verbose explanation",
+     "verbose writing",
+     "overly verbose",
+     "a verbose speaker"
+    ],
+    "grammar": "Adjective, formal, and always a criticism. Before a noun (a verbose reply) or after be (the letter is verbose). The noun is verbosity.",
+    "mistakes": "Verbose is not praise. Do not say \"She is very verbose\" to mean that she speaks well; say \"She is articulate\" or \"She is a fluent speaker\". Stress the second syllable: vur-BOHS.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "verb + ose: the ending -ose means \"full of\". A verbose person is full of words, too full.",
+    "formation": "From Latin verbosus (full of words), from verbum (word). verb- + -ose (full of) → verbose (adjective). It is about words, not about verbs.",
+    "affixes": [
+     "-ose"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "vice",
+  "base": "vice",
+  "lists": [
+   "ielts"
+  ],
+  "topics": [
+   "society",
+   "crime",
+   "philosophy"
+  ],
+  "level": "C1",
+  "priority": 3,
+  "relation": "A vice is a bad habit or a weakness in someone's character; in formal use it also means immoral or criminal behavior. Vicious is the adjective. It first meant \"full of vice\", but its meaning has moved: today it means cruel, violent and intended to hurt. Viciously is the adverb: in a cruel and violent way. So the modern meaning of vicious and viciously is much stronger than the meaning of vice.",
+  "root": {
+   "form": "vitium",
+   "origin": "Latin",
+   "meaning": "a fault, a defect"
+  },
+  "usage": {
+   "basic": "Poor families cannot pay for school, and people without schooling stay poor, so the problem keeps feeding itself.",
+   "improved": "Poverty and lack of schooling form a vicious circle.",
+   "target": "vicious",
+   "why": "\"A vicious circle\" (also \"a vicious cycle\") is the fixed phrase for a situation in which one problem causes another, which then makes the first one worse. It is very useful in essays about causes and effects.",
+   "avoid": "Do not use vicious for someone who simply has a vice. A man who eats too much chocolate has a vice, but he is not vicious. Vicious is a strong word for cruelty or violence. Vice itself sounds heavy for small habits unless you are joking."
+  },
+  "related": [
+   {
+    "word": "virtue",
+    "note": "The opposite of vice: a good quality in a person's character, such as honesty or patience."
+   },
+   {
+    "word": "weakness",
+    "note": "A general word for a fault in someone's character. A vice is a weakness that is seen as morally bad or unhealthy."
+   },
+   {
+    "word": "cruel",
+    "note": "Happy to cause pain. Vicious is stronger and adds the idea of violence or real intent to hurt."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "vice president",
+    "note": "Here vice- means \"in place of\" or \"next in rank\". It is a different word with a different Latin origin, and it has nothing to do with bad habits."
+   },
+   {
+    "word": "viscous",
+    "note": "Thick and sticky, like honey. It looks very much like vicious, but it describes liquids, not behavior."
+   },
+   {
+    "word": "advice",
+    "note": "A suggestion about what someone should do. It only ends in the same letters."
+   }
+  ],
+  "members": [
+   {
+    "word": "vice",
+    "pos": "noun",
+    "role": "base",
+    "def": "A bad habit, or a weakness in a person's character.",
+    "bn": "বদভ্যাস; দোষ; কুঅভ্যাস",
+    "ipa": "/vaɪs/",
+    "say": "VYSS",
+    "ex": {
+     "everyday": "Chocolate after dinner is my only vice.",
+     "professional": "The article listed poor listening as the most common vice of new managers.",
+     "speaking": "My biggest vice is staying up late with my phone, even when I have to wake up early.",
+     "writing": "Greed has been regarded as a vice in many cultures, yet modern advertising often encourages it."
+    },
+    "syn": [
+     "bad habit",
+     "weakness",
+     "fault",
+     "failing"
+    ],
+    "ant": [
+     "virtue"
+    ],
+    "col": [
+     "virtues and vices",
+     "my only vice",
+     "a secret vice",
+     "the vice of greed",
+     "vice and crime"
+    ],
+    "grammar": "Countable noun for a bad habit: a vice, his vices. Uncountable in the formal sense of immoral or criminal behavior: a campaign against vice. In titles such as vice president, vice- is a different word with a different origin.",
+    "mistakes": "Do not confuse vice (a bad habit) with advice (a suggestion). Do not connect it with the vice in \"vice president\" or \"vice versa\" either: that is a different word and has nothing to do with bad habits.",
+    "cefr": "C1",
+    "senses": [
+     {
+      "id": "vice|noun#2",
+      "def": "Criminal or immoral activities, such as illegal gambling or the drug trade (formal).",
+      "bn": "অনৈতিক ও বেআইনি কার্যকলাপ; পাপাচার",
+      "ex": "The police set up a special unit to fight vice in the port area."
+     }
+    ],
+    "freq": "medium",
+    "memory": "Virtue and Vice are the two V words for character: virtue is the good side, vice is the bad side.",
+    "formation": "From Latin vitium (a fault), through Old French vice. It is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "vices"
+    ]
+   },
+   {
+    "word": "vicious",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Cruel and violent; intended to hurt someone badly.",
+    "bn": "হিংস্র; নিষ্ঠুর; নৃশংস",
+    "ipa": "/ˈvɪʃəs/",
+    "say": "VISH-us",
+    "ex": {
+     "everyday": "Be careful near that gate; the neighbors have a vicious dog.",
+     "professional": "The company was the target of a vicious rumor spread by a former employee.",
+     "speaking": "I stopped reading the comments under my posts because some of them were really vicious.",
+     "writing": "Unemployment and poor health can form a vicious circle, since each makes the other harder to escape."
+    },
+    "syn": [
+     "cruel",
+     "savage",
+     "brutal",
+     "fierce"
+    ],
+    "ant": [
+     "gentle",
+     "kind"
+    ],
+    "col": [
+     "vicious attack",
+     "vicious circle",
+     "vicious cycle",
+     "vicious dog",
+     "vicious rumor",
+     "vicious criticism"
+    ],
+    "grammar": "Adjective. Before a noun (a vicious attack) or after be (the dog is vicious). Fixed phrases: a vicious circle, a vicious cycle (one problem makes another worse, again and again).",
+    "mistakes": "Vicious no longer means \"having vices\". \"He is a vicious man\" means that he is cruel and dangerous, not that he smokes or gambles. Do not confuse vicious with viscous (thick and sticky, like honey).",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "viCIOUS ends like feroCIOUS, and the meaning is close: a vicious dog is a ferocious dog.",
+    "formation": "vice (noun) + -ious → vicious (adjective); the final -e is dropped. It goes back to Latin vitiosus (full of faults). The meaning has moved from \"full of vice\" to \"cruel and violent\".",
+    "affixes": [
+     "-ious"
+    ],
+    "forms": []
+   },
+   {
+    "word": "viciously",
+    "pos": "adverb",
+    "role": "derived",
+    "def": "In a cruel and violent way, meaning to hurt.",
+    "bn": "হিংস্রভাবে; নিষ্ঠুরভাবে",
+    "ipa": "/ˈvɪʃəsli/",
+    "say": "VISH-us-lee",
+    "ex": {
+     "everyday": "The two cats fought viciously over a piece of fish.",
+     "professional": "The proposal was viciously criticized in the press before anyone had read it in full.",
+     "speaking": "I once saw two drivers arguing viciously in the street over a tiny scratch.",
+     "writing": "People who would never insult a stranger in person sometimes attack others viciously online."
+    },
+    "syn": [
+     "cruelly",
+     "savagely",
+     "brutally",
+     "fiercely"
+    ],
+    "ant": [
+     "gently",
+     "kindly"
+    ],
+    "col": [
+     "viciously attack",
+     "viciously beaten",
+     "fight viciously",
+     "viciously criticize"
+    ],
+    "grammar": "Adverb of manner. After the verb (fought viciously) or before a past participle (viciously attacked, viciously criticized).",
+    "mistakes": "Spelling: vicious + -ly = viciously. Keep -ious-: not \"vicously\" and not \"visciously\".",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "vicious + ly. Picture a guard dog barking viciously at the gate: loud, angry and ready to bite.",
+    "formation": "vicious (adjective) + -ly → viciously (adverb).",
+    "affixes": [
+     "-ious",
+     "-ly"
+    ],
+    "forms": []
+   }
+  ]
+ },
+ {
+  "id": "victory",
+  "base": "victory",
+  "lists": [
+   "ielts",
+   "oxford3000"
+  ],
+  "topics": [
+   "politics",
+   "culture"
+  ],
+  "level": "B2",
+  "priority": 2,
+  "relation": "Victory is the noun: success in a war, a game, an election or a struggle. Victorious is the adjective: having won. A victor is the person or side that wins; it is formal, and in everyday English people say winner.",
+  "root": {
+   "form": "vincere",
+   "origin": "Latin",
+   "meaning": "to win, to defeat; its form victor means the one who has won"
+  },
+  "usage": {
+   "basic": "Our team won the final, and the whole town was happy.",
+   "improved": "Our team's victory in the final made the whole town happy.",
+   "target": "victory",
+   "why": "With the noun victory, the win becomes the subject of the sentence, and you can go straight on to say what it caused. This pattern is common in formal writing.",
+   "avoid": "Do not use victory for small everyday successes such as finding a parking space, unless you are joking; say success or simply \"I did it\". Victor is too formal for casual talk about sports: say winner."
+  },
+  "related": [
+   {
+    "word": "win",
+    "note": "The everyday verb and noun: we won; a big win. Victory is more formal and sounds more important."
+   },
+   {
+    "word": "triumph",
+    "note": "A great victory or success, with a feeling of joy and pride. Stronger than victory."
+   },
+   {
+    "word": "defeat",
+    "note": "The opposite of victory: losing a game, a war or an election."
+   }
+  ],
+  "lookalikes": [
+   {
+    "word": "victim",
+    "note": "A person who has been hurt or killed, or who has suffered. It looks like victor but comes from a different Latin word, and the meaning is close to the opposite."
+   }
+  ],
+  "members": [
+   {
+    "word": "victory",
+    "pos": "noun",
+    "role": "base",
+    "def": "Success in a war, a competition, an election or a difficult struggle.",
+    "bn": "বিজয়; জয়",
+    "ipa": "/ˈvɪktəri/",
+    "say": "VIK-tuh-ree",
+    "ex": {
+     "everyday": "The whole street came out to celebrate the team's victory.",
+     "professional": "Winning the contract was a major victory for our small firm.",
+     "speaking": "My proudest victory was at a school debate, when my team beat the seniors.",
+     "writing": "A narrow election victory does not give a government the right to ignore those who voted against it."
+    },
+    "syn": [
+     "win",
+     "triumph",
+     "success"
+    ],
+    "ant": [
+     "defeat",
+     "loss"
+    ],
+    "col": [
+     "win a victory",
+     "a narrow victory",
+     "a decisive victory",
+     "victory over",
+     "lead a team to victory",
+     "celebrate a victory"
+    ],
+    "grammar": "Countable or uncountable: a great victory; the taste of victory. Victory over an opponent, victory in a war or a match, victory for a person or an idea.",
+    "mistakes": "The usual preposition for the opponent is over: \"a victory over the champions\" (\"against\" is also heard, but not \"on\" or \"to\"). The verbs are win or gain a victory, not \"do a victory\".",
+    "cefr": "B2",
+    "freq": "high",
+    "memory": "Two fingers raised in a V: the V sign stands for Victory.",
+    "formation": "From Latin victoria, from victor (winner). It is the base word of the family.",
+    "affixes": [],
+    "forms": [
+     "victories"
+    ]
+   },
+   {
+    "word": "victorious",
+    "pos": "adjective",
+    "role": "derived",
+    "def": "Having won a war, a competition or a struggle.",
+    "bn": "বিজয়ী; জয়ী",
+    "ipa": "/vɪkˈtɔːriəs/",
+    "say": "vik-TOR-ee-us",
+    "ex": {
+     "everyday": "The victorious players ran around the field with the flag.",
+     "professional": "Our sales team emerged victorious after a six-month contest with two larger rivals.",
+     "speaking": "I felt victorious when I finally passed my driving test on the third try.",
+     "writing": "History is often written by the victorious side, so the experiences of the defeated may be forgotten."
+    },
+    "syn": [
+     "winning",
+     "triumphant",
+     "successful"
+    ],
+    "ant": [
+     "defeated",
+     "losing"
+    ],
+    "col": [
+     "emerge victorious",
+     "victorious team",
+     "victorious army",
+     "the victorious side",
+     "victorious over"
+    ],
+    "grammar": "Adjective. Before a noun (the victorious team) or after be, emerge and come out (they emerged victorious). Victorious in a contest; victorious over an opponent.",
+    "mistakes": "The stress moves: VIK-tuh-ree, but vik-TOR-ee-us. Spelling: the y of victory changes to i, so write victorious, not \"victoryous\".",
+    "cefr": "B2",
+    "freq": "medium",
+    "memory": "victori + ous: -ous means \"full of\". The victorious team is full of victory, and usually full of joy.",
+    "formation": "victory (noun) + -ous → victorious (adjective). The y changes to i.",
+    "affixes": [
+     "-ous"
+    ],
+    "forms": []
+   },
+   {
+    "word": "victor",
+    "pos": "noun",
+    "role": "derived",
+    "def": "The person, team or country that wins a fight, a war or a contest (formal).",
+    "bn": "বিজেতা; বিজয়ী",
+    "ipa": "/ˈvɪktər/",
+    "say": "VIK-tur",
+    "ex": {
+     "everyday": "After three hours of chess, my grandfather was the victor once again.",
+     "professional": "Whoever is the victor in this price war, both companies will have lost money.",
+     "speaking": "On our family quiz nights my sister is usually the victor, which annoys everyone.",
+     "writing": "In a trade war there is rarely a clear victor, because both economies suffer."
+    },
+    "syn": [
+     "winner",
+     "champion",
+     "conqueror"
+    ],
+    "ant": [
+     "loser"
+    ],
+    "col": [
+     "emerge as the victor",
+     "the clear victor",
+     "the eventual victor",
+     "the victor of the contest"
+    ],
+    "grammar": "Countable noun, formal or literary. The victor in a war or contest; the victor of a battle. In everyday speech and in sports reports, winner is far more common.",
+    "mistakes": "Victor sounds heavy in casual talk about a game: \"Who was the victor?\" sounds like a history book, so ask \"Who won?\" With a capital letter, Victor is a man's name.",
+    "cefr": "C1",
+    "freq": "low",
+    "memory": "The name Victor means \"winner\". A victor is anyone who wins a victory.",
+    "formation": "From Latin victor (winner). Victory is built on the same word (Latin victoria, from victor), so in this family the shorter word is the older one. In English, victor is the formal word for the winner.",
+    "affixes": [
+     "-or"
+    ],
+    "forms": [
+     "victors"
+    ]
+   }
+  ]
+ }
+]

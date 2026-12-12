@@ -1,0 +1,1896 @@
+[
+ {
+  "family": "climate",
+  "word": "acclimate",
+  "pos": "verb",
+  "field": "affixes",
+  "category": "derivation",
+  "issue": "Affixes list \"-ize\", which is not in the headword acclimate (only in the variant acclimatize); likewise `forms` mixes the inflections of acclimate with those of the variant acclimatize (and omits the British -ise forms). Either list affixes as \"ac-\" only and keep forms to acclimates/acclimated/acclimating, or make acclimatize its own member.",
+  "source": "batch-01"
+ },
+ {
+  "family": "specify",
+  "word": "specific",
+  "pos": "adjective",
+  "field": "affixes",
+  "category": "etymology",
+  "issue": "Affixes say \"-ic\" but the entry's own formation note (correctly) analyses the word as speci- + -fic (making). Consider \"-fic\" here and in specifically, if the affix index allows it.",
+  "source": "batch-01"
+ },
+ {
+  "family": "interpret",
+  "word": "interpreter",
+  "pos": "noun",
+  "field": "syn",
+  "category": "other",
+  "issue": "The only synonym given is \"translator\", yet the same entry's mistakes note and the family's related note teach that an interpreter and a translator are different jobs. Consider dropping the synonym or leaving the list empty.",
+  "source": "batch-01"
+ },
+ {
+  "family": "drive",
+  "word": "driven",
+  "pos": "adjective",
+  "field": "ex.writing",
+  "category": "example",
+  "issue": "The example uses the compound \"market-driven\" (= led by the market), not the defined sense \"very ambitious\". Either add the combining sense to the definition or replace the example with one about a driven person.",
+  "source": "batch-02"
+ },
+ {
+  "family": "drive",
+  "word": "driving",
+  "pos": "noun",
+  "field": "memory",
+  "category": "spelling",
+  "issue": "\"driving license\" mixes the British term with American spelling; Americans say \"driver's license\" and British writers spell it \"driving licence\". Consider \"driving licence\" here or drop the third step.",
+  "source": "batch-02"
+ },
+ {
+  "family": "cure",
+  "word": "incurable",
+  "pos": "adjective",
+  "field": "ex.everyday",
+  "category": "example",
+  "issue": "The example (\"an incurable optimist\") uses the figurative sense, but the definition covers only illness. I would add the figurative sense to the definition or use a medical everyday example.",
+  "source": "batch-02"
+ },
+ {
+  "family": "cure",
+  "word": "curable",
+  "pos": "adjective",
+  "field": "syn",
+  "category": "other",
+  "issue": "\"treatable\" is listed as a synonym, but the same entry's mistakes note says treatable and curable are different. I would remove the synonym.",
+  "source": "batch-02"
+ },
+ {
+  "family": "cycle",
+  "word": "recycle",
+  "pos": "verb",
+  "field": "syn",
+  "category": "other",
+  "issue": "\"reuse\" is listed as a synonym, but the entry's mistakes note and the usage.avoid note teach that recycle is not reuse. I would keep only \"reprocess\".",
+  "source": "batch-02"
+ },
+ {
+  "family": "cycle",
+  "word": "recyclable",
+  "pos": "adjective",
+  "field": "syn",
+  "category": "other",
+  "issue": "\"reusable\" is listed as a synonym although the family teaches that recycling and reusing are different; \"reprocessable\" is very rare. I would remove or replace this list.",
+  "source": "batch-02"
+ },
+ {
+  "family": "fly",
+  "word": "fly",
+  "pos": "verb",
+  "field": "grammar",
+  "category": "other",
+  "issue": "The note names a real airline (\"I flew Emirates\"), and the flight entry's grammar note uses a real airline code (\"flight BA142\"). If real organizations are not allowed, replace with a neutral pattern such as \"fly + airline name\" and \"flight 142\".",
+  "source": "batch-02"
+ },
+ {
+  "family": "crowd",
+  "word": "crowd",
+  "pos": "verb",
+  "field": "formation",
+  "category": "etymology",
+  "issue": "This says the verb is the noun used as a verb, while the noun entry says the noun comes from an old verb meaning \"to push\". Historically the verb is older; the two notes and the base/derived roles are inconsistent.",
+  "source": "batch-02"
+ },
+ {
+  "family": "allergy",
+  "word": "allergen",
+  "pos": "noun",
+  "field": "member",
+  "category": "other",
+  "issue": "The level value is missing (shown as \"-\"). An editor should assign a level (C1 would fit).",
+  "source": "batch-02"
+ },
+ {
+  "family": "diet",
+  "word": "dietitian",
+  "pos": "noun",
+  "field": "member",
+  "category": "other",
+  "issue": "The level value is missing (shown as \"-\"). An editor should assign a level (C1 would fit).",
+  "source": "batch-02"
+ },
+ {
+  "family": "tire",
+  "word": "tiredness",
+  "pos": "noun",
+  "field": "ex.professional",
+  "category": "example",
+  "issue": "\"Driver tiredness is a factor in about one in five road accidents\" states an unverified statistic as fact. I would replace the figure with a neutral wording such as \"Driver tiredness is a factor in many serious road accidents.\"",
+  "source": "batch-03"
+ },
+ {
+  "family": "heat",
+  "field": "usage.target",
+  "category": "other",
+  "issue": "The target \"heated\" is the past form of the verb heat in the improved sentence, but it is spelled the same as the family member heated (adjective, mainly 'angry'). If the app links the target to a member it will open the wrong entry; consider setting the target to \"heat\".",
+  "source": "batch-03"
+ },
+ {
+  "family": "smoke",
+  "field": "usage.avoid",
+  "category": "other",
+  "issue": "The note says the dirty gas from cars and factories is usually called \"fumes\" or \"exhaust\", but the noun's own ex.writing says \"Smoke from factories and vehicles is a major cause of air pollution\" and ex.speaking speaks of smoke from brick factories. Factory smoke is normal English; I would limit the note to car engines (\"exhaust fumes\") and change \"vehicles\" in ex.writing to something that burns fuel visibly, e.g. \"brick kilns\".",
+  "source": "batch-03"
+ },
+ {
+  "family": "vaccine",
+  "word": "vaccine",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "collocation",
+  "issue": "The note forbids \"take a vaccine\", but \"take the vaccine\" is widely used by native speakers. I would soften it to \"get or receive is more usual than take\" rather than call it an error.",
+  "source": "batch-03"
+ },
+ {
+  "family": "nerve",
+  "field": "related:courage",
+  "category": "other",
+  "issue": "This note gives \"have the nerve to do something\" as the courage sense, while the mistakes note of nerve (noun) says \"He had the nerve to ask for money\" is a criticism meaning rude. Both senses exist, but the two notes read as a contradiction; I would illustrate the courage sense with \"It takes nerve to...\" or \"lose your nerve\" instead.",
+  "source": "batch-03"
+ },
+ {
+  "family": "poison",
+  "word": "poisoning",
+  "pos": "noun",
+  "field": "syn",
+  "category": "other",
+  "issue": "\"contamination\" is not a real synonym of poisoning (the illness or the act); it names making something impure. I would remove it or replace it with \"intoxication\" (medical) and leave the list short.",
+  "source": "batch-03"
+ },
+ {
+  "family": "thirst",
+  "word": "thirst",
+  "pos": "noun",
+  "field": "syn",
+  "category": "other",
+  "issue": "\"dryness\" is a weak synonym for thirst (it describes the mouth or the land, not the need to drink) and could mislead a learner; consider removing it and keeping \"craving; desire\" for the figurative sense.",
+  "source": "batch-03"
+ },
+ {
+  "family": "mathematics",
+  "word": "mathematician",
+  "pos": "noun",
+  "field": "ex.speaking",
+  "category": "example",
+  "issue": "The example names a real person (Ramanujan). If the no-real-people rule applies to existing examples, replace it, e.g. \"I admire a mathematician from my country who taught himself almost everything.\"",
+  "source": "batch-04"
+ },
+ {
+  "family": "write",
+  "word": "writer",
+  "pos": "noun",
+  "field": "ex.speaking",
+  "category": "example",
+  "issue": "The example names a real person (Humayun Ahmed). If the no-real-people rule applies to existing examples, replace it, e.g. \"I admire writers whose stories are simple but very moving.\"",
+  "source": "batch-04"
+ },
+ {
+  "family": "graduate",
+  "word": "graduate",
+  "pos": "noun",
+  "field": "ex.everyday",
+  "category": "example",
+  "issue": "The example names a real organization (Rajshahi University). If the no-real-organizations rule applies to existing examples, change it to something like \"My brother is a graduate of a public university.\"",
+  "source": "batch-04"
+ },
+ {
+  "family": "read",
+  "word": "read",
+  "pos": "verb",
+  "field": "forms",
+  "category": "inflection",
+  "issue": "Forms are \"reads; reading\" with no past form. The past and past participle are \"read\" (same spelling, said RED). Other irregular verbs on the sheet list their past forms, so consider \"reads; read; reading\" unless identical spellings are left out on purpose.",
+  "source": "batch-04"
+ },
+ {
+  "family": "radiate",
+  "word": "radiation",
+  "pos": "noun",
+  "field": "affixes",
+  "category": "derivation",
+  "issue": "Affixes says \"-ation\" but the formation line says \"radiate (verb) + -ion\". The same mismatch is in simulate/simulation and graduate/graduation. Either list \"-ion\" (matching the formation, as encryption does) or keep \"-ation\" everywhere as a house convention; decide once for the whole database.",
+  "source": "batch-04"
+ },
+ {
+  "family": "curriculum",
+  "word": "curriculum",
+  "pos": "noun",
+  "field": "affixes",
+  "category": "etymology",
+  "issue": "\"-um\" is only the Latin noun ending, not a word-building affix in English (the Latin suffix is -culum on curr-). The formation line already says the word was borrowed whole, so I would leave affixes empty.",
+  "source": "batch-04"
+ },
+ {
+  "family": "edit",
+  "word": "edition",
+  "pos": "noun",
+  "field": "formation",
+  "category": "etymology",
+  "issue": "\"edit + -ion\" is historically backwards: edition came from Latin editio long before the verb edit existed (the family itself says edit is a back-formation from editor). Acceptable as a simple learner analysis, but a wording such as \"From Latin editio (a publishing), the same root as editor; the ending -ion makes a noun\" would be accurate.",
+  "source": "batch-04"
+ },
+ {
+  "family": "write",
+  "field": "usage.avoid",
+  "category": "grammar",
+  "issue": "\"Do not use write for computer keys in casual speech when you mean type\" is unclear and can be read as saying \"write an email\" is wrong, although the family's own example uses \"write emails\". Suggest dropping that clause and keeping only the \"write an exam / take an exam\" advice.",
+  "source": "batch-04"
+ },
+ {
+  "family": "encrypt",
+  "word": "encryption",
+  "pos": "noun",
+  "field": "syn",
+  "category": "other",
+  "issue": "The only synonym is \"coding\", which this database defines as writing computer programs, so it can mislead. \"encoding\" would be the closer word.",
+  "source": "batch-04"
+ },
+ {
+  "family": "install",
+  "word": "reinstall",
+  "pos": "verb",
+  "field": "member",
+  "category": "other",
+  "issue": "Level is missing (shown as \"-\"). Content is correct; the level needs an editorial value.",
+  "source": "batch-04"
+ },
+ {
+  "family": "install",
+  "word": "uninstall",
+  "pos": "verb",
+  "field": "member",
+  "category": "other",
+  "issue": "Level is missing (shown as \"-\"). Content is correct; the level needs an editorial value.",
+  "source": "batch-04"
+ },
+ {
+  "family": "learn",
+  "word": "learned",
+  "pos": "adjective",
+  "field": "member",
+  "category": "other",
+  "issue": "Level is missing (shown as \"-\"). Content is correct; the level needs an editorial value.",
+  "source": "batch-04"
+ },
+ {
+  "family": "tutor",
+  "word": "tutoring",
+  "pos": "noun",
+  "field": "member",
+  "category": "other",
+  "issue": "Level is missing (shown as \"-\"). Content is correct; the level needs an editorial value.",
+  "source": "batch-04"
+ },
+ {
+  "family": "reform",
+  "word": "reformer",
+  "pos": "noun",
+  "field": "ex.speaking",
+  "category": "example",
+  "issue": "The example names a real person (Begum Rokeya). The fact is accurate and culturally apt, but it conflicts with the 'no named real people in examples' rule. If the rule applies to existing data, replace with something like: \"I admire the social reformers who fought for girls' education in Bengal a century ago.\"",
+  "source": "batch-05"
+ },
+ {
+  "family": "love",
+  "word": "beloved",
+  "pos": "adjective",
+  "field": "ex.speaking",
+  "category": "example",
+  "issue": "The example names a real person (Rabindranath Tagore). Accurate, but it conflicts with the 'no named real people in examples' rule. Possible replacement: \"Our national poet is beloved by people of every age, and almost everyone knows his songs.\"",
+  "source": "batch-05"
+ },
+ {
+  "family": "prosecute",
+  "word": "prosecution",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "grammar",
+  "issue": "The note tells learners not to say \"a prosecution lawyer\", but \"prosecution lawyer\" is normal English (especially British). I would drop that last sentence or reword it to: 'One lawyer for the prosecution is \"a prosecutor\" or \"a prosecution lawyer\".'",
+  "source": "batch-05"
+ },
+ {
+  "family": "protest",
+  "word": "protest",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "collocation",
+  "issue": "\"Make a protest\" is listed as wrong, but it is an accepted collocation for a formal objection (make / lodge / register a protest). I would keep only \"do a protest\" as the mistake.",
+  "source": "batch-05"
+ },
+ {
+  "family": "fraud",
+  "word": "fraudulent",
+  "pos": "adjective",
+  "field": "mistakes",
+  "category": "pronunciation",
+  "issue": "The note says a 'hard d' pronunciation is wrong, but British English accepts /ˈfrɔːdjʊlənt/ (d + y) beside /ˈfrɔːdʒələnt/. I would soften it to 'The d is usually pronounced like j' and keep only the spelling warning.",
+  "source": "batch-05"
+ },
+ {
+  "family": "fear",
+  "word": "fearless",
+  "pos": "adjective",
+  "field": "mistakes",
+  "category": "other",
+  "issue": "The claim 'there is no word \"unfearful\"' is too strong: unfearful is rare but is recorded in large dictionaries. Safer wording: 'The opposite of fearful is fearless, not \"unfearful\".'",
+  "source": "batch-05"
+ },
+ {
+  "family": "shame",
+  "field": "lookalike:sham",
+  "category": "etymology",
+  "issue": "\"Not connected to shame\" is stated as a fact, but the origin of sham is uncertain and some dictionaries suggest it may be a dialect form of shame. Safer wording: 'A different word with a different meaning.'",
+  "source": "batch-05"
+ },
+ {
+  "family": "accuse",
+  "word": "accused",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "grammar",
+  "issue": "The note says never to say \"an accused\", but legal English does use \"an accused\" / \"an accused person\". Minor; I would soften to 'In everyday English say \"the accused\" or \"the defendant\"'.",
+  "source": "batch-05"
+ },
+ {
+  "family": "record",
+  "word": "record",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "collocation",
+  "issue": "The note presents \"cut a record\" as wrong. It is wrong for beating a best result, but it is a real idiom meaning to make a music recording, so the bare prohibition may mislead. Consider 'not \"cross a record\"' or simply removing the contrast.",
+  "source": "batch-05"
+ },
+ {
+  "family": "law",
+  "field": "usage.avoid",
+  "category": "other",
+  "issue": "The note says law is never used for games, but the official rules of cricket and football are called \"the Laws of Cricket\" / \"the Laws of the Game\". A learner who follows cricket may notice the contradiction; consider dropping 'a game' from the list.",
+  "source": "batch-05"
+ },
+ {
+  "family": "hate",
+  "word": "hateful",
+  "pos": "adjective",
+  "field": "level",
+  "category": "other",
+  "issue": "The level value is missing (shown as \"-\"). It needs an editorial level (probably B2/C1); not patched because levels are out of scope.",
+  "source": "batch-05"
+ },
+ {
+  "family": "fear",
+  "word": "fearful",
+  "pos": "adjective",
+  "field": "level",
+  "category": "other",
+  "issue": "The level value is missing (shown as \"-\"). It needs an editorial level (probably B2/C1).",
+  "source": "batch-05"
+ },
+ {
+  "family": "fear",
+  "word": "fearless",
+  "pos": "adjective",
+  "field": "level",
+  "category": "other",
+  "issue": "The level value is missing (shown as \"-\"). It needs an editorial level (probably B2/C1).",
+  "source": "batch-05"
+ },
+ {
+  "family": "shame",
+  "word": "shameless",
+  "pos": "adjective",
+  "field": "level",
+  "category": "other",
+  "issue": "The level value is missing (shown as \"-\"). It needs an editorial level (probably C1).",
+  "source": "batch-05"
+ },
+ {
+  "family": "lonely",
+  "word": "alone",
+  "pos": "adjective",
+  "field": "ex.everyday",
+  "category": "pos",
+  "issue": "The member is labelled adjective, but all four examples use alone adverbially or after a noun (lives alone, solve ... alone, traveling alone, Technology alone). I would either label the member adjective/adverb or replace one example with a clear predicative adjective use such as \"I was alone in the house when the lights went out.\"",
+  "source": "batch-06"
+ },
+ {
+  "family": "lonely",
+  "word": "loner",
+  "pos": "noun",
+  "field": "ant",
+  "category": "other",
+  "issue": "\"socializer\" is a very rare word and not a natural antonym for a learner; I would keep only \"extrovert\" (or add \"people person\").",
+  "source": "batch-06"
+ },
+ {
+  "family": "lonely",
+  "word": "lonely",
+  "pos": "adjective",
+  "field": "bn",
+  "category": "translation",
+  "issue": "The second gloss \"একাকী বোধ করা\" is a verb phrase (to feel alone) given for an adjective; consider an adjectival gloss such as \"নিঃসঙ্গ, একাকিত্বে কাতর\".",
+  "source": "batch-06"
+ },
+ {
+  "family": "amaze",
+  "word": "amazement",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "grammar",
+  "issue": "The note tells learners not to say \"with amazement\", but \"watch/look with amazement\" is acceptable English (the astonish family itself uses \"wrote with astonishment\"). I would limit the warning to \"for my amazement\" and present \"in amazement\" as the most usual pattern.",
+  "source": "batch-06"
+ },
+ {
+  "family": "change",
+  "field": "usage.avoid",
+  "category": "other",
+  "issue": "The advice says not to use \"change\" for swapping things in a shop or bank, yet \"change dollars into taka\" and \"change the shirt for a bigger size\" are standard English, and the note half-admits it. I would rephrase: \"exchange\" is the more exact and formal word, while \"change\" is also correct in everyday speech.",
+  "source": "batch-06"
+ },
+ {
+  "family": "desire",
+  "word": "desire",
+  "pos": "verb",
+  "field": "ex.professional",
+  "category": "example",
+  "issue": "\"the desired result\" uses desired as a participial adjective before a noun, not as a verb. Acceptable if the grammar note is meant to cover it, but a true verb example would be safer, for example \"Clients who desire more detail can request the full report.\"",
+  "source": "batch-06"
+ },
+ {
+  "family": "cheer",
+  "word": "cheer",
+  "pos": "verb",
+  "field": "ex.everyday",
+  "category": "example",
+  "issue": "The example shows the phrasal verb \"cheer up\" (make happier), a sense the definition does not mention (it only covers shouting in support). Either add the cheer up sense to the definition or use an everyday example of shouting support.",
+  "source": "batch-06"
+ },
+ {
+  "family": "adult",
+  "word": "adult",
+  "pos": "adjective",
+  "field": "ex.writing",
+  "category": "example",
+  "issue": "\"Around one fifth of the adult population in some countries cannot read or write well\" reads as an unsourced statistic. I would soften it to \"A large share of the adult population in some countries cannot read or write well.\"",
+  "source": "batch-06"
+ },
+ {
+  "family": "child",
+  "word": "childhood",
+  "pos": "noun",
+  "field": "memory",
+  "category": "other",
+  "issue": "The -hood list (a stage of life or a state) includes \"neighborhood\", which today names a place, not a stage or state; \"motherhood\" would fit the pattern better.",
+  "source": "batch-06"
+ },
+ {
+  "family": "interest",
+  "field": "usage.avoid",
+  "category": "grammar",
+  "issue": "The note says \"I am interesting in music\" means you are an interesting person. Strictly the sentence is simply ungrammatical; only \"I am interesting\" has that meaning. Minor wording point.",
+  "source": "batch-06"
+ },
+ {
+  "family": "limit",
+  "word": "unlimited",
+  "pos": "adjective",
+  "field": "bn",
+  "category": "translation",
+  "issue": "The second gloss \"অসীমিত\" is a Hindi-style formation that is uncommon in standard Bengali. I would replace the field with \"সীমাহীন, অবাধ\" (or \"সীমাহীন, অফুরন্ত\"), but it does occur in advertising, so flagged rather than patched.",
+  "source": "batch-07"
+ },
+ {
+  "family": "time",
+  "word": "timeless",
+  "pos": "adjective",
+  "field": "ex.speaking",
+  "category": "example",
+  "issue": "The example names a real person (\"Tagore's songs\"). If the house rule against named real people applies to stored examples, change it to something like \"I love old folk songs because they have a timeless quality.\"",
+  "source": "batch-07"
+ },
+ {
+  "family": "incident",
+  "field": "lookalike:accident",
+  "category": "other",
+  "issue": "\"accident\" is listed twice in this family, once under related and once under lookalike, with overlapping notes. I would keep the related note and drop the lookalike entry (or merge the \"can be done on purpose\" point into the related note).",
+  "source": "batch-07"
+ },
+ {
+  "family": "argue",
+  "word": "arguably",
+  "pos": "adverb",
+  "field": "syn",
+  "category": "definition",
+  "issue": "The synonyms \"possibly; perhaps\" express doubt, while the member's own mistakes note says arguably does not show doubt. Consider replacing them with \"it could be argued; in many people's view\" or leaving the list empty.",
+  "source": "batch-07"
+ },
+ {
+  "family": "conclude",
+  "word": "conclusive",
+  "pos": "adjective",
+  "field": "syn",
+  "category": "definition",
+  "issue": "The synonym \"final\" conflicts with the mistakes note, which says conclusive does not mean \"final / last\". Consider \"definite; decisive; convincing\".",
+  "source": "batch-07"
+ },
+ {
+  "family": "time",
+  "word": "timely",
+  "pos": "adjective",
+  "field": "syn",
+  "category": "definition",
+  "issue": "The synonym \"punctual\" conflicts with the family's related note (\"Punctual is for people; timely is for actions and events\"). Consider \"prompt; well-timed; opportune\".",
+  "source": "batch-07"
+ },
+ {
+  "family": "distance",
+  "field": "lookalike:instance",
+  "category": "etymology",
+  "issue": "\"It only shares the ending -stance\" understates the link: instance (in- + stare) and distance (dis- + stare) share the same Latin root. Suggest \"It shares the Latin root stare (to stand) but is a different family.\"",
+  "source": "batch-07"
+ },
+ {
+  "family": "purpose",
+  "field": "lookalike:suppose",
+  "category": "etymology",
+  "issue": "\"Only the ending is similar\" is misleading: purpose, propose and suppose all contain the same Old French element -pose. Suggest \"It shares the ending -pose but is a different family.\"",
+  "source": "batch-07"
+ },
+ {
+  "family": "modern",
+  "field": "lookalike:modest",
+  "category": "etymology",
+  "issue": "\"Not connected with modern\" is not strictly true: modest (Latin modestus) and modern (modernus, from modo) both go back to Latin modus (measure). Suggest \"A different family; do not connect it with modern in meaning.\"",
+  "source": "batch-07"
+ },
+ {
+  "family": "illustrate",
+  "word": "illustration",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "definition",
+  "issue": "The note says an illustration is a drawing, not a photograph. That is too absolute: photographs printed in a book are commonly called illustrations, and the member's own definition says only 'a picture'. I would replace the note with a preposition point (an illustration OF something, not 'for' or 'about').",
+  "source": "batch-08"
+ },
+ {
+  "family": "illustrate",
+  "word": "illustrative",
+  "pos": "adjective",
+  "field": "memory",
+  "category": "pronunciation",
+  "issue": "The stress-shift note (ih-LUS-truh-tiv) is true for American English only; the usual British pronunciation keeps first-syllable stress (IL-uh-struh-tiv). I would add 'in American English' to the note, since the learner is preparing for IELTS.",
+  "source": "batch-08"
+ },
+ {
+  "family": "criticize",
+  "word": "critical",
+  "pos": "adjective",
+  "field": "def",
+  "category": "definition",
+  "issue": "Definition and Bengali do not cover the same senses: bn gives সংকটজনক (very serious, as in 'critical condition', which is also in col and grammar) but the definition has no 'very serious or dangerous' sense; the definition has 'using careful judgment' with no separate Bengali gloss. I would add 'also, very serious or dangerous' to the definition and বিচার-বিশ্লেষণমূলক to bn.",
+  "source": "batch-08"
+ },
+ {
+  "family": "prove",
+  "word": "proof",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "grammar",
+  "issue": "The note recommends 'a piece of proof', which is not a natural phrase (the natural one is 'a piece of evidence'), and it bans 'proofs' although forms lists 'proofs' (correct for mathematical or printing proofs). I would change it to: say 'some proof' or 'proof of ...', and note that 'proofs' is used mainly in mathematics.",
+  "source": "batch-08"
+ },
+ {
+  "family": "hypothesis",
+  "word": "hypothesis",
+  "pos": "noun",
+  "field": "ex.everyday",
+  "category": "example",
+  "issue": "The everyday example ('My hypothesis is that the plant died ..., so I will test a new one') uses the word for a casual guess, which the family's usage.avoid note tells learners not to do, and 'test a new one' is unclear (a new plant or a new hypothesis?). I would rewrite it with a clear testing context, for example a school science project.",
+  "source": "batch-08"
+ },
+ {
+  "family": "explain",
+  "word": "explanatory",
+  "pos": "adjective",
+  "field": "ex.everyday",
+  "category": "example",
+  "issue": "Both ex.everyday and ex.speaking use the compound 'self-explanatory' instead of the member 'explanatory' itself, so only two of the four examples show the headword. I would keep one self-explanatory example and rewrite the other with 'explanatory' (for example, an explanatory note or leaflet).",
+  "source": "batch-08"
+ },
+ {
+  "family": "efficient",
+  "word": "efficiency",
+  "pos": "noun",
+  "field": "syn",
+  "category": "other",
+  "issue": "'effectiveness' is listed as a synonym of efficiency, but this family and the effective family both teach that efficient and effective must not be confused. I would remove 'effectiveness' from the list (leaving productivity; economy).",
+  "source": "batch-08"
+ },
+ {
+  "family": "analyze",
+  "word": "analyze",
+  "pos": "verb",
+  "field": "affixes",
+  "category": "derivation",
+  "issue": "Affix is listed as \"-ize\" but the word ends in -yze (the formation note itself says -yze). Likewise analyst lists \"-ist\" although the spelling is -yst. If the affix list is free text, change them to \"-yze\" and \"-yst\"; if it is a controlled list used for cross-links, keep them but be aware they do not match the spelling.",
+  "source": "batch-09"
+ },
+ {
+  "family": "populate",
+  "word": "populate",
+  "pos": "verb",
+  "field": "ex.professional",
+  "category": "example",
+  "issue": "\"The form is populated automatically with the customer's details\" uses the computing sense (to fill a form or table with data), which the definition does not cover. Either add that sense to the definition or replace the sentence with one about people living in a place.",
+  "source": "batch-09"
+ },
+ {
+  "family": "develop",
+  "word": "development",
+  "pos": "noun",
+  "field": "ex.writing",
+  "category": "example",
+  "issue": "This sentence (\"Economic development should not come at the cost of the natural environment.\") is word-for-word the same as ex.writing of \"economic\" in the economy family. Not wrong, but one of the two should be reworded so learners do not meet the same sentence twice.",
+  "source": "batch-09"
+ },
+ {
+  "family": "motivate",
+  "field": "lookalike:motive",
+  "category": "derivation",
+  "issue": "\"motive\" is listed both under related and under lookalike, and the formation note of motivate says it is built from motive + -ate. It is a true relative, not a lookalike; I would keep the related note and drop the lookalike entry (or add motive as a family member).",
+  "source": "batch-09"
+ },
+ {
+  "family": "prioritize",
+  "word": "prior",
+  "pos": "adjective",
+  "field": "ex.writing",
+  "category": "example",
+  "issue": "The sentence uses the fixed phrase \"prior to\" (which works as a preposition), not prior as an adjective before a noun. Acceptable because the grammar note covers \"prior to\", but an attributive example such as \"without prior notice\" would illustrate the adjective better.",
+  "source": "batch-09"
+ },
+ {
+  "family": "govern",
+  "word": "governmental",
+  "pos": "adjective",
+  "field": "col",
+  "category": "collocation",
+  "issue": "\"non-governmental organization\" is a collocation of the separate word non-governmental. Harmless and useful for learners (NGO), so left in place; remove only if collocations must contain the bare member.",
+  "source": "batch-09"
+ },
+ {
+  "family": "legislate",
+  "word": "legislator",
+  "pos": "noun",
+  "field": "formation",
+  "category": "etymology",
+  "issue": "Formation says \"legislate (verb) + -or\", and legislature says \"legislate (verb) + -ure\", but the base entry says legislate was back-formed from legislator. Historically legislator is Latin legis lator (proposer of a law) and legislature is legislator + -ure. I would reword both so they do not derive the older nouns from the newer verb.",
+  "source": "batch-10"
+ },
+ {
+  "family": "legislate",
+  "word": "legislature",
+  "pos": "noun",
+  "field": "ex.speaking",
+  "category": "example",
+  "issue": "The example names a real institution (the Jatiya Sangsad). It is accurate and useful for the target learner; keep it unless house style forbids named real organizations in examples.",
+  "source": "batch-10"
+ },
+ {
+  "family": "politics",
+  "word": "politics",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "grammar",
+  "issue": "\"Say 'Politics is ...', not 'Politics are ...'\" is too absolute: a plural verb is standard when politics means someone's political opinions (\"Her politics are quite conservative\"). I would add \"for the activity or subject\" to the rule.",
+  "source": "batch-10"
+ },
+ {
+  "family": "globe",
+  "word": "globalize",
+  "pos": "verb",
+  "field": "ex.speaking",
+  "category": "example",
+  "issue": "\"We live in a globalized world\" uses the participle as an adjective, not the verb. Left unchanged because the grammar note teaches this use, but consider adding a separate adjective member \"globalized\" or replacing the sentence with a true verb use.",
+  "source": "batch-10"
+ },
+ {
+  "family": "migrate",
+  "word": "emigrate",
+  "pos": "verb",
+  "field": "col",
+  "category": "collocation",
+  "issue": "\"emigrate abroad\" is redundant (emigrate already means to leave for another country). I would replace it with \"emigrate permanently\" or \"emigrate in search of work\".",
+  "source": "batch-10"
+ },
+ {
+  "family": "equal",
+  "field": "related:equivalent",
+  "category": "other",
+  "issue": "The note gives an exchange rate (\"One dollar is equivalent to about 120 taka\"). It cannot be verified here and will go out of date; I would use a timeless example such as \"One kilometer is equivalent to 1,000 meters\".",
+  "source": "batch-10"
+ },
+ {
+  "family": "science",
+  "word": "scientist",
+  "pos": "noun",
+  "field": "ex.speaking",
+  "category": "example",
+  "issue": "The example names a real person (Marie Curie). If house style forbids named real people in examples, replace it, e.g. \"If I could meet any scientist from history, I would choose one who worked on early vaccines.\"",
+  "source": "batch-10"
+ },
+ {
+  "family": "invent",
+  "field": "related:discover",
+  "category": "other",
+  "issue": "\"Edison invented the light bulb\" names a real person and simplifies a disputed history (several inventors made earlier electric lamps). I would use a neutral contrast such as \"People invented the telescope; they discovered new planets with it.\"",
+  "source": "batch-10"
+ },
+ {
+  "family": "invent",
+  "field": "lookalike:inventory",
+  "category": "etymology",
+  "issue": "\"Has nothing to do with inventing\" is true for the modern meaning, but inventory comes from the same Latin verb invenire (to find). I would say \"the meaning is not connected with inventing\" to avoid an etymology claim.",
+  "source": "batch-10"
+ },
+ {
+  "family": "medicine",
+  "word": "medication",
+  "pos": "noun",
+  "field": "affixes",
+  "category": "derivation",
+  "issue": "Affixes list \"-ation\" while the formation says \"medicate − e + -ion\"; parallel entries in the database (legislation, regulation, migration) use \"-ate; -ion\". Make the two fields agree.",
+  "source": "batch-10"
+ },
+ {
+  "family": "treat",
+  "word": "treatment",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "grammar",
+  "issue": "The note tells learners not to say \"treatment of fever\". \"The treatment of + illness\" is standard English (compare the sheet's own \"diagnosis of cancer\" and \"treatment for cancer\"). I would narrow the note to: after receive/get, use FOR (\"receive treatment for a fever\"); \"the treatment of fever\" is fine when talking about the method in general.",
+  "source": "batch-11"
+ },
+ {
+  "family": "nutrition",
+  "word": "nourish",
+  "pos": "verb",
+  "field": "member",
+  "category": "derivation",
+  "issue": "Nourish is a cognate (Latin nutrire through Old French), not a word formed from \"nutrition\" by prefix, suffix or conversion. The relation and formation notes say this honestly, so I would keep it, but its role \"derived\" and affix \"-ish\" are loose; consider moving it to the related list if the family must be strictly morphological.",
+  "source": "batch-11"
+ },
+ {
+  "family": "psychology",
+  "field": "lookalike:physiology",
+  "category": "etymology",
+  "issue": "The note glosses \"phys-\" as \"body\". Greek physis means \"nature\"; the body sense is only the modern English association (physical, physiotherapy). Acceptable as a memory aid, but I would write \"phys-\" (nature, the body) to stay accurate.",
+  "source": "batch-11"
+ },
+ {
+  "family": "transform",
+  "word": "transform",
+  "pos": "verb",
+  "field": "ex.professional",
+  "category": "example",
+  "issue": "\"The new software transformed our billing process from days to hours\" is slightly illogical (a process is not \"days\"). A more natural version: \"The new software transformed our billing process, cutting it from days to hours.\" Left unpatched because the meaning is clear.",
+  "source": "batch-11"
+ },
+ {
+  "family": "nutrition",
+  "word": "malnutrition",
+  "pos": "noun",
+  "field": "syn",
+  "category": "other",
+  "issue": "\"hunger\" is not a true synonym of malnutrition (a person can be malnourished without being hungry). Also in nutrient: \"vitamin; mineral\" are types of nutrient, not synonyms. Consider trimming these lists.",
+  "source": "batch-11"
+ },
+ {
+  "family": "depend",
+  "word": "dependent",
+  "pos": "adjective",
+  "field": "syn",
+  "category": "other",
+  "issue": "\"needy\" means poor, or wanting too much attention; it is not a safe synonym for \"dependent\". I would drop it and keep \"reliant\".",
+  "source": "batch-11"
+ },
+ {
+  "family": "complicate",
+  "word": "complicate",
+  "pos": "verb",
+  "field": "say",
+  "category": "pronunciation",
+  "issue": "Respelling style is inconsistent across this sheet for the same vowel /ɑː/: \"KOM-pluh-kayt\", \"POS-uh-bul\", \"rih-SPON-suh-bul\" use O, while \"sy-KAH-luh-jee\", \"dy-ug-NAHS-tik\", \"kah-nek-TIV-uh-tee\" use AH. Neither is wrong, but one convention should be chosen for the whole database (affects the complicate, possible and responsible families here).",
+  "source": "batch-11"
+ },
+ {
+  "family": "comfort",
+  "word": "comfort",
+  "pos": "noun",
+  "field": "member",
+  "category": "pos",
+  "issue": "The noun entry also carries the verb (its grammar and formation notes mention it, and its forms listed verb inflections). The verb \"comfort\" (comforts, comforted, comforting; bn: সান্ত্বনা দেওয়া) has no member of its own. I would add a separate verb member rather than keep verb forms on the noun.",
+  "source": "batch-12"
+ },
+ {
+  "family": "apply",
+  "field": "usage.target",
+  "category": "pos",
+  "issue": "The target \"applied\" is the past tense of the verb in \"I applied to three universities\", but the family also has an adjective member \"applied\" (applied science) with an unrelated sense. If the app links the target to a member by spelling, it will open the wrong entry; it should point to apply (verb).",
+  "source": "batch-12"
+ },
+ {
+  "family": "apply",
+  "word": "apply",
+  "pos": "verb",
+  "field": "memory",
+  "category": "other",
+  "issue": "The memory line names a real company (\"I applied TO Google FOR a job\"). If the no-real-organizations rule covers memory notes, replace it with a generic one, for example \"I applied TO a bank FOR a job.\"",
+  "source": "batch-12"
+ },
+ {
+  "family": "expect",
+  "word": "expectation",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "grammar",
+  "issue": "The warned-against phrase \"fulfill the expectations up\" is not a mistake learners actually make and reads like a garbled blend with \"live up to\"; it may also make learners think \"fulfil expectations\" is wrong, which it is not. I would replace it with a real error such as \"live up the expectations\" (missing \"to\").",
+  "source": "batch-12"
+ },
+ {
+  "family": "adapt",
+  "word": "adapter",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "definition",
+  "issue": "The note says an adapter \"only makes two things fit\" and is different from a charger, but the entry's own collocation \"power adapter\" and its writing example (adapters thrown away with phone chargers) use the word for the power-supply unit. The definition and note should allow for that sense or the example should change.",
+  "source": "batch-12"
+ },
+ {
+  "family": "consequence",
+  "word": "consequently",
+  "pos": "adverb",
+  "field": "col",
+  "category": "collocation",
+  "issue": "\"consequently lead to\" and \"consequently suffer\" are not established partnerships (the first is close to redundant), and \"consequently, ...\" is a punctuation pattern rather than a collocation. Only \"and consequently\" is a natural fixed pairing; I would cut the list down or replace the weak items with patterns such as \"and was consequently\".",
+  "source": "batch-12"
+ },
+ {
+  "family": "categorize",
+  "word": "category",
+  "pos": "noun",
+  "field": "member",
+  "category": "derivation",
+  "issue": "\"category\" is labelled role=derived, but it is the source word: categorize is formed from category + -ize, as the entry's own formation notes say. The role label (or the choice of base for the family) is the wrong way round.",
+  "source": "batch-12"
+ },
+ {
+  "family": "integrate",
+  "field": "lookalike:disintegrate",
+  "category": "derivation",
+  "issue": "\"disintegrate\" is listed as a lookalike, but it is a direct derivative of the base (dis- + integrate), not merely a similar-looking word. The note itself is accurate; consider moving it to related words or making it a member.",
+  "source": "batch-12"
+ },
+ {
+  "family": "select",
+  "word": "selectively",
+  "pos": "adverb",
+  "field": "member",
+  "category": "other",
+  "issue": "The level is empty (shown as \"-\") while every other member has a CEFR level. An editor should assign one (C1 would match selective); not patched because levels are out of scope.",
+  "source": "batch-13"
+ },
+ {
+  "family": "imagine",
+  "word": "imagine",
+  "pos": "verb",
+  "field": "grammar",
+  "category": "grammar",
+  "issue": "\"Not normally used in the -ing tenses\" is true only for the sense \"suppose / think probably true\". In the main sense (form a picture) the progressive is normal: \"I was imagining a much bigger house\", \"You're imagining things\". I would narrow the note to the \"suppose\" sense or delete it.",
+  "source": "batch-13"
+ },
+ {
+  "family": "suggest",
+  "word": "suggestion",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "collocation",
+  "issue": "The note calls \"give a suggestion\" an error. It is less common than \"make / offer a suggestion\" but is used by native speakers (\"Can you give me some suggestions?\"). I would keep only \"tell a suggestion\" as the error.",
+  "source": "batch-13"
+ },
+ {
+  "family": "impress",
+  "word": "impression",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "collocation",
+  "issue": "The note rejects \"give a good impression to someone\", yet \"give a good / bad impression\" is a standard collocation and the entry's own collocation list has \"give the impression that\". I would keep only the preposition point (make an impression ON someone) and the \"do an impression\" warning.",
+  "source": "batch-13"
+ },
+ {
+  "family": "understand",
+  "field": "usage.improved",
+  "category": "grammar",
+  "issue": "\"Her anger was understandable after waiting for two hours\" has a dangling modifier (the anger did not wait). As a model sentence for high-band writing I would use \"Her anger was understandable after she had waited for two hours\" (and adjust usage.basic to match).",
+  "source": "batch-13"
+ },
+ {
+  "family": "attend",
+  "word": "inattentive",
+  "pos": "adjective",
+  "field": "ex.professional",
+  "category": "example",
+  "issue": "\"Inattentive drivers cause a large share of workplace vehicle accidents\" reads as an unsourced statistic. Consider \"Inattentive drivers cause many workplace vehicle accidents\".",
+  "source": "batch-13"
+ },
+ {
+  "family": "realize",
+  "word": "real",
+  "pos": "adjective",
+  "field": "member",
+  "category": "derivation",
+  "issue": "Real is labelled role \"derived\" under the base realize, but it is the root that realize is built on (its own formation and memory notes say so). The membership is correct; only the role label is misleading. Consider a root/source role or making real the base.",
+  "source": "batch-13"
+ },
+ {
+  "family": "sufficient",
+  "word": "suffice",
+  "pos": "verb",
+  "field": "member",
+  "category": "derivation",
+  "issue": "Suffice is labelled role \"derived\" under sufficient, although its formation note correctly says sufficient was formed from this verb. Membership is correct; only the role label contradicts the note.",
+  "source": "batch-13"
+ },
+ {
+  "family": "dominate",
+  "field": "lookalike:domestic",
+  "category": "etymology",
+  "issue": "The note says domestic comes from 'a different Latin word (domus, house)', which suggests the two are unrelated. In fact dominus (master) is itself built on domus (master of the house). I would reword to say that domestic comes from domus (house), a related word, but that the meanings are now far apart.",
+  "source": "batch-14"
+ },
+ {
+  "family": "commit",
+  "word": "commit",
+  "pos": "verb",
+  "field": "mistakes",
+  "category": "grammar",
+  "issue": "The note calls 'We commit to reduce waste' wrong. 'Commit to doing' is the safer pattern, but 'commit (yourself) to do something' is recorded in learner dictionaries, especially in British English. I would soften 'not' to 'is safer than'.",
+  "source": "batch-14"
+ },
+ {
+  "family": "retire",
+  "word": "retired",
+  "pos": "adjective",
+  "field": "syn",
+  "category": "other",
+  "issue": "The only synonym given is 'pensioned', which is rare and unnatural as a standalone adjective (the usual phrase is 'pensioned off', with a different tone). I would replace it with a plain phrase such as 'no longer working' or leave the list empty.",
+  "source": "batch-14"
+ },
+ {
+  "family": "administer",
+  "word": "administer",
+  "pos": "verb",
+  "field": "grammar",
+  "category": "other",
+  "issue": "The model sentence names a real organization ('The exam is administered by the British Council'). If the house rule is no real organizations in example text, change it to something like 'The exam is administered by an independent board'.",
+  "source": "batch-14"
+ },
+ {
+  "family": "advertise",
+  "word": "advertise",
+  "pos": "verb",
+  "field": "ex.speaking",
+  "category": "example",
+  "issue": "The example names a real company ('advertise on Facebook'). If real organizations are not allowed in examples, change it to 'advertise on social media'.",
+  "source": "batch-14"
+ },
+ {
+  "family": "nation",
+  "word": "nationality",
+  "pos": "noun",
+  "field": "ex.speaking",
+  "category": "example",
+  "issue": "\"My classmates come from many different nationalities\" is a weak collocation (people come from countries; they are OF a nationality). Suggest: \"My classmates are of many different nationalities, so I learn a lot about other cultures.\"",
+  "source": "batch-15"
+ },
+ {
+  "family": "violent",
+  "word": "nonviolent",
+  "pos": "adjective",
+  "field": "ex.speaking",
+  "category": "example",
+  "issue": "The example names a real person (\"leaders like Gandhi\"), and the memory note does too. If the house style forbids named real people in examples, use: \"I admire leaders who chose nonviolent protest to change society.\"",
+  "source": "batch-15"
+ },
+ {
+  "family": "legal",
+  "word": "legalize",
+  "pos": "verb",
+  "field": "mistakes",
+  "category": "definition",
+  "issue": "The note says a document is never \"legalized\", only \"certified\" or \"approved\". In official English, documents ARE legalized (legalization/attestation by a ministry or embassy for use abroad), which is very relevant to learners applying overseas. Suggest rewording: a person cannot legalize a document themselves; they have it legalized (or attested) by the authorities.",
+  "source": "batch-15"
+ },
+ {
+  "family": "waste",
+  "word": "waste",
+  "pos": "verb",
+  "field": "ex.writing",
+  "category": "example",
+  "issue": "\"Rich countries waste almost a third of the food they produce\" states an unverified statistic as fact. Safer: \"Rich countries waste a large share of the food they produce.\"",
+  "source": "batch-15"
+ },
+ {
+  "family": "waste",
+  "field": "lookalike:vast",
+  "category": "etymology",
+  "issue": "\"Vast\" is listed as a mere lookalike, but it comes from the same Latin vastus that the family gives as its root. Other notes in the sheet say so in such cases (esteem, extinguish, author); consider adding \"It comes from the same Latin word, but today it means very large.\"",
+  "source": "batch-15"
+ },
+ {
+  "family": "justice",
+  "word": "just",
+  "pos": "adjective",
+  "field": "member",
+  "category": "derivation",
+  "issue": "\"just\" is labelled role=derived, but morphologically it is the base of the family (justice = just + -ice, as the entry's own formation note says). It is a genuine member; only the role label is questionable.",
+  "source": "batch-15"
+ },
+ {
+  "family": "infect",
+  "word": "disinfectant",
+  "pos": "noun",
+  "field": "def",
+  "category": "definition",
+  "issue": "Minor internal inconsistency: the definition says it kills germs on \"surfaces, tools or skin\", while the mistakes note says disinfectant is for things and surfaces and the skin product is \"antiseptic\" (which is also listed as a synonym). Consider dropping \"or skin\" from the definition or softening the note.",
+  "source": "batch-15"
+ },
+ {
+  "family": "surgery",
+  "field": "usage.avoid",
+  "category": "grammar",
+  "issue": "The note tells learners not to say \"a surgery\" for one treatment, but countable \"a surgery / surgeries\" is standard in American English (the entry itself lists the plural \"surgeries\" and uses American spelling). I would soften it to: British English prefers \"an operation\"; American English also says \"a surgery\".",
+  "source": "batch-16"
+ },
+ {
+  "family": "therapy",
+  "word": "therapy",
+  "pos": "noun",
+  "field": "memory",
+  "category": "pronunciation",
+  "issue": "The note says the th is the sound of \"think\" and then links THERapy to THERE, but \"there\" has the other th sound (as in \"this\"). The mnemonic can teach the wrong sound; I would replace THERE with a word that has the \"think\" sound or drop the sound claim from the mnemonic.",
+  "source": "batch-16"
+ },
+ {
+  "family": "emotion",
+  "word": "unemotional",
+  "pos": "adjective",
+  "field": "mistakes",
+  "category": "other",
+  "issue": "\"Non-emotional\" is called wrong, but it is a real (if less common) English word. I would keep only \"inemotional\" as the wrong form and say that \"unemotional\" is the usual choice.",
+  "source": "batch-16"
+ },
+ {
+  "family": "biology",
+  "word": "biological",
+  "pos": "adjective",
+  "field": "syn",
+  "category": "other",
+  "issue": "\"organic\" is listed as a synonym, but usage.avoid and this member's own mistakes note warn learners not to mix up biological and organic. Consider removing \"organic\" from the synonyms to stay consistent.",
+  "source": "batch-16"
+ },
+ {
+  "family": "react",
+  "word": "reactive",
+  "pos": "adjective",
+  "field": "syn",
+  "category": "other",
+  "issue": "\"responsive\" is listed as a synonym, but the mistakes note for the same member says reactive does NOT mean responsive in a good way. Consider removing \"responsive\" from the synonyms.",
+  "source": "batch-16"
+ },
+ {
+  "family": "detect",
+  "word": "detect",
+  "pos": "verb",
+  "field": "grammar",
+  "category": "grammar",
+  "issue": "\"Not normally used in continuous tenses\" is doubtful: detect is an action verb and sentences such as \"The sensors are detecting movement\" are normal. I would delete that sentence.",
+  "source": "batch-16"
+ },
+ {
+  "family": "explore",
+  "word": "exploration",
+  "pos": "noun",
+  "field": "ipa",
+  "category": "pronunciation",
+  "issue": "Not an error, only notation: this entry (and evolution, evolutionary in the evolve family) writes the DRESS vowel as \"e\" (/ˌekspləˈreɪʃən/), while the rest of the sheet writes \"ɛ\" (/dɪˈtɛkt/, /ˈmɛʒər/). Normalize to one symbol across the database if consistency matters.",
+  "source": "batch-16"
+ },
+ {
+  "family": "electric",
+  "field": "usage.target",
+  "category": "other",
+  "issue": "The target is written with a capital letter (\"Electric\") while every other family in the sheet gives the target in lower case (\"robots\", \"measures\"). Check whether the app matches the target case-sensitively; if not, use \"electric\".",
+  "source": "batch-16"
+ },
+ {
+  "family": "necessary",
+  "word": "necessity",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "grammar",
+  "issue": "The note presents \"the necessity to save water\" as an error. \"Necessity (for someone) to do something\" is an accepted pattern (\"There is no necessity to hurry\"), so the rule is too strict. I would reword it to say that \"the necessity of + -ing\" is the most common pattern rather than call the infinitive wrong.",
+  "source": "batch-17"
+ },
+ {
+  "family": "wide",
+  "word": "width",
+  "pos": "noun",
+  "field": "ant",
+  "category": "other",
+  "issue": "\"length; height\" are other dimensions, not opposites of width. The same applies to \"height\" in the ant list of depth (family deep). I would remove them (width has no real antonym; depth can keep \"shallowness\").",
+  "source": "batch-17"
+ },
+ {
+  "family": "adjust",
+  "field": "root.form",
+  "category": "etymology",
+  "issue": "This family has no root line at all, unlike the other 27 families on the sheet. If one is wanted: ajuster / ajoster (Old French), \"to bring near, to make fit\", from Latin ad- + juxta (near); the spelling was later influenced by \"just\".",
+  "source": "batch-17"
+ },
+ {
+  "family": "admire",
+  "word": "admirer",
+  "pos": "noun",
+  "field": "ex.speaking",
+  "category": "example",
+  "issue": "The example and the mistakes note name a real person (Rabindranath Tagore). If the no-real-people rule applies to existing examples, replace with a generic phrase such as \"a great admirer of classical Bengali poetry\".",
+  "source": "batch-17"
+ },
+ {
+  "family": "attribute",
+  "word": "attribution",
+  "pos": "noun",
+  "field": "ex.speaking",
+  "category": "example",
+  "issue": "The example names a real person (Einstein), and so does the grammar note of the verb attribute (\"The quote is attributed to Einstein\"). If the no-real-people rule applies to existing text, replace with a generic wording such as \"a famous scientist\".",
+  "source": "batch-17"
+ },
+ {
+  "family": "approximate",
+  "word": "approximately",
+  "pos": "adverb",
+  "field": "ex.writing",
+  "category": "example",
+  "issue": "\"Approximately one third of the food produced in the world is wasted every year\" states a real-world statistic that cannot be verified here. Consider a neutral sentence without a factual claim, for example about the figures in a chart.",
+  "source": "batch-17"
+ },
+ {
+  "family": "likely",
+  "word": "likely",
+  "pos": "adjective",
+  "field": "syn",
+  "category": "other",
+  "issue": "\"possible\" is listed as a synonym, but the family's own related note says possible is weaker than likely. Minor inconsistency; I would drop \"possible\" from the list.",
+  "source": "batch-17"
+ },
+ {
+  "family": "wide",
+  "field": "lookalike:wild",
+  "category": "spelling",
+  "issue": "\"One letter different from wide\" is loose: wild is not wide with one letter replaced (w-i-d-e vs w-i-l-d; two positions differ). I would say \"It looks similar to wide\" instead.",
+  "source": "batch-17"
+ },
+ {
+  "family": "compile",
+  "field": "root.meaning",
+  "category": "etymology",
+  "issue": "\"To gather together in a pile\" is a simplification that leans on the English word \"pile\". Classical Latin compilare meant \"to plunder\"; the sense \"heap together\" is only a probable original meaning. Consider \"to heap together; later, to collect from other writers\" and keep comPILE only as a memory trick.",
+  "source": "batch-18"
+ },
+ {
+  "family": "compile",
+  "word": "compile",
+  "pos": "verb",
+  "field": "ex.writing",
+  "category": "example",
+  "issue": "The example names a real organization (the United Nations). If the no-real-organizations rule applies to stored examples, replace with e.g. \"According to statistics compiled by the health ministry, ...\".",
+  "source": "batch-18"
+ },
+ {
+  "family": "compose",
+  "word": "composer",
+  "pos": "noun",
+  "field": "ex.speaking",
+  "category": "example",
+  "issue": "The example names a real person (Rabindranath Tagore). Accurate and culturally apt, but it breaks the no-real-people rule if that rule applies to stored examples; editor to decide.",
+  "source": "batch-18"
+ },
+ {
+  "family": "coherent",
+  "field": "lookalike:inherent",
+  "category": "etymology",
+  "issue": "Inherent is not only a rhyme: it comes from the same Latin haerere (to stick) as coherent. The note is not false but could say so, as the memory note already links adherent/adhesive.",
+  "source": "batch-18"
+ },
+ {
+  "family": "confirm",
+  "word": "unconfirmed",
+  "pos": "adjective",
+  "field": "bn",
+  "category": "translation",
+  "issue": "\"অনিশ্চিত\" means \"uncertain\" in general. The usual Bengali term for unconfirmed news/reports is \"অসমর্থিত\"; suggest \"অসমর্থিত, এখনো যাচাই হয়নি এমন\".",
+  "source": "batch-18"
+ },
+ {
+  "family": "convert",
+  "word": "converter",
+  "pos": "noun",
+  "field": "ex.everyday",
+  "category": "example",
+  "issue": "For different plug shapes the device is an adapter; a converter changes voltage or format. Suggest \"I need a converter to use my hairdryer in a country with a different voltage.\"",
+  "source": "batch-18"
+ },
+ {
+  "family": "correlate",
+  "field": "root.form",
+  "category": "etymology",
+  "issue": "Form is given as \"cor- + relate\" with origin Latin, but \"relate\" is the English word. Latin form would be cor- + relatio / relatus (medieval Latin correlatio). Low priority.",
+  "source": "batch-18"
+ },
+ {
+  "family": "impose",
+  "field": "root.form",
+  "category": "etymology",
+  "issue": "Impose is explained as Latin in- + ponere, while compose in the same data is explained (more accurately) as com- + Old French poser. English -pose verbs come through French poser; imposition is the form that goes back to ponere/positum. Consider harmonizing the two families.",
+  "source": "batch-18"
+ },
+ {
+  "family": "focus",
+  "word": "focus",
+  "pos": "noun",
+  "field": "member",
+  "category": "derivation",
+  "issue": "The noun is labelled \"derived\" and the verb \"base\", but the formation notes say (correctly) that the noun came first and the verb was made from it. Role labels are inconsistent with the notes; not patchable here.",
+  "source": "batch-18"
+ },
+ {
+  "family": "quote",
+  "field": "usage.basic",
+  "category": "example",
+  "issue": "usage.basic and usage.improved name a real person (Nelson Mandela); quote (noun) mistakes names Gandhi and quotation mistakes names Einstein. If the no-real-people rule applies to existing text, replace them with a neutral phrase such as \"a famous poet\".",
+  "source": "batch-19"
+ },
+ {
+  "family": "revise",
+  "field": "root.form",
+  "category": "etymology",
+  "issue": "\"re- + vis\" is given as Latin, but vis is only a stem, not a Latin word. More accurate: \"re- + visere\" (to look at, from videre, to see). The verb's formation note repeats \"vis (see)\" and would need the same change.",
+  "source": "batch-19"
+ },
+ {
+  "family": "substitute",
+  "word": "substitute",
+  "pos": "verb",
+  "field": "col",
+  "category": "collocation",
+  "issue": "\"be substituted by\" reverses the order the whole entry teaches (substitute NEW for OLD) and is criticized in careful usage outside sport; consider replacing it with \"be substituted for\". \"easily substitute\" is also a weak collocation.",
+  "source": "batch-19"
+ },
+ {
+  "family": "obvious",
+  "word": "obviously",
+  "pos": "adverb",
+  "field": "bn",
+  "category": "translation",
+  "issue": "The second gloss নিঃসন্দেহে means \"undoubtedly\", which is stronger than \"obviously\". Consider স্পষ্টতই, স্বভাবতই.",
+  "source": "batch-19"
+ },
+ {
+  "family": "retain",
+  "word": "retain",
+  "pos": "verb",
+  "field": "mistakes",
+  "category": "collocation",
+  "issue": "The model phrase \"He retained his calm\" is unusual; the natural collocation is \"He retained his composure\". Consider changing the example.",
+  "source": "batch-19"
+ },
+ {
+  "family": "trigger",
+  "word": "trigger",
+  "pos": "noun",
+  "field": "member",
+  "category": "derivation",
+  "issue": "The noun is marked \"derived\" and the verb \"base\", but both formation notes correctly say the verb comes from the noun. The same is true of monitor (noun first, verb later). Consider whether the role labels should follow the history or stay as they are.",
+  "source": "batch-19"
+ },
+ {
+  "family": "attach",
+  "field": "root.origin",
+  "category": "etymology",
+  "issue": "Root is given as \"a- + tache (Old French): to fasten with a nail or pin\". Modern dictionaries usually derive attach from Old French atachier, an alteration of estachier (to fasten, fix), from estache (a stake). The \"tache = nail\" account is an older, disputed explanation. I would reword the root to \"atachier (Old French): to fasten, to fix\" and drop the nail/pin gloss, but did not patch because sources differ.",
+  "source": "batch-20"
+ },
+ {
+  "family": "sure",
+  "word": "assure",
+  "pos": "verb",
+  "field": "formation",
+  "category": "etymology",
+  "issue": "Formation says \"Latin ad- ... + sure\", which joins a Latin prefix to the English word. Historically it is Old French assurer, from Latin ad- (to) + securus (safe). Acceptable as a simplification; consider rewording for accuracy.",
+  "source": "batch-20"
+ },
+ {
+  "family": "sure",
+  "field": "lookalike:sore",
+  "category": "pronunciation",
+  "issue": "The note says sore has a \"similar sound for some speakers\". The true sound-alike of sure (for speakers who say SHOR) is \"shore\"; sore begins with s, not sh. Consider replacing the lookalike with \"shore\" or rewording the note as an s / sh confusion.",
+  "source": "batch-20"
+ },
+ {
+  "family": "ambiguous",
+  "word": "ambiguity",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "spelling",
+  "issue": "The note lists \"ambiguousness\" next to the non-word \"ambiguousity\" as a spelling error. \"Ambiguousness\" is a real, though rare, dictionary word. I would say: not \"ambiguousity\"; \"ambiguousness\" exists but is rare, so use \"ambiguity\".",
+  "source": "batch-20"
+ },
+ {
+  "family": "accumulate",
+  "field": "usage.improved",
+  "category": "grammar",
+  "issue": "\"Plastic waste has accumulated in the oceans for many years\" is acceptable, but with \"for many years\" the continuous form \"has been accumulating\" is more natural (usage.target would then become \"accumulating\"). Left unchanged because the simple form is not wrong.",
+  "source": "batch-20"
+ },
+ {
+  "family": "collapse",
+  "word": "collapsible",
+  "pos": "adjective",
+  "field": "member",
+  "category": "other",
+  "issue": "The level value is missing (\"-\"). The same gap occurs for comply / non-compliance. An editor should assign levels (probably C1 for both).",
+  "source": "batch-20"
+ },
+ {
+  "family": "compatible",
+  "field": "usage.target",
+  "category": "other",
+  "issue": "Level inconsistency, not patched because levels are editorial: the family is marked B2 while its base word \"compatible\" is marked C1. The same mismatch (family B2, base C1) occurs in the families cite, coincide and compel.",
+  "source": "batch-20"
+ },
+ {
+  "family": "avoid",
+  "word": "avoidable",
+  "pos": "adjective",
+  "field": "member",
+  "category": "other",
+  "issue": "The level value is missing (shown as \"-\"). Every other member in the family has a CEFR level; I would assign one (B2 would match unavoidable) but level values are outside the scope of a patch.",
+  "source": "batch-21"
+ },
+ {
+  "family": "add",
+  "word": "additionally",
+  "pos": "adverb",
+  "field": "col",
+  "category": "collocation",
+  "issue": "The list \"Additionally, + sentence; and, additionally,; additionally require\" contains sentence patterns rather than real collocations, and one item ends in a comma right before the list separator. I would move the patterns into the grammar note and either leave the list empty or keep only genuine partnerships, but I am not confident enough of frequent collocations for this linking adverb to write a replacement list.",
+  "source": "batch-21"
+ },
+ {
+  "family": "convince",
+  "word": "convinced",
+  "pos": "adjective",
+  "field": "mistakes",
+  "category": "grammar",
+  "issue": "The note says \"convinced about\" is not correct. \"Convinced of\" and \"convinced that\" are the standard patterns, but \"not convinced about something\" is common in informal British English, so calling it a mistake is too strong. I would soften it to \"prefer convinced of or convinced that\".",
+  "source": "batch-21"
+ },
+ {
+  "family": "constant",
+  "word": "constant",
+  "pos": "adjective",
+  "field": "grammar",
+  "category": "grammar",
+  "issue": "The grammar note places meaning 1 (all the time) only before a noun, while the mistakes note of the same member gives \"The noise is constant\" as the correct form. Not strictly wrong, but the two notes read as inconsistent; I would add \"usually\" before \"before a noun\".",
+  "source": "batch-21"
+ },
+ {
+  "family": "avoid",
+  "word": "avoidance",
+  "pos": "noun",
+  "field": "syn",
+  "category": "other",
+  "issue": "\"evasion\" is listed as a synonym while the mistakes note of the same member stresses that tax avoidance is not the same as tax evasion. Acceptable as a general synonym, but a learner may find it contradictory; consider replacing it with \"shunning\" or removing it.",
+  "source": "batch-21"
+ },
+ {
+  "family": "lose",
+  "word": "loser",
+  "pos": "noun",
+  "field": "syn",
+  "category": "other",
+  "issue": "The only synonym given is \"runner-up\", which means the person who finishes second and is usually a positive word; it is not a true synonym of loser. I would remove it or replace it with a neutral phrase such as \"the defeated side\".",
+  "source": "batch-22"
+ },
+ {
+  "family": "judge",
+  "word": "judge",
+  "pos": "noun",
+  "field": "syn",
+  "category": "other",
+  "issue": "The synonym list includes \"referee\", but the mistakes note of the same member tells learners not to use judge for sports and to say referee instead. The two fields contradict each other; I would drop \"referee\" from syn. The mistakes note is also slightly too broad (\"Do not use judge for sports matches\"), since boxing, gymnastics and diving do have judges; \"football or cricket matches\" would be safer.",
+  "source": "batch-22"
+ },
+ {
+  "family": "obey",
+  "word": "disobedience",
+  "pos": "noun",
+  "field": "ex.speaking",
+  "category": "example",
+  "issue": "The example names a real person (\"...Gandhi used civil disobedience...\"). The fact is accurate, but if the house rule is no named real people in examples, replace it with something like: \"I learned at school that civil disobedience was used to protest peacefully against unfair laws.\"",
+  "source": "batch-22"
+ },
+ {
+  "family": "marry",
+  "word": "marry",
+  "pos": "verb",
+  "field": "say",
+  "category": "pronunciation",
+  "issue": "IPA and respelling do not match exactly across this family: ipa uses /æ/ (/ˈmæri/, /ˈmærɪdʒ/, /ˈmærid/, /ˌʌnˈmærid/, /ˈmærɪtəl/) but say uses the merged American vowel (MAIR-ee, MAIR-ij, MAIR-eed, un-MAIR-eed, MAIR-ih-tul). Both are real pronunciations, so I did not patch; decide whether to keep the merged respelling or change say to MARR-ee, MARR-ij, etc. The same applies to preparatory in the prepare family (/prɪˈpærətɔːri/ vs prih-PAIR-uh-tor-ee).",
+  "source": "batch-22"
+ },
+ {
+  "family": "forget",
+  "field": "usage.avoid",
+  "category": "grammar",
+  "issue": "The note (and the verb's mistakes note) says \"I forgot my keys at home\" is wrong. This is the traditional textbook rule and \"left\" is the safer choice, but forget + place is widely used by native speakers, especially in American English. Consider softening \"is wrong\" to \"is best avoided in careful English\".",
+  "source": "batch-22"
+ },
+ {
+  "family": "complain",
+  "word": "complaint",
+  "pos": "noun",
+  "field": "formation",
+  "category": "etymology",
+  "issue": "\"complain (verb) + -t → complaint\" describes the spelling only; -t is not an English suffix. The noun was borrowed separately from Old French complainte. Harmless as a learner note, but a short etymological remark could be added, as was done for injury and judicial.",
+  "source": "batch-22"
+ },
+ {
+  "family": "trust",
+  "field": "lookalike:trustee",
+  "category": "derivation",
+  "issue": "Trustee is a genuine derivative of trust (trust + -ee), not a lookalike. The note itself is accurate, but it is filed in the wrong list; I would move it to the related words (or add it as a low-frequency member) rather than present it as a confusable unrelated word.",
+  "source": "batch-23"
+ },
+ {
+  "family": "remove",
+  "field": "lookalike:remote",
+  "category": "etymology",
+  "issue": "The note says remote has \"no connection in meaning\" with remove, but remote comes from Latin remotus, the past participle of the same verb removere (literally \"moved far away\"). I would reword to something like: \"Far away from other places (a remote village). It comes from the same Latin verb, but today it is a separate word.\"",
+  "source": "batch-23"
+ },
+ {
+  "family": "supply",
+  "word": "supply",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "collocation",
+  "issue": "The note says the order \"demand and supply\" is wrong. \"Supply and demand\" is the usual idiom, but \"demand and supply\" is also standard in economics textbooks (especially British and South Asian ones), so calling it a mistake is too strong. Suggest: \"The usual order is 'supply and demand'.\" The second half of the note (in short supply) is fine.",
+  "source": "batch-23"
+ },
+ {
+  "family": "use",
+  "word": "reuse",
+  "pos": "verb",
+  "field": "syn",
+  "category": "other",
+  "issue": "The synonym list gives \"recycle\", but the same entry's mistakes note (correctly) teaches that reuse and recycle are different things. Consider dropping \"recycle\" from the synonyms so the entry does not contradict itself.",
+  "source": "batch-23"
+ },
+ {
+  "family": "translate",
+  "word": "translator",
+  "pos": "noun",
+  "field": "syn",
+  "category": "other",
+  "issue": "The synonym list gives \"interpreter\" (and the verb translate lists \"interpret\"), while the family's usage.avoid note, the related note and this entry's mistakes note all teach that an interpreter (spoken) is not a translator (written). Consider removing \"interpreter\" / \"interpret\" from the synonym lists for consistency.",
+  "source": "batch-23"
+ },
+ {
+  "family": "reward",
+  "word": "reward",
+  "pos": "verb",
+  "field": "say",
+  "category": "pronunciation",
+  "issue": "Database-wide respelling of /wɔːr/ is inconsistent: warm is WAWRM, but war is WOR, warn is WORN and warning is WOR-ning. WORN is harmless (worn is a true homophone of warn), but one convention should be chosen; I patched only the reward family, where WORD / WOR-ding collide with the real words \"word\" and \"wording\".",
+  "source": "batch-23"
+ },
+ {
+  "family": "fame",
+  "word": "famously",
+  "pos": "adverb",
+  "field": "ex.writing",
+  "category": "example",
+  "issue": "The example names a real person and attributes a quotation to him (\"Einstein famously said that imagination is more important than knowledge\"). If the house rule against named real people applies to stored examples, replace it with a neutral sentence such as \"The city is famously difficult to cross during rush hour.\"",
+  "source": "batch-24"
+ },
+ {
+  "family": "easy",
+  "word": "easy",
+  "pos": "adjective",
+  "field": "formation",
+  "category": "etymology",
+  "issue": "\"ease (noun) + -y → easy\" is a simplified analysis: easy came from Old French aisié (the past participle of aisier, to put at ease), not from English ease plus the suffix -y. Also, ease (noun) is marked role=derived while its own formation calls it the root of easy. Harmless as a memory aid, but consider rewording to \"From Old French aisié (comfortable), related to ease\" and reviewing the -y affix tag.",
+  "source": "batch-24"
+ },
+ {
+  "family": "common",
+  "word": "uncommon",
+  "pos": "adjective",
+  "field": "bn",
+  "category": "translation",
+  "issue": "The second gloss অস্বাভাবিক means abnormal/unnatural and carries a negative sense that uncommon does not have. I would replace it with অপ্রচলিত or simply drop it (বিরল; সচরাচর দেখা যায় না এমন are accurate).",
+  "source": "batch-24"
+ },
+ {
+  "family": "ideal",
+  "word": "ideal",
+  "pos": "adjective",
+  "field": "member",
+  "category": "pos",
+  "issue": "Ideal (noun: a perfect standard, plural ideals) and local (noun: a local, the locals) are only mentioned inside the adjective entries' grammar notes, and their plural forms were stored on the adjectives. If the empty-list patches for forms cannot be applied, simply delete the forms field for both adjectives; consider whether the noun senses deserve their own members.",
+  "source": "batch-24"
+ },
+ {
+  "family": "mature",
+  "word": "mature",
+  "pos": "adjective",
+  "field": "forms",
+  "category": "inflection",
+  "issue": "The adjective lists \"matures; matured; maturing\", which are verb inflections. The adjective has no inflected forms in normal use (comparative is \"more mature\", as the grammar note says). Either empty the forms list or add a separate verb member for mature and move these forms there.",
+  "source": "batch-25"
+ },
+ {
+  "family": "moral",
+  "word": "moral",
+  "pos": "adjective",
+  "field": "forms",
+  "category": "inflection",
+  "issue": "The adjective lists \"morals\", which is the plural of the noun moral, not a form of the adjective. Empty the forms list, or add a noun member (the moral of a story; morals) and move the plural there.",
+  "source": "batch-25"
+ },
+ {
+  "family": "popular",
+  "word": "popularity",
+  "pos": "noun",
+  "field": "syn",
+  "category": "other",
+  "issue": "\"fame\" is listed as a synonym, but the family's own usage.avoid and related notes teach that famous (known by many) is not the same as popular (liked by many). I would drop \"fame\" and keep \"appeal; approval\".",
+  "source": "batch-25"
+ },
+ {
+  "family": "origin",
+  "field": "usage.avoid",
+  "category": "other",
+  "issue": "The note names a real company (\"a genuine Samsung phone\", \"an original Samsung phone\"). If the no-real-organizations rule applies to existing text, reword to a generic product, for example \"a genuine leather bag\" as the original (adjective) mistakes note already does.",
+  "source": "batch-25"
+ },
+ {
+  "family": "sense",
+  "word": "nonsense",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "grammar",
+  "issue": "The note says never to say \"a nonsense\", but the collocation list of the same member includes \"make a nonsense of\" (standard British English), and British English also says \"It is a nonsense to ...\". Either soften the note (for example: normally no \"a\", except in the British phrase \"make a nonsense of\") or remove that collocation.",
+  "source": "batch-25"
+ },
+ {
+  "family": "superior",
+  "word": "superior",
+  "pos": "adjective",
+  "field": "affixes",
+  "category": "derivation",
+  "issue": "All three members list the affix \"super-\", but superior is not an English prefix formation: it is the Latin comparative of superus, as the formation note correctly says. Consider removing \"super-\" from the affixes of superior (adjective and noun) and superiority (keeping \"-ity\").",
+  "source": "batch-25"
+ },
+ {
+  "family": "vulnerable",
+  "word": "vulnerable",
+  "pos": "adjective",
+  "field": "bn",
+  "category": "translation",
+  "issue": "\"ঝুঁকিপূর্ণ\" most often means risky or hazardous (something that creates risk), so a learner may read vulnerable as \"risky\". It is used for at-risk groups in NGO Bengali, so I did not patch, but I would change the gloss to \"অরক্ষিত, ঝুঁকির মুখে থাকা; সহজে ক্ষতিগ্রস্ত হতে পারে এমন\".",
+  "source": "batch-26"
+ },
+ {
+  "family": "unique",
+  "word": "unique",
+  "pos": "adjective",
+  "field": "affixes",
+  "category": "etymology",
+  "issue": "\"uni-\" is listed as an affix for unique, uniquely and uniqueness, but unique is not formed with the prefix uni-; it comes whole from Latin unicus (unus + -icus). I would drop uni- from the affixes of all three members (leaving -ly and -ness) and keep the \"UNI means one\" idea only as a memory hint.",
+  "source": "batch-26"
+ },
+ {
+  "family": "long",
+  "word": "prolong",
+  "pos": "verb",
+  "field": "member",
+  "category": "derivation",
+  "issue": "Prolong was borrowed from Latin prolongare (through French), not formed from the English adjective long; the two are cognates. The formation note already says this honestly and the word is transparent to learners, so I would keep it, but it is a looser member (like highlight in the high family) and could be labelled as such.",
+  "source": "batch-26"
+ },
+ {
+  "family": "probable",
+  "word": "probably",
+  "pos": "adverb",
+  "field": "ant",
+  "category": "other",
+  "issue": "\"improbably\" is not a working opposite of probably: it means \"in a way that is hard to believe\", not \"probably not\". I would replace it with \"unlikely\" or leave the antonym list empty.",
+  "source": "batch-26"
+ },
+ {
+  "family": "multiply",
+  "word": "multiple",
+  "pos": "adjective",
+  "field": "grammar",
+  "category": "grammar",
+  "issue": "\"Only before a plural noun\" is too strict and conflicts with the member's own collocation and example \"multiple choice\" (also multiple birth, multiple sclerosis). I would say \"before a noun, nearly always plural; a few fixed phrases such as multiple choice are exceptions\".",
+  "source": "batch-26"
+ },
+ {
+  "family": "military",
+  "word": "militant",
+  "pos": "adjective",
+  "field": "forms",
+  "category": "inflection",
+  "issue": "forms lists \"militants\", which is the plural of the noun, on an adjective entry (an adjective has no plural). Either clear the forms list or add a separate noun member \"militant\" that carries it.",
+  "source": "batch-27"
+ },
+ {
+  "family": "race",
+  "word": "racist",
+  "pos": "adjective",
+  "field": "forms",
+  "category": "inflection",
+  "issue": "forms lists \"racists\", the plural of the noun, on an adjective entry. Either clear the forms list or add a separate noun member \"racist\" that carries it.",
+  "source": "batch-27"
+ },
+ {
+  "family": "classify",
+  "word": "class",
+  "pos": "noun",
+  "field": "member",
+  "category": "derivation",
+  "issue": "The member is labelled role \"derived\", but its own formation note (correctly) calls it the base noun from which classify is built (class + -ify). The role label should mark it as the root / source word, not as a derivative of classify.",
+  "source": "batch-27"
+ },
+ {
+  "family": "peace",
+  "word": "peacekeeping",
+  "pos": "noun",
+  "field": "syn",
+  "category": "definition",
+  "issue": "The only synonym given is \"peace enforcement\". In international usage that is a different and stronger activity (using force to impose peace), not a synonym of peacekeeping. I would replace it with a neutral paraphrase such as \"keeping the peace\" or leave the list empty.",
+  "source": "batch-27"
+ },
+ {
+  "family": "linguistic",
+  "word": "linguistics",
+  "pos": "noun",
+  "field": "ex.writing",
+  "category": "example",
+  "issue": "\"Research in linguistics shows that children learn a second language more easily than adults\" presents a disputed popular claim as an established research finding. I would use a neutral sentence, for example \"Research in linguistics helps teachers understand how people learn a second language.\"",
+  "source": "batch-27"
+ },
+ {
+  "family": "linguistic",
+  "word": "linguistics",
+  "pos": "noun",
+  "field": "ex.everyday",
+  "category": "example",
+  "issue": "The example names a real institution (Dhaka University). If the no-real-organizations rule applies to existing examples, change it to \"at university\" or \"at a public university\".",
+  "source": "batch-27"
+ },
+ {
+  "family": "literature",
+  "word": "literature",
+  "pos": "noun",
+  "field": "ex.speaking",
+  "category": "example",
+  "issue": "The example names a real person (Rabindranath Tagore). It is accurate and culturally apt, but it breaks the no-named-real-people rule if that rule applies to existing examples; an unnamed version would be \"especially the short stories written a century ago\".",
+  "source": "batch-27"
+ },
+ {
+  "family": "philosophy",
+  "word": "philosopher",
+  "pos": "noun",
+  "field": "ex.speaking",
+  "category": "example",
+  "issue": "The example names a real person (Socrates). Accurate, but flagged for the same no-named-real-people rule; an unnamed version would be \"I admire the ancient philosophers who kept asking questions that nobody else dared to ask.\"",
+  "source": "batch-27"
+ },
+ {
+  "family": "revolution",
+  "word": "revolt",
+  "pos": "verb",
+  "field": "member",
+  "category": "derivation",
+  "issue": "Revolt is a cognate (same Latin root revolvere), not a word formed from \"revolution\" by prefix, suffix or conversion. The same family lists \"revolve\", an equally close cognate, as a lookalike outside the family, which is inconsistent. Keep it only if cognates are allowed as members; otherwise move it to the related/lookalike notes.",
+  "source": "batch-28"
+ },
+ {
+  "family": "interrupt",
+  "word": "interrupt",
+  "pos": "verb",
+  "field": "syn",
+  "category": "other",
+  "issue": "The synonym list includes \"disturb\", but usage.avoid and the related note say that interrupt is different from disturb. Consider removing \"disturb\" from the list for consistency.",
+  "source": "batch-28"
+ },
+ {
+  "family": "drama",
+  "word": "dramatist",
+  "pos": "noun",
+  "field": "ex.everyday",
+  "category": "example",
+  "issue": "Examples name real people (Shakespeare and Rabindranath Tagore here; Kazi Nazrul Islam and Jibanananda Das in the poem family; Tagore again in poem usage.basic/usage.improved and in question > unquestionably ex.speaking). The statements are accurate, but if the house rule is \"no named real people in examples\", these need rewording.",
+  "source": "batch-28"
+ },
+ {
+  "family": "comment",
+  "word": "comment",
+  "pos": "verb",
+  "field": "mistakes",
+  "category": "grammar",
+  "issue": "The note forbids \"comment about the photo\". \"Comment on\" is the standard pattern, but \"comment about\" is also found in real usage, and the noun entry itself allows \"a comment ON / ABOUT\". Consider softening to \"comment on is the normal pattern\".",
+  "source": "batch-28"
+ },
+ {
+  "family": "tax",
+  "word": "taxpayer",
+  "pos": "noun",
+  "field": "syn",
+  "category": "other",
+  "issue": "\"citizen\" and \"contributor\" are not synonyms of taxpayer (a citizen need not pay tax; a taxpayer need not be a citizen). I would empty the list or keep only a true near-synonym.",
+  "source": "batch-29"
+ },
+ {
+  "family": "credit",
+  "field": "lookalike:discredit",
+  "category": "derivation",
+  "issue": "Discredit is a real derivative of credit (dis- + credit), not just a lookalike. Consider moving it to the family as a member or to \"related\", or say in the note that it is built on credit.",
+  "source": "batch-29"
+ },
+ {
+  "family": "work",
+  "word": "work",
+  "pos": "verb",
+  "field": "mistakes",
+  "category": "other",
+  "issue": "The note names a real company (Samsung) in its model sentences. If the no-real-organizations rule applies to notes too, replace it with a generic phrase such as \"a software company\".",
+  "source": "batch-29"
+ },
+ {
+  "family": "expense",
+  "word": "expenditure",
+  "pos": "noun",
+  "field": "formation",
+  "category": "derivation",
+  "issue": "Formation gives the suffix as -iture but affixes lists -ure. The historical suffix is -ure (as in departure); make the two fields agree.",
+  "source": "batch-29"
+ },
+ {
+  "family": "earn",
+  "word": "earn",
+  "pos": "verb",
+  "field": "mistakes",
+  "category": "grammar",
+  "issue": "The note says \"without an article\" but the correction it gives uses a possessive (\"from my job\"), which is not an article. Reword to \"without a word such as my or a before the noun\".",
+  "source": "batch-29"
+ },
+ {
+  "family": "partner",
+  "word": "partner",
+  "pos": "verb",
+  "field": "member",
+  "category": "other",
+  "issue": "Level is missing (\"-\"). Needs an editorial level (probably B2).",
+  "source": "batch-29"
+ },
+ {
+  "family": "resign",
+  "word": "resigned",
+  "pos": "adjective",
+  "field": "member",
+  "category": "other",
+  "issue": "Level is missing (\"-\"). Needs an editorial level (probably C1).",
+  "source": "batch-29"
+ },
+ {
+  "family": "retail",
+  "word": "retail",
+  "pos": "verb",
+  "field": "member",
+  "category": "other",
+  "issue": "Level is missing (\"-\"). Needs an editorial level (probably C1).",
+  "source": "batch-29"
+ },
+ {
+  "family": "work",
+  "word": "overwork",
+  "pos": "verb",
+  "field": "member",
+  "category": "other",
+  "issue": "Level is missing (\"-\"). Needs an editorial level (probably B2). Also two of its collocations (\"ill from overwork\", \"stress and overwork\") show the noun, not the verb.",
+  "source": "batch-29"
+ },
+ {
+  "family": "work",
+  "word": "workaholic",
+  "pos": "noun",
+  "field": "member",
+  "category": "other",
+  "issue": "Level is missing (\"-\"). Needs an editorial level (probably B2/C1).",
+  "source": "batch-29"
+ },
+ {
+  "family": "purchase",
+  "field": "lookalike:pursue",
+  "category": "etymology",
+  "issue": "The note says pursue \"comes from the same old idea of chasing\", which a learner can read as a shared root with purchase. Pursue comes from Latin prosequi (to follow), while the -chase in purchase comes from Old French chacier; only the prefix pur- is shared. I would reword to something like: \"It also means going after something, but it does not mean buy.\"",
+  "source": "batch-30"
+ },
+ {
+  "family": "manufacture",
+  "word": "manufacture",
+  "pos": "noun",
+  "field": "mistakes",
+  "category": "other",
+  "issue": "The note names a real company (\"Toyota is a car manufacture\" / \"Toyota is a car manufacturer\"). If the no-real-organizations policy applies to notes as well as examples, replace it with a generic subject such as \"The company is a car manufacturer\".",
+  "source": "batch-30"
+ },
+ {
+  "family": "progress",
+  "word": "progress",
+  "pos": "verb",
+  "field": "grammar",
+  "category": "grammar",
+  "issue": "Grammar and mistakes notes say the verb never takes an object. That is good advice for learners (\"I progressed my English\" is wrong), but a formal transitive use does exist in business English (\"progress a project\"). Consider softening \"Intransitive verb (no object)\" to \"Almost always intransitive\"; left unpatched because the learner-facing advice is sound.",
+  "source": "batch-30"
+ },
+ {
+  "family": "save",
+  "field": "usage.avoid",
+  "category": "other",
+  "issue": "usage.avoid says \"savings\" is not a price cut in a shop, but the saving entry correctly notes that American English says \"a savings of $10\" and lists \"cost savings; significant savings\" as collocations. The two notes pull in slightly different directions; consider limiting the warning to \"my savings\" (money kept) versus \"a saving\" (amount not spent).",
+  "source": "batch-30"
+ }
+]
