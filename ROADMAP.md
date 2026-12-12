@@ -89,7 +89,6 @@ These follow from the project's rules and are not open for change: paid tiers or
 
 ## Decisions waiting for the owner
 
-- Confirm the content licence (`CONTENT_LICENSE.md`): that the owner holds the rights needed to offer the content under CC BY 4.0.
 - Set a contact address for conduct and security reports (`CODE_OF_CONDUCT.md`, `SECURITY.md`, `CONTRIBUTING.md`) and the site settings in `site/site.config.json` (`siteUrl`, `operator`, `contactEmail`, `repoUrl`).
 - Verify the copyright notice of the Source Serif 4 font, and ship the font licence files with the fonts (`THIRD_PARTY_NOTICES.md`).
 - Decide whether the single-file builds are committed or attached to releases. The recommendation is releases; `.gitignore` is set up that way.

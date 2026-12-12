@@ -108,7 +108,7 @@ Counts in this file come from `docs/COVERAGE.md` (`npm run coverage`).
 | Item | State | Notes |
 |---|---|---|
 | `README.md`, `LICENSE` (MIT), `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `CHANGELOG.md`, `ROADMAP.md`, `CONTENT_LICENSE.md`, `THIRD_PARTY_NOTICES.md`, `.env.example`, `.gitignore`, issue and pull-request templates | Done | |
-| Content licence (CC BY 4.0) | Blocked | Proposed. The owner must confirm they hold the rights and want this licence. |
+| Content licence (CC BY 4.0) | Done | Confirmed by the owner on 2026-12-12 (`CONTENT_LICENSE.md`). |
 | Repository created, link shown on the website | Done | `repoUrl` in `site/site.config.json`. |
 | Contact addresses in `SECURITY.md` and `CODE_OF_CONDUCT.md` | Blocked | The owner's address goes in. |
 
@@ -158,6 +158,6 @@ Counts in this file come from `docs/COVERAGE.md` (`npm run coverage`).
 ## 16. Still to do, in order
 
 1. **Owner:** create the Supabase project, the Google client and the Microsoft registration; apply both migrations; run the test script in `docs/OAUTH.md`. This turns every "Built, not verified live" row into "Done" or into a bug report.
-2. **Owner:** contact email and content-licence confirmation. The site address, operator, repository and support link are set.
+2. **Owner:** contact email. The site address, operator, repository, support link and content licence are set.
 3. **Content:** the 8,000-entry goal is reached. What remains is review of the 1,238 families that have only passed the automatic checks (`ROADMAP.md`, item 3).
 4. **People:** human editorial review, Bengali review, legal review.

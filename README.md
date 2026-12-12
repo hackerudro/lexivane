@@ -143,7 +143,7 @@ Lexivane is plain React and Vite, with the vocabulary as JSON files in `src/data
 ## Licence
 
 - **Code:** MIT ([LICENSE](LICENSE)).
-- **Educational content** (vocabulary entries, reading passages, language sets): intended to be offered under CC BY 4.0, described in [CONTENT_LICENSE.md](CONTENT_LICENSE.md).
+- **Educational content** (vocabulary entries, reading passages, language sets): offered under CC BY 4.0, described in [CONTENT_LICENSE.md](CONTENT_LICENSE.md).
 - **Third-party material** (fonts, libraries): [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - The name "Lexivane" and the logo are not covered by either licence.
 

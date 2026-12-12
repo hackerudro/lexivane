@@ -32,7 +32,7 @@ In short, and the legal text is what counts: you may copy, share and adapt the c
 
 > Vocabulary content from Lexivane, by the Lexivane contributors, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
-Add a link to the project's repository or website once it has a public address, and say if you changed the content (for example: "adapted from …").
+Add a link to the repository (https://github.com/hackerudro/lexivane) or the website (https://lexivane.app), and say if you changed the content (for example: "adapted from …").
 
 ## Where the content comes from
 
@@ -47,13 +47,11 @@ This is an honest statement of provenance. Read it before you rely on the conten
 
 The content is provided as it is, with no warranty that it is free of errors. Corrections are welcome: see `CONTRIBUTING.md`.
 
-## Decision for the project owner before publishing
+## Confirmed by the project owner
 
-**This licence takes effect only when the project owner confirms it.** Before the repository is made public, the owner must confirm that they hold the rights needed to offer this content under CC BY 4.0, and that they want to.
+The project owner, Golam Morshed, confirmed on 12 December 2026 that the original educational content of Lexivane is offered under CC BY 4.0.
 
-Why the question exists: a Creative Commons licence can only license rights that exist and that the licensor holds, and how far a body of short definitions and example sentences is protected by copyright depends on the law of the country concerned. Where no copyright exists in a piece of text, the licence has nothing to restrict, and anyone may use that text freely in any case. If the owner has any doubt, they should take legal advice. This file is not legal advice.
-
-Status: **not yet confirmed by the owner.**
+What the licence can cover: a Creative Commons licence licenses the rights that exist in a work and that the licensor holds. How far short definitions and example sentences are protected by copyright depends on the law of the country concerned. Where no copyright exists in a piece of text, the licence has nothing to restrict, and anyone may use that text freely in any case. This file is not legal advice.
 
 ## Contributions
 
